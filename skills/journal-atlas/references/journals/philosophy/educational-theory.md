@@ -4,7 +4,7 @@
 
 # Educational Theory
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 1 partial of 5 sampled pairs in a real browser; the partial wording corrected afterwards. No first-hand human reports; not human-verified.
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 78 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 88 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.38 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | 1.8 (2025), a Scopus figure printed on the journal's Wiley metrics page (https://onlinelibrary.wiley.com/journal/17415446/journal-metrics, read in a real browser on 2026-11-24). The page also prints a Clarivate impact factor and Journal Citation Indicator; those are not recorded here by policy | 2025 (per page) |
 | **Acceptance Rate** | 27% for 2025 (journal-metrics page, https://onlinelibrary.wiley.com/journal/17415446/journal-metrics, read in a real browser on 2026-11-24). The earlier secondary, unverified 'about 80% rejected' search summary of the now-404 Illinois reviewer page differs from this publisher figure and is withdrawn | 2025 (per page) |
@@ -311,3 +311,4 @@ Counts of articles mentioning each topic in titles/abstracts, 348 articles 2021-
 | 2026-11-24 | Browser pass: Wiley home, author-guidelines, editorial-board, journal-metrics, call-for-papers, open-access and overview pages read in a real browser (earlier 403). Filled: acceptance rate 27% (2025), median 13 days to first decision, 126 days to acceptance, 22 days to publication, CiteScore 1.8, APC USD 3,040 (spine's USD 2630 relabelled older), review model double-anonymous (was secondary), word limit and article types, Chicago 18th edition reference rule, journal-level AI rule, 55-entry board recounted by country, 2025 author and reader countries. Corrected: Format and Peer Review upgraded from 'secondary, unverified' to live readings; the 'about 80% rejected' summary withdrawn; Mandatory-framing and Practical Concerns lines rewritten. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after Chrome verification (board total stated as 55 = 52 with affiliation + 3 society liaisons, no 'plus' reading as 58) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 4 supported and 1 partial of 5 sampled pairs in a real browser; the partial wording corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

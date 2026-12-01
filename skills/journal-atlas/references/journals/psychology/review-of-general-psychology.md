@@ -2,7 +2,7 @@
 
 # Review of General Psychology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -30,10 +30,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 158 | 2026-05 (OpenAlex) |
-| **i10-index** | 690 | 2026-05 (OpenAlex) |
+| **h-index** | 171 | 2026-12-01 2026-05 (OpenAlex) |
+| **i10-index** | 673 | 2026-12-01 2026-05 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.10 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
-| **Total Works** | 962 | 2026-05 (OpenAlex) |
+| **Total Works** | 870 | 2026-12-01 2026-05 (OpenAlex) |
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and the two Sage-hosted snapshots read show different Impact Factor values (journal description page 2024-03-18 versus journal home page 2026-10-17), so none is copied. | 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed). | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev lists "n/a" for manuscripts received and percent accepted (https://scirev.org/journal/review-of-general-psychology/ , retrieved 2026-11-23). | 2026-11-23 |
@@ -329,3 +329,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Initial entry — Identity, Metrics, Policies, Format, Subject Density populated. Soft Metadata reserved for community. | @Zaious |
 | 2026-05-13 | Schema upgraded v1.0 → v1.2: added Desk Rejection Rate, Review Cycle Time, Publication Frequency (Metrics); Peer Review (Policies); Word limit negotiability (Format); Hard Blockers / Soft Tax / Best Suited For / Not Recommended For / Rejection Fallback Chain (Strategic Notes). | @Zaious |
 | 2026-11-23 | Verifier corrections: Publication Frequency schedule recounted from Crossref (volume 30 has issues 1-4; volume 28 issue 1 is dated 2023) | AI-assisted (maintainer-directed) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

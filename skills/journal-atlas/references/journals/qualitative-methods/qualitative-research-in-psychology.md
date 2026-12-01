@@ -2,7 +2,7 @@
 
 # Qualitative Research in Psychology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,10 +31,10 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled; the publisher's page prints Clarivate and Scopus figures, which are not repeated here. The 2026-07-13 AI notes cite aggregator sites (CiteScore, IF, quartile); those are secondary, unverified and not recorded. | 2026-11-23 |
-| **h-index** | 69 | 2026-05 (OpenAlex) |
-| **i10-index** | 374 | 2026-05 (OpenAlex) |
+| **h-index** | 96 | 2026-12-01 2026-05 (OpenAlex) |
+| **i10-index** | 454 | 2026-12-01 2026-05 (OpenAlex) |
 | **2-Year Mean Citedness** | 5.55 (OpenAlex proxy, not a JCR figure; the value is high for a journal of 192 recent Crossref records and was not re-checked) | 2026-05 (OpenAlex) |
-| **Total Works** | 714 (OpenAlex, 2026-05); Crossref lists 717 DOIs for the ISSN on 2026-11-23 (https://api.crossref.org/journals/1478-0887 ) | 2026-05 / 2026-11-23 |
+| **Total Works** | 732 | 2026-12-01 2026-05 / 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed) | 2026-11-23 |
 | **Acceptance Rate** | 10%, as printed by the publisher: "10% acceptance rate" under "Speed/acceptance" (Wayback 2025-01-04 URL above). The page defines it as accepted articles as a share of papers receiving a final decision in the previous calendar year; the page says usage and acceptance data are updated annually in February, so the figure most likely refers to 2023 (my inference from that rule). The earlier entry's "not disclosed by publisher" is corrected. | 2025-01-04 (snapshot) |
 | **Desk Rejection Rate** | No figure found. The publisher's first-decision metric includes desk rejections (see Review Cycle Time) but the share itself is not given. | 2026-11-23 |
@@ -340,3 +340,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-05-13 | Initial entry — structural fields populated. Format details derived from empirical sampling of recent publications (official PDF appears outdated). | @Zaious |
 | 2026-05-13 | Schema upgraded v1.0 → v1.2 (Metrics + Policies + Format + Strategic Notes new H3s). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

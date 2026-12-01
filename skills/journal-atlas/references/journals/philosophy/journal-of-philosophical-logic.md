@@ -4,7 +4,7 @@
 
 # Journal of Philosophical Logic
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 102 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 112 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.22 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | SciRev 該筆評論(結果為 accepted)評語提及「意見詳細有幫助、處理迅速」,整體評分 5/5,審稿意見難度評 5.0/5.0(非常嚴格)、報告品質 4.0/5.0。樣本數為 1,不足以代表期刊整體。中文學術中介網站(愛發表 ifabiao.com)描述其為「TOP 期刊、過審難度很高」,但未提供具體審稿時間或退稿率數字。 | AI research (see Reviewer Pool Characteristics sources) |
@@ -247,3 +247,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

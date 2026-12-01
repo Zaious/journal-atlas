@@ -2,7 +2,7 @@
 
 # Frontiers in Psychology — Personality and Social Psychology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -33,10 +33,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 302 (whole journal) | 2026-05-13 (OpenAlex) |
-| **i10-index** | 26,156 (whole journal) | 2026-05-13 (OpenAlex) |
+| **h-index** | 378 | 2026-12-01 (OpenAlex) |
+| **i10-index** | 33476 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.001 (OpenAlex proxy, not a JCR figure; whole journal) | 2026-05-13 (OpenAlex) |
-| **Total Works** | 50,856 (OpenAlex, 2026-05-13); Crossref lists 53,940 DOIs for this ISSN (https://api.crossref.org/journals/1664-1078 , retrieved 2026-11-23) | 2026-11-23 (Crossref) |
+| **Total Works** | 55475 | 2026-12-01 (Crossref) |
 | **Impact Factor (JCR)** | Not recorded. The publisher's about page shows "3.8" with no year and no named source, so it cannot be treated as a JCR figure; the earlier entry's "2.6–4.2, ≈2.6" has no readable source and is marked unverified. | 2026-11-23 |
 | **CiteScore** | The about page shows "7" with no year (publisher-stated, Scopus-licensed, not independently checked) | 2026-11-23 |
 | **Acceptance Rate** | 37% in 2024, as stated on the publisher's about page (https://www.frontiersin.org/journals/psychology/about , read 2026-11-23); whole journal. | 2024 |
@@ -352,3 +352,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-05-13 | OpenAlex enrichment: h-index 302, i10 26,156, 2yr_citedness 3.001, works_count 50,856; Top 5 topics filled. Caveat added: metrics reflect whole Frontiers in Psychology megajournal, not just PSP section. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-11-23 | Verifier corrections: Independent-scholar row paraphrased from the live policies page (affiliation at the time the research was conducted; institutional email "preferable"), removing an inexact quotation | AI-assisted (maintainer-directed) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

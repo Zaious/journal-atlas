@@ -4,7 +4,7 @@
 
 # Archiv für Geschichte der Philosophie
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 57 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 62 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.45 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | De Gruyter Brill's general (non-journal-specific) author information states aspiration to inform authors of peer-review decisions within 3 months of submission, and to publish accepted articles online within 6 weeks of acceptance; this is a publisher-wide aspirational target found via web search, not a confirmed AGPh-specific first-hand data point, so it is not entered as a hard number. | AI research (see Reviewer Pool Characteristics sources) |
@@ -249,3 +249,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

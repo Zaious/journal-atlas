@@ -4,7 +4,7 @@
 
 # Curriculum Inquiry
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; one inflated count corrected. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 105 (OpenAlex) | 2026-11-23 |
+| **h-index** | 104 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 10%, as reported by the publisher's journal-metrics page for calendar year 2021 (Wayback copy 2022-09-04, https://web.archive.org/web/20220904173323id_/https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=rcui20); the current figure was not obtained | 2022-09-04 copy (2021 data) |
 | **Desk Rejection Rate** | Blank. No rate found. The journal's own page says every submission is first reviewed internally by the editorial team, which may reject it, ask for revision, or send it out (https://curriculum-inquiry.squarespace.com/editorial-review-process). SciRev lists no reviews (https://scirev.org/journal/curriculum-inquiry/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). The local spine records JUFO level 1 for this ISSN (Finnish publication forum, spine snapshot 2026-07-13) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.09 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 748 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 2010 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.11 | 2026-12-01 |
+| **i10-index** | 733 | 2026-12-01 |
+| **Total Works** | 2011 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -339,3 +339,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Correction after independent check: disability/special needs/inclusion count 16 (10.7%) to 15 (10.1%) of 149; the case-insensitive \bSEND?\b pattern had matched the verb "send" (DOI 10.1080/03626784.2025.2477613); regex now matches the acronym case-sensitively | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; one inflated count corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

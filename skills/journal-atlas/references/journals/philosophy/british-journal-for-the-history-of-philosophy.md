@@ -4,7 +4,7 @@
 
 # British Journal for the History of Philosophy
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 59 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 60 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.86 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | APA Journal Surveys 彙整數據顯示整體接受率約 7–8%。另外 Daily Nous 2024年'Notably Good Experiences with Philosophy Journals'一文的讀者留言(第一手作者經驗)指出該刊'幾乎不 desk reject，且審稿仍能保持效率'，並提到編輯部會'溫和但非常堅持地'提醒逾期(約10週)未交報告的審稿人；該留言作者表示對此刊'只有過好的經驗'。 | AI research (see Reviewer Pool Characteristics sources) |
@@ -247,3 +247,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

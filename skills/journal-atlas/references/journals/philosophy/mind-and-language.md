@@ -4,7 +4,7 @@
 
 # Mind & Language
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 136 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 141 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.39 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Wiley's journal homepage shows 15% (publisher-stated, method not given; Wayback snapshot 2025-06-19, https://onlinelibrary.wiley.com/journal/14680017). APA Journal Survey (PhilX), self-reported by submitters, all years: 15.28% overall; 72 initial verdicts (2 acceptances, 1 conditional acceptance, 15 revise-and-resubmit, 53 rejections = 73.6%), https://apasurvey.philx.org/journals/683, retrieved 2026-11-23. Self-selected sample, not a journal statistic | 2025-06-19 and 2026-11-23 |
@@ -319,3 +319,4 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled all seven Soft Metadata subsections and Strategic Notes from Wayback copies of the Wiley pages, Crossref records, SciRev and the APA Journal Survey; Format, Peer Review, Preprint, Open Access, Review Cycle Time and Publication Frequency filled. Corrections: AI-policy source replaced by the Wiley AI guidelines page; the previous "Early View" positioning claims (search-snippet based, including a March 2026 LLM-representation piece) replaced by Crossref-verified titles; previous statement that no SciRev page existed corrected (page exists, n=1). | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

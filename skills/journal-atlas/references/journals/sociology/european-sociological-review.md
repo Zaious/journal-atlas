@@ -4,7 +4,7 @@
 
 # European Sociological Review
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; count scope corrected afterwards. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 179 (OpenAlex) | 2026-11-23 |
+| **h-index** | 183 | 2026-12-01 |
 | **CiteScore** | 5.9 for 2024 and SNIP 1.919 (https://web.archive.org/web/20260519234235/https://academic.oup.com/esr/pages/about, copy dated 2026-05-19); 6.5 for 2025 (https://web.archive.org/web/20261110091412/https://academic.oup.com/esr, copy dated 2026-11-10). Scopus figures as printed by the publisher | 2024, 2025 |
 | **Acceptance Rate** | Blank. Searched the about page and why-submit page (copies above) and SciRev (journal info "n/a"); no figure found | |
 | **Desk Rejection Rate** | Blank. No figure found. The guidelines say the editors reserve the right "to not accept papers for peer review" that clearly do not meet the journal's standards and profile (https://web.archive.org/web/20250918094256/https://academic.oup.com/esr/pages/General_Instructions, copy dated 2025-09-18) | |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev lists Sociology popularity quartile 6 (Q1), which is a SciRev popularity score, not a citation quartile (https://scirev.org/journal/european-sociological-review/, retrieved 2026-11-23) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.03 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1401 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 2197 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.20 | 2026-12-01 |
+| **i10-index** | 1400 | 2026-12-01 |
+| **Total Works** | 2196 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -409,3 +409,4 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-11-23 | Corrections after independent verification (first-person count scope stated as abstract-only) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; count scope corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (editorial board 39 entries, AI-use policy, embargo 12 months, live guidelines confirmed; APC still behind a form) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

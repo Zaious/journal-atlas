@@ -4,7 +4,7 @@
 
 # British Educational Research Journal
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 of 7 sampled pairs supported; wrong 'no copy' and founding-date claims corrected. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 174 (OpenAlex) | 2026-11-23 |
+| **h-index** | 176 | 2026-12-01 |
 | **CiteScore** | 5.2, labelled "2025 CiteScore (Scopus)" on the publisher's metrics page (https://bera-journals.onlinelibrary.wiley.com/journal/14693518/journal-metrics, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 11% under the label "2025 Acceptance rate" on the live publisher metrics page (https://bera-journals.onlinelibrary.wiley.com/journal/14693518/journal-metrics, read 2026-11-24; the page also prints 188 as "2025 Total articles published"). The editors' editorial of 17 January 2025 says they handled 1,167 original articles in 2024 with an 11.5% acceptance rate (Accepted Version, https://shura.shu.ac.uk/34874/1/Final_BERJ%20Editorial.pdf; repository record https://shura.shu.ac.uk/34874/; read 2026-11-23). SciRev's editor-provided fields are empty (https://scirev.org/journal/british-educational-research-journal/) | 2025 (publisher page); 2024 data (editorial) |
 | **Desk Rejection Rate** | Blank. No rate found. The same 2025 editorial (https://shura.shu.ac.uk/34874/1/Final_BERJ%20Editorial.pdf) says out-of-scope submissions are the main reason the editors desk reject papers, and that they transfer papers to sister journals where possible. The guidelines say editors may reject before peer review when scope or basic quality is not met (Wayback copy 2024-02-01, https://web.archive.org/web/20240201104500id_/https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/forauthors.html). SciRev, n=4: decision time for immediate rejection 66 days (https://scirev.org/journal/british-educational-research-journal/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). The local spine records JUFO level 3 for this ISSN (Finnish publication forum, spine snapshot 2026-07-13) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.02 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1751 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 3086 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.27 | 2026-12-01 |
+| **i10-index** | 1758 | 2026-12-01 |
+| **Total Works** | 3088 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -342,3 +342,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 of 7 sampled pairs supported; wrong 'no copy' and founding-date claims corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live Wiley pages read in a real browser: guidelines (word range, abstract, double-blind and preprint rules unchanged; a journal-specific AI paragraph and an AI Use Declaration Statement now present), metrics page (2025 acceptance 11%, first decision median 7 days, acceptance median 154 days, CiteScore 5.2 as labelled) and board page (75 = 6 + 1 + 66 + 1 + 1, was 26 names in the 2024-02-28 copy); 'unreadable' statements replaced; Clarivate figures on the metrics page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

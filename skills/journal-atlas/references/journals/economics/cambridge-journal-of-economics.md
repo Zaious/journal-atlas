@@ -4,7 +4,7 @@
 
 # Cambridge Journal of Economics
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 179 (OpenAlex) | 2026-11-23 |
+| **h-index** | 180 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | Blank. The journal publishes no rate on any page read | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No rate published. The journal states that every paper gets a preliminary assessment by the editorial board and that papers failing it are not sent to review (instructions copy), without giving numbers | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.36 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1777 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 2591 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.44 | 2026-12-01 |
+| **i10-index** | 1770 | 2026-12-01 |
+| **Total Works** | 2592 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -391,3 +391,4 @@ The case-sensitive `marx_keynes_tradition` pattern misses variants such as "Sraf
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: the publisher self-archiving page was said to be read live but returns a Cloudflare 403; it was read from the Wayback copy of 2026-11-02, which supports the content | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

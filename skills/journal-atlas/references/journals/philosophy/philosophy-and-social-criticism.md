@@ -4,7 +4,7 @@
 
 # Philosophy & Social Criticism
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 supported, 1 partial and 1 unreadable of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1. The Sage page shows JCR-derived figures; they are not reproduced here.)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 65 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 85 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.66 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published by the journal. APA Journal Survey Project (self-reported submissions, 2009-2023, https://apasurvey.philx.org/journals/1221): 32 initial verdicts, of which 7 acceptances, 22 rejections, 2 revise-and-resubmit, 1 conditional acceptance; the page also shows an "overall acceptance rate" of 28.13%. Self-selected sample, mostly pre-2016 | 2026-11-23 |
@@ -324,3 +324,4 @@ Counts of articles mentioning each topic in titles/abstracts, 498 records with a
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled all seven Soft Metadata subsections and Strategic Notes from Crossref counts and archived journal pages; Format, Peer Review, Preprint, Open Access filled from the guidelines snapshot. Corrections: the earlier AI-policy summary said AI use is prohibited for peer review and cited a COPE joint investigation; the Sage page read now lets reviewers use GenAI to help write reports and says nothing of that investigation, so both statements were removed; Author Guidelines URL replaced (it pointed at the AI policy page); founded year taken from Crossref instead of left pending. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: aims wording "critical-historical point of view" reworded as the forum's perspective, not an author requirement; memorial-section claim re-cited to Crossref (DOI 10.1177/01914537251409786 and items dated 2025-12-24 and 2026-01-04) instead of the 403 current-issue page | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 supported, 1 partial and 1 unreadable of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

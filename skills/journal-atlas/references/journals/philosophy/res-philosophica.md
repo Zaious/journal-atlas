@@ -4,7 +4,7 @@
 
 # Res Philosophica
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 31 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 34 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.80 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 官方 2022 年度統計（resphilosophica.org/statistics）：全年收稿 117 篇（未邀稿 105 篇＋邀稿 12 篇）；未邀稿錄取率 11%（105 篇中 12 篇獲刊）；年度總錄取 24 篇。性別細項：女性投稿 10/105（10%），女性錄取率 10%；男性投稿 98/105（93%），男性錄取率 11%。 | AI research (see Reviewer Pool Characteristics sources) |
@@ -243,3 +243,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

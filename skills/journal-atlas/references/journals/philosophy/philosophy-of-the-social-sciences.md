@@ -4,7 +4,7 @@
 
 # Philosophy of the Social Sciences
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 72 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 79 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.81 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the guidelines page. SciRev has 0 reviews (https://scirev.org/journal/philosophy-of-the-social-sciences/, retrieved 2026-11-23) and the APA Journal Survey (https://apasurvey.philx.org/journals, 108 journals listed on 4 pages, checked 2026-11-23) has no entry for this journal | 2026-11-23 |
@@ -321,3 +321,4 @@ Counts of articles mentioning each topic in titles/abstracts, 138 articles with 
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Rewritten in English (the earlier AI-research text was in Chinese). Filled all seven Soft Metadata subsections and Strategic Notes from a Sage-hosted guideline copy, Wayback snapshots, the editor-run site, Crossref and spine records; Format, Preprint, Open Access, Publication Frequency filled; peer-review type, word limit and APC left blank with reasons. Corrections: AI-policy facts re-read from an archived copy of the Sage page (the earlier text relied on a page it could not fully read); the 2-4 month refereeing figure re-verified on the guide and labelled a journal-stated norm; the submission-guidelines URL previously listed (Sage AI policy page) replaced by the guide for authors. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: Schedule sentence corrected from a per-volume Crossref recount (volume 51 issues 2-6 in the 2021 window, volume 52 issue "1-2" combined, volumes 53-56 issues 1-6) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

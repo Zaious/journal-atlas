@@ -4,7 +4,7 @@
 
 # Studies in History and Philosophy of Science
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs; article counts corrected. No first-hand human reports; not human-verified.
@@ -39,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 111 (OpenAlex source record, https://api.openalex.org/sources/S21220828; the record covers all years including the Part A era) | 2026-11-23 |
+| **h-index** | 107 | 2026-12-01 |
 | **CiteScore** | 3.8 on the journal home page copy dated 2026-10-17 and 3.2 on the aims page copy dated 2026-03-24 (https://web.archive.org/web/20261017095855/https://www.sciencedirect.com/journal/studies-in-history-and-philosophy-of-science); the two copies differ, so the figure is recorded with its copy date and the year of the underlying metric is not stated | 2026-10-17 (archived) |
 | **Acceptance Rate** | Blank. No source states it: the journal home page copy lists speed figures but no acceptance rate, and no survey source gives one | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source states it: the publisher figures cover time only, and SciRev lists no reviews for the former "Part A" title (https://scirev.org/journal/studies-in-history-and-philosophy-of-science-part-a/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.53 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1416 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 2950 (OpenAlex, all years and work types, including the Part A era) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.54 | 2026-12-01 |
+| **i10-index** | 1396 | 2026-12-01 |
+| **Total Works** | 2956 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -344,3 +344,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent verification: articles per year recounted from Crossref (2021 = 33 added, 2026 = 105 to the window end, total 572); issues per year noted from Wikipedia (7, secondary); reference style restated as APA 7th applied at proof stage, no strict formatting at submission | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; article counts corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

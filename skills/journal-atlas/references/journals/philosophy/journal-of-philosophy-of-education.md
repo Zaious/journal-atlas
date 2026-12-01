@@ -4,7 +4,7 @@
 
 # Journal of Philosophy of Education
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 75 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 91 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.34 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the journal's instruction or about pages (checked 2026-11-23) | 2026-11-23 |
@@ -311,3 +311,4 @@ Counts of articles mentioning each topic in titles/abstracts, 515 articles 2021-
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled all seven Soft Metadata subsections and Strategic Notes from journal pages, Crossref and OpenAlex records; corrected AI-policy source (OUP books page replaced by OUP journals page, leniency 2 to 3); Format, Peer Review, Open Access, Preprint filled from the instruction page. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

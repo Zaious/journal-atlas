@@ -2,7 +2,7 @@
 
 # Theory & Psychology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,8 +31,8 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and two Sage-served pages from June 2025 disagree with each other (guidelines-page snapshot of 2025-06-15 shows 1.1; home-page snapshot of 2025-06-26 shows 1.9). The previous entry's "~1.9 / 5-year 1.5" matches only the home-page snapshot. | 2026-11-23 |
-| **h-index** | 90 | 2026-05-13 (OpenAlex) |
-| **i10-index** | 876 | 2026-05-13 (OpenAlex) |
+| **h-index** | 115 | 2026-12-01 (OpenAlex) |
+| **i10-index** | 1013 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.66 (OpenAlex proxy, not a JCR figure) | 2026-05-13 (OpenAlex) |
 | **CiteScore** | Not collected (Scopus-licensed; not retrieved in this pass) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. Not on the Sage guidelines page (snapshot 2025-06-15); SciRev lists "n/a" (https://scirev.org/journal/theory-and-psychology/, retrieved 2026-11-23). | 2026-11-23 |
@@ -328,3 +328,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Initial entry — Identity, Metrics, Policies, Format, Subject Density populated from OpenAlex + Sage Author Instructions. Soft Metadata and Strategic Notes reserved for community contributions. | @Zaious |
 | 2026-05-13 | Schema upgraded v1.0 → v1.2: added Desk Rejection Rate, Review Cycle Time, Publication Frequency (Metrics); Peer Review (Policies); Word limit negotiability (Format); Rejection Fallback Chain (Strategic Notes). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled; Subject Density Quantitative/Qualitative axis populated. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |

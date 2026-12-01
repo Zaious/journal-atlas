@@ -2,7 +2,7 @@
 
 # Culture & Psychology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -30,10 +30,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 75 | 2026-05 (OpenAlex) |
-| **i10-index** | 517 | 2026-05 (OpenAlex) |
+| **h-index** | 88 | 2026-12-01 2026-05 (OpenAlex) |
+| **i10-index** | 631 | 2026-12-01 2026-05 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.30 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
-| **Total Works** | 1,192 (OpenAlex, 2026-05); Crossref lists 1,210 DOIs for the two ISSNs (https://api.crossref.org/journals/1354-067X , retrieved 2026-11-23) | 2026-11-23 (Crossref) |
+| **Total Works** | 1217 | 2026-12-01 (Crossref) |
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and Sage-served page snapshots disagree (2024-12-08 guidelines page shows 1.0, 2025-10-10 board page shows 0.9). | 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed; not retrieved in this pass) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev shows "n/a" for % accepted (https://scirev.org/journal/culture-and-psychology/ , retrieved 2026-11-23). | 2026-11-23 |
@@ -333,3 +333,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-05-13 | Initial entry — structural fields populated. Soft Metadata reserved for community. | @Zaious |
 | 2026-05-13 | Schema upgraded v1.0 → v1.2 (Metrics + Policies + Format + Strategic Notes new H3s). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

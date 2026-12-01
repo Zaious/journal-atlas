@@ -4,7 +4,7 @@
 
 # The Thomist: A Speculative Quarterly Review
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 42 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 45 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.03 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No current (2024-2026) first-hand acceptance-rate or review-time data exists. The only figures found (processing time ~3 months, acceptance rate ~40%, average wait to publication ~1 year, only ~1% of submissions sent for external review with most decisions made internally by associate editors) come from a print-era philosophy-journals guidebook (Smith College, jmoulton 'Guidebook for Publishing Philosophy: Journals') whose internal context clues date the entry to the early-to-mid 1980s -- over 40 years stale and NOT usable as a current fact. Recorded here as historical background only; not reported in the numeric fields above. | AI research (see Reviewer Pool Characteristics sources) |
@@ -245,3 +245,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

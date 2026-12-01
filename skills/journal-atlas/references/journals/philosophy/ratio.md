@@ -4,7 +4,7 @@
 
 # Ratio
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 70 (OpenAlex) | 2026-11-23 |
+| **h-index** | 67 | 2026-12-01 |
 | **CiteScore** | 1.5, labelled "2025 CiteScore (Scopus)" on the publisher's metrics page (https://onlinelibrary.wiley.com/journal/14679329/journal-metrics, read in a real browser 2026-11-24); Scopus itself was not opened. The page also prints Clarivate figures, which are deliberately not recorded | 2025 (label on page) |
 | **Acceptance Rate** | Live publisher metrics page (https://onlinelibrary.wiley.com/journal/14679329/journal-metrics, read 2026-11-24): 22% under the label "2025 Acceptance rate" (the page also prints 32 as "2025 Total articles published"). Older, kept as older: the home page copy of 2025-07-29 shows a publisher-reported acceptance rate of 20% without naming a period (https://web.archive.org/web/20250729125245/https://onlinelibrary.wiley.com/journal/14679329). Survey respondents report 31.71% as an "overall acceptance rate" and, of 82 initial verdicts, 10 acceptances (12.20%), 51 rejections (62.20%), 17 revise-and-resubmit and 4 conditional acceptances (APA Journal Survey Project, https://apasurvey.philx.org/journals/972, all-years aggregate; voluntary sample) | 2025 (live page), 2025 snapshot, 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source gives a share. The live guidelines say papers go to review only if the editor judges they meet the quality and relevance requirements, and others are sent back "without review or feedback" (https://onlinelibrary.wiley.com/page/journal/14679329/homepage/forauthors.html, read 2026-11-24) | 2026-11-24 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.37 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 407 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 1322 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.38 | 2026-12-01 |
+| **i10-index** | 399 | 2026-12-01 |
+| **Total Works** | 1322 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -333,3 +333,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live Wiley pages read in a real browser: guidelines re-read (truncated sentences completed: single referee, feedback for reviewed papers, final decision by the Editor); live 2025 metrics added (acceptance 22%, first decision median 15 days, CiteScore 1.5 as labelled) with older 20% and 13-day figures kept as older; board re-read (19 = 1 + 10 + 8); "unreadable" statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

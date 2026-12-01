@@ -4,7 +4,7 @@
 
 # Human Relations
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported, then 4 supported and 1 partial of 5 pairs from the corrected content; wrongly 'unreadable' pages found outside the sample were read and used. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 307 (OpenAlex) | 2026-11-23 |
+| **h-index** | 313 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 3% of submissions in 2025, as stated by the journal itself: the live statistics page says it received 1,587 submissions in 2025 and accepted 3% of these articles (https://www.humanrelationsjournal.org/about/journal-statistics/, read 2026-11-23). Older dated figure: the Wayback copy of 2026-04-14 of the same page said 1,415 submissions in 2023 and 3% accepted (https://web.archive.org/web/20260414224057/https://www.humanrelationsjournal.org/about/journal-statistics/). Single years; the page does not say whether the 3% is counted on decisions or on submissions | 2026-11-23 |
 | **Desk Rejection Rate** | "About half" of all articles received are desk rejected, in the journal's own words (guidelines page, copy 2026-10-03, https://web.archive.org/web/20261003175028/https://www.humanrelationsjournal.org/journal/submission-guidelines/; the statement is undated). SciRev: 1 of 2 reports is an immediate rejection (https://scirev.org/reviews/human-relations/; n=2, not a rate) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.95 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 3539 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 4962 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.16 | 2026-12-01 |
+| **i10-index** | 3546 | 2026-12-01 |
+| **Total Works** | 4969 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -423,3 +423,4 @@ Africa* :: \bafrica\w*
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: the journal site is readable live (HTTP 200), not 403; acceptance rate updated to the live 2025 figure (3% of 1,587; 2023 figure kept as older); AI policy, submission-limit and governance facts updated from the live pages; first-person counts stated as abstract-only; fourth permitted use (book authored or edited by you) itemised | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported, then 4 supported and 1 partial of 5 pairs from the corrected content; wrongly 'unreadable' pages found outside the sample were read and used; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

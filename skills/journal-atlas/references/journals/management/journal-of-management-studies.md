@@ -4,7 +4,7 @@
 
 # Journal of Management Studies
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; a misattributed citation corrected. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 362 (OpenAlex) | 2026-11-23 |
+| **h-index** | 367 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 6%, as printed in the journal metrics box of the publisher's journal home page, Wayback copy dated 2025-05-29 (https://web.archive.org/web/20250529052723/https://onlinelibrary.wiley.com/journal/14676486); the box gives no year or basis, so treat as a publisher-reported figure of unstated period | 2026-11-23 |
 | **Desk Rejection Rate** | No rate found. The journal's guidance for special-issue guest editors calls desk rejection "by far the most common decision" (Wiley guidelines copy 2023-12-09, URL under Identity). SciRev: 1 of 2 reports is an immediate rejection (https://scirev.org/reviews/journal-of-management-studies/; n=2, not a rate) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.44 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 2504 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 3793 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.72 | 2026-12-01 |
+| **i10-index** | 2497 | 2026-12-01 |
+| **Total Works** | 3795 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -422,3 +422,4 @@ Africa* :: \bafrica\w*
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: Practical Concerns OPSEC row now attributes each statement to the page that carries it (title page and wording rule: manuscript-preparation guidelines; double-blind: review-process page; reviewer ineligibility: journal-article submission page); first-person singular count 31 stated as abstract-only (title plus abstract: 39) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; a misattributed citation corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

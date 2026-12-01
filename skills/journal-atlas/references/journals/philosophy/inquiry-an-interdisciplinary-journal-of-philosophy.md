@@ -4,7 +4,7 @@
 
 # Inquiry: An Interdisciplinary Journal of Philosophy
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1. The journal's page displays JCR- and Scopus-derived figures; they are not reproduced here.)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 81 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 92 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.41 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Publisher-stated: 17% of papers receiving a final decision in the previous calendar year (https://www.tandfonline.com/journals/sinq20/about-this-journal, Wayback snapshot 2026-10-17). APA Journal Survey Project (self-reported, https://apasurvey.philx.org/journals/420): 83 initial verdicts, 6 acceptances, 54 rejections, 22 revise-and-resubmit, 1 withdrawn; the page also shows an "overall acceptance rate" of 27.71% | 2026-11-23 |
@@ -311,3 +311,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled Soft Metadata subsections and Strategic Notes from Crossref titles (no abstracts exist for this journal), an archived T&F about page and publisher policy pages; Format left unread because the instructions page was unreadable. Corrections: AI-policy leniency 3 lowered to 2 because the T&F policy forbids AI drafting and AI-built arguments, which the earlier summary omitted; the earlier claim that SciRev has no page was wrong (page exists, 0 reviews); Author Guidelines URL replaced (it pointed at the AI-policy page); founded year added. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: removed the false statement that no archived copy of the instructions exists (Wayback snapshot 20250630172041 read); Format, AI/preprint wording and Practical Concerns filled strictly from that snapshot, with its date | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

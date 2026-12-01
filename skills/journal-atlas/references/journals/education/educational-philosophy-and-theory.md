@@ -4,7 +4,7 @@
 
 # Educational Philosophy and Theory
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 of 5 sampled pairs supported in a real browser, board count recounted and matching. No first-hand human reports; not human-verified.
@@ -37,16 +37,16 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 118 (OpenAlex) | 2026-11-23 |
+| **h-index** | 117 | 2026-12-01 |
 | **CiteScore** | 4.7 (2025), as printed on the publisher's journal-metrics block (https://www.tandfonline.com/journals/rept20/about-this-journal, read in a real browser on 2026-11-24); a Scopus figure, not JCR |  2025 (per page) |
 | **SNIP / SJR as printed on the publisher's page** | SNIP 1.575 and SJR 0.746 (2025) (same page, read in a real browser on 2026-11-24). Quartiles and impact factors printed on that page are not recorded here by policy | 2025 (per page) |
 | **Annual usage (publisher figure)** | 776K annual downloads/views (same page, read in a real browser on 2026-11-24) | last full calendar year per the page's note |
 | **Acceptance Rate** | 13% (publisher's journal-metrics block, https://www.tandfonline.com/journals/rept20/about-this-journal, read in a real browser on 2026-11-24). The page states that usage and acceptance-rate data are for the last full calendar year and are updated annually; the exact year is not printed beside the figure. This replaces the earlier "unverified, from a search summary" status | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No source found: SciRev lists 0 reviews (https://scirev.org/journal/educational-philosophy-and-theory/), LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/12306) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.24 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1446 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 3943 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.07 | 2026-12-01 |
+| **i10-index** | 1438 | 2026-12-01 |
+| **Total Works** | 3953 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -355,3 +355,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Second pass (upgrade in place): Soft Metadata Epistemological, Framing, Voice and Reviewer Pool rebuilt from Crossref title counts (877 records, 0% abstracts), Wayback copies of the publisher's instructions (2022-10-23), board page (2023-06-16) and home page (2024-03-04), the society's pages and a current special-issue call. Corrections: review model changed from double-anonymised (search summary) to single anonymous (archived instructions); Continental-and-Asian-thought wording downgraded to secondary (absent from archived aims); Crossref and OpenAlex yearly counts reconciled (agree for 2022-2024); methodological scores rescored under the share-of-records convention; Format filled from archived instructions; Top Topics relabelled as topic assignments | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Browser pass: live Taylor & Francis about and instructions pages read in a real browser. Filled: CiteScore, SNIP, SJR as printed, 13% acceptance rate (now read, was a search summary), 122/126 days to decision, 34 days to online publication, 14 issues a year, live board (24 entries recounted), ethics-statement rule, Crossref screening, no data-sharing section. Corrected: Tesar's affiliation (live page says University of Melbourne), 'Continental and Asian thought' phrase confirmed absent from live aims, review model found contradictory between the live about page (double-anonymised) and live instructions (single anonymous), 2023 reviewer-list figures relabelled as older, malformed duplicate Format fragment removed. APC amount still unreadable | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 of 5 sampled pairs supported in a real browser, board count recounted and matching; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

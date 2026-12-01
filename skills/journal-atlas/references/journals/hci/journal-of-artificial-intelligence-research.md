@@ -4,7 +4,7 @@
 
 # Journal of Artificial Intelligence Research
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 196 (OpenAlex) | 2026-11-23 |
+| **h-index** | 196 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 10.6% overall acceptance probability for a submission received in 2025, and 55.9% if the submission is not summarily rejected, as published by the journal for submissions dated 2025-01-01 to 2026-01-01, released 2026-04-16 (https://jair.org/index.php/jair/transparent-publishing; retrieved 2026-11-23). The journal defines these as probabilities on average, not as a share of decisions | 2026-11-23 |
 | **Desk Rejection Rate** | The journal's page says a significant fraction of first-time submissions are summarily rejected, without giving that fraction (https://jair.org/index.php/jair/transparent-publishing). Dividing its two published figures (10.6 / 55.9) implies about 19% of first submissions pass summary review, so roughly 81% are summarily rejected; this is this entry's own arithmetic on the journal's figures, not a number the journal states. SciRev lists no reviews (https://scirev.org/journal/journal-of-artificial-intelligence-research/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.62 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1409 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 1897 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.99 | 2026-12-01 |
+| **i10-index** | 1411 | 2026-12-01 |
+| **Total Works** | 1901 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -373,3 +373,4 @@ structured_abstract       ^\s*Background[:.]   (case-sensitive; abstract only; `
 | 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

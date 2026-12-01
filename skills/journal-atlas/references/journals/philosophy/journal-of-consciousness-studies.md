@@ -4,7 +4,7 @@
 
 # Journal of Consciousness Studies
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 67 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 80 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.88 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published by the journal. APA Journal Survey (self-reported by submitters, n=24 initial verdicts): overall acceptance 54.17%; first verdicts 2 accept (8.3%), 5 conditional accept (20.8%), 9 revise-and-resubmit (37.5%), 8 reject (33.3%); of 12 revised/conditional cases, 11 ended in acceptance (91.7%) and 1 in rejection (https://apasurvey.philx.org/journals/503, retrieved 2026-11-23). Self-selected small sample; not a journal-wide rate | 2026-11-23 |
@@ -328,3 +328,4 @@ Counts of articles mentioning each topic in titles/abstracts, 310 articles with 
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled all seven Soft Metadata subsections and Strategic Notes from the publisher's live pages, Crossref records, SciRev and the APA Journal Survey; Format, Peer Review, Preprint, Open Access, Review Cycle Time and Publication Frequency filled. Corrections: publisher changed from Routledge (spine) to Imprint Academic; peer review model now stated as double-blind (publisher policy page); the earlier "implying eventual acceptance in the ballpark of 50%+" inference replaced by the survey's own figures. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

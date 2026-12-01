@@ -4,7 +4,7 @@
 
 # Philosophical Explorations
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 supported and 2 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 68 (OpenAlex source record, https://api.openalex.org/sources/S125458434) | 2026-11-23 |
+| **h-index** | 65 | 2026-12-01 |
 | **CiteScore** | 2.6, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/rpex20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here. Older, kept as older: 1.6 for 2020 on the publisher's journal-metrics page, Wayback copy dated 2022-06-23 (https://web.archive.org/web/20220623101835/https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=rpex20) | 2025 (label on page); 2022-06-23 (archived) |
 | **Acceptance Rate** | Live publisher metrics block (https://www.tandfonline.com/journals/rpex20/about-this-journal, read 2026-11-24): 13% acceptance rate; the block prints no period next to its speed and acceptance figures. Older, kept as older: 23% on the publisher metrics copy of 2022-06-23, which defined its figures as relating to the last full calendar year (most likely 2021) | 2026-11-24 (no period on live block); 2022-06-23 (archived) |
 | **Desk Rejection Rate** | Blank. No source states it: the publisher metrics copy gives no desk-rejection figure | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.59 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 303 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 696 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.68 | 2026-12-01 |
+| **i10-index** | 299 | 2026-12-01 |
+| **Total Works** | 698 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -347,3 +347,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Correction after independent verification: green-deposit embargo restored to the publisher's hedge (typically 12 months STM, 18 months SSH; per-journal embargo on a separate list, not looked up); special-issue "three of the 10 most-cited" claim recomputed from OpenAlex (two DOIs in the top 10, the third tied at places 10-12, so unverified) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 supported and 2 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (Research Articles now 9,000 words, was 10,000 in the 2022 copy; 10% over-limit allowance on resubmission; 200-word abstract, 3 to 6 keywords; generative-AI declaration) and about page (acceptance 13%, first decision 35 days, CiteScore 2.6 as labelled); older archived figures kept as older; live pages disagree on single versus double anonymous review, both recorded; board recounted to 21 (2 + 17 + 2), the 17-person advisory board is no longer listed; 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

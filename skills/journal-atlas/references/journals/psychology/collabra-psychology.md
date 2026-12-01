@@ -2,7 +2,7 @@
 
 # Collabra: Psychology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -30,10 +30,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 42 | 2026-05-13 (OpenAlex) |
-| **i10-index** | 213 | 2026-05-13 (OpenAlex) |
+| **h-index** | 52 | 2026-12-01 (OpenAlex) |
+| **i10-index** | 304 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.18 (OpenAlex proxy, not a JCR figure) | 2026-05-13 (OpenAlex) |
-| **Total Works** | 733 (OpenAlex, 2026-05-13); Crossref lists 784 DOIs for this ISSN (331 "current" + 453 "backfile") | 2026-11-23 (Crossref) |
+| **Total Works** | 794 | 2026-12-01 (Crossref) |
 | **Impact Factor (JCR)** | Not recorded. The earlier entry said "~3.7 (Web of Science) — sources range 2.454–3.7"; JCR is paywalled and that figure has no readable source, so it is marked unverified, source unreadable. | 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed; not retrieved in this pass) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev shows "n/a" for % accepted (https://scirev.org/journal/collabra/ , retrieved 2026-11-23) and the policy page gives none. | 2026-11-23 |
@@ -351,3 +351,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-05-13 | Schema upgraded v1.0 → v1.2 (Metrics + Policies + Format + Strategic Notes new H3s). | @Zaious |
 | 2026-05-13 | OpenAlex enrichment: h-index 42, i10 213, 2yr_citedness 2.18, works_count 733; Top 5 topics filled. APC $975 confirmed via OpenAlex (matches SIPS member rate). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

@@ -4,7 +4,7 @@
 
 # Studies in Higher Education
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; pages wrongly recorded as unreadable were read and used afterwards. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 230 (OpenAlex) | 2026-11-23 |
+| **h-index** | 233 | 2026-12-01 |
 | **CiteScore** | 11.4 (2025), Scopus CiteScore as printed in the publisher's journal-metrics block (https://www.tandfonline.com/journals/cshe20/about-this-journal, read 2026-11-23) | publisher page; not independently checked in Scopus |
 | **Acceptance Rate** | 5% as printed in the publisher's journal-metrics block, which says acceptance-rate data are for the last full calendar year and updated annually in February (https://www.tandfonline.com/journals/cshe20/about-this-journal, read 2026-11-23). The society's senior editor estimated about 4,500 submissions in the last year (trade-press article, https://www.timeshighereducation.com/node/745759, retrieved 2026-11-23), with no acceptance count given | publisher page; the earlier search-engine summary of the same figure is now confirmed on the page |
 | **Desk Rejection Rate** | Blank as a rate. The editor in chief says desk review comes first and that manuscripts with obvious weaknesses are not sent for review (same article). SciRev: 3 of its 10 reviews are immediate rejections (https://scirev.org/reviews/studies-in-higher-education/, retrieved 2026-11-23); a self-selected sample, not a rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.66 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | Blank. OpenAlex returned HTTP 429 on the scaffold request | |
-| **Total Works** | 3751 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.04 | 2026-12-01 |
+| **i10-index** | 2607 | 2026-12-01|
+| **Total Works** | 3754 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -360,3 +360,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (about-page metrics read: CiteScore, acceptance rate, publisher timings) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; pages wrongly recorded as unreadable were read and used afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

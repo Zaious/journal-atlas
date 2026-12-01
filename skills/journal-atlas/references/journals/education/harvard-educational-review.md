@@ -4,7 +4,7 @@
 
 # Harvard Educational Review
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; a wrongly 'unreadable' page was read and used. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 209 (OpenAlex; all years) | 2026-11-23 |
+| **h-index** | 207 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | Blank. The journal's pages give no rate, and neither does the Article Submission FAQ (Wayback copy captured 2026-08-31, https://web.archive.org/web/20260831092228id_/https://hep.gse.harvard.edu/journals/about-harvard-educational-review/); the SciRev journal page shows "n/a" for manuscripts received, share accepted and share rejected immediately (https://scirev.org/journal/harvard-educational-review/) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source found; the FAQ (Wayback copy captured 2026-08-31, https://web.archive.org/web/20260831092228id_/https://hep.gse.harvard.edu/journals/about-harvard-educational-review/) gives no rate either and says every manuscript first gets a preliminary assessment by the Content Editor for formatting and fit with scope. The review-process page says all manuscripts get preliminary screening and that stage-one rejections receive no detailed comments, but gives no rate (https://www.harvardeducationalreview.org/page/review-process) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev lists a popularity-score quartile (Q2 in its Education category), which is a SciRev measure, not a citation quartile (https://scirev.org/journal/harvard-educational-review/) | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.21 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1098 (OpenAlex; all years) | 2026-11-23 |
-| **Total Works** | 2082 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.64 | 2026-12-01 |
+| **i10-index** | 1034 | 2026-12-01 |
+| **Total Works** | 2082 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -347,3 +347,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: Article Submission FAQ read via Wayback copy captured 2026-08-31 (stage one up to 14 weeks plus 12 for stage two, standard 6 to 10 plus 12, decision options, about 6 months from acceptance to publication, no acceptance or desk-rejection rate), with the stage-time reconciliation remark; false "unreadable" statement for that page removed; abstract-based shares labelled as OpenAlex stemmed-search figures with a title-only numerator caveat | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; a wrongly 'unreadable' page was read and used; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -4,7 +4,7 @@
 
 # Noûs
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; a misquoted acceptance rate corrected. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 189 (OpenAlex) | 2026-11-23 |
+| **h-index** | 170 | 2026-12-01 |
 | **CiteScore** | 5.4, labelled "2025 CiteScore (Scopus)" on the publisher's metrics page (https://onlinelibrary.wiley.com/journal/14680068/journal-metrics, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | Live publisher metrics page (https://onlinelibrary.wiley.com/journal/14680068/journal-metrics, read 2026-11-24): 7% under the label "2025 Acceptance rate"; the page also prints 41 as the "2025 Total articles published". Older figures, kept as older: the publisher's metrics page reported 8% for 2023 (Wayback copy 2024-03-10, https://web.archive.org/web/20240310103557/https://onlinelibrary.wiley.com/journal/14680068/journal-metrics); the home page copy of 2025-05-28 shows 9% without naming a period (https://web.archive.org/web/20250528082557/https://onlinelibrary.wiley.com/journal/14680068). On the survey page the "overall acceptance rate" is 10.91%, and of 394 initial verdicts 11 acceptances (2.79%), 349 rejections (88.58%), 31 revise-and-resubmit (7.87%) and 3 conditional acceptances (0.76%); of 52 later verdicts 32 were acceptances (61.54%) and 20 rejections. The 10.91% is (11 + 32) / 394, so it counts later acceptances too (APA Journal Survey Project, https://apasurvey.philx.org/journals/733 and its CSV export https://apasurvey.philx.org/journals/export_csv, all-years aggregate, retrieved 2026-11-23; voluntary sample) | 2025 (live page), 2023, 2025 snapshot, 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source states a desk-rejection share. SciRev shows "immediately rejected last year: n/a" because the editor supplied no data (https://scirev.org/journal/nous/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev lists its own "discipline popularity" quartile as Q1 (score 37 in philosophy, January 2026), which is a popularity score, not a citation quartile | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.41 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1766 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 3034 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.28 | 2026-12-01 |
+| **i10-index** | 1576 | 2026-12-01 |
+| **Total Works** | 3034 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -329,3 +329,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Live Wiley pages read in a real browser: filled the submission rules (15,000-word cap, anonymisation, concurrency rules, reference style, artwork formats, AI disclosure place, Refer & Transfer); replaced stale archived metrics with the live 2025 figures (acceptance 7%, first decision median 65 days, CiteScore 5.4 as labelled on the page) and kept the older ones labelled; board recounted (41 = 1 + 12 + 28); Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after Chrome verification (APC row: USD 2900 stated as an OpenAlex-listed figure not confirmed on the publisher page, which prints only 'subject to an APC') | @Zaious |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

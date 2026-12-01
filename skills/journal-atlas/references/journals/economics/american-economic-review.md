@@ -4,7 +4,7 @@
 
 # American Economic Review
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; counting-flag statement and one sentence corrected afterwards. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 734 (OpenAlex) | 2026-11-23 |
+| **h-index** | 711 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal's annual Report of the Editor (DOI 10.1257/pandp.116.742, AEA Papers and Proceedings, May 2026, https://pubs.aeaweb.org/doi/pdfplus/10.1257/pandp.116.742; the PDF returned HTTP 403 to curl on 2026-11-23 and was opened in a real browser tab and its text read 2026-11-24). Table 3 of the report gives, for manuscripts submitted in 2021, 2022, 2023, 2024 and 2025 (status as of 2025-11-01): 1,909, 1,728, 1,722, 1,897 and 2,114 submissions, of which 116, 83, 87, 30 and 1 were accepted (plus 4, 7, 18, 18 and 2 conditionally accepted; 2025 still has 348 pending, so its figures are incomplete). The text states the "maximum acceptance rate" for the four earlier years as 6.6% (2021), 6.1% (2022), 8.2% (2023) and 8.6% (2024), and the editor writes that maintaining a rate in the 8 to 10 percent range should be possible. The report also offers an alternative estimate in its Table 6, which was not read | 2026-11-24 |
 | **Desk Rejection Rate** | Same report, Table 3: "summary rejections" (manuscripts rejected without referee review) were 779 of 1,909 (41%) for 2021, 768 of 1,728 (44%) for 2022, 612 of 1,722 (36%) for 2023, 736 of 1,897 (39%) for 2024 and 803 of 2,114 (38%, with 348 still pending) for 2025; the five cohorts together are 3,698 of 9,370 (39%, computed here from those counts). The text says these rejections are very fast, typically within a week or two and virtually always within a month. SciRev holds one review, an immediate rejection in 2 days (https://scirev.org/reviews/american-economic-review/, n=1) | 2026-11-24 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 20.23 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 8362 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 10413 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 19.90 | 2026-12-01 |
+| **i10-index** | 8199 | 2026-12-01 |
+| **Total Works** | 10407 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -368,3 +368,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (regex flag stated as case-sensitive; trial-announcement wording aligned to the page) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; counting-flag statement and one sentence corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (2026 Report of the Editor: acceptance and summary-rejection counts, first-decision timing, submission-to-acceptance lag) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

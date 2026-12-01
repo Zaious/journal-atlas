@@ -4,7 +4,7 @@
 
 # Current Anthropology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 242 (OpenAlex) | 2026-11-23 |
+| **h-index** | 241 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus; a figure is printed on the journal's About page copy, not recorded) | |
 | **Acceptance Rate** | Blank. No current figure on the pages read. A search-engine summary quoted a 2012 editorial (https://www.journals.uchicago.edu/doi/reader/10.1086/664735, which returned 403 and has no Wayback copy) as giving 11% to 21% for article-length submissions over five years; that is secondary, unverified, more than a decade old and is not used. SciRev's "% accepted" shows "n/a" (https://scirev.org/journal/current-anthropology/) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source: SciRev shows "n/a" for immediate rejection and lists no reviews (https://scirev.org/reviews/current-anthropology/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR / JCR not read). Lists that can be named, without reading them as acceptance or prestige: JUFO (Finland) level 3 and Norwegian Register level 2 (spine snapshot 2026-07-13, `scripts/query_spine.py --issn 0011-3204`); Google Scholar Metrics, Social Sciences > Anthropology list, rank 4 with h5-index 34 and h5-median 50 (https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=soc_anthropology, fetched 2026-11-23; that list mixes biological anthropology and human-biology titles) | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.34 (OpenAlex proxy, not JCR; the local spine snapshot of 2026-07-13 shows 1.50 for the same source) | 2026-11-23 |
-| **i10-index** | 2761 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 8627 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.30 | 2026-12-01 |
+| **i10-index** | 2698 | 2026-12-01 |
+| **Total Works** | 8622 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -344,3 +344,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (OpenAlex-derived counts marked as not independently re-run) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (full AI policy page; editorial board 59 entries; live instructions page: no anonymity wording) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

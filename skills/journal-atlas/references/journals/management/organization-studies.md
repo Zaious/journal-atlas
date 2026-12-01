@@ -4,7 +4,7 @@
 
 # Organization Studies
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; template text read as policy was found outside the sample and removed. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 300 (OpenAlex) | 2026-11-23 |
+| **h-index** | 305 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | Blank. No journal-reported figure found on the pages read; SciRev's journal page leaves acceptance data empty (https://scirev.org/journal/organization-studies/) | 2026-11-23 |
 | **Desk Rejection Rate** | No rate found. First-hand sample only: of 6 SciRev reviews for this journal, 5 are logged as immediate rejections (https://scirev.org/reviews/organization-studies/; n=6, self-selected submissions, so not a rate) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.40 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 2313 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 4293 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.57 | 2026-12-01 |
+| **i10-index** | 2307 | 2026-12-01 |
+| **Total Works** | 4280 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -401,3 +401,4 @@ Africa* :: \bafrica\w*
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: removed or marked as template text three statements that rest on HTML-commented text in the archived guidelines (online-only, LaTeX accepted, Sage Harvard); reconciled the empirical-focus lines with the aims page (conceptual articles accepted) and the 2025 guidelines (empirical and conceptual welcome); described SciRev's 4.1 months exactly (one rejected manuscript, n=1); itemised the fourth permitted use (book authored or edited by you) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; template text read as policy was found outside the sample and removed; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -2,7 +2,7 @@
 
 # Self and Identity
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -30,10 +30,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 99 | 2026-05-13 (OpenAlex) |
-| **i10-index** | 595 | 2026-05-13 (OpenAlex) |
+| **h-index** | 111 | 2026-12-01 (OpenAlex) |
+| **i10-index** | 653 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.53 (OpenAlex proxy, not a JCR figure) | 2026-05-13 (OpenAlex) |
-| **Total Works** | 953 | 2026-05-13 (OpenAlex) |
+| **Total Works** | 925 | 2026-12-01 (OpenAlex) |
 | **Impact Factor (JCR)** | Not recorded. The earlier wording "mid-to-high tier social psychology journal" had no source; JCR is paywalled. | 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed). | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev lists "n/a" and shows no reviews for this journal (https://scirev.org/journal/self-and-identity/ , retrieved 2026-11-23). | 2026-11-23 |
@@ -326,3 +326,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | OpenAlex enrichment: h-index 99, i10 595, 2yr_citedness 1.53, works_count 953; Top 5 topics filled. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-11-23 | Verifier corrections: dated pointer added to the 2026-07-13 AI-Research Notes line saying the 2026-11-23 Publication Frequency row supersedes its "~52 articles/year, 6 issues" figure | AI-assisted (maintainer-directed) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

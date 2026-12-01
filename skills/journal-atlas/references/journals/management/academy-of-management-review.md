@@ -4,7 +4,7 @@
 
 # Academy of Management Review
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; board count and country tally corrected afterwards. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 611 (OpenAlex) | 2026-11-23 |
+| **h-index** | 577 | 2026-12-01 |
 | **CiteScore** | Not read | |
 | **Acceptance Rate** | Blank. No publisher-stated figure found on the pages read (https://www.aom.org/research/journals/review, https://support.aom.org/hc/en-us/articles/360059745573-What-is-the-review-process-at-AMR-Are-submissions-blind-reviewed-When-will-I-hear-back-about-my-submission). A commercial editing-service blog quotes a figure; it was not opened and is not used | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. SciRev lists 0 reviews (https://scirev.org/reviews/academy-of-management-review/); LetPub shows "0 Review(s)" (https://letpub.com/journal-selector/journal/11309). The AOM author-resources page says some manuscripts are declined with a very general statement and that those decisions cannot be appealed (https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/), but gives no rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 11.55 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 2748 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 3666 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 11.72 | 2026-12-01 |
+| **i10-index** | 2536 | 2026-12-01 |
+| **Total Works** | 3665 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -396,3 +396,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (editorial-team card count 117 and country tally re-parsed) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; board count and country tally corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (journal home, current issue, calls-for-papers list; the /page/submit URL is a 404) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

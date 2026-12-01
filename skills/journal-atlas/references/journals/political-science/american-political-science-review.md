@@ -4,7 +4,7 @@
 
 # American Political Science Review
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 447 (OpenAlex) | 2026-11-23 |
+| **h-index** | 438 | 2026-12-01 |
 | **CiteScore** | Not stated (no readable source; the Cambridge journal-metrics path returned HTTP 404, https://www.cambridge.org/core/journals/american-political-science-review/information/journal-metrics) | 2026-11-23 |
 | **Acceptance Rate** | About 6% of submissions, stated by the editors who took over on 2024-06-01 ("Notes from the Editors", APSR 118(4), https://doi.org/10.1017/S0003055424001047; Cambridge PDF read 2026-11-23). The outgoing team (2020-06 to 2024-05) reported 7.1% overall (Editorial Report executive summary, Fall 2024, https://www.cambridge.org/core/services/aop-cambridge-core/content/view/692DEFD452032B62F90F28B252819242/S276601332400098Xa.pdf/american-political-science-review-editorial-report-executive-summary-fall-2024.pdf; read 2026-11-23). Editor-provided figure on SciRev: 5% accepted "last year" (year not printed, https://scirev.org/journal/american-political-science-review/; retrieved 2026-11-23). Submissions: 678 in 2008, about 1,600 in recent years, 1,700 or more expected in 2024 (same Notes from the Editors) | 2020-2024 |
 | **Desk Rejection Rate** | 47% of submissions desk-rejected and 42.7% rejected after peer review under the 2020-2024 team (Fall 2024 executive summary, URL above). The current journal page says "roughly two-thirds" of submissions are not sent out for review (https://www.cambridge.org/core/journals/american-political-science-review/information/peer-review-information/review-process; retrieved 2026-11-23), and the new editors expect the desk-reject rate, "previously at 50%", to rise (Notes from the Editors). SciRev, editor-provided: 35% "imm. rejected" (year not printed). These figures differ and the pages do not reconcile them | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev prints its own popularity quartiles (Q1 in both Political science and International relations; https://scirev.org/journal/american-political-science-review/, January 2026); these measure SciRev popularity, not citation quartiles, and are recorded only as printed | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.19 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 4975 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 32312 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.03 | 2026-12-01 |
+| **i10-index** | 4329 | 2026-12-01 |
+| **Total Works** | 32314 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -372,3 +372,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (first-person count scope stated as abstract-only; OpenAlex not re-run) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

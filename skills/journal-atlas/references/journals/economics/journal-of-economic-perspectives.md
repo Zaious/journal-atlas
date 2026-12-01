@@ -4,7 +4,7 @@
 
 # Journal of Economic Perspectives
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; counting-flag statement corrected afterwards. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 440 (OpenAlex) | 2026-11-23 |
+| **h-index** | 442 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not read) | |
 | **Acceptance Rate** | Blank. No acceptance rate is printed on the journal pages read. The annual Report of the Editor (DOI 10.1257/pandp.116.777, AEA Papers and Proceedings, May 2026, pp. 777-779, https://pubs.aeaweb.org/doi/pdfplus/10.1257/pandp.116.777; HTTP 403 to curl on 2026-11-23) was read in a real browser 2026-11-24: its three pages give page and article counts, downloads and the editorial team, and state no acceptance rate and no submission count. For 2025 it lists 956 pages in 41 full-length articles plus 62 pages in 6 features (1,026 pages in all; the 2021-2024 totals were 1,012, 992, 1,024 and 1,024 pages). The submission page says about 10-15 percent of published articles historically originated as unsolicited proposals (https://www.aeaweb.org/journals/jep/submissions), which is a share of published articles, not an acceptance rate | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source. SciRev lists no reviews (https://scirev.org/reviews/journal-of-economic-perspectives/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 20.78 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1761 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 2434 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 21.11 | 2026-12-01 |
+| **i10-index** | 1713 | 2026-12-01 |
+| **Total Works** | 2434 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -358,3 +358,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (regex flag stated as case-sensitive) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; counting-flag statement corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (2026 Report of the Editor: page and article counts, no acceptance or timing figure) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

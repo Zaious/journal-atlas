@@ -2,7 +2,7 @@
 
 # AI & Society
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -30,10 +30,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 94 | 2026-05-13 (OpenAlex) |
-| **i10-index** | 1,069 | 2026-05-13 (OpenAlex) |
+| **h-index** | 128 | 2026-12-01 (OpenAlex) |
+| **i10-index** | 1551 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.59 (OpenAlex proxy, not a JCR impact factor) | 2026-05-13 (OpenAlex) |
-| **Total Works** | 3,607 at 2026-05-13; 4,075 in the OpenAlex source record on 2026-11-23 | 2026-11-23 (OpenAlex) |
+| **Total Works** | 4075 | 2026-12-01 (OpenAlex) |
 | **Impact Factor** | Not recorded here (JCR is subscription-only; the journal home page displays its own figure, which this atlas does not copy) | |
 | **CiteScore** | Not recorded | |
 | **Submission to first decision (median)** | 3 days, as displayed on https://link.springer.com/journal/146 (retrieved 2026-11-23); the page does not define the measure or year | 2026-11-23 |
@@ -332,3 +332,4 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 | 2026-05-13 | Initial entry — Schema v1.2 from inception. AI×STS×HCI crossover positioning noted. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

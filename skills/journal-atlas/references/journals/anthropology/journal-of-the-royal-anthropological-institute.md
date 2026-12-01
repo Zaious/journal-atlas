@@ -4,7 +4,7 @@
 
 # Journal of the Royal Anthropological Institute
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; the special-issue wording and APC corrected afterwards. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 182 (OpenAlex) | 2026-11-23 |
+| **h-index** | 129 | 2026-12-01 |
 | **CiteScore** | 2.7 for 2025, as printed by the publisher (Scopus figure on https://rai.onlinelibrary.wiley.com/journal/14679655/journal-metrics, read in a real browser 2026-11-24) | 2026-11-24 |
 | **Acceptance Rate** | The journal's own editorial-process page says about 20% of submitted papers are currently accepted (https://jrai.net/editorial-process/, retrieved 2026-11-23). The publisher's live metrics page prints "2025 Acceptance rate: 25%" (https://rai.onlinelibrary.wiley.com/journal/14679655/journal-metrics, read in a real browser 2026-11-24); the Wayback copy of its journal page dated 2025-08-06 had printed 33% (https://web.archive.org/web/20250806115613/https://rai.onlinelibrary.wiley.com/journal/14679655). The three figures differ; their bases are not stated on the pages read | 2026-11-24 |
 | **Desk Rejection Rate** | About 40% rejected at the first decision before review (https://jrai.net/editorial-process/, retrieved 2026-11-23). Reasons the page names: outside the core remit, insufficiently broad or unclear anthropological contribution, insufficiently robust empirical basis or lack of analytic nuance | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR / JCR not read). Lists that can be named, without reading them as acceptance or prestige: JUFO (Finland) level 3 and Norwegian Register level 2 (spine snapshot 2026-07-13, `scripts/query_spine.py --issn 1359-0987`); Google Scholar Metrics, Social Sciences > Anthropology list, rank 13 with h5-index 24 and h5-median 29 (https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=soc_anthropology, fetched 2026-11-23; that list mixes biological anthropology and human-biology titles) | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.89 (OpenAlex proxy, not JCR; the local spine snapshot of 2026-07-13 shows 0.51 for the same source) | 2026-11-23 |
-| **i10-index** | 1699 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 6116 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.88 | 2026-12-01 |
+| **i10-index** | 1322 | 2026-12-01 |
+| **Total Works** | 6115 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -344,3 +344,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (APC from Wiley price list; special-issue framing line rewritten per issue) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; the special-issue wording and APC corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (Wiley metrics page: acceptance rate, median decision, acceptance and publication times, CiteScore) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

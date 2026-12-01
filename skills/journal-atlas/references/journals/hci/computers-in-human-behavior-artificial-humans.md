@@ -4,7 +4,7 @@
 
 # Computers in Human Behavior: Artificial Humans
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 contradicted of 6 sampled pairs (a false 'unreadable' claim, corrected), then 5 of 5 pairs from the corrected content. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 49 (OpenAlex) | 2026-11-23 |
+| **h-index** | 49 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed; the publisher home copy shows CiteScore only for the sibling journal, not for this one) | |
 | **Acceptance Rate** | Blank. No figure on any page read | |
 | **Desk Rejection Rate** | Blank. No figure on any page read; the publisher displays "6 days" for submission to first decision (live journal home, 2026-11-23; "57 days" in the copy dated 2025-08-25). no SciRev or LetPub page for this journal was found (see AI-Research Notes) | |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 24.21 (OpenAlex proxy, not JCR; computed over a young journal's few articles) | 2026-11-23 |
-| **i10-index** | 147 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 404 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 24.71 | 2026-12-01 |
+| **i10-index** | 151 | 2026-12-01 |
+| **Total Works** | 415 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -377,3 +377,4 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 342 artic
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: ScienceDirect and elsevier.com pages are readable live (captcha 403 alternates with 200), not blocked; Format filled from the live guide (abstract 250 words, 1 to 7 keywords, APA 7th, file formats, language); board updated to the live 10 entries (2024 copy's 8 kept as older); AI-use, preprint, publisher-display time figures updated with dates | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 contradicted of 6 sampled pairs (a false 'unreadable' claim, corrected), then 5 of 5 pairs from the corrected content; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

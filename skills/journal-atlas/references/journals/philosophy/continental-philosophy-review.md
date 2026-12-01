@@ -4,7 +4,7 @@
 
 # Continental Philosophy Review
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1. The journal's Springer page displays JCR-derived figures; they are not reproduced here.)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 51 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 64 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.74 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published by the journal. APA Journal Survey Project (self-reported, https://apasurvey.philx.org/journals/248): 18 initial verdicts, 2 acceptances, 14 rejections, 2 revise-and-resubmit; the page also shows an "overall acceptance rate" of 22.22%. Self-selected; 16 of the 18 entries are dated 2016 or earlier | 2026-11-23 |
@@ -324,3 +324,4 @@ Counts of articles mentioning each topic in titles/abstracts, 88 records with ab
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled all seven Soft Metadata subsections and Strategic Notes from Crossref counts (88-abstract base) and archived Springer pages; Format, Peer Review, Preprint, Open Access filled from the guidelines snapshot. Corrections: online ISSN 1573-0611 replaced by 1573-1103 (Crossref); APC USD 2,790 replaced by the page figure of USD 3,090; the earlier preprint note (no CC BY) contradicted the Springer page and was removed; AI-policy source moved to the journal's own guidelines page and leniency 2 changed to 3; Author Guidelines URL replaced. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: Springer redirect description corrected (cookie handshake, not a login; a cookie-aware client reads the live page; guideline facts re-read live) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

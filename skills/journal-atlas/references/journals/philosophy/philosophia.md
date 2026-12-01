@@ -4,7 +4,7 @@
 
 # Philosophia
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 61 (OpenAlex) | 2026-11-23 |
+| **h-index** | 58 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | Blank. The journal home page shows no acceptance rate (https://link.springer.com/journal/11406, retrieved 2026-11-23). Survey respondents on the APA Journal Survey Project: two records for this journal, "Philosophia" (n=29, 1 acceptance, 10 rejections, 14 revise-and-resubmit and 3 conditional acceptances among initial verdicts, https://apasurvey.philx.org/journals/772) and "Philosophia: Philosophical Quarterly of Israel" (n=76, 11 acceptances, 29 rejections, 27 revise-and-resubmit and 8 conditional acceptances, https://apasurvey.philx.org/journals/21680); the two are not merged here, and the survey pages aggregate all years | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source states a desk-rejection share | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.72 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 602 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 3069 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.76 | 2026-12-01 |
+| **i10-index** | 588 | 2026-12-01 |
+| **Total Works** | 3069 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -327,3 +327,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports collected by the researcher (third-party survey aggregates cited with n) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

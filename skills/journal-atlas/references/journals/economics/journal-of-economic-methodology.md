@@ -4,7 +4,7 @@
 
 # Journal of Economic Methodology
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 unreadable of 6 sampled pairs. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 72 (OpenAlex) | 2026-11-23 |
+| **h-index** | 72 | 2026-12-01 |
 | **CiteScore** | 3.4, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/rjec20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 16% acceptance rate on the live publisher metrics block (https://www.tandfonline.com/journals/rjec20/about-this-journal, read in a real browser 2026-11-24); the block prints no period next to its speed and acceptance figures. This confirms the figure a search-engine summary had shown on 2026-11-23 | 2026-11-24 (no period on page) |
 | **Desk Rejection Rate** | Blank. No published figure found; SciRev has one self-reported immediate rejection that took 72 days (https://scirev.org/journal/journal-of-economic-methodology/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.28 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 442 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 1082 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.30 | 2026-12-01 |
+| **i10-index** | 428 | 2026-12-01 |
+| **Total Works** | 1080 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -386,3 +386,4 @@ autoethnography      \bautoethnograph\w*                                        
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 unreadable of 6 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (8000-word typical ceiling, 150-word abstract, double anonymous review by two referees, generative-AI declaration, no submission or page charges) and about page; the 16%, 102-day and 128-day figures that had only a search summary are now read on the page (CiteScore 3.4 as labelled; 15 days to publication); board recounted to 39 (4 + 5 + 2 + 26 + 2, was 35); 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after Chrome verification (board countries: United Kingdom 11 stated as 9 printed + 2 inferred from affiliation names; United States 6 printed) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

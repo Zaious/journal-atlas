@@ -4,7 +4,7 @@
 
 # International Journal on Digital Libraries
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs). No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 58 (OpenAlex) | 2026-11-23 |
+| **h-index** | 59 | 2026-12-01 |
 | **CiteScore** | Blank. Not printed on the pages read | |
 | **Acceptance Rate** | Blank. No figure on the pages read and none found elsewhere | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No figure on the pages read. SciRev lists one review and no immediate-rejection percentage (https://scirev.org/journal/international-journal-on-digital-libraries/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows a reader-popularity quartile (Q1 in its "Library" discipline, popularity score 76.6, January 2026), which is not a citation quartile (same SciRev page) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.20 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 335 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 620 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.33 | 2026-12-01 |
+| **i10-index** | 332 | 2026-12-01 |
+| **Total Works** | 622 | 2026-12-01 |
 | **Annual usage (publisher figure)** | 178.4k downloads (2025), as printed on the journal home page (https://link.springer.com/journal/799, read 2026-11-23) | 2025 (per page) |
 
 ### Review Cycle Time
@@ -386,3 +386,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (must/should wording against the guidelines and collection pages) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

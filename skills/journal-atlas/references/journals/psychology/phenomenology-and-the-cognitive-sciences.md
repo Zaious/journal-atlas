@@ -2,7 +2,7 @@
 
 # Phenomenology and the Cognitive Sciences
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,10 +31,10 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 79 | 2026-05 (OpenAlex) |
-| **i10-index** | 525 | 2026-05 (OpenAlex) |
+| **h-index** | 95 | 2026-12-01 2026-05 (OpenAlex) |
+| **i10-index** | 668 | 2026-12-01 2026-05 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.92 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
-| **Total Works** | 1,260 | 2026-05 (OpenAlex) |
+| **Total Works** | 1333 | 2026-12-01 2026-05 (OpenAlex) |
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled; the Springer home page shows a publisher-displayed Impact Factor, which is not copied here. | 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed). | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev lists "n/a" for manuscripts received and share accepted (https://scirev.org/journal/phenomenology-and-the-cognitive-sciences/ , retrieved 2026-11-23). | 2026-11-23 |
@@ -333,3 +333,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Initial entry — structural fields populated. Soft Metadata reserved for community. | @Zaious |
 | 2026-05-13 | Schema upgraded v1.0 → v1.2 (Metrics + Policies + Format + Strategic Notes new H3s). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

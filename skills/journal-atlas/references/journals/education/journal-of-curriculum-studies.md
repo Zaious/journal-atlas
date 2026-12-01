@@ -4,7 +4,7 @@
 
 # Journal of Curriculum Studies
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 of 7 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 137 (OpenAlex) | 2026-11-23 |
+| **h-index** | 142 | 2026-12-01 |
 | **CiteScore** | 4.8, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/tcus20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 10% acceptance rate on the live publisher metrics block (https://www.tandfonline.com/journals/tcus20/about-this-journal, read in a real browser 2026-11-24); the block prints no period next to its speed and acceptance figures. This confirms the figure a search-engine summary had shown on 2026-11-23. LetPub's journal page displays a "competitiveness" of 7% with no stated provenance (https://www.letpub.com/journal-selector/journal/12317); it is secondary, unverified, and not used | 2026-11-24 (no period on live block) |
 | **Desk Rejection Rate** | Blank. No source found: SciRev lists no reviews (https://scirev.org/journal/journal-of-curriculum-studies/) and LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/12317) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). The local spine records JUFO level 3 for this ISSN (Finnish publication forum, spine snapshot 2026-07-13) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.51 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1389 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 2764 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.92 | 2026-12-01 |
+| **i10-index** | 1397 | 2026-12-01 |
+| **Total Works** | 2766 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -336,3 +336,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 of 7 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (10000-word typical ceiling, unstructured 200-word abstract (the 2022 copy said structured), up to 5 keywords, single anonymous review (the 2022 copy said double blind), generative-AI declaration, no submission or page charges) and about page (acceptance 10%, first decision 8 days, 93 days to first post-review decision, CiteScore 4.8 as labelled), which confirm the figures a search summary had shown; board now read from the page (25 = 1 + 2 + 1 + 18 + 1 + 2); 'unreadable' and 'not verified' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

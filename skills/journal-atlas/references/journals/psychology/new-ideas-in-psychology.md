@@ -2,7 +2,7 @@
 
 # New Ideas in Psychology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -30,7 +30,7 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 83 | 2026-05 (OpenAlex) |
+| **h-index** | 92 | 2026-12-01 2026-05 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.19 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled; the ScienceDirect page shows an Impact Factor figure, but the two snapshots read (2023-08-03 and 2026-10-17) show different values, so none is copied here. | 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed). | 2026-11-23 |
@@ -341,3 +341,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Schema upgraded v1.0 → v1.2 (Metrics + Policies + Format + Strategic Notes new H3s). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-11-23 | Verifier corrections: editorial-board counts recounted per entry from the 2023-08-03 archive (United States 9, Turkey 2, one each in 12 other countries; Canada 5, Poland 2 unchanged) | AI-assisted (maintainer-directed) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

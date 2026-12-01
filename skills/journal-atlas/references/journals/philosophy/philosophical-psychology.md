@@ -4,7 +4,7 @@
 
 # Philosophical Psychology
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 supported and 2 partial of 8 sampled pairs; board layer rebuilt from an archived copy. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 103 (OpenAlex) | 2026-11-23 |
+| **h-index** | 98 | 2026-12-01 |
 | **CiteScore** | 3.6, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/cphp20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | Live publisher metrics block (https://www.tandfonline.com/journals/cphp20/about-this-journal, read 2026-11-24): 27% acceptance rate; the block prints no period next to the speed and acceptance figures. Older, kept as older: the same page reported 26% in the Wayback copy of 2025-06-27 (usage and acceptance data were for the last full calendar year before the snapshot; https://web.archive.org/web/20250627011527/https://www.tandfonline.com/journals/cphp20/about-this-journal). The editor reports that the acceptance rate for research articles fell from 22.5% in 2021 to 12.4% in 2022 and notes that the website figure covers all submission types (https://dailynous.com/2022/11/21/progress-at-philosophical-psychology-guest-post/). Survey respondents: see Peer Review | 2022, 2025 snapshot, 2026-11-24 (no period on live block) |
 | **Desk Rejection Rate** | Blank. The editor's post gives no desk-rejection figure; SciRev lists "immediately rejected last year: n/a" (https://scirev.org/journal/philosophical-psychology/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev lists its own popularity quartiles (Q1 in philosophy, score 8), which are popularity scores, not citation quartiles | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.48 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 955 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 2414 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.48 | 2026-12-01 |
+| **i10-index** | 901 | 2026-12-01 |
+| **Total Works** | 2418 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -332,3 +332,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 supported and 2 partial of 8 sampled pairs; board layer rebuilt from an archived copy; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (10,000-word typical ceiling, 200-word abstract, double blind, generative-AI declaration, no submission or page charges) and about page (acceptance 27%, first decision 16 days, 72 days to first post-review decision, CiteScore 3.6 as labelled); older archived figures kept as older; board recounted to 45 (1 + 6 + 1 + 1 + 36); 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -4,7 +4,7 @@
 
 # Applied Linguistics
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported before its pages were re-read in a real browser (the browser-read facts were not separately re-checked). No first-hand human reports; not human-verified.
@@ -37,16 +37,16 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled). The publisher's about and home pages print impact factors and a rank; they are not recorded here by policy | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 242 (OpenAlex, all years) | 2026-11-23 |
+| **h-index** | 244 | 2026-12-01 |
 | **CiteScore** | 10.3 (2025) on the live about page, read in a real browser 2026-11-24 (https://academic.oup.com/applij/pages/About), which also prints Scopus rank lines for three categories; the earlier 8.0 (2024) came from a Wayback copy. Scopus figures, not JCR | 2025 (per page) |
 | **SNIP / SJR as printed on the publisher's page** | SNIP 3.01 (2025), live about page read 2026-11-24 (the earlier 2.559 was the 2024 value from a Wayback copy); SJR not printed there | 2025 (per page) |
 | **Publisher-printed usage** | 455,321 full-text usage (2025), same live about page (same figure as the earlier copy) | 2025 (per page) |
 | **Acceptance Rate** | Blank. No source found: not on the pages read; SciRev lists none (https://scirev.org/journal/applied-linguistics/); LetPub shows no figure in the fetched page (https://www.letpub.com/journal-selector/journal/11682) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. SciRev, n = 5, has 2 immediate rejections (times below) but no rate; no journal figure | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.96 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1253 (OpenAlex, all years) | 2026-11-23 |
-| **Total Works** | 3064 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.85 | 2026-12-01 |
+| **i10-index** | 1238 | 2026-12-01 |
+| **Total Works** | 2553 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -356,3 +356,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (unreadable claims re-tried: live pages still 403, later Wayback copies captcha; additional instruction-copy facts cited in Voice & Style and Practical Concerns) | @Zaious |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author instructions, about-page metrics, editorial board 37 entries, AI-use policy; APC amount still behind an interactive form) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported before its pages were re-read in a real browser (the browser-read facts were not separately re-checked); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

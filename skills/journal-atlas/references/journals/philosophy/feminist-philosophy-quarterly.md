@@ -4,7 +4,7 @@
 
 # Feminist Philosophy Quarterly
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(pending)* | |
-| **h-index** | 26 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 31 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.71 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 期刊官方 Information for Readers 頁自行揭露統計數字（非投稿人自述）：2024 年迄今(至8/6)一審決定平均 32 天，全年平均一審決定 40 天；桌拒率 2024YTD 36%、2023 年 45%、歷年平均 37%；送外審後 2024YTD 接受率 34%、拒絕率 30%（2023 年為 29%/26%）；審稿邀請每篇 5–20 人次，2024 拒審率 75%（2023 為 70%）；最快審稿回覆 3 天；送審至接受平均 308 天，送審至拒絕平均 152 天。 | AI research (see Reviewer Pool Characteristics sources) |
@@ -244,3 +244,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

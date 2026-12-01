@@ -4,7 +4,7 @@
 
 # British Journal of Political Science
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 219 (OpenAlex) | 2026-11-23 |
+| **h-index** | 218 | 2026-12-01 |
 | **CiteScore** | Not stated (no readable source) | |
 | **Acceptance Rate** | Blank. No editors' report or statistics page for this journal was found. A search returned a statistics page that named "BJPS"; it belongs to a different journal (it describes a triple-anonymised process and sits on a philosophy-of-science society site), so its figures are not used. SciRev: journal info "n/a" (https://scirev.org/journal/british-journal-of-political-science/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. Same search; no figure found. SciRev, n = 13 reviews: decision time for immediate rejection 15 days on average (see Review Cycle Time); no rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev prints its own popularity quartiles (Q1 in both Political science and International relations; https://scirev.org/journal/british-journal-of-political-science/, January 2026); these are SciRev popularity measures, not citation quartiles | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.52 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 1807 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 2716 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.54 | 2026-12-01 |
+| **i10-index** | 1808 | 2026-12-01 |
+| **Total Works** | 2719 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -366,3 +366,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (first-person count scope stated as abstract-only; OpenAlex not re-run) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

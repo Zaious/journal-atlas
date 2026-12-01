@@ -4,7 +4,7 @@
 
 # American Anthropologist
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported, 1 partial and 1 unreadable of 6 sampled pairs; wording, APC and issue count corrected afterwards. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 250 (OpenAlex) | 2026-11-23 |
+| **h-index** | 231 | 2026-12-01 |
 | **CiteScore** | 3.9 for 2025, as printed by the publisher (Scopus figure shown on https://anthrosource.onlinelibrary.wiley.com/journal/15481433/journal-metrics, read in a real browser 2026-11-24) | 2026-11-24 |
 | **Acceptance Rate** | 37% for 2025, printed on the Wiley journal-metrics page (https://anthrosource.onlinelibrary.wiley.com/journal/15481433/journal-metrics, read in a real browser 2026-11-24; curl had returned 403). The page does not say how the rate is computed. The journal's own pages give no figure and say only that many submissions will be rejected (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23). SciRev's journal-info block shows "n/a" for % accepted (https://scirev.org/journal/american-anthropologist/) | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No source: SciRev shows "n/a" for immediate rejection (https://scirev.org/journal/american-anthropologist/); LetPub's page was reached by search only and showed no review-based figure | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR / JCR not read). Lists that can be named, without reading them as acceptance or prestige: JUFO (Finland) level 3 and Norwegian Register level 2 (spine snapshot 2026-07-13, `scripts/query_spine.py --issn 0002-7294`); Google Scholar Metrics, Social Sciences > Anthropology list, rank 6 with h5-index 33 and h5-median 45 (https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=soc_anthropology, fetched 2026-11-23; that list mixes biological anthropology and human-biology titles) | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.86 (OpenAlex proxy, not JCR; the local spine snapshot of 2026-07-13 shows 1.00 for the same source) | 2026-11-23 |
-| **i10-index** | 4781 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 31756 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.88 | 2026-12-01 |
+| **i10-index** | 4050 | 2026-12-01 |
+| **Total Works** | 31757 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -339,3 +339,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (APC from Wiley price list; 2026 issue count; preprint claim sourced to how-to-submit; multimodal wording; first-person count scope) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 4 supported, 1 partial and 1 unreadable of 6 sampled pairs; wording, APC and issue count corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (Wiley journal home and metrics: acceptance rate, median decision, acceptance and publication times, CiteScore; Wiley author-guidelines page is a stub) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

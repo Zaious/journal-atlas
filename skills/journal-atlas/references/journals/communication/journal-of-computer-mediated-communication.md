@@ -4,7 +4,7 @@
 
 # Journal of Computer-Mediated Communication
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; the partial wording was corrected. No first-hand human reports; not human-verified.
@@ -37,15 +37,15 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 208 (OpenAlex) | 2026-11-23 |
+| **h-index** | 203 | 2026-12-01 |
 | **CiteScore** | 12.8 (2025), as printed on the journal home page copy of 2026-11-17 (https://web.archive.org/web/20261117212322/https://academic.oup.com/jcmc); a Scopus figure, not JCR | 2025 (per page) |
 | **Annual usage (publisher figure)** | 1,126,799 full-text usage for 2025 (about page copy of 2026-02-08, https://web.archive.org/web/20260208082331/https://academic.oup.com/jcmc/pages/About) | 2025 (per page) |
 | **Acceptance Rate** | Blank. Not printed on any page read (guidelines copy 2026-02-15, about copy 2026-02-08, publish-with-us copy 2026-02-10, call-for-papers copy 2024-05-29) | |
 | **Desk Rejection Rate** | Blank. No figure found. SciRev has no reviews for this journal (https://scirev.org/journal/journal-of-computer-mediated-communication/, retrieved 2026-11-23). The guidelines do say manuscripts that do not follow APA 7th style or the stated requirements, or are "otherwise deemed unsuitable", are returned without review (guidelines copy 2026-02-15) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR and JCR not used). The publisher page prints rank figures from commercial indexes; not recorded here | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.67 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 954 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 1206 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.93 | 2026-12-01 |
+| **i10-index** | 943 | 2026-12-01 |
+| **Total Works** | 1205 | 2026-12-01 |
 | **National tier list** | Finnish JUFO classification: level 3 for 2019 to 2026 and level 2 for 2012 to 2018, JUFO ID 60012 (https://jufo-rest.csc.fi/v1.1/kanava/60012, retrieved 2026-11-23). This is a panel classification used in Finland, not an acceptance or prestige measure in itself. A Norwegian register level was noted when candidates were chosen but was not re-read in this pass | 2026 |
 
 ### Review Cycle Time
@@ -349,3 +349,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification ('using' vs 'with' wording sources, OUP charges page captcha, first-person count scope stated as abstract-only) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; the partial wording was corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author guidelines, about page APC waiver, editorial board 112 entries, AI policy, embargo list; future APC still behind a form) | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

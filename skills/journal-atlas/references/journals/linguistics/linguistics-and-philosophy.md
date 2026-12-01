@@ -4,7 +4,7 @@
 
 # Linguistics and Philosophy
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; pages recorded as unread were read afterwards. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled). The journal's Springer page prints an impact factor; it is not recorded here by policy | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 160 (OpenAlex, all years) | 2026-11-23 |
+| **h-index** | 158 | 2026-12-01 |
 | **CiteScore** | Blank. Not printed on the Springer pages read | |
 | **Acceptance Rate** | Blank. No source found: not on the Springer pages read; SciRev has no figure (https://scirev.org/journal/linguistics-and-philosophy/); LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/12402) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. Same sources: no figure; SciRev shows "n/a" for immediate rejection | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.12 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 741 (OpenAlex, all years) | 2026-11-23 |
-| **Total Works** | 1142 (OpenAlex, all years and work types) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.38 | 2026-12-01 |
+| **i10-index** | 744 | 2026-12-01 |
+| **Total Works** | 1143 | 2026-12-01 |
 | **Publisher-printed usage** | 131.6k downloads (2025), as printed on https://link.springer.com/journal/10988 (retrieved 2026-11-23) | 2025 (per page) |
 
 ### Review Cycle Time
@@ -342,3 +342,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (collection page and SI guidelines re-fetched and recorded instead of marked unread) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; pages recorded as unread were read afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

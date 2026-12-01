@@ -2,7 +2,7 @@
 
 # Qualitative Inquiry
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 
 ---
@@ -31,11 +31,11 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and Sage-served page snapshots show different values at different dates (2023 and 2026 snapshots disagree), so none is repeated here. | 2026-11-23 |
-| **h-index** | 141 | 2026-05 (OpenAlex) |
-| **i10-index** | 1,272 | 2026-05 (OpenAlex) |
+| **h-index** | 177 | 2026-12-01 2026-05 (OpenAlex) |
+| **i10-index** | 1500 | 2026-12-01 2026-05 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.67 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
 | **Total Citations** | 108,853 | 2026-05 (OpenAlex) |
-| **Total Works** | 2,831 (OpenAlex, 2026-05); Crossref lists 2,852 DOIs for the ISSN on 2026-11-23 (https://api.crossref.org/journals/1077-8004 ) | 2026-05 / 2026-11-23 |
+| **Total Works** | 2869 | 2026-12-01 2026-05 / 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev's journal-info fields are all "n/a" (https://scirev.org/journal/qualitative-inquiry/ , page dated January 2026, retrieved 2026-11-23). | 2026-11-23 |
 | **Desk Rejection Rate** | No figure found (same SciRev page: "Immediately rejected last year: n/a"). The guidelines say only that out-of-scope or unsuitable manuscripts may be desk rejected without peer review. | 2026-11-23 |
@@ -336,3 +336,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-05-13 | Initial entry — structural fields populated. Soft Metadata reserved for community. | @Zaious |
 | 2026-05-13 | Schema upgraded v1.0 → v1.2: added Desk Rejection Rate, Review Cycle Time, Publication Frequency (Metrics); Peer Review (Policies); Word limit negotiability (Format); Hard Blockers / Soft Tax / Best Suited For / Not Recommended For / Rejection Fallback Chain (Strategic Notes). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

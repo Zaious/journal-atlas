@@ -4,7 +4,7 @@
 
 # Philosophy, Psychiatry, & Psychology (PPP)
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 54 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 61 | 2026-12-01 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.45 (OpenAlex proxy, not a JCR impact factor) | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the journal's pages; SciRev lists n/a (https://scirev.org/journal/philosophy-psychiatry-and-psychology/, retrieved 2026-11-23) | 2026-11-23 |
@@ -319,3 +319,4 @@ Counts of records mentioning each topic in titles/abstracts among the 139 with a
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled Identity, Format, Peer Review, Open Access, Preprint, Publication Frequency, all seven Soft Metadata subsections and Strategic Notes from the Hopkins Press Author Guidelines (archive snapshot 2026-10-16), Crossref and SciRev. Correction: the earlier entry said no journal-specific AI policy existed; the Author Guidelines contain one (declaration required, reviewers barred from AI). The earlier peer-review wording ("typically 2 reviewers", double-anonymous) is kept but now sourced to the guidelines. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: special-issue themes re-cited to the Project MUSE page (muse.jhu.edu/journal/164); referee-suggestion rule restated as referees' affiliations differing from the authors' | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index) | @bot |

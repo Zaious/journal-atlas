@@ -4,7 +4,7 @@
 
 # Qualitative Health Research
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @your-handle
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -36,14 +36,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(not stated: JCR is subscription-only)* | |
 | **5-Year IF** | *(not stated: JCR is subscription-only)* | |
-| **h-index** | 187 | 2026-05-16 |
+| **h-index** | 227 | 2026-12-01 |
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the guidelines page; SciRev lists n/a (https://scirev.org/journal/qualitative-health-research/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Not published; SciRev shows 2 immediate rejections among its 5 reviews, decided in 4 and 11 days (https://scirev.org/reviews/qualitative-health-research/, retrieved 2026-11-23); n=5 is an anecdote, not a rate | 2026-11-23 |
 | **Quartile (by field)** | *(not stated: SCImago is non-commercial-licensed and was not read)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.79 (OpenAlex proxy, not a JCR impact factor) | 2026-05-16 |
-| **i10-index** | 3028 | 2026-05-16 |
-| **Total Works** | 4301 | 2026-05-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.19 | 2026-12-01 |
+| **i10-index** | 3318 | 2026-12-01 |
+| **Total Works** | 4292 | 2026-12-01 |
 
 ### Review Cycle Time
 
@@ -389,3 +389,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Replaced uncited Soft Metadata judgments with cited counts and quotations from the journal's guidelines (Wayback snapshot 2025-08-07), Crossref (919 records) and SciRev; filled Identity, Format, Peer Review, Open Access, Frequency. Corrections: articles per year 860 -> Crossref figures; Editorial Board "US" and IIQM association removed (unsupported); preprint server names unverified; Autoethnography 4 -> 2, Grounded theory 5 -> 3, Theoretical 4 -> 3, Qualitative interviews 5 -> 3 by the count rule (qualitative general kept at 5 on the journal's own statement); "reviewer competence variance Low", "quantitative bias No", "first-person 5" removed as unsupported; rejection-reasons text now verified; fallback "reverse direction" removed. Tier 2 banner kept. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: the "theor*" label corrected, 176 of 902 is the whole word "theory" (prefix match gives 224, 24.8%); recomputed from Crossref | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

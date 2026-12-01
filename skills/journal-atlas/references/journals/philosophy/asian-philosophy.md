@@ -4,7 +4,7 @@
 
 # Asian Philosophy
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; one misattributed survey comment corrected. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 33 (OpenAlex) | 2026-11-23 |
+| **h-index** | 34 | 2026-12-01 |
 | **CiteScore** | 0.9, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/casp20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here. Older, kept as older: 0.9 for 2023 on the Wayback copy of 2025-01-05 | 2025 (label on page); 2025-01-05 |
 | **Acceptance Rate** | Blank. The live metrics block (https://www.tandfonline.com/journals/casp20/about-this-journal, read 2026-11-24) lists usage, citation figures and an acceptance-to-online time but no acceptance rate; SciRev has no data (https://scirev.org/journal/asian-philosophy/) | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No source found | |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.67 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 199 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 788 (OpenAlex, all years and work types); Crossref lists 786 DOIs, 93 current and 693 backfile (https://api.crossref.org/journals/0955-2367) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.68 | 2026-12-01 |
+| **i10-index** | 202 | 2026-12-01 |
+| **Total Works** | 788 | 2026-12-01 |
 | **Indexing (publisher-stated)** | Journal information copy of 2022-12-24 lists the Philosopher's Index, Scopus, the Arts & Humanities Citation Index, Index Islamicus, the Bibliography of Asian Studies and others (https://web.archive.org/web/20221224022721/https://www.tandfonline.com/action/journalInformation?journalCode=casp20) | 2022-12-24 |
 
 ### Review Cycle Time
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Correction after independent check: in the 2014 blog thread only the anonymous commenter reports an acceptance with no reviewer comments (for himself and a colleague); the blog author recalls little substantive referee criticism; attribution fixed in Reviewer competence, Time to acceptance and Sources | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; one misattributed survey comment corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (10,000-word typical ceiling unchanged, 150-word abstract, double blind, generative-AI declaration) and about page (CiteScore 0.9 as labelled, acceptance-to-publication 14 days, no acceptance rate printed); older archived figures (7 days) kept as older; board re-read from a block dated Updated 28-10-2026 (25 = 1 + 3 + 21; UK 7, US 6, was 9 and 7); 'unreadable' statements replaced; Clarivate figures and an editor e-mail on the page not recorded | AI-assisted (maintainer-directed) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

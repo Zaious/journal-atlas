@@ -4,7 +4,7 @@
 
 # Dao: A Journal of Comparative Philosophy
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-01
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 37 (OpenAlex) | 2026-11-23 |
+| **h-index** | 36 | 2026-12-01 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 46.67% as reported on the APA Journal Survey page, which is self-reported by 15 respondents between 2009-08-10 and 2024-12-17 (https://apasurvey.philx.org/journals/271; retrieved 2026-11-23); the page's own label is "overall acceptance rate" and it matches 7 of 15 (2 initial acceptances plus 5 acceptances after revision; initial verdicts were 2 acceptances, 7 rejections, 5 revise-and-resubmit, 1 conditional acceptance). Crowd-sourced, unverified, small sample | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. The survey page shows no desk-reject category; SciRev has no data (https://scirev.org/journal/dao/) | |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.47 (OpenAlex proxy, not JCR) | 2026-11-23 |
-| **i10-index** | 195 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 1195 (OpenAlex, all years and work types); Crossref lists 1187 DOIs, 159 current and 1028 backfile (https://api.crossref.org/journals/1540-3009) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.48 | 2026-12-01 |
+| **i10-index** | 190 | 2026-12-01 |
+| **Total Works** | 1195 | 2026-12-01 |
 | **Indexing (publisher-stated)** | The journal page lists the Arts & Humanities Citation Index, Current Contents, Scopus, PhilPapers, Philosopher's Index, MLA International Bibliography, CNKI and others (https://link.springer.com/journal/11712) | 2026-11-23 |
 
 ### Review Cycle Time
@@ -340,3 +340,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-01 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
