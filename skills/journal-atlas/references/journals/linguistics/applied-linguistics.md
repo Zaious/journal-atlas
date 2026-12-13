@@ -351,7 +351,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (unreadable claims re-tried: live pages still 403, later Wayback copies captcha; additional instruction-copy facts cited in Voice & Style and Practical Concerns) | @Zaious |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author instructions, about-page metrics, editorial board 37 entries, AI-use policy; APC amount still behind an interactive form) | @Zaious |

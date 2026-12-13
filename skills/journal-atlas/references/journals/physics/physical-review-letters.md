@@ -4,7 +4,7 @@
 # Physical Review Letters
 
 > **Last verified**: 2026-05-16
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -271,6 +271,6 @@ Moderate-High. The 4-page hard limit (including figures and references) demands 
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from publisher (journals.aps.org/prl/about) + community aggregators (manusights, scirev, arxiv 1308.1552) (web search 2026-05) | @Zaious |
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > Physical Review Letters (MIT) | @cardinal |

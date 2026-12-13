@@ -5,7 +5,7 @@
 # Cognitive Science
 
 > **Last verified**: 2026-05-16
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -294,5 +294,5 @@ Low for cognitive-science tradition authors. Interdisciplinary breadth demands a
 |------|--------|----|
 | 2026-07-20 | Resolved conflicts between existing entry and AI-research supplement (deep-reasoning + live-verification pass): Review Cycle Time > Time to first decision; Policies > Peer Review > Type. | @Zaious (AI-assisted) |
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + Cognitive Science Society editorial culture domain knowledge | @Zaious |

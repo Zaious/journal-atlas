@@ -7,7 +7,7 @@ description: >
   or when they've been rejected and need fallback options. Knowledge base of
   per-journal soft metadata (reviewer culture, framing requirements, sensitive
   topic tolerance, rejection fallback chains) lives in references/journals/.
-  Community-maintained, AI-native, supports rejection recovery and journal comparison.
+  Open, AI-native, supports rejection recovery and journal comparison.
 ---
 
 # Journal Atlas — Academic Journal Fit Assessment
@@ -375,7 +375,7 @@ If you do not have enough seed data in `references/journals/` to produce an outp
 
 ## Coverage
 
-This knowledge base is community-maintained and growing.
+This knowledge base is open to contributions and growing.
 
 **Always check `references/journals/` for the actual list of available journals before responding.** The directory structure reflects target fields, but individual journal entries are added incrementally.
 

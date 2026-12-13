@@ -374,7 +374,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (cover-letter and COI wording, APA spacing wording, Soft Tax pointers, Crossref window recount 578/430) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

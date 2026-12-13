@@ -4,7 +4,7 @@
 # IEEE Access
 
 > **Last verified**: 2026-05-16
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -303,6 +303,6 @@ Low for engineering-tradition authors. APC ($1,950+ range) is a barrier for low-
 |------|--------|----|
 | 2026-07-20 | Resolved conflicts between existing entry and AI-research supplement (deep-reasoning + live-verification pass): Metrics > Acceptance Rate (not filled) vs. Soft Metadata > Reviewer Pool Characteristics existing acceptance-rate claim. | @Zaious (AI-assisted) |
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from publisher (ieeeaccess.ieee.org) + community aggregators (manusights, scirev) (web search 2026-05) | @Zaious |
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > IEEE Access (MIT) | @cardinal |

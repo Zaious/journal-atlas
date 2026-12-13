@@ -343,7 +343,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: live journal home page is readable (HTTP 200); ethics, pricing and COPE pages return 202 plus WAF challenge, not 403; ISSN record's Society cell is blank (not "Not listed"); volume 53 has only the double issue 1-2 so far; regional book-review editors are six countries plus two in the USA; live biography wording and price-table order added | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; a wrongly 'unreadable' page and three misstatements found outside the sample were corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

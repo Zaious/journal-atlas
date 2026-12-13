@@ -357,7 +357,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports. The OpenAlex scaffold's APC of $3180 was replaced by the publisher's USD 3,640 | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (SciRev rebuilt from 15 reviews not 7; Elsevier guide URL redirects; article-page claim restated) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 4 supported and 2 partial of 6 sampled pairs, plus a truncated review list found outside the sample (rebuilt from the full page); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

@@ -177,9 +177,9 @@ Without persisted output, a 30-minute interview becomes throwaway work the momen
 ## Coverage of Mode B
 
 Mode B works on any entry in `../journal-atlas/references/journals/`.
-Currently 22 entries across psychology, HCI, and qualitative methods.
-Estimated entries (11 HCI journals with visible warning banners) are the
-highest-leverage targets for Mode B — they need community validation most.
+As of 2026-12: 493 entries across 20 field directories plus conferences.
+Estimated entries (149, marked by a warning banner) are the
+highest-leverage targets for Mode B: their soft metadata is a family-level estimate.
 
 ## Output Quality
 

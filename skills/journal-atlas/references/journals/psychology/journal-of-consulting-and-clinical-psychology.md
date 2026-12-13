@@ -5,7 +5,7 @@
 # Journal of Consulting and Clinical Psychology
 
 > **Last verified**: 2026-05-16
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -301,5 +301,5 @@ Low for RCT-tradition clinical authors. Moderate for non-RCT empirical authors �
 |------|--------|----|
 | 2026-07-20 | Resolved 2 conflict-flagged items: Peer Review Type harmonized with live-verified JCCP wording ("masked review" confirmed = double-anonymized); AI Policy gate/leniency wording harmonized with live-verified APA generative-AI policy page. | @Zaious |
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |

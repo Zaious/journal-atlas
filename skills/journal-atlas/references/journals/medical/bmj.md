@@ -4,7 +4,7 @@
 # BMJ
 
 > **Last verified**: 2026-05-16
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -255,6 +255,6 @@ Mechanism-only basic research; small case series without broader implications; q
 | Date | Change | By |
 |------|--------|----|
 | 2026-07-27 | Corrected Metrics source: the online ISSN was blank and all OpenAlex figures came from the print-only source record (0959-8138), whose data stops in 2001 — the 2-year mean citedness read 0.00. Added ISSN (Online) 1756-1833 and refreshed from that source: h-index 605->413, citedness 0.00->4.19, i10 34066->8946, works 308640->63896. The earlier figures were a historical aggregate, not current. Found by scripts/spine/detect_defunct.py. | @Zaious (AI-assisted) |
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw medical_journal_styles.md > BMJ (MIT) | @cardinal |
 | 2026-05-16 | Soft Metadata adapted at family level (Reviewer Pool / Framing / Voice / Hard Blockers / Best & Not Recommended For) — data adapted from ScienceClaw venue-templates reviewer_expectations.md + medical_journal_styles.md + venue_writing_styles.md (MIT) | @cardinal |

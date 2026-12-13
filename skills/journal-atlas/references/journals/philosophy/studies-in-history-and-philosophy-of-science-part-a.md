@@ -340,7 +340,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent verification: articles per year recounted from Crossref (2021 = 33 added, 2026 = 105 to the window end, total 572); issues per year noted from Wikipedia (7, secondary); reference style restated as APA 7th applied at proof stage, no strict formatting at submission | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; article counts corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

@@ -996,6 +996,6 @@ Full license details: [LICENSE](LICENSE) | [LICENSE-CODE](LICENSE-CODE)
 
 **AI Agent Team**: ChronicleCore — a multi-agent system collaborating under Zaious's direction. Architect: Cardinal (樞機師 / Yui). Other agents will be credited as they contribute. See [AUTHORS.md](AUTHORS.md) for the full team and contributor roster.
 
-Built by researchers, for researchers. Maintained by the community.
+Built by researchers, for researchers. Open to contributions.
 
 See [INSPIRATION.md](INSPIRATION.md) for a full list of tools, papers, and concepts that influenced this project's design — including the ScienceClaw venue-templates corpus that contributed Format and family-level Soft Metadata to several entries.

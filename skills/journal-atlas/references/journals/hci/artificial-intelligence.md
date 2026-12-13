@@ -372,7 +372,7 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 254 artic
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: ScienceDirect pages are readable live (captcha 403 alternates with 200); board updated to 148 live entries (62 associate editors, 80 board members) with the 2024 figure of 168 kept as older; abstract limit 250 words and 1 to 10 keywords from the live guide; AI-use and preprint text updated from the live guide (2024 readability-only wording no longer present); APC updated to the live USD 3,650 | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported, then 5 of 5 pairs from the corrected content; stale access and board claims corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

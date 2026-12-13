@@ -326,7 +326,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports collected by the researcher (third-party survey aggregates cited with n) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent verification: board counts and geography filled from the 2025-06-27 about-page copy (42 people) and the stale 2022 team replaced; the false "no archive copy" statement for the board URL corrected; survey comment-quality and editor-experience figures now cite the CSV export | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 supported and 2 partial of 8 sampled pairs; board layer rebuilt from an archived copy; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

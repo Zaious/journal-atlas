@@ -323,7 +323,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (hand-scaffolded from the pilot structure, spine and Crossref; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (hand-scaffolded from the pilot structure, spine and Crossref; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: editor counts corrected from the 2026-03-16 listing (42 role entries = 41 distinct people; one person is both Associate Editor and board member; Canada 3 not 4) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

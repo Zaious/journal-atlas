@@ -419,7 +419,7 @@ Africa* :: \bafrica\w*
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: the journal site is readable live (HTTP 200), not 403; acceptance rate updated to the live 2025 figure (3% of 1,587; 2023 figure kept as older); AI policy, submission-limit and governance facts updated from the live pages; first-person counts stated as abstract-only; fourth permitted use (book authored or edited by you) itemised | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported, then 4 supported and 1 partial of 5 pairs from the corrected content; wrongly 'unreadable' pages found outside the sample were read and used; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

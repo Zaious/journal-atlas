@@ -6,7 +6,7 @@
 
 > ⚠️ **Renamed in 2022**: Formerly *Journal of Abnormal Psychology*. Editorial decision driven by anti-stigma framing — see Wikipedia / APA editorial.
 > **Last verified**: 2026-05-16
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -307,5 +307,5 @@ Low for clinical-science mechanism authors aligned with open-science values. Mod
 | 2026-07-20 | Resolved conflicts between existing entry and AI-research supplement (deep-reasoning + live-verification pass): Policies > Peer Review > Type. | @Zaious (AI-assisted) |
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-16 | Renamed entry from journal-of-abnormal-psychology.md to journal-of-psychopathology-and-clinical-science.md (per 2022 official rename). H1 updated; rename note added at top. | internal research |
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05). Sidecar entry references former name "Journal of Abnormal Psychology"; 2022 rename to current title noted. | @Zaious |

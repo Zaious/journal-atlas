@@ -322,7 +322,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports collected by the researcher (third-party survey aggregates cited with n) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent verification: acceptance share restated as 11 of 394 initial verdicts (2.79%), with the survey's 10.91% explained as (11 + 32) / 394; legacy-path archived copies of the Author Guidelines page (2010-2017) mentioned | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; a misquoted acceptance rate corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

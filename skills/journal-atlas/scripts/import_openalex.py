@@ -389,7 +389,7 @@ def render_markdown(meta: JournalMetadata) -> str:
 
 | Date | Change | By |
 |------|--------|----|
-| {today} | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| {today} | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 """
 
 

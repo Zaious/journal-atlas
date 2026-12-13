@@ -328,7 +328,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (written from the local spine and Crossref; no import_openalex scaffold) | @your-handle |
+| 2026-11-23 | Initial entry (written from the local spine and Crossref; no import_openalex scaffold) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (Xplore about page review statement, IEEE AI disclosure rule, become-a-reviewer page) | @Zaious |
 | 2026-11-24 | Corrections after independent verification (3-month decision goal and 6-month revision window filled; $200 charge condition stated; Ethics in game AI downgraded, dead URL dropped; topic table order) | @Zaious |

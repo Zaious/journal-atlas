@@ -4,7 +4,7 @@
 # PLoS Computational Biology
 
 > **Last verified**: 2026-05-16
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -270,6 +270,6 @@ Moderate. APC barrier; open-code/open-data demands. Editorial cycle 44 days to f
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from publisher (PLOS Comp Bio editorial process + PLOS metrics) (web search 2026-05) | @Zaious |
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > PLOS Biology et al. (MIT) | @cardinal |

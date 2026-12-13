@@ -355,7 +355,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (scaffold from the local OpenAlex spine snapshot and Crossref; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (scaffold from the local OpenAlex spine snapshot and Crossref; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: board recounted from the 2025-11-19 copy (137 names = 1 editor + 1 social media editor + 6 executive + 2 founding + 127 board members, not 115) with country tallies summing to 137; race-title count 10 to 9 (2.0%) after removing the false hit "Opening the black box of degree classification algorithms"; author-affiliation counts replaced by literal country-name counts with stated regexes (UK 51, not 133) because the earlier keyword list was unpublished | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; board counts recounted; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
