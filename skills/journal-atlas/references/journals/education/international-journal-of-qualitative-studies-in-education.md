@@ -357,7 +357,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (scaffold from the local OpenAlex spine snapshot and Crossref; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (scaffold from the local OpenAlex spine snapshot and Crossref; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: publisher speed and acceptance block filled from the Wayback copy captured 2024-08-31 (46 / 114 / 13 days; 22%; editors-in-chief at Indiana University Indianapolis), replacing the false statements that the metrics and current editors were unreadable; disability title count given with its exact regex (17, of which 16 "disabilit-" and 1 "neurodivergent"; 18 with "disabled"); author-affiliation counts replaced by literal country-name counts with stated regexes (US 155, not 449) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; blank metrics filled from an archived copy; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

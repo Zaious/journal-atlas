@@ -5,7 +5,7 @@
 # Computational Linguistics
 
 > **Last verified**: 2026-05-16
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -300,5 +300,5 @@ Low for ACL-tradition computational linguistics authors.
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: corrected 1 unsupported high score(s): Meta-analysis 3->0 (0 articles found, was uncited). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-20 | Resolved conflicts between existing entry and AI-research supplement (deep-reasoning + live-verification pass): Policies > Peer Review > Type. | @Zaious (AI-assisted) |
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from MIT Press publisher + ACL computational linguistics editorial culture domain knowledge | @Zaious |

@@ -325,7 +325,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (hand-scaffolded from the pilot structure, spine and Crossref; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (hand-scaffolded from the pilot structure, spine and Crossref; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled claim-source pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |

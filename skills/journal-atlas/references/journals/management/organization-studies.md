@@ -397,7 +397,7 @@ Africa* :: \bafrica\w*
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: removed or marked as template text three statements that rest on HTML-commented text in the archived guidelines (online-only, LaTeX accepted, Sage Harvard); reconciled the empirical-focus lines with the aims page (conceptual articles accepted) and the 2025 guidelines (empirical and conceptual welcome); described SciRev's 4.1 months exactly (one rejected manuscript, n=1); itemised the fourth permitted use (book authored or edited by you) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; template text read as policy was found outside the sample and removed; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

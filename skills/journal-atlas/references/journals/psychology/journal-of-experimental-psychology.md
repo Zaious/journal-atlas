@@ -22,7 +22,7 @@
 > This entry is retained as a **cross-reference index** for authors who think of "JEP" as a single venue. Use it to navigate to the correct successor; do not attempt submission here.
 
 > **Last verified**: 2026-05-16
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -297,6 +297,6 @@ N/A — historical reference only.
 |------|--------|----|
 | 2026-07-30 | Flagged as ceased: OpenAlex shows 0 publication(s) in the last 5 years (last active 2014). Entry retained for historical/fallback context but marked not-a-live-target; see scripts/spine/detect_defunct.py. | @Zaious (AI-assisted) |
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata upgraded to Tier 2 as HISTORICAL CROSS-REFERENCE INDEX — preserved IMPORTANT banner; clarified that this is the pre-1975 historical journal and routed users to successor JEP titles. | @Zaious |
 | 2026-05-16 | Marked HISTORICAL — JEP was split into 5 successors in 1975. Entry retained as cross-reference index pointing to the correct successor for submission. | @Zaious |

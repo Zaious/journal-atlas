@@ -808,3 +808,52 @@ def test_a_paper_that_names_no_topics_is_not_capped_by_the_missing_table(monkeyp
     paper = fit_score.Paper(topics=[])
     total, _ = fit_score.compute_score(paper, {}, fit_score.DEFAULT_WEIGHTS)
     assert total > fit_score.SHRINKAGE_PRIOR
+
+
+# ---------- 2026-12-13: cells that state no word limit, and units on durations ----------
+
+
+def _wl(cell):
+    return fit_score._extract_word_limit("| **Word limit** | " + cell + " |\n")
+
+
+def test_a_cell_opening_with_none_or_blank_states_no_limit():
+    """Synthese was read as 30 words from 'typically between 15 and 30 printed
+    journal pages' and eliminated for every manuscript."""
+    assert _wl('None prescribed: "does not prescribe a word or page limit" but papers are typically between 15 and 30 printed journal pages.') is None
+    assert _wl("Blank. No readable page states a word limit; its only length figure being the 250-word abstract") is None
+    assert _wl("Counted in pages, not words: may not exceed 50 double-spaced pages") is None
+
+
+def test_no_word_limit_with_a_dated_source_is_not_a_year_limit():
+    assert _wl('"There are no word limits for papers in this journal" (Wayback snapshot 2025-06-30)') is None
+
+
+def test_stated_as_pages_is_not_a_word_limit():
+    assert _wl('Stated as pages, not words: "papers are 20 pages, double spaced"') is None
+
+
+def test_an_abstract_length_is_not_the_manuscript_limit():
+    assert _wl("Manuscripts of any length; structured abstract of 200 words") is None
+
+
+def test_a_bracketed_qualifier_between_number_and_words_still_counts():
+    assert _wl("Original Article: 6,000 (minimum) to 7,000 (maximum) words; Special Issue: 7,000 to 9,000 (maximum) words; Discussion: 2,500 words") == 9000
+
+
+def test_an_implausibly_small_figure_is_unknown_not_a_limit():
+    assert _wl("Research 10k, Open Forum 8k, Curmudgeon 1-1.5k") is None
+
+
+def _rt(cell):
+    return fit_score._extract_review_time("### Review Cycle Time\n\n| Time to acceptance | " + cell + " |\n")
+
+
+def test_a_sample_size_is_not_a_duration():
+    """'n=2,779' was read as 2 months for a 245-day median."""
+    assert round(_rt("Median 245 days (n=2,779 articles)"), 1) == 8.0
+    assert round(_rt("n = 3 SciRev reports; mean 5.1 months"), 1) == 5.1
+
+
+def test_a_blank_review_time_is_unknown():
+    assert _rt("Blank. No source states it.") is None

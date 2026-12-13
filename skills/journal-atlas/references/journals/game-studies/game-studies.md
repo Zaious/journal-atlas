@@ -329,7 +329,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (written from Wayback copies of the journal's pages and the JUFO record; no Crossref or OpenAlex record) | @your-handle |
+| 2026-11-23 | Initial entry (written from Wayback copies of the journal's pages and the JUFO record; no Crossref or OpenAlex record) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (live site still unreachable: real browser also failed, connection timed out; no facts changed) | @Zaious |
 | 2026-11-24 | Corrections after independent verification (History topic count 4 to 5; reopening claim dropped, 2026-04-18 guidelines copy cited; board countries printed for only some entries) | @Zaious |

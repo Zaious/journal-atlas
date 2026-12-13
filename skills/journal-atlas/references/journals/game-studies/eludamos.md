@@ -326,7 +326,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (written from the local spine and Crossref; no import_openalex scaffold) | @your-handle |
+| 2026-11-23 | Initial entry (written from the local spine and Crossref; no import_openalex scaffold) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Corrections after independent verification (style guide read and Format rows filled; AI statement conditional; CC BY from 2022; gender rating lowered) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 not supported of 6 sampled pairs (a style guide wrongly recorded as not found, then read and used); wording slips corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

@@ -5,7 +5,7 @@
 # Qualitative Health Research
 
 > **Last verified**: 2026-11-23
-> **Maintainer**: @your-handle
+> **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -384,7 +384,7 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 |------|--------|----|
 | 2026-07-27 | Evidence-citation pass: attached OpenAlex counts to 1 previously uncited high score(s) (Autoethnography). Counts corroborate presence only — the 0-5 level remains a family-level estimate. Restricted to categories verified as reliably keyword-countable; see scripts/spine/cite_uncited_high_scores.py. | @Zaious (AI-assisted) |
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
-| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from SAGE publisher + Morse / Charmaz / IIQM qualitative health research editorial culture domain knowledge | @Zaious |
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Replaced uncited Soft Metadata judgments with cited counts and quotations from the journal's guidelines (Wayback snapshot 2025-08-07), Crossref (919 records) and SciRev; filled Identity, Format, Peer Review, Open Access, Frequency. Corrections: articles per year 860 -> Crossref figures; Editorial Board "US" and IIQM association removed (unsupported); preprint server names unverified; Autoethnography 4 -> 2, Grounded theory 5 -> 3, Theoretical 4 -> 3, Qualitative interviews 5 -> 3 by the count rule (qualitative general kept at 5 on the journal's own statement); "reviewer competence variance Low", "quantitative bias No", "first-person 5" removed as unsupported; rejection-reasons text now verified; fallback "reverse direction" removed. Tier 2 banner kept. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: the "theor*" label corrected, 176 of 902 is the whole word "theory" (prefix match gives 224, 24.8%); recomputed from Crossref | AI-assisted (maintainer-directed) |

@@ -16,7 +16,7 @@ Examples of high-value contributions:
 
 You don't need to invent assessments from scratch. Several existing frameworks can help you describe a journal's culture systematically:
 
-- **Reviewer culture** — Trubble et al. (2020), *"What feedback do reviewers give when reviewing qualitative manuscripts?"* ([Birmingham meta-review](https://link.springer.com/article/10.1186/s12874-020-01005-y)) identified 30 recurring themes in reviewer reports on qualitative work. If you've reviewed for or been reviewed by a journal, these themes can structure what you observed.
+- **Reviewer culture** — Herber et al. (2020), *"What feedback do reviewers give when reviewing qualitative manuscripts?"* ([BMC Medical Research Methodology](https://doi.org/10.1186/s12874-020-01005-y)) analysed open reviewer comments on 107 qualitative manuscripts submitted to nine BMC journals and reported the 30 most frequent themes. If you've reviewed for or been reviewed by a journal, these themes can structure what you observed.
 - **Discourse community framing** — Pat Thomson's [Patter blog](https://patthomson.net/2023/12/04/publishing-in-top-ranked-journals/) frames journal choice as "choosing a community of researchers, writers and readers." Useful for filling in *Editorial Board Discourse Community Signals*.
 - **Editor decision-making** — Achilleas Kostoulas's [How to avoid desk rejections](https://achilleaskostoulas.com/2014/02/13/how-to-avoid-desk-rejections/) gives editor-side perspective on what triggers desk rejection. Useful for filling in *Hard Blockers* and *Desk Rejection Rate*.
 - **Submission ladder** — Terence Tao's [Submit to an appropriate journal](https://terrytao.wordpress.com/advice-on-writing-papers/submit-to-an-appropriate-journal/) frames journal choice as a tiered strategy. Useful for filling in *Best Suited For* / *Not Recommended For*.
@@ -37,10 +37,7 @@ Cite these in your `Evidence` columns when relevant. They give your contribution
 - Drop leading articles: `journal-of-personality.md` not `the-journal-of-personality.md`
 - Ampersand → "and": `culture-and-psychology.md`
 
-**Field directories (initial seed):**
-- `psychology/` — clinical, cognitive, theoretical, social, and cross-disciplinary phenomenology / cognitive-science venues
-- `hci/` — human-computer interaction
-- `qualitative-methods/` — methodology-focused journals
+**Field directories:** the folders under `skills/journal-atlas/references/journals/` (20 as of 2026-12, plus `conferences/`). README's coverage table lists them with their sizes.
 
 If none fits, open an issue to discuss adding a new field directory.
 
@@ -80,7 +77,7 @@ If you notice something wrong but don't have time to fix it, [open an issue](../
 - Guesses presented as facts
 - Metrics without retrieval dates
 - Soft Metadata without any evidence (even "personal experience" counts as evidence — just label it)
-- AI-generated entries that haven't been verified by a human with domain knowledge
+- AI-drafted entries that break the one rule (a fact without a source, or a blank without a recorded reason). AI-drafted entries that follow it are accepted and carry their tier label
 
 ## Review Process
 

@@ -321,7 +321,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (hand-scaffolded from the local spine and Crossref; OpenAlex unavailable) | @your-handle |
+| 2026-11-23 | Initial entry (hand-scaffolded from the local spine and Crossref; OpenAlex unavailable) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Browser pass: live Taylor & Francis about and instructions pages read in a real browser (earlier 403, no Wayback copy). Filled: 5% acceptance rate, 6 / 90 / 13 days (first decision / post-review decision / online publication), CiteScore 10.5, SNIP, SJR as printed, journal-level AI section, word limits (8,000 / 5,000 / 4,000), abstract and keyword rules, data-sharing policy, double-anonymous review, hybrid status stated, two current calls, 38-entry board recounted. Corrected: aims-text exclusion wording (live: 'articles about optimising the potential of technology in education'), 'not a generic Ed Tech journal' absent from live aims, the two old calls no longer listed; signal_quality raised 2 to 3. APC amount still unreadable | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 of 5 sampled pairs supported in a real browser, board count recounted and matching; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

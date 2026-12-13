@@ -319,8 +319,19 @@ def _extract_word_limit(content: str) -> Optional[int]:
     cell = row.group(1).strip()
 
     # An explicit "there is no limit" beats any number that follows it.
-    if re.search(r"no (?:strict|explicit|formal|hard)\b|not specified|unlimited",
+    if re.search(r"no (?:strict|explicit|formal|hard)\b|not specified|unlimited|"
+                 r"no (?:word|page|length)(?: or (?:word|page))? (?:count )?limits?|"
+                 r"(?:stated|counted|given) (?:as|in) pages|pages, not words",
                  cell, re.IGNORECASE):
+        return None
+    # A cell that opens by recording a blank, an absence or a page-based limit
+    # states no word limit, whatever figures its explanation goes on to quote
+    # (2026-12-13: "None prescribed: ... typically between 15 and 30 printed
+    # journal pages" was read as 30 words and eliminated Synthese for every
+    # manuscript; "Blank. ... its only length figure being the 250-word
+    # abstract" was read as 250).
+    if re.match(r"\W*(?:blank|none\b|no\b|n/a|not (?:stated|specified|given|found)|"
+                r"unknown|counted in pages)", cell, re.IGNORECASE):
         return None
 
     # Take the HIGHEST word figure the cell states, not the first or lowest.
@@ -335,8 +346,17 @@ def _extract_word_limit(content: str) -> Optional[int]:
     # "Highest number" alone is not enough: Cell states "~50,000 characters
     # with spaces (~7,500 words)", where the largest figure is a character
     # count. So when any figure is labelled as words, only those count.
+    # A word figure that belongs to the abstract, title or keywords is not the
+    # manuscript's limit ("structured abstract of 200 words").
+    def _about_the_manuscript(m: re.Match) -> bool:
+        before = cell[max(0, m.start() - 40):m.start()].lower()
+        after = cell[m.end():m.end() + 15].lower()
+        return not re.search(r"abstract|summary|title|keyword|highlight", before + " " + after)
+
     worded = [m.group(1) for m in
-              re.finditer(r"([\d,]+)\s*(?:\+|-|–|\s|)?\s*words?\b", cell, re.IGNORECASE)]
+              re.finditer(r"([\d,]+)\s*(?:\([^)]{0,15}\)\s*)?(?:\+|-|–|\s|)?\s*words?\b",
+                          cell, re.IGNORECASE)
+              if _about_the_manuscript(m)]
     if worded:
         candidates = worded
     else:
@@ -373,7 +393,18 @@ def _extract_word_limit(content: str) -> Optional[int]:
         rf"{re.escape(candidate)}\s*[-–—]\s*(?:19|20)\d{{2}}", cell
     ):
         return None
+    # Below this no figure in the corpus is a full article's word limit: the
+    # small values read on 2026-12-13 were page counts (30, 40, 50), sample
+    # sizes (2), "10k" read as 10, or abstract lengths. Unknown is safe here,
+    # a wrong number eliminates silently.
+    if value < MIN_PLAUSIBLE_WORD_LIMIT:
+        return None
     return value
+
+
+# The smallest number read as a manuscript word limit. Anything lower is
+# treated as unknown rather than eliminating every realistic manuscript.
+MIN_PLAUSIBLE_WORD_LIMIT = 1500
 
 
 def _extract_listed_apc(content: str) -> Optional[int]:
@@ -613,17 +644,25 @@ def _extract_review_time(content: str) -> Optional[float]:
     if not match:
         return None
     text = match.group(1).strip().lower()
-    # Try to parse a number with month/week unit
-    num_match = re.search(r"(\d+(?:\.\d+)?)", text)
+    if re.match(r"\W*(?:blank|none\b|no\b|n/a|not |unknown)", text):
+        return None
+    # Only a number that carries its own unit is a duration. The first bare
+    # number in the cell was often a sample size ("n = 3", "n=2,779"), which
+    # turned a 245-day median into "2 months" (2026-12-13: 48 entries read
+    # under one month).
+    num_match = re.search(r"(\d+(?:\.\d+)?)\s*(months?|mo\b|weeks?|wks?\b|days?)", text)
     if not num_match:
         return None
     try:
         n = float(num_match.group(1))
-        if "week" in text:
-            n = n / 4.0  # weeks → months
-        return n
     except ValueError:
         return None
+    unit = num_match.group(2)
+    if unit.startswith("w"):
+        n = n / 4.345  # weeks -> months
+    elif unit.startswith("d"):
+        n = n / 30.44  # days -> months
+    return n
 
 
 def _extract_subsection(content: str, name: str) -> Optional[str]:

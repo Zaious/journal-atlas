@@ -418,7 +418,7 @@ Africa* :: \bafrica\w*
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: Practical Concerns OPSEC row now attributes each statement to the page that carries it (title page and wording rule: manuscript-preparation guidelines; double-blind: review-process page; reviewer ineligibility: journal-article submission page); first-person singular count 31 stated as abstract-only (title plus abstract: 39) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; a misattributed citation corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

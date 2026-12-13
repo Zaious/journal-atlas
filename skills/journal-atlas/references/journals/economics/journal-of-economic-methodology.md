@@ -381,7 +381,7 @@ autoethnography      \bautoethnograph\w*                                        
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 unreadable of 6 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (8000-word typical ceiling, 150-word abstract, double anonymous review by two referees, generative-AI declaration, no submission or page charges) and about page; the 16%, 102-day and 128-day figures that had only a search summary are now read on the page (CiteScore 3.4 as labelled; 15 days to publication); board recounted to 39 (4 + 5 + 2 + 26 + 2, was 35); 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |

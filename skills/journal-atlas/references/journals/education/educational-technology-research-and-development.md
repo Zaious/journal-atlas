@@ -355,7 +355,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (scaffold from the local OpenAlex spine snapshot and Crossref; structural fields only) | @your-handle |
+| 2026-11-23 | Initial entry (scaffold from the local OpenAlex spine snapshot and Crossref; structural fields only) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Correction after independent check: "155 consulting editors" recounted as 153 consulting editors plus 2 graduate student editorial assistants; first-person abstract count regex stated as a word-boundary match on we, our and my (101 of 226; with I added case-insensitively it is 111, and the extra hits are "i.e." and "(i)", not pronouns) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |

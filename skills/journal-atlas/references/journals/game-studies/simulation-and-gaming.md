@@ -332,7 +332,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-11-23 | Initial entry (written from the local spine and Crossref; no import_openalex scaffold) | @your-handle |
+| 2026-11-23 | Initial entry (written from the local spine and Crossref; no import_openalex scaffold) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author instructions, editorial board, SAGE AI and archiving policies) | @Zaious |
 | 2026-11-24 | Corrections after independent verification (AI-use row rewritten from the SAGE policy copy; real-browser board and archiving figures marked as not independently re-checked; 2022 board copy counts added) | @Zaious |
