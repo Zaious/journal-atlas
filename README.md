@@ -492,7 +492,7 @@ cited per-claim research, not a person's verification; see
 **First-hand reports: <!--n:first_hand-->0<!--/n--> of <!--n:total-->496<!--/n--> entries.** The last column counts entries carrying a contributor-attributed account of a submission or review (`personal experience YYYY`, `contributed by @handle`, `confirmed by personal experience`); `python skills/journal-atlas/scripts/coverage_by_tier.py` prints the same count per tier.
 
 Four adjacent fields — psychology, philosophy, HCI, cognitive science — are
-**75% of the corpus (369 of 493)**. Everything else is a thin, deliberately
+**75% of the corpus (370 of 496)**. Everything else is a thin, deliberately
 chosen sample of the venues an author in those fields might reach toward: the
 five general-science megajournals, the five general-medicine journals, the major
 ML/NLP conferences. They are landmarks, not coverage.
