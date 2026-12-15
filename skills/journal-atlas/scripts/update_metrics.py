@@ -79,6 +79,31 @@ DATE_PREFIX = re.compile(r"^\d{4}-\d{2}-\d{2}")
 SPINE_TAG = re.compile(r"\(\s*OpenAlex\s*,\s*via spine\s*\)", re.IGNORECASE)
 
 
+# Ways the July spine pass named its provenance inside a note. Once the value
+# comes from the API they are no longer true, so they are rewritten to plain
+# OpenAlex. A note that compares with the snapshot ("the local spine snapshot
+# of 2026-07-13 shows 1.00 for the same source") is history and is kept.
+SPINE_PROVENANCE = [
+    (re.compile(r"\s+snapshot(?:\s+\d{4}-\d{2}-\d{2})?\s+via spine", re.I), ""),
+    (re.compile(r",\s*spine snapshot", re.I), ""),
+    (re.compile(r"\s*[,;]\s*via spine", re.I), ""),
+    (re.compile(r"\s+via spine", re.I), ""),
+]
+
+
+def drop_spine_provenance(note: str) -> str:
+    note = SPINE_TAG.sub("(OpenAlex)", note)
+    for pattern, repl in SPINE_PROVENANCE:
+        note = pattern.sub(repl, note)
+    return note
+
+
+# An entry that records that OpenAlex has no reliable record for it (two
+# unrelated source rows, an ISSN row with no works) is not refreshed: the
+# record the API returns is the one a person already judged wrong.
+NO_RELIABLE_RECORD = re.compile(r"no reliable (?:OpenAlex )?record", re.I)
+
+
 def refresh_date_cell(old_cell: str, today: str) -> str:
     """New content for the date/source cell of a metric row.
 
@@ -90,7 +115,7 @@ def refresh_date_cell(old_cell: str, today: str) -> str:
     the value comes from the API.
     """
     rest = DATE_PREFIX.sub("", old_cell.strip(), count=1).strip()
-    rest = SPINE_TAG.sub("(OpenAlex)", rest)
+    rest = drop_spine_provenance(rest)
     return f"{today} {rest}".strip()
 
 
@@ -105,6 +130,17 @@ LEADING_NUMBER = re.compile(r"^\s*([0-9][0-9,]*(?:\.[0-9]+)?)")
 # lowered 20 h-indexes, 20 i10-indexes and 21 total-works counts by more than
 # 10%. Held values are listed for a person to check, and the old value stays.
 MAX_UNREVIEWED_DROP = 0.10
+
+
+def is_other_source(value_cell: str, date_cell: str) -> bool:
+    """A number with a note, where neither the note nor the date cell names
+    OpenAlex: e.g. "108 items (98 articles) ... counted from the archive page".
+    A bare number, or one whose note or date cell names OpenAlex (or the
+    OpenAlex spine), is an OpenAlex figure."""
+    m = LEADING_NUMBER.match(value_cell or "")
+    if not m or not value_cell[m.end():].strip():
+        return False
+    return not re.search(r"openalex|spine", f"{value_cell} {date_cell}", re.I)
 
 
 def number_in(cell: str) -> Optional[float]:
@@ -125,7 +161,7 @@ def refresh_value_cell(old_cell: str, new_value: str) -> str:
     m = LEADING_NUMBER.match(old_cell or "")
     if not m:
         return new_value
-    rest = SPINE_TAG.sub("(OpenAlex)", old_cell[m.end():].strip())
+    rest = drop_spine_provenance(old_cell[m.end():].strip())
     return f"{new_value} {rest}".strip()
 
 
@@ -134,6 +170,10 @@ class MetricDiff:
     field: str
     old_value: str
     new_value: str
+    # Set when the number there now is not an OpenAlex figure (a count made by
+    # hand from an archive page, say): it is not ours to overwrite, and keeping
+    # its note under a new number would make the note false.
+    other_source: bool = False
 
     def changed(self) -> bool:
         """The number differs. A note next to it is not a change, and an empty
@@ -144,9 +184,17 @@ class MetricDiff:
         return number_in(self.old_value) != new
 
     def held(self) -> bool:
-        """A drop too large to write without a person looking (see MAX_UNREVIEWED_DROP)."""
+        """Not written without a person looking: the number there is from
+        another source, or the drop is too large (see MAX_UNREVIEWED_DROP)."""
+        return self.changed() and bool(self.held_reason())
+
+    def held_reason(self) -> str:
+        if self.other_source:
+            return "not an OpenAlex figure"
         old, new = number_in(self.old_value), number_in(self.new_value)
-        return self.changed() and bool(old) and new is not None and (old - new) / old > MAX_UNREVIEWED_DROP
+        if bool(old) and new is not None and (old - new) / old > MAX_UNREVIEWED_DROP:
+            return f"drop > {int(MAX_UNREVIEWED_DROP * 100)}%"
+        return ""
 
     def to_write(self) -> bool:
         return self.changed() and not self.held()
@@ -245,6 +293,14 @@ def compute_file_diff(path: Path) -> FileDiff:
             error="No ISSN or OpenAlex ID found in Identity section",
         )
 
+    if NO_RELIABLE_RECORD.search(content):
+        return FileDiff(
+            path=path,
+            issn=issn,
+            diffs=[],
+            error="Entry records that OpenAlex has no reliable record for it; not refreshed",
+        )
+
     try:
         new_metrics = fetch_current_metrics(issn, openalex_id)
     except Exception as exc:
@@ -259,7 +315,12 @@ def compute_file_diff(path: Path) -> FileDiff:
             continue
         old_value = match.group(2).strip()
         new_value = format_value(field, new_metrics.get(field))
-        diffs.append(MetricDiff(field=field, old_value=old_value, new_value=new_value))
+        diffs.append(MetricDiff(
+            field=field,
+            old_value=old_value,
+            new_value=new_value,
+            other_source=is_other_source(old_value, match.group(4)),
+        ))
 
     return FileDiff(path=path, issn=issn, diffs=diffs)
 
@@ -334,7 +395,7 @@ def render_human(diffs: list[FileDiff]) -> str:
         lines.append(f"\n  DIFF  {rel}")
         for d in fd.diffs:
             if d.changed():
-                mark = "HELD (drop > 10%, not written)" if d.held() else ""
+                mark = f"HELD ({d.held_reason()}, not written)" if d.held() else ""
                 lines.append(
                     f"        {d.field:20s} {d.old_value!r:>15s}  ->  {d.new_value!r}  {mark}".rstrip()
                 )
@@ -442,17 +503,16 @@ def main() -> int:
     held = [(fd, d) for fd in file_diffs for d in fd.held()]
     if args.held_report:
         rows = [
-            f"| `{fd.path.as_posix()}` | {d.field} | {d.old_value} | {d.new_value} |"
+            f"| `{fd.path.as_posix()}` | {d.field} | {d.old_value} | {d.new_value} | {d.held_reason()} |"
             for fd, d in held
         ]
         args.held_report.write_text(
             (
-                f"**{len(held)} value(s) held back** (dropped more than "
-                f"{int(MAX_UNREVIEWED_DROP * 100)}%; the old value is kept until someone checks):\n\n"
-                "| Entry | Field | Kept | OpenAlex now |\n|---|---|---|---|\n" + "\n".join(rows) + "\n"
+                f"**{len(held)} value(s) held back** (the old value is kept until someone checks):\n\n"
+                "| Entry | Field | Kept | OpenAlex now | Why |\n|---|---|---|---|---|\n" + "\n".join(rows) + "\n"
             )
             if held
-            else "No value dropped by more than 10%.\n",
+            else "No value held back.\n",
             encoding="utf-8",
         )
 
@@ -462,7 +522,7 @@ def main() -> int:
         print(
             f"Summary: {len(files)} files | "
             f"{changed_count} with changes | "
-            f"{len(held)} values held (drop > {int(MAX_UNREVIEWED_DROP * 100)}%) | "
+            f"{len(held)} values held | "
             f"{error_count} errors/skips"
         )
 
