@@ -6,6 +6,13 @@ on:
       - 'skills/journal-atlas/**'
       - 'demo/**'
       - '.github/workflows/validate.yml'
+  # A pull request opened by a workflow with the built-in GITHUB_TOKEN does not
+  # trigger pull_request workflows (GitHub's rule against recursive runs), so
+  # the monthly metrics PR got no CI at all. workflow_dispatch is the one event
+  # that token may trigger: refresh-metrics.yml dispatches this workflow on the
+  # PR's branch, and the run's checks attach to that commit, so they show on the
+  # PR like any other.
+  workflow_dispatch:
   push:
     branches: [main, v2-coverage-first]
     paths:

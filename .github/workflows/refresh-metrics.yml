@@ -15,6 +15,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write   # to dispatch CI on the PR branch, see the last step
 
 jobs:
   refresh:
@@ -47,6 +48,7 @@ jobs:
           python scripts/lint_content.py
 
       - name: Open a PR if anything changed
+        id: cpr
         uses: peter-evans/create-pull-request@v7
         with:
           branch: chore/monthly-metrics-refresh
@@ -63,3 +65,13 @@ jobs:
             Worth a skim rather than a blind merge: a metric that moved a
             lot usually means either a genuine shift or an OpenAlex source
             re-match, and the second kind is worth catching.
+
+      # The PR above is opened with GITHUB_TOKEN, which does not trigger the
+      # pull_request CI (the December 2026 PR sat with no checks at all). Dispatch
+      # CI on the PR's branch instead; its checks attach to the head commit and
+      # show on the PR.
+      - name: Run CI on the PR
+        if: steps.cpr.outputs.pull-request-operation == 'created' || steps.cpr.outputs.pull-request-operation == 'updated'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --repo "$GITHUB_REPOSITORY" --ref chore/monthly-metrics-refresh
