@@ -182,8 +182,17 @@ def extract_issn(content: str) -> Optional[str]:
 
 
 def extract_openalex_id(content: str) -> Optional[str]:
-    """Find OpenAlex source ID if listed."""
-    match = re.search(r"\*\*OpenAlex ID\*\*\s*\|\s*(\S+)", content)
+    """Find the OpenAlex source ID if one is listed.
+
+    Only a real ID counts (S followed by digits, bare or as an openalex.org
+    URL). 42 entries say in words why there is none ("not recorded ...",
+    "Blank: ..."); taking the first word of that as an ID sent "not" and
+    "Blank." to the API, which returned 404 and skipped the entry, although its
+    ISSN would have found it. Without a real ID the ISSN is used.
+    """
+    match = re.search(
+        r"\*\*OpenAlex ID\*\*\s*\|\s*((?:https?://openalex\.org/)?S\d+)\b", content
+    )
     if match:
         return match.group(1)
     return None
