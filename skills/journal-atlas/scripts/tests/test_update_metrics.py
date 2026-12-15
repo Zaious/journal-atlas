@@ -159,3 +159,18 @@ def test_a_drop_over_ten_percent_is_held_not_written(tmp_path):
 def test_only_held_drops_leave_the_file_alone(tmp_path):
     out = _apply(tmp_path, [um.MetricDiff("h_index", "302", "100")])
     assert out == ENTRY
+
+
+# ---------- only a real OpenAlex ID is used; prose falls back to the ISSN (2026-12-15) ----------
+
+
+def test_openalex_id_is_read_only_when_it_is_a_real_id():
+    assert um.extract_openalex_id("| **OpenAlex ID** | https://openalex.org/S123456 |") == "https://openalex.org/S123456"
+    assert um.extract_openalex_id("| **OpenAlex ID** | S987 |") == "S987"
+    for prose in (
+        "| **OpenAlex ID** | not recorded (live OpenAlex lookup unavailable) |",
+        "| **OpenAlex ID** | Not looked up (OpenAlex not called in this pass) |",
+        "| **OpenAlex ID** | Blank: the local spine row carries no OpenAlex ID |",
+        "| **OpenAlex ID** | Blank. The spine row has no OpenAlex ID |",
+    ):
+        assert um.extract_openalex_id(prose) is None, prose
