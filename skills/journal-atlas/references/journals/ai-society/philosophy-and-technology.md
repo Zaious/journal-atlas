@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "Publishing model: Hybrid" (journal pages, archives 2025-11-10 and 2026-08-25), with Open Choice in which authors keep copyright and publish under a Creative Commons licence (submission guidelines, archive 2026-02-28). Crossref records for the window show a Creative Commons licence URL on 487 of 784 article records. |
-| **APC (if OA chosen)** | The Springer fee page for this journal was not read (the guidelines say charges "vary by journal" and point to a list). OpenAlex snapshot 2026-07-13 via spine records 2990 USD; this figure was not checked against Springer and is unverified. |
+| **APC (if OA chosen)** | GBP 2490 / USD 3390 / EUR 2790, as stated on the journal's own page; the subscription route carries no APC (https://link.springer.com/journal/13347/how-to-publish-with-us, read 2026-12-15). Earlier note, kept as older: The Springer fee page for this journal was not read (the guidelines say charges "vary by journal" and point to a list). OpenAlex snapshot 2026-07-13 via spine records 2990 USD; this figure was not checked against Springer and is unverified. |
 | **Read & Publish agreements** | not stated on the pages read; no agreement list was read |
 
 ---
@@ -332,3 +332,4 @@
 | 2026-11-23 | Verifier corrections: Springer cookie redirect reworded (a cookie-aware client reads the live page); live aims page no longer shows the 10,000-word statement, noted as archive-only | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Second verifier corrections: the argument-driven-wording share recomputed from Crossref with a stated word-boundary regex (186 of 430 to 183 of 430, 43.3% to 42.6%; the narrower description-only regex gives 137, 31.9%); score 3 unchanged | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
