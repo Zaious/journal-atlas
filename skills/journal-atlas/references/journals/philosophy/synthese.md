@@ -4,7 +4,7 @@
 
 # Synthese
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 164 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 186 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 1.50 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 11,017 | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 11223 | 2026-12-15 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | not published: SciRev's editor-provided fields (manuscripts received, share accepted) are "n/a" (https://scirev.org/journal/synthese/, January 2026 data), and no acceptance figure was found on the journal pages. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage found. The publisher's executive publisher stated that in 2024 the journal "invited more than 12,000 reviewers" and that almost 4,000 review reports were completed (Daily Nous update of 2025-05-01 quoting Springer Nature: https://dailynous.com/2025/04/25/a-mysterious-publication/); that is a reviewer-activity figure, not a rejection rate. | 2024 |
@@ -325,3 +325,4 @@
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: Springer cookie redirect reworded (a cookie-aware client reads the live page; guideline facts re-read live) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

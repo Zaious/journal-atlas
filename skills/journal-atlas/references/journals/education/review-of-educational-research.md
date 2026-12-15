@@ -4,7 +4,7 @@
 
 # Review of Educational Research
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -37,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 319 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 369 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 5.48 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
 | **Total Works** | 5,836 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | not stated (Scopus not read) | |
@@ -327,3 +327,4 @@
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: Society/Association row reworded to what the AERA pages say (roster is on the separate RER-Editors page, headed 2022-2025; journal page links an "Inaugural Editorial", so the team may be superseded; no journal-operations statistics link found) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |

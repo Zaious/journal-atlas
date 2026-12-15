@@ -4,7 +4,7 @@
 
 # Simulation & Gaming
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The publisher (SAGE) answered curl with HTTP 403, so the journal home was read as a Wayback copy; the author instructions, editorial board and SAGE's AI and archiving policies were then read live in a real browser on 2026-11-23. Counts are Crossref-based and OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 99 (OpenAlex snapshot via spine, all years) | 2026-07-13 |
+| **h-index** | 119 (OpenAlex, all years) | 2026-12-15 |
 | **CiteScore** | Not stated (Scopus, not read) | |
 | **Acceptance Rate** | Blank. No source: not on the pages read; SciRev's journal page has no editor-provided figure (https://scirev.org/journal/simulation-and-gaming/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No journal figure. The instructions say manuscripts "may be desk rejected" if out of scope or unsuitable, without a rate (instructions copy 2025-08-12) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.48 (OpenAlex snapshot via spine; proxy, not JCR) | 2026-07-13 |
-| **i10-index** | Blank. The spine row has no i10 value | |
-| **Total Works** | 1976 (OpenAlex snapshot via spine, all years and work types); 1938 DOIs in Crossref | 2026-07-13 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.25 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 858 | 2026-12-15|
+| **Total Works** | 1961 (OpenAlex, all years and work types); 1938 DOIs in Crossref | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -336,3 +336,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author instructions, editorial board, SAGE AI and archiving policies) | @Zaious |
 | 2026-11-24 | Corrections after independent verification (AI-use row rewritten from the SAGE policy copy; real-browser board and archiving figures marked as not independently re-checked; 2022 board copy counts added) | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

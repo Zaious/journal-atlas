@@ -4,7 +4,7 @@
 
 # Minds and Machines
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 78 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 98 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 6.91 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 1330 (cited by 34,606 in OpenAlex) | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 1303 (cited by 34,606 in OpenAlex) | 2026-12-15 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal page reports a median of 45 days from submission to first decision (archive 2026-05-21: https://web.archive.org/web/20260521202358/https://link.springer.com/journal/11023) | archive 2026-05-21 |
@@ -332,3 +332,4 @@
 | 2026-11-23 | Verifier corrections: Springer cookie redirect reworded (a cookie-aware client reads the live page; guideline facts re-read live on 2026-11-23) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Second verifier corrections: the argument-driven-wording share (64 of 155) now states its regex (word-boundary form of the earlier unrecorded pattern; the narrower description-only regex gives 45, 29.0%); score 3 unchanged | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

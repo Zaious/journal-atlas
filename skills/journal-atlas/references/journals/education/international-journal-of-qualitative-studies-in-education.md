@@ -4,7 +4,7 @@
 
 # International Journal of Qualitative Studies in Education
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; blank metrics filled from an archived copy. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 113 (OpenAlex snapshot via spine) | 2026-07-13 |
+| **h-index** | 142 (OpenAlex) | 2026-12-15 |
 | **CiteScore** | 3.6, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/tqse20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 24% acceptance rate on the live publisher metrics block (https://www.tandfonline.com/journals/tqse20/about-this-journal, read in a real browser 2026-11-24); the block prints no period. Older, kept as older: 22%, publisher-reported on the journal information page copy captured 2024-08-31 (http://web.archive.org/web/20240831102705id_/https://www.tandfonline.com/action/journalInformation?journalCode=tqse20), which defined it as articles accepted in the previous calendar year as a share of all papers receiving a final decision, updated annually in February, so by its own rule it referred to calendar year 2023 | 2026-11-24 (no period on live block); 2024-08-31 |
 | **Desk Rejection Rate** | Blank. No source found. The aims text says review starts with "initial editor screening or an internal review committee" but gives no rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows a popularity-score quartile (Q2 in its Education category), which is a SciRev measure, not a citation quartile | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.43 (OpenAlex snapshot via spine; proxy, not JCR) | 2026-07-13 |
-| **i10-index** | Not in the spine snapshot | |
-| **Total Works** | 2615 (OpenAlex snapshot via spine, all years and work types) | 2026-07-13 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.62 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 1399 | 2026-12-15|
+| **Total Works** | 2676 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -363,3 +363,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; blank metrics filled from an archived copy; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (two article types, Research Article and Registered Reports; 9000-word limit now counting the abstract and captions; 200-word unstructured abstract with 4 to 6 keywords, was 150 words and no keywords in the 2023 copy; double anonymous review, was single anonymous; generative-AI declaration; ethics-committee statement; no submission or page charges) and about page (acceptance 24%, first decision 51 days, 178 days to first post-review decision, CiteScore 3.6 as labelled); older 22%, 46-day and 114-day figures kept as older; board recounted to 59 entries (1 + 2 + 1 + 20 + 2 + 33; 57 distinct names, was 54); 'unreadable' statements replaced; Clarivate figures and a street address on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

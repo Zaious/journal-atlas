@@ -4,7 +4,7 @@
 
 # Big Data & Society
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 supported and 3 partial of 11 sampled pairs over two independent rounds; two defects found and corrected. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 104 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 129 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 5.94 — an OpenAlex proxy on 990 total works; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 990 (OpenAlex, spine snapshot); Crossref's journal record states 1,041 total DOIs (https://api.crossref.org/journals/2053-9517) | 2026-07-13 / 2026-11-23 |
+| **Total Works** | 1081 (OpenAlex); Crossref's journal record states 1,041 total DOIs (https://api.crossref.org/journals/2053-9517) | 2026-12-15 / 2026-11-23 |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate; its FAQ gives none (https://bigdatasoc.blogspot.com/p/faqs.html, retrieved 2026-11-23). | 2026-11-23 |
 | **Desk Rejection Rate** | not published on the pages read | |
@@ -339,3 +339,4 @@ Regexes used for every keyword count (case-insensitive, run over title plus abst
 | 2026-11-23 | Verifier corrections: removed Letters-to-the-editor limits (unrendered template text in the archived guidelines); computational-vocabulary count recomputed with word boundaries (223 of 695 withdrawn, 81 of 695 = 11.7%) and score 4 to 3; APC-waiver wording checked against the archived description page | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Second verifier corrections: Co-Editors recounted 7 to 6 and board country counts recounted from the raw page (Netherlands 4 to 5; 47 entries, 46 naming a country); "rich media encouraged" attributed to the journal FAQ instead of the guidelines page; all keyword counts recomputed with word-boundary regexes now stated in AI-Research Notes (conceptual/theoretical 276 to 296, ethnography 74 to 71, qualitative 76 to 63, experiment 46 to 42, mixed methods 12 to 11, several theory and sensitive-topic figures; no 0-3 score changed) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 supported and 3 partial of 11 sampled pairs over two independent rounds; two defects found and corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

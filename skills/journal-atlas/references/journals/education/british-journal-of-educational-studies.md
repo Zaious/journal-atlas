@@ -4,7 +4,7 @@
 
 # British Journal of Educational Studies
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified. Addendum 2026-11-24: the publisher's live about-this-journal and instructions-for-authors pages, which had returned HTTP 403 and had no archive copy, were read in a real browser; facts marked "read in a real browser on 2026-11-24" were added or corrected from them after the spot-check, and the spot-check does not cover them.
@@ -42,8 +42,8 @@
 | **Acceptance Rate** | 5%, publisher-reported, on both the live page (https://www.tandfonline.com/journals/rbje20/about-this-journal, read in a real browser on 2026-11-24) and the archived page of 2026-10-17 (https://web.archive.org/web/20261017141114/http://www.tandfonline.com/action/aboutThisJournal?journalCode=rbje20): articles accepted in the previous calendar year as a share of all papers with a final decision; the archived page states the usage and acceptance data are updated each February | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. The archived page gives no desk-rejection share; SciRev lists no reviews for this journal (https://scirev.org/reviews/british-journal-of-educational-studies/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (JCR paywalled; SJR not read). The spine carries a third-party CAS-zone entry "3 [197/840]" (Chinese Academy of Sciences partition via a GitHub dataset, https://raw.githubusercontent.com/hitfyd/ShowJCR/master/); not independently checked | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.62 (OpenAlex snapshot via spine; proxy, not JCR) | 2026-07-13 |
-| **i10-index** | Blank. The spine does not carry it and OpenAlex was out of budget | |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.56 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 1264 | 2026-12-15|
 | **Total Works** | 6043 (OpenAlex snapshot via spine, all years and work types); Crossref lists 6,022 DOIs (https://api.crossref.org/journals/0007-1005) | 2026-07-13 / 2026-11-23 |
 
 ### Review Cycle Time
@@ -324,3 +324,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Browser pass: live Taylor & Francis about and instructions pages read in a real browser (earlier 403, no archive copy). Filled: 7000-word limit including references, 200-word abstract, 3-6 keywords, double anonymous review (was 'not stated'), journal-level generative-AI declaration, ethics-approval and consent rules, Figshare supplementary material, absence of a data-sharing section, SNIP, SJR and usage as printed; confirmed 4.4 CiteScore, 5% acceptance, 2 / 77 / 15 day medians and the 20-member board. Corrected: 'unsolicited manuscripts' sentence for book reviews is on the T&F page; signal_quality 2 to 3. Banner state unchanged (already Tier 1). APC amount unreadable; issue count not re-confirmed | AI-assisted (maintainer-directed) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

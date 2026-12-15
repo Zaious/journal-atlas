@@ -4,7 +4,7 @@
 
 # Postdigital Science and Education
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -39,14 +39,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 54 (OpenAlex snapshot via spine) | 2026-07-13 |
+| **h-index** | 71 (OpenAlex) | 2026-12-15 |
 | **CiteScore** | Not stated (Scopus not accessed; the publisher page read does not show it) | |
 | **Acceptance Rate** | Blank. The publisher page shows no acceptance rate and SciRev's editor-supplied fields are empty (https://scirev.org/journal/postdigital-science-and-education/) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No readable source states it. The journal's editor wrote a commentary on its review process (https://doi.org/10.1007/s42438-020-00202-8), but the article is behind a paywall and was not read | 2026-11-23 |
 | **Quartile (by field)** | Not stated (JCR paywalled; SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.19 (OpenAlex snapshot via spine; proxy, not JCR) | 2026-07-13 |
-| **i10-index** | Blank. The spine does not carry it and OpenAlex was out of budget | |
-| **Total Works** | 659 (OpenAlex snapshot via spine, all years and work types); Crossref lists 685 DOIs (https://api.crossref.org/journals/2524-485X) | 2026-07-13 / 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.19 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 357 | 2026-12-15|
+| **Total Works** | 719 (OpenAlex, all years and work types); Crossref lists 685 DOIs (https://api.crossref.org/journals/2524-485X) | 2026-12-15 / 2026-11-23 |
 
 ### Review Cycle Time
 
@@ -318,3 +318,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Initial entry (hand-scaffolded from the local spine and Crossref; OpenAlex unavailable) | import_openalex.py |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

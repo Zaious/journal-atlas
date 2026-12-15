@@ -4,7 +4,7 @@
 
 # International Journal of Communication
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; a wrongly recorded 'no editorial board' was corrected from the live page afterwards. No first-hand human reports; not human-verified.
@@ -37,13 +37,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 21 (OpenAlex snapshot via spine, all years) | 2026-07-13 |
+| **h-index** | 123 (OpenAlex, all years) | 2026-12-15 |
 | **CiteScore** | Blank. Not read | |
 | **Acceptance Rate** | 13% as supplied by the editor to SciRev ("% accepted last year"; year not printed), with 866 manuscripts received and 362 articles published in that year (https://scirev.org/journal/international-journal-of-communication/, retrieved 2026-11-23). Editor-reported to a third party, not on the journal's own pages | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. SciRev "immediately rejected last year" is n/a; the journal says some papers are rejected without referee consultation (https://ijoc.org/index.php/ijoc/about/editorialPolicies) but gives no rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated. Spine fields (snapshot 2026-07-13): Norwegian level 1, JUFO level 2 | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.085 (OpenAlex proxy via spine, not JCR). Treat as unreliable: the DOI prefix changed and nearly all Crossref-registered articles are from 2026 (see Publication Frequency) | 2026-07-13 |
-| **Total Works** | 327 (OpenAlex snapshot via spine, all years); cited-by count 2092 | 2026-07-13 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.08 (OpenAlex proxy, not JCR). Treat as unreliable: the DOI prefix changed and nearly all Crossref-registered articles are from 2026 (see Publication Frequency) | 2026-12-15 |
+| **Total Works** | 5139 (OpenAlex, all years); cited-by count 2092 | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -322,3 +322,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (editorial board page read and counted by country; 2026 record counts stated for both endpoints; funding-footnote source; turnaround wording) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; a wrongly recorded 'no editorial board' was corrected from the live page afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
