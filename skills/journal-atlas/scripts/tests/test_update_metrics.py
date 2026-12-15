@@ -174,3 +174,42 @@ def test_openalex_id_is_read_only_when_it_is_a_real_id():
         "| **OpenAlex ID** | Blank. The spine row has no OpenAlex ID |",
     ):
         assert um.extract_openalex_id(prose) is None, prose
+
+
+# ---------- provenance, other sources, entries with no reliable record (2026-12-15) ----------
+
+
+def test_every_spine_provenance_phrase_becomes_openalex():
+    cases = {
+        "1195 (OpenAlex snapshot via spine, all years)": "1300 (OpenAlex, all years)",
+        "4.10 (OpenAlex snapshot 2026-07-13 via spine; proxy, not JCR)": "4.25 (OpenAlex; proxy, not JCR)",
+        "4.10 (OpenAlex proxy via spine, not JCR)": "4.25 (OpenAlex proxy, not JCR)",
+        "1,195 (OpenAlex, all years, via spine)": "1300 (OpenAlex, all years)",
+        "1,195 (OpenAlex, spine snapshot). Crossref lists 1,409 DOIs": "1300 (OpenAlex). Crossref lists 1,409 DOIs",
+    }
+    for old, want in cases.items():
+        new = "4.25" if old.startswith("4.10") else "1300"
+        assert um.refresh_value_cell(old, new) == want, old
+
+
+def test_a_comparison_with_the_snapshot_is_history_and_stays():
+    old = "1.86 (OpenAlex proxy, not JCR; the local spine snapshot of 2026-07-13 shows 1.00 for the same source)"
+    assert um.refresh_value_cell(old, "1.98") == old.replace("1.86", "1.98", 1)
+
+
+def test_a_number_from_another_source_is_held():
+    hand = "108 items (98 articles) in issues 21.1 to 26.1 counted from the archive page"
+    assert um.is_other_source(hand, "2026-04-22 (copy date)")
+    assert not um.is_other_source("378 (whole journal)", "2026-12-15 (OpenAlex)")
+    assert not um.is_other_source("250", "2026-11-23")
+    assert not um.is_other_source("Blank: not in the spine row", "")
+    d = um.MetricDiff("works_count", hand, "377", other_source=True)
+    assert d.held() and not d.to_write() and d.held_reason() == "not an OpenAlex figure"
+
+
+def test_an_entry_with_no_reliable_record_is_not_refreshed(tmp_path):
+    path = tmp_path / "x.md"
+    path.write_text(ENTRY.replace("## Changelog", "- Metrics from OpenAlex: no reliable record.\n\n## Changelog")
+                    + "| **ISSN (Online)** | 1234-5678 |\n", encoding="utf-8")
+    fd = um.compute_file_diff(path)
+    assert fd.error and "no reliable record" in fd.error and not fd.diffs
