@@ -4,7 +4,7 @@
 
 # Computers & Education
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 321 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 401 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 11.72 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 6168 | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 7191 | 2026-12-15 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read (guide of 2023-06-01, homepage of 2026-10-19). | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the guide says all submissions are first assessed by the editor, and papers that do not meet the guide's criteria are returned without review (https://web.archive.org/web/20230601095431/https://www.elsevier.com/journals/computers-and-education/0360-1315/guide-for-authors) | archive 2023-06-01 |
@@ -319,3 +319,4 @@
 | 2026-11-23 | Initial entry: structural fields from OpenAlex-derived spine snapshot (2026-07-13) and Crossref; policies from archived author guide and journal pages; counts from Crossref titles (live OpenAlex unavailable) | @Zaious |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

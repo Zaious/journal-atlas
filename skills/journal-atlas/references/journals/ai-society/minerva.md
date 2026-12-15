@@ -4,7 +4,7 @@
 
 # Minerva
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; wording slips corrected afterwards. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 77 (OpenAlex, all years, via spine) | 2026-07-13 |
+| **h-index** | 92 (OpenAlex, all years) | 2026-12-15 |
 | **CiteScore** | Blank: not read | |
 | **Acceptance Rate** | Blank: no figure on the pages read; SciRev lists none (https://scirev.org/journal/minerva/) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank: no figure on the pages read; SciRev prints none | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read). Spine levels: Jufo 3, Norwegian register level 2 (national lists, not quality scores) | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.08 (OpenAlex proxy, not JCR; via spine) | 2026-07-13 |
-| **i10-index** | Blank: not in the spine row | |
-| **Total Works** | 2151 (OpenAlex, all years and work types, via spine) | 2026-07-13 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.20 (OpenAlex proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 742 | 2026-12-15|
+| **Total Works** | 2180 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -339,3 +339,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (SciRev criticism wording, acceptance-time note, preprint quote, first-person scoring and Roman-numeral caveat) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; wording slips corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -4,7 +4,7 @@
 
 # Information Research
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; pages wrongly recorded as unreadable were read from archive copies and used afterwards. No first-hand human reports; not human-verified.
@@ -37,13 +37,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 13 (OpenAlex snapshot via spine, all years) | 2026-07-13 |
+| **h-index** | 74 (OpenAlex, all years) | 2026-12-15 |
 | **CiteScore** | Blank. Not read | |
 | **Acceptance Rate** | Blank. SciRev's journal page has the editor-supplied field empty ("n/a", https://scirev.org/journal/information-research/, retrieved 2026-11-23); no figure on the pages read | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. The about page says every manuscript is first assessed by an editor who decides whether it goes to review, but gives no rate (Wayback copy 2026-05-19) | 2026-11-23 |
 | **Quartile (by field)** | Not stated. Spine fields from the Norwegian register and the Finnish JUFO classification (snapshot 2026-07-13): Norwegian level 1, JUFO level 2 | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.69 (OpenAlex proxy via spine, not JCR) | 2026-07-13 |
-| **Total Works** | 764 (OpenAlex snapshot via spine, all years); cited-by count 1470 | 2026-07-13 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.83 (OpenAlex proxy, not JCR) | 2026-12-15 |
+| **Total Works** | 2004 (OpenAlex, all years); cited-by count 1470 | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -324,3 +324,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (author instructions, submission page and editorial team read from Wayback copies; schedule; M4/M5 label; most-cited list; scope line) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; pages wrongly recorded as unreadable were read from archive copies and used afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |

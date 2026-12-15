@@ -4,7 +4,7 @@
 
 # Theory and Research in Education
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified. Addendum 2026-11-24: the Sage author-instructions, journal overview and metrics, and editorial-board pages, which had returned HTTP 403 to the earlier tool, were read in a real browser; facts marked "read in a real browser on 2026-11-24" were added or corrected from them after the spot-check, and the spot-check does not cover them.
@@ -37,13 +37,13 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 54 (OpenAlex snapshot 2026-07-13 via spine) | 2026-07-13 |
+| **h-index** | 69 (OpenAlex) | 2026-12-15 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | 5.0%, printed on the journal's Sage overview-and-metrics page (https://journals.sagepub.com/overview-metric/TRE, read in a real browser on 2026-11-24); the page footnote reads 'Median number of days' and prints no year for the figures, so the period of the acceptance rate is not stated. SciRev editor-provided fields are 'n/a' (https://scirev.org/journal/theory-and-research-in-education/) | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No rate found. The live guidelines say manuscripts out of scope or otherwise unsuitable may be desk rejected without peer review (https://journals.sagepub.com/author-instructions/TRE, read in a real browser on 2026-11-24); the metrics page gives 34 days to first decision (see Review Cycle Time), which does not separate desk rejections. SciRev lists no reviews | 2026-11-24 |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.05 (OpenAlex snapshot 2026-07-13 via spine; proxy, not JCR) | 2026-07-13 |
-| **i10-index** | Not in the spine row (null) | |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.64 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 286 | 2026-12-15|
 | **Total Works** | 655 (OpenAlex snapshot 2026-07-13 via spine, all years and types); Crossref also lists 655 DOIs for the title (https://api.crossref.org/journals/1477-8785) | 2026-07-13 / 2026-11-23 |
 
 ### Review Cycle Time
@@ -330,3 +330,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Browser pass: live Sage author-instructions, overview-and-metrics and editorial-board pages read in a real browser (earlier 403). Filled: acceptance rate 5.0% and medians 34 / 148 / 254 / 32 days (year not printed), key-information box, live board recounted (40 entries = 39 distinct people; differs from the 2026-03-16 UK-page copy of 42 entries), aims sentence, data-sharing and ethics-statement lines re-read. Confirmed: double-anonymised review, no word limit in the text, preprint contradiction persists on the live page. Banner state unchanged (already Tier 1); signal_quality 2 to 3. APC amount and named special issues still blank | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after Chrome verification (word-limit row: the page mentions 'words' three times, none a manuscript limit; core claim of no manuscript word limit kept) | @Zaious |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |

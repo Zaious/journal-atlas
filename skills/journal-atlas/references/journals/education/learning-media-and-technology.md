@@ -4,7 +4,7 @@
 
 # Learning, Media and Technology
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 of 5 sampled pairs supported in a real browser, board count recounted and matching. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 90 (OpenAlex snapshot via spine) | 2026-07-13 |
+| **h-index** | 112 (OpenAlex) | 2026-12-15 |
 | **CiteScore** | 10.5 (2025), a Scopus figure printed on the publisher's journal-metrics block (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24). SNIP 2.228 and SJR 1.578 (2025) are printed there too. The impact factor and quartiles printed on that page are not recorded here by policy | 2025 (per page) |
 | **Acceptance Rate** | 5% (publisher's journal-metrics block, https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24); the page says usage and acceptance-rate data are for the last full calendar year, and the year is not printed beside the figure. Annual usage printed: 435K downloads/views | 2026-11-24 |
 | **Desk Rejection Rate** | No desk-rejection percentage is published. The publisher's block gives 6 days average from submission to first decision (see Review Cycle Time); the page does not say how many of those decisions are desk rejections. SciRev lists no reviews (https://scirev.org/reviews/learning-media-and-technology/) | 2026-11-24 |
 | **Quartile (by field)** | Not stated (JCR paywalled; SJR not read). The spine carries a third-party CAS-zone entry "1 [24/840]" (Chinese Academy of Sciences partition via a GitHub dataset, https://raw.githubusercontent.com/hitfyd/ShowJCR/master/); not independently checked | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.96 (OpenAlex snapshot via spine; proxy, not JCR) | 2026-07-13 |
-| **i10-index** | Blank. The spine does not carry it and OpenAlex was out of budget | |
-| **Total Works** | 871 (OpenAlex snapshot via spine, all years and work types); Crossref lists 886 DOIs (https://api.crossref.org/journals/1743-9884) | 2026-07-13 / 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.07 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 624 | 2026-12-15|
+| **Total Works** | 913 (OpenAlex, all years and work types); Crossref lists 886 DOIs (https://api.crossref.org/journals/1743-9884) | 2026-12-15 / 2026-11-23 |
 
 ### Review Cycle Time
 
@@ -325,3 +325,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Browser pass: live Taylor & Francis about and instructions pages read in a real browser (earlier 403, no Wayback copy). Filled: 5% acceptance rate, 6 / 90 / 13 days (first decision / post-review decision / online publication), CiteScore 10.5, SNIP, SJR as printed, journal-level AI section, word limits (8,000 / 5,000 / 4,000), abstract and keyword rules, data-sharing policy, double-anonymous review, hybrid status stated, two current calls, 38-entry board recounted. Corrected: aims-text exclusion wording (live: 'articles about optimising the potential of technology in education'), 'not a generic Ed Tech journal' absent from live aims, the two old calls no longer listed; signal_quality raised 2 to 3. APC amount still unreadable | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 of 5 sampled pairs supported in a real browser, board count recounted and matching; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

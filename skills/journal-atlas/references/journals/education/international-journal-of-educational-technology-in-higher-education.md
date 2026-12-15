@@ -4,7 +4,7 @@
 
 # International Journal of Educational Technology in Higher Education
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 114 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 152 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 35.64 — an OpenAlex proxy computed on a small denominator (604 total works); not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 604 | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 686 | 2026-12-15 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal reports a median of 5 days from submission to first decision (homepage, archive 2026-10-22: https://web.archive.org/web/20261022120532/https://link.springer.com/journal/41239) | archive 2026-10-22 |
@@ -327,3 +327,4 @@
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: Springer cookie redirect reworded (a cookie-aware client reads the live hub page; Format facts remain archive-based); Society/Association row split by source page (homepage lists only the UOC co-publisher and consortium; About page archive 2025-11-14 lists the five associated institutions) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

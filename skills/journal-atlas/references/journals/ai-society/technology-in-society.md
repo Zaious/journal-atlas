@@ -4,7 +4,7 @@
 
 # Technology in Society
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 1 partial of 5 sampled pairs in a real browser; board count and one wording corrected afterwards. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 160 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 203 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 11.29 — an OpenAlex proxy; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 3864 | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 4034 | 2026-12-15 (OpenAlex) |
 | **CiteScore** | not stated (Scopus is not read; the journal page shows a figure that is not copied here) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal page reports 9 days from submission to first decision (see Review Cycle Time; live page https://www.sciencedirect.com/journal/technology-in-society, read in a real browser on 2026-11-24, same figure as the archive of 2026-10-19) | 2026-11-24 |
@@ -334,3 +334,4 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 | 2026-11-24 | Browser pass: live ScienceDirect journal page, guide for authors and editorial-board page read in a real browser. Filled: abstract limit 250 words and 1-7 keywords, research-data Option C rule, three calls for papers, live board (77 entries recounted), double-anonymized review text, SSRN preprint posting rule. Corrected: AI policy (live text allows AI support with disclosure; the 2024 'readability and language only' limit is gone; leniency 2 to 3); 'Issues and Opinions Essays' text and the 'no abstract limit, up to 6 keywords' and 'data statement only if data unavailable' statements are superseded by the live guide. Reconfirmed: 9 / 79 / 195 / 2 days, APC USD 4,210, Editor-in-Chief in Ljubljana. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after Chrome verification (board recounted to 76 = 1+4+9+62, not 77; Founding and Former Editors listed outside the count; page's own 78 / 69 figures noted as inconsistent; preprint wording 'at any time' removed) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 4 supported and 1 partial of 5 sampled pairs in a real browser; board count and one wording corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

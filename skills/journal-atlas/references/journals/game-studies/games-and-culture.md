@@ -4,7 +4,7 @@
 
 # Games and Culture
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; the board and SciRev rows corrected afterwards, board figures read in a real browser. No first-hand human reports; not human-verified.
@@ -38,14 +38,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 81 (OpenAlex snapshot via spine, all years) | 2026-07-13 |
+| **h-index** | 104 (OpenAlex, all years) | 2026-12-15 |
 | **CiteScore** | Not stated (Scopus, not read) | |
 | **Acceptance Rate** | Blank. No source: not on the pages read; SciRev's journal page has no editor-provided figure (https://scirev.org/journal/games-and-culture/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No journal figure; SciRev gives no immediate-rejection time (n/a) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.01 (OpenAlex snapshot via spine; proxy, not JCR) | 2026-07-13 |
-| **i10-index** | Blank. The spine row has no i10 value | |
-| **Total Works** | 850 (OpenAlex snapshot via spine, all years and work types); 860 DOIs in Crossref | 2026-07-13 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.16 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 616 | 2026-12-15|
+| **Total Works** | 873 (OpenAlex, all years and work types); 860 DOIs in Crossref | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -337,3 +337,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author instructions, editorial board, SAGE AI and archiving policies) | @Zaious |
 | 2026-11-24 | Corrections after independent verification (third SciRev review and review-round average added; Book Review Editor and board-count provenance; under-review preprint wording) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; the board and SciRev rows corrected afterwards, board figures read in a real browser; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

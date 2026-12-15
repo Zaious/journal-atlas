@@ -4,7 +4,7 @@
 
 # New Media & Society
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 211 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 258 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 4.13 — an OpenAlex proxy on 3,890 total works; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 3,890 (OpenAlex, spine snapshot); Crossref's journal record states 3,901 total DOIs (https://api.crossref.org/journals/1461-4448) | 2026-07-13 / 2026-11-23 |
+| **Total Works** | 3924 (OpenAlex); Crossref's journal record states 3,901 total DOIs (https://api.crossref.org/journals/1461-4448) | 2026-12-15 / 2026-11-23 |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | not published on the pages read; the guidelines say an article outside scope or of insufficient quality "will not be reviewed" (guidelines, archive 2025-06-12) | |
@@ -332,3 +332,4 @@
 | 2026-11-23 | Initial entry: structural fields from OpenAlex-derived spine snapshot (2026-07-13) and Crossref; policies from archived journal pages; counts from Crossref (live OpenAlex unavailable) | @Zaious |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

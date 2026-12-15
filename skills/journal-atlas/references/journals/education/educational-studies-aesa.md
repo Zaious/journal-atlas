@@ -4,7 +4,7 @@
 
 # Educational Studies (AESA)
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified. Addendum 2026-11-24: the publisher's live about-this-journal and instructions-for-authors pages, which had returned HTTP 403 with no archive copy, were read in a real browser; facts marked "read in a real browser on 2026-11-24" were added after the spot-check, and where they differ from the association's page both are recorded because the spot-check does not cover them.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 56 (OpenAlex snapshot 2026-07-13 via spine) | 2026-07-13 |
+| **h-index** | 66 (OpenAlex) | 2026-12-15 |
 | **CiteScore** | 2.7 (2025), a Scopus figure printed on the publisher's journal-metrics block (https://www.tandfonline.com/journals/heds20/about-this-journal, read in a real browser on 2026-11-24); SNIP 0.869 and SJR 0.540 (2025) are printed there too, and annual usage of 77K downloads/views. The impact factor printed there is not recorded here by policy | 2025 (per page) |
 | **Acceptance Rate** | 15% (publisher's journal-metrics block, https://www.tandfonline.com/journals/heds20/about-this-journal, read in a real browser on 2026-11-24); the block's own note says acceptance data are for the last full calendar year, and the year is not printed beside the figure. SciRev editor-provided fields are 'n/a' (https://scirev.org/journal/educational-studies/) | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No percentage published; the publisher's block gives 29 days average from submission to first decision, a figure that does not separate desk rejections (https://www.tandfonline.com/journals/heds20/about-this-journal, read in a real browser on 2026-11-24) | 2026-11-24 |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.08 (OpenAlex snapshot 2026-07-13 via spine; proxy, not JCR) | 2026-07-13 |
-| **i10-index** | Not in the spine row (null) | |
-| **Total Works** | 2151 (OpenAlex snapshot 2026-07-13 via spine, all years and types); Crossref lists 2158 DOIs for the title (https://api.crossref.org/journals/0013-1946). The spine row also carries a Retraction Watch count of 3 | 2026-07-13 / 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.55 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 394 | 2026-12-15|
+| **Total Works** | 2017 (OpenAlex, all years and types); Crossref lists 2158 DOIs for the title (https://api.crossref.org/journals/0013-1946). The spine row also carries a Retraction Watch count of 3 | 2026-12-15 / 2026-11-23 |
 
 ### Review Cycle Time
 
@@ -334,3 +334,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Browser pass: live Taylor & Francis about and instructions pages read in a real browser (earlier 403, no archive copy). Filled: 15% acceptance rate, 29 / 111 / 24 day averages, CiteScore 2.7, SNIP and SJR as printed, article types with word, abstract and keyword limits, generative-AI declaration, ethics and consent rules, data-sharing policy, live board (39 entries), Routledge Submission Portal. Corrected: review model (publisher page says single anonymous; association page says blind review), the association page's ScholarOne portal, word and abstract limits, associate-editor and advisory-board counts are now recorded as differing between the two sources. Banner state unchanged (already Tier 1). APC amount unreadable | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

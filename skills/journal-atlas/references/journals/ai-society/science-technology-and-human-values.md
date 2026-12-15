@@ -4,7 +4,7 @@
 
 # Science, Technology, & Human Values
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 9 supported and 2 partial of 11 sampled pairs over two independent rounds. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 128 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 149 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 1.5 — an OpenAlex proxy; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 2194 | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 2222 | 2026-12-15 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published. The guidelines say manuscripts "may be desk rejected" without peer review if out of scope or otherwise unsuitable (archive 2025-08-06). | archive 2025-08-06 |
@@ -326,3 +326,4 @@
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Second verifier corrections: Framing article-type sentence now attributes each statement to the page that has it (empirical research or conceptual analyses and fresh perspectives on major public issues to the 2023-03-13 description page; only the review-essay detail to the guidelines page); board country counts recounted from the raw 2025-06-30 page (Australia 7 to 6, India 2 to 1; 45 of 52 board entries name a country) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 9 supported and 2 partial of 11 sampled pairs over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

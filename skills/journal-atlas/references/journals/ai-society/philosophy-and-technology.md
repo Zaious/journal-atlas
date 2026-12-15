@@ -4,7 +4,7 @@
 
 # Philosophy & Technology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 80 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 105 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 4.42 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 1111 (cited by 30,149 in OpenAlex) | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 1233 (cited by 30,149 in OpenAlex) | 2026-12-15 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal page reports a median of 9 days from submission to first decision (archive 2025-09-21: https://web.archive.org/web/20250921103155/https://link.springer.com/journal/13347) | archive 2025-09-21 |
@@ -333,3 +333,4 @@
 | 2026-11-23 | Second verifier corrections: the argument-driven-wording share recomputed from Crossref with a stated word-boundary regex (186 of 430 to 183 of 430, 43.3% to 42.6%; the narrower description-only regex gives 137, 31.9%); score 3 unchanged | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

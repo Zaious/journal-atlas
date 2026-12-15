@@ -4,7 +4,7 @@
 
 # Social Studies of Science
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 165 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 190 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 2.28 — an OpenAlex proxy; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 2212 | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 2302 | 2026-12-15 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published. The guidelines say manuscripts "may be desk rejected" without peer review if out of scope or unsuitable (archive 2025-07-01). | archive 2025-07-01 |
@@ -338,3 +338,4 @@ Regexes used for every keyword count (case-insensitive, run on 2026-11-23 over t
 | 2026-11-23 | Verifier corrections: archival/historical wording count re-run with a stated word-boundary regex (42 of 230, 18.3% to 40 of 230, 17.4%; stem match 45); score unchanged | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Second verifier corrections: keyword counts recomputed with word-boundary regexes now stated in AI-Research Notes (conceptual or argument wording 74 to 88, first-person share 152 to 165 of 230, laboratory 21 to 20, publishing 14 to 12, discourse or document 19 to 21, medicine 59 to 58, several sensitive-topic counts; ethnography 41 and interviews 35 confirmed unchanged); bias or discrimination moved from Medium (3) to Low (2 of 230, 0.9%) because the earlier count matched "unbiased"; other 0-3 scores unchanged | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

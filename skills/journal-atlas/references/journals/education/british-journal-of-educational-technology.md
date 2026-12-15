@@ -4,7 +4,7 @@
 
 # British Journal of Educational Technology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 180 | 2026-07-13 (OpenAlex, via spine) |
+| **h-index** | 231 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 15.85 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 4858 | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 4575 | 2026-12-15 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on its author guidelines page (archive of 2024-11-26). | 2026-11-23 |
 | **Desk Rejection Rate** | The author guidelines state that about half of all submissions are rejected at the desk for scope, insufficient advance on existing knowledge, plagiarism, excessive length or poor English: https://web.archive.org/web/20241126212856/https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html | archive 2024-11-26 |
@@ -323,3 +323,4 @@
 | 2026-11-23 | Initial entry: structural fields from OpenAlex-derived spine snapshot (2026-07-13) and Crossref; policies from archived author guidelines; counts from Crossref (live OpenAlex unavailable) | @Zaious |
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

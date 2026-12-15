@@ -4,7 +4,7 @@
 
 # Teaching in Higher Education
 
-> **Last verified**: 2026-11-24
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; board counts recounted. No first-hand human reports; not human-verified.
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 128 (OpenAlex snapshot via spine) | 2026-07-13 |
+| **h-index** | 162 (OpenAlex) | 2026-12-15 |
 | **CiteScore** | 12.2, labelled "(2025) CiteScore (Scopus)" on the publisher's about-this-journal page (https://www.tandfonline.com/journals/cthe20/about-this-journal, read in a real browser 2026-11-24); Scopus itself was not opened. The same page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded here | 2025 (label on page) |
 | **Acceptance Rate** | 8% acceptance rate on the live publisher metrics block (https://www.tandfonline.com/journals/cthe20/about-this-journal, read 2026-11-24); the block prints no period. Older, kept as older: 8%, publisher-reported as "articles accepted in the previous calendar year as percentage of all papers receiving a final decision", updated annually in February (journal information page, Wayback copy 2025-11-19, so the year was 2024) | 2026-11-24 (no period on live block); 2025-11-19 |
 | **Desk Rejection Rate** | Blank. No separate rate. An editor's blog post says the journal receives over 500 submissions a year and publishes around 50 plus special issues, and that "the vast majority of the remainder are rejected before the peer review process" (https://teachinginhighereducation.wordpress.com/2020/02/01/seven-questions-for-potential-authors-how-to-get-published-in-teaching-in-higher-education/, post dated 2020-02-01) | 2020-02-01 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows a popularity-score quartile (Q2 in its Education category), which is a SciRev measure, not a citation quartile (https://scirev.org/journal/teaching-in-higher-education/) | 2026-11-23 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.64 (OpenAlex snapshot via spine; proxy, not JCR) | 2026-07-13 |
-| **i10-index** | Not in the spine snapshot | |
-| **Total Works** | 2147 (OpenAlex snapshot via spine, all years and work types) | 2026-07-13 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.56 (OpenAlex; proxy, not JCR) | 2026-12-15 |
+| **i10-index** | 1493 | 2026-12-15|
+| **Total Works** | 2089 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -361,3 +361,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; board counts recounted; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (three article types; Research Article 7000 words excluding references, was inclusive of abstract and tables in the 2022 copy; Points of Departure around 3000 words; double anonymous review, was double blind; generative-AI declaration; ethics statement; no submission or page charges) and about page (acceptance 8%, first decision 14 days, 93 days to first post-review decision, CiteScore 12.2 as labelled); older 32-day, 98-day and 29-day medians kept as older; board recounted to 134 (1 + 1 + 7 + 2 + 123, was 137); 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
