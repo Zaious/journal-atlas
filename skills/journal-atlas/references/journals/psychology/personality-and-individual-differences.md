@@ -4,7 +4,7 @@
 
 # Personality and Individual Differences
 
-> **Last verified**: 2026-05-16
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -36,14 +36,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(JCR — fill manually if available)* | |
 | **5-Year IF** | *(JCR — fill manually if available)* | |
-| **h-index** | 311 | 2026-05-16 |
+| **h-index** | 360 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
 | **Acceptance Rate** | *(no official published figure — SciRev and Editage both list as n/a; checked 2026-07)* | |
 | **Desk Rejection Rate** | *(no official figure; only a tiny self-reported sample exists — fabiaoji n=11, ≈36% desk-reject — too small to generalize; checked 2026-07)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.93 | 2026-05-16 |
-| **i10-index** | 10886 | 2026-05-16 |
-| **Total Works** | 17093 | 2026-05-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.26 | 2026-12-15 |
+| **i10-index** | 11480 | 2026-12-15 |
+| **Total Works** | 17323 | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -306,3 +306,4 @@ Low for psychometric / personality-tradition authors. High publication frequency
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

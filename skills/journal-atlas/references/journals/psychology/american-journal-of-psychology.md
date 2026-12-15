@@ -4,7 +4,7 @@
 
 # The American Journal of Psychology
 
-> **Last verified**: 2026-05-16
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -41,9 +41,9 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.32 | 2026-05-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.36 | 2026-12-15 |
 | **i10-index** | 4589 | 2026-05-16 |
-| **Total Works** | 12653 | 2026-05-16 |
+| **Total Works** | 12624 | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -299,3 +299,4 @@ Reviewer pool likely composed of senior scholars in classical experimental psych
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — limited evidence per community-source review (deep-search not done for this venue); community contribution especially welcome | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |

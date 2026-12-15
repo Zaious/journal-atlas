@@ -4,7 +4,7 @@
 
 # Language
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly 'unreadable' editorial was read and counts were recomputed afterwards. No first-hand human reports; not human-verified.
@@ -45,7 +45,7 @@
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.73 (OpenAlex proxy, not JCR) | 2026-11-23 |
 | **i10-index** | 4933 (OpenAlex, all years) | 2026-11-23 |
-| **Total Works** | 13258 (OpenAlex, all years and work types) | 2026-11-23 |
+| **Total Works** | 13212 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -350,3 +350,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (Coetzee and Beavers editorial read in full; keyword, first-person and authorship counts recomputed from Crossref with window and regexes stated; OpenAlex-only figures marked as not independently re-run) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; a wrongly 'unreadable' editorial was read and counts were recomputed afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (works_count) | @bot |
