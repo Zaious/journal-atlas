@@ -126,3 +126,36 @@ def test_module_imports_without_pyalex_and_main_reports_it(monkeypatch, capsys):
         assert "pyalex not installed" in capsys.readouterr().err
     finally:
         sys.modules.pop("update_metrics", None)
+
+
+# ---------- the value cell keeps its note; large drops are held (2026-12-15) ----------
+
+
+def test_value_cell_keeps_the_note_after_the_number():
+    assert um.refresh_value_cell("250 (OpenAlex)", "262") == "262 (OpenAlex)"
+    caveat = "1.86 (OpenAlex proxy, not JCR; the local spine snapshot of 2026-07-13 shows 1.00 for the same source)"
+    assert um.refresh_value_cell(caveat, "1.98") == caveat.replace("1.86", "1.98", 1)
+    assert um.refresh_value_cell("4.10 (OpenAlex, via spine)", "4.25") == "4.25 (OpenAlex)"
+    assert um.refresh_value_cell("Not available", "12") == "12"
+
+
+def test_a_note_is_not_a_change_and_an_empty_api_value_never_erases():
+    assert not um.MetricDiff("h_index", "250 (OpenAlex)", "250").changed()
+    assert not um.MetricDiff("h_index", "250", "").changed()
+    assert um.MetricDiff("h_index", "250 (OpenAlex)", "262").changed()
+
+
+def test_a_drop_over_ten_percent_is_held_not_written(tmp_path):
+    big_drop = um.MetricDiff("h_index", "302", "250")   # -17%
+    small_drop = um.MetricDiff("works_count", "9000", "8800")  # -2%
+    assert big_drop.held() and not big_drop.to_write()
+    assert small_drop.to_write() and not small_drop.held()
+    out = _apply(tmp_path, [big_drop, small_drop])
+    assert f"| **h-index** | 302 | 2026-05-13 {CAVEAT} |" in out   # untouched
+    assert f"| **Total Works** | 8800 | {TODAY} |" in out
+    assert f"| {TODAY} | Refreshed metrics from OpenAlex (works_count) | @bot |" in out
+
+
+def test_only_held_drops_leave_the_file_alone(tmp_path):
+    out = _apply(tmp_path, [um.MetricDiff("h_index", "302", "100")])
+    assert out == ENTRY

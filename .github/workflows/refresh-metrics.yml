@@ -39,7 +39,10 @@ jobs:
           # contact address. Set this as a repo secret; the run still works
           # without it, just slower and more rate-limit prone.
           OPENALEX_EMAIL: ${{ secrets.OPENALEX_EMAIL }}
-        run: python scripts/update_metrics.py --apply
+        run: python scripts/update_metrics.py --apply --held-report "$RUNNER_TEMP/held.md"
+
+      - name: Show the values held back
+        run: cat "$RUNNER_TEMP/held.md" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Validate nothing broke
         working-directory: skills/journal-atlas
@@ -64,7 +67,9 @@ jobs:
 
             Worth a skim rather than a blind merge: a metric that moved a
             lot usually means either a genuine shift or an OpenAlex source
-            re-match, and the second kind is worth catching.
+            re-match, and the second kind is worth catching. Values that
+            dropped by more than 10% are not written; they are listed in the
+            run's held report (job summary).
 
       # The PR above is opened with GITHUB_TOKEN, which does not trigger the
       # pull_request CI (the December 2026 PR sat with no checks at all). Dispatch

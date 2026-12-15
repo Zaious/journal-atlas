@@ -94,6 +94,41 @@ def refresh_date_cell(old_cell: str, today: str) -> str:
     return f"{today} {rest}".strip()
 
 
+# The number a value cell starts with. Whatever follows it is a note about the
+# number ("(OpenAlex)", "(OpenAlex proxy, not JCR; ...)") and is kept.
+LEADING_NUMBER = re.compile(r"^\s*([0-9][0-9,]*(?:\.[0-9]+)?)")
+
+# A refreshed value more than this much below the old one is held back, not
+# written: an h-index or a total-works count does not fall by a tenth in a
+# month, so a drop that size usually means OpenAlex matched a different source
+# record. The first refresh run after this was added (2026-12-15) would have
+# lowered 20 h-indexes, 20 i10-indexes and 21 total-works counts by more than
+# 10%. Held values are listed for a person to check, and the old value stays.
+MAX_UNREVIEWED_DROP = 0.10
+
+
+def number_in(cell: str) -> Optional[float]:
+    m = LEADING_NUMBER.match(cell or "")
+    return float(m.group(1).replace(",", "")) if m else None
+
+
+def refresh_value_cell(old_cell: str, new_value: str) -> str:
+    """New content for the value cell of a metric row: the number replaced, the
+    note after it kept.
+
+    The first fix (2026-11-22) kept notes in the date cell; the 2026-12-15 run
+    showed the same loss in the value cell: "250 (OpenAlex)" became "229" and
+    "1.86 (OpenAlex proxy, not JCR; ...)" lost the caveat that it is not a
+    journal impact factor. A cell with no leading number ("Not available") is
+    replaced whole, since there is no note to keep apart from it.
+    """
+    m = LEADING_NUMBER.match(old_cell or "")
+    if not m:
+        return new_value
+    rest = SPINE_TAG.sub("(OpenAlex)", old_cell[m.end():].strip())
+    return f"{new_value} {rest}".strip()
+
+
 @dataclass
 class MetricDiff:
     field: str
@@ -101,7 +136,20 @@ class MetricDiff:
     new_value: str
 
     def changed(self) -> bool:
-        return self.old_value.strip() != self.new_value.strip()
+        """The number differs. A note next to it is not a change, and an empty
+        value from the API never erases a number that is there."""
+        new = number_in(self.new_value)
+        if new is None:
+            return False
+        return number_in(self.old_value) != new
+
+    def held(self) -> bool:
+        """A drop too large to write without a person looking (see MAX_UNREVIEWED_DROP)."""
+        old, new = number_in(self.old_value), number_in(self.new_value)
+        return self.changed() and bool(old) and new is not None and (old - new) / old > MAX_UNREVIEWED_DROP
+
+    def to_write(self) -> bool:
+        return self.changed() and not self.held()
 
 
 @dataclass
@@ -112,7 +160,10 @@ class FileDiff:
     error: Optional[str] = None
 
     def has_changes(self) -> bool:
-        return any(d.changed() for d in self.diffs)
+        return any(d.to_write() for d in self.diffs)
+
+    def held(self) -> list["MetricDiff"]:
+        return [d for d in self.diffs if d.held()]
 
 
 # ---------- Extraction helpers ----------
@@ -214,13 +265,14 @@ def apply_file_diff(file_diff: FileDiff, today: str) -> None:
 
     # Update each metric row
     for diff in file_diff.diffs:
-        if not diff.changed():
+        if not diff.to_write():
             continue
         pattern = METRIC_PATTERNS[diff.field]
 
         def replacement(m: re.Match, diff: MetricDiff = diff) -> str:
+            value_cell = refresh_value_cell(m.group(2), diff.new_value)
             date_cell = refresh_date_cell(m.group(4), today_iso)
-            return f"{m.group(1)}{diff.new_value}{m.group(3)}{date_cell}{m.group(5)}"
+            return f"{m.group(1)}{value_cell}{m.group(3)}{date_cell}{m.group(5)}"
 
         content = pattern.sub(replacement, content, count=1)
 
@@ -230,7 +282,7 @@ def apply_file_diff(file_diff: FileDiff, today: str) -> None:
     )
 
     # Add Changelog row (insert before the closing of the Changelog table)
-    changed_fields = ", ".join(d.field for d in file_diff.diffs if d.changed())
+    changed_fields = ", ".join(d.field for d in file_diff.diffs if d.to_write())
     changelog_row = (
         f"| {today_iso} | Refreshed metrics from OpenAlex ({changed_fields}) | @bot |"
     )
@@ -267,14 +319,15 @@ def render_human(diffs: list[FileDiff]) -> str:
             lines.append(f"\n  SKIP  {rel}")
             lines.append(f"        {fd.error}")
             continue
-        if not fd.has_changes():
+        if not fd.has_changes() and not fd.held():
             lines.append(f"\n  OK    {rel} (no changes)")
             continue
         lines.append(f"\n  DIFF  {rel}")
         for d in fd.diffs:
             if d.changed():
+                mark = "HELD (drop > 10%, not written)" if d.held() else ""
                 lines.append(
-                    f"        {d.field:20s} {d.old_value!r:>15s}  ->  {d.new_value!r}"
+                    f"        {d.field:20s} {d.old_value!r:>15s}  ->  {d.new_value!r}  {mark}".rstrip()
                 )
     return "\n".join(lines)
 
@@ -292,6 +345,7 @@ def render_json(diffs: list[FileDiff]) -> str:
                         "old": d.old_value,
                         "new": d.new_value,
                         "changed": d.changed(),
+                        "held": d.held(),
                     }
                     for d in fd.diffs
                 ],
@@ -341,6 +395,11 @@ def main() -> int:
         help="Actually write changes (default: dry-run only)",
     )
     parser.add_argument("--json", action="store_true", help="Emit JSON output")
+    parser.add_argument(
+        "--held-report",
+        type=Path,
+        help="Write a Markdown list of the values held back (large drops) to this file",
+    )
 
     args = parser.parse_args()
 
@@ -371,6 +430,22 @@ def main() -> int:
 
     changed_count = sum(1 for fd in file_diffs if fd.has_changes())
     error_count = sum(1 for fd in file_diffs if fd.error)
+    held = [(fd, d) for fd in file_diffs for d in fd.held()]
+    if args.held_report:
+        rows = [
+            f"| `{fd.path.as_posix()}` | {d.field} | {d.old_value} | {d.new_value} |"
+            for fd, d in held
+        ]
+        args.held_report.write_text(
+            (
+                f"**{len(held)} value(s) held back** (dropped more than "
+                f"{int(MAX_UNREVIEWED_DROP * 100)}%; the old value is kept until someone checks):\n\n"
+                "| Entry | Field | Kept | OpenAlex now |\n|---|---|---|---|\n" + "\n".join(rows) + "\n"
+            )
+            if held
+            else "No value dropped by more than 10%.\n",
+            encoding="utf-8",
+        )
 
     if not args.json:
         print()
@@ -378,6 +453,7 @@ def main() -> int:
         print(
             f"Summary: {len(files)} files | "
             f"{changed_count} with changes | "
+            f"{len(held)} values held (drop > {int(MAX_UNREVIEWED_DROP * 100)}%) | "
             f"{error_count} errors/skips"
         )
 
