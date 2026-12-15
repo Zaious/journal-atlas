@@ -149,6 +149,9 @@
 
 ## Soft Metadata
 
+> [!NOTE]
+> **Skeleton** — structural and policy rows only. No Soft Metadata exists for this journal yet; do not recommend on this entry alone.
+
 > **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
 
 ### Epistemological & Political Leanings
