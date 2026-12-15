@@ -102,7 +102,7 @@ The journal adds that pre-publication versions should be acknowledged in the dec
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (journal home page, retrieved 2026-11-23): subscription route or Open Choice gold OA |
-| **APC (if OA chosen)** | OpenAlex source record lists 3190 USD (retrieved 2026-11-23); the earlier entry gave 2,890 USD without a source. The guidelines say APCs vary by journal and point to a list that was not read |
+| **APC (if OA chosen)** | GBP 2390 / USD 3390 / EUR 2790, as stated on the journal's own page; the subscription route carries no APC (https://link.springer.com/journal/146/how-to-publish-with-us, read 2026-12-15). Earlier note, kept as older: OpenAlex source record lists 3190 USD (retrieved 2026-11-23); the earlier entry gave 2,890 USD without a source. The guidelines say APCs vary by journal and point to a list that was not read |
 | **Subscription submission cost** | No submission charge is stated on the guidelines page |
 | **Read & Publish agreements** | Not stated on the pages read; the Open Choice section of the guidelines refers to Springer Nature agreements generally |
 
@@ -332,3 +332,4 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 | 2026-05-13 | Initial entry — Schema v1.2 from inception. AI×STS×HCI crossover positioning noted. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |

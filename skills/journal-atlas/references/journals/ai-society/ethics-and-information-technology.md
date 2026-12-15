@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "Publishing model: Hybrid" (journal pages, archives 2025-12-31 and 2026-07-26). Crossref records for the window show a Creative Commons licence URL on 241 of 347 article records. The licence terms and copyright arrangement for Open Choice are not stated on the guideline page read, which refers to a separate open access page. |
-| **APC (if OA chosen)** | The Springer fee page for this journal was not read. OpenAlex snapshot 2026-07-13 via spine records 2890 USD; this figure was not checked against Springer and is unverified. |
+| **APC (if OA chosen)** | GBP 2290 / USD 3290 / EUR 2590, as stated on the journal's own page; the subscription route carries no APC (https://link.springer.com/journal/10676/how-to-publish-with-us, read 2026-12-15). Earlier note, kept as older: The Springer fee page for this journal was not read. OpenAlex snapshot 2026-07-13 via spine records 2890 USD; this figure was not checked against Springer and is unverified. |
 | **Read & Publish agreements** | not stated on the pages read; no agreement list was read |
 
 ---
@@ -334,3 +334,4 @@
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Verifier corrections: Springer cookie redirect reworded (a cookie-aware client reads the live page; guideline facts re-read live); book-review rule updated (live page: no requests to review individual books; 2026-07-02 archive: about 2000-3000 words, not without invitation) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 supported and 1 partial of 12 sampled pairs over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
