@@ -4,7 +4,7 @@
 
 # The British Journal of Sociology
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -42,9 +42,9 @@
 | **Acceptance Rate** | 27% on the Wiley home page, year not printed (copy dated 2025-06-06); 24% for 2022 ("0.24") on the Wiley metrics page (copy dated 2024-01-09). The two are different years of a publisher-reported metric; the page does not define how it is computed | 2022 and a later year not printed |
 | **Desk Rejection Rate** | Blank. No journal-reported figure found. SciRev lists 2 reviews, one of them an immediate rejection, and a 39-day decision time for immediate rejection with no stated n (https://scirev.org/journal/british-journal-of-sociology/, retrieved 2026-11-23) | |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev lists Sociology popularity quartile 62 (Q1), which is a SciRev popularity score, not a citation quartile | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.52 (OpenAlex proxy, not JCR) | 2026-11-23 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.80 (OpenAlex proxy, not JCR) | 2026-12-15 |
 | **i10-index** | 3522 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 7054 (OpenAlex, all years and work types) | 2026-11-23 |
+| **Total Works** | 6942 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
 
@@ -408,3 +408,4 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after independent verification (first-person count scope stated as abstract-only) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
+| 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |

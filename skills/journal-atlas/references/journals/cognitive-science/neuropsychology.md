@@ -4,7 +4,7 @@
 
 # Neuropsychology
 
-> **Last verified**: 2026-05-16
+> **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -36,12 +36,12 @@
 |--------|-------|------|
 | **Impact Factor** | *(JCR — fill manually if available)* | |
 | **5-Year IF** | *(JCR — fill manually if available)* | |
-| **h-index** | 186 | 2026-05-16 |
+| **h-index** | 206 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.02 | 2026-05-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.18 | 2026-12-15 |
 | **i10-index** | 2410 | 2026-05-16 |
 | **Total Works** | 4014 | 2026-05-16 |
 
@@ -301,3 +301,4 @@ Low for clinical-neuropsychology tradition authors.
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from APA publisher + APA Division 40 / INS clinical neuropsychology editorial culture domain knowledge | @Zaious |
+| 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
