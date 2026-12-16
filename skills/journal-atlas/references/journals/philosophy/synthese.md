@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Partly. The journal's guideline page (archive 2026-04-11) states that large language models such as ChatGPT do not satisfy authorship criteria and that their use should be documented in the Methods section, or a suitable alternative part; AI-assisted copy editing does not need to be declared. Springer Nature's current publisher page adds a risk-based scheme and an "AI Declaration" (read 2026-11-23, undated). |
+| **Has journal-specific AI policy?** | Yes — journal-level AI note on the journal home page (undated; appeared after Springer Nature published its AI Guidance, publicised Oct–Nov 2026), in addition to the older guidelines text |
 | **Explicit permission gate?** | conditional — use must be documented, with an exemption for copy editing. |
 | **Leniency (1-5)** | 3 (this atlas's own reading: documentation is required for generative use, language editing is exempt on the journal's page, and the publisher page says a declaration "does not negatively influence editorial decisions") |
-| **Summary** | Journal page: LLMs cannot be authors because accountability cannot be assigned to them; document any LLM use in the Methods; copy editing for readability, grammar and style is exempt provided humans stay accountable. Publisher page (https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation, retrieved 2026-11-23): uses are sorted into low-risk, caution and not-permitted categories; AI cannot be an author; AI-assisted drafting must be labelled in an AI Declaration; declaring use does not count against a submission. The two pages differ in detail and the publisher page carries no date, so the current requirement may be stricter than the journal page. |
-| **Source URL** | https://web.archive.org/web/20260411073015/https://link.springer.com/journal/11229/submission-guidelines |
+| **Summary** | Journal-level AI note (home page, undated, read 2026-12-16; appeared after Springer Nature published its AI Guidance, publicised Oct–Nov 2026): the editors (including guest editors) reserve the right to desk-reject submissions AND reviews in which they suspect AI was used beyond permitted assistive ("Green") use; every author is expected to provide a statement of their AI use on submission. The journal's submission-guidelines page still carries the older Springer template text (AI-assisted copy editing does not need to be declared) — both are listed with URL and date: conflict, unresolved. Publisher policy (Springer Nature, Green/Amber/Red framework + AI Use Declaration; current as of 2026-12-16, undated): AI cannot be an author; research use of generative AI is described in the Methods section plus an AI Use Declaration at the end of the paper; manuscript-preparation use is detailed in that declaration; AI-assisted copy editing must be declared under current publisher guidance; substitutive AI writing is not permitted. The journal note is stricter than the publisher template in two ways: it requires an AI-use statement from every author at submission, and it extends the desk-reject threat to reviews as well as submissions. |
+| **Source URL** | https://link.springer.com/journal/11229 ; https://link.springer.com/journal/11229/submission-guidelines ; https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research |
 
 ### Preprint Policy
 
@@ -238,6 +238,43 @@
 | **Fees and OA** | Hybrid: no fee on the subscription route; open access carries an APC of £2,290, $3,190 or €2,590 (publishing-options page, archive 2025-09-26: https://web.archive.org/web/20250926054600/https://link.springer.com/journal/11229/how-to-publish-with-us). |
 | **Competing interests** | A "Statements and Declarations" section with competing interests is required, and submissions without relevant declarations "will be returned as incomplete" (guidelines, archive 2026-04-11). |
 
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+Evidence for this score: the undated journal-level AI note on the home page, the 2016 editors' statement, the submission-guidelines exclusion list, the aims-and-scope fit bar, and 4 topical collections in progress.
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| undated (appeared after Springer Nature published its AI Guidance, publicised Oct–Nov 2026) | Editors, including guest editors (journal home-page AI note) | Guidelines | Journal-level AI note on the home page: the editors reserve the right to desk-reject submissions and reviews in which they suspect AI was used beyond permitted assistive ("Green") use; every author is expected to provide a statement of their AI use on submission | https://link.springer.com/journal/11229 (read 2026-12-16) | Current |
+| 2016 | Editors-in-Chief Sher, Bueno and van der Hoek | Editorial | Statement after a special-issue article was published without the normal review process: attributed to human error, with a moratorium on new special issues of about 2–3 months pending a policy review | https://dailynous.com/tag/special-issues/ (read 2026-12-16) | Older (5+ years) |
+| undated (read 2026-12-16) | Journal (submission guidelines) | Guidelines | Exclusion list: no survey articles; no response-only papers (a response must be developed into a full article with its own proposal); as a rule no brief discussion notes; typical length 15–30 printed pages. Rejected manuscripts may not be resubmitted even in heavily modified form. Tone and content exclusion: papers with offensive, discriminatory or intolerant language, impolite tone, personal attacks, libel, defamation, grossly unfair criticism or deliberate misrepresentation are excluded from all issues | https://link.springer.com/journal/11229/submission-guidelines (read 2026-12-16) | Current |
+| undated (read 2026-12-16) | Journal (aims & scope) | Guidelines | Four areas: (1) epistemology, methodology and philosophy of science, broadly; (2) foundations of logic and mathematics; (3) formal methods, including methods connecting philosophy to other fields; (4) ethics, history and sociology of logic, mathematics and science insofar as they serve (1)–(3). Manuscripts must engage in detail with current literature and show how they go beyond it | https://link.springer.com/journal/11229 (read 2026-12-16) | Current |
+| not stated | Journal | Topical collection (deadline not stated) | Topical collection in progress "Rethinking Moral Intuition" — no deadline given in the pilot source, so none is stated here | https://link.springer.com/journal/11229 (read 2026-12-16) | Current |
+| not stated | Journal | Topical collection (deadline not stated) | Topical collection in progress "Metatheoretical Foundations of Error in Law" — no deadline given in the pilot source, so none is stated here | https://link.springer.com/journal/11229 (read 2026-12-16) | Current |
+| not stated | Journal | Topical collection (deadline not stated) | Topical collection in progress "Conditionals and the Connection Requirement" — no deadline given in the pilot source, so none is stated here | https://link.springer.com/journal/11229 (read 2026-12-16) | Current |
+| not stated | Journal | Topical collection (deadline not stated) | Topical collection in progress "What philosophy can learn from AI: methodological insights from deep learning and Chinese philosophy" — no deadline given in the pilot source, so none is stated here | https://link.springer.com/journal/11229 (read 2026-12-16) | Current |
+
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/15_systemic_risk_breakdown_evaluation.html | submitted: Paper 16 2026-05-18 (SYNT-D-26-01934, desk rejected 2026-05-20); Paper 15 2026-05-22 (SYNT-D-26-01992, desk rejected, no decision date given in the log)
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Overall signal_quality: 4/5.** Layer scores: policy and format 4/5 (journal pages read through archived copies dated 2025-09 to 2026-04, plus two Springer Nature pages read live; the aims page was not archived); soft-metadata counts 3/5 (Crossref counts, keyword-based, but only 55.0% abstract coverage over 2,815 records); experiential 4/5 (APA Journal Survey n=326, accessed 2026-12-16; SciRev n=6 re-verified; publisher-deposited dates for 2,779 accepted articles; first-hand desk-reject accounts in SciRev and Substack).
@@ -329,3 +366,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=326) and APA Blog 99%-with-comments figure accessed 2026-12-16; LetPub direct check 2026-12-16 (header 4 reviews, 1 visible report); experiential signal_quality 3/5 → 4/5 (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — APA n=326 plus SciRev n=6 plus multiple first-hand accounts; LetPub aggregates dropped in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 8 rows — undated journal-level AI note, 2016 editors' statement, guidelines exclusion list, aims-and-scope fit bar, 4 topical collections in progress with no deadline stated); updated ### AI Policy (journal-level AI note vs older guidelines text: conflict, unresolved; publisher rules written separately); added one Frank C. Gahl first-hand report line (2026, 2 submissions, both desk-rejected, public log, unverified) | Muse (Meta), AI-assisted (maintainer-directed) |

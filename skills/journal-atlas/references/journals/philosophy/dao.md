@@ -51,7 +51,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Journal's own older statement: authors normally hear about suitability within two months (Wayback copy dated 2017-05-03, https://web.archive.org/web/20170503180904/https://phil.arts.cuhk.edu.hk/~Dao/oldsite/daosubmissions.htm; older than the current publisher text). APA Journal Survey: average response time 2.8 months over 15 self-reported entries, 2009-2024 (https://apasurvey.philx.org/journals/271) | Self-reported / dated |
+| **Time to first decision** | APA Journal Survey: average response time 2.8 months over 15 self-reported entries, 2009-2024 (https://apasurvey.philx.org/journals/271) | Self-reported / dated |
 | **Time to first review** | Blank. No source found | |
 | **Time to acceptance (total)** | Blank. SciRev lists no reviews (https://scirev.org/reviews/dao/) | |
 | **Time to publication (after acceptance)** | APA Journal Survey: average publication time 13.5 months, same page and caveats (self-reported, small sample, no date split) | Self-reported |
@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes, in the journal's own submission guidelines (https://link.springer.com/journal/11712/submission-guidelines), consistent with the Springer Nature framework (https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation) |
-| **Explicit permission gate?** | No gate. Documentation is required except for copy editing |
-| **Leniency (1-5)** | 4 (language-level help needs no declaration; other use must be documented; same rubric as other entries, scored higher than a blanket disclosure rule) |
-| **Summary** | Language models cannot be authors. Use of a model must be documented in the Methods section, or a suitable alternative part. "AI assisted copy editing" (readability, grammar, spelling, punctuation, tone) need not be declared; generative editorial work and autonomous content creation are outside that exemption; humans stay accountable for the final text. Retrieved 2026-11-23 |
-| **Source URL** | https://link.springer.com/journal/11712/submission-guidelines |
+| **Has journal-specific AI policy?** | No (journal page carries only the publisher's template text) |
+| **Explicit permission gate?** | No gate in the journal text |
+| **Leniency (1-5)** | — (not scored: the journal page and the publisher guidance conflict on copy-editing disclosure; see Summary) |
+| **Summary** | Journal's own rules (guidelines page, https://link.springer.com/journal/11712/submission-guidelines, read 2026-12-16): language models cannot be authors; use of a model must be documented in the Methods section, or a suitable alternative part; "AI assisted copy editing" (readability, grammar, spelling, punctuation, tone) does not need to be declared; humans stay accountable for the final text. Publisher's rules (Springer Nature, current as of 2026-12-16, undated): AI use is governed by risk level (Green/Amber/Red); AI-assisted copy editing **must** be declared, with an AI Use Declaration at the end of the paper; substitutive AI writing is not permitted. **Conflict, unresolved**: the journal page says copy editing need not be declared; the publisher guidance says it must be declared. An author following the journal page would under-disclose by the publisher's current standard. Publisher sources: https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 (both current as of 2026-12-16, undated) |
+| **Source URL** | https://link.springer.com/journal/11712/submission-guidelines ; https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research ; https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 |
 
 ### Preprint Policy
 
@@ -249,6 +249,29 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Open access and cost** | Hybrid; APC 2,390 GBP / 3,290 USD / 2,690 EUR excluding taxes, chosen after acceptance (https://link.springer.com/journal/11712/how-to-publish-with-us); subscription route has no APC |
 | **Declarations** | Competing interests and funding disclosures are required under "Statements and Declarations"; submissions lacking them are returned as incomplete (guidelines page) |
 
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2025-12-10 | Huang Yong (editor-in-chief, founding editor since 2001) | Interview | In a Fudan news profile, the editor states his working principles: he never publishes in *Dao* himself; his students must first publish five or six papers in other English-language journals before submitting to *Dao*; all submissions receive strict anonymous review, even from senior scholars; and he personally invites reviewers by email rather than through an automated system. Stated principles, not verified practice | https://news.fudan.edu.cn/2025/1210/c1247a147732/page.htm, read 2026-12-16 | Current |
+| 2025-12-10 | Huang Yong (editor-in-chief) | Interview | In the same profile, the editor states the journal was founded in 2001 on the principle of equal, creative dialogue between traditions, and the profile characterises it as having grown over 20+ years into the most influential journal in the English-speaking world for non-Western philosophy (the profile's characterisation, not an independent ranking) | https://news.fudan.edu.cn/2025/1210/c1247a147732/page.htm, read 2026-12-16 | Current |
+| Undated | Journal (aims and scope page) | Guidelines | The journal relates Chinese philosophy to other traditions — Western, Islamic, African, Indian, Japanese, Korean — across all subfields, and also publishes theory and methodology of comparative philosophy; it states it is the only journal regularly publishing reviews of books in Chinese and full-length reviews of contemporary Chinese philosophers' works | https://link.springer.com/journal/11712/aims-and-scope, read 2026-12-16 | Current |
+| Undated | Journal (submission guidelines) | Guidelines | Submissions go by email to the editor, not through Editorial Manager; the guidelines encourage electronic submission through email attachments | https://link.springer.com/journal/11712/submission-guidelines, read 2026-12-16 | Current |
+| Undated | Journal (submission guidelines) | Guidelines | Book reviews are normally 1,500–2,000 words; unsolicited reviews are considered but not guaranteed publication; pre-arranged reviews are normally published if revisions are made; Chinese characters (traditional) and hanyu pinyin conventions are required | https://link.springer.com/journal/11712/submission-guidelines, read 2026-12-16 | Current |
+| Undated | Journal (submission guidelines) | Guidelines | If a guest editor authors an article in their own issue or collection, they will not handle its peer review | https://link.springer.com/journal/11712/submission-guidelines, read 2026-12-16 | Current |
+
+Open special issues as of 2026-12-16: none found — no calls-for-papers section on the journal home page (https://link.springer.com/journal/11712, read 2026-12-16).
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **signal_quality (0-5)**: overall 3. Per layer: OpenAlex counts (countries, types, OA status, authorship) 4; keyword counts 2 (only 17.9% of articles have an abstract in OpenAlex and 9.3% of Crossref records, so counts are mostly titles); journal-specific policies and guidelines 4 (live publisher pages read 2026-11-23; journal-owned pages older, 2017 and early 2026 copies); experiential layer 2 (one crowd-sourced survey page, n = 15, self-reported; SciRev empty; bare APA survey rows cap at 2, aligned with Topoi).
@@ -302,7 +325,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 - **Script and citation conventions**: pinyin, traditional characters, family-name-first for Chinese authors, translated titles, and author-date citations with full given names add formatting work (Format).
 - **Length uncertainty**: the live guidelines state no article length limit while the journal's older page said 30 double-spaced pages excluding the bibliography (Format), so a submitting author has to confirm the current expectation.
-- **Time**: the older journal page promises a response within about two months, the self-reported survey gives 2.8 months to first response and 13.5 months to publication (Review Cycle Time); neither is a verified current figure.
+- **Time**: the self-reported survey gives 2.8 months to first response and 13.5 months to publication (Review Cycle Time); neither is a verified current figure.
 - **Open-access cost**: gold open access costs 2,390 GBP / 3,290 USD / 2,690 EUR excluding taxes; the subscription route has no APC (Open Access). Green deposit of the accepted manuscript to a repository waits 12 months, with immediate posting on a personal website allowed (Preprint Policy).
 - **Editor address uncertainty**: the guidelines give the editor's address at one university and the editors page at another (Identity), so confirm the submission route.
 
@@ -342,3 +365,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: LetPub direct check 2026-12-16, 0 reviews; APA n=15 re-verified unchanged; experiential signal_quality 1/5 → 2/5 in revision 3 per Claude review: bare APA survey rows (n=15) cap at 2, aligned with Topoi (APA n=5) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 2/4 — one dated 2025-12-10 Fudan profile interview plus scope/procedure text; 0 open special issues found); rewrote ### AI Policy with the journal's old template text and the current publisher guidance listed separately (conflict, unresolved, on copy-editing disclosure); removed the stale "suitability normally within 2 months" statement — no longer on the live guidelines page (find for "month" returned 0 hits, 2026-12-16). No experiential score, overall signal_quality, or other PR #17 content changed | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |

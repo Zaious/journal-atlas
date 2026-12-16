@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Partly. The journal's guidelines (archive 2024-03-13) state that large language models do not satisfy authorship criteria and that their use should be documented in the Methods section or a suitable alternative part; they also point authors to Springer's policy on generative AI images. Broader rules are Springer Nature's house policy. |
+| **Has journal-specific AI policy?** | No (journal page carries only the publisher's template text) |
 | **Explicit permission gate?** | conditional — use is allowed but must be documented. |
 | **Leniency (1-5)** | 3 |
-| **Summary** | LLMs cannot be authors because accountability cannot be assigned to them; any LLM use is documented in the Methods (journal guidelines, archive 2024-03-13). Springer Nature's page on AI in manuscript preparation (retrieved 2026-11-23: https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation) sorts uses into a low-risk tier (language editing, translation, summarising author-written text; describe the use and confirm accountability), an amber tier (outlines, drafting sections, reference management; label AI-assisted content) and a "not permitted" tier (writing results or discussion independently, producing data or figures as if empirical, listing AI as an author). The journal guideline page is older than this publisher page; check the live page before submitting. |
-| **Source URL** | https://web.archive.org/web/20240313191252/https://link.springer.com/journal/11023/submission-guidelines |
+| **Summary** | Journal page (https://link.springer.com/journal/11023/submission-guidelines, read 2026-12-16; archive copy 2024-03-13): LLMs cannot be authors; LLM use should be documented in the Methods section (or a suitable alternative part); AI-assisted copy editing does NOT need to be declared; human accountability required. Publisher, Springer Nature (https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144, both current as of 2026-12-16, undated): Green/Amber/Red framework; AI-assisted copy editing MUST be declared, with an AI Use Declaration at the end of the paper; substitutive AI writing not permitted. Journal page and publisher guidance disagree on copy-editing disclosure — conflict, unresolved. |
+| **Source URL** | Journal: https://link.springer.com/journal/11023/submission-guidelines (read 2026-12-16; archive 2024-03-13: https://web.archive.org/web/20240313191252/https://link.springer.com/journal/11023/submission-guidelines). Publisher: https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144, both current as of 2026-12-16, undated. |
 
 ### Preprint Policy
 
@@ -242,6 +242,38 @@
 | **Fees and OA** | Hybrid; open access under Open Choice with a Creative Commons Attribution licence and author-retained copyright (guidelines, archive 2024-03-13); the journal's APC page was unreadable (see Open Access). |
 | **Competing interests** | A conflict-of-interest policy applies and a declaration is required (ethics page; guidelines, archive 2024-03-13). |
 
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2017-11-15 | Mariarosaria Taddeo (Editor-in-Chief, since 2016) | Editorial (editor letter) | "Trusting Digital Technologies Correctly" (27(4)): trust is a property of relations that lets agents delegate without supervising; mature information societies are hybrid human-artificial systems in which trusting digital technologies correctly is essential, and getting the level of trust wrong, too little or too much, damages the system (stated stance only) | https://ora.ox.ac.uk/objects/uuid:73516a34-ec67-44c7-ae5b-adbe17214378/files/med8b1a1d2c810eee9a7ab961cd1deb48 (read 2026-12-16); DOI https://doi.org/10.1007/s11023-017-9450-5 | Older (5+ years) |
+| 2017-03-16 | Mariarosaria Taddeo (Editor-in-Chief, since 2016) | Editorial (editor letter) | "Data Philanthropy and Individual Rights" (27(1), pp. 1–5); contents not restated in the pilot report | https://doi.org/10.1007/s11023-017-9429-2 (read 2026-12-16) | Older (5+ years) |
+| 2017-05-23 | Mariarosaria Taddeo (Editor-in-Chief, since 2016) | Editorial (editor letter) | "Cyber Conflicts and Political Power in Information Societies" (27(2), pp. 265–268); contents not restated in the pilot report | https://doi.org/10.1007/s11023-017-9436-3 (read 2026-12-16) | Older (5+ years) |
+| Undated | Editors (aims and scope) | Guidelines | A philosophy journal providing a forum for innovative, well-reasoned, scientifically grounded conceptual analyses at the intersection of cognitive philosophy, logic, epistemology, ethics and computer/data science; welcomes work on the role of digital technologies in understanding cognition, the epistemic status of computer/data science, the moral status of AI agents, and ethical and social implications of digital design and use, from healthcare to defence (stated stance only) | https://www.rosariataddeo.net/portfolio-collections/portfolio (read 2026-12-16) | Current |
+| Undated | Editors (submission guidelines) | Guidelines | Explicit scope exclusion: the journal generally does not publish critiques of articles that have appeared in other journals; it looks with interest at critical replies to articles appearing in Minds and Machines itself and encourages threads of constructive critical discussion | https://link.springer.com/journal/11023/submission-guidelines (read 2026-12-16) | Current |
+
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 1 | verified: no
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Overall signal_quality: 3/5.** Layer scores: policy and format 3/5 (the submission-guidelines copy is dated 2024-03-13, so it can lag the live site; aims copy 2025-09-30; editors copy 2024-03-13); soft-metadata counts 3/5 (Crossref counts, keyword-based, 64.9% abstract coverage over 239 records, so counts are lower bounds); experiential 2/5 (APA Journal Survey n=3, bare survey rows; 小木虫 journal-page ratings n=5; SciRev n=0; no first-hand narrative thread).
@@ -335,3 +367,5 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=3) accessed 2026-12-16; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 1/5 → 2/5 (re-scored 2026-12-16 against the repo signal_quality table; LetPub crowdsourced labels and the APA 0.00% rate dropped in revision 2 — 0 visible reports back the labels, n=3 too small for a rate; 小木虫 wording fixed to distinguish journal-page ratings from forum posts) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added Editorial Statements (2/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); split the combined 2017 editor-letters row into two rows with individual DOIs — "Data Philanthropy and Individual Rights" 10.1007/s11023-017-9429-2 and "Cyber Conflicts and Political Power in Information Societies" 10.1007/s11023-017-9436-3; the DOI previously cited on that row, 10.1007/s11023-017-9450-5, is the "Trusting Digital Technologies Correctly" letter and is now cited on that row | Muse (Meta), AI-assisted (maintainer-directed) |

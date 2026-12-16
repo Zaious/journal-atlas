@@ -81,8 +81,8 @@
 | **Has journal-specific AI policy?** | Yes, partly: the aims page and the title-page section of the submission guidelines carry journal wording on LLM use, on top of the Springer Nature publisher policy (retrieved 2026-11-23) |
 | **Explicit permission gate?** | Conditional: no prior-permission step; LLM use for tasks other than grammar and translation is "strongly discouraged" by the journal, and Springer Nature lists generating results or scientific claims independently as not permitted |
 | **Leniency (1-5)** | 2 (the earlier 3 rested on the publisher-level text alone; the journal's own "strongly discouraged" wording is stricter) |
-| **Summary** | Journal pages (https://link.springer.com/journal/146/submission-guidelines and https://link.springer.com/journal/146/aims-and-scope): LLMs cannot be authors; LLM use should be documented in the Methods section (or a suitable alternative section); "AI assisted copy editing" of human-written text need not be declared; LLM use beyond grammar and translation is strongly discouraged. Publisher (https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation, retrieved 2026-11-23): risk-tiered, green for grammar, language, translation and summarising author text; amber for outlines or drafting from author input, to be labelled and described; red (not permitted) for independently writing results or discussion and generating claims. Reviewers must not upload manuscripts to AI tools (earlier pass, Springer Nature editorial policies). |
-| **Source URL** | https://link.springer.com/journal/146/submission-guidelines |
+| **Summary** | Journal pages (https://link.springer.com/journal/146/submission-guidelines and https://link.springer.com/journal/146/aims-and-scope, read 2026-12-16): LLMs cannot be authors; LLM use should be documented in the Methods section (or a suitable alternative section); "AI assisted copy editing" of human-written text need not be declared. Journal-specific rule: LLM use for tasks other than grammar and translation is strongly discouraged — binding force unclear, since the wording is "strongly discouraged", not "prohibited"; this goes further than the publisher's Amber treatment of drafting and structuring uses. Publisher, Springer Nature (https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144, both current as of 2026-12-16, undated): risk-tiered, green for grammar, language, translation and summarising author text; amber for outlines or drafting from author input, to be labelled and described; red (not permitted) for independently writing results or discussion and generating claims; AI-assisted copy editing MUST be declared, with an AI Use Declaration at the end of the paper. Journal page and publisher guidance disagree on copy-editing disclosure — conflict, unresolved. Reviewers must not upload manuscripts to AI tools (earlier pass, Springer Nature editorial policies). |
+| **Source URL** | Journal: https://link.springer.com/journal/146/submission-guidelines (read 2026-12-16). Publisher: https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144, both current as of 2026-12-16, undated. |
 
 ### Preprint Policy
 
@@ -241,6 +241,36 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 - Independent-scholar rules: for unaffiliated authors the journal records only city and country of residence, not an email address, unless requested (submission guidelines); no other rule on independent scholars was stated.
 - Single-author acceptance and OPSEC-related rules: not stated on any page read; the earlier "Very common" and "High" ratings had no source and are dropped.
 
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-10 | Jeffrey White, John Seberger and Paul Hayes (editors) | Editorial | 40th-anniversary editorial "Human-centered systems versus the machine" (DOI 10.1007/s00146-026-03388-w): AI research has drifted from prosocial origins into a technology-driven commercial enterprise; contrasts a human-centred tradition, where a technology must pass both technical feasibility and social desirability, with a machine-centred model, where products are built for markets and effects assessed afterwards; closes by inviting contributions that repurpose technologies toward the human-centred tradition (stated stance only) | https://scienmag.com/forty-years-on-human-centered-ai-faces-off-against-the-machine/ (read 2026-12-16) | Current |
+| 2025-03-01 | Karamjit S. Gill (Founding Editor-in-Chief) | Editorial | "The end AI innocence: genie is out of the bottle" (40:257–261): a tribute to Richard Ennals of the founding editorial team; argues AI has left the laboratory, the atmosphere has shifted from exploration to exploitation, and the journal's challenge is how AI can be rescued from commercialism through public debate, action research and attention to tacit knowledge; closes by saying the journal cannot stand on the sidelines and must act as a participant in change (stated stance only) | https://link.springer.com/content/pdf/10.1007/s00146-025-02267-0.pdf (read 2026-12-16) | Current |
+| Undated | Editors (submission guidelines) | Guidelines | Article-type quality bars: research articles must be strictly focused, academically coherent, theoretically grounded, methodologically sound and empirically strong, and make a significant contribution to knowledge; Open Forum pieces must treat controversial themes with balance, nuance and informed scholarship; Curmudgeon Corner is a short opinionated letter (no abstract or keywords, max 3 references, max 2 co-authors), reviewed by the Editorial Board (stated stance only) | https://link.springer.com/journal/146/submission-guidelines (read 2026-12-16) | Current |
+
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html | public: yes | submissions: 3 | verified: no | also: https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html; https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html
+
 ### AI-Research Notes (supplementary AI research, 2026-07-13; updated 2026-11-23)
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` after the 2026-11-23 pass: **4/5** (was 2/5): journal pages were read directly this time; per layer: policy 4, format 4, methodological counts 3 (titles/abstracts, abstracts for about 40% of records), reviewer pool 4 (board page counted), experiential 2 (one SciRev review, n=1; APA n=1; LetPub 2 reviews verified, neither giving a usable time).
@@ -337,3 +367,4 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: LetPub count of 2 verified at the direct source 2026-12-16; APA Journal Survey n=1 noted as a dated check only; experiential signal_quality 1/5 → 2/5 (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — isolated single reports, no source kind with n≥5) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added Editorial Statements (3/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |

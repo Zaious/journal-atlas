@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Partly. The guidelines (archive 2026-02-28) state that large language models do not satisfy authorship criteria, that LLM use should be documented in the Methods section or a suitable alternative part, and that "AI assisted copy editing" for readability, grammar and style does not need to be declared, while human accountability for the final text is always required. Broader rules are Springer Nature's house policy. |
+| **Has journal-specific AI policy?** | No (journal page carries only the publisher's template text) |
 | **Explicit permission gate?** | conditional — use is allowed but must be documented, except copy editing. |
 | **Leniency (1-5)** | 3 |
-| **Summary** | LLM use is documented in the Methods; copy editing is exempt from declaration (journal guidelines, archive 2026-02-28). Springer Nature's page on AI in manuscript preparation (retrieved 2026-11-23: https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation) sorts uses into a low-risk tier (language editing, translation, summarising author-written text), an amber tier (outlines, drafting sections, reference management; label AI-assisted content) and a "not permitted" tier (writing results or discussion independently, listing AI as an author, producing data or figures as if empirical). |
-| **Source URL** | https://web.archive.org/web/20260228022158/https://link.springer.com/journal/13347/submission-guidelines |
+| **Summary** | Journal page (https://link.springer.com/journal/13347/submission-guidelines, read 2026-12-16; archive copy 2026-02-28): LLMs cannot be authors; LLM use should be documented in the Methods section (or a suitable alternative part); AI-assisted copy editing does NOT need to be declared; human accountability for the final text is always required. Publisher, Springer Nature (https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144, both current as of 2026-12-16, undated): Green/Amber/Red framework; AI-assisted copy editing MUST be declared, with an AI Use Declaration at the end of the paper; substitutive AI writing not permitted. Journal page and publisher guidance disagree on copy-editing disclosure — conflict, unresolved. |
+| **Source URL** | Journal: https://link.springer.com/journal/13347/submission-guidelines (read 2026-12-16; archive 2026-02-28: https://web.archive.org/web/20260228022158/https://link.springer.com/journal/13347/submission-guidelines). Publisher: https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144, both current as of 2026-12-16, undated. |
 
 ### Preprint Policy
 
@@ -244,6 +244,41 @@
 | **Fees and OA** | Hybrid; open access under Open Choice with a Creative Commons licence and author-retained copyright (guidelines, archive 2026-02-28); the journal's APC page was not read. |
 | **Competing interests** | A competing-interests declaration is required in the Statements and Declarations section (guidelines, archive 2026-02-28). |
 
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: 4/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2013–2026 | Luciano Floridi (Editor-in-Chief) | Editorial (series) | Standing "Editor Letters" series: 61 pieces by Floridi as EIC, an unusually thick editorial-voice corpus for a philosophy journal | https://link.springer.com/collections/fdcghadcai (read 2026-12-16) | Current |
+| 2026-02-19 | Luciano Floridi (Editor-in-Chief) | Editorial (Editor Letter) | Most recent Editor Letter in the series, on seeing intelligent consciousness where there is none | https://link.springer.com/collections/fdcghadcai (read 2026-12-16) | Current |
+| 2026-09-01 | Luciano Floridi (Editor-in-Chief) | Editorial | "AI and the Future of Publishing: Not Detection, but Answerability" (39:129): publishing's real test is who can answer for a text's claims, not who or what produced it; detection, declaration and watermarking are unreliable as authorship tests and risk penalising non-native English writers; editorial LLMs should sit in the workflow only as recommenders, subject to audit, appeal and override, with editors themselves answerable (stated stance only) | https://link.springer.com/article/10.1007/s13347-026-01148-8 (read 2026-12-16) | Current |
+| 2026-10-14 | Luciano Floridi (Editor-in-Chief) | Editorial (Editor Letter) | "Everything but the Signature: A Proposal for AI-Born Journals": proposes a new class of journals where AI absorbs delegable infrastructure labour while a named editor's answerability for what is published remains irreducible; offers Philosophy & Technology itself as a candidate for a controlled experiment, results to be reported in the journal (stated stance only) | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6992158 (read 2026-12-16) | Current |
+| Undated | Editor-in-Chief (per peer-review procedures) | Guidelines | The Editor-in-Chief does not publish original research articles in the journal; board-member submissions go to double-blind review and are not handled by the submitting author | https://link.springer.com/journal/13347 (read 2026-12-16) | Current |
+| Undated | Editors (aims and scope) | Guidelines | Welcomes high-quality submissions regardless of tradition, school or disciplinary background; aims to publish the best research wherever philosophy and technology meet, presented free of unnecessary technicality but faithful to technical content, identifying problems and proposing constructive solutions (stated stance only) | https://link.springer.com/journal/13347 (read 2026-12-16) | Current |
+| Ongoing | Editors | Special issue CFP (deadline ongoing) | Open collection "Digital Ethics Symposium 2026": papers from the Digital Ethics Center Symposium, 16 Oct 2026 | https://link.springer.com/journal/13347/collections (read 2026-12-16) | Current |
+| Ongoing | Editors | Special issue CFP (deadline ongoing) | Open collection "Editorial Critical Perspectives": invitation-only forum for rapid interventions on emerging digital-society issues, from the editorial board and leading scholars; replies welcome; authors may contact the EIC | https://link.springer.com/journal/13347/collections (read 2026-12-16) | Current |
+
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: rejected | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/07_verification_architecture_of_institutions.html | public: yes | submissions: 2 | verified: no | decisions: desk rejected 2026-03-27 (PHTE-D-26-00403); rejected 2026-05-28 (PHTE-D-26-00892)
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-02-28, aims 2025-11-10, editors page copy 2024-01-06 and so possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 54.8% abstract coverage over 784 records, so counts are lower bounds); experiential 3/5 (APA Journal Survey n=6, accessed 2026-12-16; one first-hand timeline; SciRev 0 reviews displayed; no desk-reject rate published).
@@ -336,3 +371,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=6) accessed 2026-12-16; SciRev page found at correct slug, 0 reviews displayed; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 1/5 → 3/5 (re-scored 2026-12-16 against the repo signal_quality table in docs/ATLAS_V2_DESIGN.md; score confirmed — APA n=6 plus one first-hand timeline) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added Editorial Statements (4/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
