@@ -242,7 +242,7 @@ def test_aggregate_ai_research_line_is_not_an_experiential_score():
 
 
 def test_first_hand_reports_section_counts_toward_the_score():
-    items = "\n".join(f"- year: 2026 | role: author | outcome: accepted | reporter: @r{i} | public: yes"
+    items = "\n".join(f"- year: 2026 | role: author | outcome: accepted | reporter: @r{i} | via: contributor | public: yes"
                       for i in range(5))
     content = (_overall("experiential 5/5 (first-hand reports below; SciRev n=0)")
                + "\n### First-hand reports\n" + items + "\n")
@@ -317,12 +317,12 @@ def _reports(*lines: str) -> str:
     return "\n### First-hand reports\n" + "\n".join(lines) + "\n\n### Next section\n"
 
 
-_GOOD = "- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl (public log) | public: yes"
+_GOOD = "- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl (public log) | via: public log https://example.org/log | public: yes"
 
 
 def test_well_formed_first_hand_items_pass():
     content = _reports(_GOOD + " | submissions: 3",
-                       "- year: 2025 | role: reviewer | outcome: accepted | reporter: @someone | public: yes")
+                       "- year: 2025 | role: reviewer | outcome: accepted | reporter: @someone | via: contributor | public: yes")
     assert lint_content.check_first_hand_items(content) == []
 
 
@@ -347,7 +347,7 @@ def test_indented_or_free_text_items_are_flagged():
 def test_missing_fields_and_bad_submission_count_are_flagged():
     content = _reports("- year: 2026 | role: author | outcome: desk rejection | submissions: three")
     problems = lint_content.check_first_hand_items(content)
-    assert any("reporter, public" in p for p in problems)
+    assert any("reporter, via, public" in p for p in problems)
     assert any("whole number" in p for p in problems)
 
 
@@ -363,6 +363,25 @@ def test_five_reporters_still_reach_the_top_band():
     content = _overall("experiential 5/5 (first-hand reports below)") + _reports(*items)
     assert lint_content.check_experiential_score_backed(content) == []
 
+
+
+def test_via_must_be_contributor_or_a_public_log_url():
+    content = _reports(_GOOD.replace("public log https://example.org/log", "twitter"),
+                       _GOOD.replace("Frank C. Gahl (public log)", "@x").replace(
+                           "public log https://example.org/log", "public log (no link)"))
+    problems = lint_content.check_first_hand_items(content)
+    assert len(problems) == 2 and all("via must be" in p for p in problems)
+
+
+def test_first_hand_kinds_tell_contributor_from_public_log():
+    from fit_score import first_hand_kinds, has_first_hand_report
+    contributor = _GOOD.replace("Frank C. Gahl (public log)", "@x").replace(
+        "public log https://example.org/log", "contributor")
+    assert first_hand_kinds(_reports(_GOOD)) == {"public_log"}
+    assert first_hand_kinds(_reports(_GOOD, contributor)) == {"public_log", "contributor"}
+    assert first_hand_kinds("Desk reject in 6 days (personal experience 2026).") == {"contributor"}
+    # A line without a valid via is not counted anywhere; the lint flags it.
+    assert not has_first_hand_report(_reports(_GOOD.replace("public log https://example.org/log", "twitter")))
 
 # --- Check 8: editorial statements on their own 0-4 scale
 

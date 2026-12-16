@@ -170,9 +170,11 @@ def test_coverage_reports_tier_totals_and_a_dated_human_evidence_record(client):
         key: sum(f[key] for f in body["fields"]) for key in ("tier1", "tier2", "ai")}
     assert sum(body["tiers"].values()) == body["total"]
     human = body["human_evidence"]
-    # Not derivable from the files, so it must at least say when it was last
-    # written down: a bare 0 reads as live.
-    assert human["first_hand_reports"] >= 0 and human["external_contributors"] >= 0
+    # First-hand counts are read off the entries; the public-log ones are a
+    # subset. Outside contributors are not derivable from the files, so that
+    # count must at least say when it was last written down.
+    assert 0 <= human["first_hand_public_log"] <= human["first_hand_reports"] <= body["total"]
+    assert human["external_contributors"] >= 0
     assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", human["recorded"])
 
 

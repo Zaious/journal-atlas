@@ -56,6 +56,7 @@ def compute() -> dict[str, int]:
     fields: set[str] = set()
     philosophy: Counter[str] = Counter()
     first_hand = 0
+    first_hand_public_log = 0
     for path in JOURNALS.rglob("*.md"):
         if path.name == "TEMPLATE.md":
             continue
@@ -70,7 +71,9 @@ def compute() -> dict[str, int]:
             fields.add(rel.split("/")[0])
         if rel == "philosophy":
             philosophy[tier] += 1
-        first_hand += bool(fit_score.has_first_hand_report(text))
+        kinds = fit_score.first_hand_kinds(text)
+        first_hand += bool(kinds)
+        first_hand_public_log += "public_log" in kinds
     return {
         "total": sum(tiers.values()),
         "journals": kind["journal"],
@@ -84,6 +87,7 @@ def compute() -> dict[str, int]:
         "estimated_journals": by_tier_kind[("Estimated", "journal")],
         "estimated_conferences": by_tier_kind[("Estimated", "conference")],
         "first_hand": first_hand,
+        "first_hand_public_log": first_hand_public_log,
         "philosophy": sum(philosophy.values()),
         "philosophy_ai": philosophy["AI-Researched"],
         "philosophy_sourced": philosophy["Sourced"],

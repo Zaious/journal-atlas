@@ -33,9 +33,10 @@ Checks:
      or query_journals.py would read as the value.
   7. **First-hand reports, one reporter one item.** Each item under
      `### First-hand reports` is one line, `- year: ... | role: ... | outcome:
-     ... | reporter: ... | public: ...`, and a reporter appears once (several
-     submissions go in `submissions: N`). Check 5 counts reporters, so one
-     person's ten submissions are n=1, not n=10.
+     ... | reporter: ... | via: ... | public: ...`, and a reporter appears
+     once (several submissions go in `submissions: N`). Check 5 counts
+     reporters, so one person's ten submissions are n=1, not n=10. `via` is
+     `contributor` or `public log <URL>`.
   8. **Editorial statements score on its own 0-4 scale.** What an editor
      says is not what a journal does, so the score of `### Editorial
      Statements` stops at 4 and is written as N/4, never N/5.
@@ -192,8 +193,7 @@ _COUNT_AFTER = re.compile(
     r"^[^;()]{0,40}?(?:\bn\s*=\s*(\d[\d,]*)|\b(\d[\d,]*)\s+(?:visible\s+)?(?:reviews?|reports?|ratings?|responses?)\b)",
     re.IGNORECASE)
 _COUNT_BEFORE = re.compile(r"\b(\d[\d,]*|no|zero|one|two|three|four|five)\s+$", re.IGNORECASE)
-_FIRST_HAND_SECTION_ITEM = re.compile(r"^-\s*year:\s*(?:19|20)\d\d\b", re.IGNORECASE)
-FIRST_HAND_FIELDS = ("year", "role", "outcome", "reporter", "public")
+FIRST_HAND_FIELDS = ("year", "role", "outcome", "reporter", "via", "public")
 _SCORE_EXCEPTION = re.compile(r"<!--\s*lint-exception:\s*experiential-score:\s*(\S.{19,}?)\s*-->", re.DOTALL)
 FIRST_HAND_N_FOR_TOP_BAND = 5
 DISCUSSION_N_FOR_MIDDLE_BAND = 2
@@ -364,61 +364,42 @@ def check_no_value_cell_not_read(content: str) -> list[str]:
 
 # --- Check 7: first-hand reports, one line per reporter
 
-def _first_hand_lines(content: str) -> list[str]:
-    section = fit_score._extract_subsection(content, "First-hand reports") or ""
-    return [line for line in section.splitlines() if re.match(r"^\s*[-*+]\s", line)]
-
-
-def _fields(line: str) -> dict[str, str]:
-    fields = {}
-    for part in line.lstrip("-*+ ").split("|"):
-        key, sep, value = part.partition(":")
-        if sep:
-            fields[key.strip().lower()] = value.strip()
-    return fields
-
-
-def _reporter_key(value: str) -> str:
-    return re.sub(r"\s+", " ", value.strip().lstrip("@").casefold())
-
-
-def first_hand_items(content: str) -> list[dict[str, str]]:
-    """The items under ### First-hand reports, as field dicts; 'reporter' is
-    normalised (case, '@', spacing) so the same person compares equal."""
-    items = []
-    for line in _first_hand_lines(content):
-        if _FIRST_HAND_SECTION_ITEM.match(line):
-            fields = _fields(line)
-            if fields.get("reporter"):
-                fields["reporter"] = _reporter_key(fields["reporter"])
-            items.append(fields)
-    return items
+# The parser lives in fit_score.py, which the counts (sync_counts.py, the
+# demo API) also read, so the lint and the published numbers see the same items.
+first_hand_items = fit_score.first_hand_items
 
 
 def check_first_hand_items(content: str) -> list[str]:
-    """Each first-hand report is one line with the five fields, one per reporter.
+    """Each first-hand report is one line with the six fields, one per reporter.
 
     2026-12-16: a public submission log listed one author's three
     submissions to the same journal; written as three items, check 5 would
-    have counted three reports where there is one person.
+    have counted three reports where there is one person. The same day `via`
+    was added, so a report quoted from an author's public log can be told
+    apart from one a contributor wrote here.
     """
     problems, seen = [], {}
-    for line in _first_hand_lines(content):
-        if not _FIRST_HAND_SECTION_ITEM.match(line):
+    for line in fit_score.first_hand_lines(content):
+        if not fit_score.FIRST_HAND_ITEM.match(line):
             problems.append(
                 f"First-hand reports: {line.strip()[:80]!r} is not a report line. Write each report as one "
                 "unindented line, '- year: YYYY | role: author | outcome: desk rejection | reporter: <who> "
-                "| public: yes', with any further detail as more '| key: value' fields on that line.")
+                "| via: contributor | public: yes', with any further detail as more '| key: value' fields "
+                "on that line.")
             continue
-        fields = _fields(line)
+        fields = fit_score.report_fields(line)
         missing = [f for f in FIRST_HAND_FIELDS if not fields.get(f)]
         if missing:
             problems.append(f"First-hand reports: {line.strip()[:80]!r} lacks {', '.join(missing)}.")
+        if fields.get("via") and fit_score.via_kind(fields["via"]) is None:
+            problems.append(
+                f"First-hand reports: via must be 'contributor' (the reporter wrote it here) or "
+                f"'public log <URL>' (quoted from the author's own public submission log), got {fields['via']!r}.")
         n = fields.get("submissions")
         if n is not None and not re.fullmatch(r"[1-9]\d*", n):
             problems.append(f"First-hand reports: submissions must be a whole number, got {n!r}.")
         if fields.get("reporter"):
-            key = _reporter_key(fields["reporter"])
+            key = fit_score.reporter_key(fields["reporter"])
             seen[key] = seen.get(key, 0) + 1
     for key, count in seen.items():
         if count > 1:

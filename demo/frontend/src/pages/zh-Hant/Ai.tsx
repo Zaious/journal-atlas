@@ -22,7 +22,7 @@ export default function Ai() {
       </p>
 
       <section>
-        <h2>目前還沒有條目記錄的事</h2>
+        <h2>第一手報告</h2>
         <p className="callout">
           {coverage
             ? coverage.human_evidence

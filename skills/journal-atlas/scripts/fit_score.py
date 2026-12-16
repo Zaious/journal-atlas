@@ -722,9 +722,74 @@ FIRST_HAND_MARKERS = (
 )
 
 
+# The structured section, one line per reporter (TEMPLATE.md, "### First-hand
+# reports"). `via` says how the report reached the Atlas: the reporter wrote it
+# here themself ("contributor"), or it is quoted from a submission log the
+# author keeps in public ("public log <URL>"). Both are first-hand; nobody here
+# has checked either, so they are counted apart, not ranked.
+FIRST_HAND_ITEM = re.compile(r"^-\s*year:\s*(?:19|20)\d\d\b", re.IGNORECASE)
+VIA_CONTRIBUTOR = "contributor"
+VIA_PUBLIC_LOG = re.compile(r"public log\s+https?://\S+", re.IGNORECASE)
+
+
+def first_hand_lines(content: str) -> list[str]:
+    """Every list line under ### First-hand reports, well-formed or not."""
+    section = _extract_subsection(content, "First-hand reports") or ""
+    return [line for line in section.splitlines() if re.match(r"^\s*[-*+]\s", line)]
+
+
+def report_fields(line: str) -> dict[str, str]:
+    """'- year: 2026 | role: author | ...' -> {'year': '2026', 'role': 'author', ...}."""
+    fields = {}
+    for part in line.lstrip("-*+ ").split("|"):
+        key, sep, value = part.partition(":")
+        if sep:
+            fields[key.strip().lower()] = value.strip()
+    return fields
+
+
+def reporter_key(value: str) -> str:
+    """The same person compares equal across case, '@' and spacing."""
+    return re.sub(r"\s+", " ", value.strip().lstrip("@").casefold())
+
+
+def first_hand_items(content: str) -> list[dict[str, str]]:
+    """The well-formed report lines, as field dicts with 'reporter' normalised."""
+    items = []
+    for line in first_hand_lines(content):
+        if FIRST_HAND_ITEM.match(line):
+            fields = report_fields(line)
+            if fields.get("reporter"):
+                fields["reporter"] = reporter_key(fields["reporter"])
+            items.append(fields)
+    return items
+
+
+def via_kind(value: str | None) -> str | None:
+    """'contributor', 'public_log', or None for a missing or malformed via."""
+    value = (value or "").strip()
+    if value.lower() == VIA_CONTRIBUTOR:
+        return "contributor"
+    if VIA_PUBLIC_LOG.fullmatch(value):
+        return "public_log"
+    return None
+
+
+def first_hand_kinds(content: str) -> set[str]:
+    """How the entry's first-hand reports reached the Atlas: a subset of
+    {'contributor', 'public_log'}. The older free-text markers count as
+    'contributor': the contribution skill writes them for the person it is
+    interviewing."""
+    kinds = {via_kind(item.get("via")) for item in first_hand_items(content)} - {None}
+    if any(m.search(content) for m in FIRST_HAND_MARKERS):
+        kinds.add("contributor")
+    return kinds
+
+
 def has_first_hand_report(content: str) -> bool:
-    """True if the entry text carries a contributor-attributed first-hand report."""
-    return any(m.search(content) for m in FIRST_HAND_MARKERS)
+    """True if the entry carries a first-hand report, from a contributor or
+    quoted from an author's public submission log."""
+    return bool(first_hand_kinds(content))
 
 
 def detect_tier(content: str) -> str:
