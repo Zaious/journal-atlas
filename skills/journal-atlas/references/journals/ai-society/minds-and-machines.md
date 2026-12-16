@@ -52,7 +52,7 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Journal's own median: 45 days (journal page, archive 2026-05-21: https://web.archive.org/web/20260521202358/https://link.springer.com/journal/11023). A search-engine summary of the live page quoted 27 days in the same retrieval round; that figure was not read on the page itself and is recorded as secondary, unverified. | Self-reported; the page does not define the measure |
-| **Time to first review** | SciRev: 0 reviews for this journal (https://scirev.org/journal/minds-and-machines/, retrieved 2026-11-23). The APA Journal Survey list (https://apasurvey.philx.org/journals?page=2) does not include the journal. | No user-reported figure exists on the sources checked |
+| **Time to first review** | SciRev: 0 reviews for this journal (https://scirev.org/journal/minds-and-machines/, re-checked 2026-12-16; 0 reviews displayed). The APA Journal Survey lists the journal (accessed 2026-12-16): n=3 surveys; overall acceptance 0.00% (survey respondents only, n=3 — too small to support any acceptance-rate claim on its own); avg response 2.5 months; avg publication time not given; avg 2 reviewers. Source: https://apasurvey.philx.org/?direction=asc&from_year&minimum_survey_count=1&order=name&page=4 | No user-reported figure exists on the sources checked |
 | **Time to acceptance (total)** | Crossref publication-history dates, n=229 accepted articles with both dates (published 2021-01 to 2026-11-23): received to accepted median 221 days (interquartile range 153 to 313; range 2 to 779). By publication year: 2021 median 187 (n=24); 2022 230 (n=31); 2023 207 (n=32); 2024 260.5 (n=48); 2025 173 (n=47); 2026 273 (n=47). | https://api.crossref.org/journals/1572-8641 |
 | **Time to publication (after acceptance)** | Crossref dates, n=231: accepted to first online median 22 days (interquartile range 15 to 34). | Online publication date |
 
@@ -209,7 +209,7 @@
 - Editors page of archive 2024-03-13: one Editor-in-Chief (Oxford Internet Institute) and 19 board members; the affiliations given are 12 in the USA, 3 in Germany, 2 in the UK, 1 in New Zealand and 1 in Portugal (my reading of the listed institutions). https://web.archive.org/web/20240313191616/https://link.springer.com/journal/11023/editors
 - The page does not state how many reviewers read a manuscript, nor whether the board members act as reviewers. Editor disclosures: editors with a competing interest "may be excluded" from handling a manuscript (guidelines, archive 2024-03-13).
 - Observed output (OpenAlex-derived spine, 2026-07-13): the top topics are computability and logic, philosophy of science, embodied and extended cognition, and ethics of AI, which indicates the subject areas reviewers are drawn from.
-- Reviewer behaviour itself (tone, competence variance, quantitative bias) is not observable from public pages; SciRev holds 0 reviews and the APA Journal Survey does not list the journal.
+- Reviewer behaviour itself (tone, competence variance, quantitative bias) is not observable from public pages; SciRev holds 0 reviews as read 2026-12-16 and the APA Journal Survey lists the journal with n=3 surveys (see Review Cycle Time).
 
 ### Sensitive Topics
 
@@ -244,7 +244,7 @@
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**Overall signal_quality: 3/5.** Layer scores: policy and format 3/5 (the submission-guidelines copy is dated 2024-03-13, so it can lag the live site; aims copy 2025-09-30; editors copy 2024-03-13); soft-metadata counts 3/5 (Crossref counts, keyword-based, 64.9% abstract coverage over 239 records, so counts are lower bounds); experiential 1/5 (journal median only, Crossref-derived dates, SciRev n=0, APA Journal Survey does not list the journal, no first-hand reports).
+**Overall signal_quality: 3/5.** Layer scores: policy and format 3/5 (the submission-guidelines copy is dated 2024-03-13, so it can lag the live site; aims copy 2025-09-30; editors copy 2024-03-13); soft-metadata counts 3/5 (Crossref counts, keyword-based, 64.9% abstract coverage over 239 records, so counts are lower bounds); experiential 3/5 (APA Journal Survey n=3, LetPub crowdsourced aggregates, 小木虫 n=5 ratings; SciRev n=0; no first-hand narrative thread).
 
 **Method note:** the live OpenAlex API was out of budget on 2026-11-23 (HTTP 429, daily budget used). All keyword counts therefore use Crossref-deposited records, not OpenAlex. A first Crossref query filtered by the print ISSN returned only 81 records (deposits under the print ISSN stop in 2024); the final counts use the electronic ISSN route and 248 records. The spine snapshot of 2026-07-13 supplies the OpenAlex-derived metrics. Counts come from regex matching on title plus abstract; several families are broad (for example "empirical", "power", "environment" were not used in the tables because they proved noisy).
 
@@ -274,8 +274,8 @@
 
 **Cross-language and experiential checks performed:**
 - SciRev: page exists, 0 reviews (https://scirev.org/journal/minds-and-machines/, retrieved 2026-11-23).
-- APA Journal Survey (https://apasurvey.philx.org/journals and ?page=2): journal not listed; the list appears to include only journals with at least 10 survey rows.
-- LetPub: a search through the site's selector page returned no entry for this journal (dynamic page, not conclusive); 0 results read.
+- APA Journal Survey: listed, n=3, avg response 2.5 months, overall acceptance 0.00% (survey respondents, n=3); the earlier note that the list "appears to include only journals with at least 10 survey rows" was incorrect and is struck. Source: https://apasurvey.philx.org/?direction=asc&from_year&minimum_survey_count=1&order=name&page=4 (accessed 2026-12-16).
+- LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/5899; 0 Review(s) shown, but the page displays crowdsourced aggregates — Average Peer Review: ">12 Week(s), or Invited contributions" and Competitiveness: "Easy" (both marked "*Crowdsourced data" by LetPub; no individual report backs them, so treat as a second-hand aggregate, not first-hand evidence).
 - 小木虫 (muchong) and 知乎: a search for the journal name with 审稿, 周期, 投稿经验 returned 0 posts about this journal; it returned only journal-information sites.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: search for submission, review and desk-reject experience returned 0 relevant threads.
@@ -333,3 +333,4 @@
 | 2026-11-23 | Second verifier corrections: the argument-driven-wording share (64 of 155) now states its regex (word-boundary form of the earlier unrecorded pattern; the narrower description-only regex gives 45, 29.0%); score 3 unchanged | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=3) accessed 2026-12-16; LetPub direct check 2026-12-16 (0 reviews; crowdsourced aggregates ">12 weeks / Easy"); experiential signal_quality 1/5 → 3/5 | AI-assisted (maintainer-directed) |

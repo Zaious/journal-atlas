@@ -243,7 +243,7 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13; updated 2026-11-23)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` after the 2026-11-23 pass: **4/5** (was 2/5): journal pages were read directly this time; per layer: policy 4, format 4, methodological counts 3 (titles/abstracts, abstracts for about 40% of records), reviewer pool 4 (board page counted), experiential 1 (one SciRev review).
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` after the 2026-11-23 pass: **4/5** (was 2/5): journal pages were read directly this time; per layer: policy 4, format 4, methodological counts 3 (titles/abstracts, abstracts for about 40% of records), reviewer pool 4 (board page counted), experiential 2 (one SciRev review, n=1; APA n=1; LetPub 2 reviews verified, neither giving a usable time).
 
 **AI-research finding (positioning — what the journal accepts now):** the aims page covers the societal, cultural, cognitive, economic, ethical and philosophical implications of AI and ICT; 2024 articles on generative AI and authorship (e.g. DOIs 10.1007/s00146-024-02081-0 and 10.1007/s00146-024-02174-w) were recorded by the earlier pass.
 
@@ -259,7 +259,7 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 - https://www.springernature.com/gp/open-research/policies/journal-policies
 - https://scirev.org/journal/ai-and-society/ and https://scirev.org/reviews/ai-and-society/
 - Crossref `works` filtered by ISSN 0951-5666 (2,232 articles, 2021-01-01 to 2026-11-23); OpenAlex source record S4210190517
-- https://en.wikipedia.org/wiki/AI_%26_Society, https://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=13257&xuanxiangk_id=2 (earlier pass)
+- https://en.wikipedia.org/wiki/AI_%26_Society, https://www.letpub.com/journal-selector/journal/13257 (accessed 2026-12-16; 2 reviews, no time/acceptance values)
 
 **Fields with no evidence:**
 - Acceptance and desk-rejection rates: not published; SciRev has n/a for immediate rejection.
@@ -271,7 +271,8 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 
 **Cross-language checks performed:**
 - 知乎 / 小木虫 / fabiao: earlier pass found only general SCI-partition pages, 0 review-experience threads; a 2026-11-23 search combining English and 审稿/投稿经验 terms returned no Chinese-language submission reports.
-- LetPub: earlier pass found empty speed and acceptance fields with a count of 2 submission-experience entries whose text was not shown.
+- LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/13257; 2 Review(s) shown — the earlier count of 2 is now verified at the direct source. No Average Peer Review or Competitiveness value is displayed. The two reports are: (1) 2024-03-27, status N/A, asking whether the journal charges a publication fee (no duration, no outcome); (2) 2023-08-09, status Accepted, reporting a fast review of good quality (no specific duration given). Neither report gives a usable review time.
+- APA Journal Survey (accessed 2026-12-16): listed, n=1 survey; overall acceptance 100.00% (survey respondents, n=1); avg response 1 month; avg publication time not given; avg 1 reviewer. Source: https://apasurvey.philx.org/?direction=asc&from_year&minimum_survey_count=1&order=name — n=1 is too small to bake as a rate; recorded here as a dated check only, not as an acceptance figure.
 - Reddit r/AskAcademia: earlier pass 0 results.
 - SciRev: 1 review.
 
@@ -334,3 +335,4 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Pilot batch 1 bake-in: LetPub count of 2 verified at the direct source 2026-12-16; APA Journal Survey n=1 noted as a dated check only; experiential signal_quality 1/5 → 2/5 | AI-assisted (maintainer-directed) |

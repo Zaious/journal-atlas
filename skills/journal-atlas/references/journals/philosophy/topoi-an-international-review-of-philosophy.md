@@ -39,7 +39,7 @@
 | **h-index** | 78 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.75 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Not published by the journal. Survey respondents (APA Journal Survey, accessed 2026-12-16): overall acceptance 60.00%, survey-defined, n=5 — too small to support a standalone acceptance-rate claim. Source: https://apasurvey.philx.org/journals/1101 | Survey respondents, n=5 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [149/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,10 +47,10 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
-| **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
-| **Time to publication (after acceptance)** | *(pending)* | |
+| **Time to first decision** | *(pending — no community figure; publisher figure not recorded here)* | |
+| **Time to first review** | APA Journal Survey, n=5 (accessed 2026-12-16): avg response 3.6 months; avg 2 reviewers; initial verdicts 2 accept (40%), 2 reject (40%), 1 R&R (20%), 0 conditional, 0 withdraw; revised/conditional verdicts 1/1 accept. Source: https://apasurvey.philx.org/journals/1101 | Survey respondents, n=5; "Submissions with comments" 100.00% but comment-quality numeric is blank and all 5 entries have blank comment text and blank editor-experience fields — no qualitative evidence. **Date anomalies (flag, do not correct): the Oct 9, 2025 entry lists date of acceptance = submission date; the Dec 23, 2018 entry lists acceptance Sep 21, 2018, before its submission date.** |
+| **Time to acceptance (total)** | *(pending — APA avg publication 13 months, n=5, is a survey average, not a time-to-acceptance figure; see note)* | APA avg publication time 13 months is driven by the single 2018 entry (8 mo response, 13 mo publication); n=5 is too small to generalise. |
+| **Time to publication (after acceptance)** | APA Journal Survey, n=5: avg publication 13 months (accessed 2026-12-16; https://apasurvey.philx.org/journals/1101) | Survey-defined measure, n=5; see the date-anomaly flag and the 2018-entry note above. |
 
 ### Publication Frequency
 
@@ -209,6 +209,8 @@
 - **ai_policy source (journal-specific page)**: link.springer.com/journal/11245/submission-guidelines redirected to an IdP login wall (idp.springer.com) and could not be fetched directly; the AI-policy fact given is the Springer Nature group-wide generative-AI policy that Topoi's guidelines page is known (via search snippets) to reference, not a directly-read journal-specific page.
 - **preprint.allowed (journal-specific confirmation)**: Same login-wall issue prevented direct confirmation on Topoi's own submission-guidelines page; only Springer's group-wide self-archiving policy could be sourced.
 
+**Update 2026-12-16 (pilot batch 1):** APA Journal Survey now provides the first community signal for this journal — n=5, overall acceptance 60.00% (survey-defined), avg response 3.6 mo, avg publication 13 mo, avg 2 reviewers (https://apasurvey.philx.org/journals/1101; accessed 2026-12-16). SciRev re-checked 2026-12-16: page shows no review data (popularity 59.4 only; all editor fields n/a) — 0 reviews verifiable (https://scirev.org/journal/topoi/). LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/13453; 0 Review(s) shown; no Average Peer Review or Competitiveness value displayed. Reddit, Academia StackExchange, Chinese forums: 0 relevant threads/posts (2026-12-16). Experiential signal_quality 0/5 → 2/5 (see Review Cycle Time for the n=5 and date-anomaly caveats).
+
 **Cross-language checks performed (mandatory per methodology):**
 - muchong.com (小木虫): site-restricted search returned no Topoi-specific threads — 0 results
 - zhihu.com (知乎): no first-hand submission-experience posts found specific to Topoi (only generic philosophy-journal listicles) — 0 first-hand results
@@ -250,3 +252,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-16 | Pilot batch 1 bake-in: first community signal — APA Journal Survey aggregates (n=5) accessed 2026-12-16, with date-anomaly flags; SciRev re-checked, 0 reviews verifiable; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 0/5 → 2/5 | AI-assisted (maintainer-directed) |

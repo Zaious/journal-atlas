@@ -52,7 +52,7 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Journal's own median: 9 days (journal page, archive 2025-09-21: https://web.archive.org/web/20250921103155/https://link.springer.com/journal/13347). A search-engine summary quoted 14, 9 and 11 days for different dates of the page; those were not read directly and are secondary, unverified. | Self-reported; the page does not define the measure and a short median is consistent with quick editorial decisions |
-| **Time to first review** | The journal states "the average peer review time is 3 months" (aims and scope, archive 2025-11-10: https://web.archive.org/web/20251110153713/https://link.springer.com/journal/13347/aims-and-scope). SciRev: no page for this journal at the guessed address (HTTP 404, https://scirev.org/journal/philosophy-technology/); the APA Journal Survey list (https://apasurvey.philx.org/journals?page=2) does not include it. | No user-reported figure found |
+| **Time to first review** | The journal states "the average peer review time is 3 months" (aims and scope, archive 2025-11-10: https://web.archive.org/web/20251110153713/https://link.springer.com/journal/13347/aims-and-scope). SciRev: page exists at https://scirev.org/journal/philosophy-and-technology/ (correct slug; the earlier guessed address /journal/philosophy-technology/ returned 404); 0 reviews displayed as read 2026-12-16. APA Journal Survey (accessed 2026-12-16): listed, n=6 surveys; overall acceptance 66.67% (survey respondents, survey-defined, not the publisher's rate); avg response 3.4 months; avg publication 4.3 months; avg 1.7 reviewers; comment quality / editor experience not scored. Source: https://apasurvey.philx.org/?direction=asc&from_year&minimum_survey_count=1&order=name&page=5 | No user-reported figure found |
 | **Time to acceptance (total)** | Crossref publication-history dates, n=757 accepted articles with both dates (published 2021-01 to 2026-11-23): received to accepted median 112 days (interquartile range 9 to 191; range 0 to 894). The low first quartile means a quarter of records were accepted within 9 days of receipt, which is consistent with invited or editorial items (the journal says commentary is by invitation, see Peer Review) but this is an inference. By publication year: 2021 median 164 (n=53); 2022 150 (n=102); 2023 110 (n=81); 2024 105 (n=135); 2025 99 (n=175); 2026 99 (n=211). | https://api.crossref.org/journals/2210-5441 |
 | **Time to publication (after acceptance)** | Crossref dates, n=778: accepted to first online median 15 days (interquartile range 10 to 27). | Online publication date |
 
@@ -210,7 +210,7 @@
 - Editors page of archive 2024-01-06: one Editor-in-Chief at Oxford, 11 Executive Editors (about 4 in the USA, 2 in the UK and one each in the Netherlands, Sweden, Italy, Germany and Italy/France, as listed) and 45 editorial board members from 11 countries (USA 15, UK 10, Netherlands 7). https://web.archive.org/web/20240106122028/https://link.springer.com/journal/13347/editors
 - The page does not say how many reviewers read a manuscript or whether the board members act as reviewers. Submissions by editors are double-blind reviewed and handled by someone other than the author (updates page, archive 2026-02-28).
 - Observed output (OpenAlex-derived spine, 2026-07-13): top topics are ethics of AI, neuroethics and human enhancement, moral psychology, embodied cognition and privacy, which indicates the subject areas reviewers are drawn from.
-- Reviewer behaviour itself (tone, competence variance, quantitative bias) is not observable from public pages; no SciRev page was found for the journal and the APA Journal Survey does not list it.
+- Reviewer behaviour itself (tone, competence variance, quantitative bias) is not observable from public pages; SciRev shows 0 reviews as read 2026-12-16 (https://scirev.org/journal/philosophy-and-technology/) and the APA Journal Survey lists the journal with n=6 surveys (see Review Cycle Time).
 
 ### Sensitive Topics
 
@@ -246,7 +246,7 @@
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-02-28, aims 2025-11-10, editors page copy 2024-01-06 and so possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 54.8% abstract coverage over 784 records, so counts are lower bounds); experiential 1/5 (journal statements only, Crossref-derived dates, no SciRev page found, APA Journal Survey does not list the journal, no first-hand reports).
+**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-02-28, aims 2025-11-10, editors page copy 2024-01-06 and so possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 54.8% abstract coverage over 784 records, so counts are lower bounds); experiential 3/5 (APA Journal Survey n=6, accessed 2026-12-16; one first-hand timeline; SciRev 0 reviews displayed; no desk-reject rate published).
 
 **Method note:** the live OpenAlex API was out of budget on 2026-11-23 (HTTP 429, daily budget used). All keyword counts therefore use Crossref-deposited records, not OpenAlex. The spine snapshot of 2026-07-13 supplies the OpenAlex-derived metrics. Counts come from regex matching on title plus abstract; some families are broad (for example the "environment" and "power" patterns were noisy and are not used in the tables).
 
@@ -272,9 +272,9 @@
 **Unreadable pages:** cookie-gated pages: https://link.springer.com/journal/13347/submission-guidelines and https://link.springer.com/journal/13347/aims-and-scope (re-read live on 2026-11-23 with a cookie-aware client; archived copies of 2026-02-28 and 2025-11-10 used for the facts) and the journal home (live page redirects through a cookie handshake; not re-read live); the archive copy of the journal home dated 2026-08-05 was a "Client Challenge" page and the 2025-09-21 copy was used instead; the ethics-and-disclosures page had no archived copy; the editors page is a 2024 copy and the current board may differ.
 
 **Cross-language and experiential checks performed:**
-- SciRev: the address https://scirev.org/journal/philosophy-technology/ returned HTTP 404; no other address was tried, so this is not proof that no page exists.
-- APA Journal Survey (https://apasurvey.philx.org/journals and ?page=2): journal not listed; the list appears to include only journals with at least 10 survey rows.
-- LetPub: no page address was located for this journal; recorded as a gap.
+- SciRev: page exists at https://scirev.org/journal/philosophy-and-technology/; 0 reviews displayed as read 2026-12-16 (the earlier guessed address /journal/philosophy-technology/ returned 404).
+- APA Journal Survey: listed, n=6, avg response 3.4 months, overall acceptance 66.67% (survey respondents, n=6 — see caveat in Review Cycle Time); the earlier note that the list "appears to include only journals with at least 10 survey rows" was incorrect and is struck. Source: https://apasurvey.philx.org/?direction=asc&from_year&minimum_survey_count=1&order=name&page=5 (accessed 2026-12-16).
+- LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/23630; 0 Review(s) shown; no Average Peer Review or Competitiveness value displayed; comments show "No more data".
 - 小木虫 (muchong) and 知乎: a search for the journal name with 投稿, 审稿周期, 经验 returned 0 posts about this journal.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: one search for submission, review and desk-reject experience at this journal or Ethics and Information Technology returned 0 relevant threads.
@@ -334,3 +334,4 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=6) accessed 2026-12-16; SciRev page found at correct slug, 0 reviews displayed; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 1/5 → 3/5 | AI-assisted (maintainer-directed) |
