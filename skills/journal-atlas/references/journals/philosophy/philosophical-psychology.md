@@ -4,7 +4,7 @@
 
 # Philosophical Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 supported and 2 partial of 8 sampled pairs; board layer rebuilt from an archived copy. No first-hand human reports; not human-verified.
@@ -43,7 +43,7 @@
 | **Desk Rejection Rate** | Blank. The editor's post gives no desk-rejection figure; SciRev lists "immediately rejected last year: n/a" (https://scirev.org/journal/philosophical-psychology/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev lists its own popularity quartiles (Q1 in philosophy, score 8), which are popularity scores, not citation quartiles | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.54 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 908 (OpenAlex) | 2026-12-15 |
+| **i10-index** | 909 (OpenAlex) | 2026-12-16 |
 | **Total Works** | 2422 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -333,4 +333,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (10,000-word typical ceiling, 200-word abstract, double blind, generative-AI declaration, no submission or page charges) and about page (acceptance 27%, first decision 16 days, 72 days to first post-review decision, CiteScore 3.6 as labelled); older archived figures kept as older; board recounted to 45 (1 + 6 + 1 + 1 + 36); 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: SciRev n=3 figures flagged as not reproduced from the SciRev page as read 2026-12-16; APA n=65 re-verified unchanged, comment-quality / editor-experience figures flagged unverified; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 2/5 unchanged (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — bare APA survey rows only; duplicate APA bullet removed in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |

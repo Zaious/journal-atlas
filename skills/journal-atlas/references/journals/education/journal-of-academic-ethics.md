@@ -3,7 +3,7 @@
 
 # Journal of Academic Ethics
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. Rows citing a page read on 2026-12-15 come from the journal's own Springer pages (AI model directed by the maintainer); every other row is OpenAlex auto-fill or blank.
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -42,7 +42,7 @@
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.31 | 2026-12-15 |
 | **i10-index** | 435 | 2026-12-15 |
-| **Total Works** | 822 | 2026-12-15 |
+| **Total Works** | 823 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -247,7 +247,7 @@
 
 ## Pilot Batch 1 — Community / Experiential Check (2026-12-16)
 
-Experiential signal_quality 0/5 on the evidence checked 2026-12-16 (pilot-batch-1.md §10): zero first-hand community reports on every source checked — SciRev page exists at https://scirev.org/journal/journal-of-academic-ethics/ with 0 reviews displayed; not listed in the APA Journal Survey (full list p.1 read, https://apasurvey.philx.org/); 0 Reddit threads; 0 Academia StackExchange threads; 0 Chinese-forum first-hand threads; 0 community reports on JournalCompass (https://journalcompass.com/en/journals/journal-of-academic-ethics-15701727.html). LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/14969; 0 Review(s) shown; no Average Peer Review or Competitiveness value displayed. This is a dated 0-finding, not a permanent claim that no community signal exists; re-check live before re-asserting.
+Experiential signal_quality 0/5 on the evidence checked 2026-12-16: zero first-hand community reports on every source checked — SciRev page exists at https://scirev.org/journal/journal-of-academic-ethics/ with 0 reviews displayed; not listed in the APA Journal Survey (full list p.1 read, https://apasurvey.philx.org/); 0 Reddit threads; 0 Academia StackExchange threads; 0 Chinese-forum first-hand threads; 0 community reports on JournalCompass (https://journalcompass.com/en/journals/journal-of-academic-ethics-15701727.html). LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/14969; 0 Review(s) shown; no Average Peer Review or Competitiveness value displayed. This is a dated 0-finding, not a permanent claim that no community signal exists; re-check live before re-asserting.
 
 ---
 
@@ -257,4 +257,5 @@ Experiential signal_quality 0/5 on the evidence checked 2026-12-16 (pilot-batch-
 |------|--------|----|
 | 2026-12-15 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-15 | Filled peer review, AI policy, preprint, APC, article types and word limits from the journal's Springer pages (read 2026-12-15). Remaining rows untouched | AI-assisted (maintainer-directed) |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: new dated community/experiential check section (2026-12-16) — experiential signal_quality 0/5 on the evidence checked; no overall signal_quality added (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — no community signal) | Muse (Meta), AI-assisted (maintainer-directed) |
