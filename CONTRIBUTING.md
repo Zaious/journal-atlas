@@ -81,7 +81,9 @@ If you notice something wrong but don't have time to fix it, [open an issue](../
 
 ## Review Process
 
-1. **Automated check**: CI runs `skills/journal-atlas/scripts/validate_structure.py` to ensure template compliance
+1. **Automated check**: CI runs `skills/journal-atlas/scripts/validate_structure.py` to ensure template compliance, and `skills/journal-atlas/scripts/lint_content.py` for content rules. Two of those rules catch the most common slips:
+   - An experiential `signal_quality` of 3 or more needs the counts behind it written next to it, as `<Source> n=<count>` (for example `SciRev n=7`). The bands follow the table in [`docs/ATLAS_V2_DESIGN.md`](docs/ATLAS_V2_DESIGN.md#confidence-labeling-replaces-the-tier-gate): 5 needs first-hand reports (SciRev or APA Journal Survey n≥5, or submission reports); 3–4 needs that, or two named sources with n≥2 each. Your own submission experience counts: add it under `### First-hand reports`. If a score is right for a reason the check cannot see, add `<!-- lint-exception: experiential-score: <reason> -->` and explain it in the PR.
+   - A cell that says it has no value ("pending", "blank", "not a … figure") must not contain a number the scorer would read as the value. Put the figure in the notes column instead.
 2. **Maintainer review**: A field maintainer checks factual accuracy
 3. **Merge**: Once approved, your contribution is live
 
