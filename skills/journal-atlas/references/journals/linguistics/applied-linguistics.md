@@ -4,7 +4,7 @@
 
 # Applied Linguistics
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported before its pages were re-read in a real browser (the browser-read facts were not separately re-checked). No first-hand human reports; not human-verified.
@@ -46,7 +46,7 @@
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.80 (OpenAlex proxy, not JCR) | 2026-12-15 |
 | **i10-index** | 1239 (OpenAlex, all years) | 2026-12-15 |
-| **Total Works** | 3064 (OpenAlex, all years and work types) | 2026-11-23 |
+| **Total Works** | 2566 (OpenAlex, all years and work types) | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -357,3 +357,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author instructions, about-page metrics, editorial board 37 entries, AI-use policy; APC amount still behind an interactive form) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported before its pages were re-read in a real browser (the browser-read facts were not separately re-checked); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

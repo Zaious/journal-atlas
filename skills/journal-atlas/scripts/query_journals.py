@@ -57,6 +57,9 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Optional
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fit_score  # noqa: E402 - one review-time reader for scorer and query tool
+
 # Ensure UTF-8 stdout on Windows (default cp950 chokes on em-dashes, arrows, etc.)
 if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
     try:
@@ -192,16 +195,7 @@ def parse_journal_file(path: Path) -> JournalRecord:
             review_section, re.IGNORECASE
         )
         if m:
-            text = m.group(1).strip().lower()
-            num = re.search(r"(\d+(?:\.\d+)?)", text)
-            if num:
-                try:
-                    n = float(num.group(1))
-                    if "week" in text:
-                        n = n / 4.0
-                    rec.review_time_months = n
-                except ValueError:
-                    pass
+            rec.review_time_months = _parse_review_time_cell(m.group(1))
 
     # Last verified
     m = re.search(r"\*\*Last verified\*\*:?\s*(\d{4}-\d{2}-\d{2})", content)
@@ -264,6 +258,15 @@ def _detect_oa_model(oa_section: str, has_subscription_path: bool) -> str:
     if has_subscription_path:
         return "hybrid"
     return "unknown"
+
+
+def _parse_review_time_cell(cell: str) -> Optional[float]:
+    """Months read from a "Time to acceptance" cell, by the same reader the
+    scorer uses. This used to take the cell's first number, so "Blank. SciRev
+    lists no reviews (retrieved 2026-11-23)" filtered as 2026 months
+    (2026-12-16: 28 entries); fit_score.py had been fixed on 2026-12-13, this
+    copy had not. lint_content.py calls this too."""
+    return fit_score.review_time_from_cell(cell)
 
 
 def _parse_apc(s: Optional[str]) -> Optional[int]:

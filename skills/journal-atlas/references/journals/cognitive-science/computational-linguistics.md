@@ -4,7 +4,7 @@
 
 # Computational Linguistics
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -41,9 +41,9 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 33.51 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 33.50 | 2026-12-16 |
 | **i10-index** | 668 | 2026-12-15 |
-| **Total Works** | 1743 | 2026-05-16 |
+| **Total Works** | 1310 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -303,3 +303,4 @@ Low for ACL-tradition computational linguistics authors.
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from MIT Press publisher + ACL computational linguistics editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |

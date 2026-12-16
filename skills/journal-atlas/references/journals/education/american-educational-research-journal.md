@@ -4,7 +4,7 @@
 
 # American Educational Research Journal
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -38,7 +38,7 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 283 (OpenAlex) | 2026-12-15 |
+| **h-index** | 284 (OpenAlex) | 2026-12-16 |
 | **CiteScore** | Blank. Not read | |
 | **Acceptance Rate** | 4.7% in the association's 2025 operations report: 720 manuscripts received, 34 accepted, 686 rejected (https://www.aera.net/tabid/22227/mid/55753/default.aspx, "summarizes 2025 publishing activities"). The 2024 report gives 4.4%: 812 received, 36 accepted, 776 rejected (https://www.aera.net/tabid/22226/mid/55752/default.aspx). Both pages state that counts are over the calendar year and that accepted and rejected manuscripts were not necessarily received that year, so the rate is approximate. Retrieved 2026-11-23 | 2025 and 2024 reports |
 | **Desk Rejection Rate** | Blank. The operations reports give rejected totals without separating desk rejections; SciRev has no reviews for the journal (https://scirev.org/journal/american-educational-research-journal/) | 2026-11-23 |
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (Sage author guidelines and editorial board, 131 entries) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |

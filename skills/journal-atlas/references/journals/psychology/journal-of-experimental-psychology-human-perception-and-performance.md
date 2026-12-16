@@ -4,7 +4,7 @@
 
 # Journal of Experimental Psychology Human Perception & Performance
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -41,9 +41,9 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.52 | 2026-05-16 |
-| **i10-index** | 5756 | 2026-05-16 |
-| **Total Works** | 7856 | 2026-05-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.51 | 2026-12-16 |
+| **i10-index** | 4251 | 2026-12-16 |
+| **Total Works** | 5720 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -303,3 +303,4 @@ Low for perceptual-experimental tradition authors. APA-style formatting standard
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from publisher (apa.org/pubs/journals/xhp) + APA Division 3 editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

@@ -4,7 +4,7 @@
 
 # Contemporary Educational Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -42,7 +42,7 @@
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.93 | 2026-12-15 |
-| **i10-index** | 1616 | 2026-12-15 |
+| **i10-index** | 1617 | 2026-12-16 |
 | **Total Works** | 2381 | 2026-12-15 |
 
 ### Review Cycle Time
@@ -300,3 +300,4 @@ Low for educational-psychology tradition authors. 24-month AAM embargo on subscr
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Elsevier publisher + educational-psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

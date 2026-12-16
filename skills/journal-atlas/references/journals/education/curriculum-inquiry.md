@@ -4,7 +4,7 @@
 
 # Curriculum Inquiry
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; one inflated count corrected. No first-hand human reports; not human-verified.
@@ -43,7 +43,7 @@
 | **Desk Rejection Rate** | Blank. No rate found. The journal's own page says every submission is first reviewed internally by the editorial team, which may reject it, ask for revision, or send it out (https://curriculum-inquiry.squarespace.com/editorial-review-process). SciRev lists no reviews (https://scirev.org/journal/curriculum-inquiry/) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). The local spine records JUFO level 1 for this ISSN (Finnish publication forum, spine snapshot 2026-07-13) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.13 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 731 (OpenAlex) | 2026-12-15 |
+| **i10-index** | 732 (OpenAlex) | 2026-12-16 |
 | **Total Works** | 1967 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -340,3 +340,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; one inflated count corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

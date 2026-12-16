@@ -2,7 +2,7 @@
 
 # Qualitative Inquiry
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 
 ---
@@ -35,7 +35,7 @@
 | **i10-index** | 1517 | 2026-12-15 2026-05 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.67 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
 | **Total Citations** | 108,853 | 2026-05 (OpenAlex) |
-| **Total Works** | 2869 (OpenAlex, 2026-05); Crossref lists 2,852 DOIs for the ISSN on 2026-11-23 (https://api.crossref.org/journals/1077-8004 ) | 2026-12-15 2026-05 / 2026-11-23 |
+| **Total Works** | 2871 (OpenAlex, 2026-05); Crossref lists 2,852 DOIs for the ISSN on 2026-11-23 (https://api.crossref.org/journals/1077-8004 ) | 2026-12-16 2026-05 / 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev's journal-info fields are all "n/a" (https://scirev.org/journal/qualitative-inquiry/ , page dated January 2026, retrieved 2026-11-23). | 2026-11-23 |
 | **Desk Rejection Rate** | No figure found (same SciRev page: "Immediately rejected last year: n/a"). The guidelines say only that out-of-scope or unsuitable manuscripts may be desk rejected without peer review. | 2026-11-23 |
@@ -337,3 +337,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-05-13 | Schema upgraded v1.0 → v1.2: added Desk Rejection Rate, Review Cycle Time, Publication Frequency (Metrics); Peer Review (Policies); Word limit negotiability (Format); Hard Blockers / Soft Tax / Best Suited For / Not Recommended For / Rejection Fallback Chain (Strategic Notes). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

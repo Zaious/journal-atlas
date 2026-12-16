@@ -4,7 +4,7 @@
 
 # American Economic Review
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; counting-flag statement and one sentence corrected afterwards. No first-hand human reports; not human-verified.
@@ -43,8 +43,8 @@
 | **Desk Rejection Rate** | Same report, Table 3: "summary rejections" (manuscripts rejected without referee review) were 779 of 1,909 (41%) for 2021, 768 of 1,728 (44%) for 2022, 612 of 1,722 (36%) for 2023, 736 of 1,897 (39%) for 2024 and 803 of 2,114 (38%, with 348 still pending) for 2025; the five cohorts together are 3,698 of 9,370 (39%, computed here from those counts). The text says these rejections are very fast, typically within a week or two and virtually always within a month. SciRev holds one review, an immediate rejection in 2 days (https://scirev.org/reviews/american-economic-review/, n=1) | 2026-11-24 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 20.15 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 8206 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 10354 (OpenAlex, all years and work types) | 2026-12-15 |
+| **i10-index** | 8205 (OpenAlex) | 2026-12-16 |
+| **Total Works** | 10353 (OpenAlex, all years and work types) | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -369,3 +369,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; counting-flag statement and one sentence corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (2026 Report of the Editor: acceptance and summary-rejection counts, first-decision timing, submission-to-acceptance lag) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |

@@ -5,7 +5,7 @@
 # Journal of Psychopathology and Clinical Science
 
 > ⚠️ **Renamed in 2022**: Formerly *Journal of Abnormal Psychology*. Editorial decision driven by anti-stigma framing — see Wikipedia / APA editorial.
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -37,14 +37,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(JCR — fill manually if available)* | |
 | **5-Year IF** | *(JCR — fill manually if available)* | |
-| **h-index** | 365 | 2026-12-15 |
+| **h-index** | 366 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.00 | 2026-05-16 |
-| **i10-index** | 5671 | 2026-05-16 |
-| **Total Works** | 7266 | 2026-05-16 |
+| **i10-index** | 4265 | 2026-12-16 |
+| **Total Works** | 5184 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -310,3 +310,4 @@ Low for clinical-science mechanism authors aligned with open-science values. Mod
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05). Sidecar entry references former name "Journal of Abnormal Psychology"; 2022 rename to current title noted. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |

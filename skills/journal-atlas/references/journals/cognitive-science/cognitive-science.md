@@ -4,7 +4,7 @@
 
 # Cognitive Science
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -42,8 +42,8 @@
 | **Desk Rejection Rate** | ~30% *(SciRev self-reported sample, n=5 reviews — low confidence; see AI-Research Notes)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.17 | 2026-12-15 |
-| **i10-index** | 1998 | 2026-12-15 |
-| **Total Works** | 5625 | 2026-05-16 |
+| **i10-index** | 1999 | 2026-12-16 |
+| **Total Works** | 4358 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -297,3 +297,4 @@ Low for cognitive-science tradition authors. Interdisciplinary breadth demands a
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + Cognitive Science Society editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |

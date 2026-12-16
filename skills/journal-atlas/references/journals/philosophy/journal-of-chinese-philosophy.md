@@ -4,7 +4,7 @@
 
 # Journal of Chinese Philosophy
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly 'unreadable' page and three misstatements found outside the sample were corrected. No first-hand human reports; not human-verified.
@@ -37,7 +37,7 @@
 |--------|-------|------|
 | **Impact Factor** | Not stated (JCR is paywalled) | |
 | **5-Year IF** | Not stated (JCR is paywalled) | |
-| **h-index** | 45 (OpenAlex) | 2026-11-23 |
+| **h-index** | 39 (OpenAlex) | 2026-12-16 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
 | **Acceptance Rate** | Blank. No source found: SciRev, the publisher page and the author instructions give none (see AI-Research Notes) | |
 | **Desk Rejection Rate** | Blank. No source found | |
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Correction after independent check: live journal home page is readable (HTTP 200); ethics, pricing and COPE pages return 202 plus WAF challenge, not 403; ISSN record's Society cell is blank (not "Not listed"); volume 53 has only the double issue 1-2 so far; regional book-review editors are six countries plus two in the USA; live biography wording and price-table order added | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; a wrongly 'unreadable' page and three misstatements found outside the sample were corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |

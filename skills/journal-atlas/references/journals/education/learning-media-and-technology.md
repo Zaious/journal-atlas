@@ -4,7 +4,7 @@
 
 # Learning, Media and Technology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 of 5 sampled pairs supported in a real browser, board count recounted and matching. No first-hand human reports; not human-verified.
@@ -43,8 +43,8 @@
 | **Desk Rejection Rate** | No desk-rejection percentage is published. The publisher's block gives 6 days average from submission to first decision (see Review Cycle Time); the page does not say how many of those decisions are desk rejections. SciRev lists no reviews (https://scirev.org/reviews/learning-media-and-technology/) | 2026-11-24 |
 | **Quartile (by field)** | Not stated (JCR paywalled; SJR not read). The spine carries a third-party CAS-zone entry "1 [24/840]" (Chinese Academy of Sciences partition via a GitHub dataset, https://raw.githubusercontent.com/hitfyd/ShowJCR/master/); not independently checked | 2026-07-13 |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.07 (OpenAlex; proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 624 | 2026-12-15|
-| **Total Works** | 913 (OpenAlex, all years and work types); Crossref lists 886 DOIs (https://api.crossref.org/journals/1743-9884) | 2026-12-15 / 2026-11-23 |
+| **i10-index** | 625 | 2026-12-16|
+| **Total Works** | 914 (OpenAlex, all years and work types); Crossref lists 886 DOIs (https://api.crossref.org/journals/1743-9884) | 2026-12-16 / 2026-11-23 |
 
 ### Review Cycle Time
 
@@ -326,3 +326,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Browser pass: live Taylor & Francis about and instructions pages read in a real browser (earlier 403, no Wayback copy). Filled: 5% acceptance rate, 6 / 90 / 13 days (first decision / post-review decision / online publication), CiteScore 10.5, SNIP, SJR as printed, journal-level AI section, word limits (8,000 / 5,000 / 4,000), abstract and keyword rules, data-sharing policy, double-anonymous review, hybrid status stated, two current calls, 38-entry board recounted. Corrected: aims-text exclusion wording (live: 'articles about optimising the potential of technology in education'), 'not a generic Ed Tech journal' absent from live aims, the two old calls no longer listed; signal_quality raised 2 to 3. APC amount still unreadable | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 of 5 sampled pairs supported in a real browser, board count recounted and matching; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |

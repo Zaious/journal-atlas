@@ -4,7 +4,7 @@
 
 # Philosophical Explorations
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 supported and 2 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -44,7 +44,7 @@
 | **Quartile (by field)** | Not stated (SJR not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.66 (OpenAlex proxy, not JCR) | 2026-12-15 |
 | **i10-index** | 303 (OpenAlex) | 2026-11-23 |
-| **Total Works** | 702 (OpenAlex, all years and work types) | 2026-12-15 |
+| **Total Works** | 703 (OpenAlex, all years and work types) | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -348,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 supported and 2 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (Research Articles now 9,000 words, was 10,000 in the 2022 copy; 10% over-limit allowance on resubmission; 200-word abstract, 3 to 6 keywords; generative-AI declaration) and about page (acceptance 13%, first decision 35 days, CiteScore 2.6 as labelled); older archived figures kept as older; live pages disagree on single versus double anonymous review, both recorded; board recounted to 21 (2 + 17 + 2), the 17-person advisory board is no longer listed; 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

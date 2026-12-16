@@ -4,7 +4,7 @@
 
 # Journal of Documentation
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs). No first-hand human reports; not human-verified.
@@ -43,8 +43,8 @@
 | **Desk Rejection Rate** | Blank. No source found: SciRev lists 0 reviews (https://scirev.org/journal/journal-of-documentation/). The guidelines say the editorial office screens each submission and may decline or un-submit it for fit, policy or language quality (copy dated 2026-08-15), with no percentage | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows reader-popularity quartiles (Q2 in two disciplines, popularity score 68.6, January 2026), which are not citation quartiles (https://scirev.org/journal/journal-of-documentation/) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.86 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1569 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 3119 (OpenAlex, all years and work types) | 2026-12-15 |
+| **i10-index** | 1570 (OpenAlex) | 2026-12-16 |
+| **Total Works** | 3120 (OpenAlex, all years and work types) | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -374,3 +374,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (anonymity tip, gold/green wording, top-cited list label, preferred-format wording; board count of 28 and country tally re-checked) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |

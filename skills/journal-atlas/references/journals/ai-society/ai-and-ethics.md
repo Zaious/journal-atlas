@@ -4,7 +4,7 @@
 
 # AI and Ethics
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 supported and 2 partial of 10 sampled pairs over two independent rounds. No first-hand human reports; not human-verified.
@@ -37,9 +37,9 @@
 |--------|-------|------|
 | **Impact Factor** | not stated (JCR is subscription-only) | |
 | **5-Year IF** | not stated (JCR is subscription-only) | |
-| **h-index** | 92 | 2026-12-15 (OpenAlex) |
+| **h-index** | 93 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 5.20 — an OpenAlex proxy on 1,195 total works; not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 1563 (OpenAlex). Crossref's journal record states 1,409 total DOIs, while the works endpoint returned 1,482 journal-article records for 2021-01-01 to 2026-11-23 (the counts differ and the discrepancy was not resolved; the journal record may lag the works index) | 2026-12-15 / 2026-11-23 |
+| **Total Works** | 1568 (OpenAlex). Crossref's journal record states 1,409 total DOIs, while the works endpoint returned 1,482 journal-article records for 2021-01-01 to 2026-11-23 (the counts differ and the discrepancy was not resolved; the journal record may lag the works index) | 2026-12-16 / 2026-11-23 |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal homepage shows a median of 4 days from submission to first decision (archive 2026-09-10: https://web.archive.org/web/20260910030133/https://link.springer.com/journal/43681), a figure the page does not define | archive 2026-09-10 |
@@ -328,3 +328,4 @@
 | 2026-11-23 | Second verifier corrections: statements that the guidelines name no article types softened to: no formal type list, but Opinion, Review and Commentary articles (non-research) and editorials, book reviews and comments are mentioned in passing (archive 2025-12-05) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 supported and 2 partial of 10 sampled pairs over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |

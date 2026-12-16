@@ -3,7 +3,7 @@
 
 # Immunity
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -40,7 +40,7 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 25.30 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 25.32 | 2026-12-16 |
 | **i10-index** | 5545 | 2026-12-15 |
 | **Total Works** | 6804 | 2026-12-15 |
 
@@ -256,3 +256,4 @@ Descriptive studies; bioinformatics-only work without wet-lab validation; single
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > Cell Press family (MIT) | @cardinal |
 | 2026-05-16 | Soft Metadata adapted at family level (Reviewer Pool / Framing / Voice / Hard Blockers / Best & Not Recommended For) — data adapted from ScienceClaw venue-templates reviewer_expectations.md + cell_press_style.md (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

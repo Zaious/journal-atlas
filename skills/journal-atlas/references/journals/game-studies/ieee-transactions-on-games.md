@@ -4,7 +4,7 @@
 
 # IEEE Transactions on Games
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The journal runs its own site (https://transactions.games/), which answered curl with HTTP 200 and was read live on 2026-11-23; IEEE Xplore and IEEE Computational Intelligence Society pages are script-driven or absent and gave nothing usable. Crossref carries no abstracts for this journal, so counts are over titles only and are lower bounds. OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -45,7 +45,7 @@
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.51 (OpenAlex; proxy, not JCR) | 2026-12-15 |
 | **i10-index** | 269 | 2026-12-15|
-| **Total Works** | 726 (OpenAlex, all years and work types); 711 DOIs in Crossref | 2026-12-15 |
+| **Total Works** | 727 (OpenAlex, all years and work types); 711 DOIs in Crossref | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -333,3 +333,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (Xplore about page review statement, IEEE AI disclosure rule, become-a-reviewer page) | @Zaious |
 | 2026-11-24 | Corrections after independent verification (3-month decision goal and 6-month revision window filled; $200 charge condition stated; Ethics in game AI downgraded, dead URL dropped; topic table order) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

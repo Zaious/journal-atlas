@@ -4,7 +4,7 @@
 
 # The American Journal of Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -36,13 +36,13 @@
 |--------|-------|------|
 | **Impact Factor** | *(JCR — fill manually if available)* | |
 | **5-Year IF** | *(JCR — fill manually if available)* | |
-| **h-index** | 346 | 2026-05-16 |
+| **h-index** | 209 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.36 | 2026-12-15 |
-| **i10-index** | 4589 | 2026-05-16 |
+| **i10-index** | 3956 | 2026-12-16 |
 | **Total Works** | 12624 | 2026-12-15 |
 
 ### Review Cycle Time
@@ -300,3 +300,4 @@ Reviewer pool likely composed of senior scholars in classical experimental psych
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — limited evidence per community-source review (deep-search not done for this venue); community contribution especially welcome | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |

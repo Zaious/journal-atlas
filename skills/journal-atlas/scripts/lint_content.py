@@ -24,6 +24,13 @@ Checks:
      of that lineage label is a stated, checkable confidence number; a file
      carrying the banner without one is indistinguishable from a banner
      that was copy-pasted without the substance behind it.
+  4. **Bare contact address.** No third-party email addresses in prose.
+  5. **Experiential score above its written evidence.** An experiential
+     signal_quality of 3-5 needs the source counts that put it in that band
+     (docs/ATLAS_V2_DESIGN.md, Confidence labeling) written next to it.
+  6. **Number in a no-value cell.** A cell that says it has no value
+     ("pending", "not a ... figure") must not hold a number that fit_score.py
+     or query_journals.py would read as the value.
 
 Usage:
     python lint_content.py [--json] [paths...]
@@ -156,8 +163,197 @@ def check_no_bare_contact_addresses(content: str) -> list[str]:
     return problems
 
 
+# --- Check 5: experiential signal_quality backed by the counts written next to it
+
+# "experiential 3/5", "experiential layer 3", "Experiential signal_quality 0/5 → 2/5".
+# Not "Experiential Soft Metadata from AI research (signal_quality 3/5)": that
+# older line scores policy, positioning and experience together, so it says
+# nothing about the experiential layer alone.
+_EXPERIENTIAL_SCORE = re.compile(
+    r"\bexperiential(?:[ -](?:layer|signal[_ ]quality))?\s*:?\s*\**([0-5])(?:/5)?\**(?![\d/]|[.,-]\d)"
+    r"(?:\s*(?:→|->)\s*\**([0-5])(?:/5)?\**(?![\d/]|[.,-]\d))?",
+    re.IGNORECASE)
+
+# Sources whose every record is one person's report of one submission.
+FIRST_HAND_SOURCES = r"SciRev|APA Journal Survey(?: Project)?|first-hand (?:reports?|accounts?)|submission reports?"
+# Public discussion that is not a per-submission record.
+DISCUSSION_SOURCES = r"LetPub|小木虫|muchong|知乎|Zhihu|Reddit"
+_SOURCE = re.compile(rf"(?P<src>{FIRST_HAND_SOURCES}|{DISCUSSION_SOURCES})", re.IGNORECASE)
+_NUMBER_WORDS = {"no": 0, "zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
+_COUNT_AFTER = re.compile(
+    r"^[^;()]{0,40}?(?:\bn\s*=\s*(\d[\d,]*)|\b(\d[\d,]*)\s+(?:visible\s+)?(?:reviews?|reports?|ratings?|responses?)\b)",
+    re.IGNORECASE)
+_COUNT_BEFORE = re.compile(r"\b(\d[\d,]*|no|zero|one|two|three|four|five)\s+$", re.IGNORECASE)
+_FIRST_HAND_SECTION_ITEM = re.compile(r"^-\s*year:\s*(?:19|20)\d\d\b", re.IGNORECASE | re.MULTILINE)
+_SCORE_EXCEPTION = re.compile(r"<!--\s*lint-exception:\s*experiential-score:\s*(\S.{19,}?)\s*-->", re.DOTALL)
+FIRST_HAND_N_FOR_TOP_BAND = 5
+DISCUSSION_N_FOR_MIDDLE_BAND = 2
+
+
+def _clause_after(line: str, pos: int) -> str:
+    """The evidence written right after a score: the parenthesis that follows
+    it (balanced), else the rest of the sentence."""
+    rest = line[pos:]
+    stripped = rest.lstrip()
+    if stripped.startswith("("):
+        depth = 0
+        for i, ch in enumerate(stripped):
+            depth += ch == "("
+            depth -= ch == ")"
+            if depth == 0:
+                return stripped[1:i]
+        return stripped[1:]
+    end = re.search(r"\.(?:\s|$)|;", rest)
+    return rest[:end.start()] if end else rest
+
+
+def experiential_evidence(clause: str) -> list[tuple[str, int]]:
+    """(source, n) pairs written in an evidence clause: "SciRev n=7",
+    "APA Journal Survey n = 65", "LetPub 2 reviews", "one SciRev review"."""
+    found = []
+    mentions = list(_SOURCE.finditer(clause))
+    for i, m in enumerate(mentions):
+        nxt = mentions[i + 1].start() if i + 1 < len(mentions) else len(clause)
+        after = _COUNT_AFTER.match(clause[m.end():nxt])
+        n = None
+        if after:
+            n = int((after.group(1) or after.group(2)).replace(",", ""))
+        else:
+            before = _COUNT_BEFORE.search(clause[max(0, m.start() - 12):m.start()])
+            if before:
+                word = before.group(1).lower()
+                n = _NUMBER_WORDS[word] if word in _NUMBER_WORDS else int(word.replace(",", ""))
+        if n is not None:
+            found.append((m.group("src"), n))
+    return found
+
+
+def _is_first_hand(source: str) -> bool:
+    return bool(re.fullmatch(FIRST_HAND_SOURCES, source, re.IGNORECASE))
+
+
+def experiential_ceiling(evidence: list[tuple[str, int]]) -> int:
+    """Highest experiential score the written counts support, per the
+    signal_quality table in docs/ATLAS_V2_DESIGN.md ("Confidence labeling"):
+    5 is first-hand experience (SciRev n>=5, submission reports); 3-4 is
+    several public discussions synthesized; 1-2 is anything thinner."""
+    if any(_is_first_hand(src) and n >= FIRST_HAND_N_FOR_TOP_BAND for src, n in evidence):
+        return 5
+    sources = {src.lower() for src, n in evidence if n >= DISCUSSION_N_FOR_MIDDLE_BAND}
+    if len(sources) >= 2:
+        return 4
+    return 2
+
+
+def check_experiential_score_backed(content: str) -> list[str]:
+    """An experiential signal_quality of 3 or more must carry, in the text
+    next to it, the counts that put it in that band.
+
+    Scores are written by whoever researched the entry, and nothing else
+    checks them against the table, so the same evidence drifted to different
+    scores (2026-12-16: APA Journal Survey n=3 scored 3 in one entry while
+    n=65 scored 2 in another; a SciRev page with 0 reviews raised a score).
+    This check reads only what is written: it cannot tell a true count from
+    a wrong one, which stays the reviewer's job.
+    """
+    if _SCORE_EXCEPTION.search(content):
+        return []
+    claimed, clauses = 0, []
+    for line in content.splitlines():
+        if line.lstrip().startswith("|"):  # changelog rows restate old scores
+            continue
+        for m in _EXPERIENTIAL_SCORE.finditer(line):
+            claimed = max(claimed, int(m.group(2) or m.group(1)))
+            clauses.append(_clause_after(line, m.end()))
+    if claimed < 3:
+        return []
+    evidence = [pair for clause in clauses for pair in experiential_evidence(clause)]
+    human = len(_FIRST_HAND_SECTION_ITEM.findall(
+        fit_score._extract_subsection(content, "First-hand reports") or ""))
+    if human:
+        evidence.append(("first-hand reports", human))
+    ceiling = experiential_ceiling(evidence)
+    if claimed <= ceiling:
+        return []
+    written = ", ".join(f"{src} n={n}" for src, n in evidence) or "no source count"
+    return [
+        f"experiential signal_quality {claimed}/5, but the counts written next to it ({written}) "
+        f"support at most {ceiling}/5. Per docs/ATLAS_V2_DESIGN.md (Confidence labeling): 5 needs "
+        f"first-hand reports (SciRev or APA Journal Survey n>={FIRST_HAND_N_FOR_TOP_BAND}, or submission "
+        f"reports); 3-4 needs that, or two named sources with n>={DISCUSSION_N_FOR_MIDDLE_BAND} each. "
+        f"Fix: write each verified count next to the score as '<Source> n=<count>', or lower the score. "
+        f"Items under '### First-hand reports' count. If the score is right for a reason this check "
+        f"cannot see, add '<!-- lint-exception: experiential-score: <reason> -->' to the entry."]
+
+
+# --- Check 6: a cell marked as having no value gives the scorer no number
+
+# Cell openings that say "there is no value here", after any markup.
+_NO_VALUE_OPENING = re.compile(
+    r"^[\s*_(\[]*(?:pending|blank|unknown|tbd\b|n/a\b|not (?:reported|stated|available|published|"
+    r"recorded|found|known|given|disclosed|listed|specified))",
+    re.IGNORECASE)
+# "... is a survey average, not a time-to-acceptance figure"
+_NOT_THIS_FIGURE = re.compile(r"\bnot an? (?:[\w-]+ ){0,4}(?:figure|value|measure)\b", re.IGNORECASE)
+
+
+def _marked_no_value(cell: str) -> bool:
+    return bool(_NO_VALUE_OPENING.search(cell) or _NOT_THIS_FIGURE.search(cell))
+
+
+def check_no_value_cell_not_read(content: str) -> list[str]:
+    """A cell that says it has no value must not hold a number the scorer or
+    the query tool would read as that value.
+
+    2026-12-16: a Time to acceptance cell read "(pending — APA avg
+    publication 13 months ... not a time-to-acceptance figure)", and
+    fit_score.py read 13 months from it as the journal's review time.
+    """
+    import query_journals  # local import: keeps the module light for other checks
+
+    problems = []
+
+    def report(field: str, cell: str, reader: str, value) -> None:
+        problems.append(
+            f"{field}: the cell says it has no value ({cell.strip()[:90]!r}) but {reader} reads "
+            f"{value} from it. Move the figure to the notes column or its own row, or state it as the value.")
+
+    review = fit_score._extract_subsection(content, "Review Cycle Time")
+    if review:
+        m = re.search(r"Time to acceptance.*?\|\s*([^|]+)\|", review, re.IGNORECASE)
+        if m and _marked_no_value(m.group(1)):
+            cell = m.group(1)
+            value = fit_score._extract_review_time(content)
+            if value is not None:
+                report("Time to acceptance", cell, "fit_score.py", f"{value:.1f} months")
+            value = query_journals._parse_review_time_cell(cell)
+            if value is not None:
+                report("Time to acceptance", cell, "query_journals.py", f"{value:g} months")
+
+    row = re.search(r"^\|\s*\*\*Word limit(?! negotiability)[^*]*\*\*\s*\|([^|]*)\|",
+                    content, re.IGNORECASE | re.MULTILINE)
+    if row and _marked_no_value(row.group(1)):
+        value = fit_score._extract_word_limit(content)
+        if value is not None:
+            report("Word limit", row.group(1), "fit_score.py", f"{value} words")
+
+    oa = fit_score._extract_subsection(content, "Open Access") or content
+    apc = re.search(r"\|\s*\*?\*?APC\*?\*?\s*\|\s*([^|]+?)\s*\|", oa, re.IGNORECASE)
+    if apc and _marked_no_value(apc.group(1)):
+        value = query_journals._parse_apc(apc.group(1))
+        if value is not None:
+            report("APC", apc.group(1), "query_journals.py", f"${value}")
+        # fit_score.py reads the first "APC ... $<n>" on any line of the
+        # section; it reads this cell when the first such line is this row.
+        first = re.search(r"APC.*?\$\s*([\d,]+)", oa, re.IGNORECASE)
+        if first and apc.start() <= first.start() < apc.end():
+            report("APC", apc.group(1), "fit_score.py", f"${first.group(1)}")
+    return problems
+
+
 CHECKS = [check_uncited_high_scores, check_tier1_placeholders,
-          check_ai_researched_has_signal_quality, check_no_bare_contact_addresses]
+          check_ai_researched_has_signal_quality, check_no_bare_contact_addresses,
+          check_experiential_score_backed, check_no_value_cell_not_read]
 
 
 def lint_file(path: str) -> list[str]:

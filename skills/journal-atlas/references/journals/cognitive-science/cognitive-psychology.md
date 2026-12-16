@@ -4,7 +4,7 @@
 
 # Cognitive Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -41,7 +41,7 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.02 | 2026-05-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.91 | 2026-12-16 |
 | **i10-index** | 1145 | 2026-12-15 |
 | **Total Works** | 1618 | 2026-12-15 |
 
@@ -302,3 +302,4 @@ Moderate. Long-form theoretical-empirical writing demands; computational modelin
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from publisher (Elsevier guide-for-authors) + cognitive psychology theoretical-empirical editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

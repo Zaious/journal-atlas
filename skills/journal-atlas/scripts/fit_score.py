@@ -643,7 +643,13 @@ def _extract_review_time(content: str) -> Optional[float]:
     )
     if not match:
         return None
-    text = match.group(1).strip().lower()
+    return review_time_from_cell(match.group(1))
+
+
+def review_time_from_cell(cell: str) -> Optional[float]:
+    """Months from a "Time to acceptance" cell, or None. query_journals.py
+    reads the same cell through this function."""
+    text = cell.strip().lower()
     if re.match(r"\W*(?:blank|none\b|no\b|n/a|not |unknown)", text):
         return None
     # Only a number that carries its own unit is a duration. The first bare

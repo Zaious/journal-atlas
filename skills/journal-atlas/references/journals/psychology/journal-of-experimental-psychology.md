@@ -21,7 +21,7 @@
 >
 > This entry is retained as a **cross-reference index** for authors who think of "JEP" as a single venue. Use it to navigate to the correct successor; do not attempt submission here.
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -59,7 +59,7 @@
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.00 | 2026-05-16 |
-| **i10-index** | 5019 | 2026-12-15 |
+| **i10-index** | 5020 | 2026-12-16 |
 | **Total Works** | 7634 | 2026-12-15 |
 
 ### Review Cycle Time
@@ -301,3 +301,4 @@ N/A — historical reference only.
 | 2026-05-17 | Soft Metadata upgraded to Tier 2 as HISTORICAL CROSS-REFERENCE INDEX — preserved IMPORTANT banner; clarified that this is the pre-1975 historical journal and routed users to successor JEP titles. | @Zaious |
 | 2026-05-16 | Marked HISTORICAL — JEP was split into 5 successors in 1975. Entry retained as cross-reference index pointing to the correct successor for submission. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

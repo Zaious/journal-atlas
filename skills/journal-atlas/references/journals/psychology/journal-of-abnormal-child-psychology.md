@@ -7,7 +7,7 @@
 > [!CAUTION]
 > **Publication status:** Appears to have ceased publication — OpenAlex records **no publications since 2020** (checked 2026-07-30, ISSN 0091-0627). This entry is retained for historical reference and for rejection-fallback context, but **should not be recommended as a live submission target**. Renamed **Research on Child and Adolescent Psychopathology** from volume 49(1), January 2021 (Springer). If this is an OpenAlex indexing gap rather than a real closure, please open an issue (see [docs/GOVERNANCE.md](../../../../../docs/GOVERNANCE.md)).
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -44,7 +44,7 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.67 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.68 | 2026-12-16 |
 | **i10-index** | 3268 | 2026-12-15 |
 | **Total Works** | 4016 | 2026-12-15 |
 
@@ -306,3 +306,4 @@ Low for child clinical-psychology empirical authors. Springer Nature Choice OA a
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from Springer publisher + child clinical-psychology editorial culture domain knowledge. Note: journal renamed to Research on Child and Adolescent Psychopathology in 2021. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

@@ -3,7 +3,7 @@
 
 # BMJ
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -40,9 +40,9 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.19 | 2026-07-27 (OpenAlex, ISSN 1756-1833) |
-| **i10-index** | 10405 | 2026-12-15 (OpenAlex, ISSN 1756-1833) |
-| **Total Works** | 67084 | 2026-12-15 (OpenAlex, ISSN 1756-1833) |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.35 | 2026-12-16 (OpenAlex, ISSN 1756-1833) |
+| **i10-index** | 10409 | 2026-12-16 (OpenAlex, ISSN 1756-1833) |
+| **Total Works** | 67096 | 2026-12-16 (OpenAlex, ISSN 1756-1833) |
 
 ### Review Cycle Time
 
@@ -259,3 +259,4 @@ Mechanism-only basic research; small case series without broader implications; q
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw medical_journal_styles.md > BMJ (MIT) | @cardinal |
 | 2026-05-16 | Soft Metadata adapted at family level (Reviewer Pool / Framing / Voice / Hard Blockers / Best & Not Recommended For) — data adapted from ScienceClaw venue-templates reviewer_expectations.md + medical_journal_styles.md + venue_writing_styles.md (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

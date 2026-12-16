@@ -2,7 +2,7 @@
 
 # Culture & Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 
 ---
@@ -31,7 +31,7 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **h-index** | 88 | 2026-12-15 2026-05 (OpenAlex) |
-| **i10-index** | 639 | 2026-12-15 2026-05 (OpenAlex) |
+| **i10-index** | 640 | 2026-12-16 2026-05 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.30 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
 | **Total Works** | 1219 (OpenAlex, 2026-05); Crossref lists 1,210 DOIs for the two ISSNs (https://api.crossref.org/journals/1354-067X , retrieved 2026-11-23) | 2026-12-15 (Crossref) |
 | **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and Sage-served page snapshots disagree (2024-12-08 guidelines page shows 1.0, 2025-10-10 board page shows 0.9). | 2026-11-23 |
@@ -334,3 +334,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-05-13 | Schema upgraded v1.0 → v1.2 (Metrics + Policies + Format + Strategic Notes new H3s). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

@@ -4,7 +4,7 @@
 
 # International Journal of Qualitative Studies in Education
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; blank metrics filled from an archived copy. No first-hand human reports; not human-verified.
@@ -44,7 +44,7 @@
 | **Quartile (by field)** | Not stated (SJR not read). SciRev shows a popularity-score quartile (Q2 in its Education category), which is a SciRev measure, not a citation quartile | 2026-11-23 |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.62 (OpenAlex; proxy, not JCR) | 2026-12-15 |
 | **i10-index** | 1399 | 2026-12-15|
-| **Total Works** | 2676 (OpenAlex, all years and work types) | 2026-12-15 |
+| **Total Works** | 2677 (OpenAlex, all years and work types) | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -364,3 +364,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (two article types, Research Article and Registered Reports; 9000-word limit now counting the abstract and captions; 200-word unstructured abstract with 4 to 6 keywords, was 150 words and no keywords in the 2023 copy; double anonymous review, was single anonymous; generative-AI declaration; ethics-committee statement; no submission or page charges) and about page (acceptance 24%, first decision 51 days, 178 days to first post-review decision, CiteScore 3.6 as labelled); older 22%, 46-day and 114-day figures kept as older; board recounted to 59 entries (1 + 2 + 1 + 20 + 2 + 33; 57 distinct names, was 54); 'unreadable' statements replaced; Clarivate figures and a street address on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
