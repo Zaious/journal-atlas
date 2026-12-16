@@ -4,7 +4,7 @@
 
 # Journal of Consulting and Clinical Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -36,14 +36,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(JCR — fill manually if available)* | |
 | **5-Year IF** | *(JCR — fill manually if available)* | |
-| **h-index** | 455 | 2026-12-15 |
+| **h-index** | 456 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.55 | 2026-12-15 |
-| **i10-index** | 9062 | 2026-05-16 |
-| **Total Works** | 12303 | 2026-05-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.56 | 2026-12-16 |
+| **i10-index** | 6663 | 2026-12-16 |
+| **Total Works** | 8321 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -304,3 +304,4 @@ Low for RCT-tradition clinical authors. Moderate for non-RCT empirical authors �
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

@@ -4,7 +4,7 @@
 
 # Journal of Educational Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -43,7 +43,7 @@
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.72 | 2026-12-15 |
 | **i10-index** | 5643 | 2026-12-15 |
-| **Total Works** | 12564 | 2026-05-16 |
+| **Total Works** | 10520 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -301,3 +301,4 @@ Low for educational-psychology empirical authors. Moderate for cross-disciplinar
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

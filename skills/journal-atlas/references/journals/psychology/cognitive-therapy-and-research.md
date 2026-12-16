@@ -4,7 +4,7 @@
 
 # Cognitive Therapy and Research
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -43,7 +43,7 @@
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.23 | 2026-12-15 |
 | **i10-index** | 2342 | 2026-12-15 |
-| **Total Works** | 3228 | 2026-12-15 |
+| **Total Works** | 3229 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -301,3 +301,4 @@ Low for CBT research tradition authors.
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Springer publisher + ABCT / EABCT CBT research editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

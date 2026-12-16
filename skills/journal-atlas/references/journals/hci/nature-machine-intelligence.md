@@ -3,7 +3,7 @@
 
 # Nature Machine Intelligence
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -40,9 +40,9 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 36.44 | 2026-12-15 |
-| **i10-index** | 962 | 2026-12-15 |
-| **Total Works** | 1344 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 36.45 | 2026-12-16 |
+| **i10-index** | 963 | 2026-12-16 |
+| **Total Works** | 1346 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -301,3 +301,4 @@ High. Nature-family broad-significance framing demands substantial rewriting fro
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Nature Portfolio publisher + AI/ML high-impact editorial culture domain knowledge | @Zaious |
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > Nature Methods/Biotech/MI (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

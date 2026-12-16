@@ -2,7 +2,7 @@
 
 # AI & Society
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 
 ---
@@ -30,8 +30,8 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **h-index** | 129 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 1574 | 2026-12-15 (OpenAlex) |
+| **h-index** | 130 | 2026-12-16 (OpenAlex) |
+| **i10-index** | 1576 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.59 (OpenAlex proxy, not a JCR impact factor) | 2026-05-13 (OpenAlex) |
 | **Total Works** | 3958 at 2026-05-13; 4,075 in the OpenAlex source record on 2026-11-23 | 2026-12-15 (OpenAlex) |
 | **Impact Factor** | Not recorded here (JCR is subscription-only; the journal home page displays its own figure, which this atlas does not copy) | |
@@ -334,3 +334,4 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |

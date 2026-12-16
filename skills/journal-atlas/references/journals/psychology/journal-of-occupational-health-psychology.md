@@ -4,7 +4,7 @@
 
 # Journal of Occupational Health Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -41,9 +41,9 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.11 | 2026-12-15 |
-| **i10-index** | 1096 | 2026-05-16 |
-| **Total Works** | 1390 | 2026-05-16 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.14 | 2026-12-16 |
+| **i10-index** | 964 | 2026-12-16 |
+| **Total Works** | 1195 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -303,3 +303,4 @@ Low for OHP tradition authors. Diary / ESM designs are distinctive editorial str
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from APA publisher + SOHP-affiliated occupational health psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

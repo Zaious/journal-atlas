@@ -4,7 +4,7 @@
 
 # Journal of Economic Behavior & Organization
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 2 partial of 6 sampled pairs, plus a truncated review list found outside the sample (rebuilt from the full page). No first-hand human reports; not human-verified.
@@ -42,8 +42,8 @@
 | **Acceptance Rate** | Blank. Not printed on the publisher pages read; SciRev lists none (https://scirev.org/journal/journal-of-economic-behavior-and-organization/ shows "n/a") | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No rate printed. The publisher states 10 days from submission to first decision (see Review Cycle Time) and the guide says a paper "may be rejected by the Editors without being sent for review" if outside scope or style (https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization/publish/guide-for-authors) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.80 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 4940 (OpenAlex) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.81 (OpenAlex proxy, not JCR) | 2026-12-16 |
+| **i10-index** | 4942 (OpenAlex) | 2026-12-16 |
 | **Total Works** | 7955 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -363,3 +363,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 4 supported and 2 partial of 6 sampled pairs, plus a truncated review list found outside the sample (rebuilt from the full page); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (four ScienceDirect article pages: abstracts and highlights; first-person sample n=4) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

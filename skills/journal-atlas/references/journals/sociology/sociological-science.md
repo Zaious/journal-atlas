@@ -4,7 +4,7 @@
 
 # Sociological Science
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly recorded missing AI policy and reproducibility policy were read and added afterwards. No first-hand human reports; not human-verified.
@@ -42,7 +42,7 @@
 | **Acceptance Rate** | 20% as supplied by the editor to SciRev ("% accepted last year"; year not printed), with 207 manuscripts received and 48 articles published in that year (https://scirev.org/journal/sociological-science/, retrieved 2026-11-23). Editor-reported to a third party, not on the journal's own pages | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. SciRev "immediately rejected last year" is n/a (same page); the journal's own pages describe a 5-working-day screening step but give no rate | 2026-11-23 |
 | **Quartile (by field)** | Not stated. Spine fields (snapshot 2026-07-13): Norwegian level 2, JUFO level 1 | 2026-07-13 |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.37 (OpenAlex proxy, not JCR) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.38 (OpenAlex proxy, not JCR) | 2026-12-16 |
 | **Total Works** | 431 (OpenAlex, all years); cited-by count 12926 | 2026-12-15 |
 
 ### Review Cycle Time
@@ -324,3 +324,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; a wrongly recorded missing AI policy and reproducibility policy were read and added afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

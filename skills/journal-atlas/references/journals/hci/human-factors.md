@@ -2,7 +2,7 @@
 
 # Human Factors
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 
 ---
@@ -32,7 +32,7 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **h-index** | 233 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 3307 | 2026-12-15 (OpenAlex) |
+| **i10-index** | 3309 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.69 | 2026-05-13 (OpenAlex) |
 | **Total Works** | 4843 | 2026-12-15 (OpenAlex) |
 | **Impact Factor** | *(pending — JCR-indexed)* | |
@@ -307,3 +307,4 @@ Low for HFES-tradition authors. Very high for HCI design or critical work — ty
 | 2026-05-13 | Initial entry — Schema v1.2 from inception. HFES-affiliated ergonomics/human factors anchor noted. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

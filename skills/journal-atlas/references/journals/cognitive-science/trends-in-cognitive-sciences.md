@@ -4,7 +4,7 @@
 
 # Trends in Cognitive Sciences
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -41,9 +41,9 @@
 | **Acceptance Rate** | *(Not meaningfully quantifiable as a percentage — TiCS operates primarily via editorial commissioning of review/opinion essays rather than open competitive submission, per convergent community sources (科研通/LetPub/知乎); no quantitative acceptance-rate figure found)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.65 | 2026-12-15 |
-| **i10-index** | 2760 | 2026-12-15 |
-| **Total Works** | 4365 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.66 | 2026-12-16 |
+| **i10-index** | 2761 | 2026-12-16 |
+| **Total Works** | 4366 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -304,3 +304,4 @@ Variable. For established cognitive-science synthesists: low — commissioning t
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |

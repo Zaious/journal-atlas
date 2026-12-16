@@ -3,7 +3,7 @@
 
 # Science and Engineering Ethics
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. Rows citing a page read on 2026-12-15 come from the journal's own Springer pages (AI model directed by the maintainer); every other row is OpenAlex auto-fill or blank.
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -40,8 +40,8 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.03 | 2026-12-15 |
-| **i10-index** | 1398 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.02 | 2026-12-16 |
+| **i10-index** | 1399 | 2026-12-16 |
 | **Total Works** | 2436 | 2026-12-15 |
 
 ### Review Cycle Time
@@ -251,3 +251,4 @@
 |------|--------|----|
 | 2026-12-15 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-15 | Filled peer review, AI policy, preprint, APC, article types and word limits from the journal's Springer pages (read 2026-12-15). Remaining rows untouched | AI-assisted (maintainer-directed) |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |

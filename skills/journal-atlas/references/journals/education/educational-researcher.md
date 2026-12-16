@@ -4,7 +4,7 @@
 
 # Educational Researcher
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -39,7 +39,7 @@
 | **5-Year IF** | not stated (JCR is subscription-only) | |
 | **h-index** | 303 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 3.20 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 6,203 | 2026-07-13 (OpenAlex, via spine) |
+| **Total Works** | 4812 | 2026-12-16 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | AERA publishes it: 9.8% in 2025 (604 manuscripts received, 59 accepted) and 8.3% in 2024 (688 received, 57 accepted). AERA says it counts over the calendar year, so accepted and rejected items were not necessarily received that year and the rate is "somewhat imprecise". https://www.aera.net/tabid/22227/mid/55753/default.aspx (2025) and https://www.aera.net/tabid/22226/mid/55752/default.aspx (2024), retrieved 2026-11-23 | 2024, 2025 |
 | **Desk Rejection Rate** | no desk-rejection figure is published; the AERA tables give only a total "rejected" count (545 in 2025; 631 in 2024) with no split between desk and post-review rejections (same pages). | 2025 |
@@ -332,3 +332,4 @@
 | 2026-11-23 | Verifier corrections: Society/Association row reworded to what the AERA pages say (co-editors are on the separate ER-Editors page; no journal-operations statistics link found on the journal page; new editorial team appointed 1 July 2026, so the 2024-2026 team may be superseded) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

@@ -3,7 +3,7 @@
 
 # Nature Methods
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -41,8 +41,8 @@
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 19.84 | 2026-12-15 |
-| **i10-index** | 4357 | 2026-12-15 |
-| **Total Works** | 8562 | 2026-12-15 |
+| **i10-index** | 4360 | 2026-12-16 |
+| **Total Works** | 8564 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -274,3 +274,4 @@ High. Benchmarking demands are extensive — head-to-head comparisons with state
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from publisher + community aggregators (manusights, scirev) (web search 2026-05) | @Zaious |
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > Nature Methods/Biotech/MI (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
