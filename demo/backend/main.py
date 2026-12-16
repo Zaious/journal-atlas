@@ -845,11 +845,16 @@ def compute_coverage() -> dict:
         return _COVERAGE_CACHE
 
     fields: dict[str, dict[str, int]] = {}
+    first_hand = first_hand_public_log = 0
     for path in sorted(JOURNALS_ROOT.rglob("*.md")):
         if "TEMPLATE" in path.name:
             continue
         key = "/".join(path.relative_to(JOURNALS_ROOT).parts[:-1])
-        tier = fit_score.detect_tier(path.read_text(encoding="utf-8"))
+        text = path.read_text(encoding="utf-8")
+        tier = fit_score.detect_tier(text)
+        kinds = fit_score.first_hand_kinds(text)
+        first_hand += bool(kinds)
+        first_hand_public_log += "public_log" in kinds
         bucket = fields.setdefault(key, {"tier1": 0, "tier2": 0, "ai": 0, "total": 0})
         if tier == fit_score.TIER_SOURCED:
             bucket["tier1"] += 1
@@ -889,14 +894,18 @@ def compute_coverage() -> dict:
             "Chemistry, mathematics, and the earth sciences",
         ],
         "absent_checked": "2026-07-30",
-        # How much of the corpus any person has stood behind. Like `absent`
-        # this cannot be derived from the files: a tier says how an entry was
-        # written, not that someone who submitted to or reviewed for the venue
-        # has vouched for it. It is recorded by hand and dated so the site can
-        # say "as of <date>" instead of implying the number is live. Update it
-        # in the same change that merges the first outside contribution.
+        # How much of the corpus anyone who submitted to or reviewed for the
+        # venue stands behind; a tier says how an entry was written, not that.
+        # The first two counts are read off the entries (`### First-hand
+        # reports`, fit_score.first_hand_kinds): entries with any first-hand
+        # report, and how many of those quote an author's own public
+        # submission log rather than a contributor. Nobody here has checked
+        # either kind. `external_contributors` cannot be read off the files,
+        # so it is recorded by hand and dated by `recorded`; update both in
+        # the change that merges the first outside contribution.
         "human_evidence": {
-            "first_hand_reports": 0,
+            "first_hand_reports": first_hand,
+            "first_hand_public_log": first_hand_public_log,
             "external_contributors": 0,
             "recorded": "2026-11-23",
         },

@@ -28,7 +28,7 @@ export default function Ai() {
       </p>
 
       <section>
-        <h2>What no entry records yet</h2>
+        <h2>First-hand reports</h2>
         <p className="callout">
           {coverage
             ? coverage.human_evidence

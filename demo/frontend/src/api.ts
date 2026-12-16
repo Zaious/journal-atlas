@@ -28,9 +28,15 @@ export interface Version {
   paper?: PaperVersion;
 }
 
-/** Recorded by hand and dated on the server: not derivable from the corpus. */
+/**
+ * First-hand counts are read off the entries on the server; the public-log
+ * count is the part of them quoted from an author's own public submission log
+ * (absent from servers older than 2026-12-16). Outside contributors are
+ * recorded by hand, dated by `recorded`.
+ */
 export interface HumanEvidence {
   first_hand_reports: number;
+  first_hand_public_log?: number;
   external_contributors: number;
   recorded: string;
 }

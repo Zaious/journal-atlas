@@ -237,10 +237,12 @@ raise the experiential score.
 > *Optional — leave the section out when there is nothing.* One line per
 > person who submitted to or reviewed for this venue and reported it,
 > with the year. One reporter is one line: several submissions go in
-> `submissions: N`. More detail goes in further `| key: value` fields on
-> the same line.
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
 
-- year: 2026 | role: author | outcome: desk rejection | reporter: @handle | public: yes
+- year: 2026 | role: author | outcome: desk rejection | reporter: @handle | via: contributor | public: yes
 
 ---
 
