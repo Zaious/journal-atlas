@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Partly. The live instructions page (read in a real browser 2026-11-24) asks every submission to include a "Declaration of generative AI use": a statement saying whether and how generative AI was used in the research and manuscript preparation, or that it was not used, with suggested wording, and links to the publisher's AI guidance (https://www.tandfonline.com/action/authorSubmission?journalCode=cphp20&page=instructions). The publisher-wide Taylor & Francis policy applies |
+| **Has journal-specific AI policy?** | No (follows publisher default) |
 | **Explicit permission gate?** | No gate found. Use is allowed with a disclosure statement |
 | **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as other entries in this corpus) |
-| **Summary** | Publisher policy: AI tools cannot be listed as authors. Any AI use must be disclosed, naming tool and version, how and why it was used. Supported uses include idea exploration, copyediting, language improvement and translation; unrevised AI-generated text or code, synthetic data used to fill gaps and AI-created or altered research results or diagnostic images are not acceptable. Editors and reviewers must not upload unpublished manuscripts to AI tools, and reviewers may not use AI to analyse or summarise submissions. Retrieved 2026-11-23 |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Journal page silent in this pass (checked 2026-12-16); publisher policy only. Caveat: the Taylor & Francis policy itself warns some journals may not allow AI use beyond language improvement and tells authors to check the journal's Instructions for Authors; this journal's Instructions for Authors AI wording was not verified in this pass, so do not assume the journal follows the publisher default. Publisher policy (Taylor & Francis, current as of 2026-12-16, undated on the page): generative AI must not be listed as an author; authors must give a "Declaration of generative AI use" stating the full tool name with version number, how it was used and the reason for use (and state if no AI was used); generative AI must NOT be used to create a first draft of a manuscript or sections of one — stricter than Springer Nature on this point; reviewers must not use AI to generate review reports (AI may assist with improving review language); editors and reviewers must not upload unpublished manuscripts into generative AI tools. Note: an earlier live read of the journal's Instructions for Authors on 2026-11-24 recorded a "Declaration of generative AI use" requirement on that page; that wording was not re-verified in this 2026-12-16 pass and is not re-asserted here — maintainer to reconcile. |
+| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ ; https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/ |
 
 ### Preprint Policy
 
@@ -246,6 +246,30 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Open access and cost** | Hybrid (Open Select); no submission or page charges on the non-OA route (archived instructions); open-access APC not read |
 | **Originality screening** | All submissions are screened for unoriginal material with Crossref similarity checking (archived instructions, 2022-01-20) |
 
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex Academic interview with the Editor-in-Chief (late 2021), the two-way fit rule on the aims page, and the BPA/SWIP and Barcelona Principles adoption (since 2021-01).
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2022-01 | Lisa Bortolotti (Editor-in-Chief) | Editorial | Inaugural relaunch editorial "A new Philosophical Psychology" (35(1):1–5, published online 17 Nov 2021); reorganised the editorial team on taking over. Full text not read (paywalled) | https://research.birmingham.ac.uk/en/publications/a-new-philosophical-psychology/ (read 2026-12-16) | Current |
+| 2022-12-29 | Lisa Bortolotti (Editor-in-Chief) | Editorial | "Challenges and achievements for Philosophical Psychology" (36(1):1–3). Full text not read (paywalled; the DOI resolves to a Crossref record with no abstract) | https://research.birmingham.ac.uk/en/publications/challenges-and-achievements-for-philosophical-psychology/ (read 2026-12-16) | Current |
+| 2021 (undated on page; contextually late 2021) | Lisa Bortolotti (Editor-in-Chief, interviewed by Constantine Sandis) | Interview | Long Lex Academic interview: the journal is a pioneer of interdisciplinary and co-authored research; it supports philosophers using empirical research and gives a home to cognitive-science research that takes philosophical implications seriously; the 4-person associate-editor team was chosen for shared values (interdisciplinary research, topical issues such as bias and rationality in current affairs, societal relevance), deliberately international and majority women; the editor wants board feedback on editorials and book reviews, which previously had no review; on desk rejects, editors should ask whether language rather than substance drove the decision and seek an expert reviewer or specific feedback on linguistic worries instead; the journal is eclectic and no single philosophical style is better than another | https://www.lexacademic.com/blog/the-lex-academic-interview-professor-lisa-bortolotti/ (read 2026-12-16) | Current |
+| undated (read 2026-12-16) | Journal (aims page) | Guidelines | Two-way fit rule: publishes empirical and conceptual work relevant to debates in philosophy and ethics, and philosophical work relevant to research in the psychological sciences | https://www.tandfonline.com/journals/cphp20 (read 2026-12-16) | Current |
+| 2021-01 | Journal | Guidelines | Subscribes (since January 2021) to the British Philosophical Association / SWIP Good Practice Scheme and the Barcelona Principles for a Globally Inclusive Philosophy, aiming to involve members of underrepresented groups (including women and non-native English speakers) as editors, board members, authors and readers | https://en.wikipedia.org/wiki/Philosophical_Psychology_(journal) and https://www.lexacademic.com/blog/the-lex-academic-interview-professor-lisa-bortolotti/ (read 2026-12-16) | Current |
+| 2026-07-31 | Journal | Special issue CFP (deadline 2026-07-31) | "Imagination, Creativity and Artificial Intelligence" — 7,000–8,000-word papers; only papers with two positive referee reports accepted | https://philevents.org/event/show/142974 (read 2026-12-16) | Expired (CFP deadline passed) |
+| 2026-04-30 | Journal | Special issue CFP (deadline 2026-04-30) | "Experimental argument analysis: Interdisciplinary perspectives on verbal reasoning" — theoretical, experimental and review papers, c. 10,000 words | https://listserv.liv.ac.uk/cgi-bin/wa?A3=2510&L=PHILOS-L&E=quoted-printable&P=7254945&B=--_000_CWLP302MB0263D55C492C58EE3A67ADEBBCF5ACWLP302MB8029435F4466A93C863AC812FCD6ADU2PR01MB8029eurp_&T=text%2Fplain;%20charset=iso-8859-1&XSS=3&header=1 (read 2026-12-16) | Expired (CFP deadline passed) |
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **signal_quality (0-5)**: overall 3. Per layer: OpenAlex abstract-based counts 4 (691 articles, 99% with abstract; regexes written out); publisher metrics, aims and board (live pages read in a real browser 2026-11-24, undated; older Wayback copies of 2025-06-27 and 2025-11-30 kept as labelled older figures) 4; journal-specific guidelines 4 (live instructions read 2026-11-24; undated); board list 4 (names, roles and countries; no disciplines on the page); experiential layer 2 (APA Journal Survey Project n=65 voluntary; SciRev n=3 figures flagged not reproduced 2026-12-16; editor's own 2022 post).
@@ -335,3 +359,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: SciRev n=3 figures flagged as not reproduced from the SciRev page as read 2026-12-16; APA n=65 re-verified unchanged, comment-quality / editor-experience figures flagged unverified; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 2/5 unchanged (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — bare APA survey rows only; duplicate APA bullet removed in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 7 rows — two 2022 editorials, the late-2021 Lex Academic interview, two-way fit rule, inclusion schemes, two expired 2026 special-issue CFPs); updated ### AI Policy (journal page silent in this pass, publisher policy only, with the Instructions-for-Authors caveat; Taylor & Francis rules written separately from the journal's own rules) | Muse (Meta), AI-assisted (maintainer-directed) |

@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | No (follows publisher default) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Springer Nature (publisher-wide policy, applies to Topoi as no journal-specific override found): generative AI/LLMs cannot be listed as author. Use of an LLM in manuscript preparation must be disclosed in the Methods section (or a suitable alternative section if no Methods section exists); AI-assisted copy-editing is exempt from disclosure. AI-generated images/videos are not permitted for publication. This is Springer's group-wide policy referenced generically from Topoi's submission-guidelines page (which points authors to Springer's generative-AI policy) — I could not fetch the Topoi-specific submission-guidelines page directly (paywall/login redirect on link.springer.com), so this is inferred from the general Springer policy plus search-engine-cached summaries of that guidelines page, not a first-hand read of Topoi's own page. |
-| **Source URL** | https://www.springernature.com/gp/authors/generative-ai-policy |
+| **Summary** | Journal page silent — no Topoi-specific AI policy found (submission-guidelines page checked 2026-12-16); publisher policy only. Publisher policy (Springer Nature, current as of 2026-12-16, undated on the pages): Green/Amber/Red risk framework — AI tools cannot be authors; research use of generative AI is described in the Methods section plus an AI Use Declaration at the end of the paper; manuscript-preparation use is detailed in that declaration; AI-assisted copy editing must be declared under current publisher guidance; AI should not write entire manuscripts or replace original scientific thinking; generative AI images are generally not permitted; reviewers must not upload manuscript content to unsecured or public AI systems. Unresolved publisher-level inconsistency (not a journal-level conflict): the Springer Nature group FAQ says AI-assisted copy editing should be declared, while Springer journal-level policy summaries say it does not need to be declared in the manuscript — no single copy-editing rule is baked here. No journal-vs-publisher conflict is established for Topoi. |
+| **Source URL** | https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation ; https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 |
 
 ### Preprint Policy
 
@@ -190,6 +190,35 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+Evidence for this score: one substantial editorial read in full (Paglieri, "Reflections on Plagiarism", 2015), the aims-and-scope statement with its single-topic-issue model, and 10 open special issues (including three AI-themed).
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2015-04 | Fabio Paglieri (Editor-in-Chief, since 2012) | Editorial | "Reflections on Plagiarism" (Topoi 34(1):1–5, open access, read in full) — written after a 2007 Topoi article was found to have extensively plagiarised a book and was retracted. Plagiarism is wrong as a breach of the shared rules of academic practice and of mutual trust among academics, not as a violation of originality as an absolute virtue; reviewers should be free to focus on content, not police sentence-by-sentence whether an author plagiarised, and obsessive policing of potential plagiarism is not part of required academic vigilance; trust (e.g. that quoted sources are properly acknowledged) is a necessary precondition for rigorous review; retraction of a plagiarised article should never be hushed up but should be a public event, and punishment of proven plagiarism should be non-proportional (as harsh as possible regardless of context) and public, serving deterrence and as a cautionary example | http://link.springer.com/article/10.1007/s11245-015-9313-8 (read 2026-12-16) | Older (5+ years) |
+| undated (read 2026-12-16) | Journal (aims & scope) | Guidelines | Philosophy framed as a lively, provocative activity that challenges received views and generates doubts and objections; discussion requires conflicting points of view and sympathetic attention to their structure; spirit of tolerance and suspicion of one's own blindness. Structural model: the journal devotes most or all of each issue to a single topic, usually with a guest editor who identifies contributors, and chooses topics with absolute freedom, not tied to any definite theme, looking for what is blossoming and occasionally betting on what might thrive partly through the journal's attention | https://link.springer.com/journal/11245/aims-and-scope (read 2026-12-16) | Current |
+| 2027-08-31 | Journal | Special issue CFP (deadline 2027-08-31) | Open special issue "AI and the Social Good: Risks, Uses, and Possibilities" | https://link.springer.com/collections/jdebdbjaaa and https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+| 2027-04-20 | Journal | Special issue CFP (deadline 2027-04-20) | Open special issue "Philosophy of Reasoning in the Age of AI" | https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+| 2027-05-14 | Journal | Special issue CFP (deadline 2027-05-14) | Open special issue "Learning and Understanding in the Age of AI" | https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+| 2027-01-31 | Journal | Special issue CFP (deadline 2027-01-31) | Open special issue "Crossroads in the Political Philosophy of Language" | https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+| 2027-02-15 | Journal | Special issue CFP (deadline 2027-02-15) | Open special issue "Deep Disagreement And The Limits Of Argumentation" | https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+| 2027-08-31 | Journal | Special issue CFP (deadline 2027-08-31) | Open special issue "The Reality of the Relational: Powers, Persons and Social Norms" | https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+| 2027-07-15 | Journal | Special issue CFP (deadline 2027-07-15) | Open special issue "Process Metaphysics and Relational Ethics in World Philosophies" | https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+| 2027-06-01 | Journal | Special issue CFP (deadline 2027-06-01) | Open special issue "Cognition, Spatiality and Reasoning" | https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+| 2027-02-15 | Journal | Special issue CFP (deadline 2027-02-15) | Open special issue "Poisoning the well and silencing in argumentation" | https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+| 2027-03-30 | Journal | Special issue CFP (deadline 2027-03-30) | Open special issue "Situating science in society: perspectives from embodied social cognition" | https://link.springer.com/journal/11245/collections (read 2026-12-16) | Current |
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
@@ -253,3 +282,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: first community signal — APA Journal Survey aggregates (n=5) accessed 2026-12-16, with date-anomaly flags; SciRev re-checked, 0 reviews verifiable; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 0/5 → 2/5. Revision 2: 13-month publication figure dropped from the parsed Time to acceptance cell and reported as a single observation only (PR #17 review; Codex review) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 12 rows — the 2015 plagiarism editorial read in full, the single-topic-issue aims statement, and 10 open special issues); updated ### AI Policy (journal page silent, publisher policy only; unresolved publisher-level copy-editing inconsistency recorded, no journal-level conflict claimed) | Muse (Meta), AI-assisted (maintainer-directed) |

@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Partly. The guidelines (archive 2026-07-02) state that large language models do not satisfy authorship criteria, that LLM use should be documented in the Methods section or a suitable alternative part, and that "AI assisted copy editing" for readability, grammar and style does not need to be declared, while human accountability for the final text is always required. Broader rules are Springer Nature's house policy. |
+| **Has journal-specific AI policy?** | No (follows publisher default) |
 | **Explicit permission gate?** | conditional — use is allowed but must be documented, except copy editing. |
 | **Leniency (1-5)** | 3 |
-| **Summary** | LLM use is documented in the Methods; copy editing is exempt from declaration (journal guidelines, archive 2026-07-02). Springer Nature's page on AI in manuscript preparation (retrieved 2026-11-23: https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation) sorts uses into a low-risk tier (language editing, translation, summarising author-written text), an amber tier (outlines, drafting sections, reference management; label AI-assisted content) and a "not permitted" tier (writing results or discussion independently, listing AI as an author, producing data or figures as if empirical). |
-| **Source URL** | https://web.archive.org/web/20260702043736/https://link.springer.com/journal/10676/submission-guidelines |
+| **Summary** | Journal page silent on any EIT-specific AI rule: the submission-guidelines page (https://link.springer.com/journal/10676/submission-guidelines) was checked 2026-12-16 and no EIT-specific AI policy was found — publisher policy only. (An archived copy of the guidelines, 2026-07-02, carries the standard Springer template wording on LLM use; that is publisher template text, not an EIT-specific rule.) Publisher, Springer Nature (https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144, both current as of 2026-12-16, undated): AI tools cannot be authors and only humans who oversee and contribute intellectually may be authors; research use of generative AI is described in the Methods section plus an AI Use Declaration at the end of the paper; AI should not replace original scientific thinking or be used to write entire manuscripts or interpret data; generative AI images generally not permitted; reviewers may use secure or institutionally approved AI tools to assist but must not upload manuscript content to unsecured or public AI systems. Second unresolved inconsistency: the Springer group FAQ says AI-assisted copy editing should be declared, while journal-level policy summaries say it does not need to be declared in the manuscript (one BMC page says declare it in the cover letter instead) — conflict, unresolved; no single copy-editing rule is baked here. |
+| **Source URL** | Journal: https://link.springer.com/journal/10676/submission-guidelines (checked 2026-12-16; archive 2026-07-02: https://web.archive.org/web/20260702043736/https://link.springer.com/journal/10676/submission-guidelines). Publisher: https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144, both current as of 2026-12-16, undated. |
 
 ### Preprint Policy
 
@@ -245,6 +245,25 @@
 | **Fees and OA** | Hybrid; the guideline page refers to a separate open access page for fees, funding and licences, which was not read (see Open Access). |
 | **Competing interests** | A competing-interest declaration is entered at submission; editorial board members who are authors must declare this (guidelines, archive 2026-07-02): https://web.archive.org/web/20260702043736/https://link.springer.com/journal/10676/submission-guidelines. |
 
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 1999 | Jeroen van den Hoven (Editor-in-Chief, founder) with Introna, Johnson and Nissenbaum | Editorial | Founding editorial, Ethics and Information Technology 1(1):1–3 (DOI 10.1023/A:1010099404272); metadata only in the pilot report, full text not read | https://philpapers.org/rec/VANE-39 (read 2026-12-16) | Older (5+ years) |
+| 2011 | Oosterlaken and van den Hoven | Editorial | Special-issue editorial "ICT and the capability approach", 13(2):65–67; metadata only in the pilot report, content not read | https://philpapers.org/s/Jeroen%20van den Hoven (read 2026-12-16) | Older (5+ years) |
+| Undated | Editors (aims and scope) | Guidelines | Seeks dialogue between moral philosophy and ICT; welcomes conceptual analysis plus work from technology assessment, cultural studies, public policy, cognitive science, social and anthropological studies, mass communication, legal studies, and history of ideas; stated general policy is to publish high-quality work regardless of school of thought or philosophical tradition (stated stance only) | https://rd.springer.com/journal/10676?error=cookies_not_supported&code=ad03d2a2-4a24-4864-a503-8d6e9b26e3db (read 2026-12-16) | Current |
+| 2026-12-31 | Editors | Special issue CFP (deadline 2026-12-31) | Open collection "Governing AI in Healthcare: Critical Perspectives on the EU AI Act"; the only open collection on the journal's collections page, all 17 others listed are Closed | https://link.springer.com/journal/10676/collections (read 2026-12-16) | Current |
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-07-02, aims 2026-07-26, so close to the live site; editors page copy 2023-06-12 and possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 65.4% abstract coverage over 347 records, so counts are lower bounds; no received dates, so no acceptance-time figure); experiential 1/5 (journal median only, APA Journal Survey n=13 from 2009 to 2023, SciRev n=0, LetPub 2 reviews without values or text, no first-hand reports).
@@ -338,3 +357,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: APA n=13 re-verified unchanged 2026-12-16, staleness note added (latest report Oct 2023); LetPub count of 2 verified at the direct source 2026-12-16; experiential signal_quality 1/5 unchanged (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — APA n=13, stale, no other corroborating source; LetPub wording shortened in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added Editorial Statements (2/4), AI policy split journal/publisher (journal page silent; publisher default only) | Muse (Meta), AI-assisted (maintainer-directed) |

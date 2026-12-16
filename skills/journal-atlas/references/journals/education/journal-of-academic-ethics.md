@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No journal-specific wording found beyond the Springer text on the guidelines page (https://link.springer.com/journal/10805/submission-guidelines, read 2026-12-15) |
+| **Has journal-specific AI policy?** | No (follows publisher default) |
 | **Explicit permission gate?** | No gate found |
 | **Leniency (1-5)** | *(fill manually)* |
-| **Summary** | Guidelines page carries the Springer wording: large language models do not satisfy authorship criteria; LLM use should be documented in the Methods section, or in a suitable alternative part if there is none; "AI assisted copy editing" does not need to be declared (https://link.springer.com/journal/10805/submission-guidelines, read 2026-12-15). The publisher page sorts uses by risk: extensive writing support is permitted with human oversight and disclosure; using an LLM to generate core research reasoning without disclosure is not permitted (https://link.springer.com/brands/springer/journal-policies, read 2026-12-15) |
-| **Source URL** | https://link.springer.com/journal/10805/submission-guidelines ; https://link.springer.com/brands/springer/journal-policies |
+| **Summary** | No journal-specific AI policy was found on the journal pages reached; the publisher policy applies. Caveat: the scout could not locate the journal's own submission-guidelines page via search, so this silence finding rests on the editorial and journal pages reached, not on a full read of the submission guidelines — do not treat "the journal has no AI policy" as absolute until the guidelines page is read. Publisher's rules (Springer Nature, current as of 2026-12-16, undated): AI use is governed by risk level (Green/Amber/Red); LLMs do not meet authorship criteria and cannot be listed as authors; research use of generative AI is described in the Methods section with an AI Use Declaration at the end of the paper confirming author accountability; AI-assisted copy editing must be declared; drafting sections from author input is permitted with caution, verification and labelling, while AI writing results or discussion independently, generating claims or interpretations, or producing data or figures as if empirical is not permitted. Publisher sources: https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 (both current as of 2026-12-16, undated). Note (not policy): the 2026 editorial's position that disclosure alone is "not enough" is an editorial position, not an enforceable rule; and the Kendall (2025) opinion article arguing for stricter disclosure (authors should supply LLM prompts and the generated text) is an author's opinion, not journal policy |
+| **Source URL** | https://link.springer.com/journal/10805/submission-guidelines ; https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research ; https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 ; https://link.springer.com/content/pdf/10.1007/s10805-026-09724-5.pdf |
 
 ### Preprint Policy
 
@@ -215,6 +215,25 @@
 | **Data transparency requirement** | |
 | **OPSEC compatibility** | |
 
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| 2026-02-13 | Loreta Tauginienė (editor-in-chief since c. 2021) and Shiva Das Sivasubramaniam | Editorial | Editorial on editorship in the age of generative AI (J Acad Ethics 24:49), prompted by a retraction over undeclared and misused generative AI in which non-existent references were flagged about half a year after publication. The editors' stated positions: disclosing AI-tool use, while widely encouraged, does not by itself safeguard research integrity, since it does not settle accuracy, accountability or responsible oversight; reliance on fabricated content or references is a clear threat to integrity, and they openly ask whether a single hallucinated reference should warrant desk-rejection or retraction, or whether that would be disproportionate — no firm rule is stated; AI tools are used for editorial workflow and similarity detection but cannot and should not replace editorial judgement, and decisions based solely on automated outputs risk inequity for authors who rely on assistive technology, so human oversight and contextual assessment are needed; the journal favours confidential, proportionate, journal-led investigation of misconduct reports in collaboration with integrity sleuths over public flagging. Operational context stated in the same editorial: submissions in 2025 nearly doubled on the previous year; 8% of submissions required manual similarity checking and over half of those contained overlapping content; three new associate editors were appointed. Stated positions, not verified practice | https://link.springer.com/content/pdf/10.1007/s10805-026-09724-5.pdf, read 2026-12-16 | Current |
+| 2022-11-08 | Deborah C. Poff (founding editor-in-chief) and Loreta Tauginienė (editor-in-chief) | Editorial | Anniversary editorial marking two decades of the journal (J Acad Ethics 20(4):451–455): the journal is multidisciplinary and interdisciplinary, covering research conduct and dissemination, faculty relations, leadership, management and governance; the editorial board is deliberately international and gender-balanced; the reviewer database held about 1,800 reviewers worldwide, with board members from 11 countries at the time. The editorial also records the succession: the founders retired about a year earlier and Poff passed the journal to Tauginienė | https://www.academia.edu/116084061/Two_Decades_of_the_Journal_of_Academic_Ethics_From_the_Idea_to_the_Present, read 2026-12-16 | Current |
+| Undated | Journal (aims and scope page) | Guidelines | A multidisciplinary and interdisciplinary peer-reviewed journal examining all ethical issues within university purposes: ethics of research production and publication; teaching and student relations; leadership; management and governance; plus university strategic directions, ethical investments, sustainability, responsible conduct of research and teaching, collegiality and faculty relations, and ethical and accountable governance. Publishes original research, review articles, occasional opinion articles and book reviews | https://link.springer.com/journal/10805/aims-and-scope, read 2026-12-16 | Current |
+| Undated | Journal (themed collection) | Themed collection | Named themed collection "Academic Ethics and Academic Integrity: Conceptualisations, Taxonomies, Bibliometric Studies and Systematic Reviews" — 20 articles listed. Open/closed status was not verified; listed here as a collection, not as an open call | https://link.springer.com/collections/feheiieebb, read 2026-12-16 | In progress / published |
+
 ---
 
 ## Strategic Notes
@@ -259,3 +278,4 @@ Experiential signal_quality 0/5 on the evidence checked 2026-12-16: zero first-h
 | 2026-12-15 | Filled peer review, AI policy, preprint, APC, article types and word limits from the journal's Springer pages (read 2026-12-15). Remaining rows untouched | AI-assisted (maintainer-directed) |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: new dated community/experiential check section (2026-12-16) — experiential signal_quality 0/5 on the evidence checked; no overall signal_quality added (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — no community signal) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4 — 13 Feb 2026 editorial plus 2022 anniversary editorial); rewrote ### AI Policy as journal page silent, publisher policy only, with the caveat that the submission-guidelines page was not located via search; noted the 2026 editorial's "disclosure is not enough" position and the Kendall (2025) opinion article as not policy. EIC recorded as since c. 2021 only. No experiential score, overall signal_quality, or other PR #17 content changed | Muse (Meta), AI-assisted (maintainer-directed) |
