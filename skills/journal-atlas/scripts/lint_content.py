@@ -170,8 +170,8 @@ def check_no_bare_contact_addresses(content: str) -> list[str]:
 # older line scores policy, positioning and experience together, so it says
 # nothing about the experiential layer alone.
 _EXPERIENTIAL_SCORE = re.compile(
-    r"\bexperiential(?:[ -](?:layer|signal[_ ]quality))?\s*:?\s*\**([0-5])(?:/5)?\**(?![\d.,/-])"
-    r"(?:\s*(?:→|->)\s*\**([0-5])(?:/5)?\**(?![\d.,/-]))?",
+    r"\bexperiential(?:[ -](?:layer|signal[_ ]quality))?\s*:?\s*\**([0-5])(?:/5)?\**(?![\d/]|[.,-]\d)"
+    r"(?:\s*(?:→|->)\s*\**([0-5])(?:/5)?\**(?![\d/]|[.,-]\d))?",
     re.IGNORECASE)
 
 # Sources whose every record is one person's report of one submission.

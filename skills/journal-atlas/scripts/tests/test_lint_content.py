@@ -297,3 +297,15 @@ def test_pending_apc_with_amount_flagged():
     content = "### Open Access\n\n| **APC** | *(pending — publisher list price $3,000)* | |\n"
     violations = lint_content.check_no_value_cell_not_read(content)
     assert any("APC" in v for v in violations)
+
+
+def test_score_followed_by_sentence_punctuation_is_read():
+    # Codex on PR #20: "experiential 3/5." used to escape the check.
+    assert lint_content.check_experiential_score_backed("experiential 3/5.\n")
+    assert lint_content.check_experiential_score_backed("experiential 1/5 → 3/5, see notes\n")
+    assert lint_content.check_experiential_score_backed("experiential layer 3; nothing else\n")
+
+
+def test_dates_and_decimals_are_not_scores():
+    assert lint_content.check_experiential_score_backed("experiential 2026-11-23 check\n") == []
+    assert lint_content.check_experiential_score_backed("experiential 3.5 months\n") == []
