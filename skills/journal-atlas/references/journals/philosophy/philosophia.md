@@ -246,7 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**signal_quality (0-5)**: overall 3. Per layer: publisher live pages (aims, guidelines, board, fees, home) 4 (readable on 2026-11-23); abstract-based counts 2 (38% abstract coverage, lower bounds, a sample of the journal's output); OpenAlex group-by counts 4; experiential layer 3 (APA Journal Survey Project n=29 and n=76, voluntary; SciRev 0 reviews displayed at the page found 2026-12-16, identity unconfirmed; no forum threads).
+**signal_quality (0-5)**: overall 3. Per layer: publisher live pages (aims, guidelines, board, fees, home) 4 (readable on 2026-11-23); abstract-based counts 2 (38% abstract coverage, lower bounds, a sample of the journal's output); OpenAlex group-by counts 4; experiential layer 2 (APA Journal Survey Project n=29 and n=76, voluntary; SciRev 0 reviews displayed at a page whose identity vs the Israeli Philosophia is unconfirmed — not counted toward the score; no forum threads).
 
 **What the APA survey is**: the APA Journal Survey Project aggregates voluntary submissions by authors. The figures used are the all-years aggregates on the two pages, retrieved 2026-11-23; the samples are self-selected, and the site's "overall acceptance rate" values (55.17% and 51.32%) are survey-defined and not used as acceptance rates here. The two records were checked as one journal because OpenAlex lists "Philosophical quarterly of Israel" as an alternate title of this source; they are not merged.
 
@@ -267,10 +267,10 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Fields deliberately left blank, and why:** acceptance rate and desk rejection rate (no source on the journal's pages), transfer policy, reviewer reports published, reviewer recommendations (no source read), accepted-manuscript embargo (page not read), reviewer list size (no list), impact factor and quartile (paywalled, not stated).
 
 **Cross-language and forum checks performed:**
-- SciRev (English): no page found (404 at three URLs).
+- SciRev (English): page found 2026-12-16 at https://scirev.org/journal/philosophia-united-states/ (reviews page: 0 reviews to display); identity vs the Israeli Philosophia not confirmed — see AI-Research Notes. The Nov 2026 404 was a wrong-slug artefact.
 - APA Journal Survey Project: 29 and 76 surveys across the two records.
 - 小木虫 (muchong), 知乎 (zhihu), fabiaoji, Reddit: one web search combining the journal name with these sites returned 0 pages from them about this journal; direct site searches were not run.
-- LetPub: not searched directly for this journal.
+- LetPub: checked directly 2026-12-16 (letpub.com): page exists, 0 Review(s) shown; see AI-Research Notes.
 
 **Method note:** Crossref holds abstracts for only 255 of 760 records and OpenAlex for 283 of 695 articles; merging by DOI gave 290. Records without an abstract can match only through the title, so all abstract shares are lower bounds and may not describe the whole journal. Abstract coverage is 28% in 2021 and 2022 and 44% to 50% in 2024 to 2026, so the sample leans to recent years.
 
@@ -330,4 +330,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
-| 2026-12-16 | Pilot batch 1 bake-in: SciRev page found at a new slug, 0 reviews displayed, identity vs the Israeli Philosophia flagged unconfirmed; both APA records re-verified unchanged 2026-12-16, comment-quality / editor-experience figures flagged unverified; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 2/5 → 3/5 | AI-assisted (maintainer-directed) |
+| 2026-12-16 | Pilot batch 1 bake-in: SciRev page found at a new slug, 0 reviews displayed, identity vs the Israeli Philosophia flagged unconfirmed; both APA records re-verified unchanged 2026-12-16, comment-quality / editor-experience figures flagged unverified; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 2/5 unchanged (re-scored 2026-12-16 against the repo signal_quality table; the unconfirmed SciRev page does not count toward the score; two stale cross-language bullets corrected in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |

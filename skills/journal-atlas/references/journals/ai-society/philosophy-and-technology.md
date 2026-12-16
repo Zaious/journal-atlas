@@ -52,7 +52,7 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Journal's own median: 9 days (journal page, archive 2025-09-21: https://web.archive.org/web/20250921103155/https://link.springer.com/journal/13347). A search-engine summary quoted 14, 9 and 11 days for different dates of the page; those were not read directly and are secondary, unverified. | Self-reported; the page does not define the measure and a short median is consistent with quick editorial decisions |
-| **Time to first review** | The journal states "the average peer review time is 3 months" (aims and scope, archive 2025-11-10: https://web.archive.org/web/20251110153713/https://link.springer.com/journal/13347/aims-and-scope). SciRev: page exists at https://scirev.org/journal/philosophy-and-technology/ (correct slug; the earlier guessed address /journal/philosophy-technology/ returned 404); 0 reviews displayed as read 2026-12-16. APA Journal Survey (accessed 2026-12-16): listed, n=6 surveys; overall acceptance 66.67% (survey respondents, survey-defined, not the publisher's rate); avg response 3.4 months; avg publication 4.3 months; avg 1.7 reviewers; comment quality / editor experience not scored. Source: https://apasurvey.philx.org/?direction=asc&from_year&minimum_survey_count=1&order=name&page=5 | No user-reported figure found |
+| **Time to first review** | The journal states "the average peer review time is 3 months" (aims and scope, archive 2025-11-10: https://web.archive.org/web/20251110153713/https://link.springer.com/journal/13347/aims-and-scope). SciRev: page exists at https://scirev.org/journal/philosophy-and-technology/ (correct slug; the earlier guessed address /journal/philosophy-technology/ returned 404); 0 reviews displayed as read 2026-12-16. APA Journal Survey (accessed 2026-12-16): listed, n=6 surveys; overall acceptance 66.67% (survey respondents, survey-defined, not the publisher's rate); avg response 3.4 months; avg publication 4.3 months; avg 1.7 reviewers; comment quality / editor experience not scored. Source: https://apasurvey.philx.org/journals/3132 | No user-reported figure found |
 | **Time to acceptance (total)** | Crossref publication-history dates, n=757 accepted articles with both dates (published 2021-01 to 2026-11-23): received to accepted median 112 days (interquartile range 9 to 191; range 0 to 894). The low first quartile means a quarter of records were accepted within 9 days of receipt, which is consistent with invited or editorial items (the journal says commentary is by invitation, see Peer Review) but this is an inference. By publication year: 2021 median 164 (n=53); 2022 150 (n=102); 2023 110 (n=81); 2024 105 (n=135); 2025 99 (n=175); 2026 99 (n=211). | https://api.crossref.org/journals/2210-5441 |
 | **Time to publication (after acceptance)** | Crossref dates, n=778: accepted to first online median 15 days (interquartile range 10 to 27). | Online publication date |
 
@@ -261,7 +261,7 @@
 - https://www.springer.com/gp/editorial-policies/preprint-sharing
 - https://api.crossref.org/journals/2210-5441
 - https://api.crossref.org/journals/2210-5433
-- https://apasurvey.philx.org/journals?page=2
+- https://apasurvey.philx.org/journals/3132
 
 **Fields deliberately left blank, and why:**
 - **Founding year:** not stated on the pages read; not taken from memory.
@@ -273,7 +273,7 @@
 
 **Cross-language and experiential checks performed:**
 - SciRev: page exists at https://scirev.org/journal/philosophy-and-technology/; 0 reviews displayed as read 2026-12-16 (the earlier guessed address /journal/philosophy-technology/ returned 404).
-- APA Journal Survey: listed, n=6, avg response 3.4 months, overall acceptance 66.67% (survey respondents, n=6 — see caveat in Review Cycle Time); the earlier note that the list "appears to include only journals with at least 10 survey rows" was incorrect and is struck. Source: https://apasurvey.philx.org/?direction=asc&from_year&minimum_survey_count=1&order=name&page=5 (accessed 2026-12-16).
+- APA Journal Survey: listed, n=6, avg response 3.4 months, overall acceptance 66.67% (survey respondents, n=6 — see caveat in Review Cycle Time); the earlier note that the list "appears to include only journals with at least 10 survey rows" was incorrect and is struck. Source: https://apasurvey.philx.org/journals/3132 (accessed 2026-12-16).
 - LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/23630; 0 Review(s) shown; no Average Peer Review or Competitiveness value displayed; comments show "No more data".
 - 小木虫 (muchong) and 知乎: a search for the journal name with 投稿, 审稿周期, 经验 returned 0 posts about this journal.
 - fabiaoji: not reached by the searches run; 0 results.
@@ -334,4 +334,4 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
-| 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=6) accessed 2026-12-16; SciRev page found at correct slug, 0 reviews displayed; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 1/5 → 3/5 | AI-assisted (maintainer-directed) |
+| 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=6) accessed 2026-12-16; SciRev page found at correct slug, 0 reviews displayed; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 1/5 → 3/5 (re-scored 2026-12-16 against the repo signal_quality table in docs/ATLAS_V2_DESIGN.md; score confirmed — APA n=6 plus one first-hand timeline) | Muse (Meta), AI-assisted (maintainer-directed) |

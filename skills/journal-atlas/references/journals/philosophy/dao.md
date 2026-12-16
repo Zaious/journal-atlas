@@ -341,4 +341,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
-| 2026-12-16 | Pilot batch 1 bake-in: LetPub direct check 2026-12-16, 0 reviews; APA n=15 re-verified unchanged; experiential signal_quality 1/5 unchanged | AI-assisted (maintainer-directed) |
+| 2026-12-16 | Pilot batch 1 bake-in: LetPub direct check 2026-12-16, 0 reviews; APA n=15 re-verified unchanged; experiential signal_quality 1/5 unchanged (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — bare APA survey rows, no other corroborating source) | Muse (Meta), AI-assisted (maintainer-directed) |

@@ -257,4 +257,4 @@ Experiential signal_quality 0/5 on the evidence checked 2026-12-16 (pilot-batch-
 |------|--------|----|
 | 2026-12-15 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-15 | Filled peer review, AI policy, preprint, APC, article types and word limits from the journal's Springer pages (read 2026-12-15). Remaining rows untouched | AI-assisted (maintainer-directed) |
-| 2026-12-16 | Pilot batch 1 bake-in: new dated community/experiential check section (2026-12-16) — experiential signal_quality 0/5 on the evidence checked; no overall signal_quality added | AI-assisted (maintainer-directed) |
+| 2026-12-16 | Pilot batch 1 bake-in: new dated community/experiential check section (2026-12-16) — experiential signal_quality 0/5 on the evidence checked; no overall signal_quality added (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — no community signal) | Muse (Meta), AI-assisted (maintainer-directed) |

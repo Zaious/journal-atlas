@@ -272,7 +272,7 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 **Cross-language checks performed:**
 - 知乎 / 小木虫 / fabiao: earlier pass found only general SCI-partition pages, 0 review-experience threads; a 2026-11-23 search combining English and 审稿/投稿经验 terms returned no Chinese-language submission reports.
 - LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/13257; 2 Review(s) shown — the earlier count of 2 is now verified at the direct source. No Average Peer Review or Competitiveness value is displayed. The two reports are: (1) 2024-03-27, status N/A, asking whether the journal charges a publication fee (no duration, no outcome); (2) 2023-08-09, status Accepted, reporting a fast review of good quality (no specific duration given). Neither report gives a usable review time.
-- APA Journal Survey (accessed 2026-12-16): listed, n=1 survey; overall acceptance 100.00% (survey respondents, n=1); avg response 1 month; avg publication time not given; avg 1 reviewer. Source: https://apasurvey.philx.org/?direction=asc&from_year&minimum_survey_count=1&order=name — n=1 is too small to bake as a rate; recorded here as a dated check only, not as an acceptance figure.
+- APA Journal Survey (accessed 2026-12-16): listed, n=1 survey; overall acceptance 100.00% (survey respondents, n=1); avg response 1 month; avg publication time not given; avg 1 reviewer. Source: https://apasurvey.philx.org/journals/23 — n=1 is too small to bake as a rate; recorded here as a dated check only, not as an acceptance figure.
 - Reddit r/AskAcademia: earlier pass 0 results.
 - SciRev: 1 review.
 
@@ -335,4 +335,4 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
-| 2026-12-16 | Pilot batch 1 bake-in: LetPub count of 2 verified at the direct source 2026-12-16; APA Journal Survey n=1 noted as a dated check only; experiential signal_quality 1/5 → 2/5 | AI-assisted (maintainer-directed) |
+| 2026-12-16 | Pilot batch 1 bake-in: LetPub count of 2 verified at the direct source 2026-12-16; APA Journal Survey n=1 noted as a dated check only; experiential signal_quality 1/5 → 2/5 (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — isolated single reports, no source kind with n≥5) | Muse (Meta), AI-assisted (maintainer-directed) |
