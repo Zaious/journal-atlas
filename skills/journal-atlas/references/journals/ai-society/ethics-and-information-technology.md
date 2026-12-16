@@ -52,7 +52,7 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Journal's own median: 20 days (journal page, archive 2025-12-31: https://web.archive.org/web/20251231202232/https://link.springer.com/journal/10676). A search-engine summary of the live page quoted 26 days; that figure was not read on the page itself and is secondary, unverified. | Self-reported; the page does not define the measure |
-| **Time to first review** | APA Journal Survey, n=13 submission rows from 2009 to 2023: average response time 5.1 months, average number of reviewers 2 (https://apasurvey.philx.org/journals/327, retrieved 2026-11-23). SciRev: 0 reviews (https://scirev.org/journal/ethics-and-information-technology/). LetPub: 2 user reviews counted, no review-time value and no comment text (https://www.letpub.com/journal-selector/journal/12654). | Very small and old samples; the journal changed submission system more recently (see Peer Review) |
+| **Time to first review** | APA Journal Survey, n=13 submission rows from 2009 to 2023: average response time 5.1 months, average number of reviewers 2 (https://apasurvey.philx.org/journals/327, retrieved 2026-11-23; re-verified unchanged 2026-12-16). **Staleness note (2026-12-16): the latest APA report is Oct 2023, and the two latest reports are both withdrawals after 11 and 12 months with no decision reached.** SciRev: 0 reviews displayed as read 2026-12-16 (https://scirev.org/journal/ethics-and-information-technology/). LetPub: 2 user reviews, verified at the direct source 2026-12-16 (https://www.letpub.com/journal-selector/journal/12654); no review-time value and no comment text giving an outcome — both reports have no status, outcome or usable duration. | Very small and old samples; the journal changed submission system more recently (see Peer Review) |
 | **Time to acceptance (total)** | Not measurable from Crossref: only 1 of 347 article records carries a "received" date (median 152 days for that one record, n=1). APA Journal Survey, same sample: average publication time 4 months after acceptance. | A gap, not an estimate |
 | **Time to publication (after acceptance)** | Crossref dates, n=165: accepted to first online median 21 days (interquartile range 14 to 35). | Online publication date |
 
@@ -277,7 +277,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev: 0 reviews (https://scirev.org/journal/ethics-and-information-technology/, retrieved 2026-11-23).
 - APA Journal Survey (https://apasurvey.philx.org/journals/327): 13 rows from 2009 to 2023, acceptance rate 38.46%, average response time 5.1 months, average publication time 4 months, average 2 reviewers; the page's own comment-quality figure (76.92%) conflicts with the absence of any comment text on the rows, so the page data may be incomplete.
-- LetPub: 2 user reviews counted, average peer review field empty, no comment text (https://www.letpub.com/journal-selector/journal/12654).
+- LetPub: 2 user reviews, verified 2026-12-16 at https://www.letpub.com/journal-selector/journal/12654; average peer review field empty, no outcome in either report (both status N/A; see Review Cycle Time).
 - 小木虫 (muchong) and 知乎: a search for the journal name with 投稿, 审稿周期, 经验 returned 0 posts about this journal; it returned journal-information sites only.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: a search for submission and review experience returned 0 relevant threads.
@@ -337,3 +337,4 @@
 | 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-16 | Pilot batch 1 bake-in: APA n=13 re-verified unchanged 2026-12-16, staleness note added (latest report Oct 2023); LetPub count of 2 verified at the direct source 2026-12-16; experiential signal_quality 1/5 unchanged (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — APA n=13, stale, no other corroborating source; LetPub wording shortened in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |

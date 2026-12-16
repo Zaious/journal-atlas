@@ -52,7 +52,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | Publisher-reported: "Submission to first decision (median) 15 days" on the journal home page (https://link.springer.com/journal/11406, retrieved 2026-11-23); the page does not define the period or say whether desk rejections are included. Survey respondents report an average response time of 4.4 months (https://apasurvey.philx.org/journals/772) and 3.2 months (https://apasurvey.philx.org/journals/21680) | The publisher median and the survey averages differ widely; a median is not comparable with a mean over self-selected respondents |
 | **Time to first review** | Blank. No separate figure found | |
-| **Time to acceptance (total)** | Blank. No SciRev page was found for this journal (scirev.org/journal/philosophia, /philosophia-2 and /philosophia-philosophical-quarterly-of-israel all returned HTTP 404 on 2026-11-23) | |
+| **Time to acceptance (total)** | Blank. SciRev: a page exists at https://scirev.org/journal/philosophia-united-states/ and its reviews page https://scirev.org/reviews/philosophia-united-states/ states "There are currently no reviews to display for this journal" (accessed 2026-12-16) — this supersedes the Nov 2026 404 at the three guessed slugs. **Identity flag: the SciRev page is titled "Philosophia (United States)"; whether it is the same journal as this entry's Philosophia (Philosophical Quarterly of Israel, ISSN 0048-3893) was not confirmed — see the flag in AI-Research Notes.** | |
 | **Time to publication (after acceptance)** | Survey respondents report an average publication time of 2.0 months (n=29 record) and 4.1 months (n=76 record) (https://apasurvey.philx.org/journals/772 ; https://apasurvey.philx.org/journals/21680; measure not defined on the pages) | Self-reported |
 
 ### Publication Frequency
@@ -246,7 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**signal_quality (0-5)**: overall 3. Per layer: publisher live pages (aims, guidelines, board, fees, home) 4 (readable on 2026-11-23); abstract-based counts 2 (38% abstract coverage, lower bounds, a sample of the journal's output); OpenAlex group-by counts 4; experiential layer 2 (APA Journal Survey Project n=29 and n=76, voluntary; no SciRev page found).
+**signal_quality (0-5)**: overall 3. Per layer: publisher live pages (aims, guidelines, board, fees, home) 4 (readable on 2026-11-23); abstract-based counts 2 (38% abstract coverage, lower bounds, a sample of the journal's output); OpenAlex group-by counts 4; experiential layer 2 (APA Journal Survey Project n=29 and n=76, voluntary; SciRev 0 reviews displayed at a page whose identity vs the Israeli Philosophia is unconfirmed — not counted toward the score; no forum threads).
 
 **What the APA survey is**: the APA Journal Survey Project aggregates voluntary submissions by authors. The figures used are the all-years aggregates on the two pages, retrieved 2026-11-23; the samples are self-selected, and the site's "overall acceptance rate" values (55.17% and 51.32%) are survey-defined and not used as acceptance rates here. The two records were checked as one journal because OpenAlex lists "Philosophical quarterly of Israel" as an alternate title of this source; they are not merged.
 
@@ -258,17 +258,19 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - https://apasurvey.philx.org/journals/772, https://apasurvey.philx.org/journals/21680 and https://apasurvey.philx.org/journals/export_csv
 
 **Unreadable or not found (never filled from memory):**
-- not found: SciRev page for this journal (HTTP 404 at three URL variants on 2026-11-23).
+- SciRev: page found 2026-12-16 at https://scirev.org/journal/philosophia-united-states/ (reviews page: 0 reviews to display). The Nov 2026 404 was a wrong-slug artefact. Identity vs the Israeli Philosophia not confirmed — see Review Cycle Time flag.
+- APA Journal Survey: both records re-verified unchanged 2026-12-16 — "Philosophia" n=29 (avg response 4.4 mo, avg publication 2.0 mo, acceptance 55.17%, avg 1.8 reviewers; https://apasurvey.philx.org/journals/772) and "Philosophia: Philosophical Quarterly of Israel" n=76 (avg response 3.2 mo, avg publication 4.1 mo, acceptance 51.32%, avg 1.0 reviewers; https://apasurvey.philx.org/journals/21680). Do not merge the two records. **Flag: the baseline comment-quality (3.65) and editor-experience (3.54 / 3.97) figures could NOT be re-verified on 2026-12-16 — those columns render blank in the fetched APA list-page text. No evidence they changed; report as unverified, not as confirmed.**
+- LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/13951; 0 Review(s) shown; no Average Peer Review or Competitiveness value displayed. Identity checked on the page: ISSN 0048-3893, E-ISSN 1574-9274, Springer Nature, founded 1971, 5 issues/year — the Israeli Philosophia.
 - not read: the Springer self-archiving page (accepted-manuscript embargo length), the publisher's journal-pricing FAQs, and the "SNAPP Double Anonymous Peer Review Guidelines" linked from the guidelines page.
 - a search summary mentioned an older cached copy of the home page showing a different median days-to-first-decision figure and a third-party site giving time-to-accept estimates; neither was read on the page itself and neither is used.
 
 **Fields deliberately left blank, and why:** acceptance rate and desk rejection rate (no source on the journal's pages), transfer policy, reviewer reports published, reviewer recommendations (no source read), accepted-manuscript embargo (page not read), reviewer list size (no list), impact factor and quartile (paywalled, not stated).
 
 **Cross-language and forum checks performed:**
-- SciRev (English): no page found (404 at three URLs).
+- SciRev (English): page found 2026-12-16 at https://scirev.org/journal/philosophia-united-states/ (reviews page: 0 reviews to display); identity vs the Israeli Philosophia not confirmed — see AI-Research Notes. The Nov 2026 404 was a wrong-slug artefact.
 - APA Journal Survey Project: 29 and 76 surveys across the two records.
 - 小木虫 (muchong), 知乎 (zhihu), fabiaoji, Reddit: one web search combining the journal name with these sites returned 0 pages from them about this journal; direct site searches were not run.
-- LetPub: not searched directly for this journal.
+- LetPub: checked directly 2026-12-16 (letpub.com): page exists, 0 Review(s) shown; see AI-Research Notes.
 
 **Method note:** Crossref holds abstracts for only 255 of 760 records and OpenAlex for 283 of 695 articles; merging by DOI gave 290. Records without an abstract can match only through the title, so all abstract shares are lower bounds and may not describe the whole journal. Abstract coverage is 28% in 2021 and 2022 and 44% to 50% in 2024 to 2026, so the sample leans to recent years.
 
@@ -329,3 +331,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-16 | Pilot batch 1 bake-in: SciRev page found at a new slug, 0 reviews displayed, identity vs the Israeli Philosophia flagged unconfirmed; both APA records re-verified unchanged 2026-12-16, comment-quality / editor-experience figures flagged unverified; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 2/5 unchanged (re-scored 2026-12-16 against the repo signal_quality table; the unconfirmed SciRev page does not count toward the score; two stale cross-language bullets corrected in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |

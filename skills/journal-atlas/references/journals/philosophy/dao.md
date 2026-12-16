@@ -251,7 +251,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**signal_quality (0-5)**: overall 3. Per layer: OpenAlex counts (countries, types, OA status, authorship) 4; keyword counts 2 (only 17.9% of articles have an abstract in OpenAlex and 9.3% of Crossref records, so counts are mostly titles); journal-specific policies and guidelines 4 (live publisher pages read 2026-11-23; journal-owned pages older, 2017 and early 2026 copies); experiential layer 1 (one crowd-sourced survey page, n = 15, self-reported; SciRev empty).
+**signal_quality (0-5)**: overall 3. Per layer: OpenAlex counts (countries, types, OA status, authorship) 4; keyword counts 2 (only 17.9% of articles have an abstract in OpenAlex and 9.3% of Crossref records, so counts are mostly titles); journal-specific policies and guidelines 4 (live publisher pages read 2026-11-23; journal-owned pages older, 2017 and early 2026 copies); experiential layer 2 (one crowd-sourced survey page, n = 15, self-reported; SciRev empty; bare APA survey rows cap at 2, aligned with Topoi).
 
 **Corrections to the scaffold**: APC updated from the OpenAlex figure of 3190 USD to the publisher's live price (2,390 GBP / 3,290 USD / 2,690 EUR); topic counts relabelled as topic assignments; the name search "Dao: A Journal of Comparative Philosophy" returned nothing in OpenAlex, so the journal was resolved by ISSN 1540-3009 and confirmed against Crossref and the publisher page (all three give ISSN 1540-3009 / 1569-7274 and the title "Dao").
 
@@ -277,7 +277,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports except the APA survey):**
 - SciRev (English): journal page and review list exist, no reviews, all handling fields n/a.
 - APA Journal Survey Project: entry exists (15 self-reported entries, 2009-2024); recorded above as self-reported and unverified.
-- LetPub: not checked. Its search form could not be run with the research tool (the same blank search-form page came back for different ISSNs), so no conclusion about a LetPub entry can be drawn.
+- LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/16720; 0 Review(s) shown; no Average Peer Review or Competitiveness value displayed.
 - 小木虫 (muchong) and 知乎 (zhihu): web search "Dao: A Journal of Comparative Philosophy 投稿 审稿 周期 经验 小木虫 OR 知乎" returned only journal pages and database listings, no forum thread.
 - fabiaoji: not reached by the search; not checked directly.
 - Reddit and other forums: a web search for the journal name with "reddit", "submission experience", "review" returned no Reddit thread for this journal.
@@ -341,3 +341,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
+| 2026-12-16 | Pilot batch 1 bake-in: LetPub direct check 2026-12-16, 0 reviews; APA n=15 re-verified unchanged; experiential signal_quality 1/5 → 2/5 in revision 3 per Claude review: bare APA survey rows (n=15) cap at 2, aligned with Topoi (APA n=5) | Muse (Meta), AI-assisted (maintainer-directed) |
