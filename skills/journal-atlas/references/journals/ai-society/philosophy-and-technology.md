@@ -82,7 +82,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Partly. The guidelines (archive 2026-02-28) state that large language models do not satisfy authorship criteria, that LLM use should be documented in the Methods section or a suitable alternative part, and that "AI assisted copy editing" for readability, grammar and style does not need to be declared, while human accountability for the final text is always required. Broader rules are Springer Nature's house policy. |
+| **Has journal-specific AI policy?** | No (journal page carries only the publisher's template text) |
 | **Explicit permission gate?** | conditional — use is allowed but must be documented, except copy editing. |
 | **Leniency (1-5)** | 3 |
 | **Summary** | Journal page (https://link.springer.com/journal/13347/submission-guidelines, read 2026-12-16; archive copy 2026-02-28): LLMs cannot be authors; LLM use should be documented in the Methods section (or a suitable alternative part); AI-assisted copy editing does NOT need to be declared; human accountability for the final text is always required. Publisher, Springer Nature (https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144, both current as of 2026-12-16, undated): Green/Amber/Red framework; AI-assisted copy editing MUST be declared, with an AI Use Declaration at the end of the paper; substitutive AI writing not permitted. Journal page and publisher guidance disagree on copy-editing disclosure — conflict, unresolved. |
@@ -372,3 +372,4 @@ raise the experiential score.
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=6) accessed 2026-12-16; SciRev page found at correct slug, 0 reviews displayed; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 1/5 → 3/5 (re-scored 2026-12-16 against the repo signal_quality table in docs/ATLAS_V2_DESIGN.md; score confirmed — APA n=6 plus one first-hand timeline) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added Editorial Statements (4/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
