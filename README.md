@@ -24,7 +24,7 @@ Word limits that are actually enforced, fees an author cannot pay, an ethics app
 > (HCI / ML / NLP / Data Mining). Quality breakdown: **114 Sourced** (AI-researched, each claim cites a source) ·
 > **149 Estimated** (family-level estimate, not sourced per journal) · **230 AI-Researched** (per-journal AI research
 > with cited `signal_quality`, v2 coverage-first pivot) · **0 Skeleton**. None of the
-> tiers means a person verified the entry; **first-hand reports: <!--n:first_hand-->0<!--/n--> of <!--n:total-->496<!--/n-->** (see [Tier System](#tier-system)). The JCDL 2026
+> tiers means a person verified the entry; **first-hand reports: <!--n:first_hand-->4<!--/n--> of <!--n:total-->496<!--/n-->** (see [Tier System](#tier-system)). The JCDL 2026
 > paper describes the 399-entry state at tag `jcdl2026`.
 >
 > Until 2026-11-24 these were called Tier 1 and Tier 2; the JCDL 2026 paper (tag `jcdl2026`) uses the old names. The names do not mean a person verified anything.
@@ -465,14 +465,14 @@ cited per-claim research, not a person's verification; see
 | Field | Entries | Sourced | Estimated | AI-Researched | First-hand reports |
 |---|---:|---:|---:|---:|---:|
 | Psychology | 160 | 8 | 52 | 100 | 0 |
-| Philosophy | 119 | 23 | 0 | **96** | 0 |
-| HCI (journals) | 63 | 5 | 28 | 30 | 0 |
+| Philosophy | 119 | 23 | 0 | **96** | 1 |
+| HCI (journals) | 63 | 5 | 28 | 30 | 1 |
 | Cognitive science | 17 | 0 | 17 | 0 | 0 |
 | Biology | 15 | 0 | 15 | 0 | 0 |
 | Education *(new 2026-11)* | 23 | 23 | 0 | 0 | 0 |
 | Economics *(new 2026-11)* | 6 | 6 | 0 | 0 | 0 |
 | Organization and management *(new 2026-11)* | 6 | 6 | 0 | 0 | 0 |
-| AI and society *(new 2026-11)* | 11 | 11 | 0 | 0 | 0 |
+| AI and society *(new 2026-11)* | 11 | 11 | 0 | 0 | 2 |
 | Library and information science *(new 2026-11)* | 5 | 4 | 0 | 1 | 0 |
 | Communication *(new 2026-11)* | 4 | 4 | 0 | 0 | 0 |
 | Sociology *(new 2026-11)* | 4 | 4 | 0 | 0 | 0 |
@@ -489,7 +489,7 @@ cited per-claim research, not a person's verification; see
 | Physics | 3 | 0 | 3 | 0 | 0 |
 | Data-mining conferences (KDD, WWW) | 2 | 0 | 2 | 0 | 0 |
 
-**First-hand reports: <!--n:first_hand-->0<!--/n--> of <!--n:total-->496<!--/n--> entries**, <!--n:first_hand_public_log-->0<!--/n--> of them with a report quoted from an author's own public submission log. The last column counts entries carrying a first-hand account of a submission or review: a line under `### First-hand reports`, marked `via: contributor` when the reporter wrote it here or `via: public log <URL>` when it is quoted from a log the author keeps in public, or one of the older markers `personal experience YYYY`, `contributed by @handle`, `confirmed by personal experience`. Nobody here has checked either kind; `python skills/journal-atlas/scripts/coverage_by_tier.py` prints the same count per tier.
+**First-hand reports: <!--n:first_hand-->4<!--/n--> of <!--n:total-->496<!--/n--> entries**, <!--n:first_hand_public_log-->4<!--/n--> of them with a report quoted from an author's own public submission log. The last column counts entries carrying a first-hand account of a submission or review: a line under `### First-hand reports`, marked `via: contributor` when the reporter wrote it here or `via: public log <URL>` when it is quoted from a log the author keeps in public, or one of the older markers `personal experience YYYY`, `contributed by @handle`, `confirmed by personal experience`. Nobody here has checked either kind; `python skills/journal-atlas/scripts/coverage_by_tier.py` prints the same count per tier.
 
 Four adjacent fields — psychology, philosophy, HCI, cognitive science — are
 **75% of the corpus (370 of 496)**. Everything else is a thin, deliberately
@@ -586,7 +586,7 @@ Skeleton ──[Soft Metadata written from family-level norms]──► Estimate
 
 Current distribution: **<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->149<!--/n--> Estimated · <!--n:ai-->230<!--/n--> AI-Researched · <!--n:skeleton-->3<!--/n--> Skeleton = <!--n:total-->496<!--/n--> total** (<!--n:journals-->476<!--/n--> journals + <!--n:conferences-->20<!--/n--> conferences). On 2026-11-23 and 2026-11-24, 103 entries moved to Sourced after meeting the gate in `scripts/tier1_gate.py` (at least 6 of 7 Soft Metadata subsections with two or more cited lines each) and an independent spot-check of their claim–source pairs; the check found no pair contradicted by its source, but a handful of pairs were only partly supported, and those were corrected.
 
-**What the tier names do not mean.** No tier involves a first-hand human report today: **<!--n:first_hand-->0<!--/n--> of <!--n:total-->496<!--/n--> entries** carry a first-hand account of a submission or review (a `### First-hand reports` line, or `personal experience YYYY`, `contributed by @handle`); <!--n:first_hand_public_log-->0<!--/n--> of them quote an author's own public submission log rather than a contributor. Every entry was written by the maintainer working with an AI model; there are no outside contributors yet.
+**What the tier names do not mean.** No tier requires a first-hand human report: **<!--n:first_hand-->4<!--/n--> of <!--n:total-->496<!--/n--> entries** carry a first-hand account of a submission or review (a `### First-hand reports` line, or `personal experience YYYY`, `contributed by @handle`); <!--n:first_hand_public_log-->4<!--/n--> of them quote an author's own public submission log rather than a contributor. Every entry was written by the maintainer working with an AI model; there are no outside contributors yet.
 
 - **Sourced** is deeper per-journal research that the maintainer directed and an AI carried out: claims cite article counts and source URLs. It is the default state of an entry with no warning banner. Promotion does not require anyone who has submitted to or reviewed for the journal, and it does not mean anyone did. (Formerly "Tier 1 (evidence-backed)".)
 - **Estimated** is a family-level estimate: Soft Metadata adapted from norms shared by a group of similar journals, with no per-journal sources. It is not human-verified either. (Formerly "Tier 2 (community estimate)"; "community" named the knowledge it was adapted from, not people who reviewed the entry.)
