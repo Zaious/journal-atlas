@@ -245,6 +245,18 @@ Live guide, read in a real browser on 2026-11-24 (https://www.sciencedirect.com/
 | **Fees and OA** | No fee on the subscription route; open access carries a USD 4,210 APC excluding taxes (live journal page, https://www.sciencedirect.com/journal/technology-in-society, read in a real browser on 2026-11-24). |
 | **Competing interests** | A declaration of interest in the title-page file plus a separate form, with the wording 'Declarations of interest: none' if there are none (guide). |
 
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 1 | verified: no | notes: submitted 2026-04-10 (TECHIS-D-26-02486), desk rejected 2026-04-17
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (live guide for authors, journal page and board page read in a real browser on 2026-11-24; the live guide changed several rules from the 2024 archive); soft-metadata counts 2/5 (Crossref counts over titles only, 0% abstract coverage, so methods and topics are understated); experiential 2/5 (the journal's own speed figures plus SciRev n=3; no LetPub data, no first-hand reports).
@@ -335,3 +347,4 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 | 2026-11-23 | Corrections after Chrome verification (board recounted to 76 = 1+4+9+62, not 77; Founding and Former Editors listed outside the count; page's own 78 / 69 figures noted as inconsistent; preprint wording 'at any time' removed) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 4 supported and 1 partial of 5 sampled pairs in a real browser; board count and one wording corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, desk rejected 2026-04-17) | Muse (Meta), AI-assisted (maintainer-directed) |
