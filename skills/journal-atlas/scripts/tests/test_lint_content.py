@@ -309,3 +309,78 @@ def test_score_followed_by_sentence_punctuation_is_read():
 def test_dates_and_decimals_are_not_scores():
     assert lint_content.check_experiential_score_backed("experiential 2026-11-23 check\n") == []
     assert lint_content.check_experiential_score_backed("experiential 3.5 months\n") == []
+
+
+# --- Check 7: first-hand reports, one line per reporter
+
+def _reports(*lines: str) -> str:
+    return "\n### First-hand reports\n" + "\n".join(lines) + "\n\n### Next section\n"
+
+
+_GOOD = "- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl (public log) | public: yes"
+
+
+def test_well_formed_first_hand_items_pass():
+    content = _reports(_GOOD + " | submissions: 3",
+                       "- year: 2025 | role: reviewer | outcome: accepted | reporter: @someone | public: yes")
+    assert lint_content.check_first_hand_items(content) == []
+
+
+def test_same_reporter_twice_is_flagged():
+    content = _reports(_GOOD, _GOOD.replace("2026", "2025"))
+    problems = lint_content.check_first_hand_items(content)
+    assert len(problems) == 1 and "2 items" in problems[0]
+
+
+def test_reporter_compared_without_case_or_at_sign():
+    content = _reports(_GOOD.replace("Frank C. Gahl (public log)", "@FrankG"),
+                       _GOOD.replace("Frank C. Gahl (public log)", "frankg"))
+    assert any("2 items" in p for p in lint_content.check_first_hand_items(content))
+
+
+def test_indented_or_free_text_items_are_flagged():
+    content = _reports(_GOOD, "  - submissions: 3", "- Frank Gahl, 2026, desk rejected")
+    problems = lint_content.check_first_hand_items(content)
+    assert len(problems) == 2 and all("not a report line" in p for p in problems)
+
+
+def test_missing_fields_and_bad_submission_count_are_flagged():
+    content = _reports("- year: 2026 | role: author | outcome: desk rejection | submissions: three")
+    problems = lint_content.check_first_hand_items(content)
+    assert any("reporter, public" in p for p in problems)
+    assert any("whole number" in p for p in problems)
+
+
+def test_one_reporter_with_many_submissions_counts_once_toward_the_score():
+    content = (_overall("experiential 5/5 (first-hand reports below)")
+               + _reports(_GOOD + " | submissions: 5"))
+    problems = lint_content.check_experiential_score_backed(content)
+    assert problems and "first-hand reports n=1" in problems[0]
+
+
+def test_five_reporters_still_reach_the_top_band():
+    items = [_GOOD.replace("Frank C. Gahl (public log)", f"@r{i}") for i in range(5)]
+    content = _overall("experiential 5/5 (first-hand reports below)") + _reports(*items)
+    assert lint_content.check_experiential_score_backed(content) == []
+
+
+# --- Check 8: editorial statements on their own 0-4 scale
+
+def _editorial(score_line: str) -> str:
+    return ("\n### Editorial Statements\n\n" + score_line + "\n\n| Date | Who | Type |\n|---|---|---|\n"
+            "\n### Next section\n")
+
+
+def test_editorial_score_on_four_point_scale_passes():
+    assert lint_content.check_editorial_statements_score(_editorial("**signal_quality (0-4)**: 3/4")) == []
+    assert lint_content.check_editorial_statements_score(_editorial("**signal_quality (0-4)**: 2")) == []
+
+
+def test_editorial_score_out_of_five_is_flagged():
+    assert lint_content.check_editorial_statements_score(_editorial("**signal_quality (0-4)**: 4/5"))
+    assert lint_content.check_editorial_statements_score(_editorial("**signal_quality (0-4)**: 5"))
+
+
+def test_editorial_score_outside_the_section_is_not_read():
+    content = "**Overall signal_quality: 5/5.**\n" + _editorial("**signal_quality (0-4)**: 1/4")
+    assert lint_content.check_editorial_statements_score(content) == []

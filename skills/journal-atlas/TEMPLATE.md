@@ -78,7 +78,7 @@
 | **Has journal-specific AI policy?** | Yes / No (follows publisher default) |
 | **Explicit permission gate?** | Yes / No / Conditional |
 | **Leniency (1-5)** | 1 = ban, 5 = fully open |
-| **Summary** | *(one-paragraph plain-language summary)* |
+| **Summary** | *(one-paragraph plain-language summary. Keep the journal's own rules and the publisher's apart. If the journal page says nothing, write "journal page silent; publisher policy only" and name the page and the date you checked. If the two disagree, give both with their URLs and dates and write "conflict, unresolved"; do not pick one.)* |
 | **Source URL** | |
 
 ### Preprint Policy
@@ -215,6 +215,32 @@ Cognitive science reviewers less common but present.")*
 | **Independent scholar friendliness** | Low / Medium / High |
 | **Data transparency requirement** | Full / Partial / Flexible |
 | **OPSEC compatibility** | *(does it require exposing raw data?)* |
+
+### Editorial Statements
+
+> *Optional — leave the section out when there is nothing.* What the editors
+> have said in public: editorials, interviews, the journal's own guidelines,
+> special-issue calls. It records what was **said**, never what the journal
+> is inferred to **do**; restate, do not quote at length.
+
+**signal_quality (0-4)**: N/4 — 0 no public statement; 1 scope page only;
+2 one dated statement; 3 several, or one long interview; 4 the editor's
+statements plus other corroboration. This score is its own; it does not
+raise the experiential score.
+
+| Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
+|------|-----------|------|-------------------------|-------------------------|--------|
+| | | Editorial / Interview / Guidelines / Special issue CFP (deadline YYYY-MM-DD) | | | Current / Older (5+ years) / Superseded (editor changed) / Expired (CFP deadline passed) |
+
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. More detail goes in further `| key: value` fields on
+> the same line.
+
+- year: 2026 | role: author | outcome: desk rejection | reporter: @handle | public: yes
 
 ---
 

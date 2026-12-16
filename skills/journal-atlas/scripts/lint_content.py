@@ -31,6 +31,14 @@ Checks:
   6. **Number in a no-value cell.** A cell that says it has no value
      ("pending", "not a ... figure") must not hold a number that fit_score.py
      or query_journals.py would read as the value.
+  7. **First-hand reports, one reporter one item.** Each item under
+     `### First-hand reports` is one line, `- year: ... | role: ... | outcome:
+     ... | reporter: ... | public: ...`, and a reporter appears once (several
+     submissions go in `submissions: N`). Check 5 counts reporters, so one
+     person's ten submissions are n=1, not n=10.
+  8. **Editorial statements score on its own 0-4 scale.** What an editor
+     says is not what a journal does, so the score of `### Editorial
+     Statements` stops at 4 and is written as N/4, never N/5.
 
 Usage:
     python lint_content.py [--json] [paths...]
@@ -184,7 +192,8 @@ _COUNT_AFTER = re.compile(
     r"^[^;()]{0,40}?(?:\bn\s*=\s*(\d[\d,]*)|\b(\d[\d,]*)\s+(?:visible\s+)?(?:reviews?|reports?|ratings?|responses?)\b)",
     re.IGNORECASE)
 _COUNT_BEFORE = re.compile(r"\b(\d[\d,]*|no|zero|one|two|three|four|five)\s+$", re.IGNORECASE)
-_FIRST_HAND_SECTION_ITEM = re.compile(r"^-\s*year:\s*(?:19|20)\d\d\b", re.IGNORECASE | re.MULTILINE)
+_FIRST_HAND_SECTION_ITEM = re.compile(r"^-\s*year:\s*(?:19|20)\d\d\b", re.IGNORECASE)
+FIRST_HAND_FIELDS = ("year", "role", "outcome", "reporter", "public")
 _SCORE_EXCEPTION = re.compile(r"<!--\s*lint-exception:\s*experiential-score:\s*(\S.{19,}?)\s*-->", re.DOTALL)
 FIRST_HAND_N_FOR_TOP_BAND = 5
 DISCUSSION_N_FOR_MIDDLE_BAND = 2
@@ -268,8 +277,10 @@ def check_experiential_score_backed(content: str) -> list[str]:
     if claimed < 3:
         return []
     evidence = [pair for clause in clauses for pair in experiential_evidence(clause)]
-    human = len(_FIRST_HAND_SECTION_ITEM.findall(
-        fit_score._extract_subsection(content, "First-hand reports") or ""))
+    # Reporters, not items: one person's several submissions are one report
+    # source (check 7 keeps each reporter to one item).
+    human = len({item.get("reporter") or f"item {i}"
+                 for i, item in enumerate(first_hand_items(content))})
     if human:
         evidence.append(("first-hand reports", human))
     ceiling = experiential_ceiling(evidence)
@@ -282,7 +293,7 @@ def check_experiential_score_backed(content: str) -> list[str]:
         f"first-hand reports (SciRev or APA Journal Survey n>={FIRST_HAND_N_FOR_TOP_BAND}, or submission "
         f"reports); 3-4 needs that, or two named sources with n>={DISCUSSION_N_FOR_MIDDLE_BAND} each. "
         f"Fix: write each verified count next to the score as '<Source> n=<count>', or lower the score. "
-        f"Items under '### First-hand reports' count. If the score is right for a reason this check "
+        f"Each reporter under '### First-hand reports' counts once. If the score is right for a reason this check "
         f"cannot see, add '<!-- lint-exception: experiential-score: <reason> -->' to the entry."]
 
 
@@ -351,9 +362,103 @@ def check_no_value_cell_not_read(content: str) -> list[str]:
     return problems
 
 
+# --- Check 7: first-hand reports, one line per reporter
+
+def _first_hand_lines(content: str) -> list[str]:
+    section = fit_score._extract_subsection(content, "First-hand reports") or ""
+    return [line for line in section.splitlines() if re.match(r"^\s*[-*+]\s", line)]
+
+
+def _fields(line: str) -> dict[str, str]:
+    fields = {}
+    for part in line.lstrip("-*+ ").split("|"):
+        key, sep, value = part.partition(":")
+        if sep:
+            fields[key.strip().lower()] = value.strip()
+    return fields
+
+
+def _reporter_key(value: str) -> str:
+    return re.sub(r"\s+", " ", value.strip().lstrip("@").casefold())
+
+
+def first_hand_items(content: str) -> list[dict[str, str]]:
+    """The items under ### First-hand reports, as field dicts; 'reporter' is
+    normalised (case, '@', spacing) so the same person compares equal."""
+    items = []
+    for line in _first_hand_lines(content):
+        if _FIRST_HAND_SECTION_ITEM.match(line):
+            fields = _fields(line)
+            if fields.get("reporter"):
+                fields["reporter"] = _reporter_key(fields["reporter"])
+            items.append(fields)
+    return items
+
+
+def check_first_hand_items(content: str) -> list[str]:
+    """Each first-hand report is one line with the five fields, one per reporter.
+
+    2026-12-16: a public submission log listed one author's three
+    submissions to the same journal; written as three items, check 5 would
+    have counted three reports where there is one person.
+    """
+    problems, seen = [], {}
+    for line in _first_hand_lines(content):
+        if not _FIRST_HAND_SECTION_ITEM.match(line):
+            problems.append(
+                f"First-hand reports: {line.strip()[:80]!r} is not a report line. Write each report as one "
+                "unindented line, '- year: YYYY | role: author | outcome: desk rejection | reporter: <who> "
+                "| public: yes', with any further detail as more '| key: value' fields on that line.")
+            continue
+        fields = _fields(line)
+        missing = [f for f in FIRST_HAND_FIELDS if not fields.get(f)]
+        if missing:
+            problems.append(f"First-hand reports: {line.strip()[:80]!r} lacks {', '.join(missing)}.")
+        n = fields.get("submissions")
+        if n is not None and not re.fullmatch(r"[1-9]\d*", n):
+            problems.append(f"First-hand reports: submissions must be a whole number, got {n!r}.")
+        if fields.get("reporter"):
+            key = _reporter_key(fields["reporter"])
+            seen[key] = seen.get(key, 0) + 1
+    for key, count in seen.items():
+        if count > 1:
+            problems.append(
+                f"First-hand reports: reporter {key!r} has {count} items. One reporter is one item: put the "
+                "number of submissions in '| submissions: N' and the decisions in 'outcome'.")
+    return problems
+
+
+# --- Check 8: editorial statements scored on 0-4
+
+# "**signal_quality (0-4)**: 3/4" or "signal_quality 3/4"; the "(0-4)" label is skipped.
+_EDITORIAL_SCORE = re.compile(r"signal[_ ]quality\b(?:[^:\n]{0,30}:\s*\**\s*|\s+)(\d+)(?:\s*/\s*(\d+))?",
+                              re.IGNORECASE)
+
+
+def check_editorial_statements_score(content: str) -> list[str]:
+    """The score of ### Editorial Statements is 0-4, written N/4 or bare N.
+
+    An editor's stated stance is a declaration, not observed behaviour, so it
+    never reaches the top band that first-hand reports can reach.
+    """
+    section = fit_score._extract_subsection(content, "Editorial Statements")
+    if not section:
+        return []
+    problems = []
+    for m in _EDITORIAL_SCORE.finditer(section):
+        score, scale = int(m.group(1)), m.group(2)
+        if score > 4 or (scale is not None and scale != "4"):
+            problems.append(
+                f"Editorial Statements: {m.group(0).strip()!r} — this score is on its own 0-4 scale "
+                "(0 no public statement; 1 scope page only; 2 one dated statement; 3 several, or one long "
+                "interview; 4 the editor's statements plus other corroboration). Write it as N/4.")
+    return problems
+
+
 CHECKS = [check_uncited_high_scores, check_tier1_placeholders,
           check_ai_researched_has_signal_quality, check_no_bare_contact_addresses,
-          check_experiential_score_backed, check_no_value_cell_not_read]
+          check_experiential_score_backed, check_no_value_cell_not_read,
+          check_first_hand_items, check_editorial_statements_score]
 
 
 def lint_file(path: str) -> list[str]:
