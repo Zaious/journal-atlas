@@ -328,10 +328,26 @@ async function checkCrawlerFiles({ PAGES, SITE, absoluteUrl, LANGS }) {
     if (url.startsWith(SITE.url) && !PAGES.some((p) => absoluteUrl(p.path) === url)) fail("llms.txt", `${url} is not a page of this site`);
   }
 
-  const og = await readFile(join(DIST, "og.png"));
-  const [w, h] = [og.readUInt32BE(16), og.readUInt32BE(20)];
-  if (w !== 1200 || h !== 630) fail("og.png", `is ${w}x${h}, needs 1200x630`);
-  if (og.length > BUDGET.ogBytes) fail("og.png", `${og.length} bytes exceeds ${BUDGET.ogBytes}`);
+  // Link previews per language, and the downloadable share cards the home
+  // page links to (scripts/make-brand-assets.py, scripts/make-share-cards.py).
+  const images = [
+    ["og.png", 1200, 630],
+    ["og-zh-hant.png", 1200, 630],
+    ...["share", "zh-hant/share"].flatMap((dir) => [
+      [`${dir}/journal-atlas-portrait.png`, 1080, 1350],
+      [`${dir}/journal-atlas-landscape.png`, 1200, 675],
+    ]),
+  ];
+  for (const [file, wantW, wantH] of images) {
+    if (!(await exists(join(DIST, file)))) {
+      fail(file, "missing from dist/");
+      continue;
+    }
+    const png = await readFile(join(DIST, file));
+    const [w, h] = [png.readUInt32BE(16), png.readUInt32BE(20)];
+    if (w !== wantW || h !== wantH) fail(file, `is ${w}x${h}, needs ${wantW}x${wantH}`);
+    if (png.length > BUDGET.ogBytes) fail(file, `${png.length} bytes exceeds ${BUDGET.ogBytes}`);
+  }
   for (const f of ["favicon.svg", "favicon-32.png", "apple-touch-icon.png", "_worker.js", "404.html", "zh-hant/404/index.html"]) {
     if (!(await exists(join(DIST, f)))) fail(f, "missing from dist/");
   }

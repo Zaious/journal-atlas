@@ -86,7 +86,7 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
   },
 };
 
-/** Alt text of the social-share image; the image itself is language-neutral. */
+/** Alt text of each language's social-share image. */
 export const OG_IMAGE_ALT: Record<Lang, string> = {
   en: "Journal Atlas: journal fit with the evidence shown",
   "zh-Hant": "Journal Atlas：附上證據程度的期刊適配建議",

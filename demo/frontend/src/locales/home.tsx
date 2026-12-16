@@ -386,6 +386,30 @@ export const HOME: Record<Lang, HomeText> = {
             <a href="/privacy/">Privacy</a>
           </p>
         </section>
+        <section className="trust share" aria-labelledby="f-share">
+          <h2 id="f-share">Share it without a link.</h2>
+          <div>
+            <p>
+              Some networks show posts that link off-site to fewer people, and some posts cannot carry a link at all. These cards carry the address and a QR code instead, and work on a slide or a poster too.
+            </p>
+            <img
+              className="share-thumb"
+              src="/share/journal-atlas-landscape.png"
+              width={1200}
+              height={675}
+              loading="lazy"
+              alt="Share card: the headline, an example screening result, the site address and a QR code"
+            />
+            <div className="cta-actions">
+              <a className="button-link secondary" href="/share/journal-atlas-portrait.png" download="journal-atlas-en-portrait.png">
+                Download portrait card (1080 × 1350)
+              </a>
+              <a className="button-link secondary" href="/share/journal-atlas-landscape.png" download="journal-atlas-en-landscape.png">
+                Download landscape card (1200 × 675)
+              </a>
+            </div>
+          </div>
+        </section>
       </>
     ),
     stageLabels: (total) => ({
@@ -650,6 +674,30 @@ export const HOME: Record<Lang, HomeText> = {
             沒有帳號、不設 cookie、沒有廣告。你貼上的內容會送到語言模型供應商閱讀，本站不會儲存；API 只保存匿名的每日彙總，不含位址、也不含文字。
             <a href="/zh-hant/privacy/">隱私</a>
           </p>
+        </section>
+        <section className="trust share" aria-labelledby="f-share">
+          <h2 id="f-share">不放連結也能分享。</h2>
+          <div>
+            <p>
+              有些社群會減少帶站外連結的貼文的觸及，有些貼文根本不能放連結。這兩張圖卡直接印上網址和 QR code，放進投影片或海報也能用。
+            </p>
+            <img
+              className="share-thumb"
+              src="/zh-hant/share/journal-atlas-landscape.png"
+              width={1200}
+              height={675}
+              loading="lazy"
+              alt="分享圖卡：標題、一次篩選結果範例、網址與 QR code"
+            />
+            <div className="cta-actions">
+              <a className="button-link secondary" href="/zh-hant/share/journal-atlas-portrait.png" download="journal-atlas-zh-hant-portrait.png">
+                下載直式圖卡（1080 × 1350）
+              </a>
+              <a className="button-link secondary" href="/zh-hant/share/journal-atlas-landscape.png" download="journal-atlas-zh-hant-landscape.png">
+                下載橫式圖卡（1200 × 675）
+              </a>
+            </div>
+          </div>
         </section>
       </>
     ),
