@@ -47,6 +47,24 @@ DOCUMENTS = [
 
 MARKER = re.compile(r"<!--n:([a-z_]+)-->(.*?)<!--/n-->")
 
+# Per-folder counts for the README's per-field table. A row's key is the
+# folder under references/journals/ with "/" and "-" turned into "_", so
+# conferences/data-mining gives entries_conferences_data_mining.
+FOLDER_METRICS = ("entries", "sourced", "estimated", "ai", "first_hand")
+
+
+def folder_key(folder: str) -> str:
+    return folder.replace("/", "_").replace("-", "_")
+
+
+def folders() -> list[str]:
+    """Every folder that holds entries, as a path relative to the corpus root."""
+    return sorted({
+        p.relative_to(JOURNALS).parent.as_posix()
+        for p in JOURNALS.rglob("*.md")
+        if p.name != "TEMPLATE.md"
+    })
+
 
 def compute() -> dict[str, int]:
     """Counts read off the corpus on disk, by the same tier detector the scorer uses."""
@@ -57,6 +75,7 @@ def compute() -> dict[str, int]:
     philosophy: Counter[str] = Counter()
     first_hand = 0
     first_hand_public_log = 0
+    per_folder: Counter[str] = Counter()
     for path in JOURNALS.rglob("*.md"):
         if path.name == "TEMPLATE.md":
             continue
@@ -74,7 +93,16 @@ def compute() -> dict[str, int]:
         kinds = fit_score.first_hand_kinds(text)
         first_hand += bool(kinds)
         first_hand_public_log += "public_log" in kinds
-    return {
+        fk = folder_key(rel)
+        per_folder[f"entries_{fk}"] += 1
+        tier_metric = {"Sourced": "sourced", "Estimated": "estimated", "AI-Researched": "ai"}.get(tier)
+        if tier_metric:
+            per_folder[f"{tier_metric}_{fk}"] += 1
+        per_folder[f"first_hand_{fk}"] += bool(kinds)
+    for rel in folders():
+        for metric in FOLDER_METRICS:
+            per_folder.setdefault(f"{metric}_{folder_key(rel)}", 0)
+    return dict(per_folder) | {
         "total": sum(tiers.values()),
         "journals": kind["journal"],
         "conferences": kind["conference"],
