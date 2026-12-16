@@ -123,12 +123,15 @@ def refresh_date_cell(old_cell: str, today: str) -> str:
 # number ("(OpenAlex)", "(OpenAlex proxy, not JCR; ...)") and is kept.
 LEADING_NUMBER = re.compile(r"^\s*([0-9][0-9,]*(?:\.[0-9]+)?)")
 
-# A refreshed value more than this much below the old one is held back, not
-# written: an h-index or a total-works count does not fall by a tenth in a
-# month, so a drop that size usually means OpenAlex matched a different source
-# record. The first refresh run after this was added (2026-12-15) would have
-# lowered 20 h-indexes, 20 i10-indexes and 21 total-works counts by more than
-# 10%. Held values are listed for a person to check, and the old value stays.
+# A refreshed value more than this much below the old one could mean OpenAlex
+# matched a different source record. Every source read is therefore checked
+# against the entry's own ISSNs (see compute_file_diff): a source that shares
+# none is not used at all, and a large drop on a source that shares one is
+# written, since it is the same journal and the figure is what OpenAlex now
+# says. Only where the entry has no ISSN to check against is a large drop held
+# for a person. Checked by hand on 2026-12-16: all 76 drops held that day were
+# on the right source (the old values were up to seven months old, from before
+# OpenAlex revised its counts), which is what this check now does by itself.
 MAX_UNREVIEWED_DROP = 0.10
 
 
@@ -174,6 +177,8 @@ class MetricDiff:
     # hand from an archive page, say): it is not ours to overwrite, and keeping
     # its note under a new number would make the note false.
     other_source: bool = False
+    # The OpenAlex source read shares an ISSN with the entry.
+    source_verified: bool = False
 
     def changed(self) -> bool:
         """The number differs. A note next to it is not a change, and an empty
@@ -191,10 +196,13 @@ class MetricDiff:
     def held_reason(self) -> str:
         if self.other_source:
             return "not an OpenAlex figure"
-        old, new = number_in(self.old_value), number_in(self.new_value)
-        if bool(old) and new is not None and (old - new) / old > MAX_UNREVIEWED_DROP:
-            return f"drop > {int(MAX_UNREVIEWED_DROP * 100)}%"
+        if self.large_drop() and not self.source_verified:
+            return f"drop > {int(MAX_UNREVIEWED_DROP * 100)}%, source not checkable by ISSN"
         return ""
+
+    def large_drop(self) -> bool:
+        old, new = number_in(self.old_value), number_in(self.new_value)
+        return bool(old) and new is not None and (old - new) / old > MAX_UNREVIEWED_DROP
 
     def to_write(self) -> bool:
         return self.changed() and not self.held()
@@ -227,6 +235,15 @@ def extract_issn(content: str) -> Optional[str]:
         if match:
             return match.group(1)
     return None
+
+
+def entry_issns(content: str) -> set[str]:
+    """Every ISSN written on an ISSN row of the entry (print, online, linking)."""
+    found: set[str] = set()
+    for line in content.splitlines():
+        if re.match(r"\s*\|\s*\*\*ISSN", line):
+            found |= {i.upper() for i in re.findall(r"\b\d{4}-\d{3}[\dXx]\b", line)}
+    return found
 
 
 def extract_openalex_id(content: str) -> Optional[str]:
@@ -266,6 +283,10 @@ def fetch_current_metrics(
         "two_yr_citedness": stats.get("2yr_mean_citedness"),
         "i10_index": stats.get("i10_index"),
         "works_count": source.get("works_count"),
+        "_id": source.get("id"),
+        "_issns": [i.upper() for i in (source.get("issn") or [])] + (
+            [source["issn_l"].upper()] if source.get("issn_l") else []
+        ),
     }
 
 
@@ -308,6 +329,19 @@ def compute_file_diff(path: Path) -> FileDiff:
             path=path, issn=issn, diffs=[], error=f"OpenAlex fetch failed: {exc}"
         )
 
+    own = entry_issns(content)
+    shared = own & set(new_metrics.get("_issns") or [])
+    if own and not shared:
+        return FileDiff(
+            path=path,
+            issn=issn,
+            diffs=[],
+            error=(
+                f"OpenAlex source {new_metrics.get('_id')} shares no ISSN with the entry "
+                f"({', '.join(sorted(own))}); not refreshed"
+            ),
+        )
+
     diffs: list[MetricDiff] = []
     for field, pattern in METRIC_PATTERNS.items():
         match = pattern.search(content)
@@ -320,6 +354,7 @@ def compute_file_diff(path: Path) -> FileDiff:
             old_value=old_value,
             new_value=new_value,
             other_source=is_other_source(old_value, match.group(4)),
+            source_verified=bool(shared),
         ))
 
     return FileDiff(path=path, issn=issn, diffs=diffs)
@@ -501,20 +536,33 @@ def main() -> int:
     changed_count = sum(1 for fd in file_diffs if fd.has_changes())
     error_count = sum(1 for fd in file_diffs if fd.error)
     held = [(fd, d) for fd in file_diffs for d in fd.held()]
+    big_written = [(fd, d) for fd in file_diffs for d in fd.diffs if d.to_write() and d.large_drop()]
     if args.held_report:
-        rows = [
-            f"| `{fd.path.as_posix()}` | {d.field} | {d.old_value} | {d.new_value} | {d.held_reason()} |"
-            for fd, d in held
-        ]
-        args.held_report.write_text(
-            (
+        pct = int(MAX_UNREVIEWED_DROP * 100)
+        if held:
+            report = (
                 f"**{len(held)} value(s) held back** (the old value is kept until someone checks):\n\n"
-                "| Entry | Field | Kept | OpenAlex now | Why |\n|---|---|---|---|---|\n" + "\n".join(rows) + "\n"
+                "| Entry | Field | Kept | OpenAlex now | Why |\n|---|---|---|---|---|\n"
+                + "\n".join(
+                    f"| `{fd.path.as_posix()}` | {d.field} | {d.old_value} | {d.new_value} | {d.held_reason()} |"
+                    for fd, d in held
+                )
+                + "\n"
             )
-            if held
-            else "No value held back.\n",
-            encoding="utf-8",
-        )
+        else:
+            report = "No value held back.\n"
+        if big_written:
+            report += (
+                f"\n**{len(big_written)} large drop(s) written** (more than {pct}%, "
+                "on a source that shares an ISSN with the entry):\n\n"
+                "| Entry | Field | Was | Now |\n|---|---|---|---|\n"
+                + "\n".join(
+                    f"| `{fd.path.as_posix()}` | {d.field} | {d.old_value} | {d.new_value} |"
+                    for fd, d in big_written
+                )
+                + "\n"
+            )
+        args.held_report.write_text(report, encoding="utf-8")
 
     if not args.json:
         print()
