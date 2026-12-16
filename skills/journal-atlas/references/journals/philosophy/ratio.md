@@ -4,7 +4,7 @@
 
 # Ratio
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -43,7 +43,7 @@
 | **Desk Rejection Rate** | Blank. No source gives a share. The live guidelines say papers go to review only if the editor judges they meet the quality and relevance requirements, and others are sent back "without review or feedback" (https://onlinelibrary.wiley.com/page/journal/14679329/homepage/forauthors.html, read 2026-11-24) | 2026-11-24 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.52 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 402 (OpenAlex) | 2026-12-15 |
+| **i10-index** | 403 (OpenAlex) | 2026-12-16 |
 | **Total Works** | 1192 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -334,3 +334,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Live Wiley pages read in a real browser: guidelines re-read (truncated sentences completed: single referee, feedback for reviewed papers, final decision by the Editor); live 2025 metrics added (acceptance 22%, first decision median 15 days, CiteScore 1.5 as labelled) with older 20% and 13-day figures kept as older; board re-read (19 = 1 + 10 + 8); "unreadable" statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

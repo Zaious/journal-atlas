@@ -4,7 +4,7 @@
 
 # European Journal of Political Research
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -45,7 +45,7 @@
 | **Desk Rejection Rate** | No desk-rejection rate found. The infographics print a "rejection rate" of 65% (2024) and 66% (2023) without defining it. The editors write that desk rejection "is a very common occurrence ... the statistical mode" when submitting (editorial, 2026-11-09, https://doi.org/10.1017/S1475676526101960). SciRev, n = 15: decision time for immediate rejection 9 days (https://scirev.org/journal/european-journal-of-political-research/, retrieved 2026-11-23) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev prints its own popularity quartile (Political science Q1; https://scirev.org/journal/european-journal-of-political-research/, January 2026), a SciRev popularity measure, not a citation quartile | 2026-11-23 |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.95 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 1716 (OpenAlex) | 2026-12-15 |
+| **i10-index** | 1717 (OpenAlex) | 2026-12-16 |
 | **Total Works** | 3134 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -371,3 +371,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

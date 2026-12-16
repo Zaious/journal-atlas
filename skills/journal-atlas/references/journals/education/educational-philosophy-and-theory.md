@@ -4,7 +4,7 @@
 
 # Educational Philosophy and Theory
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 of 5 sampled pairs supported in a real browser, board count recounted and matching. No first-hand human reports; not human-verified.
@@ -44,7 +44,7 @@
 | **Acceptance Rate** | 13% (publisher's journal-metrics block, https://www.tandfonline.com/journals/rept20/about-this-journal, read in a real browser on 2026-11-24). The page states that usage and acceptance-rate data are for the last full calendar year and are updated annually; the exact year is not printed beside the figure. This replaces the earlier "unverified, from a search summary" status | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. No source found: SciRev lists 0 reviews (https://scirev.org/journal/educational-philosophy-and-theory/), LetPub lists 0 reviews (https://www.letpub.com/journal-selector/journal/12306) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.10 (OpenAlex proxy, not JCR) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.09 (OpenAlex proxy, not JCR) | 2026-12-16 |
 | **i10-index** | 1453 (OpenAlex) | 2026-12-15 |
 | **Total Works** | 3827 (OpenAlex, all years and work types) | 2026-12-15 |
 
@@ -356,3 +356,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Browser pass: live Taylor & Francis about and instructions pages read in a real browser. Filled: CiteScore, SNIP, SJR as printed, 13% acceptance rate (now read, was a search summary), 122/126 days to decision, 34 days to online publication, 14 issues a year, live board (24 entries recounted), ethics-statement rule, Crossref screening, no data-sharing section. Corrected: Tesar's affiliation (live page says University of Melbourne), 'Continental and Asian thought' phrase confirmed absent from live aims, review model found contradictory between the live about page (double-anonymised) and live instructions (single anonymous), 2023 reviewer-list figures relabelled as older, malformed duplicate Format fragment removed. APC amount still unreadable | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 of 5 sampled pairs supported in a real browser, board count recounted and matching; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

@@ -4,7 +4,7 @@
 
 # Artificial Intelligence
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported, then 5 of 5 pairs from the corrected content; stale access and board claims corrected. No first-hand human reports; not human-verified.
@@ -43,7 +43,7 @@
 | **Desk Rejection Rate** | Blank as a percentage. The ScienceDirect home copy dated 2026-03-21 displays "6 days" for submission to first decision, which is consistent with quick editorial rejections but is not defined on the page. SciRev lists 2 reviews and an immediate-rejection decision time of 5 days (https://scirev.org/journal/artificial-intelligence/); retrieved 2026-11-23 | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.45 (OpenAlex proxy, not JCR) | 2026-12-15 |
-| **i10-index** | 2961 (OpenAlex) | 2026-12-15 |
+| **i10-index** | 2964 (OpenAlex) | 2026-12-16 |
 | **Total Works** | 4863 (OpenAlex, all years and work types) | 2026-12-15 |
 
 ### Review Cycle Time
@@ -377,3 +377,4 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 254 artic
 | 2026-11-23 | Correction after independent check: ScienceDirect pages are readable live (captcha 403 alternates with 200); board updated to 148 live entries (62 associate editors, 80 board members) with the 2024 figure of 168 kept as older; abstract limit 250 words and 1 to 10 keywords from the live guide; AI-use and preprint text updated from the live guide (2024 readability-only wording no longer present); APC updated to the live USD 3,650 | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported, then 5 of 5 pairs from the corrected content; stale access and board claims corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

@@ -4,7 +4,7 @@
 
 # Educational Studies (AESA)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified. Addendum 2026-11-24: the publisher's live about-this-journal and instructions-for-authors pages, which had returned HTTP 403 with no archive copy, were read in a real browser; facts marked "read in a real browser on 2026-11-24" were added after the spot-check, and where they differ from the association's page both are recorded because the spot-check does not cover them.
@@ -44,7 +44,7 @@
 | **Quartile (by field)** | Not stated (SJR not read; JCR paywalled) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.55 (OpenAlex; proxy, not JCR) | 2026-12-15 |
 | **i10-index** | 394 | 2026-12-15|
-| **Total Works** | 2017 (OpenAlex, all years and types); Crossref lists 2158 DOIs for the title (https://api.crossref.org/journals/0013-1946). The spine row also carries a Retraction Watch count of 3 | 2026-12-15 / 2026-11-23 |
+| **Total Works** | 2018 (OpenAlex, all years and types); Crossref lists 2158 DOIs for the title (https://api.crossref.org/journals/0013-1946). The spine row also carries a Retraction Watch count of 3 | 2026-12-16 / 2026-11-23 |
 
 ### Review Cycle Time
 
@@ -335,3 +335,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Browser pass: live Taylor & Francis about and instructions pages read in a real browser (earlier 403, no archive copy). Filled: 15% acceptance rate, 29 / 111 / 24 day averages, CiteScore 2.7, SNIP and SJR as printed, article types with word, abstract and keyword limits, generative-AI declaration, ethics and consent rules, data-sharing policy, live board (39 entries), Routledge Submission Portal. Corrected: review model (publisher page says single anonymous; association page says blind review), the association page's ScholarOne portal, word and abstract limits, associate-editor and advisory-board counts are now recorded as differing between the two sources. Banner state unchanged (already Tier 1). APC amount unreadable | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

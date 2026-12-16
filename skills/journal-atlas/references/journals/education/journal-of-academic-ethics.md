@@ -3,7 +3,7 @@
 
 # Journal of Academic Ethics
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. Rows citing a page read on 2026-12-15 come from the journal's own Springer pages (AI model directed by the maintainer); every other row is OpenAlex auto-fill or blank.
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -42,7 +42,7 @@
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.31 | 2026-12-15 |
 | **i10-index** | 435 | 2026-12-15 |
-| **Total Works** | 822 | 2026-12-15 |
+| **Total Works** | 823 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -251,3 +251,4 @@
 |------|--------|----|
 | 2026-12-15 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-15 | Filled peer review, AI policy, preprint, APC, article types and word limits from the journal's Springer pages (read 2026-12-15). Remaining rows untouched | AI-assisted (maintainer-directed) |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

@@ -2,7 +2,7 @@
 
 # Human-Computer Interaction (Journal)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 
 ---
@@ -33,7 +33,7 @@
 | **h-index** | 140 | 2026-12-15 (OpenAlex) |
 | **i10-index** | 526 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.43 | 2026-05-13 (OpenAlex) |
-| **Total Works** | 1,031 | 2026-05-13 (OpenAlex) |
+| **Total Works** | 700 | 2026-12-16 (OpenAlex) |
 | **Impact Factor** | *(pending — JCR-indexed; check Clarivate)* | |
 | **5-Year IF** | *(pending)* | |
 | **CiteScore** | *(pending)* | |
@@ -310,3 +310,4 @@ Low for classical-HCI empirical papers. Moderate for design-research or critical
 | 2026-05-13 | Initial entry — Identity, Metrics, Policies, Format, Subject Density populated from OpenAlex + T&F default policies. Soft Metadata and Strategic Notes reserved for community. Schema v1.2 from inception. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

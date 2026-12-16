@@ -4,7 +4,7 @@
 
 # Clinical Psychology Review
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -41,7 +41,7 @@
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.51 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.55 | 2026-12-16 |
 | **i10-index** | 2363 | 2026-12-15 |
 | **Total Works** | 3154 | 2026-12-15 |
 
@@ -303,3 +303,4 @@ Low for systematic-review tradition authors comfortable with PRISMA. Moderate fo
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

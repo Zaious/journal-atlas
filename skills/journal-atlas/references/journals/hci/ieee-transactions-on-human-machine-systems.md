@@ -4,7 +4,7 @@
 
 # IEEE Transactions on Human-Machine Systems
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -36,7 +36,7 @@
 |--------|-------|------|
 | **Impact Factor** | *(JCR — fill manually if available)* | |
 | **5-Year IF** | *(JCR — fill manually if available)* | |
-| **h-index** | 99 | 2026-12-15 |
+| **h-index** | 100 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | ~0% (low-confidence, single unverified data point) | AI-research finding: cited as 0% per one muchong.com forum post (no sample size disclosed); SciRev lists rejection rate as "n/a" (0 usable reviews, n=1 journal-wide). Signal quality 2/5 — not a settled figure, treat with caution. |
@@ -296,3 +296,4 @@ Low for IEEE SMC tradition.
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from IEEE publisher + IEEE SMC Society editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |

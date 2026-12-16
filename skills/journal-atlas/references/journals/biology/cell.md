@@ -3,7 +3,7 @@
 
 # Cell
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -35,14 +35,14 @@
 |--------|-------|------|
 | **Impact Factor** | *(JCR — fill manually if available)* | |
 | **5-Year IF** | *(JCR — fill manually if available)* | |
-| **h-index** | 1313 | 2026-12-15 |
+| **h-index** | 1314 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
 | **Acceptance Rate** | *(fill manually if known)* | |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 41.75 | 2026-12-15 |
-| **i10-index** | 22096 | 2026-12-15 |
-| **Total Works** | 27152 | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 41.76 | 2026-12-16 |
+| **i10-index** | 22097 | 2026-12-16 |
+| **Total Works** | 27153 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -256,3 +256,4 @@ Descriptive studies; bioinformatics-only work without wet-lab validation; single
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > Cell + cell_press_style.md (MIT) | @cardinal |
 | 2026-05-16 | Soft Metadata adapted at family level (Reviewer Pool / Framing / Voice / Hard Blockers / Best & Not Recommended For) — data adapted from ScienceClaw venue-templates reviewer_expectations.md + cell_press_style.md (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |

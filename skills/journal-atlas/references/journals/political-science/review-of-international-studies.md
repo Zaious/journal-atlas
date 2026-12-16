@@ -4,7 +4,7 @@
 
 # Review of International Studies
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; wording slips corrected afterwards. No first-hand human reports; not human-verified.
@@ -42,7 +42,7 @@
 | **Acceptance Rate** | Blank: no figure on the pages read; SciRev has 0 reviews (https://scirev.org/journal/review-of-international-studies/) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank: no rate stated. The preparing-your-materials page says submissions above the upper word limit, below the lower limit or with an inaccurate word count "may be desk rejected" | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
-| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.38 (OpenAlex proxy, not JCR) | 2026-12-15 |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.39 (OpenAlex proxy, not JCR) | 2026-12-16 |
 | **i10-index** | 1482 | 2026-12-15|
 | **Total Works** | 2471 (OpenAlex, all years and work types) | 2026-12-15 |
 
@@ -349,3 +349,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; wording slips corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |

@@ -4,7 +4,7 @@
 
 # Qualitative Health Research
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -42,7 +42,7 @@
 | **Desk Rejection Rate** | Not published; SciRev shows 2 immediate rejections among its 5 reviews, decided in 4 and 11 days (https://scirev.org/reviews/qualitative-health-research/, retrieved 2026-11-23); n=5 is an anecdote, not a rate | 2026-11-23 |
 | **Quartile (by field)** | *(not stated: SCImago is non-commercial-licensed and was not read)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.23 (OpenAlex proxy, not a JCR impact factor) | 2026-12-15 |
-| **i10-index** | 3326 | 2026-12-15 |
+| **i10-index** | 3328 | 2026-12-16 |
 | **Total Works** | 4297 | 2026-12-15 |
 
 ### Review Cycle Time
@@ -390,3 +390,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-11-23 | Verifier corrections: the "theor*" label corrected, 176 of 902 is the whole word "theory" (prefix match gives 224, 24.8%); recomputed from Crossref | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

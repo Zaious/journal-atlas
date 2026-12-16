@@ -2,7 +2,7 @@
 
 # International Journal of Human-Computer Interaction
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 
 > ⚠️ **Disambiguation**: This is **IJHCI** (Taylor & Francis), distinct from **IJHCS** (International Journal of Human-Computer **Studies**, Elsevier). They are different journals — see `international-journal-of-human-computer-studies.md` for the Elsevier journal.
@@ -33,9 +33,9 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **h-index** | 164 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 2595 | 2026-12-15 (OpenAlex) |
+| **i10-index** | 2598 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 4.46 | 2026-05-13 (OpenAlex) |
-| **Total Works** | 5721 | 2026-12-15 (OpenAlex) |
+| **Total Works** | 5732 | 2026-12-16 (OpenAlex) |
 | **Impact Factor** | *(pending)* | |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(not disclosed by publisher)* | |
@@ -311,3 +311,4 @@ Low for technology-adoption empirical authors. Moderate for HCI-canonical empiri
 | 2026-05-13 | Initial entry — Schema v1.2 from inception. Disambiguation note added to distinguish IJHCI from IJHCS. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |

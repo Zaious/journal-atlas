@@ -4,7 +4,7 @@
 
 # Ethics and Information Technology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 supported and 1 partial of 12 sampled pairs over two independent rounds. No first-hand human reports; not human-verified.
@@ -39,7 +39,7 @@
 | **5-Year IF** | not stated (JCR is subscription-only) | |
 | **h-index** | 125 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness (OpenAlex IF proxy)** | 8.85 — an OpenAlex proxy, not comparable to a JCR impact factor | 2026-07-13 (OpenAlex, via spine) |
-| **Total Works** | 1098 (cited by 41,442 in OpenAlex) | 2026-12-15 (OpenAlex) |
+| **Total Works** | 1099 (cited by 41,442 in OpenAlex) | 2026-12-16 (OpenAlex) |
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal page reports a median of 20 days from submission to first decision (archive 2025-12-31: https://web.archive.org/web/20251231202232/https://link.springer.com/journal/10676) | archive 2025-12-31 |
@@ -336,3 +336,4 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 supported and 1 partial of 12 sampled pairs over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | APC row: amount read from the journal's how-to-publish page; earlier OpenAlex-based note kept as older | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

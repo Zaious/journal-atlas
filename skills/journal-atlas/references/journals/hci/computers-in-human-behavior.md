@@ -2,7 +2,7 @@
 
 # Computers in Human Behavior
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 
 ---
@@ -31,7 +31,7 @@
 | Metric | Value | Date |
 |--------|-------|------|
 | **h-index** | 435 | 2026-12-15 (OpenAlex) |
-| **i10-index** | 7861 | 2026-12-15 (OpenAlex) |
+| **i10-index** | 7862 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 9.74 (OpenAlex proxy, not a JCR impact factor) | 2026-05-13 (OpenAlex) |
 | **Total Works** | 9179 | 2026-12-15 (OpenAlex) |
 | **Impact Factor** | *(not stated: JCR is subscription-only)* | |
@@ -375,3 +375,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled Identity, Format, Peer Review, Preprint, Open Access, Frequency and all Soft Metadata subsections from archive snapshots of the journal's guide for authors, aims, board and home pages, Elsevier's AI and sharing policies, Crossref (title-only counts) and SciRev. Corrections: APC USD 3,440 -> 4,840; articles per year "700+" -> Crossref figures; "Monthly" frequency marked unverified; SCImago "Q1" marked unverified; "desk rejection typically high" removed; AI policy now states the journal's own section (readability and language only); 24-month embargo marked unverified; methods scores for experiment, survey, meta-analysis re-scored by the title-count rule (survey and experiment were 5); reviewer-variance, quantitative-bias, first-person and sensitive-topic labels removed as unsupported; muchong post dated 2015. Tier 2 banner kept. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |

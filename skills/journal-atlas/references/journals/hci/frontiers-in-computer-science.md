@@ -2,7 +2,7 @@
 
 # Frontiers in Computer Science — Human-Media Interaction
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 
 > ℹ️ **Note**: This entry covers the **Human-Media Interaction section** of Frontiers in Computer Science. The journal as a whole has multiple sections; this entry focuses on the HCI-relevant section but uses overall journal metrics (sections share ISSN).
@@ -36,7 +36,7 @@
 | **h-index** | 69 | 2026-12-15 (OpenAlex — whole journal, all sections) |
 | **i10-index** | 484 | 2026-12-15 (OpenAlex — whole journal) |
 | **2-Year Mean Citedness** | 3.51 | 2026-05-13 (OpenAlex — whole journal) |
-| **Total Works** | 1274 | 2026-12-15 (OpenAlex — whole journal) |
+| **Total Works** | 1282 | 2026-12-16 (OpenAlex — whole journal) |
 | **Impact Factor** | *(pending — Frontiers in CS is younger journal, IF emerging)* | |
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | High (~50%+) — reflects Frontiers editorial model | |
@@ -322,3 +322,4 @@ Variable. For HCI-conceptual papers fitting Hypothesis & Theory: low-moderate. F
 | 2026-05-13 | Initial entry — Schema v1.2 from inception. Frontiers in CS is a younger journal with lower APC than Frontiers in Psychology PSP. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |

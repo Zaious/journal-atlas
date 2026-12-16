@@ -4,7 +4,7 @@
 
 # Journal of Economic Methodology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 unreadable of 6 sampled pairs. No first-hand human reports; not human-verified.
@@ -44,7 +44,7 @@
 | **Quartile (by field)** | Not stated (SJR not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.30 (OpenAlex proxy, not JCR) | 2026-12-15 |
 | **i10-index** | 431 (OpenAlex) | 2026-12-15 |
-| **Total Works** | 1079 (OpenAlex, all years and work types) | 2026-12-15 |
+| **Total Works** | 1080 (OpenAlex, all years and work types) | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -387,3 +387,4 @@ autoethnography      \bautoethnograph\w*                                        
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (8000-word typical ceiling, 150-word abstract, double anonymous review by two referees, generative-AI declaration, no submission or page charges) and about page; the 16%, 102-day and 128-day figures that had only a search summary are now read on the page (CiteScore 3.4 as labelled; 15 days to publication); board recounted to 39 (4 + 5 + 2 + 26 + 2, was 35); 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Corrections after Chrome verification (board countries: United Kingdom 11 stated as 9 printed + 2 inferred from affiliation names; United States 6 printed) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
