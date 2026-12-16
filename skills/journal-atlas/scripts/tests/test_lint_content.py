@@ -176,3 +176,136 @@ def test_relkey_is_relative_and_forward_slashed():
     key = lint_content.relkey(p)
     assert key == "hci/acm-chi.md"
     assert "\\" not in key
+
+
+# --- experiential signal_quality backed by written counts ---------------------
+
+def _overall(experiential: str) -> str:
+    return ("**Overall signal_quality: 3/5.** Layer scores: policy and format 3/5 (guidelines "
+            f"read 2026-11-23); soft-metadata counts 3/5 (Crossref); {experiential}.\n")
+
+
+def test_experiential_three_on_a_small_single_survey_flagged():
+    # 2026-12-16, Minds and Machines draft: APA n=3 alone raised the score to 3.
+    content = _overall("experiential 3/5 (APA Journal Survey n=3; SciRev n=0)")
+    violations = lint_content.check_experiential_score_backed(content)
+    assert len(violations) == 1
+    assert "3/5" in violations[0] and "at most 2/5" in violations[0]
+    assert "APA Journal Survey n=3" in violations[0]
+
+
+def test_experiential_score_with_empty_scirev_page_flagged():
+    # A page with 0 reviews is not evidence for a higher band.
+    content = _overall("experiential layer 3 (SciRev page found, 0 reviews displayed)")
+    assert lint_content.check_experiential_score_backed(content)
+
+
+def test_experiential_top_band_needs_first_hand_n_of_five():
+    assert lint_content.check_experiential_score_backed(
+        _overall("experiential 5/5 (SciRev n=7)")) == []
+    assert lint_content.check_experiential_score_backed(
+        _overall("experiential layer 3 (SciRev n = 10; one trade-press article)")) == []
+    assert lint_content.check_experiential_score_backed(
+        _overall("experiential 5/5 (SciRev n=4)"))
+
+
+def test_crowdsourced_labels_reach_the_middle_band_only():
+    # Two discussion sources with n>=2 each support 3-4, never 5.
+    two = "experiential {s}/5 (LetPub 3 reviews, 小木虫 n=5)"
+    assert lint_content.check_experiential_score_backed(_overall(two.format(s=4))) == []
+    assert lint_content.check_experiential_score_backed(_overall(two.format(s=5)))
+    # One discussion source is not "multiple public discussions".
+    assert lint_content.check_experiential_score_backed(
+        _overall("experiential 3/5 (LetPub 9 reviews)"))
+
+
+def test_low_experiential_scores_need_no_counts():
+    assert lint_content.check_experiential_score_backed(
+        _overall("experiential 2/5 (journal median only)")) == []
+
+
+def test_arrow_takes_the_new_score():
+    content = "Experiential signal_quality 1/5 → 3/5 (SciRev n=1).\n"
+    assert lint_content.check_experiential_score_backed(content)
+
+
+def test_changelog_rows_are_not_read():
+    content = ("| 2026-12-16 | experiential signal_quality 1/5 → 3/5 | AI-assisted |\n"
+               + _overall("experiential 2/5 (SciRev n=1)"))
+    assert lint_content.check_experiential_score_backed(content) == []
+
+
+def test_aggregate_ai_research_line_is_not_an_experiential_score():
+    content = ("Policies/Positioning/Experiential Soft Metadata from AI research "
+               "(signal_quality 4/5).\n")
+    assert lint_content.check_experiential_score_backed(content) == []
+
+
+def test_first_hand_reports_section_counts_toward_the_score():
+    items = "\n".join(f"- year: 2026 | role: author | outcome: accepted | reporter: @r{i} | public: yes"
+                      for i in range(5))
+    content = (_overall("experiential 5/5 (first-hand reports below; SciRev n=0)")
+               + "\n### First-hand reports\n" + items + "\n")
+    assert lint_content.check_experiential_score_backed(content) == []
+
+
+def test_reasoned_exception_skips_the_check_but_a_bare_one_does_not():
+    claim = _overall("experiential 3/5 (APA Journal Survey n=3)")
+    reasoned = claim + "<!-- lint-exception: experiential-score: editor interview published 2026 -->\n"
+    bare = claim + "<!-- lint-exception: experiential-score: ok -->\n"
+    assert lint_content.check_experiential_score_backed(reasoned) == []
+    assert lint_content.check_experiential_score_backed(bare)
+
+
+def test_number_words_and_counts_before_the_source():
+    assert lint_content.experiential_evidence("one SciRev review; LetPub 2 reviews") == [
+        ("SciRev", 1), ("LetPub", 2)]
+
+
+# --- a cell marked as having no value gives the readers no number -------------
+
+def _review_cycle(cell: str) -> str:
+    return ("## Metrics\n\n### Review Cycle Time\n\n| Stage | Value | Notes |\n|---|---|---|\n"
+            f"| **Time to acceptance (total)** | {cell} | |\n\n### Publication Frequency\n")
+
+
+def test_pending_review_time_cell_with_a_figure_flagged():
+    # 2026-12-16, Topoi draft: fit_score.py read 13 months from this cell.
+    cell = ("*(pending — APA avg publication 13 months, n=5, is a survey average, "
+            "not a time-to-acceptance figure; see note)*")
+    violations = lint_content.check_no_value_cell_not_read(_review_cycle(cell))
+    assert any("fit_score.py reads 13.0 months" in v for v in violations)
+
+
+def test_blank_cell_with_a_year_is_not_read_as_months():
+    # query_journals.py used to read the first number: 2026 months.
+    cell = "Blank. SciRev lists no reviews (retrieved 2026-11-23)"
+    assert lint_content.check_no_value_cell_not_read(_review_cycle(cell)) == []
+
+
+def test_real_review_time_is_not_flagged():
+    assert lint_content.check_no_value_cell_not_read(_review_cycle("~4 months (SciRev n=12)")) == []
+
+
+def test_pending_word_limit_with_typical_range_flagged():
+    content = "| **Word limit** | *(pending — publisher typical 6,000–10,000 words)* | |\n"
+    violations = lint_content.check_no_value_cell_not_read(content)
+    assert any("Word limit" in v and "10000 words" in v for v in violations)
+
+
+def test_pending_apc_with_amount_flagged():
+    content = "### Open Access\n\n| **APC** | *(pending — publisher list price $3,000)* | |\n"
+    violations = lint_content.check_no_value_cell_not_read(content)
+    assert any("APC" in v for v in violations)
+
+
+def test_score_followed_by_sentence_punctuation_is_read():
+    # Codex on PR #20: "experiential 3/5." used to escape the check.
+    assert lint_content.check_experiential_score_backed("experiential 3/5.\n")
+    assert lint_content.check_experiential_score_backed("experiential 1/5 → 3/5, see notes\n")
+    assert lint_content.check_experiential_score_backed("experiential layer 3; nothing else\n")
+
+
+def test_dates_and_decimals_are_not_scores():
+    assert lint_content.check_experiential_score_backed("experiential 2026-11-23 check\n") == []
+    assert lint_content.check_experiential_score_backed("experiential 3.5 months\n") == []
