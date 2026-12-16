@@ -213,3 +213,38 @@ def test_an_entry_with_no_reliable_record_is_not_refreshed(tmp_path):
                     + "| **ISSN (Online)** | 1234-5678 |\n", encoding="utf-8")
     fd = um.compute_file_diff(path)
     assert fd.error and "no reliable record" in fd.error and not fd.diffs
+
+
+# ---------- the source must share an ISSN with the entry (2026-12-16) ----------
+
+SOURCED = ENTRY.replace("## Metrics", "| **ISSN (Print)** | 1234-5678 |\n| **ISSN (Online)** | 8765-432X |\n\n## Metrics")
+
+
+def _diff_with_source(tmp_path, monkeypatch, issns, h=200):
+    path = tmp_path / "e.md"
+    path.write_text(SOURCED, encoding="utf-8")
+    monkeypatch.setattr(um, "fetch_current_metrics", lambda issn, oid: {
+        "h_index": h, "two_yr_citedness": 4.10, "i10_index": 500, "works_count": 9000,
+        "_id": "https://openalex.org/S1", "_issns": issns,
+    })
+    return um.compute_file_diff(path)
+
+
+def test_entry_issns_reads_every_issn_row():
+    assert um.entry_issns(SOURCED) == {"1234-5678", "8765-432X"}
+
+
+def test_a_source_sharing_no_issn_is_not_used(tmp_path, monkeypatch):
+    fd = _diff_with_source(tmp_path, monkeypatch, ["9999-0000"])
+    assert fd.error and "shares no ISSN" in fd.error and not fd.diffs
+
+
+def test_a_large_drop_on_a_verified_source_is_written(tmp_path, monkeypatch):
+    fd = _diff_with_source(tmp_path, monkeypatch, ["8765-432X"], h=200)   # 302 -> 200
+    d = next(d for d in fd.diffs if d.field == "h_index")
+    assert d.source_verified and d.large_drop() and d.to_write() and not d.held()
+
+
+def test_a_large_drop_without_an_issn_to_check_is_held():
+    d = um.MetricDiff("h_index", "302", "200")   # source_verified defaults to False
+    assert d.held() and "not checkable" in d.held_reason()
