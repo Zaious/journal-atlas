@@ -120,7 +120,7 @@ export function jsonLd(page: PageMeta): object[] {
 /** Everything that goes between <head> and </head> except the built asset tags. */
 export function headTags(page: PageMeta): string {
   const url = absoluteUrl(page.id === "notfound" ? localePath(page.lang, "/") : page.path);
-  const img = absoluteUrl(SITE.ogImage);
+  const img = absoluteUrl(SITE.ogImage[page.lang]);
   // Language alternates only where the page is indexable: a noindex page or a
   // 404 has no use for them, and an alternate that points at a noindex page is
   // a broken pair.

@@ -78,7 +78,8 @@ export const SITE = {
   },
   /** Matches `--bg` in index.css, light theme. */
   themeColor: "#ffffff",
-  ogImage: "/og.png",
+  /** Link-preview image per language (drawn by scripts/make-brand-assets.py). */
+  ogImage: { en: "/og.png", "zh-Hant": "/og-zh-hant.png" } satisfies Record<Lang, string>,
 } as const;
 
 export const ISSUES_URL = `${SITE.repoUrl}/issues`;

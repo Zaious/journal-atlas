@@ -1598,3 +1598,13 @@ html:lang(zh-Hant) .faq h2 {
 .hero-paper a {
   color: var(--accent-text);
 }
+
+/* The share cards' preview, under the trust row's text. */
+.share-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
