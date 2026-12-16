@@ -256,6 +256,7 @@ Live guide, read in a real browser on 2026-11-24 (https://www.sciencedirect.com/
 > fields on the same line.
 
 - year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 1 | verified: no | notes: submitted 2026-04-10 (TECHIS-D-26-02486), desk rejected 2026-04-17
+- year: 2025 | role: author | outcome: desk rejection | reporter: Yue Liu | via: public log https://yueliusd.substack.com/p/response-to-technology-in-society | public: yes | submissions: 1 | verified: no | notes: scope-based desk rejection, manuscript TECHIS-D-25-05905, review editor Adeel Tariq named; no submission or decision dates given, so no duration; single adversarial case (author publicly disputes rejections at several journals), establishes that scope desk-rejection happens, not how often or how fast
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -348,3 +349,4 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 4 supported and 1 partial of 5 sampled pairs in a real browser; board count and one wording corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, desk rejected 2026-04-17) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-16 | Added second first-hand report via public log (Yue Liu, 1 submission, scope-based desk rejection, manuscript TECHIS-D-25-05905, no dates so no duration) | Muse (Meta), AI-assisted (maintainer-directed) |
