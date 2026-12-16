@@ -25,3 +25,18 @@ def test_the_documents_actually_carry_markers():
         for rel in sync_counts.DOCUMENTS
     )
     assert marked >= 10, f"only {marked} marked counts across {sync_counts.DOCUMENTS}"
+
+
+def test_every_corpus_folder_has_a_row_in_the_per_field_table():
+    """A new folder of entries must get a row; otherwise the table silently
+    leaves those entries out while its numbers still look current."""
+    readme = (sync_counts.REPO / "README.md").read_text(encoding="utf-8")
+    keys = set(sync_counts.MARKER.findall(readme))
+    marked = {k for k, _ in keys}
+    missing = [
+        f"{metric}_{sync_counts.folder_key(folder)}"
+        for folder in sync_counts.folders()
+        for metric in sync_counts.FOLDER_METRICS
+        if f"{metric}_{sync_counts.folder_key(folder)}" not in marked
+    ]
+    assert not missing, "README per-field table lacks markers: " + ", ".join(missing)
