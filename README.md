@@ -714,12 +714,37 @@ would be.
 What it can do: rank real venues against real constraints, cite article counts
 per topic, tell you the evidence behind each score, and say "I don't have data
 on this." What it cannot do: cover most of the academy, tell you anything
-trustworthy about reviewer culture at any of its <!--n:total-->499<!--/n--> entries (none carries a
-first-hand report), or replace one
+trustworthy about reviewer culture at most of its <!--n:total-->499<!--/n--> entries (none carried a
+first-hand report then; <!--n:first_hand-->13<!--/n--> do now), or replace one
 colleague who has published there. See
 [Coverage and Inclusion Status](#coverage-and-inclusion-status) for the numbers,
 and [PROJECT_COMPLETION.md](docs/status/PROJECT_COMPLETION.md) for what finished would
 look like.
+
+### 2026-12-16 → 12-17: a second agent doing the legwork
+
+The dimensions the pipeline left blank need what people say about a journal,
+and that is scattered across survey sites, forums and the public logs some
+authors keep of their own submissions. From 12-16 that search went to a second
+AI agent: **Meta**, the maintainer's agent on [Muse](https://muse.ai/), which
+opens pull requests here like any contributor. Each one is reviewed by another
+AI agent against its sources and against the parsers that read the entries; the
+review is posted on the PR, Meta revises, and the maintainer decides what
+merges. Three rounds so far:
+
+| PR | What Meta brought | What review found | What changed in the repo |
+|---|---|---|---|
+| [#17](https://github.com/Zaious/journal-atlas/pull/17) | APA Journal Survey, LetPub and SciRev findings for 10 entries | a claim contradicting another line of the same entry; experiential scores with no consistent rule behind them; text the scorer would read as a figure, written into cells that hold no figure | [#20](https://github.com/Zaious/journal-atlas/pull/20): the linter caps experiential scores by the counts written beside them and rejects numbers in no-value cells |
+| [#24](https://github.com/Zaious/journal-atlas/pull/24) | the same 10 journals from another direction: editorial stance, the AI-policy split, and first-hand reports quoted from an author's public submission log | six content fixes, among them a pass that had not opened a page overwriting an earlier direct read, and publisher template text counted as the journal's own wording | [#22](https://github.com/Zaious/journal-atlas/pull/22), [#23](https://github.com/Zaious/journal-atlas/pull/23): an `Editorial Statements` section, and `First-hand reports` with one line per reporter, marked `via: contributor` or `via: public log <URL>` and counted apart |
+| [#26](https://github.com/Zaious/journal-atlas/pull/26) | 3 new entries, and public-log lines in 6 more | eleven points: submissions undercounted against the author's log (one in an entry merged with #24, which that review had missed too), a reviewer-culture rating resting on one author, a method score of 0 inferred from absence, a fee the parser could not read, a submission date recorded as a transfer date | [#27](https://github.com/Zaious/journal-atlas/pull/27): research arrives as a ledger, below |
+
+The undercounts are the lesson. Each line read correctly on its own and was
+wrong only against the full list of the author's submissions, which neither the
+agent nor the review had built. So from #27 a research pass adds a ledger to
+[`research-inbox/`](research-inbox/README.md), one row per submission copied
+from the source with no ratings, and does not edit entries. The entry lines are
+written from the ledger in a separate change, and CI fails when an entry states
+a different number of submissions for a reporter than the ledger has rows.
 
 ### Think a claim about your journal is wrong?
 
