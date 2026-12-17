@@ -119,6 +119,8 @@ git clone https://github.com/Zaious/journal-atlas.git ~/.claude/plugins/journal-
 
 在 GitHub 上瀏覽 [`skills/journal-atlas/references/journals/`](skills/journal-atlas/references/journals/)。每個期刊就是一份可讀的 Markdown 頁。不需要 AI。
 
+不熟 SSCI、JCR 分區、APC、鑽石開放取用這些名詞？請看[名詞解釋](skills/journal-atlas/references/glossary.zh-Hant.md)。
+
 ---
 
 ## Skills 總覽
