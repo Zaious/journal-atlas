@@ -327,6 +327,12 @@ naming the tier and any `signal_quality`/uncertainty when it isn't Sourced,
 never fabricating a value for a `*(pending)*` field, not ranking by Impact
 Factor alone, and checking `Last verified` staleness.
 
+When the user asks what an index, metric or access model means (SSCI, AHCI,
+JCR, quartile, CiteScore, APC, diamond/gold/hybrid OA, embargo), answer from
+[references/glossary.md](references/glossary.md) (zh-Hant:
+[references/glossary.zh-Hant.md](references/glossary.zh-Hant.md)) and pass on
+its source links, rather than from memory: these rules change most years.
+
 ## Worked Example
 
 To illustrate the workflow end-to-end, here is how a typical session looks.
