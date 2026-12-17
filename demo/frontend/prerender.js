@@ -38,6 +38,18 @@ import { fileURLToPath } from "node:url";
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const DIST = join(ROOT, "dist");
 const EMPTY_ROOT = '<div id="root"></div>';
+
+/**
+ * Cloudflare's Email Address Obfuscation (a zone-wide setting) rewrites any
+ * address it finds into a /cdn-cgi/l/email-protection link and injects its
+ * email-decode.min.js into the page. That script is same-origin, so the CSP
+ * lets it run: every page would ship a script the site did not write. The
+ * address here is the site's own published contact, so it is marked to be
+ * left alone; Cloudflare skips what sits between these two comments.
+ * React ignores comments it did not write when it hydrates.
+ */
+const emailOff = (html) =>
+  html.replace(/<a href="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>/g, (link) => `<!--email_off-->${link}<!--/email_off-->`);
 const SEO_MARKER = "<!--seo-->";
 
 const { render, PAGES, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage } = await import(
@@ -68,7 +80,7 @@ for (const page of PAGES) {
   const html = template
     .replace('<html lang="en">', `<html lang="${LANG_TAG[page.lang]}">`)
     .replace(SEO_MARKER, headTags(page))
-    .replace(EMPTY_ROOT, `<div id="root">${render(pathname)}</div>`);
+    .replace(EMPTY_ROOT, `<div id="root">${emailOff(render(pathname))}</div>`);
   const file = outFile(page);
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, html);
@@ -144,7 +156,7 @@ if (staticTemplate.includes("<script")) {
 const writePage = async (page, body) => {
   const file = outFile(page);
   await mkdir(dirname(file), { recursive: true });
-  await writeFile(file, staticTemplate.replace(SEO_MARKER, headTags(page)).replace(EMPTY_ROOT, `<div id="root">${body}</div>`));
+  await writeFile(file, staticTemplate.replace(SEO_MARKER, headTags(page)).replace(EMPTY_ROOT, `<div id="root">${emailOff(body)}</div>`));
 };
 
 const entries = manifest();

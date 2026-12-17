@@ -313,6 +313,21 @@ async function exists(p) {
   return false;
 }
 
+// ---------- email addresses vs Cloudflare's obfuscation ----------
+
+/**
+ * Cloudflare rewrites any email address outside <!--email_off--> and injects a
+ * same-origin decoder script the CSP cannot block. So every mailto link in
+ * dist/ must sit inside an email_off pair (prerender.js puts it there).
+ */
+async function checkEmailOff() {
+  for (const file of (await walk(DIST)).filter((f) => f.endsWith(".html"))) {
+    const html = await read(file);
+    const outside = html.replace(/<!--email_off-->[\s\S]*?<!--\/email_off-->/g, "");
+    if (/href="mailto:/.test(outside)) fail(relative(DIST, file), "a mailto link outside <!--email_off--> (Cloudflare would inject its decoder script)");
+  }
+}
+
 // ---------- generated entry pages ----------
 
 /**
@@ -554,6 +569,7 @@ const generated = JSON.parse(await read(join(ROOT, "dist-ssr", "generated-pages.
 await checkTokens();
 await checkPages(ssr);
 await checkGenerated(ssr, generated);
+await checkEmailOff();
 await checkCrawlerFiles(ssr, generated);
 const { js, jsGz, cssGz } = await checkSourceAndBundle();
 await checkApiOrigin(ssr, js);
