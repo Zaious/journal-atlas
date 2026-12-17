@@ -89,6 +89,10 @@ if (beaconOnly && !otherAnalytics && cspBlocksIt) {
   check("served HTML has no third-party or analytics script", thirdParty.length === 0 && !analytics.test(home.text), thirdParty.join(" ").slice(0, 160));
 }
 
+// Cloudflare's Email Address Obfuscation injects a same-origin script the CSP
+// cannot block; prerender wraps the address in <!--email_off--> so it does not.
+check("served HTML has no Cloudflare email-decode script", !/email-decode/.test(home.text));
+
 const robots = await get(base + "/robots.txt");
 check("/robots.txt is plain text with a Sitemap line", robots.r?.status === 200 && !(robots.r.headers.get("content-type") ?? "").includes("html") && /^Sitemap: /m.test(robots.text), robots.r ? `${robots.r.status} ${robots.r.headers.get("content-type")}` : "no response");
 const sitemap = await get(base + "/sitemap.xml");
