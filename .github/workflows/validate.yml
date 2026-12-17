@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'skills/journal-atlas/**'
+      - 'research-inbox/**'
       - 'demo/**'
       - '.github/workflows/validate.yml'
   # A pull request opened by a workflow with the built-in GITHUB_TOKEN does not
@@ -17,6 +18,7 @@ on:
     branches: [main, v2-coverage-first]
     paths:
       - 'skills/journal-atlas/**'
+      - 'research-inbox/**'
       - 'demo/**'
 
 jobs:
@@ -56,6 +58,9 @@ jobs:
 
       - name: fit_score.py / lint_content.py unit tests
         run: python -m pytest skills/journal-atlas/scripts/tests/ -v
+
+      - name: Research-inbox ledgers agree with the entries
+        run: python skills/journal-atlas/scripts/check_inbox.py
 
       - name: Content-semantics lint (fails only on violations beyond the known baseline)
         run: python skills/journal-atlas/scripts/lint_content.py
