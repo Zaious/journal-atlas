@@ -7,7 +7,7 @@
 > **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. First-hand reports: see First-hand reports section; not human-verified.
 
 ---
 
@@ -277,11 +277,11 @@ raise the experiential score.
 > author keeps in public. More detail goes in further `| key: value`
 > fields on the same line.
 
-- year: 2026 | role: author | outcome: rejected | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/07_verification_architecture_of_institutions.html | public: yes | submissions: 2 | verified: no | decisions: desk rejected 2026-03-27 (PHTE-D-26-00403); rejected 2026-05-28 (PHTE-D-26-00892)
+- year: 2026 | role: author | outcome: rejected | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/07_verification_architecture_of_institutions.html | public: yes | submissions: 4 | verified: no | also: https://frankgahl.com/research_portfolio/13_verification_preservation_infrastructure.html; https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html; https://frankgahl.com/research_portfolio/index.html | decisions: Paper 13 submitted 2026-03-29 (PHTE-D-26-00496), desk rejected 2026-04-23; Paper 07 submitted 2026-03-14 (PHTE-D-26-00403), desk rejected 2026-03-27; Paper 27 desk rejected, index-only, no ID or dates (became the foundation for Paper 33); Paper 16 submitted 2026-05-24 (PHTE-D-26-00892), rejected 2026-05-28
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-02-28, aims 2025-11-10, editors page copy 2024-01-06 and so possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 54.8% abstract coverage over 784 records, so counts are lower bounds); experiential 3/5 (APA Journal Survey n=6, accessed 2026-12-16; one first-hand timeline; SciRev 0 reviews displayed; no desk-reject rate published).
+**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-02-28, aims 2025-11-10, editors page copy 2024-01-06 and so possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 54.8% abstract coverage over 784 records, so counts are lower bounds); experiential 3/5 (APA Journal Survey n=6, accessed 2026-12-16; one first-hand reporter, 4 submissions; SciRev 0 reviews displayed; no desk-reject rate published).
 
 **Method note:** the live OpenAlex API was out of budget on 2026-11-23 (HTTP 429, daily budget used). All keyword counts therefore use Crossref-deposited records, not OpenAlex. The spine snapshot of 2026-07-13 supplies the OpenAlex-derived metrics. Counts come from regex matching on title plus abstract; some families are broad (for example the "environment" and "power" patterns were noisy and are not used in the tables).
 
@@ -373,3 +373,4 @@ raise the experiential score.
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=6) accessed 2026-12-16; SciRev page found at correct slug, 0 reviews displayed; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 1/5 → 3/5 (re-scored 2026-12-16 against the repo signal_quality table in docs/ATLAS_V2_DESIGN.md; score confirmed — APA n=6 plus one first-hand timeline) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added Editorial Statements (4/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: first-hand line corrected to 4 submissions (Paper 13 added, PHTE-D-26-00496, desk rejected 2026-04-23; Paper 27 added, index-only, desk rejected, became the foundation for Paper 33; the previously unattributed PHTE-D-26-00892 is identified as Paper 16, submitted 2026-05-24, rejected 2026-05-28); stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |

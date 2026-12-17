@@ -160,7 +160,7 @@
 |--------|---------------------|----------|
 | Quantitative experimental | 3 | Original Papers are a named article type; the journal publishes research reports on AI applications, techniques and algorithms (aims, via JournalCompass, https://journalcompass.com/en/journals/artificial-intelligence-review-02692821.html, read 2026-12-16) |
 | Qualitative interviews | 2 | No qualitative tradition is named in the aims (read 2026-12-16) |
-| Autoethnography | 0 | No evidence in the aims or article types (read 2026-12-16) |
+| Autoethnography | *(pending)* | No evidence either way in the aims or article types (read 2026-12-16) |
 | Theoretical / Conceptual | 3 | Critical evaluations and commentary on significant developments are named in the aims (via JournalCompass, read 2026-12-16) |
 | Mixed methods | 2 | No mixed-methods tradition is named in the aims (read 2026-12-16) |
 | Meta-analysis | 4 | Refereed survey and tutorial articles are central to the journal's stated purpose (aims, via JournalCompass, https://journalcompass.com/en/journals/artificial-intelligence-review-02692821.html, read 2026-12-16) |
@@ -296,3 +296,4 @@ raise the experiential score.
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times via JournalCompass (second-hand/Crossref-derived, labelled as such); first-hand report via public log (Frank C. Gahl, 1 submission, index-only). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |

@@ -160,7 +160,7 @@
 |--------|---------------------|----------|
 | Quantitative experimental | 3 | ML/deep learning, NLP, computer vision and robotics are named core areas (aims and scope, https://link.springer.com/journal/44163/aims-and-scope, read 2026-12-16) |
 | Qualitative interviews | 2 | Social-science and ethics/legal/regulation applications are in scope, but no qualitative tradition is named (aims and scope, read 2026-12-16) |
-| Autoethnography | 0 | No evidence in the aims or article types (read 2026-12-16) |
+| Autoethnography | *(pending)* | No evidence either way in the aims or article types (read 2026-12-16) |
 | Theoretical / Conceptual | 3 | Theory and methodology are named alongside applications in the aims (read 2026-12-16) |
 | Mixed methods | 2 | Transdisciplinary scope implies mixed approaches are in scope, but none is named (aims and scope, read 2026-12-16) |
 | Meta-analysis | 2 | Review articles of any length are an accepted type (submission guidelines, read 2026-12-16) |
@@ -200,8 +200,8 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 | Concern | Detail |
 |---------|--------|
 | **IRB requirement strictness** | *(pending — not checked 2026-12-16)* |
-| **Single-author acceptance** | Common — a single-author paper by an independent researcher was published here 2026-05-17 (DOI 10.1007/s44163-026-01415-9; author's public log, https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html, read 2026-12-16) |
-| **Independent scholar friendliness** | High — the same independent researcher (Frank C. Gahl) published here and has 10 further papers submitted, under review or transferred to this journal (portfolio index, https://frankgahl.com/research_portfolio/index.html, updated 2026-12-12, read 2026-12-16). One author only — do not generalise. |
+| **Single-author acceptance** | One case: a single-author paper by an independent researcher was published here 2026-05-17 (DOI 10.1007/s44163-026-01415-9; author's public log, https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html, read 2026-12-16). One case only — not rated. |
+| **Independent scholar friendliness** | One case: the same independent researcher (Frank C. Gahl) published here and has 10 further papers submitted, under review or transferred to this journal (portfolio index, https://frankgahl.com/research_portfolio/index.html, updated 2026-12-12, read 2026-12-16). One author only — do not generalise; not rated. |
 | **Data transparency requirement** | *(pending — not checked 2026-12-16)* |
 | **OPSEC compatibility** | *(pending — not checked 2026-12-16)* |
 
@@ -244,7 +244,7 @@ raise the experiential score.
 > author keeps in public. More detail goes in further `| key: value`
 > fields on the same line.
 
-- year: 2026 | role: author | outcome: 1 published; 2 rejected with peer review; 2 withdrawn by editor, no reviewers; 6 under review/submitted | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html | public: yes | submissions: 11 | verified: no | also: https://frankgahl.com/research_portfolio/index.html
+- year: 2026 | role: author | outcome: 1 published; 2 rejected with peer review; 2 withdrawn by editor, no reviewers; 1 under revision; 5 under review/submitted | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html | public: yes | submissions: 11 | verified: no | also: https://frankgahl.com/research_portfolio/index.html
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -308,3 +308,4 @@ raise the experiential score.
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times via JournalCompass (second-hand/Crossref-derived, labelled as such); first-hand report via public log (Frank C. Gahl, 11 submissions). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: outcome field corrected (Paper 33 is 'Under Revision', not under review — 1 under revision; 5 under review/submitted, total still 11); Single-author acceptance and Independent scholar friendliness left unrated (one case only, facts kept); Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |

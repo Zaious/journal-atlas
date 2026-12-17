@@ -7,7 +7,7 @@
 > **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 1 partial of 5 sampled pairs in a real browser; board count and one wording corrected afterwards. No first-hand human reports; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 1 partial of 5 sampled pairs in a real browser; board count and one wording corrected afterwards. First-hand reports: see First-hand reports section; not human-verified.
 
 ---
 
@@ -255,12 +255,12 @@ Live guide, read in a real browser on 2026-11-24 (https://www.sciencedirect.com/
 > author keeps in public. More detail goes in further `| key: value`
 > fields on the same line.
 
-- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 1 | verified: no | notes: submitted 2026-04-10 (TECHIS-D-26-02486), desk rejected 2026-04-17
-- year: 2025 | role: author | outcome: desk rejection | reporter: Yue Liu | via: public log https://yueliusd.substack.com/p/response-to-technology-in-society | public: yes | submissions: 1 | verified: no | notes: scope-based desk rejection, manuscript TECHIS-D-25-05905, review editor Adeel Tariq named; no submission or decision dates given, so no duration; single adversarial case (author publicly disputes rejections at several journals), establishes that scope desk-rejection happens, not how often or how fast
+- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/15_systemic_risk_breakdown_evaluation.html | notes: Paper 11 submitted 2026-04-10 (TECHIS-D-26-02486), desk rejected 2026-04-17; Paper 15 submitted 2026-05-11 (TECHIS-D-26-03383), desk rejected 2026-05-20
+- year: 2025 | role: author | outcome: desk rejection | reporter: Yue Liu | via: public log https://yueliusd.substack.com/p/response-to-technology-in-society | public: yes | submissions: 1 | verified: no | notes: scope-based desk rejection, manuscript TECHIS-D-25-05905; rejection letter dated 2025-08-22 (date header on the quoted letter in the post); no submission date given, so no duration; the author has published responses disputing rejections at several journals, establishes that scope desk-rejection happens, not how often or how fast
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (live guide for authors, journal page and board page read in a real browser on 2026-11-24; the live guide changed several rules from the 2024 archive); soft-metadata counts 2/5 (Crossref counts over titles only, 0% abstract coverage, so methods and topics are understated); experiential 2/5 (the journal's own speed figures plus SciRev n=3; no LetPub data, no first-hand reports).
+**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (live guide for authors, journal page and board page read in a real browser on 2026-11-24; the live guide changed several rules from the 2024 archive); soft-metadata counts 2/5 (Crossref counts over titles only, 0% abstract coverage, so methods and topics are understated); experiential 2/5 (the journal's own speed figures plus SciRev n=3; no LetPub data; first-hand reports: see First-hand reports — Frank C. Gahl, 2 submissions, both desk rejected; Yue Liu, 1 submission, scope-based desk rejection).
 
 **Method note:** the live OpenAlex API was out of budget on 2026-11-23 (HTTP 429, daily budget used). All counts therefore use Crossref-deposited records, not OpenAlex, and Crossref holds no abstracts and no received or accepted dates for this journal. The spine snapshot of 2026-07-13 supplies the OpenAlex-derived metrics and topics. Counts come from regex matching on titles and some patterns are broad (for example "innovation", "work", "health", "responsible", "review").
 
@@ -283,7 +283,7 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 **Fields deliberately left blank, and why:**
 - **Founded, transferable or cascade, R+R rounds, article types, word limit, IRB wording, society:** not stated on the live pages read (no article-type list and no word limit appear in the live guide text).
 - **Impact factor, CiteScore, quartile:** paywalled; the journal page shows them but they are not copied here.
-- **Reviewer culture and desk-rejection rate:** no first-hand source found. A consultancy blog (secondary and unverified, not counted) claims a share of desk rejections trace to descriptive technology framing; no figure from it is used.
+- **Reviewer culture and desk-rejection rate:** see First-hand reports (Frank C. Gahl, 2 submissions, both desk rejected; Yue Liu, 1 submission, scope-based desk rejection). A consultancy blog (secondary and unverified, not counted) claims a share of desk rejections trace to descriptive technology framing; no figure from it is used.
 
 **Unreadable pages:** the live ScienceDirect pages that were blocked to the earlier tool (journal page, guide for authors, editorial board) were read in a real browser on 2026-11-24 and no longer count as unreadable; the 2024 archive copies are the older readings. The Elsevier generative-AI policy page (connection refused on 2026-11-23) was not retried; the AI section of the live guide was read instead. LetPub page not located.
 
@@ -350,3 +350,4 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, desk rejected 2026-04-17) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added second first-hand report via public log (Yue Liu, 1 submission, scope-based desk rejection, manuscript TECHIS-D-25-05905, no dates so no duration) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: Gahl line corrected to 2 submissions (Paper 15 added, TECHIS-D-26-03383, desk rejected 2026-05-20); Yue Liu line corrected (rejection letter dated 2025-08-22; editor name dropped; wording changed); stale 'no first-hand' text in the header, signal_quality line and reviewer-culture bullet now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |

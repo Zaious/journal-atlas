@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid — optional open access via the Sage Choice program (SAGE guidelines PDF, read 2026-12-16) |
-| **APC (if OA chosen)** | USD 3,650 / GBP 2,676 (OpenAlex figure, observed 2026-11-01, via JournalCompass). SAGE's own guidelines do NOT publish an amount ("Optional open access publishing is available for a fee via the Sage Choice program"). |
+| **APC (if OA chosen)** | $3,650 USD / GBP 2,676 (OpenAlex figure, observed 2026-11-01, via JournalCompass). SAGE's own guidelines do NOT publish an amount ("Optional open access publishing is available for a fee via the Sage Choice program"). |
 | **Read & Publish agreements** | SAGE Open Access agreements: authors "can publish open access either discounted or free of charge depending on the agreement with Sage"; eligibility determined by the corresponding author's affiliation at acceptance (SAGE guidelines PDF, read 2026-12-16). No journal-specific waiver stated. |
 
 ---
@@ -160,7 +160,7 @@
 |--------|---------------------|----------|
 | Quantitative experimental | 2 | Empirical work is welcomed alongside theoretical and conceptual work (aims, via SAGE shop page, read 2026-12-16); no quantitative tradition is singled out |
 | Qualitative interviews | 2 | No qualitative tradition is singled out in the aims (read 2026-12-16) |
-| Autoethnography | 0 | No evidence in the aims or article types (read 2026-12-16) |
+| Autoethnography | *(pending)* | No evidence either way in the aims or article types (read 2026-12-16) |
 | Theoretical / Conceptual | 3 | Theoretical and conceptual work is explicitly welcomed; the 2023 editorial describes the journal as a broad platform for learning and debate (DOI 10.3233/IP-239001) |
 | Mixed methods | 2 | No mixed-methods tradition is singled out (read 2026-12-16) |
 | Meta-analysis | 2 | Systematic literature reviews are explicitly welcomed (editors' 2023 editorial, DOI 10.3233/IP-239001) |
@@ -303,3 +303,4 @@ raise the experiential score.
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times honestly blank (no numeric figure published); first-hand report via public log (Frank C. Gahl, 1 submission, desk rejected in 89 days with editorial note). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: APC rewritten as $3,650 USD / GBP 2,676 so fit_score.py::_extract_listed_apc reads it (source note kept); Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |

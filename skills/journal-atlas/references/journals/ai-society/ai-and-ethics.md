@@ -7,7 +7,7 @@
 > **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 supported and 2 partial of 10 sampled pairs over two independent rounds. No first-hand human reports; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 supported and 2 partial of 10 sampled pairs over two independent rounds. First-hand reports: see First-hand reports section; not human-verified.
 
 ---
 
@@ -253,7 +253,7 @@
 > author keeps in public. More detail goes in further `| key: value`
 > fields on the same line.
 
-- year: 2026 | role: author | outcome: desk rejection, transfer | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/13_verification_preservation_infrastructure.html | notes: Paper 05 desk rejected 2026-03-18 (ID aa921b23-1944-4d71-a9bc-514237f53756); Paper 13 transferred to Postdigital Science and Education 2026-05-18 (same ID f0082e80-6520-4180-8dc6-7b4926b28e3b)
+- year: 2026 | role: author | outcome: desk rejection, transfer | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/13_verification_preservation_infrastructure.html | notes: Paper 05 desk rejected 2026-03-18 (ID aa921b23-1944-4d71-a9bc-514237f53756); Paper 13 submitted 2026-05-18, later transferred to Postdigital Science and Education (PSE row dated 2026-07-03; no transfer date given) (same ID f0082e80-6520-4180-8dc6-7b4926b28e3b)
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -342,3 +342,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 2 submissions: Paper 05 desk rejected 2026-03-18; Paper 13 transferred to Postdigital Science and Education) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: Paper 13 transfer date corrected — 2026-05-18 is the submission date, no transfer date is given on the log (PSE row dated 2026-07-03); stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
