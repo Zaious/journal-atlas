@@ -5,6 +5,7 @@ import { Layout } from "./components/Layout";
 import { LangContext, type Lang } from "./i18n";
 import About from "./pages/About";
 import Ai from "./pages/Ai";
+import Glossary from "./pages/Glossary";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import Privacy from "./pages/Privacy";
@@ -22,8 +23,8 @@ import { resolvePage, type PageId } from "./site";
  * words from the language's message table.
  */
 const BODIES: Record<Lang, Record<PageId, ComponentType>> = {
-  en: { home: Home, about: About, ai: Ai, privacy: Privacy, status: Status, notfound: NotFound },
-  "zh-Hant": { home: Home, about: AboutZh, ai: AiZh, privacy: PrivacyZh, status: Status, notfound: NotFound },
+  en: { home: Home, about: About, ai: Ai, glossary: Glossary, privacy: Privacy, status: Status, notfound: NotFound },
+  "zh-Hant": { home: Home, about: AboutZh, ai: AiZh, glossary: Glossary, privacy: PrivacyZh, status: Status, notfound: NotFound },
 };
 
 /**

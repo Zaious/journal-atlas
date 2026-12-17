@@ -8,6 +8,7 @@
  * thing a reader does before the API answers: a description of what the site
  * is, and a pointer to where the live figures are.
  */
+import { GLOSSARY } from "virtual:glossary";
 import { DEFAULT_LANG, LANGS, LANG_TAG, OG_LOCALE, localePath } from "./i18n";
 import { OG_IMAGE_ALT } from "./locales/meta";
 import { PAGES, SITE, absoluteUrl, pageInLang, type PageMeta } from "./site";
@@ -111,6 +112,30 @@ export function jsonLd(page: PageMeta): object[] {
         about: { "@id": `${home}#app` },
         author: { ...authorNode, sameAs: [SITE.author.url, "https://github.com/Zaious"] },
         citation: paperNode,
+      },
+    ];
+  }
+  if (page.id === "glossary") {
+    // The terms are read from the tables the page shows (src/glossary.ts), so
+    // the structured data names nothing a reader cannot see on the page.
+    return [
+      {
+        "@context": "https://schema.org",
+        "@type": "DefinedTermSet",
+        "@id": `${url}#terms`,
+        name: page.title,
+        description: page.description,
+        url,
+        inLanguage: LANG_TAG[page.lang],
+        isPartOf: { "@id": `${home}#website` },
+        publisher: studioNode,
+        license: SITE.license.contentUrl,
+        hasDefinedTerm: (GLOSSARY?.[page.lang].terms ?? []).map((t) => ({
+          "@type": "DefinedTerm",
+          name: t.name,
+          description: t.description,
+          inDefinedTermSet: { "@id": `${url}#terms` },
+        })),
       },
     ];
   }
@@ -223,7 +248,7 @@ export function llmsTxt(): string {
 
 ## Pages
 
-${PAGES.filter((p) => p.lang === DEFAULT_LANG && p.id !== "notfound").map(pageLine).join("\n")}
+${PAGES.filter((p) => p.lang === DEFAULT_LANG && p.id !== "notfound" && !p.noindex).map(pageLine).join("\n")}
 
 ## Paper
 

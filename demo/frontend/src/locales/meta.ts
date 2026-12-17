@@ -9,7 +9,7 @@
  */
 import type { Lang } from "../i18n";
 
-export type PageId = "home" | "about" | "ai" | "privacy" | "status" | "notfound";
+export type PageId = "home" | "about" | "ai" | "glossary" | "privacy" | "status" | "notfound";
 
 export interface PageText {
   title: string;
@@ -35,6 +35,12 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       description:
         "Which parts of Journal Atlas are written by AI, which models run the demo, what no entry yet records, and what the project will not claim.",
       navLabel: "How it's made",
+    },
+    glossary: {
+      title: "SSCI, ESCI, JCR vs Scimago quartiles and APC explained",
+      description:
+        "What SSCI, SCIE, ESCI and AHCI cover, why a JCR Q1 and a Scimago Q1 can differ, and what APC and diamond, gold and hybrid open access mean. Key rules link to sources.",
+      navLabel: "Glossary",
     },
     privacy: {
       title: "Privacy: what happens to the text you paste",
@@ -68,6 +74,12 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       description:
         "Journal Atlas 的哪些部分由 AI 撰寫、示範由哪些模型運行、目前還沒有哪些條目記錄第一手報告，以及本專案不會宣稱什麼。",
       navLabel: "如何製作",
+    },
+    glossary: {
+      title: "SSCI、TSSCI、JCR 分區 Q1、APC 是什麼？投稿名詞解釋",
+      description:
+        "SSCI、ESCI、TSSCI 差在哪？JCR 的 Q1 和 Scimago 的 Q1 為什麼不一樣？APC、鑽石與金色開放取用是什麼意思？關鍵規則附原始出處。",
+      navLabel: "名詞解釋",
     },
     privacy: {
       title: "隱私：你貼上的文字會怎麼處理",

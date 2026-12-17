@@ -90,6 +90,9 @@ function SiteFooter({ page }: { page: PageMeta }) {
           <a href={label("ai").path}>{text.footerLinks.ai}</a>
         </li>
         <li>
+          <a href={label("glossary").path}>{text.footerLinks.glossary}</a>
+        </li>
+        <li>
           <a href={label("privacy").path}>{text.footerLinks.privacy}</a>
         </li>
         <li>

@@ -7,7 +7,7 @@
 [![Schema](https://img.shields.io/badge/Schema-v1.3-green.svg)](skills/journal-atlas/TEMPLATE.md)
 [![Status](https://img.shields.io/badge/Status-Pre--release%20(seeding)-orange.svg)](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)
 
-### ▶ [立刻試用 — journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com)
+### ▶ [立刻試用 — journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com/zh-hant/)
 
 貼上摘要，拿到帶引註的推薦。不用註冊、不用安裝。跑的是跟下面那個 skill
 完全相同的知識庫與評分程式碼。
@@ -16,7 +16,7 @@
 
 實際被嚴格執行的字數上限、作者付不起的費用、沒人提起的倫理審查要求、審稿人群怎麼看待你的方法：這些就是學術期刊的**軟性元資料（soft metadata）**。以主題比對為主的推薦工具看不到它，語言模型則會用流暢的猜測填補空缺。在這裡，AI 依一條規則完成第一輪蒐集——有來源 URL 的事實，或附上原因的空白——每個 entry 帶有一個 Tier，標示它的證據被查核到什麼程度；投過稿或審過稿的人，可以確認、修正或補上只有他們才知道的事（`/ja-validate`）。內容封裝為 agent skill，可在 Claude Code、Claude Desktop、ChatGPT 安裝。
 
-*生成式資訊應用（generative information access）的一個示範案例，且模型不碰排序：* AI 先把證據收進資料庫；硬性條件、評分與證據涵蓋率由程式碼計算；AI 再解釋留下來的候選，需要時也能比較。 [論文](https://doi.org/10.1145/3805696.3846515) · [線上示範](https://journal-atlas.chroniclecore.com)
+*生成式資訊應用（generative information access）的一個示範案例，且模型不碰排序：* AI 先把證據收進資料庫；硬性條件、評分與證據涵蓋率由程式碼計算；AI 再解釋留下來的候選，需要時也能比較。 [論文](https://doi.org/10.1145/3805696.3846515) · [線上示範](https://journal-atlas.chroniclecore.com/zh-hant/)
 
 > **分層名稱的限制（2026-11-22）：** 第一手人類報告：<!--n:total-->502<!--/n--> 筆中 <!--n:first_hand-->15<!--/n--> 筆含有（`### First-hand reports` 小節的紀錄，或 `personal experience 年份`、`contributed by @帳號`），其中 <!--n:first_hand_public_log-->15<!--/n--> 筆引自作者本人公開的投稿紀錄（`via: public log <網址>`），而非貢獻者親自寫入；兩種都沒有人核實過。三種分層都是維護者與 AI 協作寫成，尚無外部貢獻者。Sourced（有附來源）指「宣稱附有具體數字與來源」，不是「有人驗證過」；Estimated（估計值）指它改編自同類期刊的共通常識、並非逐刊查證，也不是有人審過這一筆。詳見 [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md)。
 >
