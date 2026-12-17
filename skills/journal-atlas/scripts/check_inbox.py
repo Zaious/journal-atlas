@@ -13,7 +13,12 @@ from it. This checks the two against each other:
     that reporter has ledger rows, and its `submissions:` equals the number
     of rows for that entry;
   * ledger rows whose entry has no report line from the reporter yet are
-    "pending": listed, and an error only with --strict.
+    "pending": listed, and an error only with --strict;
+  * a row whose notes start `same submission as <paper>: <evidence>` stays in
+    the ledger but is not counted. Its <paper> must name exactly one other,
+    unmarked row of the same reporter and journal; the two may not carry
+    different submission IDs; the evidence may not be empty. When the marker
+    may be used is in research-inbox/README.md ("Two rows, one submission").
 
 Exit 0 when consistent, 1 otherwise.
 
@@ -45,6 +50,7 @@ COLUMNS = [
 ]
 REQUIRED = ("reporter", "source_url", "journal_name", "outcome")
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
+SAME = re.compile(r"same submission as\s+([^:]+?)\s*:\s*(.*)", re.I | re.S)
 
 
 def read_ledgers(inbox: Path, journals: Path) -> tuple[list[dict[str, str]], list[str]]:
@@ -69,6 +75,11 @@ def read_ledgers(inbox: Path, journals: Path) -> tuple[list[dict[str, str]], lis
                         errors.append(f"{where}: '{col}' must be YYYY-MM-DD or blank, got {row[col]!r}")
                 if row["entry"] and not (journals / f"{row['entry']}.md").is_file():
                     errors.append(f"{where}: entry '{row['entry']}' is not a journal file under references/journals/")
+                same = SAME.match(row["notes"])
+                row["_same_as"] = same.group(1).strip() if same else ""
+                if same and not same.group(2).strip():
+                    errors.append(f"{where}: 'same submission as {row['_same_as']}' needs the evidence "
+                                  "from the source after the colon")
                 row["_where"] = where
                 rows.append(row)
     return rows, errors
@@ -86,11 +97,44 @@ def entry_reports(journals: Path) -> dict[str, list[dict[str, str]]]:
     return out
 
 
+def _journal(row: dict[str, str]) -> str:
+    return row["entry"] or row["journal_name"].casefold()
+
+
+def check_same_submission(rows: list[dict[str, str]]) -> list[str]:
+    """Validate `same submission as <paper>:` markers against the other rows."""
+    errors = []
+    for r in rows:
+        if not r["_same_as"]:
+            continue
+        targets = [
+            t for t in rows
+            if t is not r
+            and fit_score.reporter_key(t["reporter"]) == fit_score.reporter_key(r["reporter"])
+            and _journal(t) == _journal(r)
+            and t["paper"].casefold() == r["_same_as"].casefold()
+        ]
+        if len(targets) != 1:
+            errors.append(f"{r['_where']}: 'same submission as {r['_same_as']}' must match exactly one row "
+                          f"of the same reporter and journal, found {len(targets)}")
+            continue
+        t = targets[0]
+        if t["_same_as"]:
+            errors.append(f"{r['_where']}: points to {t['_where']}, which is itself marked; "
+                          "point to the counted row")
+        if r["submission_id"] and t["submission_id"] and r["submission_id"] != t["submission_id"]:
+            errors.append(f"{r['_where']}: different submission IDs ({r['submission_id']} vs "
+                          f"{t['submission_id']}) are two submissions; remove the marker")
+    return errors
+
+
 def check(inbox: Path = INBOX, journals: Path = JOURNALS, strict: bool = False) -> tuple[list[str], list[str]]:
     """(errors, pending) — pending is folded into errors when strict."""
     rows, errors = read_ledgers(inbox, journals)
+    errors += check_same_submission(rows)
     ledger_count = Counter(
-        (fit_score.reporter_key(r["reporter"]), r["entry"]) for r in rows if r["entry"] and r["reporter"]
+        (fit_score.reporter_key(r["reporter"]), r["entry"])
+        for r in rows if r["entry"] and r["reporter"] and not r["_same_as"]
     )
     reporters = {fit_score.reporter_key(r["reporter"]) for r in rows if r["reporter"]}
     reports = entry_reports(journals)

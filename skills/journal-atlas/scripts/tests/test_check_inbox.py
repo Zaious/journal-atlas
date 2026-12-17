@@ -93,6 +93,60 @@ def test_malformed_rows_fail(tmp_path):
     assert "'reporter' is empty" in text
 
 
+def paper_row(paper, sid="", notes="", reporter="Ann Lee", entry_path="field/j-one", journal="J One"):
+    return f'{reporter},{LOG},{paper},{journal},{entry_path},{sid},,under review,,"{notes}"'
+
+
+SAME_24 = "same submission as Paper 06: title extends Paper 06's; no page or ID of its own"
+
+
+def test_a_marked_row_is_listed_but_not_counted(tmp_path):
+    inbox, journals = setup(
+        tmp_path, {"field/j-one": entry("Ann Lee", 2)},
+        [paper_row("Paper 06", "EPI-1"), paper_row("Paper 14", "EPI-2"), paper_row("Paper 24", notes=SAME_24)],
+    )
+    assert check_inbox.check(inbox, journals) == ([], [])
+
+
+def test_the_marker_needs_evidence(tmp_path):
+    inbox, journals = setup(
+        tmp_path, {"field/j-one": entry("Ann Lee", 1)},
+        [paper_row("Paper 06", "EPI-1"), paper_row("Paper 24", notes="same submission as Paper 06: ")],
+    )
+    errors, _ = check_inbox.check(inbox, journals)
+    assert any("needs the evidence" in e for e in errors)
+
+
+def test_the_marker_must_match_one_row_of_the_same_reporter_and_journal(tmp_path):
+    inbox, journals = setup(
+        tmp_path, {"field/j-one": entry("Ann Lee", 1), "field/j-two": entry()},
+        [paper_row("Paper 06", "EPI-1", entry_path="field/j-two"), paper_row("Paper 24", notes=SAME_24),
+         paper_row("Paper 30")],
+    )
+    errors, _ = check_inbox.check(inbox, journals)
+    assert any("must match exactly one row" in e and "found 0" in e for e in errors)
+
+
+def test_different_ids_are_two_submissions(tmp_path):
+    inbox, journals = setup(
+        tmp_path, {"field/j-one": entry("Ann Lee", 1)},
+        [paper_row("Paper 06", "EPI-1"), paper_row("Paper 24", "EPI-9", notes=SAME_24)],
+    )
+    errors, _ = check_inbox.check(inbox, journals)
+    assert any("different submission IDs" in e for e in errors)
+
+
+def test_a_marker_may_not_point_to_a_marked_row(tmp_path):
+    inbox, journals = setup(
+        tmp_path, {"field/j-one": entry("Ann Lee", 1)},
+        [paper_row("Paper 01", "EPI-1"),
+         paper_row("Paper 06", notes="same submission as Paper 01: same title"),
+         paper_row("Paper 24", notes=SAME_24)],
+    )
+    errors, _ = check_inbox.check(inbox, journals)
+    assert any("itself marked" in e for e in errors)
+
+
 def test_wrong_header_fails(tmp_path):
     inbox, journals = setup(tmp_path, {}, [], header="journal,count")
     errors, _ = check_inbox.check(inbox, journals)
