@@ -130,6 +130,16 @@ const BASE: PageBase[] = [
     sources: { en: ["src/pages/Ai.tsx"], "zh-Hant": ["src/pages/zh-Hant/Ai.tsx"] },
   },
   {
+    id: "glossary",
+    path: "/glossary/",
+    // The page is the repository's glossary rendered (src/glossary.ts), so the
+    // Markdown file's last commit is the page's last change too.
+    sources: {
+      en: ["src/pages/Glossary.tsx", "src/glossary.ts", "../../skills/journal-atlas/references/glossary.md"],
+      "zh-Hant": ["src/pages/Glossary.tsx", "src/glossary.ts", "../../skills/journal-atlas/references/glossary.zh-Hant.md"],
+    },
+  },
+  {
     id: "privacy",
     path: "/privacy/",
     sources: { en: ["src/pages/Privacy.tsx"], "zh-Hant": ["src/pages/zh-Hant/Privacy.tsx"] },

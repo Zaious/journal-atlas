@@ -9,7 +9,7 @@
  */
 import type { Lang } from "../i18n";
 
-export type PageId = "home" | "about" | "ai" | "privacy" | "status" | "notfound";
+export type PageId = "home" | "about" | "ai" | "glossary" | "privacy" | "status" | "notfound";
 
 export interface PageText {
   title: string;
@@ -35,6 +35,12 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       description:
         "Which parts of Journal Atlas are written by AI, which models run the demo, what no entry yet records, and what the project will not claim.",
       navLabel: "How it's made",
+    },
+    glossary: {
+      title: "Glossary: SSCI, JCR quartiles, APC and open-access models",
+      description:
+        "What SSCI, AHCI, ESCI, the Impact Factor, JCR and Scimago quartiles, CiteScore, APCs and diamond, gold and hybrid open access mean, with sources and recent rule changes.",
+      navLabel: "Glossary",
     },
     privacy: {
       title: "Privacy: what happens to the text you paste",
@@ -68,6 +74,12 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       description:
         "Journal Atlas 的哪些部分由 AI 撰寫、示範由哪些模型運行、目前還沒有哪些條目記錄第一手報告，以及本專案不會宣稱什麼。",
       navLabel: "如何製作",
+    },
+    glossary: {
+      title: "名詞解釋：SSCI、JCR 分區、APC 與開放取用模式",
+      description:
+        "SSCI、AHCI、ESCI、影響係數、JCR 與 Scimago 分區、CiteScore、APC，以及鑽石、金色、混合開放取用各是什麼，附原始出處與近年規則變動。",
+      navLabel: "名詞解釋",
     },
     privacy: {
       title: "隱私：你貼上的文字會怎麼處理",

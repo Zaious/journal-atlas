@@ -18,7 +18,7 @@ interface LayoutText {
   support: string;
   supportAside: string;
   footerAria: string;
-  footerLinks: { about: string; ai: string; privacy: string; status: string; source: string; report: string };
+  footerLinks: { about: string; ai: string; glossary: string; privacy: string; status: string; source: string; report: string };
   declarations: (lang: Lang) => ReactNode;
 }
 
@@ -36,6 +36,7 @@ export const LAYOUT: Record<Lang, LayoutText> = {
     footerLinks: {
       about: "About",
       ai: "How it's made",
+      glossary: "Glossary",
       privacy: "Privacy",
       status: "Status",
       source: "Source and knowledge base",
@@ -89,6 +90,7 @@ export const LAYOUT: Record<Lang, LayoutText> = {
     footerLinks: {
       about: "關於",
       ai: "如何製作",
+      glossary: "名詞解釋",
       privacy: "隱私",
       status: "狀態",
       source: "原始碼與知識庫",
