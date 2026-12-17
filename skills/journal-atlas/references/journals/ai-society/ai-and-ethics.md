@@ -7,7 +7,7 @@
 > **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 supported and 2 partial of 10 sampled pairs over two independent rounds. No first-hand human reports; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 supported and 2 partial of 10 sampled pairs over two independent rounds. First-hand reports: see First-hand reports section; not human-verified.
 
 ---
 
@@ -243,6 +243,18 @@
 | **Fees and OA** | Hybrid: APC £2,290 / $3,190 / €2,590 for open access, or free subscription route; CC BY or CC BY-NC-ND (https://web.archive.org/web/20251205041211/https://link.springer.com/journal/43681/how-to-publish-with-us, snapshot 2025-12-05). |
 | **Competing interests** | Required declaration; editorial-board members who are authors must declare it in the interface (guidelines, archive 2025-12-05). |
 
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: desk rejection, transfer | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/13_verification_preservation_infrastructure.html | notes: Paper 05 desk rejected 2026-03-18 (ID aa921b23-1944-4d71-a9bc-514237f53756); Paper 13 submitted 2026-05-18, later transferred to Postdigital Science and Education (PSE row dated 2026-07-03; no transfer date given) (same ID f0082e80-6520-4180-8dc6-7b4926b28e3b)
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Overall signal_quality: 3/5.** Layer scores: policy and format 3/5 (guidelines read through an archive copy of 2025-12-05 that the page itself says was under revision; aims page read through a copy of 2026-11-06); soft-metadata counts 3/5 (Crossref counts, keyword-based, only 46.2% abstract coverage, so lower bounds); experiential 1/5 (the journal's own 4-day median and Crossref-derived dates only; no SciRev, LetPub, Chinese-language or Reddit report found).
@@ -329,3 +341,5 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 supported and 2 partial of 10 sampled pairs over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 2 submissions: Paper 05 desk rejected 2026-03-18; Paper 13 transferred to Postdigital Science and Education) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: Paper 13 transfer date corrected — 2026-05-18 is the submission date, no transfer date is given on the log (PSE row dated 2026-07-03); stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |

@@ -190,6 +190,18 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: reviewer rejected; under review | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/06_verification_as_an_epistemic_practice.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/14_uncertainty_limits_of_explanation.html | notes: Paper 06 under review since 2026-03-12 (EPI-2026-0076); Paper 14 reviewer rejected 2026-04-16 (EPI-2026-0092, not a desk rejection); Paper 24 not included — no individual paper page found, index-only, and its title ('Verification as an Epistemic Practice: Toward a Philosophical Account of Independent Knowledge Evaluation') extends Paper 06's ('Verification as an Epistemic Practice'), so it is probably the same manuscript
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
@@ -245,3 +257,5 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 2 submissions: Paper 06 under review since 2026-03-12; Paper 14 reviewer rejected 2026-04-16; Paper 24 not included, index-only) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: Paper 24 exclusion reason corrected — not 'index-only' (index-only rows are counted elsewhere), but its title extends Paper 06's, so it is probably the same manuscript | Muse (Meta), AI-assisted (maintainer-directed) |

@@ -269,7 +269,7 @@ raise the experiential score.
 > author keeps in public. More detail goes in further `| key: value`
 > fields on the same line.
 
-- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html | public: yes | submissions: 3 | verified: no | also: https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html; https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html
+- year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html | public: yes | submissions: 3 | verified: no | also: https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html; https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html | notes: Paper 03's early submission path included AI & Society (Paper 03 page: https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html), but with no submission ID, date or decision on the log it is not counted as a submission here
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13; updated 2026-11-23)
 
@@ -368,3 +368,4 @@ raise the experiential score.
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: LetPub count of 2 verified at the direct source 2026-12-16; APA Journal Survey n=1 noted as a dated check only; experiential signal_quality 1/5 → 2/5 (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — isolated single reports, no source kind with n≥5) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added Editorial Statements (3/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Revision per Claude review on PR #26: note added that Paper 03's early path included AI & Society but is not counted (no submission ID, date or decision on the log); count stays at 3 | Muse (Meta), AI-assisted (maintainer-directed) |

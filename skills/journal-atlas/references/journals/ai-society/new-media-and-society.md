@@ -253,6 +253,18 @@
 | **Fees and OA** | No fee to submit or publish; optional open access for a fee via Sage Choice or an institutional agreement; the amount is not stated on the page read (same guidelines, archive 2025-06-12). |
 | **Competing interests** | A "Declaration of conflicting interest" statement is required (https://web.archive.org/web/20250612103223/https://journals.sagepub.com/author-instructions/NMS, archive 2025-06-12). |
 
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: under consideration | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/15_systemic_risk_breakdown_evaluation.html | public: yes | submissions: 1 | verified: no | notes: submitted 2026-05-25 (NMS-26-1869); still under consideration at last check 2026-12-16
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Overall signal_quality: 3/5.** Layer scores: policy and format 3/5 (guidelines read through an archive copy of 2025-06-12 that contains leftover template text and conflicts with itself on blinding; description page of 2023-06-14; Sage AI policy of 2024-12); soft-metadata counts 4/5 (Crossref counts, keyword-based, 90.7% abstract coverage); experiential 2/5 (SciRev n=7, no LetPub, Chinese-language or Reddit report found).
@@ -333,3 +345,4 @@
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, under consideration since 2026-05-25) | Muse (Meta), AI-assisted (maintainer-directed) |

@@ -237,6 +237,18 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **AI use** | LLMs cannot be authors; LLM use is documented in Methods; copy editing need not be declared (journal guidelines); publisher-wide page at https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation, retrieved 2026-11-23 |
 | **Open access and cost** | Hybrid; APC GBP 2390 / USD 3290 / EUR 2690 plus tax if open access is chosen after acceptance; CC BY or CC BY-NC-ND (https://link.springer.com/journal/42438/how-to-publish-with-us, retrieved 2026-11-23) |
 
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: transferred in, then retired | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/13_verification_preservation_infrastructure.html | public: yes | submissions: 1 | verified: no | notes: transferred from AI and Ethics 2026-07-03 (same ID f0082e80-6520-4180-8dc6-7b4926b28e3b); retired 2026-07-05, concepts incorporated into later work, no further resubmission planned
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **signal_quality (0-5)**: overall 3. Per layer: Crossref counts (abstracts for 31.7% of records) 3; publisher pages and policies 5; journal-specific guidelines and board 5; experiential layer 1 (SciRev has one review).
@@ -319,3 +331,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, transferred in 2026-07-03, retired 2026-07-05) | Muse (Meta), AI-assisted (maintainer-directed) |
