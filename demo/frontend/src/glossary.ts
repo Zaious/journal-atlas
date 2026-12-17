@@ -53,7 +53,15 @@ const headingsOf = (md: string) => [...md.matchAll(/^#{2,3} (.+)$/gm)].map((m) =
  */
 function definedTerms(markdown: string): GlossaryPage["terms"] {
   const out: GlossaryPage["terms"] = [];
-  for (const line of markdown.split("\n")) {
+  const lines = markdown.split("\n");
+  // A level-3 heading names a term; its first paragraph is the description.
+  lines.forEach((line, i) => {
+    const h = line.match(/^### (.+)$/);
+    if (!h) return;
+    const para = lines.slice(i + 1).find((l) => l.trim() !== "");
+    if (para && !/^[|>#-]/.test(para)) out.push({ name: plain(h[1]), description: plain(para) });
+  });
+  for (const line of lines) {
     const m = line.match(/^\| \*\*(.+?)\*\*(.*?) \| (.+) \|$/);
     if (!m) continue;
     const cells = m[3].split(" | ").map(plain).filter((c) => c && c !== "—");

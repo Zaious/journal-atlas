@@ -37,9 +37,9 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       navLabel: "How it's made",
     },
     glossary: {
-      title: "Glossary: SSCI, JCR quartiles, APC and open-access models",
+      title: "SSCI, ESCI, JCR vs Scimago quartiles and APC explained",
       description:
-        "What SSCI, AHCI, ESCI, the Impact Factor, JCR and Scimago quartiles, CiteScore, APCs and diamond, gold and hybrid open access mean, with sources and recent rule changes.",
+        "What SSCI, SCIE, ESCI and AHCI cover, why a JCR Q1 and a Scimago Q1 can differ, and what APC and diamond, gold and hybrid open access mean. Key rules link to sources.",
       navLabel: "Glossary",
     },
     privacy: {
@@ -76,9 +76,9 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       navLabel: "如何製作",
     },
     glossary: {
-      title: "名詞解釋：SSCI、JCR 分區、APC 與開放取用模式",
+      title: "SSCI、TSSCI、JCR 分區 Q1、APC 是什麼？投稿名詞解釋",
       description:
-        "SSCI、AHCI、ESCI、影響係數、JCR 與 Scimago 分區、CiteScore、APC，以及鑽石、金色、混合開放取用各是什麼，附原始出處與近年規則變動。",
+        "SSCI、ESCI、TSSCI 差在哪？JCR 的 Q1 和 Scimago 的 Q1 為什麼不一樣？APC、鑽石與金色開放取用是什麼意思？關鍵規則附原始出處。",
       navLabel: "名詞解釋",
     },
     privacy: {

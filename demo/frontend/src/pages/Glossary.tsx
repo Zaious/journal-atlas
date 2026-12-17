@@ -1,5 +1,11 @@
 import { GLOSSARY } from "virtual:glossary";
-import { useLang } from "../i18n";
+import { localePath, useLang } from "../i18n";
+
+/** A way back to the tool for a reader who arrived from a search. */
+const TO_TOOL = {
+  en: "Have an abstract? See which journals fit it",
+  "zh-Hant": "手上有摘要？看看適合投哪些期刊",
+} as const;
 
 /**
  * The repository's glossary, rendered to HTML at build time (src/glossary.ts,
@@ -17,5 +23,14 @@ export default function Glossary() {
   const html = GLOSSARY
     ? GLOSSARY[lang].html
     : (document.querySelector("article.glossary")?.innerHTML ?? "");
-  return <article className="prose glossary" dangerouslySetInnerHTML={{ __html: html }} />;
+  // The link sits outside the rendered Markdown on purpose: the advisor skill
+  // reads the same file, and a link to this site's home page means nothing there.
+  return (
+    <>
+      <article className="prose glossary" dangerouslySetInnerHTML={{ __html: html }} />
+      <p className="prose glossary-next">
+        <a href={localePath(lang, "/")}>{TO_TOOL[lang]}</a>
+      </p>
+    </>
+  );
 }

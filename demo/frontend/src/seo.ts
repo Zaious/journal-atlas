@@ -248,7 +248,7 @@ export function llmsTxt(): string {
 
 ## Pages
 
-${PAGES.filter((p) => p.lang === DEFAULT_LANG && p.id !== "notfound").map(pageLine).join("\n")}
+${PAGES.filter((p) => p.lang === DEFAULT_LANG && p.id !== "notfound" && !p.noindex).map(pageLine).join("\n")}
 
 ## Paper
 

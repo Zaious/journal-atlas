@@ -1,4 +1,4 @@
-# Glossary: indexes, metrics and open-access models
+# Journal indexes, quartiles and open access: a glossary
 
 [繁體中文](./glossary.zh-Hant.md)
 
@@ -103,11 +103,13 @@ Some countries keep their own journal lists, mostly to evaluate researchers or t
 | **CAS journal zones** (中科院分區) | China | Ranking published by the National Science Library, Chinese Academy of Sciences, sorting journals into zones 1–4 by field. Only the "upgraded" version has been published since 2022; the 2025 edition came out in March 2025. In 2026 the centre announced it would stop updating the table, and some universities said they would keep using the 2025 edition ([The Paper](https://m.thepaper.cn/detail/32862210)). |
 | **JUFO** (Publication Forum) | Finland | Levels 1 (basic), 2 (leading) and 3 (top); level 0 for channels that do not meet level 1 criteria. The classification was revised in 2025, so check the portal for current rules. ([Publication Forum](https://julkaisufoorumi.fi/en)) |
 | **Norwegian Register** | Norway | Levels 1 and 2 are approved scholarly channels; level 0 is not approved. Level 2 is nominated by national subject panels. ([Norwegian Register](https://kanalregister.hkdir.no/en/informasjonsartikler/levels-and-changes-in-levels)) |
-| **TSSCI / THCI** | Taiwan | Core lists for Taiwanese social-science (TSSCI) and humanities (THCI) journals, from the journal evaluation run by the Research Institute for the Humanities and Social Sciences under Taiwan's National Science and Technology Council. Journals rated in the first or second tier are included. Covers journals published in Taiwan and a few nearby regions; unrelated to SSCI or AHCI despite the similar names. |
+| **TSSCI / THCI** | Taiwan | Core lists for Taiwanese social-science (TSSCI) and humanities (THCI) journals, from the journal evaluation run by the Research Institute for the Humanities and Social Sciences under Taiwan's National Science and Technology Council. Journals rated in the first or second tier are included. Journals published in Taiwan, Hong Kong, Macau, Singapore or Malaysia may apply. Unrelated to SSCI or AHCI despite the similar names. ([RIHSS: implementation plan](https://www.hss.ntu.edu.tw/zh-tw/thcitssci/42)) |
 
 ---
 
 ## Open-access models
+
+Open access means readers can read an article without paying. The table lists the common models.
 
 | Model | Who can read | Who pays | Notes |
 |---|---|---|---|
@@ -118,7 +120,11 @@ Some countries keep their own journal lists, mostly to evaluate researchers or t
 | **Green OA** | Everyone, via a repository | Nobody pays to publish | The author deposits a version, often the accepted manuscript, in a repository such as an institutional repository or arXiv, sometimes after an embargo. Works alongside any of the models above. |
 | **Bronze OA** | Everyone, on the publisher's site | — | Free to read but without an open licence, so the publisher can withdraw free access. |
 
+### APC (article processing charge)
+
 **APC** (article processing charge) is the fee for publishing an article open access. Many publishers offer waivers or discounts, for example for authors in low-income countries. Check the journal's page.
+
+### Agreements, Plan S and licences
 
 **Read-and-publish / transformative agreements** are deals in which an institution pays a publisher for both reading access and open-access publishing. Authors at a participating institution may be able to publish open access in a hybrid journal without paying the APC themselves. Ask your library which publishers your institution has agreements with.
 
