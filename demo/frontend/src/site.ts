@@ -86,8 +86,31 @@ export const ISSUES_URL = `${SITE.repoUrl}/issues`;
 
 export type { PageId };
 
+/**
+ * The entry pages (/journals/<slug>/) and their index (/journals/) are built
+ * from the knowledge base by prerender.js, one per entry, in English only: the
+ * entries are written in English and there is no translation to pair them with.
+ * They are not in PAGES; they share the frame, the head tags and the gate.
+ */
+export type GeneratedPageId = "journal" | "journals";
+export const JOURNALS_PATH = "/journals/";
+
+/** What the structured data says about the venue an entry page describes. */
+export interface VenueFacts {
+  name: string;
+  /** "Journal", "Conference", ... as the entry's Identity table says, or null. */
+  venueType: string | null;
+  issn: string[];
+}
+
 export interface PageMeta {
-  id: PageId;
+  id: PageId | GeneratedPageId;
+  /** Exists in English only; hreflang names English and x-default and nothing else. */
+  enOnly?: boolean;
+  /** For an entry page: the venue it describes. */
+  venue?: VenueFacts;
+  /** For generated pages: the date of the last commit to the source file. */
+  lastmod?: string | null;
   lang: Lang;
   /** Canonical path, with a trailing slash except for the root and the 404 file. */
   path: string;

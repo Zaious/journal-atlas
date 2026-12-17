@@ -21,7 +21,11 @@
  *   dist/404.html              served with a 404 status for any unknown URL
  *   dist/zh-hant/404.html      the same for unknown URLs under /zh-hant/ (the
  *                              Pages worker picks it, see public/_worker.js)
+ *   dist/journals/index.html   every knowledge-base entry, by field (English only)
+ *   dist/journals/<slug>/      one page per entry, rendered from its Markdown;
+ *                              no <script>: nothing on them runs in the browser
  *   dist/sitemap.xml, robots.txt, llms.txt
+ *   dist-ssr/generated-pages.json  the generated pages, for scripts/check-site.mjs
  *
  * Runs as the last build step, after the SSR build of src/entry-server.tsx
  * into dist-ssr/. scripts/check-site.mjs then inspects what was written.
@@ -36,7 +40,7 @@ const DIST = join(ROOT, "dist");
 const EMPTY_ROOT = '<div id="root"></div>';
 const SEO_MARKER = "<!--seo-->";
 
-const { render, PAGES, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt } = await import(
+const { render, PAGES, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, renderEntryPage, renderIndexPage } = await import(
   "./dist-ssr/entry-server.js"
 );
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -90,7 +94,80 @@ function lastmod(page) {
   }
 }
 
-await writeFile(join(DIST, "sitemap.xml"), sitemapXml(lastmod));
+// ---------- entry pages ----------
+
+const REPO = join(ROOT, "..", "..");
+const ENTRY_DIR = "skills/journal-atlas/references/journals";
+
+/** The entry list, from the script that shares the scorer's tier detector. */
+function manifest() {
+  const script = join(REPO, "skills", "journal-atlas", "scripts", "site_manifest.py");
+  for (const exe of [process.env.PYTHON, "python3", "python", "py"].filter(Boolean)) {
+    try {
+      return JSON.parse(
+        execFileSync(exe, [script], { cwd: REPO, encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "inherit"] }),
+      );
+    } catch (e) {
+      if (e.code !== "ENOENT") throw e;
+    }
+  }
+  throw new Error("prerender: no Python interpreter found for site_manifest.py (set PYTHON)");
+}
+
+/** Last commit date of every entry file, from one `git log` (newest first). */
+function entryDates() {
+  const dates = new Map();
+  try {
+    const out = execFileSync("git", ["log", "--format=@%cs", "--name-only", "--", ENTRY_DIR], {
+      cwd: REPO,
+      encoding: "utf8",
+      maxBuffer: 256 * 1024 * 1024,
+      stdio: ["ignore", "pipe", "ignore"],
+    });
+    let date = null;
+    for (const line of out.split("\n")) {
+      if (line.startsWith("@")) date = line.slice(1);
+      else if (line && date && !dates.has(line)) dates.set(line, date);
+    }
+  } catch {
+    // No git or no history: pages and the sitemap go without a date.
+  }
+  return dates;
+}
+
+// Entry pages run nothing in the browser, so they leave out the bundle.
+const staticTemplate = template.replace(/\s*<script type="module"[^>]*><\/script>/g, "").replace(/\s*<link rel="modulepreload"[^>]*>/g, "");
+if (staticTemplate.includes("<script")) {
+  console.error("prerender: the entry-page template still has a <script> tag");
+  process.exit(1);
+}
+const writePage = async (page, body) => {
+  const file = outFile(page);
+  await mkdir(dirname(file), { recursive: true });
+  await writeFile(file, staticTemplate.replace(SEO_MARKER, headTags(page)).replace(EMPTY_ROOT, `<div id="root">${body}</div>`));
+};
+
+const entries = manifest();
+const dates = entryDates();
+const slugs = new Set(entries.map((e) => e.slug));
+const generated = [];
+for (const e of entries) {
+  const markdown = await readFile(join(REPO, ENTRY_DIR, e.path), "utf8");
+  const page = entryPage(e, dates.get(`${ENTRY_DIR}/${e.path}`) ?? null);
+  await writePage(page, renderEntryPage(page, e, entryHtml(e, markdown, slugs)));
+  generated.push(page);
+}
+const newest = [...dates.values()].sort().at(-1) ?? null;
+const index = indexPage(newest);
+await writePage(index, renderIndexPage(index, entries));
+generated.unshift(index);
+await writeFile(
+  join(ROOT, "dist-ssr", "generated-pages.json"),
+  JSON.stringify(generated.map(({ path, title, description, noindex, lastmod }) => ({ path, title, description, noindex: Boolean(noindex), lastmod }))),
+);
+console.log(`prerender: wrote ${entries.length} entry pages and the index (${generated.filter((p) => !p.noindex).length} indexable)`);
+
+await writeFile(join(DIST, "sitemap.xml"), sitemapXml(lastmod, generated));
 await writeFile(join(DIST, "robots.txt"), robotsTxt());
 await writeFile(join(DIST, "llms.txt"), llmsTxt());
 console.log(`prerender: wrote ${PAGES.length} pages, sitemap.xml, robots.txt, llms.txt`);

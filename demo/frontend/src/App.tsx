@@ -38,7 +38,9 @@ const BODIES: Record<Lang, Record<PageId, ComponentType>> = {
  */
 function App({ pathname }: { pathname: string }) {
   const page = resolvePage(pathname);
-  const Body = BODIES[page.lang][page.id];
+  // Only PAGES reach App: the generated entry pages are rendered by
+  // entry-server.tsx and ship no bundle, so resolvePage never returns one.
+  const Body = BODIES[page.lang][page.id as PageId];
   return (
     <LangContext.Provider value={page.lang}>
       <ErrorBoundary lang={page.lang}>

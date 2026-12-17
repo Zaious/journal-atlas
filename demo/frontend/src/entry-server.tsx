@@ -17,3 +17,4 @@ export function render(pathname: string): string {
 export { PAGES, SITE, absoluteUrl } from './site.ts'
 export { LANG_TAG, LANGS, DEFAULT_LANG, langOfPath } from './i18n.ts'
 export { headTags, sitemapXml, robotsTxt, llmsTxt } from './seo.ts'
+export { entryPage, indexPage, entryHtml, renderEntryPage, renderIndexPage } from './journals.tsx'

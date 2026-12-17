@@ -1636,3 +1636,62 @@ html:lang(zh-Hant) .faq h2 {
   margin-top: 2rem;
   font-weight: 600;
 }
+
+/* ---------- entry pages (/journals/) ---------- */
+
+.entry-meta {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.entry-meta a {
+  color: var(--accent-text);
+}
+
+.entry-dispute {
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--warn-line);
+  background: var(--warn-bg);
+  color: var(--warn-fg);
+  font-weight: 600;
+}
+
+.prose.entry {
+  margin-top: 1.2rem;
+}
+
+.prose h3,
+.prose h4 {
+  color: var(--fg-strong);
+}
+
+.prose h4 {
+  margin: 1.2rem 0 0.4rem;
+  font-size: 0.95rem;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.entry-next {
+  margin-top: 2rem;
+  font-weight: 600;
+}
+
+.nav-hint,
+.entry-tier {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.field-list {
+  columns: 2 14rem;
+}
+
+.entry-list li + li {
+  margin-top: 0.2rem;
+}

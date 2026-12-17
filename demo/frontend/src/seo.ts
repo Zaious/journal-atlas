@@ -11,7 +11,7 @@
 import { GLOSSARY } from "virtual:glossary";
 import { DEFAULT_LANG, LANGS, LANG_TAG, OG_LOCALE, localePath } from "./i18n";
 import { OG_IMAGE_ALT } from "./locales/meta";
-import { PAGES, SITE, absoluteUrl, pageInLang, type PageMeta } from "./site";
+import { JOURNALS_PATH, PAGES, SITE, absoluteUrl, pageInLang, type PageMeta } from "./site";
 
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -115,6 +115,49 @@ export function jsonLd(page: PageMeta): object[] {
       },
     ];
   }
+  if (page.id === "journal" && page.venue) {
+    // A page about a venue, not by it: WebPage whose subject is the venue, with
+    // only the identifiers the entry itself lists. No rating, no review.
+    const v = page.venue;
+    const isJournal = !v.venueType || /journal/i.test(v.venueType);
+    return [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: page.title,
+        description: page.description,
+        url,
+        inLanguage: LANG_TAG[page.lang],
+        isPartOf: { "@id": `${home}#website` },
+        ...(page.lastmod ? { dateModified: page.lastmod } : {}),
+        license: SITE.license.contentUrl,
+        about: isJournal
+          ? { "@type": "Periodical", name: v.name, ...(v.issn.length ? { issn: v.issn } : {}) }
+          : { "@type": "Thing", name: v.name },
+        breadcrumb: {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Journals", item: absoluteUrl(JOURNALS_PATH) },
+            { "@type": "ListItem", position: 2, name: v.name, item: url },
+          ],
+        },
+      },
+    ];
+  }
+  if (page.id === "journals") {
+    return [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: page.title,
+        description: page.description,
+        url,
+        inLanguage: LANG_TAG[page.lang],
+        isPartOf: { "@id": `${home}#website` },
+        license: SITE.license.contentUrl,
+      },
+    ];
+  }
   if (page.id === "glossary") {
     // The terms are read from the tables the page shows (src/glossary.ts), so
     // the structured data names nothing a reader cannot see on the page.
@@ -151,13 +194,18 @@ export function headTags(page: PageMeta): string {
   // a broken pair.
   const alternates = page.noindex
     ? []
-    : [
+    : page.enOnly
+      ? [
+          `<link rel="alternate" hreflang="${LANG_TAG[page.lang]}" href="${esc(url)}" />`,
+          `<link rel="alternate" hreflang="x-default" href="${esc(url)}" />`,
+        ]
+      : [
         ...LANGS.map(
           (l) => `<link rel="alternate" hreflang="${LANG_TAG[l]}" href="${esc(absoluteUrl(pageInLang(page, l).path))}" />`,
         ),
         `<link rel="alternate" hreflang="x-default" href="${esc(absoluteUrl(pageInLang(page, DEFAULT_LANG).path))}" />`,
       ];
-  const otherLocales = page.noindex
+  const otherLocales = page.noindex || page.enOnly
     ? []
     : LANGS.filter((l) => l !== page.lang).map(
         (l) => `<meta property="og:locale:alternate" content="${OG_LOCALE[l]}" />`,
@@ -197,16 +245,23 @@ export function headTags(page: PageMeta): string {
 
 const indexable = () => PAGES.filter((p) => !p.noindex);
 
-export function sitemapXml(lastmod: (page: PageMeta) => string | null): string {
-  const urls = indexable()
+export function sitemapXml(lastmod: (page: PageMeta) => string | null, generated: PageMeta[] = []): string {
+  const urls = [...indexable(), ...generated.filter((p) => !p.noindex)]
     .map((p) => {
-      const lm = lastmod(p);
+      const lm = p.enOnly ? (p.lastmod ?? null) : lastmod(p);
       // Every URL lists the full set of its language versions, itself included,
-      // as hreflang requires, plus x-default.
-      const alternates = [
-        ...LANGS.map((l) => ({ hreflang: LANG_TAG[l], href: absoluteUrl(pageInLang(p, l).path) })),
-        { hreflang: "x-default", href: absoluteUrl(pageInLang(p, DEFAULT_LANG).path) },
-      ]
+      // as hreflang requires, plus x-default. An English-only page has one.
+      const alternates = (
+        p.enOnly
+          ? [
+              { hreflang: LANG_TAG[p.lang], href: absoluteUrl(p.path) },
+              { hreflang: "x-default", href: absoluteUrl(p.path) },
+            ]
+          : [
+              ...LANGS.map((l) => ({ hreflang: LANG_TAG[l], href: absoluteUrl(pageInLang(p, l).path) })),
+              { hreflang: "x-default", href: absoluteUrl(pageInLang(p, DEFAULT_LANG).path) },
+            ]
+      )
         .map((a) => `\n    <xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${esc(a.href)}" />`)
         .join("");
       return `  <url>\n    <loc>${esc(absoluteUrl(p.path))}</loc>${lm ? `\n    <lastmod>${lm}</lastmod>` : ""}${alternates}\n  </url>`;
@@ -249,6 +304,8 @@ export function llmsTxt(): string {
 ## Pages
 
 ${PAGES.filter((p) => p.lang === DEFAULT_LANG && p.id !== "notfound" && !p.noindex).map(pageLine).join("\n")}
+
+- [All journals and conferences](${absoluteUrl(JOURNALS_PATH)}): one page per knowledge-base entry, rendered from its Markdown file. Pages of entries estimated from similar venues (tier Estimated) are kept out of search results.
 
 ## Paper
 

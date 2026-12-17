@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { DEFAULT_LANG, LANGS, LANG_NAME, LANG_TAG, localePath, stripLang } from "../i18n";
 import { LAYOUT } from "../locales/layout";
-import { ISSUES_URL, PAGES, SITE, type PageMeta } from "../site";
+import { ISSUES_URL, JOURNALS_PATH, PAGES, SITE, type PageMeta } from "../site";
 
 /** GitHub mark, inlined rather than fetched: no external asset for one icon. */
 export function GitHubMark() {
@@ -34,8 +34,8 @@ function SiteHeader({ page }: { page: PageMeta }) {
           <a
             key={l}
             className="lang-switch"
-            // A 404 has no counterpart page, so it points at the other home page.
-            href={page.id === "notfound" ? localePath(l, "/") : localePath(l, stripLang(page.path))}
+            // A 404 or an English-only page has no counterpart, so it points at the other home page.
+            href={page.id === "notfound" || page.enOnly ? localePath(l, "/") : localePath(l, stripLang(page.path))}
             hrefLang={LANG_TAG[l]}
             lang={LANG_TAG[l]}
             title={LAYOUT[l].switchLabel}
@@ -53,6 +53,17 @@ function SiteHeader({ page }: { page: PageMeta }) {
               </a>
             </li>
           ))}
+          <li>
+            {/* English on both sides: the entries are written in English. */}
+            <a
+              href={JOURNALS_PATH}
+              hrefLang="en"
+              aria-current={page.id === "journals" ? "page" : undefined}
+            >
+              {text.journals}
+              {text.journalsHint && <span className="nav-hint">{text.journalsHint}</span>}
+            </a>
+          </li>
           <li>
             <a href={SITE.repoUrl} target="_blank" rel="noreferrer">
               {text.source}

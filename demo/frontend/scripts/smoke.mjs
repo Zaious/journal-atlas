@@ -94,6 +94,27 @@ check("/robots.txt is plain text with a Sitemap line", robots.r?.status === 200 
 const sitemap = await get(base + "/sitemap.xml");
 check("/sitemap.xml is XML and lists the indexable pages", sitemap.r?.status === 200 && /<urlset/.test(sitemap.text) && ["/about/", "/ai/", "/privacy/", "/zh-hant/about/", "/zh-hant/privacy/"].every((p) => sitemap.text.includes(p)), sitemap.r ? `${sitemap.r.status} ${sitemap.r.headers.get("content-type")}` : "no response");
 check("/sitemap.xml leaves out the noindex status page", !/\/status\//.test(sitemap.text));
+// Entry pages: the index, then the first entry of each tier it lists. Pages of
+// Sourced and AI-Researched entries are indexed and in the sitemap; the others
+// are noindex and left out of it. No entry page ships a script.
+const index = await get(base + "/journals/");
+check("/journals/ is a 200 HTML page with one <h1>", index.r?.status === 200 && (index.text.match(/<h1[\s>]/g) ?? []).length === 1, index.r ? String(index.r.status) : "no response");
+check("/sitemap.xml lists /journals/", sitemap.text.includes(`${base}/journals/</loc>`) || sitemap.text.includes("chroniclecore.com/journals/</loc>"));
+const firstOfTier = new Map();
+for (const [, path, tier] of index.text.matchAll(/<a href="(\/journals\/[a-z0-9-]+\/)">[^<]*<\/a> <span class="entry-tier">([^<]+)<\/span>/g)) {
+  if (!firstOfTier.has(tier)) firstOfTier.set(tier, path);
+}
+check("/journals/ lists entries of every tier", ["Sourced", "AI-Researched", "Estimated"].every((t) => firstOfTier.has(t)), [...firstOfTier.keys()].join(", "));
+for (const [tier, path] of firstOfTier) {
+  const { r, text } = await get(base + path);
+  const indexable = tier === "Sourced" || tier === "AI-Researched";
+  const robots = text.match(/<meta name="robots" content="([^"]*)"/)?.[1] ?? "";
+  check(`${path} (${tier}) is a 200 page with one <h1> and its own canonical`, r?.status === 200 && (text.match(/<h1[\s>]/g) ?? []).length === 1 && text.includes(`<link rel="canonical" href="https://journal-atlas.chroniclecore.com${path}"`), r ? String(r.status) : "no response");
+  check(`${path} (${tier}) is ${indexable ? "indexable" : "noindex"}`, /noindex/.test(robots) !== indexable, robots);
+  check(`${path} (${tier}) is ${indexable ? "in" : "not in"} the sitemap`, sitemap.text.includes(`${path}</loc>`) === indexable);
+  check(`${path} ships no script of its own`, ![...text.matchAll(/<script\b[^>]*>/g)].some(([t]) => !/application\/ld\+json/.test(t) && !/cloudflareinsights/.test(t)));
+}
+
 const llms = await get(base + "/llms.txt");
 check("/llms.txt is plain text starting with an H1", llms.r?.status === 200 && /^# /.test(llms.text), llms.r ? `${llms.r.status} ${llms.r.headers.get("content-type")}` : "no response");
 const missing = await get(base + "/no-such-page-smoke-test");
