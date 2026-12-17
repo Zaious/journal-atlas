@@ -263,7 +263,7 @@ Counts are title-only keyword matches over 192 Crossref journal-article records,
 - 知乎 zhihu (Chinese): 0 results — 無此期刊投稿經驗貼文
 - fabiaoji / 发表ji (Chinese): 0 results — 無此期刊條目或討論
 - Reddit r/AskAcademia (English): 0 results — 無相關投稿經驗討論
-- 第三方聚合站 (Editage/Researcher.Life/Resurchify): 有指標數據 (CiteScore 4.7, SNIP 1.64, IF≈4.4, Q1/Q2) 但無 first-hand 審稿經驗;所列『3-4 週審稿』為通用樣板文字非期刊專屬,故不採計
+- 第三方聚合站 (Editage/Researcher.Life/Resurchify): 有指標數據 (CiteScore 4.7, SNIP 1.64, IF (figure not copied), Q1/Q2) 但無 first-hand 審稿經驗;所列『3-4 週審稿』為通用樣板文字非期刊專屬,故不採計
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 

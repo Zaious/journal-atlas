@@ -1695,3 +1695,31 @@ html:lang(zh-Hant) .faq h2 {
 .entry-list li + li {
   margin-top: 0.2rem;
 }
+
+.entry-head h1 {
+  margin-bottom: 0.8rem;
+}
+
+.entry-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.5rem 1.2rem;
+  margin: 0 0 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.entry-facts dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.entry-facts dd {
+  margin: 0.1rem 0 0;
+  line-height: 1.45;
+}
+
+.entry-about {
+  margin-top: 2rem;
+}

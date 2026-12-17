@@ -39,7 +39,7 @@
 | **h-index** | 148 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.47 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 無公開的官方接受率或 desk-reject 百分比(SciRev 該欄位為 n/a)。CiteScore 約 3.4-6.2、IF 約 2.5-2.7(2025-2026),中科院心理學 3 區(2023 年為 4 區)。中文社群反映:主編有預審、拒稿通知快、無版面費、對國人友善;desk reject 稀少(有作者稱『没有 desk reject』)。SciRev 個案顯示 immediate rejection 確實存在(如 10 天以『英文不達標』拒、60 天以附錄相似度拒)。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 無公開的官方接受率或 desk-reject 百分比(SciRev 該欄位為 n/a)。CiteScore 約 3.4-6.2、IF (figure not copied)(2025-2026),中科院心理學 3 區(2023 年為 4 區)。中文社群反映:主編有預審、拒稿通知快、無版面費、對國人友善;desk reject 稀少(有作者稱『没有 desk reject』)。SciRev 個案顯示 immediate rejection 確實存在(如 10 天以『英文不達標』拒、60 天以附錄相似度拒)。 | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [259/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -227,7 +227,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - zh 小木虫/muchong: 直接站內結果 0 筆(搜尋可見但無獨立可引頁);相關訊息由 LetPub/發表记 聚合站補足
-- zh LetPub (letpub.com.cn): 命中 — IF 2.67、中科院心理學 3 區(2023=4 區)、SSCI、年約 1,406 篇、對國人投稿活躍;無逐案審稿時間
+- zh LetPub (letpub.com.cn): 命中 — IF (figure not copied)、中科院心理學 3 區(2023=4 區)、SSCI、年約 1,406 篇、對國人投稿活躍;無逐案審稿時間
 - zh 发表记 fabiaoji.com: 命中 — 逐案時間線:最快 4 個月接受、最長 16 個月多輪大修;審稿人『跑路』頻繁;編輯『相對溫和/耐心負責』;『除了慢沒缺點』重複三次
 - zh 知乎 zhihu.com: 命中 — 定位為 SSCI 老牌綜合刊,主編預審快、無版面費、對國人友善
 - en Reddit r/AskAcademia: 未取得 Current Psychology 專屬討論串(搜尋未回傳具體貼文);以 SciRev 英文逐案評論替代第一手英文經驗

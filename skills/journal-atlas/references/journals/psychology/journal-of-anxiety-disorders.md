@@ -208,7 +208,7 @@
 
 **Sources cited across this entry:**
 - https://scirev.org/journal/journal-of-anxiety-disorders/ (僅 3 筆回報:首輪 2.0 個月、總處理 2.7 個月、審稿報告品質 4.3/5、整體處理評分 4.3/5、審稿意見難度 3.0/5、平均 1.7 輪;無接受率/退稿率數字)
-- https://www.letpub.com.cn/index.php?journalid=11453&page=journalapp&view=detail (LetPub 綜合評分 7.6/10,50 人評分;IF 4.84,Q1;中國作者發文量可觀,但審稿週期/退稿率欄位無具體數值填寫)
+- https://www.letpub.com.cn/index.php?journalid=11453&page=journalapp&view=detail (LetPub 綜合評分 7.6/10,50 人評分;IF (figure not copied),Q1;中國作者發文量可觀,但審稿週期/退稿率欄位無具體數值填寫)
 - https://www.sciencedirect.com/journal/journal-of-anxiety-disorders (經搜尋引擎快取摘要取得 aims & scope 文字,直接 WebFetch 遭 403)
 - https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/about/call-for-papers (嘗試查詢當期 CFP,WebFetch 403,未能確認具體徵稿主題與截稿日)
 - https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/publish/guide-for-authors
@@ -223,7 +223,7 @@
 - 知乎 zhihu — 搜尋 "知乎 Journal of Anxiety Disorders 投稿" 僅回傳期刊介紹類文章(SSCI 期刊清單、影響因子變化),未見針對本刊審稿經驗的知乎專欄或問答帖。
 - fabiaoji — 未執行到有效搜尋(工具搜尋未回傳 fabiaoji.net 專屬結果,列為 0 results)。
 - Reddit r/AskAcademia — 搜尋 "reddit AskAcademia Journal of Anxiety Disorders review" 僅回傳 Wikipedia 與臨床研究論文連結,0 筆 Reddit 討論結果。
-- LetPub — 有效取得:綜合評分 7.6/10(50人評分)、IF 4.84 Q1、中國作者發文量顯著,但審稿速度/錄用比例欄位本身未填具體數字(視為部分信號)。
+- LetPub — 有效取得:綜合評分 7.6/10(50人評分)、IF (figure not copied) Q1、中國作者發文量顯著,但審稿速度/錄用比例欄位本身未填具體數字(視為部分信號)。
 - SciRev — 有效取得:n=3 篇審稿人回報,首輪 2.0 個月、總處理 2.7 個月、品質評分 4.3/5,含 1 則質化留言。
 
 ---

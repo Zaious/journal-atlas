@@ -208,7 +208,7 @@ SciRev單筆近期評論反映負面經驗：其中一位審稿人的報告被�
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com — 搜尋「Business Ethics Quarterly 小木虫 投稿」僅返回SCI分區資訊網站(deeredit.com等)及一則不相關的2013年財經類期刊諮詢帖，未見BEQ專屬投稿討論串，實質0結果
 - 知乎 zhihu.com — 搜尋「Business Ethics Quarterly 审稿 知乎」未返回任何知乎專欄或問答直接討論BEQ審稿經驗，僅一則討論Journal of Business Ethics(不同期刊)的知乎專欄，BEQ本身0結果
-- fabiaoji (fabiao.com.cn) — 頁面存在但僅列出影響因子數字(2024:3.4, 2025:3.1, 2026:4.3)及一篇近期發表紀錄，無審稿週期/退稿率/作者經驗分享內容
+- fabiaoji (fabiao.com.cn) — 頁面存在但僅列出影響因子數字(未轉錄)及一篇近期發表紀錄，無審稿週期/退稿率/作者經驗分享內容
 - LetPub letpub.com.cn — 期刊詳情頁明確顯示「同領域作者分享投稿經驗：共0條」，屬誠實0結果
 - Reddit r/AskAcademia — 搜尋未找到任何具名討論BEQ審稿或投稿經驗的貼文，搜尋引擎僅返回維基百科及Cambridge官方頁面，0結果
 

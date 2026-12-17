@@ -223,7 +223,7 @@
 - 小木虫 muchong.com (BIOLOGICAL PSYCHIATRY 期刊點評頁 jid=1149)：僅含期刊基本資料與 2007-2009 年舊留言『審稿速度快』,無近期(2024-2026)具體經驗分享
 - LetPub letpub.com.cn 期刊頁：提供『平均 1.0 個月』審稿速度、『28.1 週』線上發表時間、接受難度『較難』等中國作者投稿經驗彙整數據
 - Editage 中文站 editage.cn：提供 60% 編輯部快速拒稿(5天內)、90% 總拒稿率、3位審稿人、4-5個月發表時程等具體數字
-- 知乎 zhihu.com/p/666699992：頁面回傳 403 Forbidden,無法讀取內容,僅由搜尋結果標題得知『官方期刊,IF 10.6,1區,不要版面費』等概略資訊,未納入正式數據
+- 知乎 zhihu.com/p/666699992：頁面回傳 403 Forbidden,無法讀取內容,僅由搜尋結果標題得知『官方期刊,IF (figure not copied),1區,不要版面費』等概略資訊,未納入正式數據
 - Reddit r/AskAcademia（含 site:reddit.com 搜尋）：0 筆與 Biological Psychiatry 審稿/拒稿經驗相關結果
 - SciRev scirev.org：19 筆使用者提交的量化評論(審稿時長、輪數、報告數、滿意度評分)
 

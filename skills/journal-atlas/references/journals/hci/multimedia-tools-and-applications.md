@@ -226,7 +226,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com: 有多筆相關討論串(t-3357264, t-5654182, 期刊點評頁jid=6040),涵蓋審稿速度分歧、桌拒個案、編輯溝通延遲、'不建議忙碌者投稿'評語
-- 知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區/JCR Q3/影響因子2.1+),及LaTeX模板討論串,未見詳細審稿經驗長文
+- 知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區/JCR Q3/影響因子(數字不轉錄)),及LaTeX模板討論串,未見詳細審稿經驗長文
 - fabiaoji: 未執行獨立查詢(WebSearch未返回該站專屬結果,受限於搜尋引擎覆蓋),此來源留白
 - Reddit r/AskAcademia: site:reddit.com 搜尋 0 筆相關結果,確認無可用討論
 

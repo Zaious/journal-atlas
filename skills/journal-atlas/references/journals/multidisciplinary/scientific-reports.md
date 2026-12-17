@@ -31,7 +31,7 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | 3.8 (2024 JCR) | 2026-05-17 |
+| **Impact Factor** | See the [publisher's journal page](https://www.nature.com/srep/). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 492 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
@@ -231,7 +231,7 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 
 - High-impact discoveries (consider Nature / Nature Comms)
 - Specialty subfield work better served by domain-specific journal
-- Authors needing high-IF venue for career evaluation (3.8 IF)
+- Authors needing high-IF venue for career evaluation
 
 ### Rejection Fallback Chain
 

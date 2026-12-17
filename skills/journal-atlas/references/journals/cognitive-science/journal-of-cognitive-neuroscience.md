@@ -263,7 +263,7 @@ Reviewers drawn primarily from the cognitive neuroscience community — Cognitiv
 
 ### Soft Tax
 
-Low for cognitive-neuroscience tradition authors. Preregistered Research Reports option (Stage 1 → Stage 2 guarantee) opens space for replication and theory-test work without publication-bias pressure (community evidence: JoCN submission guidelines 2026-05). Impact Factor ~2.71 — moderate prestige in cognitive-neuroscience space.
+Low for cognitive-neuroscience tradition authors. Preregistered Research Reports option (Stage 1 → Stage 2 guarantee) opens space for replication and theory-test work without publication-bias pressure (community evidence: JoCN submission guidelines 2026-05). impact factor (figure not copied) — moderate prestige in cognitive-neuroscience space.
 
 ### Best Suited For
 

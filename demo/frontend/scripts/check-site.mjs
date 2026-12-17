@@ -364,8 +364,12 @@ async function checkGenerated({ PAGES, absoluteUrl }, generated) {
       if (/\b(?:src|href)="(https?:)?\/\/[^"]*"/.test(tag)) fail(where, `third-party resource: ${tag.slice(0, 120)}`);
     }
     need(!THIRD_PARTY_CODE.test(html), "analytics or ad code found");
-    const article = html.match(/<article class="prose entry"[^>]*>([\s\S]*?)<\/article>/)?.[1] ?? "";
-    const frame = textOf(article ? html.replace(article, " ") : html);
+    // Entry text sits in elements marked entry-source-text (the facts list,
+    // the entry, the provenance note); everything else is the site's own words.
+    const sourceParts = [...html.matchAll(/<(article|dl|div)\b[^>]*class="[^"]*\bentry-source-text\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2]);
+    need(sourceParts.length >= (page.path === EN_ONLY_PREFIX ? 0 : 2), "entry text is not marked entry-source-text");
+    const article = sourceParts.join(" ");
+    const frame = textOf(sourceParts.reduce((h, part) => h.replace(part, " "), html));
     need(!FORBIDDEN_CLAIMS.test(frame) && !FORBIDDEN_CLAIMS_ZH.test(frame), `the page frame claims human verification: "${frame.match(FORBIDDEN_CLAIMS)?.[0] ?? frame.match(FORBIDDEN_CLAIMS_ZH)?.[0]}"`);
     const entryText = textOf(article).replace(NEGATED, " ");
     need(!ENTRY_FORBIDDEN.test(entryText) && !FORBIDDEN_CLAIMS_ZH.test(entryText), `the entry claims human verification: "${entryText.match(ENTRY_FORBIDDEN)?.[0] ?? entryText.match(FORBIDDEN_CLAIMS_ZH)?.[0]}"`);

@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 季刊(每年3月起四期),APA Division 29(心理治療促進學會)官方期刊。近期徵稿方向為:理論紮根且與臨床實務相關的投稿、以實證資料支持的實務相關文章、涵蓋多元方法論的實徵研究、新興/創新概念、具爭議性或臨床相關議題的討論,強調須與既有研究對話並支持證據本位論述。開放各種理論與臨床取向(不限單一學派)。Impact factor 3.3(五年期3.9),Clinical Psychology類排名38/184。
+**Current positioning (what the journal accepts now):** 季刊(每年3月起四期),APA Division 29(心理治療促進學會)官方期刊。近期徵稿方向為:理論紮根且與臨床實務相關的投稿、以實證資料支持的實務相關文章、涵蓋多元方法論的實徵研究、新興/創新概念、具爭議性或臨床相關議題的討論,強調須與既有研究對話並支持證據本位論述。開放各種理論與臨床取向(不限單一學派)。impact factor (figure not copied),Clinical Psychology類排名38/184。
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 理論紮根之實務導向論述(theoretically grounded-practice oriented contributions), 多元方法論的實徵研究(quantitative/qualitative/mixed empirical studies), 新興與創新概念文章, 具臨床爭議性議題之討論性文章
 

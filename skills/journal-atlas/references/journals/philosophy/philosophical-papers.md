@@ -203,7 +203,7 @@
 - **ai_policy (期刊專屬版本)**: 找不到 Philosophical Papers 專屬 AI 政策頁，僅有 Taylor & Francis 出版社層級通用政策（且經第三方 Enago 摘要轉述，因原始頁 403 無法直讀），不確定本期刊是否有額外/更嚴格規定。
 - **positioning.accepts_now / methods_welcome / framing_required**: 無法直接讀取 tandfonline.com 的 aims-and-scope 頁或近期目錄的文章標題（所有 tandfonline.com URL 對 WebFetch 均回傳 403 Forbidden）；僅有間接 WebSearch 摘要確認期刊涵蓋 general/analytic philosophy、epistemology、relativism、public reason、decolonization of knowledge、global democracy、world government，證據太薄弱，不足以可靠列出 methods_welcome 或 framing 建議，避免捏造。
 - **positioning 近期 special-issue CFP**: 未找到 Philosophical Papers 近期（2024-2026）的 special issue 徵稿啟事；搜尋結果只出現其他哲學期刊（Philosophy, Philosophical Quarterly, Philosophical Studies）的 CFP，與本刊無關。
-- **experiential.review_time_months**: SciRev 頁面存在但 0 則評論提交，所有指標顯示 'n/a'；Reddit r/AskAcademia 搜尋 0 筆相關結果；小木虫 muchong.com 搜尋無期刊專屬討論；知乎搜尋僅得中文核心期刊（《哲学研究》《哲学进展》）的通用投稿建議，與本刊無關；fabiaoji/fabiao.com.cn 找到一篇本 ISSN 專屬頁面，但內容評估為高度模板化 SEO 文章（選題、文獻回顧、寫作要求等通用建議），且不同片段對 impact factor 的數字互相矛盾（0.5 vs 3.6），無具體審稿時長數據，判定不可信。
+- **experiential.review_time_months**: SciRev 頁面存在但 0 則評論提交，所有指標顯示 'n/a'；Reddit r/AskAcademia 搜尋 0 筆相關結果；小木虫 muchong.com 搜尋無期刊專屬討論；知乎搜尋僅得中文核心期刊（《哲学研究》《哲学进展》）的通用投稿建議，與本刊無關；fabiaoji/fabiao.com.cn 找到一篇本 ISSN 專屬頁面，但內容評估為高度模板化 SEO 文章（選題、文獻回顧、寫作要求等通用建議），且不同片段對 impact factor 的數字互相矛盾，無具體審稿時長數據，判定不可信。
 - **experiential.desk_reject_pct**: 同上，SciRev 顯示 'n/a'，未找到任何跨語言論壇的具體討論。
 - **experiential.acceptance_note**: 在所有查核來源（SciRev、Reddit、小木虫、知乎、fabiaoji）中均未找到第一手投稿者經驗分享。
 - **experiential.reviewer_culture**: 未找到具體、可歸因來源描述審稿人文化或傾向；依規則寧可留空，不得捏造敘事。
@@ -211,7 +211,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org/journal/philosophical-papers/) — 0 則評論提交；所有量化欄位（首輪審稿時長、總處理時間、立即拒絕決定時間、接受率、平均審稿報告數）皆為 'n/a'；平台註明編輯尚未填寫期刊 aims/scope 資訊
 - 小木虫 muchong.com — WebSearch 查詢『"Philosophical Papers" 期刊 投稿 審稿 小木虫』回傳 0 筆與本刊相關結果（僅出現英文/中文其他哲學期刊投稿指南，未涉及 muchong.com 實際內容）
-- fabiaoji/fabiao.com.cn — 找到一篇專屬本 ISSN 的頁面 (fabiao.com.cn/sci/05568641/48.html)；評估為高度模板化 SEO 投稿建議文（選題、文獻回顧、寫作要求等），impact factor 數字自相矛盾（0.5 對 3.6），無具體審稿時長/接受率/退稿率數據，判定對 experiential 事實不可信
+- fabiaoji/fabiao.com.cn — 找到一篇專屬本 ISSN 的頁面 (fabiao.com.cn/sci/05568641/48.html)；評估為高度模板化 SEO 投稿建議文（選題、文獻回顧、寫作要求等），impact factor 數字自相矛盾，無具體審稿時長/接受率/退稿率數據，判定對 experiential 事實不可信
 - 知乎 zhihu.com — WebSearch 查詢『期刊名 + 知乎 + 投稿』僅回傳中文核心期刊（《哲学研究》《哲学进展》）通用討論與期刊列表整理文，未見任何針對本刊（T&F Philosophical Papers）的第一手貼文
 - Reddit r/AskAcademia — WebSearch 查詢『期刊名 + reddit + AskAcademia + review time/acceptance』回傳 0 筆結果
 

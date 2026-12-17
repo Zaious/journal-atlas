@@ -221,7 +221,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - 小木蟲 muchong.com — 站內搜尋(透過WebSearch)未取得任何本刊相關討論串,0 results
 - 知乎 zhihu — 搜尋未直接取得知乎內容,僅取得中文期刊資訊聚合站(好投稿/首發表等)之期刊基本指標頁,無投審稿經驗文
-- 好投稿 haotougao.com 本刊頁面 — 僅含 Impact Factor(2.8)、CiteScore(7.5)、分區(中科院三區、JCR Q2)等量化指標,查無審稿時間/接受率/審稿人評論
+- 好投稿 haotougao.com 本刊頁面 — 僅含 impact factor (figure not copied)、CiteScore(7.5)、分區(中科院三區、JCR Q2)等量化指標,查無審稿時間/接受率/審稿人評論
 - Reddit r/AskAcademia — 搜尋未取得任何針對本刊的討論串,0 results
 
 ---

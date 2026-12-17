@@ -40,7 +40,7 @@ const DIST = join(ROOT, "dist");
 const EMPTY_ROOT = '<div id="root"></div>';
 const SEO_MARKER = "<!--seo-->";
 
-const { render, PAGES, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, renderEntryPage, renderIndexPage } = await import(
+const { render, PAGES, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage } = await import(
   "./dist-ssr/entry-server.js"
 );
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -154,7 +154,8 @@ const generated = [];
 for (const e of entries) {
   const markdown = await readFile(join(REPO, ENTRY_DIR, e.path), "utf8");
   const page = entryPage(e, dates.get(`${ENTRY_DIR}/${e.path}`) ?? null);
-  await writePage(page, renderEntryPage(page, e, entryHtml(e, markdown, slugs)));
+  const { body, about } = splitEntry(markdown);
+  await writePage(page, renderEntryPage(page, e, entryHtml(e, body, slugs), entryHtml(e, about, slugs)));
   generated.push(page);
 }
 const newest = [...dates.values()].sort().at(-1) ?? null;

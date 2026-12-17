@@ -247,7 +247,7 @@ Reviewers from BPS Division of Educational and Child Psychology + broader UK / E
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com — search surfaced only the generic submission subforum (muchong.com/f-125-1), no BJEP-specific thread found in this pass
-- 刊鹿/deeredit.com (中文期刊經驗聚合平台) — pages for 審稿速度/接受難度/投稿經驗 exist but all quantitative fields are explicitly blank/'非官方無數據'; only confirmed facts were IF=3.6, ~67 articles/year, self-citation 2.8%, WOS Q1 / 中科院2-3區
+- 刊鹿/deeredit.com (中文期刊經驗聚合平台) — pages for 審稿速度/接受難度/投稿經驗 exist but all quantitative fields are explicitly blank/'非官方無數據'; only confirmed facts were IF (figure not copied), ~67 articles/year, self-citation 2.8%, WOS Q1 / 中科院2-3區
 - 知乎 zhihu.com — no BJEP-specific question/answer thread found; search returned only unrelated journal threads (Educational Research Review)
 - Reddit r/AskAcademia (site:reddit.com) — 0 results for this exact journal name
 

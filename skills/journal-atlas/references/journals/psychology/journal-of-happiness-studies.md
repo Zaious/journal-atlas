@@ -225,7 +225,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com:命中 1 筆完整審稿時間軸(2/24投稿→7/6拒)+評語『送審前周期太長,進審後很快』
-- fabiaoji/LetPub:存在 5 條投稿經驗但內文未能擷取,僅取得 IF 3.68 / CiteScore 7.10 / 心理學2區 Q1 等指標
+- fabiaoji/LetPub:存在 5 條投稿經驗但內文未能擷取,僅取得 IF (figure not copied) / CiteScore 7.10 / 心理學2區 Q1 等指標
 - 知乎 zhihu:無直接主題串;經由中文彙整站得經濟學稿件 4 輪/15 月與『寫作把關嚴』之敘述
 - Reddit r/AskAcademia:針對本刊 0 則相關討論(0 results)
 

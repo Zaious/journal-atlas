@@ -196,7 +196,7 @@
 - https://apasurvey.philx.org/journals/1031 (APA Journal Survey Project, crowdsourced first-hand submission data, n=99)
 - https://dailynous.com/2024/01/29/notably-good-experiences-with-philosophy-journals/ (first-hand author comments, English-language academic community)
 - https://libguides.iou.edu.gm/c.php?g=1482669&p=11061033 (secondary summary of Wiley publisher-wide policy); https://onlinelibrary.wiley.com/page/journal/20416962/homepage/forauthors.html (journal author guidelines, no AI-specific clause found)
-- https://onlinelibrary.wiley.com/journal/20416962 (publisher-reported official metrics: 12% acceptance rate, 69-day median first decision, CiteScore 1.4, Journal Impact Factor 0.6)
+- https://onlinelibrary.wiley.com/journal/20416962 (publisher-reported official metrics: 12% acceptance rate, 69-day median first decision, CiteScore 1.4, impact factor (figure not copied)
 - https://onlinelibrary.wiley.com/journal/20416962 (recent article list, verified 2026-07-13 via live browse)
 - https://onlinelibrary.wiley.com/page/journal/20416962/homepage/forauthors.html (submission guideline framing rules)
 

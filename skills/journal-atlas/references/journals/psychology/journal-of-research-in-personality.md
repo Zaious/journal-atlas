@@ -248,7 +248,7 @@ Reviewers from ARP-affiliated personality research community. Common demands: "T
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com:搜尋 JRP 投稿/審稿經驗,僅得論壇版面索引,0 則本刊第一手投稿討論串。
-- 爱科学 iikx.com:期刊目錄頁,列 IF 3.4/中科院2區/ISSN,『投稿經驗分享』欄位為空,0 則經驗。
+- 爱科学 iikx.com:期刊目錄頁,列 IF (figure not copied)/中科院2區/ISSN,『投稿經驗分享』欄位為空,0 則經驗。
 - fabiao.com.cn:期刊目錄頁,列年發文量約68、一年6期,無審稿週期/錄用率,0 則第一手經驗。
 - 知乎 zhihu:0 則 JRP 專屬投稿/審稿討論(結果多為 JPSP 等鄰近期刊)。
 - Reddit r/AskAcademia:0 則 JRP 專屬投稿經驗(結果多指向 JPSP/Journal of Personality)。

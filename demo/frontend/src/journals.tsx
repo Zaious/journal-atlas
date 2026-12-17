@@ -10,11 +10,18 @@
  * links, and nothing on them needs React in the browser. prerender.js drops
  * the bundle's <script> tag from them, so the JS budget does not move.
  *
- * What a page says beyond the entry itself is limited to how the entry was
- * written (its tier), when its file last changed, and where to read the source
- * or report a mistake. Pages of Estimated and Skeleton entries are noindex and
- * stay out of the sitemap: they are estimated from similar venues or mostly
- * blank, the thin pages the site spec (M2) keeps out of search results.
+ * A page opens with the venue's own facts (peer review, word limit, APC,
+ * review times, AI policy, first-hand reports), taken from the entry by
+ * site_manifest.py; then where the entry comes from; then the entry. What the
+ * page adds beyond the entry is limited to that: how the entry was written
+ * (its tier), when its file last changed, and where to read the source or
+ * report a mistake.
+ *
+ * Whether search engines may index a page is site_manifest.py's `indexable`:
+ * only Sourced and AI-Researched entries, and of those only the ones with
+ * enough filled fields and key facts. The rest are noindex and stay out of the
+ * sitemap: estimated from similar venues, or mostly blank, the thin pages the
+ * site spec (M2) and Google's scaled-content policy are about.
  */
 import type { ReactNode } from "react";
 import { renderToStaticMarkup, renderToString } from "react-dom/server";
@@ -36,10 +43,15 @@ export interface ManifestEntry {
   publisher: string | null;
   issn: string[];
   last_verified: string | null;
+  /** Rows that carry a real value (not blank, pending or "Not stated"). */
+  fields: number;
+  /** The venue's own submission facts, plain text, in display order. */
+  facts: { label: string; value: string }[];
+  /** Whether search engines may index the page. */
+  indexable: boolean;
 }
 
 const ENTRY_ROOT = "skills/journal-atlas/references/journals";
-const INDEXABLE = new Set(["Sourced", "AI-Researched"]);
 
 /** What each tier means, in the words SEED_DATA_QUALITY.md and the /ai/ page use. */
 const TIER_LINE: Record<ManifestEntry["tier"], string> = {
@@ -70,17 +82,25 @@ export function entryPage(e: ManifestEntry, lastmod: string | null): PageMeta {
     ],
     70,
   );
-  const topics = isJournal
-    ? "scope, peer review, APC, word limits, AI policy and reviewer culture"
-    : "scope, review process, format, AI policy and reviewer culture";
-  const description = fit(
-    [
-      `What ${short} expects from submissions: ${topics}. ${TIER_LINE[e.tier]}`,
-      `What ${short} expects from submissions. ${TIER_LINE[e.tier]}`,
-      `${short} in the Journal Atlas knowledge base. ${TIER_LINE[e.tier]}`,
-    ],
-    200,
-  );
+  // The description is this venue's own facts, so no two pages share one.
+  // A long fact is cut at its first clause boundary, so the snippet ends on a
+  // whole phrase rather than mid-word.
+  const clause = (v: string) => {
+    if (v.length <= 80) return v.replace(/…$/, "").replace(/[.;,:]$/, "");
+    const cut = v.slice(20).search(/ — |; |: | \(|\. /);
+    return cut >= 0 ? v.slice(0, cut + 20).replace(/[.;,:]$/, "") : v.slice(0, 80).replace(/\s+\S*$/, "");
+  };
+  const factLine = (n: number) =>
+    e.facts
+      .slice(0, n)
+      .map((f) => `${f.label}: ${clause(f.value)}`)
+      .join(". ");
+  const generic = `What ${short} expects from submissions, from its own pages and public sources. ${TIER_LINE[e.tier]}`;
+  const facts = e.facts.length
+    ? fit([`${short}. ${factLine(3)}.`, `${short}. ${factLine(2)}.`, `${short}. ${factLine(1)}.`, generic], 200)
+    : generic;
+  // A one-fact line can be short; the tier line makes it a useful snippet.
+  const description = facts.length >= 60 ? facts : fit([`${facts} ${TIER_LINE[e.tier]}`, generic], 200);
   return {
     id: "journal",
     lang: "en",
@@ -88,7 +108,7 @@ export function entryPage(e: ManifestEntry, lastmod: string | null): PageMeta {
     path: entryPath(e.slug),
     title,
     description,
-    noindex: !INDEXABLE.has(e.tier),
+    noindex: !e.indexable,
     sources: [],
     lastmod,
     venue: { name: e.name, venueType: e.venue_type, issn: e.issn },
@@ -156,6 +176,23 @@ function siteHref(href: string, e: ManifestEntry, slugs: Set<string>): string {
   return `${SITE.repoUrl}/blob/main/${encodeURI(resolved)}${frag}`;
 }
 
+/**
+ * The entry without its H1 and the blockquote under it (last verified,
+ * maintainer, evidence basis): the page renders its own heading and facts
+ * first, and that blockquote at the end, under "About this entry".
+ */
+export function splitEntry(markdown: string): { body: string; about: string } {
+  const lines = markdown.replace(/\r\n/g, "\n").split("\n");
+  const h1 = lines.findIndex((l) => l.startsWith("# "));
+  if (h1 < 0) return { body: markdown, about: "" };
+  let i = h1 + 1;
+  while (i < lines.length && lines[i].trim() === "") i++;
+  const start = i;
+  while (i < lines.length && (lines[i].startsWith(">") || (lines[i].trim() === "" && lines[i + 1]?.startsWith(">")))) i++;
+  const about = lines.slice(start, i).join("\n");
+  return { body: [...lines.slice(0, h1), ...lines.slice(i)].join("\n"), about };
+}
+
 /** The entry's Markdown as HTML, with heading ids and site links. */
 export function entryHtml(e: ManifestEntry, markdown: string, slugs: Set<string>): string {
   const used = new Map<string, number>();
@@ -212,32 +249,54 @@ function Frame({ page, children }: { page: PageMeta; children: ReactNode }) {
 
 const TOOL_LINK = <a href="/">Have an abstract? See which journals fit it</a>;
 
-/** One entry's page: what it is and where it comes from, then the entry. */
-export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string): string {
+/**
+ * One entry's page: the venue's name and its own facts first, then where the
+ * entry comes from, then the entry, then the entry's provenance note.
+ */
+export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, aboutHtml: string): string {
   const source = `${SITE.repoUrl}/blob/main/${ENTRY_ROOT}/${e.path}`;
   return renderToString(
     <Frame page={page}>
-      <p className="entry-meta">
-        <a href={JOURNALS_PATH}>Journal Atlas entry</a> · <a href="/ai/">{TIER_LINE[e.tier]}</a>
-        {page.lastmod && <> · File last changed {page.lastmod}</>} ·{" "}
-        <a href={source} target="_blank" rel="noreferrer">
-          Markdown source
-        </a>{" "}
-        ·{" "}
-        <a href={ISSUES_URL} target="_blank" rel="noreferrer">
-          Report a mistake
-        </a>
-      </p>
-      <p className="entry-meta">
-        This page describes the venue from public sources. It is not a statement by the venue, and no venue
-        endorses this project.
-      </p>
-      {e.disputes.map((d) => (
-        <p className="entry-dispute" key={d}>
-          Disputed: {d}
+      <div className="prose entry-head">
+        <h1>{e.name}</h1>
+        {e.facts.length > 0 ? (
+          <dl className="entry-facts entry-source-text">
+            {e.facts.map((f) => (
+              <div key={f.label}>
+                <dt>{f.label}</dt>
+                <dd>{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        ) : (
+          <p>No submission facts are filled in for this venue yet; the entry below shows what is.</p>
+        )}
+        {e.disputes.map((d) => (
+          <p className="entry-dispute" key={d}>
+            Disputed: {d}
+          </p>
+        ))}
+        <p className="entry-meta">
+          <a href="/ai/">{TIER_LINE[e.tier]}</a>
+          {page.lastmod && <> File last changed {page.lastmod}.</>}{" "}
+          <a href={source} target="_blank" rel="noreferrer">
+            Markdown source
+          </a>{" "}
+          ·{" "}
+          <a href={ISSUES_URL} target="_blank" rel="noreferrer">
+            Report a mistake
+          </a>
         </p>
-      ))}
-      <article className="prose entry" dangerouslySetInnerHTML={{ __html: html }} />
+      </div>
+      <article className="prose entry entry-source-text" dangerouslySetInnerHTML={{ __html: html }} />
+      <section className="prose entry-about" aria-labelledby="about-this-entry">
+        <h2 id="about-this-entry">About this entry</h2>
+        <div className="entry-source-text" dangerouslySetInnerHTML={{ __html: aboutHtml }} />
+        <p className="entry-meta">
+          This page describes the venue from public sources. It is not a statement by the venue, and no venue
+          endorses this project.
+        </p>
+      </section>
       <p className="prose entry-next">
         {TOOL_LINK} · <a href={JOURNALS_PATH}>All journals and conferences</a>
       </p>
@@ -272,10 +331,12 @@ export function renderIndexPage(page: PageMeta, entries: ManifestEntry[]): strin
         <ul>
           <li>{TIER_LINE.Sourced}</li>
           <li>{TIER_LINE["AI-Researched"]}</li>
-          <li>
-            {TIER_LINE.Estimated} These pages are kept out of search results, as are the few Skeleton entries.
-          </li>
+          <li>{TIER_LINE.Estimated}</li>
         </ul>
+        <p>
+          Search engines are asked not to index the pages of Estimated and Skeleton entries, or of entries that have
+          only a few fields filled in so far. Those pages are still here and still linked.
+        </p>
         <p>
           How tiers are assigned, and what no entry records yet, is on <a href="/ai/">How it&apos;s made</a>. To
           find venues for a paper, <a href="/">describe it on the home page</a>.
