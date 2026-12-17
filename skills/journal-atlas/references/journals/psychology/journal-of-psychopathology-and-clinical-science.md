@@ -252,7 +252,7 @@ Reviewers drawn primarily from the clinical-science + psychopathology mechanism 
 - 小木虫 muchong.com — searched for JPCS/Journal of Abnormal Psychology submission threads: 0 specific results, only general submission subforum surfaced
 - 知乎 zhihu.com — searched for JPCS/Journal of Abnormal Psychology submission discussion: 0 specific results
 - Reddit r/AskAcademia (site:reddit.com) — searched for JPCS review discussion: 0 results
-- LetPub (letpub.com.cn) — Chinese-author aggregator, journalid=44427: journal metrics (IF 3.900, CiteScore 4.50, 85 articles/yr, 50 ratings) present but '平均审稿速度' (average review speed) field was empty — no contributed author reports
+- LetPub (letpub.com.cn) — Chinese-author aggregator, journalid=44427: journal metrics (IF (figure not copied), CiteScore 4.50, 85 articles/yr, 50 ratings) present but '平均审稿速度' (average review speed) field was empty — no contributed author reports
 - SciRev — scirev.org/journal/journal-of-abnormal-psychology: 3 reviews found with review-time and difficulty ratings, but acceptance/rejection-rate fields marked n/a by editor
 
 ---

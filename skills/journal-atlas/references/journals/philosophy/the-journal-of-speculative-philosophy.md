@@ -203,7 +203,7 @@
 - **ai_policy.leniency_1_5 / gate**: PSUP（Penn State University Press）與本刊均無公開的 AI/生成式 AI 使用政策頁面；搜尋僅找到常被混淆的 University of Pennsylvania Press 政策（不同機構，不可誤用）。投稿指南 PDF 全文亦無 AI 相關字句。
 - **peer_review.type**: 官網（psupress.org）、Project MUSE、Wikipedia、投稿指南 PDF 均未明確標示 single/double-blind 或 open review 字樣；僅能確認是同行評審學術季刊，無法定型其審稿型態的第一手來源。
 - **preprint.allowed**: 投稿指南 PDF 與官網均無 preprint/預印本政策段落，人文哲學類期刊常見無正式政策但本次查證未能找到任何可引用來源，故留白而非臆測。
-- **experiential.review_time_months, desk_reject_pct, acceptance_note, reviewer_culture**: SciRev 查無此刊條目（0 reviews）；小木虫、知乎、fabiaoji、Reddit r/AskAcademia 跨語言搜尋均無任何第一手投稿經驗討論——此為小眾人文哲學季刊（IF 0.21, SJR 0.149, 每年僅出四期少量文章），投稿人基數小，論壇討論量近乎不存在，非查證疏漏。
+- **experiential.review_time_months, desk_reject_pct, acceptance_note, reviewer_culture**: SciRev 查無此刊條目（0 reviews）；小木虫、知乎、fabiaoji、Reddit r/AskAcademia 跨語言搜尋均無任何第一手投稿經驗討論——此為小眾人文哲學季刊（IF (figure not copied), SJR 0.149, 每年僅出四期少量文章），投稿人基數小，論壇討論量近乎不存在，非查證疏漏。
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org)：site 搜尋無此刊條目，0 reviews/查無資料

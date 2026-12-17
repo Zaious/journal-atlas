@@ -244,7 +244,7 @@ Reviewers from SANS (Social and Affective Neuroscience Society) network. Common 
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com: 站內搜尋未命中SCAN期刊專屬投審稿討論串,僅命中站內其他期刊(如Nature Communications審稿人心得)的無關結果 — 0 relevant results
-- 知乎 zhihu.com: 命中一篇《怎樣發表學術論文:SOCIAL COGNITIVE AND AFFECTIVE NEUROSCIENCE》(zhuanlan.zhihu.com/p/643130626),但WebFetch被知乎回傳HTTP 403無法取得原文內容,僅能從Google摘要得知該文存在及IF=3.5等基本資訊,未能提取具體審稿時效/desk-reject等一手數據
+- 知乎 zhihu.com: 命中一篇《怎樣發表學術論文:SOCIAL COGNITIVE AND AFFECTIVE NEUROSCIENCE》(zhuanlan.zhihu.com/p/643130626),但WebFetch被知乎回傳HTTP 403無法取得原文內容,僅能從Google摘要得知該文存在及IF (figure not copied)等基本資訊,未能提取具體審稿時效/desk-reject等一手數據
 - fabiaoji (发表吧): 未執行獨立查詢(綜合搜尋詞未命中任何fabiaoji網域結果,判定與小木虫查詢結果重疊為0 results)
 - Reddit r/AskAcademia: WebSearch 0 results — 查無任何Reddit討論串提及此期刊
 

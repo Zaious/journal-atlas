@@ -33,8 +33,8 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | 2.9 (as displayed on https://link.springer.com/journal/10805, labelled 2025, read 2026-12-15) | |
-| **5-Year IF** | 3.0 (same page) | |
+| **Impact Factor** | See the [publisher's journal page](https://www.springer.com/journal/10805). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | |
+| **5-Year IF** | See the [publisher's journal page](https://www.springer.com/journal/10805). The five-year Impact Factor is Clarivate (JCR) subscription data and is not copied here. | |
 | **h-index** | 65 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
 | **Acceptance Rate** | *(fill manually if known)* | |

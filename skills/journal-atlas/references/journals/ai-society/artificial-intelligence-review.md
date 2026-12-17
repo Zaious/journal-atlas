@@ -34,8 +34,8 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | 18.8 (publisher, 2025) — via JournalCompass, citing the publisher website, observed 2026-12-09; LetPub lists 18.77 | 2026-12-16 |
-| **5-Year IF** | 19.1 (publisher, 2025) — via JournalCompass, observed 2026-12-09 | 2026-12-16 |
+| **Impact Factor** | See the [publisher's journal page](https://link.springer.com/journal/10462). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-12-16 |
+| **5-Year IF** | See the [publisher's journal page](https://link.springer.com/journal/10462). The five-year Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-12-16 |
 | **h-index** | 238 (OpenAlex, 2026-12-01) — via JournalCompass; LetPub lists 63 on a different basis, kept separately | 2026-12-16 |
 | **CiteScore** | 36.1 (June 2026, via LetPub) — JournalCompass, read 2026-12-16 | 2026-12-16 |
 | **Acceptance Rate** | 66% (LetPub community reports, n not stated) — via JournalCompass, citing LetPub, 2026-11-01. Crowdsourced, not a publisher figure. | 2026-12-16 |
@@ -263,7 +263,7 @@ raise the experiential score.
 
 ### Hard Blockers
 
-- A very high bar: impact factor 18.8, Q1 (rank 6/210), and a review/survey orientation — a narrow empirical paper without a state-of-the-art or survey framing is a weak fit *(community estimate)*.
+- A very high bar: a top-quartile impact factor, and a review/survey orientation — a narrow empirical paper without a state-of-the-art or survey framing is a weak fit *(community estimate)*.
 - No manuscript word limit is stated, but the abstract is limited to 150–250 words and keywords to 4–6.
 
 ### Soft Tax

@@ -245,7 +245,7 @@ Reviewers from ASA Social Psychology Section + broader sociological social-psych
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com — 站內搜尋(site:muchong.com Social Psychology Quarterly)0 相關結果,僅返回不相關的一般心理學文獻
-- 知乎 zhihu — 找到 SSCI 期刊清單提及 SPQ 分區資訊(Q3,近三年 IF 約 2.1-2.7,資料年份不詳可能已過時),但無投稿/審稿經驗第一手貼文
+- 知乎 zhihu — 找到 SSCI 期刊清單提及 SPQ 分區資訊(Q3,近三年 IF (figure not copied),資料年份不詳可能已過時),但無投稿/審稿經驗第一手貼文
 - fabiaoji.com — 站內未見 SPQ 專屬頁面(僅檢索到同類期刊如 Asian Journal of Social Psychology 的頁面),0 相關結果
 - wdcsci.com — 找到 SPQ 投稿經驗分享頁面標題,但未能取得頁面具體量化內容
 - editage.cn — 有 SPQ 投稿指南概覽文章,但為約2015年資料,缺乏審稿時長/拒稿率量化數據,僅重複官網基本資訊

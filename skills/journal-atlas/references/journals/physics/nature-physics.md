@@ -31,7 +31,7 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | 17.6 (2024 JCR) | 2026-05-17 |
+| **Impact Factor** | See the [publisher's journal page](https://www.nature.com/nphys/). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 450 | 2026-12-16 |
 | **CiteScore** | *(see Scopus)* | |

@@ -220,7 +220,7 @@ Design research + HCI practitioner-bridge community. Reviewer expectations: cros
 **AI-research finding (experiential):** LetPub 中國作者投稿經驗頁將整體錄取難度標註為「容易」，但僅基於 1 筆分享投稿經驗，樣本量極小，且該筆經驗的具體內文未能完整讀取。SciRev 上該刊尚無任何讀者評論（0 reviews），官方也未公布錄取率或退稿率數據。知乎搜尋摘要（非逐字，經 WebSearch 引擎摘要生成）指出「編輯和專家評審組審閱認真、處理速度快」，但該說法出自搜尋引擎生成的摘要而非可直接讀取的原始知乎回答全文（原頁面回傳 403，未能人工核實逐字內容），可信度中等偏低，僅供參考。 
 
 **Sources cited in this pass:**
-- WebSearch 摘要 of https://zhuanlan.zhihu.com/p/103687413 及 https://www.zhihu.com/question/325329988 （原頁 403 無法直接核實，僅搜尋引擎二手摘要：稱審稿認真、速度快，IF約1.1-1.9、JCR Q3）
+- WebSearch 摘要 of https://zhuanlan.zhihu.com/p/103687413 及 https://www.zhihu.com/question/325329988 （原頁 403 無法直接核實，僅搜尋引擎二手摘要：稱審稿認真、速度快，IF (figure not copied)、JCR Q3）
 - http://www.ijdesign.org/index.php/IJDesign (期刊首頁，近期文章列表與 CFP)
 - http://www.ijdesign.org/index.php/IJDesign/about/submissions
 - http://www.ijdesign.org/index.php/IJDesign/about/submissions (投稿類型與 Aims and Scope)

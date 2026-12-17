@@ -14,6 +14,9 @@ interface LayoutText {
   brandTag: string;
   source: string;
   sourceHint: string;
+  /** The link to the English-only entry pages; the hint says so on the Chinese side. */
+  journals: string;
+  journalsHint: string;
   switchLabel: string;
   support: string;
   supportAside: string;
@@ -29,6 +32,8 @@ export const LAYOUT: Record<Lang, LayoutText> = {
     brandTag: "Research prototype · AI-assisted",
     source: "Source",
     sourceHint: " (opens GitHub)",
+    journals: "Journals",
+    journalsHint: "",
     switchLabel: "Switch to English",
     support: SITE.supportLabel,
     supportAside: "(unlocks nothing; every feature is the same for everyone)",
@@ -83,6 +88,8 @@ export const LAYOUT: Record<Lang, LayoutText> = {
     brandTag: "研究原型 · AI 輔助",
     source: "原始碼",
     sourceHint: "（在 GitHub 開啟）",
+    journals: "期刊",
+    journalsHint: "（英文頁面）",
     switchLabel: "切換為繁體中文",
     support: "請我喝杯咖啡",
     supportAside: "（不解鎖任何功能；每個人用到的功能都一樣）",

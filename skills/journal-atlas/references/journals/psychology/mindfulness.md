@@ -224,7 +224,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - 小木蟲 muchong.com: 搜尋 'Mindfulness 期刊 正念' 未找到該期刊專屬討論串,0 直接命中
 - 知乎 zhihu: 搜尋 'Mindfulness 期刊 投稿 審稿週期' 未找到該期刊專屬文章,僅一般性審稿週期文章,0 直接命中
-- fabiaoji/sfabiao.com: 找到期刊頁面 (sfabiao.com/sci/18688527/) 但僅含期刊基本資料(影響因子4.1、年刊12期),無審稿時間/退稿率/審稿人評語等一手經驗資料
+- fabiaoji/sfabiao.com: 找到期刊頁面 (sfabiao.com/sci/18688527/) 但僅含期刊基本資料(影響因子(數字不轉錄)、年刊12期),無審稿時間/退稿率/審稿人評語等一手經驗資料
 - Reddit r/AskAcademia: 搜尋 'site:reddit.com Mindfulness journal Springer submitted review' 0 直接命中,僅返回學術文獻資料庫結果
 
 ---

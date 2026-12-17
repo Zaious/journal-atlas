@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** Submissions should be framed around Augustine himself or explicitly connect to Augustinian thought/reception, per stated scope ("while the primary focus... is Augustine himself, articles illuminating aspects of Augustinian studies more broadly conceived are also included when they contribute to the understanding of Augustine's life or thought").
+- **Framing requirement noted by AI research:** Submissions should be framed around Augustine himself or explicitly connect to Augustinian thought/reception, per stated scope: the primary focus is "Augustine himself", and broader Augustinian studies are included when they contribute to understanding Augustine's life or thought (publisher scope page, https://www.pdcnet.org/augstudies/Augustinian-Studies, seen through a search snippet).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences

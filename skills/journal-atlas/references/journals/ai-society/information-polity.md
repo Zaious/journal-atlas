@@ -34,8 +34,8 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | 2.0 (publisher figure via JournalCompass, citing the publisher website, observed 2026-12-05). The SAGE guidelines PDF says IF 1.8, 5-year IF 2.4 — conflicting publisher figures; both are recorded, not reconciled. | 2026-12-16 |
-| **5-Year IF** | 2.4 (SAGE guidelines PDF) — see the IF note above | 2026-12-16 |
+| **Impact Factor** | See the [publisher's journal page](https://journals.sagepub.com/home/ipo). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-12-16 |
+| **5-Year IF** | See the [publisher's journal page](https://journals.sagepub.com/home/ipo). The five-year Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-12-16 |
 | **h-index** | *(pending — not collected 2026-12-16)* | 2026-12-16 |
 | **CiteScore** | 3.7 (Scopus) — via JournalCompass, read 2026-12-16 | 2026-12-16 |
 | **Acceptance Rate** | *(pending — no figure found from the journal or LetPub/JournalCompass 2026-12-16)* | 2026-12-16 |
@@ -261,7 +261,7 @@ raise the experiential score.
 - Standalone IOS Press publisher-level AI policy page: none found; IOS Press AI rules appear journal-specific.
 - Article word limit in the current SAGE guidelines: none stated (only the enforced 200-word abstract limit). Legacy IOS Press guidance: academic articles "should normally not exceed 6000 words in length [including all footnotes]" — "normally" indicates a soft norm, not a hard cap (via https://content.iospress.com/journals/information-polity/27/2). Special-issue calls asked for ~8,000 words. The legacy figure is recorded here, not in the Word limit cell, so the scorer does not read it as the current limit.
 - Editorial-board roster / associate editors: not collected; the SAGE editorial-board page was not retrievable in this session (same stub-page limitation as above).
-- The SAGE guidelines PDF lists IF 1.8 while JournalCompass (citing the publisher website, observed 2026-12-05) lists IF 2.0; both figures are reported rather than reconciled.
+- The SAGE guidelines PDF and JournalCompass (citing the publisher website, observed 2026-12-05) give different impact factors. Neither figure is copied here; check the publisher's journal page.
 - Cross-language checks (小木虫 / 知乎 / fabiaoji): not run for this entry — the journal is outside the APA Journal Survey's coverage; SciRev and the author's public log are the experiential sources used.
 
 ---

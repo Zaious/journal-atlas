@@ -40,6 +40,13 @@ Checks:
   8. **Editorial statements score on its own 0-4 scale.** What an editor
      says is not what a journal does, so the score of `### Editorial
      Statements` stops at 4 and is written as N/4, never N/5.
+  9. **No Impact Factor figures.** The Journal Impact Factor is Clarivate's
+     Journal Citation Reports data, sold by subscription. Entries link to
+     the publisher's journal page, which may display it, and copy no figure:
+     not in the Impact Factor rows, not quoted from an aggregator in notes.
+ 10. **No long quotations.** A quotation of 200 characters or more fails.
+     Summarise the source in your own words, link it, and quote only the
+     few words that have to be exact.
 
 Usage:
     python lint_content.py [--json] [paths...]
@@ -436,10 +443,76 @@ def check_editorial_statements_score(content: str) -> list[str]:
     return problems
 
 
+# --- Check 9: no Impact Factor figures
+
+_IF_FIGURE = re.compile(
+    r"(?i)(?:impact factor|(?<![a-z])j?if(?![a-z])|影[響响]因子|五年期)[^|\n]{0,12}?\d+\.\d+")
+_IF_ROW = re.compile(r"^\|\s*\*\*(?:Impact Factor|5-Year IF)\*\*\s*\|\s*([^|]*)\|")
+
+
+def check_no_impact_factor_figures(content: str) -> list[str]:
+    """No Journal Impact Factor figure anywhere in an entry.
+
+    JIF is Clarivate's Journal Citation Reports data, sold by subscription;
+    the Atlas links to the publisher's journal page instead of copying it.
+    The Impact Factor rows may hold a link, a pending marker or prose, but no
+    number other than a date or one inside a URL; elsewhere, no decimal may
+    follow "impact factor", "IF", "JIF" or "影響因子" closely.
+    """
+    problems = []
+    for line in content.splitlines():
+        row = _IF_ROW.match(line)
+        if row:
+            cell = re.sub(r"\([^)]*\)|https?://\S+|\b\d{4}(?:-\d{2}){0,2}\b", "", row.group(1))
+            if re.search(r"\d", cell):
+                problems.append(f"Impact Factor row holds a figure: '{row.group(1).strip()[:60]}' — "
+                                f"link the publisher's journal page instead (JCR is subscription data)")
+            continue
+        for m in _IF_FIGURE.finditer(line):
+            problems.append(f"impact factor figure in prose: '{m.group(0)[:60]}' — drop the number "
+                            f"(JCR is subscription data)")
+    return problems
+
+
+# --- Check 10: no long quotations
+
+MAX_QUOTE_CHARS = 200
+
+
+def quotations(line: str):
+    """Quoted passages in one line. Straight double quotes pair in order
+    (first opens, second closes), outside `code`; curly quotes and 「」『』
+    pair by shape."""
+    code_free = re.sub(r"`[^`]*`", lambda m: " " * len(m.group(0)), line)
+    marks = [i for i, c in enumerate(code_free) if c == '"']
+    for a, b in zip(marks[0::2], marks[1::2]):
+        yield line[a + 1:b]
+    for opening, closing in (("“", "”"), ("「", "」"), ("『", "』")):
+        for m in re.finditer(re.escape(opening) + "([^" + closing + "]*)" + re.escape(closing), line):
+            yield m.group(1)
+
+
+def check_no_long_quotations(content: str) -> list[str]:
+    """No quotation of MAX_QUOTE_CHARS characters or more.
+
+    Entries describe what a journal's pages say; they do not reproduce them.
+    A long passage is summarised in the contributor's words with its source
+    linked, and only the phrase that must be exact stays in quotation marks.
+    """
+    problems = []
+    for line in content.splitlines():
+        for quoted in quotations(line):
+            if len(quoted) >= MAX_QUOTE_CHARS:
+                problems.append(f"quotation of {len(quoted)} characters: '{quoted[:50]}…' — summarise it, "
+                                f"link the source, quote only the words that must be exact")
+    return problems
+
+
 CHECKS = [check_uncited_high_scores, check_tier1_placeholders,
           check_ai_researched_has_signal_quality, check_no_bare_contact_addresses,
           check_experiential_score_backed, check_no_value_cell_not_read,
-          check_first_hand_items, check_editorial_statements_score]
+          check_first_hand_items, check_editorial_statements_score,
+          check_no_impact_factor_figures, check_no_long_quotations]
 
 
 def lint_file(path: str) -> list[str]:

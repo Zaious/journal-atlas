@@ -1636,3 +1636,90 @@ html:lang(zh-Hant) .faq h2 {
   margin-top: 2rem;
   font-weight: 600;
 }
+
+/* ---------- entry pages (/journals/) ---------- */
+
+.entry-meta {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.entry-meta a {
+  color: var(--accent-text);
+}
+
+.entry-dispute {
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--warn-line);
+  background: var(--warn-bg);
+  color: var(--warn-fg);
+  font-weight: 600;
+}
+
+.prose.entry {
+  margin-top: 1.2rem;
+}
+
+.prose h3,
+.prose h4 {
+  color: var(--fg-strong);
+}
+
+.prose h4 {
+  margin: 1.2rem 0 0.4rem;
+  font-size: 0.95rem;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.entry-next {
+  margin-top: 2rem;
+  font-weight: 600;
+}
+
+.nav-hint,
+.entry-tier {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.field-list {
+  columns: 2 14rem;
+}
+
+.entry-list li + li {
+  margin-top: 0.2rem;
+}
+
+.entry-head h1 {
+  margin-bottom: 0.8rem;
+}
+
+.entry-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.5rem 1.2rem;
+  margin: 0 0 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.entry-facts dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.entry-facts dd {
+  margin: 0.1rem 0 0;
+  line-height: 1.45;
+}
+
+.entry-about {
+  margin-top: 2rem;
+}

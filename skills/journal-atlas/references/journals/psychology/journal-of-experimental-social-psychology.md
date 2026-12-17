@@ -165,7 +165,7 @@
 
 - **Mandatory framing?** Yes (strong)
 - **If yes, what kind?** Manuscripts must demonstrate **experimental social-psychology contribution** meeting JESP's 10-Item Submission Checklist (community evidence: JESP 2022 — a priori power analysis, sample size determination, full reporting of all statistics).
-- **Consequences of ignoring it**: Manuscripts failing checklist face desk rejection. IF 2024: 3.99 (community evidence: editage 2026-05). ~150 articles per year, 6 issues.
+- **Consequences of ignoring it**: Manuscripts failing checklist face desk rejection. IF (figure not copied) (community evidence: editage 2026-05). ~150 articles per year, 6 issues.
 
 ### Methodological Preferences
 

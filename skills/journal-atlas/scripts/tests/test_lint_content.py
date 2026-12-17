@@ -403,3 +403,52 @@ def test_editorial_score_out_of_five_is_flagged():
 def test_editorial_score_outside_the_section_is_not_read():
     content = "**Overall signal_quality: 5/5.**\n" + _editorial("**signal_quality (0-4)**: 1/4")
     assert lint_content.check_editorial_statements_score(content) == []
+
+
+# --- check 9: no Impact Factor figures
+
+def test_impact_factor_row_with_a_figure_fails():
+    row = "| **Impact Factor** | 3.4 (2024 JCR) | 2026-05-17 |\n"
+    assert lint_content.check_no_impact_factor_figures(row)
+
+
+def test_impact_factor_row_with_a_link_and_date_passes():
+    row = ("| **Impact Factor** | See the [publisher's journal page](https://link.springer.com/journal/10805). "
+           "The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-12-16 |\n")
+    assert not lint_content.check_no_impact_factor_figures(row)
+
+
+def test_pending_impact_factor_row_passes():
+    row = "| **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |\n"
+    assert not lint_content.check_no_impact_factor_figures(row)
+
+
+def test_impact_factor_figure_in_prose_fails():
+    assert lint_content.check_no_impact_factor_figures("- LetPub: IF 2.67, Q3\n")
+    assert lint_content.check_no_impact_factor_figures("- 僅含期刊基本資料(影響因子4.1、年刊12期)\n")
+    assert lint_content.check_no_impact_factor_figures("- 僅由摘要得知該文存在及IF=3.5等基本資訊\n")
+
+
+def test_prose_without_a_figure_passes():
+    assert not lint_content.check_no_impact_factor_figures("- LetPub: IF (figure not copied), Q3; if 2 reviewers agree\n")
+
+
+# --- check 10: no long quotations
+
+def test_long_quotation_fails():
+    line = '- Scope: "' + "word " * 45 + '" (https://example.org)\n'
+    assert lint_content.check_no_long_quotations(line)
+
+
+def test_text_between_two_short_quotes_is_not_a_quotation():
+    line = '- It says "short one" and then ' + "plain words " * 30 + 'before "another short one".\n'
+    assert not lint_content.check_no_long_quotations(line)
+
+
+def test_long_cjk_quotation_fails():
+    assert lint_content.check_no_long_quotations("- 頁面寫道「" + "很長的引文" * 45 + "」\n")
+
+
+def test_quote_marks_inside_code_are_ignored():
+    line = '- regex `"' + "x" * 250 + '"` counted\n'
+    assert not lint_content.check_no_long_quotations(line)

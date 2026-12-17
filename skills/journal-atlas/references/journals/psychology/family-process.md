@@ -224,7 +224,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - muchong.com (小木虫) journal.php?jid=284 — page fetched but contained only generic portal/navigation elements, no Family Process-specific review-experience thread found
 - zhihu.com (知乎) — search surfaced only a general SSCI family-journals list article (zhuanlan.zhihu.com/p/565849033), no dedicated discussion thread on Family Process submission experience found
-- letpub.com.cn (Chinese author submission-experience aggregator) — page fetched: shows Impact Factor 2.16 (2025-2026), CiteScore 4.90, LetPub rating 7.1/10 from 50 evaluations, and lists recent Chinese-author publications (e.g. diabetes distress/parent-child dyads study); no quantitative review-time or desk-reject figures were rendered in the fetched content
+- letpub.com.cn (Chinese author submission-experience aggregator) — page fetched: shows impact factor (figure not copied), CiteScore 4.90, LetPub rating 7.1/10 from 50 evaluations, and lists recent Chinese-author publications (e.g. diabetes distress/parent-child dyads study); no quantitative review-time or desk-reject figures were rendered in the fetched content
 - reddit.com r/AskAcademia — targeted search for "Family Process journal reddit AskAcademia review experience" returned 0 results
 
 ---

@@ -23,6 +23,9 @@
  *   T3, T6                  no email address in the pages unless site.ts sets
  *                           one; no wording that claims human verification
  *   O4                      internal links and #fragments resolve
+ *   (entry pages)           the generated /journals/ pages: the same head and
+ *                           frame rules, English-only hreflang, no script at all,
+ *                           noindex exactly for Estimated and Skeleton entries
  */
 import { readFile, readdir } from "node:fs/promises";
 import { dirname, extname, join, relative } from "node:path";
@@ -137,6 +140,15 @@ const FORBIDDEN_CLAIMS = /human[- ]verified|expert[- ]reviewed|peer[- ]reviewed 
 // The same rule in Chinese. It matches a claim that a person verified or reviewed
 // something, not the sentences that deny it ("未記錄任何人工複核", "不會呈現為已驗證").
 const FORBIDDEN_CLAIMS_ZH = /(已|經|由)(經)?(人工|人類|專家|編輯|學者)(驗證|審查|審核|複核|檢查|校對)|人工驗證|專家審查|專家驗證|經過驗證的人工/;
+// An entry's own text may deny verification ("not human-verified") and describe
+// the venue's review ("double-anonymous, peer reviewed by two reviewers"); the
+// rule is about the site claiming that a person checked an entry. Inside an
+// entry, denials are removed before the check and "peer reviewed by" is the
+// venue's process, not a claim about the entry.
+const NEGATED = /\b(?:not|no|never|nor|without|un)[- ](?:yet[- ])?(?:been[- ])?(?:human[- ]verified|expert[- ]reviewed|verified by (?:a |an )?(?:human|expert|editor|scholar))/gi;
+const ENTRY_FORBIDDEN = /human[- ]verified|expert[- ]reviewed|verified by (a |an )?(human|expert|editor|scholar)/i;
+/** English-only generated pages every language may link to (site.ts JOURNALS_PATH). */
+const EN_ONLY_PREFIX = "/journals/";
 const THIRD_PARTY_CODE = /adsbygoogle|googlesyndication|doubleclick|posthog|gtag\(|google-analytics|googletagmanager|cloudflareinsights|plausible\.io|hotjar|mixpanel/i;
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}/;
 
@@ -238,7 +250,7 @@ async function checkPages({ PAGES, SITE, absoluteUrl, LANG_TAG, LANGS, DEFAULT_L
     for (const [tag, href] of html.matchAll(/<a [^>]*href="(\/[^"]*)"/g)) {
       const [path, frag] = decode(href).split("#");
       // A page links to its own language's pages; only the language switch crosses over.
-      if (!/class="lang-switch"/.test(tag) && !/^\/(assets|favicon)/.test(path) && langOfPath(path) !== page.lang) {
+      if (!/class="lang-switch"/.test(tag) && !/^\/(assets|favicon)/.test(path) && !path.startsWith(EN_ONLY_PREFIX) && langOfPath(path) !== page.lang) {
         fail(where, `links to ${href}, a page in the other language (only the language switch may)`);
       }
       const target = PAGES.find((p) => p.path === path);
@@ -288,21 +300,97 @@ async function checkPages({ PAGES, SITE, absoluteUrl, LANG_TAG, LANGS, DEFAULT_L
   return pageHtml;
 }
 
+/** A file, or a directory page (its index.html), as Pages would serve it. */
 async function exists(p) {
-  try {
-    await readFile(p);
-    return true;
-  } catch {
-    return false;
+  for (const f of [p, join(p, "index.html")]) {
+    try {
+      await readFile(f);
+      return true;
+    } catch {
+      // try the next form
+    }
+  }
+  return false;
+}
+
+// ---------- generated entry pages ----------
+
+/**
+ * The /journals/ pages prerender.js builds from the knowledge base. Same head
+ * and frame rules as the pages above; on top of that they must ship no script
+ * at all, name only English and x-default as alternates, and be noindex exactly
+ * when prerender listed them so (Estimated and Skeleton entries). The entry's
+ * text is the knowledge base's, so the email rule applies to the frame only,
+ * and the verification rule inside the entry allows denials (see NEGATED).
+ */
+async function checkGenerated({ PAGES, absoluteUrl }, generated) {
+  const titles = new Map(PAGES.map((p) => [p.title, p.path]));
+  if (!generated.some((p) => p.path === EN_ONLY_PREFIX)) fail(EN_ONLY_PREFIX, "the entry index was not generated");
+  for (const page of generated) {
+    const where = page.path;
+    const need = (cond, msg) => cond || fail(where, msg);
+    const file = join(DIST, page.path, "index.html");
+    if (!(await exists(file))) {
+      fail(where, "listed by prerender but not written");
+      continue;
+    }
+    const html = await read(file);
+    need(html.includes('<html lang="en"'), 'missing <html lang="en">');
+    need((html.match(/<h1[\s>]/g) ?? []).length === 1, "needs exactly one <h1>");
+    need(/<main id="main"/.test(html) && /class="skip" href="#main"/.test(html), "missing <main> or the skip link");
+    need(!/<script(?![^>]*type="application\/ld\+json")[^>]*>/.test(html), "ships a script; entry pages run nothing in the browser");
+    need(!/<style[\s>]/.test(html) && !/\sstyle="/.test(html), "inline style (the CSP blocks it)");
+    const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "");
+    need(title === page.title && title.length > 0 && title.length <= 70, `title "${title}" (1-70, as listed)`);
+    if (titles.has(title)) fail(where, `title duplicates ${titles.get(title)}`);
+    titles.set(title, where);
+    const description = decode(meta(html, "name", "description") ?? "");
+    need(description.length >= 50 && description.length <= 200, `description length ${description.length} (50-200)`);
+    need(html.includes(`<link rel="canonical" href="${absoluteUrl(page.path)}"`), "canonical is not the page's own URL");
+    need(/noindex/.test(meta(html, "name", "robots") ?? "") === page.noindex, `robots meta disagrees with noindex=${page.noindex}`);
+    const alternates = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => `${m[1]} ${m[2]}`);
+    const wantAlt = page.noindex ? [] : [`en ${absoluteUrl(page.path)}`, `x-default ${absoluteUrl(page.path)}`];
+    need(JSON.stringify(alternates) === JSON.stringify(wantAlt), `hreflang ${alternates.join(", ") || "none"}; expected ${wantAlt.join(", ") || "none"}`);
+    for (const [, body] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      try {
+        need(JSON.parse(body)["@context"] === "https://schema.org", "JSON-LD @context is not schema.org");
+      } catch (e) {
+        fail(where, `JSON-LD does not parse: ${e.message}`);
+      }
+    }
+    for (const [tag] of html.matchAll(/<(?:img|iframe|source|link)\b[^>]*>/g)) {
+      const rel = tag.match(/rel="([^"]*)"/)?.[1] ?? "";
+      if (tag.startsWith("<link") && /canonical|alternate/.test(rel)) continue;
+      if (/\b(?:src|href)="(https?:)?\/\/[^"]*"/.test(tag)) fail(where, `third-party resource: ${tag.slice(0, 120)}`);
+    }
+    need(!THIRD_PARTY_CODE.test(html), "analytics or ad code found");
+    // Entry text sits in elements marked entry-source-text (the facts list,
+    // the entry, the provenance note); everything else is the site's own words.
+    const sourceParts = [...html.matchAll(/<(article|dl|div)\b[^>]*class="[^"]*\bentry-source-text\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2]);
+    need(sourceParts.length >= (page.path === EN_ONLY_PREFIX ? 0 : 2), "entry text is not marked entry-source-text");
+    const article = sourceParts.join(" ");
+    const frame = textOf(sourceParts.reduce((h, part) => h.replace(part, " "), html));
+    need(!FORBIDDEN_CLAIMS.test(frame) && !FORBIDDEN_CLAIMS_ZH.test(frame), `the page frame claims human verification: "${frame.match(FORBIDDEN_CLAIMS)?.[0] ?? frame.match(FORBIDDEN_CLAIMS_ZH)?.[0]}"`);
+    const entryText = textOf(article).replace(NEGATED, " ");
+    need(!ENTRY_FORBIDDEN.test(entryText) && !FORBIDDEN_CLAIMS_ZH.test(entryText), `the entry claims human verification: "${entryText.match(ENTRY_FORBIDDEN)?.[0] ?? entryText.match(FORBIDDEN_CLAIMS_ZH)?.[0]}"`);
+    const email = frame.match(EMAIL)?.[0];
+    if (email && email !== SITE_EMAIL) fail(where, `an email address is visible outside the entry: ${email}`);
+    for (const [, href] of html.matchAll(/<a [^>]*href="(\/[^"#]*)(?:#[^"]*)?"/g)) {
+      const path = decode(href);
+      if (path !== "/" && !(await exists(join(DIST, path)))) fail(where, `link to ${path} does not resolve`);
+    }
+    for (const [, frag] of html.matchAll(/<a [^>]*href="#([^"]+)"/g)) {
+      if (!html.includes(`id="${decode(frag)}"`) && !html.includes(`id="${frag}"`)) fail(where, `link #${frag}: no such id on the page`);
+    }
   }
 }
 
 // ---------- crawler files ----------
 
-async function checkCrawlerFiles({ PAGES, SITE, absoluteUrl, LANGS }) {
+async function checkCrawlerFiles({ PAGES, SITE, absoluteUrl, LANGS }, generated) {
   const sitemap = await read(join(DIST, "sitemap.xml"));
   const locs = [...sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1]);
-  const want = PAGES.filter((p) => !p.noindex).map((p) => absoluteUrl(p.path));
+  const want = [...PAGES, ...generated].filter((p) => !p.noindex).map((p) => absoluteUrl(p.path));
   if (JSON.stringify([...locs].sort()) !== JSON.stringify([...want].sort())) {
     fail("sitemap.xml", `lists ${locs.join(", ")}; the indexable pages are ${want.join(", ")}`);
   }
@@ -313,7 +401,9 @@ async function checkCrawlerFiles({ PAGES, SITE, absoluteUrl, LANGS }) {
   for (const [block] of sitemap.matchAll(/<url>[\s\S]*?<\/url>/g)) {
     const loc = block.match(/<loc>([^<]*)<\/loc>/)?.[1];
     const links = [...block.matchAll(/<xhtml:link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)];
-    if (links.length !== LANGS.length + 1) fail("sitemap.xml", `${loc} lists ${links.length} language alternates, needs ${LANGS.length + 1}`);
+    const enOnly = loc.startsWith(absoluteUrl(EN_ONLY_PREFIX));
+    const needLinks = enOnly ? 2 : LANGS.length + 1;
+    if (links.length !== needLinks) fail("sitemap.xml", `${loc} lists ${links.length} language alternates, needs ${needLinks}`);
     if (!links.some((m) => m[2] === loc)) fail("sitemap.xml", `${loc} does not list itself among its alternates`);
   }
 
@@ -325,7 +415,7 @@ async function checkCrawlerFiles({ PAGES, SITE, absoluteUrl, LANGS }) {
   const llms = await read(join(DIST, "llms.txt"));
   if (!llms.startsWith("# ")) fail("llms.txt", "must start with an H1");
   for (const [, url] of llms.matchAll(/\]\((https:\/\/[^)]+)\)/g)) {
-    if (url.startsWith(SITE.url) && !PAGES.some((p) => absoluteUrl(p.path) === url)) fail("llms.txt", `${url} is not a page of this site`);
+    if (url.startsWith(SITE.url) && ![...PAGES, ...generated].some((p) => absoluteUrl(p.path) === url)) fail("llms.txt", `${url} is not a page of this site`);
   }
 
   // Link previews per language, and the downloadable share cards the home
@@ -459,9 +549,12 @@ async function checkWorker({ SITE }, js) {
 // ---------- run ----------
 
 const ssr = await import(pathToFileURL(join(ROOT, "dist-ssr", "entry-server.js")).href);
+const SITE_EMAIL = ssr.SITE.contact.email;
+const generated = JSON.parse(await read(join(ROOT, "dist-ssr", "generated-pages.json")));
 await checkTokens();
 await checkPages(ssr);
-await checkCrawlerFiles(ssr);
+await checkGenerated(ssr, generated);
+await checkCrawlerFiles(ssr, generated);
 const { js, jsGz, cssGz } = await checkSourceAndBundle();
 await checkApiOrigin(ssr, js);
 await checkWorker(ssr, js);
@@ -471,5 +564,5 @@ if (failures.length) {
   process.exit(1);
 }
 console.log(
-  `check-site: ok (${ssr.PAGES.length} pages, JS ${(jsGz / 1024).toFixed(1)} KB gzip, CSS ${(cssGz / 1024).toFixed(1)} KB gzip)`
+  `check-site: ok (${ssr.PAGES.length} pages, ${generated.length} generated, JS ${(jsGz / 1024).toFixed(1)} KB gzip, CSS ${(cssGz / 1024).toFixed(1)} KB gzip)`
 );

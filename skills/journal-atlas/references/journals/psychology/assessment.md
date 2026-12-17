@@ -31,7 +31,7 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | 3.8 (2024 JCR) | 2026-05-17 |
+| **Impact Factor** | See the [publisher's journal page](https://journals.sagepub.com/home/asm). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | 2026-05-17 |
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 158 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |

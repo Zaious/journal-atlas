@@ -222,7 +222,7 @@
 - **ai_policy.gate specificity**: Could not confirm a PSE-specific AI-use passage distinct from Elsevier's boilerplate because sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors returned HTTP 403 on direct WebFetch; relied on WebSearch snippet of the same URL plus Elsevier's group policy page as corroboration.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫/学术之家/爱科学/haofabiao aggregator search: no dedicated 小木虫论坛 forum thread found, but Chinese SCI-aggregator sites (xueshu.com, iikx.com, haofabiao.com) yielded consistent metadata: bimonthly, IF~3.1-3.4, JCR Q1, CAS 分区2, review speed '4-8周(约9周)', not on any warning list.
+- 小木虫/学术之家/爱科学/haofabiao aggregator search: no dedicated 小木虫论坛 forum thread found, but Chinese SCI-aggregator sites (xueshu.com, iikx.com, haofabiao.com) yielded consistent metadata: bimonthly, IF (figure not copied), JCR Q1, CAS 分区2, review speed '4-8周(约9周)', not on any warning list.
 - 知乎 (Zhihu): targeted search returned no direct Zhihu discussion thread specifically about this journal's review process; only the same Chinese aggregator sites resurfaced.
 - LetPub (fabiao/期刊投稿经验分享, closest Chinese analog to 小木虫 experience-sharing): journalid=7005 page fetched directly — crowd tag '偏慢,4-8周' for speed, '较易' (relatively easy) for average acceptance ratio; page states 6 peer experience-share comments exist but individual comment text was not rendered in the fetch, so no verbatim quotes captured; submission tracker showed 7 users 'considering' but 0 confirmed submitted/published at time of check.
 - Reddit r/AskAcademia: WebSearch for site-specific query returned 0 relevant results — no thread mentioning this journal by name.

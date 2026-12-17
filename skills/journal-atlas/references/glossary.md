@@ -164,6 +164,6 @@ Open access means readers can read an article without paying. The table lists th
 ## How the Atlas records these
 
 - **Open Access > Model** in each entry describes the access model in words, usually starting with Subscription, Hybrid or Full OA. Diamond journals say "diamond" there and record the APC as $0 or none.
-- **Impact Factor**: where an entry gives a figure, it also says where the figure came from (a JCR year, the publisher's own page, or a third-party site) and when. Many entries give no figure, because JCR is a subscription product. Some give the OpenAlex 2-year mean citedness instead, marked as not comparable to a JCR Impact Factor.
+- **Impact Factor**: entries give no figure, because JCR is a subscription product. Where an entry has looked, it links the publisher's journal page, which often displays the current figure. Some entries give the OpenAlex 2-year mean citedness instead, marked as not comparable to a JCR Impact Factor. The content lint fails on an Impact Factor figure anywhere in an entry.
 - **Quartile**: check whether it is a JCR or a Scimago quartile before comparing two journals.
 - Metric figures carry a retrieval date. A figure without a date or source should not be treated as current.

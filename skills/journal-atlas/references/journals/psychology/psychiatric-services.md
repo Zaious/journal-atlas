@@ -223,7 +223,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com — searched '"Psychiatric Services" 小木虫 投稿 审稿'; no dedicated muchong thread surfaced in results, only a LetPub listing page and generic muchong forum index pages — effectively 0 usable results from muchong itself
-- LetPub (letpub.com.cn, Chinese SCI-submission aggregator) — YIELDED DATA: IF 3.09, 2区, review cycle '3-8 weeks' rated fast 9.7/10, acceptance described as '容易' (easy), ~147 articles/year, no OA
+- LetPub (letpub.com.cn, Chinese SCI-submission aggregator) — YIELDED DATA: IF (figure not copied), 2区, review cycle '3-8 weeks' rated fast 9.7/10, acceptance described as '容易' (easy), ~147 articles/year, no OA
 - 知乎 zhihu — not separately queried beyond general searches; no zhihu-specific result appeared in any search performed, 0 results
 - fabiaoji (ifabiao.com) — appeared only as an unrelated journal listing (Journal of Psychosocial Nursing) in search results, 0 results specific to Psychiatric Services
 - Reddit r/AskAcademia — searched directly; 'No links found' / no relevant Reddit thread surfaced, 0 results
