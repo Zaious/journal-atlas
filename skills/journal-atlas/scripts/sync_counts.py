@@ -52,6 +52,13 @@ MARKER = re.compile(r"<!--n:([a-z_]+)-->(.*?)<!--/n-->")
 # conferences/data-mining gives entries_conferences_data_mining.
 FOLDER_METRICS = ("entries", "sourced", "estimated", "ai", "first_hand")
 
+# The README's concentration sentence ("N% of the corpus (n of total)") was
+# typed by hand and went stale with every batch of new entries (seven manual
+# fixes before it became a marker). Same folders as `core_fields` in
+# demo/backend/main.py; test_frontend_and_readme_report_the_same_concentration
+# fails if the two disagree.
+CORE_FOLDERS = ("psychology", "philosophy", "hci", "conferences/hci", "cognitive-science")
+
 
 def folder_key(folder: str) -> str:
     return folder.replace("/", "_").replace("-", "_")
@@ -102,8 +109,12 @@ def compute() -> dict[str, int]:
     for rel in folders():
         for metric in FOLDER_METRICS:
             per_folder.setdefault(f"{metric}_{folder_key(rel)}", 0)
+    total = sum(tiers.values())
+    core = sum(per_folder[f"entries_{folder_key(f)}"] for f in CORE_FOLDERS)
     return dict(per_folder) | {
-        "total": sum(tiers.values()),
+        "core": core,
+        "core_pct": round(core / total * 100) if total else 0,
+        "total": total,
         "journals": kind["journal"],
         "conferences": kind["conference"],
         "journal_fields": len(fields),

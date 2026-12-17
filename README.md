@@ -495,7 +495,7 @@ cited per-claim research, not a person's verification; see
 **First-hand reports: <!--n:first_hand-->15<!--/n--> of <!--n:total-->502<!--/n--> entries**, <!--n:first_hand_public_log-->15<!--/n--> of them with a report quoted from an author's own public submission log. The last column counts entries carrying a first-hand account of a submission or review: a line under `### First-hand reports`, marked `via: contributor` when the reporter wrote it here or `via: public log <URL>` when it is quoted from a log the author keeps in public, or one of the older markers `personal experience YYYY`, `contributed by @handle`, `confirmed by personal experience`. Nobody here has checked either kind; `python skills/journal-atlas/scripts/coverage_by_tier.py` prints the same count per tier.
 
 Four adjacent fields — psychology, philosophy, HCI, cognitive science — are
-**74% of the corpus (370 of 499)**. Everything else is a thin, deliberately
+**<!--n:core_pct-->74<!--/n-->% of the corpus (<!--n:core-->371<!--/n--> of <!--n:total-->502<!--/n-->)**. Everything else is a thin, deliberately
 chosen sample of the venues an author in those fields might reach toward: the
 five general-science megajournals, the five general-medicine journals, the major
 ML/NLP conferences. They are landmarks, not coverage.

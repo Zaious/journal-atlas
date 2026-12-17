@@ -113,6 +113,8 @@ def test_frontend_and_readme_report_the_same_concentration():
     drift this project exists to argue against, so the one place a number is
     still typed -- the README -- is checked against the corpus."""
     readme = (Path(__file__).resolve().parents[3] / "README.md").read_text(encoding="utf-8")
+    # The figures are sync_counts markers (<!--n:key-->value<!--/n-->); compare the rendered text.
+    readme = re.sub(r"<!--/?n(?::[a-z0-9_]+)?-->", "", readme)
     body = main.compute_coverage()
     core = [f for f in body["fields"] if f["field"] in body["core_fields"]]
     pct = round(sum(f["total"] for f in core) / body["total"] * 100)
