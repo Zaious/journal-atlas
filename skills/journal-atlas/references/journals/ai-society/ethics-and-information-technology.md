@@ -7,7 +7,7 @@
 > **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 supported and 1 partial of 12 sampled pairs over two independent rounds. No first-hand human reports; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 supported and 1 partial of 12 sampled pairs over two independent rounds. No first-hand human reports at that pass; one has since been added (2026-12-16), quoted from an author's public submission log; not human-verified.
 
 ---
 
@@ -278,7 +278,7 @@ raise the experiential score.
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-07-02, aims 2026-07-26, so close to the live site; editors page copy 2023-06-12 and possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 65.4% abstract coverage over 347 records, so counts are lower bounds; no received dates, so no acceptance-time figure); experiential 1/5 (journal median only, APA Journal Survey n=13 from 2009 to 2023, SciRev n=0, LetPub 2 reviews without values or text, no first-hand reports).
+**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-07-02, aims 2026-07-26, so close to the live site; editors page copy 2023-06-12 and possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 65.4% abstract coverage over 347 records, so counts are lower bounds; no received dates, so no acceptance-time figure); experiential 1/5 (journal median only, APA Journal Survey n=13 from 2009 to 2023, SciRev n=0, LetPub 2 reviews without values or text, no first-hand reports at that pass; one public-log report added 2026-12-16, see First-hand reports).
 
 **Method note:** the live OpenAlex API was out of budget on 2026-11-23 (HTTP 429, daily budget used). All keyword counts therefore use Crossref-deposited records, not OpenAlex. The spine snapshot of 2026-07-13 supplies the OpenAlex-derived metrics. Counts come from regex matching on title plus abstract; some families are broad (for example the "environment" and "power" patterns were noisy and are not used in the tables, and the military row uses a stricter pattern than the general war family because "defence" and "defense" also occur as argument words).
 
@@ -372,3 +372,4 @@ raise the experiential score.
 | 2026-12-16 | Added Editorial Statements (2/4), AI policy split journal/publisher (journal page silent; publisher default only) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, withdrawn by author, index-only, see First-hand reports note) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |
