@@ -15,7 +15,8 @@ ledgers and the entries consistent.
 One CSV file per source, named `YYYY-MM-DD-<reporter-or-source>.csv`
 (UTF-8, comma-separated, quote a field that contains a comma). One row per
 submission, including submissions to journals that are not in the Atlas.
-Copy what the source says. Do not summarise, rate or infer.
+Copy what the source says. Do not summarise, rate or infer; the one
+exception is marking two rows as one submission, under the rules below.
 
 Header, exactly:
 
@@ -36,6 +37,38 @@ reporter,source_url,paper,journal_name,entry,submission_id,submitted,outcome,dec
 | `decided` | `YYYY-MM-DD` of that decision, or blank. A date the source gives for something else (a submission, a later step) does not go here. |
 | `notes` | Anything the source says that a reader needs, e.g. `index row only, no paper page`. |
 
+## Two rows, one submission
+
+A source sometimes lists the same submission twice, for example under an
+early label and again under a later, longer title. Both rows stay in the
+ledger, because both are what the source says. The later one is marked so
+it is not counted twice. This marker is the only inference a ledger may
+record, and it has rules.
+
+**Form.** The `notes` cell of the row not to be counted starts with
+`same submission as <paper>: ` followed by the evidence, e.g.
+`same submission as Paper 06: same journal; title extends Paper 06's; no paper page or submission ID of its own; index lists Paper 06 as "Developmental Submission - Summary Archived"`.
+Anything the cell held before goes after the evidence.
+
+**When it may be used.** All of these hold:
+
+1. Same reporter and same journal as the row it points to.
+2. The source gives the marked row no submission ID, or the same one. Two
+   different IDs are two submissions, whatever the titles say.
+3. The evidence names what in the source links the two: a shared or
+   extended title, a missing paper page or ID, the source's own label for
+   one of them. "Probably the same" without a reason is not evidence.
+4. It points to the row that is counted. A marked row never points to
+   another marked row.
+
+**Who decides.** A research pass may propose a marker; the pull request
+that adds it says so in its description, and the maintainer accepts or
+rejects it at review. Where the evidence is weaker than the rules above,
+leave both rows counted and say in the PR description why they might be one.
+
+**In the entry.** The report line counts the submission once. Its `notes`
+names both labels, so a reader can find either row in the source.
+
 ## What the check enforces
 
 * Every row has a reporter, an https source, a journal name and an outcome;
@@ -46,3 +79,7 @@ reporter,source_url,paper,journal_name,entry,submission_id,submitted,outcome,dec
 * Rows whose entry has no line yet are listed as pending. They do not fail
   CI, so a ledger can be merged before the entries are written;
   `check_inbox.py --strict` makes them fail.
+* A `same submission as <paper>:` row is not counted. CI fails when the
+  marker matches no row or more than one row of the same reporter and
+  journal, points to a marked row, joins two different submission IDs, or
+  has nothing after the colon.
