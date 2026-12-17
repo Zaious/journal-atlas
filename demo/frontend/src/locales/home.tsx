@@ -159,7 +159,7 @@ export interface HomeText {
 
 export const HOME: Record<Lang, HomeText> = {
   en: {
-    kicker: "Open-source agent skill · Free",
+    kicker: "Free journal finder · Open source",
     heroTitle: "Where your paper fits, and how sure we are.",
     heroSub:
       "Describe your paper. Journal Atlas ranks journals and conferences from an open knowledge base and shows, for each one, how much of what it says is evidenced. No account, no install.",
@@ -472,7 +472,7 @@ export const HOME: Record<Lang, HomeText> = {
   },
 
   "zh-Hant": {
-    kicker: "開源 agent skill · 免費",
+    kicker: "免費選期刊工具 · 開源",
     heroTitle: "你的論文該投哪裡，以及我們有多確定。",
     heroSub:
       "描述你的論文。Journal Atlas 從一份開放知識庫排出期刊與研討會，並為每一個標示它所說的內容有多少有證據。免註冊、免安裝。",

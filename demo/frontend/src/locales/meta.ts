@@ -20,9 +20,9 @@ export interface PageText {
 export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
   en: {
     home: {
-      title: "Journal Atlas: journal fit with the evidence shown",
+      title: "Journal Atlas: free journal finder that shows its evidence",
       description:
-        "Describe your paper and get journal and conference candidates scored against an open knowledge base. Every result shows how well each entry is evidenced.",
+        "Not sure where to submit? Paste an abstract to get journal and conference candidates, each showing how well it is evidenced. Free, open source, no account.",
     },
     about: {
       title: "About Journal Atlas",
@@ -60,9 +60,9 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
   },
   "zh-Hant": {
     home: {
-      title: "Journal Atlas：附上證據程度的期刊適配建議",
+      title: "Journal Atlas：論文投稿期刊推薦，附上證據程度",
       description:
-        "描述你的論文，即可取得依開放知識庫評分的期刊與研討會候選；每筆結果都標示該條目的證據程度。",
+        "不知道論文該投哪本期刊？貼上摘要，取得期刊與研討會候選，每筆都標示證據程度。免費、開源、免註冊。",
     },
     about: {
       title: "關於 Journal Atlas",
