@@ -7,7 +7,7 @@
 > **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports at that pass; one has since been added (2026-12-16), quoted from an author's public submission log; not human-verified.
 
 ---
 
@@ -206,7 +206,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Not observable for reviewers. The board page lists 47 people: 1 Editor-in-Chief, 5 associate editors and 41 board members, in 17 countries, 19 of them in the United Kingdom | https://link.springer.com/journal/42438/editors (read and counted by hand 2026-11-23) |
-| **Reviewer competence variance** | Blank. The only first-hand report is one SciRev review, which rates report quality 5.0 of 5.0 and the difficulty of comments 5.0 of 5.0, n = 1 | https://scirev.org/journal/postdigital-science-and-education/ |
+| **Reviewer competence variance** | Blank. The only first-hand report on reviewing is one SciRev review (the public-log report under First-hand reports records a transfer and retirement, no review), which rates report quality 5.0 of 5.0 and the difficulty of comments 5.0 of 5.0, n = 1 | https://scirev.org/journal/postdigital-science-and-education/ |
 | **Quantitative mindset bias on qualitative work?** | Blank. No source; abstract counts show interviews and qualitative work are common here (22 and 13 of 164 abstracts) but say nothing about reviewer attitudes | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | 47 board members, mainly at universities in the UK, US, Australia and Northern Europe (counted from the same page). Review model: double-blind; at least two reviewers are invited for Research Articles; special-issue papers follow the same process and a guest editor who authors a paper does not handle its review | https://link.springer.com/journal/42438/editors ; https://link.springer.com/journal/42438/submission-guidelines |
 
@@ -332,3 +332,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, transferred in 2026-07-03, retired 2026-07-05) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |

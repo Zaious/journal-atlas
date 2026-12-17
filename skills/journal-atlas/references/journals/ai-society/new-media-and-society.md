@@ -7,7 +7,7 @@
 > **Last verified**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 of 11 sampled pairs supported over two independent rounds. No first-hand human reports at that pass; one has since been added (2026-12-16), quoted from an author's public submission log; not human-verified.
 
 ---
 
@@ -346,3 +346,4 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, under consideration since 2026-05-25) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Corrected the evidence banner, which still said there were no first-hand reports | AI-assisted (maintainer-directed) |

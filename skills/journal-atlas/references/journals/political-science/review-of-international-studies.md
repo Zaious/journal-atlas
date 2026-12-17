@@ -7,7 +7,7 @@
 > **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; wording slips corrected afterwards. No first-hand human reports; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; wording slips corrected afterwards. No first-hand human reports at that pass; one has since been added (2026-12-17), quoted from an author's public submission log; not human-verified.
 
 ---
 
@@ -247,9 +247,21 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Funding and permissions** | Funding and competing-interests declarations at the back of the manuscript; the corresponding author supplies an ORCID (submitting-your-materials page) |
 | **Prior publication** | A manuscript must not be under consideration, accepted or in press elsewhere unless all parties agree; a working paper or NGO report must be disclosed (preparing-your-materials page) |
 
+### First-hand reports
+
+> *Optional — leave the section out when there is nothing.* One line per
+> person who submitted to or reviewed for this venue and reported it,
+> with the year. One reporter is one line: several submissions go in
+> `submissions: N`. `via` is `contributor` when the reporter writes it
+> here, or `public log <URL>` when it is quoted from a submission log the
+> author keeps in public. More detail goes in further `| key: value`
+> fields on the same line.
+
+- year: 2026 | role: author | outcome: rejected with comments | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/09_verification_attribution_credibility.html | public: yes | submissions: 2 | verified: no | notes: same paper both times; submitted 2026-03-19 (RIS-2026-0183), rejected with comments 2026-03-23; submitted again 2026-03-25 (ID 269855889), rejected with comments, decision date not given
+
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**signal_quality (0-5)**: overall 3. Per layer: Crossref counts (methods, topics by wording, authors) 4 (abstract coverage 81.9%; no country data); journal-specific policies and guidelines 4 (Cambridge Core pages read live, HTTP 200, 2026-11-23); editorial board 4 (full list counted from the live page); experiential layer 0 (SciRev has 0 reviews; no forum posts found).
+**signal_quality (0-5)**: overall 3. Per layer: Crossref counts (methods, topics by wording, authors) 4 (abstract coverage 81.9%; no country data); journal-specific policies and guidelines 4 (Cambridge Core pages read live, HTTP 200, 2026-11-23); editorial board 4 (full list counted from the live page); experiential layer 0 (SciRev has 0 reviews; no forum posts found). Since then one public-log report (two submissions, 2026-12-17) has been added under First-hand reports.
 
 **Sources cited across this entry:**
 - Cambridge Core pages, all read live on 2026-11-23: https://www.cambridge.org/core/journals/review-of-international-studies (home), and under /information/: about-this-journal, about-this-journal/journal-metrics, about-this-journal/why-choose-this-journal, editorial-board, author-instructions/preparing-your-materials, author-instructions/submitting-your-materials, author-instructions/fees-and-pricing, peer-review-information/review-process, journal-policies/open-access-options, journal-policies/publishing-ethics, journal-policies/research-transparency
@@ -350,3 +362,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-17 | Added first-hand report via public log (Frank C. Gahl, 2 submissions of one paper, both rejected with comments); banner and signal note updated | AI-assisted (maintainer-directed) |

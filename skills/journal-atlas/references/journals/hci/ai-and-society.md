@@ -293,7 +293,7 @@ raise the experiential score.
 
 **Fields with no evidence:**
 - Acceptance and desk-rejection rates: not published; SciRev has n/a for immediate rejection.
-- Reviewer culture: no first-hand source beyond the single SciRev review.
+- Reviewer culture: no first-hand source beyond the single SciRev review; the public-log report under First-hand reports records desk rejections only, with no reviewer comments.
 - Review time: the journal's 3-day median and the SciRev 52.1-week report (n=1) cannot be reconciled with each other; neither is a stable estimate.
 - APC: the OpenAlex figure (3190 USD) and the earlier 2,890 USD differ; the Springer APC list was not read.
 - OpenAlex `works` keyword counts: the free daily budget was exhausted (HTTP 429, retry after about 26,800 s); Crossref replaced them.
@@ -369,3 +369,4 @@ raise the experiential score.
 | 2026-12-16 | Pilot batch 1 bake-in: LetPub count of 2 verified at the direct source 2026-12-16; APA Journal Survey n=1 noted as a dated check only; experiential signal_quality 1/5 → 2/5 (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — isolated single reports, no source kind with n≥5) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added Editorial Statements (3/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: note added that Paper 03's early path included AI & Society but is not counted (no submission ID, date or decision on the log); count stays at 3 | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-17 | Reviewer-culture blank now notes that the public-log report records desk rejections only | AI-assisted (maintainer-directed) |
