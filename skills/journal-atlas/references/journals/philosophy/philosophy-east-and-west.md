@@ -4,7 +4,7 @@
 
 # Philosophy East and West
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | peer-reviewed（官方頁面稱'peer-reviewed'；投稿要求'submit as blind PDF'，顯示至少採 blind review 之一種，但未明確聲明 single- vs double-blind） |
+| **Type** | Blind: manuscripts are sent as a blind PDF (review type not otherwise stated) ([source](https://www.uhpress.hawaii.edu/title/pew/), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Subscription: online access for subscribers through Johns Hopkins University Press and Project MUSE ([source](https://www.uhpress.hawaii.edu/title/pew/), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 6,000–9,000 total word count strongly preferred, though the journal understands this is not always possible (a preference, not a hard limit) ([source](https://www.uhpress.hawaii.edu/title/pew/), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -244,3 +244,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (preferred length), open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

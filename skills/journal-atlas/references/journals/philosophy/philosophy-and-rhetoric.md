@@ -4,7 +4,7 @@
 
 # Philosophy and Rhetoric
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Peer-reviewed; author-anonymized submission required (all self-identifying material must be stripped), consistent with double-blind review, though the publisher page does not explicitly use the label 'double-blind'. |
+| **Type** | Peer-reviewed; authors remove their names and all other self-identifying material from submissions (whether reviewers are anonymous to authors is not stated) ([source](http://www.psupress.org/journals/jnls_pr.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | No journal-specific AI policy page found for Philosophy and Rhetoric or its actual publisher Penn State University Press / Scholarly Publishing Collective (scholarlypublishingcollective.org/psup/p-n-r/about returned HTTP 403, could not be verified). The only concrete publisher-level generative-AI policy found via search belongs to a DIFFERENT press with a similarly named brand — University of Pennsylvania Press (pennpress.org) — not Penn State University Press which actually publishes this journal — so it is reported only as an analogous industry data point, NOT as this journal's verified policy. That Penn Press policy: authors must disclose transformative generative-AI use and get editor sign-off before it is deemed acceptable; no publication accepts AI-generated work outright. Leniency and gate here are low-confidence estimates by loose analogy only. |
-| **Source URL** | https://www.pennpress.org/about/for-authors/policy-on-the-use-of-artificial-intelligence/ |
+| **Summary** | Publisher-wide (Penn State University Press): AI technology may support scholarly work but may not replace human credit, responsibility, judgment, or authorship; the policy takes effect 1 January 2027 and applies to projects contracted on or after that date ([source](https://www.psupress.org/about/AI_policy.html), read 2026-12-18) |
+| **Source URL** | https://www.psupress.org/about/AI_policy.html |
 
 ### Preprint Policy
 
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Subscription; no open access option stated on the journal page ([source](http://www.psupress.org/journals/jnls_pr.html), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Not to exceed 9,500 words, including text, endnotes, and works cited ([source](http://www.psupress.org/journals/jnls_pr.html), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Up to 150 words (General Criteria); the same guidelines elsewhere say 150–200 words ([source](https://www.psupress.org/Journals/SubmissionGuidelines/PhilosophyRhetoric.pdf), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -245,3 +245,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

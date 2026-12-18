@@ -4,7 +4,7 @@
 
 # Studia Logica
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 5 days (median, submission to first decision) ([source](https://link.springer.com/journal/11225), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Single anonymized ([source](https://link.springer.com/journal/11225/submission-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Springer Nature) policy, not Studia-Logica-specific: LLMs/generative AI cannot be listed as author or co-author (no accountability). Substantive use of AI/LLM tools in preparing the manuscript must be disclosed in the Methods section (or a suitable alternative section). AI-assisted copy-editing for grammar/style/tone on human-written text is explicitly exempted from disclosure. No Studia-Logica-specific AI policy page was found separate from the general Springer policy. |
-| **Source URL** | https://www.springer.com/de/editorial-policies/artificial-intelligence--ai-/25428500 |
+| **Summary** | Publisher-wide (Springer Nature): use of generative AI tools should be declared in the manuscript; AI cannot be listed as an author ([source](https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144), read 2026-12-18) |
+| **Source URL** | https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2890 USD |
+| **Model** | Hybrid (Springer Open Choice) ([source](https://link.springer.com/journal/11225/how-to-publish-with-us), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,190 / USD 3,090 / EUR 2,490 if open access is chosen ([source](https://link.springer.com/journal/11225/how-to-publish-with-us), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Typical length 8,000–10,000 words including references, footnotes, tables and figures; manuscripts should not exceed 25 pages in print (limit stated in pages) ([source](https://link.springer.com/journal/11225/submission-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -256,3 +256,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

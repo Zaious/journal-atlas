@@ -4,7 +4,7 @@
 
 # Philosophy Compass
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 102 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.86 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 61% (2025, journal-stated) ([source](https://compass.onlinelibrary.wiley.com/journal/17479991/journal-metrics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [13/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 45 days (median, submission to first decision, 2025) ([source](https://compass.onlinelibrary.wiley.com/journal/17479991/journal-metrics), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double-blind: all commissions are double-blind peer reviewed ([source](https://compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 無法直接取得 Philosophy Compass 專屬 AI 頁面(嘗試 fetch compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/forauthors.html 回傳 402 Payment Required),故以出版社 Wiley 的通用政策代入,並標註為出版社層級而非期刊專屬。Wiley 政策(2023年9月版,2025年10月更新同步至期刊平台):允許作者用生成式 AI 輔助寫作,但任何用於產出手稿內容的 AI 使用都必須明確揭露(於 Methods/Acknowledgements 等處注明工具名稱、版本、用途);僅用於拼字/文法潤飾者免揭露。禁止:把 AI 列為作者、用 AI 生成或竄改圖像/圖表/原始資料、生成未經查證的摘要/結果/結論段落。2025-10-28 新增同行評審端規定:審稿人不得將未發表手稿上傳至公開 AI 工具。整體屬「有條件允許但強制揭露」,故 gate=conditional、leniency 抓中間值 3(非全面開放也非全面禁止)。 |
-| **Source URL** | https://www.wiley.com/en-us/publish/book/resources/ai-guidelines/ |
+| **Summary** | Publisher-wide (Wiley): authors must disclose their use of AI technologies when submitting a manuscript ([source](https://authors.wiley.com/ethics-guidelines/index.html), read 2026-12-18) |
+| **Source URL** | https://authors.wiley.com/ethics-guidelines/index.html |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2630 USD |
+| **Model** | Hybrid: standard copyright agreement or open access under a Creative Commons licence, at the author's choice ([source](https://compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/forauthors.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 if the open access option is selected (journal page); the Wiley APC list (updated 12 October 2026) gives USD 3,040 / GBP 2,020 / EUR 2,520 ([journal](https://compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/fundedaccess.html); [Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | In general 3,000–5,000 words, excluding references; longer articles can be considered at the Section Editor's discretion ([source](https://compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/forauthors.html), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

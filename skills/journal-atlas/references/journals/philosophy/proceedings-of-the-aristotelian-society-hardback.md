@@ -4,7 +4,7 @@
 
 # Proceedings of the Aristotelian Society (Hardback)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Hybrid/unusual: the journal is overwhelmingly composed of INVITED papers (individuals directly invited to read a paper at the Society's fortnightly London meetings) which are NOT put through blind peer review and need not be anonymized. The only unsolicited submission category the journal reviews is 'Discussion Notes and Replies' (max 2000 words, must directly respond to a paper already published in the Proceedings or Supplementary Volume), which undergo blind refereeing with a separate anonymized cover sheet. |
+| **Type** | Blind review for unsolicited submissions (no self-identifying references); invited papers are not required to be anonymised ([source](https://academic.oup.com/aristotelian/pages/General_Instructions), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | No journal-specific AI policy page found for Proceedings of the Aristotelian Society (unlike some OUP journals, e.g. Journal of Pediatric Psychology, which have a dedicated /pages/ai-policy page — none exists at academic.oup.com/aristotelian). The journal therefore falls under Oxford University Press's general author-facing Gen AI policy: (1) AI tools (ChatGPT etc.) cannot be listed as authors; (2) any AI use to generate content/images, write code, process data, or translate MUST be disclosed in the cover letter and in the Methods/Acknowledgements section; (3) Gen AI must NOT be used for primary authorial tasks — generating arguments, philosophical analysis, or conclusions; permitted uses are narrow (grammar/spelling checks, alt-text, reference checking, abstract/keyword generation); (4) authors remain fully accountable for accuracy/originality. This is OUP's blanket policy, not verified as journal-customized for the Proceedings. |
-| **Source URL** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
+| **Summary** | Publisher-wide (Oxford University Press): authors must follow the central OUP policy on AI use and disclosure ([source](https://academic.oup.com/aristotelian/pages/General_Instructions), read 2026-12-18) |
+| **Source URL** | https://academic.oup.com/aristotelian/pages/General_Instructions |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid: publication under either a standard licence or an open access licence ([source](https://academic.oup.com/aristotelian/pages/General_Instructions), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 3,269 if open access is chosen (Article, Invited Paper and Discussion note; excluding applicable taxes; prices are subject to change) ([OUP open access charges](https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No word limit stated for invited papers, which are most of what it publishes; unsolicited replies and discussion notes must not exceed 2,000 words ([source](https://academic.oup.com/aristotelian/pages/General_Instructions), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Around 50–100 words ([source](https://www.aristoteliansociety.org.uk/wp-content/uploads/2026/10/Proceedings-Style-Guide-2026-09-25.pdf), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

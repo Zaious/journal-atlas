@@ -4,7 +4,7 @@
 
 # Proceedings of the American Catholic Philosophical Association
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Not a duration: for the 2026 conference, authors are told by 31 July 2026 whether a paper is accepted for the conference and publication (call for papers) ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind peer review of conference papers: each submission is reviewed by 2 of the 6-8 members of the annual conference's program committee, who rank papers; the ACPA President and Secretary then select the highest-ranked papers for both conference presentation and publication in the Proceedings. |
+| **Type** | Double-blind review by two of the 6–8 members of the conference's program committee, as stated in the call for papers for the 2026 Annual Conference ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Subscription (institutional online access, 12 months $230) ([source](https://www.pdcnet.org/acpaproc), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 15 typed, double-spaced pages, 12 point (limit stated in pages), as stated in the call for papers for the 2026 Annual Conference; whether references are included is not stated ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words, as stated in the call for papers for the 2026 Annual Conference ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -244,3 +244,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract limit (call for papers), open access model, decision date), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

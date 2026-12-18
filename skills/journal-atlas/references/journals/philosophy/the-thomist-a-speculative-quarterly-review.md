@@ -4,7 +4,7 @@
 
 # The Thomist: A Speculative Quarterly Review
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Blind review (manuscripts must be formatted for blind review per author instructions); extent of external refereeing not documented on the current site. |
+| **Type** | Blind review: contributions are formatted for blind review ([source](https://www.thomist.org/submissions), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI-use policy found on thomist.org/submissions or cuapress.org/journals/the-thomist/ (checked 2026-07-13). No Catholic University of America Press journal-wide AI-authorship policy was found either; only CUA's institution-wide (non-journal-specific) generative-AI transparency policy for university community members exists (policies.catholic.edu/ai), which does not address journal submissions or peer review. |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal's own (A.I. Policy, November 2026): forbids the use of artificial intelligence in any submitted article, review essay, or book review, and in requested peer review, with exceptions specified in the policy ([source](https://www.thomist.org/submissions), read 2026-12-18) |
+| **Source URL** | https://www.thomist.org/submissions |
 
 ### Preprint Policy
 
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Subscription: personal and institutional subscriptions through The Catholic University of America Press; no open access option stated ([source](https://www.thomist.org), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Generally 5,000–10,000 words; shorter or longer contributions will be considered ([source](https://www.thomist.org/submissions), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

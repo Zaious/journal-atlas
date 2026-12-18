@@ -4,7 +4,7 @@
 
 # Philosophy Today: An International Journal of Contemporary Philosophy
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 手稿需「為匿名審查而準備」(prepared for anonymous review)——作者需移除稿件與檔案屬性中所有身分識別資訊,顯示為(至少)雙盲/匿名審查流程。頁面未使用「double-blind」字眼,故僅能推斷為匿名審查,無法百分百確認審稿人身分是否也對作者匿名(合理推定是雙向匿名)。 |
+| **Type** | Anonymous review ([source](https://www.pdcnet.org/philtoday/Submission-Guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 1 |
-| **Summary** | 第一手、期刊專屬政策(非泛用出版社政策)。投稿指南明文要求作者在投稿時確認「未使用生成式 AI 貢獻手稿之內容、文風或引註」;若作者有任何其他 AI 工具使用,必須在投稿時向編輯揭露。核心寫作/引註=禁止(需簽署確認未使用),其餘輔助性用途=條件式揭露閘門,非全面開放。 |
+| **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content or citations of manuscripts submitted to Philosophy Today ([source](https://www.pdcnet.org/philtoday/Submission-Guidelines), read 2026-12-18) |
 | **Source URL** | https://www.pdcnet.org/philtoday/Submission-Guidelines |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription; an open access publishing option requires an open access publishing agreement ([source](https://www.pdcnet.org/philtoday/Submission-Guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | An open access publishing fee sustains the open access option; amount not stated on the page; no payment required for standard submission or publication ([source](https://www.pdcnet.org/philtoday/Submission-Guidelines), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles 8,000 words, inclusive of critical apparatus, abstract, and keywords ([source](https://www.pdcnet.org/philtoday/Submission-Guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words ([source](https://www.pdcnet.org/philtoday/Submission-Guidelines), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -245,3 +245,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

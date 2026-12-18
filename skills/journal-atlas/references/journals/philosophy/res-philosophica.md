@@ -4,7 +4,7 @@
 
 # Res Philosophica
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | The journal aims to make an initial decision on all unsolicited submissions within eight weeks ([source](https://www.slu.edu/arts-and-sciences/philosophy/research/res-philosophica.php), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | 官方公告目標：初步決定 8 週內完成；desk reject 決定 3 週內；外審報告 4 週內；修改稿覆審 2 週內；2022 年實際平均（含 desk reject）為 44 天（約 6.3 週），與官方目標相符 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Triple-blind（editor-in-chief、associate editor 與 referee 均不知作者身分） |
+| **Type** | Triple anonymous review for all unsolicited manuscripts ([source](https://www.pdcnet.org/resphilosophica/Submission-Guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription, with an optional open access publication agreement under a CC BY-NC-ND licence ([source](https://www.pdcnet.org/resphilosophica/Submission-Guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | An open access publishing fee sustains the open access option; amount not stated (contact the editorial team) ([source](https://www.pdcnet.org/resphilosophica/Submission-Guidelines), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles not normally longer than 12,000 words; discussion-length submissions normally less than 4,000 words ([source](https://www.pdcnet.org/resphilosophica/Submission-Guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -244,3 +244,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

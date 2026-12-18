@@ -4,7 +4,7 @@
 
 # The Journal of Symbolic Logic
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 6–12 weeks average review time — third-party (JournalCompass, community reports); not a first-decision figure ([source](https://journalcompass.com/en/journals/journal-of-symbolic-logic-00224812.html), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-anonymized (single-blind): reviewers know author identity, author does not know reviewer identity |
+| **Type** | Single-anonymized: the reviewers know the identity of the author, but the author does not know the identity of the reviewers ([source](https://www.cambridge.org/core/journals/journal-of-symbolic-logic/information/peer-review-information/review-process), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Cambridge University Press 出版社層級的通用政策（涵蓋約400本期刊，含JSL），非JSL專屬頁面明文重申。核心事實：AI/LLM不得列為作者；使用AI須揭露說明；不得違反抄襲政策;作者對內容準確性與原創性負全責。允許使用但需揭露＝有條件門檻（非全開放、非全面禁止）。查無JSL投稿系統（EditFlow/OPRS, https://ef.msp.org/submit/asl_jsl）在提交步驟是否有強制勾選AI揭露欄位的一手證據。 |
-| **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **Summary** | Journal's own (Association for Symbolic Logic): AI tools cannot be listed as authors; any use of AI tools in research or preparation must be fully acknowledged in the text ([source](https://aslonline.org/journals/jsl/), read 2026-12-18) |
+| **Source URL** | https://aslonline.org/journals/jsl/ |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid, with a Gold Open Access option under a Creative Commons licence ([source](https://www.cambridge.org/core/journals/journal-of-symbolic-logic/information/author-instructions/fees-and-pricing), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,610 / USD 3,655 for Gold OA ([source](https://www.cambridge.org/core/journals/journal-of-symbolic-logic/information/author-instructions/fees-and-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -248,3 +248,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, review time (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
