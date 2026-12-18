@@ -4,8 +4,9 @@
 
 # Journal of Experimental Psychology Learning Memory and Cognition
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0278-7393 |
 | **ISSN (Online)** | 1939-1285 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.apa.org/pubs/journals/xlm/index.aspx |
+| **URL** | https://www.apa.org/pubs/journals/xlm |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 313 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | Rejection rate 73.8% (no year stated); acceptance rate not stated ([source](https://www.apa.org/pubs/journals/xlm/about), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.31 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 46 days (average time to first decision; no year stated) ([source](https://www.apa.org/pubs/journals/xlm/about), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 1464 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | Open call: Conflict adaptation across single-task and multi-tasking paradigms (deadline for initial submission 1 October 2027) ([source](https://www.apa.org/pubs/journals/xlm/conflict-adaptation.html), read 2026-12-19) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per APA default) |
+| **Type** | Peer review; anonymous (masked) review is optional ([source](https://www.apa.org/pubs/journals/xlm/submit), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): when a generative AI model is used in drafting a manuscript, the use must be disclosed in the methods section and cited; AI cannot be an author ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: APC open access is offered for all APA subscription-based journals (publisher-wide) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 (publisher-wide APA APC for subscription-based journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No fixed word limit stated for research articles; theoretical notes at most 25 pages of text; commentaries at most half the length of the target article ([source](https://www.apa.org/pubs/journals/xlm/submit), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | At most 250 words ([source](https://www.apa.org/pubs/journals/xlm/submit), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,83 +148,59 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (APA author guidelines for JEP family) and domain knowledge of APA Division 3 (Experimental Psychology) editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international experimental-psychology authorship |
-| **Non-Western epistemology openness** | N/A — paradigm-unified experimental venue |
-| **Diversity topic receptiveness** | Medium — diversity in samples encouraged |
-| **Dominant theoretical tradition** | Experimental psychology of learning, memory, cognition — episodic/semantic memory, working memory, attention, categorization, decision-making, language processing |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **rigorous experimental methodology** in learning, memory, or cognition domains. Multi-experiment programmatic designs strongly preferred.
-- **Consequences of ignoring it**: Single-experiment designs face skepticism. Manuscripts outside learning/memory/cognition scope redirected to other JEP titles.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — controlled lab experiments on memory/cognition |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | Theoretical work when bridging to experimental evidence |
-| Mixed methods | 1 | Outside scope |
-| Meta-analysis | 4 | Welcomed in memory / cognition literatures |
-| Computational modeling | 5 | Distinctive strength — memory/cognition models (e.g., REM, SAM, SIMPLE, ACT-R) |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Computational modeling | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA-style formal academic register; learning/memory/cognition vocabulary; precise stimulus/procedure/measurement reporting; statistical standards including effect sizes |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers drawn primarily from APA Division 3 (Experimental Psychology) and Psychonomic Society networks. Expect deep literacy in memory models, attention research, categorization, decision-making, language processing. Common reviewer demands: "Multi-experiment replication?", "Theoretical contribution beyond effect demonstration?", "Computational model fit?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Experimental learning, memory, cognition research |
-| **Reviewer competence variance** | Medium — domain-specialist depth high |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International experimental-psychology programs; APA Division 3 + Psychonomic Society affiliations | https://www.apa.org/pubs/journals/xlm |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Memory mechanisms | Very High | Core scope |
-| Working memory | Very High | Core scope |
-| Attention / Cognitive control | Very High | Core scope |
-| Categorization / Concepts | Very High | Core scope |
-| Decision-making | Very High | Core scope |
-| Language processing | Very High | Core scope |
-| Aging × memory | High |
-| Memory pathology | Medium — adjacent to neuropsychology venues |
+| Memory mechanisms | *(pending)* | |
+| Working memory | *(pending)* | |
+| Attention / Cognitive control | *(pending)* | |
+| Categorization / Concepts | *(pending)* | |
+| Decision-making | *(pending)* | |
+| Language processing | *(pending)* | |
+| Aging × memory | *(pending)* | |
+| Memory pathology | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Possible for theoretical / computational work |
-| **Independent scholar friendliness** | Low — lab equipment / participant pool typically required |
-| **Data transparency requirement** | High — APA open-science badges encouraged |
-| **OPSEC compatibility** | Medium — memory-task data typically aggregable |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 APA 全出版社通用政策，非本刊專屬頁面。允許使用生成式 AI 協助撰稿，但要求依用途在對應章節揭露並引註（文獻回顧→前言、翻譯潤色→作者註、程式碼/資料分析→方法、圖表製作→結果）；AI 不得列為作者；作者需自行查核 AI 產出內容與引文正確性；純文字潤色（文法/拼寫/語調）不需揭露。JEP:LMC 期刊頁面僅連結至此通用政策，未見期刊專屬加註條款。
 
@@ -258,44 +235,27 @@ Reviewers drawn primarily from APA Division 3 (Experimental Psychology) and Psyc
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside learning / memory / cognition scope
-- Pure qualitative submissions
-- Single-experiment designs without strong theoretical justification
-- Failure to disclose AI use per APA publisher policy
+- Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for experimental memory/cognition tradition authors. APA-style formatting standard; multi-experiment programs preferred. Long APA review cycle should be expected.
+*(pending)*
 
 ### Best Suited For
 
-- Memory mechanism empirical studies (episodic, semantic, working, autobiographical)
-- Attention and cognitive control experiments
-- Categorization and concept research
-- Decision-making and reasoning experiments
-- Language processing studies
-- Computational modeling of memory/cognition (REM, SAM, ACT-R, etc.)
-- Multi-experiment programmatic memory research
+*(pending)*
 
 ### Not Recommended For
 
-- Perception-focused work (consider JEP:HPP)
-- Cognitive psychology with broad scope (consider JEP:General)
-- Applied cognition (consider JEP:Applied)
-- Pure qualitative or first-person work
-- Neuropsychology with clinical-population focus
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Experimental Psychology General](./journal-of-experimental-psychology-general.md) | If broader-experimental scope; APA family |
-| 2 | [Cognitive Psychology](./cognitive-psychology.md) | If theoretical-cognitive contribution; Elsevier |
-| 3 | [Cognition](./cognition.md) | If cognitive theoretical advance; Elsevier |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JEP:General as "too memory-specialized," JEP:LMC is the better-fit subfield specialist within the APA JEP family — same paradigm, sharper memory/cognition expertise.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +268,4 @@ Low for experimental memory/cognition tradition authors. APA-style formatting st
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from publisher (apa.org/pubs/journals/xlm) + APA Division 3 / Psychonomic Society editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

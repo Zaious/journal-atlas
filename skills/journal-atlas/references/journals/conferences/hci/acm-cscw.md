@@ -2,8 +2,9 @@
 
 # ACM CSCW (Computer-Supported Cooperative Work and Social Computing)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-18–2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
 
 ---
@@ -16,7 +17,7 @@
 | **Venue type** | Conference |
 | **Publisher** | Association for Computing Machinery (ACM) |
 | **ISSN (Print)** | *(N/A — conference proceedings)* |
-| **ISSN (Online)** | *(N/A)* |
+| **ISSN (Online)** | 2573-0142 (Proceedings of the ACM on Human-Computer Interaction, where CSCW papers are published) ([source](https://dl.acm.org/journal/pacmhci), read 2026-12-18) |
 | **Series ID** | Published as PACMHCI: CSCW issues (2017+); ISSN 2573-0142 |
 | **Founded** | 1986 |
 | **URL** | https://cscw.acm.org/ |
@@ -36,7 +37,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~28-32% (combined across both cycles) | 2026-05-17 |
+| **Acceptance Rate** | 30.5% (computed from 194 accepted of 637 complete submissions: 42 after round 1, 152 after round 2; CSCW 2026, May 2025 cycle) ([source](https://cscw.acm.org/2026/blog/finaldecisions.html), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -44,9 +45,9 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~12-16 weeks per cycle | |
+| **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(see Submission Cycle)* | |
-| **Time to acceptance (total)** | ~12-16 weeks per cycle | |
+| **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | ~6 weeks after R&R decision (camera-ready) | |
 
 ### Publication Frequency
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind |
+| **Type** | Anonymous review; two-round process (CSCW 2026 cycle): revise-and-resubmit papers are evaluated by the same senior PC member, PC member and two external reviewers ([source](https://cscw.acm.org/2026/blog/finaldecisions.html); [source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
 | **Typical R+R rounds** | Multi-round R&R within submission cycle (closer to journal model) |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | *(pending — claim withdrawn 2026-08-15.)* This entry previously carried a family-level template asserting that "most major conferences publish AI use disclosure policies (2023+)". That is a generalisation about conferences, not a fact about this venue, and the linked page is the venue's own call for papers or homepage rather than a source for the claim. The [entailment audit](../../../../../../docs/ENTAILMENT_AUDIT.md) found that for some venues in this group the linked page states no AI policy at all, and for others it no longer resolves. The claim was therefore withdrawn rather than re-estimated. Conference AI policies are set per year: read the call for papers for the year you are submitting to. A contributor who has done so can fill this in via `/ja-contribute`. |
-| **Source URL** | https://cscw.acm.org/2026/submission/papers.html |
+| **Summary** | The PACM HCI/CSCW track follows ACM's policy on authorship and the use of AI ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
+| **Source URL** | https://dl.acm.org/journal/pacmhci/tracks/cscw |
 
 ### Preprint Policy
 
@@ -94,7 +95,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Conference-specific (ACM: hybrid OA option; PMLR: full OA; ACL Anthology: full OA; OpenReview: full OA) |
+| **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(varies; ACM Open Access ~$700-2500 per paper)* |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
@@ -107,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
-| **Word limit** | See Page limit below (conferences use page rather than word limits) |
+| **Word limit** | No formal cap: papers shorter than 5,000 words or longer than 12,000 words get additional scrutiny (PACM HCI/CSCW track) ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
 | **Abstract limit** | *(per conference; typically 150-300 words)* |
 | **Reference limit** | None (unlimited references) |
@@ -138,74 +139,52 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ACM SIGCHI conference family conventions. Specific conference may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the venue's own pages (calls for papers, conference blogs, the ACM Digital Library) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this venue, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-venue research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (international rotating chairs) |
-| **Non-Western epistemology openness** | Medium (HCI community is internationally diverse but Western-anchored) |
-| **Diversity topic receptiveness** | Medium-High (diversity initiatives common in HCI conference governance) |
-| **Dominant theoretical tradition** | User-centered design, design-research, empirical HCI; third-wave critical HCI increasingly visible |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position clear HCI contribution (empirical / artifact / methodological / theoretical)
-- **If yes, what kind?** Must clearly position the HCI contribution
-- **Consequences of ignoring it**: Desk reject if HCI contribution unclear; reviewers will probe 'What is the HCI contribution?' if framing is incidental
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | HCI conference norm |
-| Qualitative interviews | 4 | HCI conventions |
-| Autoethnography | 3 | HCI third-wave receptiveness |
-| Theoretical / Conceptual | 3 | Accepted with empirical implications |
-| Mixed methods | 5 | HCI norm |
-| Meta-analysis | 3 | Less common at conferences than journals |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — third-person dominant in empirical sections; first-person common in design-research and critical-HCI sections |
-| **Expected density** | Standard for HCI community |
-| **Writing style notes** | Active voice acceptable; first-person used to mark positionality in design-research; HCI vocabulary (usability, mental model, social translucence) comfortable; ACM template formatting |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Mainstream HCI community (ACM SIGCHI affiliated). Reviewers expect clear user impact / design implications / participant reporting standards (where empirical). Mix of empirical, design-research, and critical perspectives represented. 3+ external reviewers + AC familiar with submission's topic area.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | User-centered design, design-research, empirical HCI; third-wave critical HCI increasingly visible | HCI community affiliation |
-| **Reviewer competence variance** | Medium — broad methodological literacy expected but specific subfield depth varies | |
-| **Quantitative mindset bias on qualitative work?** | Low-Medium — qualitative methods are normalized; reviewers respect IPA / autoethnography / grounded theory with proper participant reporting; design-research narratives accepted | |
-| **Discourse community signals (editorial board)** | HCI community leadership | https://cscw.acm.org/ |
+*(pending — no per-venue source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Accessibility / Disability | Very High | Core SIGCHI topic; ASSETS conference adjacent |
-| Mental health / Suicide | Medium-High | HCI4MentalHealth framing acceptable |
-| LGBTQ / Gender | High | HCI-identity / gender-and-technology subfields established |
-| Sex tech / Intimate computing | Medium | Emerging sub-area with precedent |
-| AI ethics / Surveillance | High | Critical-HCI tradition welcomes |
-| Children / Vulnerable populations | High | HCI4Kids and IDC tracks |
+| Accessibility / Disability | *(pending)* | |
+| Mental health / Suicide | *(pending)* | |
+| LGBTQ / Gender | *(pending)* | |
+| Sex tech / Intimate computing | *(pending)* | |
+| AI ethics / Surveillance | *(pending)* | |
+| Children / Vulnerable populations | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Uncommon at HCI conferences |
-| **Independent scholar friendliness** | Medium (conferences expect lab affiliation but accept independents with demonstrated research) |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
@@ -215,11 +194,13 @@ Mainstream HCI community (ACM SIGCHI affiliated). Reviewers expect clear user im
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | Two cycles per year (April and October typically); rolling-deadline-like model |
-| **Acceptance rate (recent year)** | ~28-32% (combined across both cycles) |
+| **Submission deadline pattern** | Rolling: PACM HCI/CSCW accepts submissions at any time (CSCW 2027 onwards); the last fixed cycle, CSCW 2026, took new submissions on 14 May 2025 ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw); [source](https://cscw.acm.org/2026/papers.html), read 2026-12-18) |
+| **Acceptance rate (recent year)** | 30.5% (computed from 194 accepted of 637 complete submissions, CSCW 2026) ([source](https://cscw.acm.org/2026/blog/finaldecisions.html), read 2026-12-19) |
 | **Notification timeline** | ~12-16 weeks per cycle |
 | **Camera-ready deadline** | ~6 weeks after R&R decision |
-| **Rebuttal allowed?** | Yes; R&R model permits multiple revision rounds within a cycle |
+| **Rebuttal allowed?** | *(pending)* |
+
+> **CSCW 2026 review-cycle outcomes (May 2025 cycle)**, from the conference's own blog: 637 complete submissions (stated in the [first-round decisions post](https://cscw.acm.org/2026/blog/firstrounddecisions.html) and as the grand total in Table 3 of the [final decisions post](https://cscw.acm.org/2026/blog/finaldecisions.html)); 194 accepted, 42 after round 1 and 152 after round 2 (final decisions post, Table 3), so 30.5% accepted, computed. The posts disagree on some interim counts (the revise-and-resubmit count and the round-1 conditional accepts differ between the [second-round decisions post](https://cscw.acm.org/2026/blog/secondrounddecisions.html) and the final post, and one cell of the final post's Table 3 disagrees with its Table 4), so those counts are not used. Read 2026-12-19.
 
 ### Program Committee
 
@@ -227,14 +208,14 @@ Mainstream HCI community (ACM SIGCHI affiliated). Reviewers expect clear user im
 |--------|--------|
 | **PC Structure** | Editor model: AEs (Associate Editors) + reviewers; community-elected EiCs |
 | **Track / Subcommittee structure** | Topic areas: Algorithmic Systems / Civic Technology / Crowdwork / Education / Health / Online Communities / Privacy / etc. |
-| **Reviewer count per paper** | 3 reviewers + 1 AE |
+| **Reviewer count per paper** | A senior PC member, a PC member and two external reviewers (CSCW 2026, revise-and-resubmit round) ([source](https://cscw.acm.org/2026/blog/finaldecisions.html), read 2026-12-18) |
 | **Meta-review process** | AE writes recommendation; EiC makes final decision |
 
 ### Submission Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | No strict page limit; PACMHCI journal-style format |
+| **Page limit (submission)** | *(stated in words: see Format > Word limit)* |
 | **Page limit (camera-ready)** | No strict limit |
 | **Format requirements** | ACM single-column PACMHCI template |
 | **Supplementary material** | Allowed |
@@ -245,7 +226,7 @@ Mainstream HCI community (ACM SIGCHI affiliated). Reviewers expect clear user im
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind |
+| **Anonymization** | Anonymous: submissions must have authors' names and affiliations removed (PACM HCI/CSCW track) ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
 | **Author response (rebuttal)** | Full R&R cycle (not 5000-character format) |
 | **Discussion phase** | Yes — reviewer + AE discussion + R&R loop |
 | **Re-submission policy** | Revise-and-Resubmit (R&R) cycle within submission window |
@@ -255,47 +236,34 @@ Mainstream HCI community (ACM SIGCHI affiliated). Reviewers expect clear user im
 
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
-| 2025 | *(see CFP)* | | | |
-| 2026 | *(see CFP)* | | | |
+| 2026 | 14 May 2025 (new paper submissions) ([source](https://cscw.acm.org/2026/papers.html), read 2026-12-18) |  | 10–14 October 2026 ([source](https://cscw.acm.org/2026/), read 2026-12-18) | Salt Lake City, Utah, USA ([source](https://cscw.acm.org/2026/), read 2026-12-18) |
+| 2027 | Rolling (PACM HCI/CSCW track) ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |  | 16–20 October 2027 ([source](https://cscw.acm.org/2027/), read 2026-12-18) | Philadelphia, PA, USA ([source](https://cscw.acm.org/2027/), read 2026-12-18) |
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-venue source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Generic 'we built a tool' submissions without user study or design contribution
-- Pure cognitive psychology or social psychology submissions without HCI artifact / interaction angle
-- Quantitative-only claims from small-N studies without methodological justification
-- Missing participant reporting (demographics, consent, IRB, ethical considerations)
+*(pending)*
 
 ### Soft Tax
 
-Variable. Empirical HCI: low. Third-wave / critical / autoethnographic: moderate (requires explicit HCI canon engagement). Non-HCI-originating manuscripts: high (substantial reframing through HCI lens).
+*(pending)*
 
 ### Best Suited For
 
-- Empirical HCI papers (user studies, mixed-methods field deployments)
-- Design research with artifact + evaluation
-- HCI methodology / theory contributions
-- CSCW, accessibility, value-sensitive design
-- AI / ML interaction, mixed-reality, mobile and ubiquitous computing
+*(pending)*
 
 ### Not Recommended For
 
-- Pure cognitive/social psychology without HCI artifact
-- Pure design studies without empirical evaluation
-- Manuscripts targeting non-HCI audiences primarily
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(community contribution welcome — Atlas does not yet have all HCI conferences indexed)* | |
-| 2 | | |
-| 3 | | |
-
-**Reverse direction** *(optional)*: *(community contribution welcome)*
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +272,4 @@ Variable. Empirical HCI: low. Third-wave / critical / autoethnographic: moderate
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |

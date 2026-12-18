@@ -2,8 +2,9 @@
 
 # Transactions of the Association for Computational Linguistics
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 162 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(community estimate; varies by year)* | |
+| **Acceptance Rate** | 12.6% (computed from 93 of 739 submissions in 2024 accepted so far, ACL 2025 Q1 TACL report) ([source](https://www.aclweb.org/adminwiki/index.php/2025Q1_Reports:_TACL_Journal), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(community estimate)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~50–60 days | Community-reported (知乎, ~50 days) and official quarterly-report figures cited by Ehud Reiter (2023) show overall first-decision time fluctuating ~50–60 days; official process theoretical minimum ~5 weeks (7-day Action Editor assignment + 7-day reviewer assignment + 21-day review deadline). Sources: https://ehudreiter.com/2023/06/06/acl-vs-tacl-reviewing/, https://www.zhihu.com/question/518956455 |
+| **Time to first decision** | Not stated; the procedure targets 7 days to assign an action editor, 7 days to choose reviewers, a 3-week review deadline, then 7 days to decide ([source](https://transacl.org/index.php/tacl/about), read 2026-12-19) | |
 | **Time to first review** | ~24.4 days (avg) | Per official quarterly reports (cited by Ehud Reiter, 2023): reviews average ~24.4 days to complete, against the 21-day formal deadline. Source: https://ehudreiter.com/2023/06/06/acl-vs-tacl-reviewing/ |
 | **Time to acceptance (total)** | Highly variable; can run to ~1 year if R&R required | Ehud Reiter (2023): if a submission is rejected with encouragement to revise-and-resubmit (R&R), total time from initial submission to eventual publication can reach ~1 year. No quantitative overall acceptance rate was found. Source: https://ehudreiter.com/2023/06/06/acl-vs-tacl-reviewing/ |
 | **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online (rolling) |
 | **Articles per year (approx.)** | *(see publisher / journal homepage)* |
-| **Special issues?** | Yes (themed issues / database issues per journal-specific tradition) |
+| **Special issues?** | No special-issue call; rolling monthly submissions, deadline the 1st of each month ([source](https://transacl.org/index.php/tacl/about/submissions), read 2026-12-18) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind): reviewers do not know author identity and authors do not know reviewer identity; Action Editors are non-anonymous (identity known to both authors and reviewers) and manage the full review process, rendering one of 4 decisions — accept, conditional accept (revise within ~2 months), reject-with-R&R (resubmit within a few months; second decision then rendered), or reject with a 1-year TACL submission moratorium. Verified via https://direct.mit.edu/tacl/pages/submission-guidelines and TACL Journal Editor quarterly reports on aclweb.org/adminwiki. |
+| **Type** | Double blind: reviewers do not know the authors' identity and authors do not know the reviewers' ([source](https://transacl.org/index.php/tacl/about), read 2026-12-19) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes — not a TACL-only page, but the ACL Policy on Publication Ethics explicitly names TACL among the ACL venues it governs ("...TACL; CL"), and that policy contains its own generative-AI disclosure rules distinct from generic MIT Press publisher boilerplate. |
 | **Explicit permission gate?** | No — disclosure-based. Generative AI may not be listed as an author; any use of generative AI to create/generate content must be disclosed in the Acknowledgements section (e.g. "Section 3 was written with inputs from ChatGPT"); pure language-polishing tools (grammar/spell checkers) are exempt from disclosure. |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Disclosure-based AI policy inherited from the ACL-wide Policy on Publication Ethics, which applies to TACL by name (not the annual ACL conference CFP): no AI authorship; content-generating AI use disclosed in Acknowledgements; language-only assistance tools exempt from disclosure. |
-| **Source URL** | https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics |
+| **Summary** | Society-wide (ACL policy): generative AI tools may not be listed as authors; any use must be fully disclosed in the Acknowledgements section ([source](https://www.aclweb.org/adminwiki/index.php?title=ACL_Policy_on_Publication_Ethics), read 2026-12-18) |
+| **Source URL** | https://www.aclweb.org/adminwiki/index.php?title=ACL_Policy_on_Publication_Ethics |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full Open Access (no APC) |
-| **APC (if OA chosen)** | $0 |
+| **Model** | Diamond open access: no fee to publish, free to read ([source](https://direct.mit.edu/journals/pages/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | None: no author processing or submission charges ([source](https://transacl.org/index.php/tacl/about), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Long-format research articles (journal-format complement to ACL/EMNLP/NAACL proceedings) |
-| **Word limit** | Submission: no strict length cap; recommend ≤16 pages |
+| **Word limit** | No word limit; at least 7 and at most 10 pages for initial submissions, 12 pages for final versions (excluding references and appendices) ([source](https://transacl.org/index.php/tacl/about/submissions), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible with editor approval) |
-| **Abstract limit** | 150 words |
+| **Abstract limit** | *(pending)* |
 | **Reference limit** | None (or generous; verify per article type) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type; verify author guidelines)* |
@@ -144,75 +145,54 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ACL community conventions (TACL editorial norms + ACL/EMNLP/NAACL review culture in journal format). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (ACL is internationally diverse) |
-| **Non-Western epistemology openness** | Medium-High (multilingual / cross-lingual NLP welcomed; non-English work increasing) |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Empirical NLP + computational linguistics + (more recently) LLM research |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position task contribution + dataset / method novelty + multilingual considerations where applicable
-- **Consequences of ignoring it**: Reviewer pushback on monolingual-only claims (multilingual fairness expected at ACL family); unclear task formulation triggers AC concern
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 2 | Family norm |
-| Autoethnography | 1 | Family norm |
-| Theoretical / Conceptual | 4 | Family norm |
-| Mixed methods | 3 | Family norm |
-| Meta-analysis | 3 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 |
-| **Expected density** | Standard ACL community style; longer-format than conferences |
-| **Writing style notes** | Technical, dense; benchmark tables prominent; LaTeX-typeset; first-person plural standard |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-ACL community reviewers (overlaps with ACL/EMNLP/NAACL pool). Reviewer expectations: linguistic awareness, dataset documentation, multilingual considerations, error analysis. Longer-format allows more thorough evaluation than conference 8pp limit.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | ACL community NLP | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | High | |
-| **Discourse community signals (editorial board)** | ACL community leadership | https://transacl.org/ |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Hate speech / Toxicity | High | Family norm |
-| Privacy / Dataset deanonymization | High | Family norm |
-| Low-resource / Endangered languages | High | Family norm |
-| LLM safety / Red-teaming | Medium-High | Family norm |
+| Hate speech / Toxicity | *(pending)* | |
+| Privacy / Dataset deanonymization | *(pending)* | |
+| Low-resource / Endangered languages | *(pending)* | |
+| LLM safety / Red-teaming | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Soft expectation |
-| **Single-author acceptance** | Possible (TACL is more author-flexible than conference venues) |
-| **Independent scholar friendliness** | Medium-High (no APC + journal-format makes it independent-scholar friendly) |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 沒有找到 TACL 期刊自己專屬的生成式 AI 政策頁面；transacl.org 的 Submission Guidelines / Editorial Policies 全文讀過，未提及 AI 工具使用規範。適用的是 MIT Press 出版社層級的通用政策(direct.mit.edu/journals/pages/publication-ethics)：AI 工具（ChatGPT/LLM）不得列為作者；若使用 AI 產生文字、圖像或蒐集資料，作者必須告知編輯並在稿件中揭露，作者對 AI 產出內容仍負全責；該頁明載「個別 MIT Press 期刊可能有更嚴格的專屬規定，請查閱該刊投稿須知」——但 TACL 自己的投稿須知並未列出更嚴格版本，故目前對 TACL 而言就是這條通用規則。另外可能相關但未確認是否適用於 TACL（僅確認適用於 ACL 系列會議）的是 ACL 2023 Policy on AI Writing Assistance (https://2023.aclweb.org/blog/ACL-2023-policy/)：語言潤飾類工具（如 Grammarly）免揭露；產生大段新內容須揭露範圍與性質；用 AI 同時生成新想法與新內容則不鼓勵。此政策明確只寫給 ACL 2023 會議，未見聲明適用 TACL 期刊。
 
@@ -245,34 +225,27 @@ ACL community reviewers (overlaps with ACL/EMNLP/NAACL pool). Reviewer expectati
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate based on family norm; submission experience welcome to refine)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope statement.
+*(pending)*
 
 ### Best Suited For
 
-- Longer-format NLP research that doesn't fit ACL/EMNLP 8-page proceedings limit
-- Reproducibility studies and rigorous benchmark / evaluation papers
-- Theoretical computational linguistics with extended derivations
-- NLP work needing journal venue (e.g., for tenure track) without APC barrier
+*(pending)*
 
 ### Not Recommended For
 
-- Short empirical NLP work better fit for ACL/EMNLP short papers
-- Non-NLP computational work (consider Computational Linguistics journal)
-- Application papers without methodological contribution
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Computational Linguistics](./computational-linguistics.md) | MIT Press CL flagship journal; broader-scope sister venue |
-| 2 | [ACL Conference](../conferences/nlp/acl.md) | Premier ACL conference; if shorter / time-sensitive |
-| 3 | [EMNLP Conference](../conferences/nlp/emnlp.md) | ACL family conference; methodology / empirical focus |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -285,3 +258,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from ACL community conventions (TACL editorial norms + ACL/EMNLP/NAACL review culture in journal format). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

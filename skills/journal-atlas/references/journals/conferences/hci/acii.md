@@ -2,8 +2,9 @@
 
 # ACII (International Conference on Affective Computing and Intelligent Interaction)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-18–2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
 
 ---
@@ -17,7 +18,7 @@
 | **Publisher** | IEEE Computer Society (sponsorship) |
 | **ISSN (Print)** | *(N/A — conference proceedings)* |
 | **ISSN (Online)** | *(N/A)* |
-| **Series ID** | IEEE Xplore Proceedings series |
+| **Series ID** | ISBN 979-8-3195-2147-7 (ACII 2026 workshops and demos volume, not the main proceedings) — third-party (dblp index) ([source](https://dblp.org/db/conf/acii/index.html), read 2026-12-19) |
 | **Founded** | 2005 |
 | **URL** | https://acii-conf.net/ |
 | **Author / Submission Guidelines** | *(see annual CFP)* |
@@ -36,7 +37,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~35-40% | 2026-05-17 |
+| **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -44,9 +45,9 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~10 weeks (notification) | |
+| **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(see Submission Cycle)* | |
-| **Time to acceptance (total)** | ~10 weeks | |
+| **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | ~6 weeks after notification (camera-ready) | |
 
 ### Publication Frequency
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind |
+| **Type** | Double-blind (2026 main track); reviewer count not stated ([source](https://acii-conf.net/2026/index.php/submission-guidelines/), read 2026-12-18) |
 | **Transferable / Cascade?** | *(typical: no transfer; new submission required)* |
 | **Reviewer reports published?** | No (typical conference) |
 | **Typical R+R rounds** | Single decision per submission cycle |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | Yes — society/conference disclosure policies (2023+) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing requires acknowledgment; AI listed as author prohibited; verify per-year CFP. |
-| **Source URL** | https://acii-conf.net/ |
+| **Summary** | Publisher-wide (IEEE): the use of AI-generated content in an article must be disclosed in the acknowledgments section ([source](https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/), read 2026-12-18) |
+| **Source URL** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
 
 ### Preprint Policy
 
@@ -94,7 +95,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Conference-specific (ACM: hybrid OA; IEEE: hybrid OA) |
+| **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(varies by year; ACM Open Access ~$700-2500)* |
 | **Read & Publish agreements** | Publisher-level TAP/OA agreements |
 
@@ -105,7 +106,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, doctoral consortium |
-| **Word limit** | 8 pages (full paper) + 2 pages references |
+| **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (page limits strictly enforced) |
 | **Abstract limit** | *(per conference; typically 150-300 words)* |
 | **Reference limit** | None (unlimited references) |
@@ -136,71 +137,50 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ACM SIGACCESS / IEEE-affiliated accessibility & affective-computing conference family conventions. Specific conference may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the venue's own pages (calls for papers, conference blogs, the ACM Digital Library) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this venue, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-venue research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Very High (accessibility / disability community) |
-| **Dominant theoretical tradition** | Empirical accessibility research + participatory / co-design with disabled users |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position clear accessibility / affective-computing contribution
-- **Consequences of ignoring it**: Reviewer expects participant-population reporting; participatory methods welcomed; pure-tech-demo work pushback
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Family norm |
-| Qualitative interviews | 5 | Family norm |
-| Autoethnography | 4 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 5 | Family norm |
-| Meta-analysis | 3 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 4 |
-| **Expected density** | Standard ACM / IEEE conference format |
-| **Writing style notes** | ACM template; first-person in participatory / design-research sections accepted; accessible documents and alt-text mandatory |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (disabled users / affective ground truth), accessibility / affective-validity, ethical participatory methods, methodological rigor.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Accessibility / affective-computing community | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | Low-Medium | |
-| **Discourse community signals (editorial board)** | ACM SIGACCESS / AAAC community leadership | https://acii-conf.net/ |
+*(pending — no per-venue source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Accessibility / Disability (participants) | Very High — co-design and ethical norms expected | Family norm |
-| Affective state / Emotion / Mental health | High — sensitive participant data | Family norm |
-| Vulnerable populations | High — heightened consent + ethical scrutiny | Family norm |
-| Open data with anonymized participant info | Medium — balance with privacy | Family norm |
+| Accessibility / Disability (participants) | *(pending)* | |
+| Affective state / Emotion / Mental health | *(pending)* | |
+| Vulnerable populations | *(pending)* | |
+| Open data with anonymized participant info | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
@@ -210,11 +190,11 @@ ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (d
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | Annual May abstracts + June full papers |
-| **Acceptance rate (recent year)** | ~35-40% |
+| **Submission deadline pattern** | 2026 main track: 24 April 2026 (extended deadline) ([source](https://acii-conf.net/2026/index.php/sample-page/), read 2026-12-18) |
+| **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | ~10 weeks |
 | **Camera-ready deadline** | ~6 weeks after notification |
-| **Rebuttal allowed?** | Yes (length varies by year) |
+| **Rebuttal allowed?** | Yes: rebuttal period 10–14 June 2026 (2026 main track) ([source](https://acii-conf.net/2026/index.php/sample-page/), read 2026-12-18) |
 
 ### Program Committee
 
@@ -229,7 +209,7 @@ ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (d
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | 8 pages (full paper) + 2 pages references |
+| **Page limit (submission)** | Main body, from beginning to conclusions, up to 7 pages (2026 main track) ([source](https://acii-conf.net/2026/index.php/submission-guidelines/), read 2026-12-18) |
 | **Page limit (camera-ready)** | Same |
 | **Format requirements** | IEEE template |
 | **Supplementary material** | Allowed |
@@ -240,7 +220,7 @@ ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (d
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind |
+| **Anonymization** | Double-blind (2026 main track) ([source](https://acii-conf.net/2026/index.php/submission-guidelines/), read 2026-12-18) |
 | **Author response (rebuttal)** | Single submission per paper |
 | **Discussion phase** | Yes |
 | **Re-submission policy** | New submission to next ACII |
@@ -250,43 +230,34 @@ ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (d
 
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
-| 2025 | *(see CFP)* | | | |
-| 2026 | *(see CFP)* | | | |
+| 2026 | 24 April 2026 (main track, extended) ([source](https://acii-conf.net/2026/index.php/sample-page/), read 2026-12-18) |  | 7–10 September 2026 ([source](https://acii-conf.net/), read 2026-12-18) | Puebla, Mexico ([source](https://acii-conf.net/), read 2026-12-18) |
+| 2027 |  |  | 1–4 September 2027 ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-18) | Dublin City University St Patrick's Campus, Dublin, Ireland ([source](https://acii-conf.net/2027/index.php/call-for-papers/), read 2026-12-18) |
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-venue source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure technical work without target-population (disability / affect) evaluation
-- Missing participant reporting (consent, ethical review, demographics)
-- Inaccessible submission documents (no alt-text, no accessible PDF)
+*(pending)*
 
 ### Soft Tax
 
-Variable. Pure technical work: moderate (requires accessibility / affect framing). Critical / participatory work: low (already aligned).
+*(pending)*
 
 ### Best Suited For
 
-- Affective computing research (emotion recognition / generation / interaction)
-- Human-AI emotional interaction studies
-- Multimodal emotion analysis (face / voice / physiological)
-- Affective ML methods with strong evaluation
+*(pending)*
 
 ### Not Recommended For
 
-- Pure psychology of emotion without computational angle
-- General human-AI interaction without affective focus
-- Pure ML methods without affective application
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [IEEE Transactions on Affective Computing](../../hci/ieee-transactions-on-affective-computing.md) | IEEE affective-computing flagship journal |
-| 2 | [ACM CHI](./acm-chi.md) | Broader HCI venue; if HCI contribution dominates |
-| 3 | *(Workshop venues at AAAC / ACM Multimedia — community contribution welcome)* | Affective computing workshop circuit |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -295,3 +266,4 @@ Variable. Pure technical work: moderate (requires accessibility / affect framing
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Soft Metadata adapted from ACM SIGACCESS / IEEE-affiliated accessibility & affective-computing conference family conventions. | @Zaious |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |

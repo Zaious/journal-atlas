@@ -4,8 +4,9 @@
 
 # Cognition
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0010-0277 |
 | **ISSN (Online)** | 1873-7838 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.journals.elsevier.com/cognition |
+| **URL** | https://www.sciencedirect.com/journal/cognition |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | NL |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~3.0 months average for first-round decision; immediate/desk rejections ~17 days average | SciRev self-selected sample, n=19 reviews (AI-research signal quality 3/5) — https://scirev.org/journal/cognition/ |
+| **Time to first decision** | 7 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/cognition/about/insights), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | ~5.5 months average total handling time for accepted manuscripts | SciRev self-selected sample, n=19 reviews (AI-research signal quality 3/5) — https://scirev.org/journal/cognition/ |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 1306 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No open call listed: the call-for-papers page redirects to the journal's About page, which lists none ([source](https://www.sciencedirect.com/journal/cognition/about/call-for-papers), read 2026-12-19) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) — editors first screen submissions for suitability, then typically send to a minimum of two independent expert reviewers; authors must remove identifying information (names, affiliations) from the manuscript (source: Cognition Guide for Authors, https://www.sciencedirect.com/journal/cognition/publish/guide-for-authors, verified via search-snippet corroboration 2026-07-20 since direct fetch is blocked 403) |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/cognition/publish/guide-for-authors), read 2026-12-19) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Authors must declare the use of generative AI tools in the manuscript preparation process upon submission ([source](https://www.sciencedirect.com/journal/cognition/publish/guide-for-authors), read 2026-12-19) |
+| **Source URL** | https://www.sciencedirect.com/journal/cognition/publish/guide-for-authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3390 |
+| **Model** | Hybrid: subscription (no publication fee) or open access with an APC ([source](https://www.sciencedirect.com/journal/cognition/about/insights), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 3,750 (excluding taxes) ([source](https://www.sciencedirect.com/journal/cognition/about/insights), read 2026-12-19) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No word limit for full articles; Short Communications at most 4,000 words; Discussions typically at most 2,500 words ([source](https://www.sciencedirect.com/journal/cognition/publish/guide-for-authors), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/cognition/publish/guide-for-authors), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,67 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (sciencedirect.com/journal/cognition, Elsevier author guide) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | High — international cognitive-science authorship |
-| **Non-Western epistemology openness** | Medium — accepts non-Western data within cognitive-science empirical framework |
-| **Diversity topic receptiveness** | Medium-High — neurodiversity, bilingualism, cross-cultural cognition published |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Experimental cognitive psychology — child/animal learning (1,362), reading/literacy (852), bilingualism/language (817), visual perception (555), moral judgment (533), math cognition (506), multisensory integration (479) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts judged by **scientific quality, degree of innovation, and unambiguous theoretical advance**. Argument soundness + empirical motivation prioritized over methodological orthodoxy. Less methodologically dogmatic than some venues.
-- **Consequences of ignoring it**: Manuscripts without theoretical advance face desk reject; methodological reviewers expect rigorous controls but accept innovative paradigms.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — controlled cognitive experiments |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 4 | Theoretical analysis welcomed (community evidence: Elsevier author guide 2026-05) |
-| Mixed methods | 2 | Accepted with quantitative dominance |
-| Meta-analysis | 4 | 7 article(s) found (OpenAlex keyword search, 2021-2026, 1390 total in window; 0.5%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Computational modeling | 5 | Distinctive Cognition strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 7 article(s) found (OpenAlex keyword search, 2021-2026, 1390 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Computational modeling | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person scholarly register; first-person occasional |
-| **Expected density** | Low |
-| **Writing style notes** | Formal academic register; cognitive-psychology vocabulary; long word allowance compared to brief-report journals; theoretical-empirical balance expected |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the experimental cognitive psychology community — international faculty with strong methodological depth in language, perception, memory, attention, learning, and computational cognition. Single-blind review per Elsevier default. Common reviewer demands: "Unambiguous theoretical advance?", "Innovation beyond replication?", "Argument soundness?". Reviewers tolerant of paradigm diversity if theoretical contribution is clear.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Experimental cognitive psychology | https://www.sciencedirect.com/journal/cognition |
-| **Reviewer competence variance** | Medium — strong methodological depth |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) — quantitative experimental work is the journal's center of gravity |
-| **Discourse community signals (editorial board)** | International cognitive-psychology programs |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Language / Bilingualism | Very High | Core topic (817 articles) |
-| Reading / Literacy development | Very High | Core topic (852 articles) |
-| Neurodiversity / Autism cognition | High | Adjacent precedent |
-| Cross-cultural cognition | Medium-High |
-| Moral / Emotional judgment | High | Core topic (533 articles) |
-| BDSM / Sex tech | Outside scope | N/A — cognitive-experimental venue |
+| Language / Bilingualism | *(pending)* |  |
+| Reading / Literacy development | *(pending)* |  |
+| Neurodiversity / Autism cognition | *(pending)* | |
+| Cross-cultural cognition | *(pending)* | |
+| Moral / Emotional judgment | *(pending)* |  |
+| BDSM / Sex tech | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Possible for theoretical / computational work |
-| **Independent scholar friendliness** | Medium — lab-equipped programs favored for experimental work |
-| **Data transparency requirement** | Medium-High — open data and code increasingly expected (Elsevier data-sharing norms) |
-| **OPSEC compatibility** | Medium — typical experimental data aggregable; 24-month AAM embargo applies on subscription path |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** Cognition follows Elsevier's publisher-wide (not journal-specific) generative AI policy: authors may use generative AI/AI-assisted tools to help prepare a manuscript with human oversight (e.g. language editing, literature organization with verification), but must disclose use in a separate 'Declaration of Generative AI and AI-assisted technologies' statement placed before the references in the published work. AI cannot be listed as author/co-author, cannot generate images/artwork (except where AI is the research method itself, which must be described in Methods), and AI output cannot be used as manuscript text without substantial human revision/verification. No Cognition-specific AI policy page was found distinct from the general Elsevier policy.
 
@@ -254,45 +241,28 @@ Reviewers drawn primarily from the experimental cognitive psychology community �
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
 - Manuscripts without unambiguous theoretical advance (community evidence: Cognition editorial standard 2026-05)
-- Pure replication studies without theoretical contribution
-- Autoethnography or pure qualitative submissions
-- AI-generated images per Elsevier policy
-- Failure to disclose AI use
+- AI use without declaration per the journal's guide for authors (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for cognitive-experimental tradition authors. Moderate for theoretical-only work — requires linking theory to empirical motivation. APC $3,710 USD for OA option (community evidence: Elsevier 2026-05); subscription path $0 but 24-month AAM embargo. Long word allowance is a relative advantage compared to brief-report journals.
+*(pending)*
 
 ### Best Suited For
 
-- Experimental cognitive psychology empirical studies
-- Language, bilingualism, reading, literacy development research
-- Visual perception, multisensory integration, attention work
-- Moral and emotional judgment cognitive studies
-- Computational cognitive modeling
-- Theoretical-cognitive analysis with empirical motivation
-- Long-form cognitive-experimental papers with multiple studies
+*(pending)*
 
 ### Not Recommended For
 
-- Pure replication studies without theoretical advance
-- Autoethnography or first-person work
-- Pure clinical or applied psychology (consider JCCP, J Applied Psych)
-- Submissions framed for non-cognitive-science audiences
-- Authors needing rapid OA visibility (24-month AAM embargo on subscription path)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Experimental Psychology General](journal-of-experimental-psychology-general.md) | APA flagship; closest cognitive-experimental scope; no AAM embargo |
-| 2 | [Journal of Cognitive Neuroscience](./journal-of-cognitive-neuroscience.md) | If the work has neuroscience grounding; MIT Press; preregistered Reports option |
-| 3 | [Trends in Cognitive Sciences](./trends-in-cognitive-sciences.md) | If the work is reframed as theoretical synthesis (pre-submission proposal track) |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top general-psychology venue as "too cognitive / too experimental," Cognition is often a better fit because: it specializes in experimental cognitive psychology with deep reviewer-pool expertise; theoretical advance is the editorial standard rather than broad-significance generalization; and long word allowance accommodates multi-study cognitive programs.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -307,3 +277,4 @@ Low for cognitive-experimental tradition authors. Moderate for theoretical-only 
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05). Note: community-source review attributes this entry to psychology/ but actual location is cognitive-science/. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

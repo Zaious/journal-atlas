@@ -4,8 +4,9 @@
 
 # Neuropsychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0894-4105 |
 | **ISSN (Online)** | 1931-1559 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.apa.org/pubs/journals/edu/ |
+| **URL** | https://www.apa.org/pubs/journals/neu |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 206 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 45.8% (computed by subtraction from the stated rejection rate of 54.2%; no year stated) ([source](https://www.apa.org/pubs/journals/neu/about), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.18 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 38 days (average time to first decision; no year stated) ([source](https://www.apa.org/pubs/journals/neu/about), read 2026-12-18) | |
 | **Time to first review** | ~2.6 months (~10.6 weeks) | AI-research finding: n=1 SciRev self-report, signal quality low (2/5) — see Soft Metadata > AI-Research Notes |
 | **Time to acceptance (total)** | ~5.6 months | AI-research finding: n=1 SciRev self-report, signal quality low (2/5) — see Soft Metadata > AI-Research Notes |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 802 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | Contemporary reviews and a general call for papers, neither with a submission deadline ([source](https://www.apa.org/pubs/journals/resources/calls-for-papers), read 2026-12-18) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized — masked review (confirmed on journal's own submission page: apa.org/pubs/journals/neu/submit, "Masked reviews are required"; APA's masked-review policy anonymizes both author identity from reviewers and reviewer identity from authors, i.e. equivalent to modern double-anonymous terminology). Note: an independent AI-research pass mislabeled this as "single-anonymous" — verified incorrect against the journal's own submission guidelines and APA's general masked-review policy pages. |
+| **Type** | Masked review required ([source](https://www.apa.org/pubs/journals/neu/submit), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No hard pre-approval gate — but disclosure is mandatory, not optional (conditional/disclosure-gated use: authors may use generative AI to help draft content but must disclose tools/prompts used; AI cannot be an author; reviewers are separately barred from inputting manuscripts into AI tools) |
 | **Leniency (1-5)** | 3-4 — lenient on permitted use (no pre-approval needed), but the mandatory-disclosure and reviewer-confidentiality clauses make it stricter than a pure "no policy" journal |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): when a generative AI model is used in drafting a manuscript, the use must be disclosed in the methods section and cited; AI cannot be an author ([source](https://www.apa.org/pubs/journals/neu/submit), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/neu/submit |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: open access offered ([source](https://www.apa.org/pubs/journals/neu/about), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 (publisher-wide APA APC for subscription-based journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Structured abstract of up to 250 words ([source](https://www.apa.org/pubs/journals/neu/submit), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,83 +148,59 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from APA publisher pages (apa.org/pubs/journals/neu) and domain knowledge of APA Division 40 (Society for Clinical Neuropsychology) editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Low-Medium — paradigm-unified clinical neuroscience |
-| **Diversity topic receptiveness** | High — neurodiversity, aging × neuropsychology, cultural neuropsychology |
-| **Dominant theoretical tradition** | Clinical neuropsychology — TBI, stroke, dementia, neurodegenerative disorders, neurodevelopmental disorders, cognitive rehabilitation, neuropsychological assessment |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **clinical neuropsychology contribution** — brain-behavior relationships in clinical populations or cognitive assessment.
-- **Consequences of ignoring it**: Pure cognitive neuroscience redirected to JoCN; pure clinical psychology redirected to JCCP.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | With empirical evidence |
-| Mixed methods | 2 | Quantitative-dominant |
-| Meta-analysis | 5 | 22 article(s) found (OpenAlex keyword search, 2021-2026, 543 total in window; 4.1%) — confirms the journal publishes this at a meaningful rate |
-| Neuroimaging × clinical | 5 | Distinctive strength |
-| Neuropsychological assessment | 5 | Core method |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 22 article(s) found (OpenAlex keyword search, 2021-2026, 543 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Neuroimaging × clinical | *(pending)* | |
+| Neuropsychological assessment | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal clinical-research register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA register; clinical neuropsychology vocabulary; DSM-5-TR / ICD-11 diagnostic terms; assessment-test reporting |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from clinical-neuropsychology community — APA Division 40 (Society for Clinical Neuropsychology), INS (International Neuropsychological Society) overlap. Common demands: "Clinical significance?", "Brain-behavior specificity?", "Assessment validity?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Clinical neuropsychology — APA Division 40 |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | APA Division 40 / INS affiliated |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| TBI / Concussion | Very High | Core |
-| Stroke / Cerebrovascular | Very High | Core |
-| Dementia / Alzheimer's | Very High | Core |
-| Neurodevelopmental disorders | Very High | Core |
-| Cognitive rehabilitation | Very High | Core |
-| Neuropsychological assessment validation | Very High | Core |
-| Cultural neuropsychology | High |
+| TBI / Concussion | *(pending)* | |
+| Stroke / Cerebrovascular | *(pending)* | |
+| Dementia / Alzheimer's | *(pending)* | |
+| Neurodevelopmental disorders | *(pending)* | |
+| Cognitive rehabilitation | *(pending)* | |
+| Neuropsychological assessment validation | *(pending)* | |
+| Cultural neuropsychology | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; clinical-population protections required |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium — clinical neuropsychological data anonymization rigorous |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** APA-wide policy (applies to Neuropsychology, no journal-specific override found): generative AI may be used to help draft manuscript content (e.g., literature summaries, outlines) but its use must be disclosed (typically in Method/Introduction or an author note) including prompts/tools used; AI cannot be listed as an author; authors remain fully responsible for verifying AI-generated content/citations; peer reviewers are barred from feeding manuscripts into AI tools (confidentiality). No Neuropsychology-specific AI clause found separate from the APA-wide policy.
 
@@ -253,42 +230,27 @@ Reviewers from clinical-neuropsychology community — APA Division 40 (Society f
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without clinical neuropsychology focus
-- AI use without disclosure per APA policy
-- Pure cognitive neuroscience without clinical population (consider JoCN)
-- Pure clinical psychology without neuropsychological assessment (consider JCCP)
+- AI use without disclosure per APA policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for clinical-neuropsychology tradition authors.
+*(pending)*
 
 ### Best Suited For
 
-- TBI, stroke, dementia neuropsychological research
-- Neurodevelopmental disorder neuropsychology
-- Cognitive rehabilitation studies
-- Neuropsychological test development and validation
-- Clinical neuroimaging research
-- Cultural neuropsychology
+*(pending)*
 
 ### Not Recommended For
 
-- Pure cognitive neuroscience (consider JoCN)
-- Pure clinical psychology (consider JCCP)
-- Pure qualitative work
-- Theoretical-only without clinical application
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Clinical and Experimental Neuropsychology](./journal-of-clinical-and-experimental-neuropsychology.md) | T&F clinical-neuropsychology peer |
-| 2 | [Archives of Clinical Neuropsychology](./archives-of-clinical-neuropsychology.md) | NAN-affiliated clinical neuropsychology |
-| 3 | [Journal of Cognitive Neuroscience](./journal-of-cognitive-neuroscience.md) | If neuroscience-mechanism dominates over clinical |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JoCN as "too clinical / not cognitive-mechanism," Neuropsychology is the APA Division 40 home for clinical brain-behavior research.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -303,3 +265,4 @@ Low for clinical-neuropsychology tradition authors.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from APA publisher + APA Division 40 / INS clinical neuropsychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

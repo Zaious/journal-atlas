@@ -4,8 +4,9 @@
 
 # Journal of Cognitive Neuroscience
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **4/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0898-929X |
 | **ISSN (Online)** | 1530-8898 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.mitpressjournals.org/loi/jocn |
+| **URL** | https://direct.mit.edu/jocn |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 1035 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No open call stated on the journal's pages ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per MIT Press default — varies by journal) |
+| **Type** | Double anonymized ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per MIT Press default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | Yes — JoCN-specific policy supplementing MIT Press Journal Publication Ethics |
 | **Explicit permission gate?** | Conditional — permitted for language/clarity editing (author-verified) and synthetic/simulated data for methodological development (e.g. algorithm testing); prohibited for generating primary research data (incl. synthetic neuroimaging fMRI/EEG/MEG/fNIRS or fabricated statistical output) or unsupervised generation of substantive research content; agentic AI used for research tasks (e.g. code, data pipelines) must be disclosed in Methods with tool/model name |
 | **Leniency (1-5)** | 3 |
-| **Summary** | JoCN-specific AI policy (supplements MIT Press default): AI cannot be listed as author; author fully responsible for AI-assisted content; permitted uses limited to text polishing and synthetic data for method development; hard prohibition on AI-generated primary data/images and unsupervised substantive content generation; reviewers discouraged from using AI to evaluate manuscript science but may use it to polish review text, with mandatory disclosure visible only to the handling editor. |
+| **Summary** | Journal-specific: AI tools cannot be authors; permitted uses are limited (clarity and readability, synthetic data for methods development, diagrammatic figures); research work done by AI agents must be documented in the Methods section ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 | **Source URL** | https://direct.mit.edu/jocn/pages/submission-guidelines |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: subscription, with optional open access at a fee separate from the APC ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 1,500 assessed for every accepted manuscript, regardless of length or content (separate from the open access fee) ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No page limit; empirical papers: Introduction under 651 words, Discussion under 1,501 words; Reviews typically 5,000–12,000 words; Perspectives typically under 5,000 words ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Fewer than 251 words ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,84 +148,70 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (direct.mit.edu/jocn submission guidelines) and Wikipedia editorial information gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **4/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | High — international cognitive-neuroscience authorship |
-| **Non-Western epistemology openness** | Medium — accepts non-Western data within cognitive-neuroscience empirical framework |
-| **Diversity topic receptiveness** | Medium-High — neurodiversity, developmental neuroscience papers published |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Cognitive neuroscience — cross-disciplinary scope: neuroscience, neuropsychology, cognitive psychology, neurobiology, linguistics, computer science, philosophy. Neural/behavioral (1,890 articles), neural dynamics (1,351), visual perception (1,046), memory/neural (790), language/bilingualism (774), EEG/BCI (572) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **cognitive-neuroscience contribution** at the intersection of brain and cognition. Preregistered Research Reports option available: Stage 1 in-principle accept based on question importance + method rigor (not "liking" results) → Stage 2 publication guarantee.
-- **Consequences of ignoring it**: Manuscripts without neural / brain measurement redirected; pure behavioral cognitive psychology better suited to dedicated cognitive venues.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — neuroimaging, EEG, behavioral-neural studies |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | Accepted with neural-mechanism focus |
-| Mixed methods | 2 | Accepted with quantitative-neural dominance |
-| Meta-analysis | 4 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 743 total in window; 0.4%) — a very low rate — this count does NOT support the high rating, which remains an uncorroborated family-level estimate; note that counts measure published output, not what an editor would accept |
-| Preregistered Research Reports | 5 | Distinctive JoCN strength |
-| Neuroimaging (fMRI / EEG / MEG) | 5 | Core method |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 1 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 743 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Preregistered Research Reports | *(pending)* | |
+| Neuroimaging (fMRI / EEG / MEG) | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1-2 — formal academic register; first-person occasional in methodology-rationale sections |
-| **Expected density** | Low |
-| **Writing style notes** | MIT Press format; cognitive-neuroscience vocabulary; statistical and neuroimaging-methods reporting standards |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the cognitive neuroscience community — Cognitive Neuroscience Society faculty and senior researchers across neuroimaging, neuropsychology, computational neuroscience, and adjacent subfields. EIC Bradley R. Postle (Wisconsin–Madison) provides editorial direction. Cross-disciplinary tolerance — neuroscience, neuropsychology, cognitive psychology, neurobiology, linguistics, CS, philosophy all welcomed. Stage 1 preregistered review focuses on question importance and method rigor (anti-bias mechanism: not "liking" results).
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Cognitive neuroscience + interdisciplinary brain-cognition research | https://direct.mit.edu/jocn/pages/submission-guidelines |
-| **Reviewer competence variance** | Medium — cross-disciplinary scope broadens reviewer pool |
-| **Quantitative mindset bias on qualitative work?** | N/A — venue is empirical-neuroscience |
-| **Discourse community signals (editorial board)** | MIT Press + Cognitive Neuroscience Society | https://en.wikipedia.org/wiki/Journal_of_Cognitive_Neuroscience |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Brain function / Cognition | Very High | Core scope |
-| Memory neuroscience | Very High | Core topic (790 articles) |
-| Language / Bilingualism neuroscience | Very High | Core topic (774 articles) |
-| EEG / BCI | Very High | Core topic (572 articles) |
-| Face / Perception neuroscience | Very High |
-| Neurodiversity / Autism neuroscience | High |
-| Mental health neuroscience | Medium-High |
-| BDSM / Sex tech neuroscience | Untested-Low |
+| Brain function / Cognition | *(pending)* | |
+| Memory neuroscience | *(pending)* |  |
+| Language / Bilingualism neuroscience | *(pending)* |  |
+| EEG / BCI | *(pending)* |  |
+| Face / Perception neuroscience | *(pending)* | |
+| Neurodiversity / Autism neuroscience | *(pending)* | |
+| Mental health neuroscience | *(pending)* | |
+| BDSM / Sex tech neuroscience | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work; ethics clearance for neuroimaging |
-| **Single-author acceptance** | Possible for theoretical / computational work |
-| **Independent scholar friendliness** | Low — neuroimaging infrastructure typically required |
-| **Data transparency requirement** | High — neuroimaging data sharing increasingly expected |
-| **OPSEC compatibility** | Medium — neuroimaging data anonymization rigorous |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **4/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **4/5**.
 
 **AI-research finding (policy):** JoCN 有專屬 AI 政策(補充 MIT Press 出版倫理)。禁止 AI 掛名作者。允許用途:潤飾文字語言(需作者驗證)、生成模擬/合成資料做方法學開發(如測試演算法)、產生「卡通式」示意圖。禁止用途:產生主要研究資料(含合成神經影像 fMRI/EEG/MEG/fNIRS 或捏造統計輸出)、在無人類監督下生成實質研究內容/假設/詮釋、產生不直接代表研究資料的圖像。若 agentic AI 自主/半自主執行研究任務(如寫程式碼、管理資料流程),須在 Methods 章節以與其他方法同等細節揭露所用工具與模型名稱(如 GPT-4o、Claude 3.5 Sonnet)及其邏輯目的,並鼓勵公開 prompt 與 AI 生成的程式碼。作者對全文(含 AI 輔助部分)之準確性、完整性、原創性負完全責任。審稿人被強烈勸阻使用 AI 分析/評估稿件科學內容(擔心機密外洩與偏見放大),但可用 AI 潤飾審稿意見文字;送出審稿意見時系統會詢問是否使用 AI,若答「是」則後續問題答案僅編輯可見、作者不可見。定性為 conditional gate(允許但有明確邊界與揭露義務),寬鬆度中等偏嚴(3/5:非全面禁止,但對「實質內容生成」與「主要資料生成」設有硬性紅線)。
 
@@ -254,42 +241,27 @@ Reviewers drawn primarily from the cognitive neuroscience community — Cognitiv
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without neural / brain measurement (consider Cognition, JEP:General for behavioral-only cognitive work)
-- Pure qualitative submissions
-- AI-generated images per MIT Press policy
-- Failure to disclose AI use
+- Listing an AI tool as an author or co-author: not allowed under the journal's guidelines (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for cognitive-neuroscience tradition authors. Preregistered Research Reports option (Stage 1 → Stage 2 guarantee) opens space for replication and theory-test work without publication-bias pressure (community evidence: JoCN submission guidelines 2026-05). impact factor (figure not copied) — moderate prestige in cognitive-neuroscience space.
+*(pending)*
 
 ### Best Suited For
 
-- Cognitive neuroscience empirical studies (fMRI, EEG, MEG, behavioral-neural)
-- Memory, perception, language, attention neuroscience research
-- Preregistered Research Reports for replication / theory-test work
-- Cross-disciplinary brain-cognition bridging studies
-- Computational cognitive neuroscience
-- Neuropsychology and neurological-population research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure behavioral cognitive psychology without neural measurement (consider Cognition)
-- Pure clinical neuroscience without cognitive framing
-- Autoethnography or first-person work
-- Authors needing rapid OA visibility (MIT Press publishing model)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Cognition](./cognition.md) | If recast as behavioral cognitive work; Elsevier; broader cognitive-psychology scope |
-| 2 | [Trends in Cognitive Sciences](./trends-in-cognitive-sciences.md) | If reframed as theoretical synthesis (pre-submission proposal track); Cell Press |
-| 3 | [Journal of Experimental Psychology General](journal-of-experimental-psychology-general.md) | If general-cognitive empirical without neural measurement |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top cognitive-psychology venue as "too neural-focused," JoCN is often a better fit because: it specializes in cognitive-neuroscience bridging studies; Preregistered Research Reports option provides publication-bias-resistant track; and Cognitive Neuroscience Society affiliation provides built-in audience.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +276,4 @@ Low for cognitive-neuroscience tradition authors. Preregistered Research Reports
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

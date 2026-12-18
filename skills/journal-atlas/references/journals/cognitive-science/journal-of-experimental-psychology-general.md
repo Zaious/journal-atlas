@@ -4,8 +4,9 @@
 
 # Journal of Experimental Psychology General
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0096-3445 |
 | **ISSN (Online)** | 1939-2222 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.apa.org/pubs/journals/xge/index.aspx |
+| **URL** | https://www.apa.org/pubs/journals/xge |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | *(country only — verify)* |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 319 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | Rejection rate 60.2% (no year stated); acceptance rate not stated ([source](https://www.apa.org/pubs/journals/xge/about), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.78 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 46 days (average time to first decision; no year stated) ([source](https://www.apa.org/pubs/journals/xge/about), read 2026-12-19) | |
 | **Time to first review** | ~3.0 months (median, self-reported) | Per SciRev (n=6 self-reported submissions); small sample, low confidence — scirev.org |
 | **Time to acceptance (total)** | ~6.6 months (median, submission to final decision) | Per SciRev (n=6 self-reported submissions); small sample, low confidence — scirev.org |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 1086 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No specific open call; general submissions welcomed ([source](https://www.apa.org/pubs/journals/xge/calls-for-papers), read 2026-12-18) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Masked (double-anonymized) review is OPTIONAL, not mandatory/default — authors select a masked article type at submission if they want it. Per APA XGE submission guidelines (apa.org/pubs/journals/xge/submit): "Masked reviews are optional. If you want a masked review, please select one of the masked article types upon submission." (verified 2026-07-20) |
+| **Type** | Peer review; masked review is optional ([source](https://www.apa.org/pubs/journals/xge/submit), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No outright prohibition — conditional/disclosure-based (permitted provided authors disclose use; not a full ban) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) for generating ideas/content/analysis/code in the Methods/Introduction; purely light-touch AI-assisted copyediting/proofreading only needs an author-note mention, not body-text disclosure. AI cannot satisfy authorship criteria. Editors and reviewers are explicitly prohibited from inputting submitted manuscripts into AI tools (confidentiality). |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): when a generative AI model is used in drafting a manuscript, the use must be disclosed in the methods section and cited; AI cannot be an author ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: APC open access is offered for all APA subscription-based journals (publisher-wide) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 (publisher-wide APA APC for subscription-based journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No fixed limit: articles may be longer than usual if necessary; Brief Reports up to 3,000 words (including the abstract; excluding title, references, author affiliations, acknowledgments, figures and figure legends) ([source](https://www.apa.org/pubs/journals/xge), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | At most 250 words ([source](https://www.apa.org/pubs/journals/xge/submit), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,68 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (apa.org/pubs/journals/xge) and community-aggregator evidence (scirev.org, mindingthebrain.blogspot.com acceptance rates) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international general-experimental authorship |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Medium-High — diversity in cognitive samples and topics published |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | General experimental psychology — neural/behavioral (659 articles), memory processes (504), child/animal learning (454), decision-making (444), moral/emotional judgment (325), social/intergroup (314), visual perception (293) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **general experimental psychology contribution with broad interest beyond narrow subfield**. Methodological rigor + general interest required. Long-form articles preferred over brief reports.
-- **Consequences of ignoring it**: 2013 raw rejection rate 83% (community evidence: mindingthebrain.blogspot.com 2026-05). Brief reports rejected without review at higher rate than longer articles. Desk reject can take 4+ weeks due to high submission volume; effective acceptance rate is higher than raw due to R&R-then-accept paths.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — multi-study experimental psychology programs |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | Accepted when bridging to empirical evidence |
-| Mixed methods | 2 | Accepted with quantitative dominance |
-| Meta-analysis | 4 | 18 article(s) found (OpenAlex keyword search, 2021-2026, 1510 total in window; 1.2%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Multi-study experimental | 5 | Distinctive JEP:General strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 18 article(s) found (OpenAlex keyword search, 2021-2026, 1510 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Multi-study experimental | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA-style formal academic register; experimental-psychology vocabulary; statistical reporting standards; long-form preferred over brief-report format |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the general experimental psychology community — APA Division 3 (Experimental Psychology) faculty and senior researchers across memory, attention, decision-making, language, perception, and learning. Common reviewer demands: "Generalization beyond your paradigm?", "Theoretical contribution?", "Methodological rigor?". Long-form preference reflects valuing multi-study programmatic work over brief reports.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | General experimental psychology — broad cognitive-experimental scope | https://www.apa.org/pubs/journals/xge |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International experimental-psychology programs; APA Division 3 affiliations |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Memory / Cognition | Very High | Core topic (504 articles) |
-| Decision-making | Very High | Core topic (444 articles) |
-| Moral / Emotional judgment | High | Core topic (325 articles) |
-| Visual perception | Very High | Core topic (293 articles) |
-| Learning / Development | Very High | Core topic (454 articles) |
-| Mental health × cognition | Medium-High |
-| BDSM / Sex tech | Untested-Low |
+| Memory / Cognition | *(pending)* |  |
+| Decision-making | *(pending)* |  |
+| Moral / Emotional judgment | *(pending)* |  |
+| Visual perception | *(pending)* |  |
+| Learning / Development | *(pending)* |  |
+| Mental health × cognition | *(pending)* | |
+| BDSM / Sex tech | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Possible for theoretical work; experimental papers typically multi-author |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High — APA open-science badges encouraged |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 APA 出版社層級（非本刊獨有）政策：AI 不得列為作者；作者若用生成式 AI 產生想法/內容/分析/程式碼等，須在方法或引言段落揭露並引註；純粹的『延伸式 AI 校對潤稿』僅需在 author note 註明，不強制正文揭露；編輯與審稿人被明文禁止將投稿內容輸入 AI 工具（保密考量）。未見 XGE 期刊頁對此政策做任何加嚴或放寬的期刊專屬聲明，故判定為 APA 通用政策沿用。
 
@@ -255,44 +242,27 @@ Reviewers drawn primarily from the general experimental psychology community —
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Brief reports (rejected without review at higher rate than longer articles per community evidence 2026-05)
-- 83% raw rejection rate (community evidence: mindingthebrain.blogspot.com 2026-05)
-- Pure qualitative submissions
-- Narrow-subfield work without broad-experimental-psychology framing
-- Failure to disclose AI use per APA publisher policy
+- Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Moderate. Long-form preference adds writing time; desk-reject delay (4+ weeks due to high submission volume) means time-to-decision is non-trivial. For multi-study experimental authors, soft tax is low for the writing register; the structural constraint is the long review cycle.
+*(pending)*
 
 ### Best Suited For
 
-- Multi-study experimental psychology programs (memory, decision-making, perception, learning)
-- General-cognitive empirical work with broad-experimental-psychology interest
-- Methodological rigor + theoretical contribution combinations
-- Long-form experimental articles (multi-study programs)
-- Authors comfortable with high submission volume + long review cycle
-- Cross-cognitive integrative experimental work
+*(pending)*
 
 ### Not Recommended For
 
-- Brief reports (consider Psychological Science Brief Reports, JEPLMC for memory-specific)
-- Pure qualitative work
-- Authors needing rapid decisions
-- Narrow-subfield work without broad framing
-- Single-case experimental designs
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Cognition](./cognition.md) | If recast as cognitive-experimental work; Elsevier; comparable long-form preference |
-| 2 | [Journal of Cognitive Neuroscience](./journal-of-cognitive-neuroscience.md) | If the work has neural-measurement component; MIT Press |
-| 3 | [Journal of Personality and Social Psychology](../psychology/journal-of-personality-and-social-psychology.md) | If the work is social-cognitive; APA flagship higher-tier |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a narrow-subfield experimental venue as "not specialized enough," JEP:General is often a better fit because: it explicitly values cross-cognitive general-experimental work; long-form multi-study programs are the journal's native format; and APA flagship reputation provides broad-experimental-psychology citation outlet.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -307,3 +277,4 @@ Moderate. Long-form preference adds writing time; desk-reject delay (4+ weeks du
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05). Note: community-source review attributes this entry to psychology/ but actual location is cognitive-science/. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

@@ -2,8 +2,9 @@
 
 # NeuroImage
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(Not officially disclosed. SciRev n=8 average ~6.1 weeks (non-reject cases 3.0–8.4 weeks); muchong.com users report ~2 months, unofficial — see Soft Metadata § AI-Research Notes)* | |
+| **Time to first decision** | 4 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/neuroimage), read 2026-12-18) | |
 | **Time to first review** | *(Not officially disclosed. Academic-accelerator aggregator reports ~41.5 days to first revision report, ~13.8 days to first editorial decision — aggregator methodology unclear, cross-reference only, see Soft Metadata § AI-Research Notes)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | Open calls: Integrative Neuroimaging: MRI Perspectives on Brain Organization Across Structure, Space, and Scale (deadline 18 June 2027); Neuroimaging of Pharmacological Effects on the Brain: Mechanisms, Biomarkers, and Methodological Advances (31 March 2027); The Brain in Flux: States, Networks and Reconfiguration (31 May 2027) ([source](https://www.sciencedirect.com/journal/neuroimage), read 2026-12-19) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized (single-blind); submissions sent to a minimum of two independent reviewers (confirmed 2026-07-20 via cross-search of ScienceDirect guide-for-authors; direct fetch blocked by 403 same as prior pass, but multiple independent search snippets agree — do not confuse with sibling journal *NeuroImage: Stroke*, which uses double-anonymized review) |
+| **Type** | Single anonymized; submissions typically go to a minimum of two reviewers ([source](https://www.sciencedirect.com/journal/neuroimage/publish/guide-for-authors), read 2026-12-19) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/publishing-ethics#ai |
+| **Summary** | Publisher-wide (Elsevier): a separate declaration of generative AI use is required at the end of the manuscript, immediately before the references ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
+| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$3,890 |
+| **Model** | Gold open access ([source](https://www.sciencedirect.com/journal/neuroimage), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,540 (excluding taxes) ([source](https://www.sciencedirect.com/journal/neuroimage), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research, Methods Section, Technical Reports, Reviews, Comments |
-| **Word limit** | No strict limit; recommended ≤7,000 |
+| **Word limit** | No overall limit; Comments under 2,000 words; Technical Notes about 3,000 words with 5 or fewer figures ([source](https://www.sciencedirect.com/journal/neuroimage/publish/guide-for-authors), read 2026-12-19) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 350 words (unstructured) |
+| **Abstract limit** | At most 250 words (Comments: about 100 words) ([source](https://www.sciencedirect.com/journal/neuroimage/publish/guide-for-authors), read 2026-12-19) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,75 +145,54 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from neuroscience / cognitive-neuroscience family conventions (Cerebral Cortex / NeuroImage / J Cog Neurosci norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High |
-| **Non-Western epistemology openness** | Low-Medium |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical cognitive / clinical neuroscience with strong methodological rigor |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear neuroscience contribution required; behavioral psychology without neural measures less competitive
-- **Consequences of ignoring it**: Reviewer scrutiny on methodology (sample size, multiple comparisons, replication); statistical rigor expected
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 1 | Family norm |
-| Autoethnography | 0 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 2 | Family norm |
-| Meta-analysis | 4 | 46 article(s) found (OpenAlex keyword search, 2021-2026, 3375 total in window; 1.4%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 46 article(s) found (OpenAlex keyword search, 2021-2026, 3375 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Low — formal scientific prose |
-| **Writing style notes** | Standard neuroscience paper; extensive methods (especially imaging analysis pipelines); LaTeX or Word |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Cognitive / clinical neuroscience community. Reviewer expectations: rigorous methodology, appropriate statistical thresholds, multiple-comparisons correction, replication or pre-registration where feasible.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical cognitive / clinical neuroscience | Family norm |
-| **Reviewer competence variance** | Low-Medium | |
-| **Quantitative mindset bias on qualitative work?** | Very High | |
-| **Discourse community signals (editorial board)** | Neuroscience research community leadership | https://www.sciencedirect.com/journal/neuroimage |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human-subjects neuroimaging | Hard gate (IRB + consent) | Family norm |
-| Clinical populations / vulnerable groups | Heightened consent / ethical scrutiny | Family norm |
-| Reproducibility / Open data | High (BIDS / OpenNeuro encouraged) | Family norm |
-| Pre-registration | Increasingly expected | Family norm |
+| Human-subjects neuroimaging | *(pending)* | |
+| Clinical populations / vulnerable groups | *(pending)* | |
+| Reproducibility / Open data | *(pending)* | |
+| Pre-registration | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low (imaging infrastructure required) |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Elsevier 出版社通用政策（未見 NeuroImage 專屬頁面覆寫，NeuroImage: Clinical 姊妹刊則有專屬條款，詳見 blanks）。作者面:允許生成式 AI／AI 輔助工具改善語言與可讀性（含程式碼格式化澄清），且不禁止在研究設計/方法論脈絡使用 AI（如資料處理），但須在方法章節揭露；AI/LLM 不得列為作者或共同作者，作者需對內容負全責，禁止用 AI 生成圖形摘要(graphical abstract)，AI 生成封面藝術需經編輯與出版社事前許可。審稿人/編輯面:明確禁止將手稿或審稿溝通內容上傳至生成式 AI 工具（保密與原創評估考量），僅可用 AI 輔助潤飾審稿意見/決定信的結構與語言。故整體屬「作者可用但需揭露、審稿人禁止上傳手稿」的有條件開放，非全面禁止亦非完全開放，評 3/5。
 
@@ -242,34 +222,27 @@ Cognitive / clinical neuroscience community. Reviewer expectations: rigorous met
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Neuroimaging method development
-- Large-scale neuroimaging studies (Human Connectome Project, UK Biobank)
-- Connectomics and network neuroscience
-- Computational neuroimaging contributions
+*(pending)*
 
 ### Not Recommended For
 
-- Non-imaging neuroscience (consider J Neurosci / Cereb Cortex)
-- Single-subject case studies without methodological contribution
-- Pure behavioral cognitive psychology without imaging
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Cerebral Cortex](./cerebral-cortex.md) | OUP cortical-neuroscience peer |
-| 2 | *(Imaging Neuroscience — community contribution welcome)* | MIT Press OA imaging journal founded 2023 by NeuroImage editorial-board defectors |
-| 3 | [Journal of Cognitive Neuroscience](./journal-of-cognitive-neuroscience.md) | If cognitive-imaging-bridge focus |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -283,3 +256,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from neuroscience / cognitive-neuroscience family conventions (Cerebral Cortex / NeuroImage / J Cog Neurosci norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

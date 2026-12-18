@@ -4,8 +4,9 @@
 
 # Consciousness and Cognition
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 1053-8100 |
 | **ISSN (Online)** | 1090-2376 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.journals.elsevier.com/consciousness-and-cognition |
+| **URL** | https://www.sciencedirect.com/journal/consciousness-and-cognition |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~1.7 months (~7.4 weeks) | SciRev aggregate figure, n=3 submitted reviews (very small sample — treat as indicative only). Individual first-round durations: 10.9, 7.5, 4.3 weeks (avg ≈ 7.57 weeks, consistent with aggregate). Source: https://scirev.org/journal/consciousness-and-cognition/ |
+| **Time to first decision** | 1 day (submission to first decision; includes desk decisions) ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition), read 2026-12-18) | |
 | **Time to first review** | *(fill manually — SciRev does not separately distinguish reviewer-completion time from first-decision time)* | |
 | **Time to acceptance (total)** | ~1.9 months | SciRev aggregate total handling time for accepted manuscripts, n=3 (very small sample). Individual totals: 10.9, 8.5, 5.1 weeks (avg ≈ 8.17 weeks, consistent with aggregate). Avg ~1.7 review rounds, ~2.0 reports/round. Source: https://scirev.org/reviews/consciousness-and-cognition/ | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 746 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No open call; the latest listed collection is dated 30 September 2022 ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition), read 2026-12-18) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per Elsevier default — varies by journal; some are double-blind) |
+| **Type** | Single anonymized ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors), read 2026-12-19) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Authors must declare the use of generative AI tools in the manuscript preparation process upon submission ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors), read 2026-12-19) |
+| **Source URL** | https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3000 |
+| **Model** | Hybrid: subscription (no publication fee) or open access ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,240 (excluding taxes) ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Articles typically up to 14,000 words, longer with a cover letter justifying the length and the editor's permission; review articles typically 4,000 words or longer ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,84 +148,60 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Elsevier publisher pages and domain knowledge of consciousness research editorial culture (ASSC — Association for the Scientific Study of Consciousness). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium-High — phenomenological / contemplative traditions welcomed |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Consciousness research — global workspace theory (Baars / Dehaene), integrated information theory (IIT, Tononi), higher-order theories, predictive processing, phenomenology, contemplative neuroscience |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **consciousness / awareness contribution** — empirical or theoretical work on conscious experience, attention, metacognition, perception-awareness, anesthesia, sleep / dreaming, disorders of consciousness.
-- **Consequences of ignoring it**: Manuscripts without consciousness focus redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 2 | Phenomenological interviews accepted |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 4 | Consciousness theory welcomed |
-| Mixed methods | 3 | Accepted |
-| Meta-analysis | 4 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 598 total in window; 0.5%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Neuroimaging | 5 | Distinctive strength |
-| Computational modeling | 5 | Core |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 598 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Neuroimaging | *(pending)* | |
+| Computational modeling | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — formal academic register; first-person occasional in phenomenological pieces |
-| **Expected density** | Low |
-| **Writing style notes** | Elsevier format; consciousness research vocabulary; bridges experimental + phenomenological + computational |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from ASSC and broader consciousness-research community. Common demands: "Specificity of consciousness contribution?", "Theoretical clarity?", "Methodological rigor for awareness measurement?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Consciousness science — ASSC-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | International consciousness research programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Conscious perception / Awareness | Very High | Core |
-| Attention × consciousness | Very High | Core |
-| Metacognition | Very High | Core |
-| Phenomenology × consciousness | High |
-| Disorders of consciousness | Very High | Core |
-| Sleep / Dreaming | High |
-| Psychedelics / Altered states | Medium-High |
-| Anesthesia awareness | High |
+| Conscious perception / Awareness | *(pending)* | |
+| Attention × consciousness | *(pending)* | |
+| Metacognition | *(pending)* | |
+| Phenomenology × consciousness | *(pending)* | |
+| Disorders of consciousness | *(pending)* | |
+| Sleep / Dreaming | *(pending)* | |
+| Psychedelics / Altered states | *(pending)* | |
+| Anesthesia awareness | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects |
-| **Single-author acceptance** | Possible for theoretical work |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** Elsevier-wide policy (applies to this journal; no journal-specific AI policy page found): generative AI may be used to help prepare a manuscript prior to submission, with human oversight, and must be disclosed; AI must not be listed as an author and authors remain fully accountable. Generative AI/AI-assisted tools may NOT be used to create or alter images/artwork (e.g., graphical abstracts) except where AI is itself part of the research design/methods. Separately, Elsevier states reviewers and editors are currently not permitted to upload manuscripts into generative AI tools (e.g. ChatGPT) during peer review/evaluation.
 
@@ -259,41 +236,27 @@ Reviewers from ASSC and broader consciousness-research community. Common demands
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without consciousness focus
-- AI use without disclosure per Elsevier policy
-- Pure cognitive psychology without awareness specification
+- AI use without declaration per the journal's guide for authors (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for consciousness-research tradition authors.
+*(pending)*
 
 ### Best Suited For
 
-- Conscious perception research
-- Attention × awareness studies
-- Metacognition empirical work
-- Theoretical consciousness papers (GWT, IIT, predictive processing)
-- Disorders of consciousness research
-- Sleep / dreaming / altered states
-- Phenomenological neuroscience
+*(pending)*
 
 ### Not Recommended For
 
-- Pure cognitive psychology without awareness (consider Cognition, JEP)
-- Pure clinical psychology
-- Pure qualitative phenomenology without consciousness-science grounding
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Cognitive Neuroscience](./journal-of-cognitive-neuroscience.md) | MIT Press; cognitive neuroscience |
-| 2 | [Cognition](./cognition.md) | Elsevier peer; theoretical-cognitive advance |
-| 3 | [Neuroscience of Consciousness](../cognitive-science/neuroscience-of-consciousness.md) | OA peer; ASSC affiliated |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a general cognitive venue as "too consciousness-specialized," C&C is the Elsevier ASSC-affiliated home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +271,4 @@ Low for consciousness-research tradition authors.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Elsevier publisher + ASSC consciousness research editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

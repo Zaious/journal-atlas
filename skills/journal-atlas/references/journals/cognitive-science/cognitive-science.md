@@ -4,8 +4,9 @@
 
 # Cognitive Science
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 254 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | ~25% *(SciRev self-reported sample, n=5 reviews — low confidence; see AI-Research Notes)* | |
+| **Acceptance Rate** | 15% ([source](https://onlinelibrary.wiley.com/journal/15516709), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | ~30% *(SciRev self-reported sample, n=5 reviews — low confidence; see AI-Research Notes)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.17 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 10 days (median, submission to first decision) ([source](https://onlinelibrary.wiley.com/journal/15516709), read 2026-12-18) | |
 | **Time to first review** | ~3.0 months (~11.6 weeks) *(SciRev self-reported sample, n=5 reviews — low confidence)* | |
 | **Time to acceptance (total)** | ~4.7 months *(SciRev self-reported sample, n=5; site field label: "Tot. handling time acc. manuscripts" — i.e. total submission-to-acceptance duration for accepted manuscripts, distinct from the Time to first review row above — low confidence)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 1125 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No dated special-issue call on the journal homepage ([source](https://onlinelibrary.wiley.com/journal/15516709), read 2026-12-18) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized — confirmed via the journal's own Author Guidelines (onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), not merely a generic Wiley publisher default. Authors must anonymize the manuscript body (remove identifying info, use third person, anonymize self-citations e.g. "(Anonymous, 2005)") and submit author/affiliation details via a separate title page file. |
+| **Type** | Double-anonymized ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
 | **Reviewer reports published?** | No (per Wiley default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
 | **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Wiley AI policy: generative AI use must be disclosed. AI cannot be listed as author. AI-generated images prohibited unless AI is research method itself. Authors retain responsibility for content. |
-| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/ai-policy.html |
+| **Summary** | Publisher-wide (Wiley): the use of AI technologies must be disclosed when submitting ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
+| **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3810 |
+| **Model** | Subscription journal with an open access option ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,200 / GBP 2,780 / EUR 3,470 if the open access option is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/fundedaccess.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Regular Articles 12,000 words; Extended Articles 18,000; Brief Reports 4,000; Letters to the Editor 1,000 (approximate upper bounds, excluding references) ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 150 to 250 words ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,62 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Wiley publisher pages and domain knowledge of Cognitive Science Society editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Interdisciplinary cognitive science — cognitive modeling, language processing, reasoning, learning, perception-action, integrating psychology / linguistics / CS / philosophy / neuroscience |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **interdisciplinary cognitive-science contribution** bridging at least two of psychology / linguistics / CS / philosophy / neuroscience. Mono-disciplinary work redirected.
-- **Consequences of ignoring it**: Mono-disciplinary cognitive-psychology work redirected to JEP titles or Cognition; pure CS / linguistics work redirected to specialist venues.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 5 | Theoretical-interdisciplinary work welcomed |
-| Mixed methods | 2 | Outside dominant scope |
-| Meta-analysis | 3 | Welcomed with theoretical integration |
-| Computational modeling | 5 | Distinctive Cog Sci Society strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Computational modeling | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person scholarly register |
-| **Expected density** | Low |
-| **Writing style notes** | Wiley format; cognitive-science vocabulary; computational notation common; accessible across cognitive-science subfields |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers from Cognitive Science Society network — international interdisciplinary cognitive scientists. Common demands: "Cross-disciplinary contribution?", "Computational model adequacy?", "Theoretical advance integrating subfields?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Interdisciplinary cognitive science (Cog Sci Society) | https://onlinelibrary.wiley.com/journal/15516709 |
-| **Reviewer competence variance** | Medium — interdisciplinary scope broadens reviewer pool |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | Cognitive Science Society leadership |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Cognitive modeling | Very High | Core |
-| Language processing | Very High | Core |
-| Reasoning / Problem-solving | Very High | Core |
-| Cognitive development | Very High | Core |
-| Symbolic / Connectionist AI | Very High | Core |
-| Philosophy of mind | High |
+| Cognitive modeling | *(pending)* | |
+| Language processing | *(pending)* | |
+| Reasoning / Problem-solving | *(pending)* | |
+| Cognitive development | *(pending)* | |
+| Symbolic / Connectionist AI | *(pending)* | |
+| Philosophy of mind | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects component |
-| **Single-author acceptance** | Common in theoretical / computational work |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High — code-sharing for models expected |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Wiley 出版社通用政策(非本刊專屬頁面,本刊 forauthors.html 未見加碼條款)。AI 不得列為作者,不得被視為能獨立發起原創研究;人類作者需對內容正確性與誠信負全責。若使用生成式 AI 工具(如 ChatGPT)協助寫作,須在 Methods 或 Acknowledgements 段落「透明且詳細」揭露;基礎文字編輯工具(如文法檢查)豁免揭露。作者亦被要求檢查所用 AI 工具的條款是否與出版合約有智慧財產衝突。因為是政策允許使用但要求揭露(非全面禁止,也非完全開放),故評為 3/5(有條件許可)。未找到本刊(Cognitive Science Society/Wiley)針對此政策的期刊專屬加註頁面,故 signal_quality 僅 2。
 
@@ -250,41 +232,27 @@ Reviewers from Cognitive Science Society network — international interdiscipli
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Mono-disciplinary work without interdisciplinary cognitive-science contribution
-- AI use without disclosure per Wiley policy
-- Theoretical work without computational implementation or empirical link
+- AI use without disclosure per Wiley policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for cognitive-science tradition authors. Interdisciplinary breadth demands articulation of contribution across subfields.
+*(pending)*
 
 ### Best Suited For
 
-- Cognitive modeling research bridging multiple subfields
-- Language processing with computational + psychological insight
-- Reasoning and problem-solving studies
-- Cognitive development with computational framing
-- Connectionist / symbolic AI cognitive contributions
-- Cog Sci Society annual conference paper extensions
+*(pending)*
 
 ### Not Recommended For
 
-- Pure psychology cognitive work (consider JEP titles, Cognition)
-- Pure CS / linguistics / philosophy (consider specialty venues)
-- Pure qualitative work
-- Applied cognition (consider JEP:Applied)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Cognition](./cognition.md) | Elsevier peer; cognitive theoretical advance |
-| 2 | [Cognitive Psychology](./cognitive-psychology.md) | Elsevier peer; theoretical-empirical long-form |
-| 3 | [Trends in Cognitive Sciences](./trends-in-cognitive-sciences.md) | If reframed as theoretical synthesis (invited / pre-submission proposal) |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a single-discipline venue as "too interdisciplinary," Cognitive Science is the native interdisciplinary home — Cog Sci Society audience expects cross-subfield integration.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -298,3 +266,4 @@ Low for cognitive-science tradition authors. Interdisciplinary breadth demands a
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + Cognitive Science Society editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

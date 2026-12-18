@@ -2,7 +2,7 @@
 
 # Proceedings of the ACM on Human-Computer Interaction — CSCW (PACM CSCW)
 
-> **Last verified**: 2026-12-18
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Proceedings-Journal
@@ -36,9 +36,11 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 143 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | 30.5% (194 of 637 submissions, 2026 cycle) — third-party (JournalCompass) ([source](https://journalcompass.com/en/conferences/cscw.html), read 2026-12-18) | 2026-12-18 |
+| **Acceptance Rate** | 30.5% (computed from 194 accepted of 637 complete submissions: 42 after round 1, 152 after round 2; CSCW 2026, May 2025 cycle) ([source](https://cscw.acm.org/2026/blog/finaldecisions.html), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | CSCW track only, 2026-cycle projection (official ACM CSCW process page — not a community estimate): ~15–20% desk-rejected at first round; a further ~30% rejected at the assisted-desk-reject stage; ~50% proceed to external review | 2026-07-13 |
 | **Quartile (by field)** | *(see SCImago)* | |
+
+> **CSCW 2026 review-cycle outcomes (May 2025 cycle)**, from the conference's own blog: 637 complete submissions (stated in the [first-round decisions post](https://cscw.acm.org/2026/blog/firstrounddecisions.html) and as the grand total in Table 3 of the [final decisions post](https://cscw.acm.org/2026/blog/finaldecisions.html)); 194 accepted, 42 after round 1 and 152 after round 2 (final decisions post, Table 3), so 30.5% accepted, computed. The posts disagree on some interim counts (the revise-and-resubmit count and the round-1 conditional accepts differ between the [second-round decisions post](https://cscw.acm.org/2026/blog/secondrounddecisions.html) and the final post, and one cell of the final post's Table 3 disagrees with its Table 4), so those counts are not used. Read 2026-12-19.
 
 ### Review Cycle Time
 
@@ -264,3 +266,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from ACM SIGCHI conference family conventions (CHI / CSCW / UbiComp norms applied in proceedings-journal format). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-19 | Acceptance rate re-cited to the CSCW 2026 final-decisions blog post (was a third-party page); added the CSCW 2026 review-cycle outcomes note under Metrics (batch 7, shared with conferences/hci/acm-cscw). | AI-assisted (maintainer-directed) |
