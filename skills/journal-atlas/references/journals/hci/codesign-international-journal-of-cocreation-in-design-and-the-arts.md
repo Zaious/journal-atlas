@@ -4,7 +4,7 @@
 
 # CoDesign (International Journal of CoCreation in Design and the Arts)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 79 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.00 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 24% (Taylor & Francis journal page) ([source](https://www.tandfonline.com/journals/ncdn20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [16/484] (艺术学); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 31 days avg from submission to first decision; 103 days avg to first post-review decision (Taylor & Francis journal page) ([source](https://www.tandfonline.com/journals/ncdn20/about-this-journal), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is Taylor & Francis's GROUP-WIDE policy, not a CoDesign-specific one (no journal-level AI policy page found). Fact: Generative AI tools cannot be listed as an author (cannot take accountability/hold copyright). Authors must disclose any GenAI use in the article via a statement naming the tool, version, and how/why it was used. Publisher frames permitted uses as copyediting/language refinement and non-native-English support, i.e. disclosure-gated use is allowed, not an outright ban. Primary policy page returned HTTP 403 on direct fetch; fact is corroborated across secondary summaries (Enago TANDF AI Guidelines page, university LibGuides) that quote the same requirement, so treated as reliable despite indirect access. |
+| **Summary** | Publisher-wide (Taylor & Francis): generative AI tools must not be listed as authors; any use must be acknowledged in the article, giving the tool (name and version), how it was used and why. Taylor & Francis notes that some of its journals allow AI only for language improvement, so check the journal's own instructions. ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid (Taylor & Francis Open Select): open access optional ([source](https://www.tandfonline.com/journals/ncdn20/about-this-journal), read 2026-12-18) |
+| **APC (if OA chosen)** | $4,320 if open access is chosen — third-party (JournalFees, from the Taylor & Francis price list, checked 2026-10-14) ([publisher page](https://www.tandfonline.com/journals/ncdn20/about-this-journal); [JournalFees](https://journalfees.com/prices/taylor-francis/), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 6,500 words, inclusive of references, tables, captions, footnotes and endnotes — third-party (Articlo mirror of the T&F instructions) ([source](https://www.getarticlo.com/journals/codesign), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 200 words — third-party (Articlo mirror of the T&F instructions) ([source](https://www.getarticlo.com/journals/codesign), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -268,3 +268,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC, time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

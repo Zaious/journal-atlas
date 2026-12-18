@@ -4,7 +4,7 @@
 
 # International Journal of Indian Psychology (IJIP)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Initial screening 3–8 weeks; peer review 3–8 weeks; final decision 20–30 working days after the reviewer reports or a revised manuscript ([source](https://ijip.in/guidelines-to-authors/), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 自稱 peer-reviewed/refereed，流程為編委會先做範疇與格式初審(不合規者逕行退回，未送外審)，再送外部 referee 審查；但未公開說明是否為單盲/雙盲，也未公開每篇審稿人數 |
+| **Type** | Double-blind, by independent subject experts ([source](https://ijip.in/guidelines-to-authors/), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 查閱 ijip.in 的 Submission Criteria 與 Reviewer Guidelines 頁面，均未提及任何 AI/生成式 AI 使用政策(投稿或審稿端皆無)。出版商為 RED'SHINE Publication (印度/英/瑞典),其公開頁面亦未見獨立 AI 政策聲明。 |
-| **Source URL** | https://ijip.in/submission-criteria/ |
+| **Summary** | Journal's own rule: IJIP does not accept manuscripts primarily generated using AI tools. ([source](https://ijip.in/guidelines-to-authors/), read 2026-12-18) |
+| **Source URL** | https://ijip.in/guidelines-to-authors/ |
 
 ### Preprint Policy
 
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 8,000 words for all manuscript types — third-party (Scraiber, from the official guidelines) ([source](https://scraiber.com/journals/international-journal-of-indian-psychology), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 500 words maximum ([source](https://ijip.in/guidelines-to-authors/), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -261,3 +261,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (third-party), abstract limit, decision timeline, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

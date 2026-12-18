@@ -8,10 +8,11 @@
 > **Publication status:** Dormant or uncertain — OpenAlex records no publications since 2003, and a direct check could not confirm the venue is currently accepting submissions. From 2000 the Bulletin was published as a supplement to *interactions* rather than as a standalone member publication, and it moved online-only in July 2003. No explicit cessation notice was found, and no recent issues either. This is deliberately **not** a claim that the journal has ceased: no closure notice was found either, and absence of evidence is not evidence of closure. Treat it as a venue to verify directly before investing effort, not as a live submission target. Checked 2026-07-27. If you know its current status, please open an issue (see [docs/GOVERNANCE.md](../../../../../docs/GOVERNANCE.md)).
 
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Status**: no cessation date is stated in the library catalogue record: print began with v. 14, no. 1 (July 1982), and from 2003 it was issued online only. Source: https://iucat.iu.edu/catalog/12600338, read 2026-12-18.
 
 ---
 
@@ -249,3 +250,4 @@
 | 2026-07-27 | Flagged dormant/uncertain: no publications recorded since 2003 and the venue's current submission status could not be confirmed. Not marked ceased — no closure notice was found. Surfaced after it ranked first for a live query despite 23 years of silence. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Status recorded from a library catalogue record (IUCAT): it states no cessation date. | @Zaious (AI-assisted) |

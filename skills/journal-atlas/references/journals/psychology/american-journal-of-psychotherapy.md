@@ -4,7 +4,7 @@
 
 # American Journal of Psychotherapy
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 96 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.46 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 59% (publisher metrics, 2025) ([source](https://psychiatryonline.org/apt/apt_journal_metrics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [228/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 47 days from submission to first decision (publisher metrics, 2025) ([source](https://psychiatryonline.org/apt/apt_journal_metrics), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | publisher-wide 政策(American Psychiatric Association Publishing,涵蓋 APT/AJP/Psychiatric Services/Focus 等旗下期刊,非本刊獨有)：允許作者使用生成式 AI 協助撰稿,但要求在正文與投稿信中『完整揭露』所用工具與相關輸出內容;禁止生成式 AI 產生的圖像出現在投稿作品中;僅限自然人列名作者;作者對包含 AI 產出在內的全部內容負完全責任。搜尋結果為片段摘錄,非逐字政策原文,原始頁面因 Cloudflare 驗證無法直接讀取全文核對,建議人工複查。注意：勿與 apa.org(美國心理學會 American Psychological Association,不同機構)之期刊 AI 政策混淆——本刊出版社為 American Psychiatric Association (APPI/Psychiatry Online)。 |
-| **Source URL** | https://psychiatryonline.org/apt/psychotherapy_ifora |
+| **Summary** | Publisher-wide (American Psychiatric Association): any generative-AI use must be fully identified in both the manuscript text and the cover letter, including the tool and its output; no generative-AI images; AI cannot be an author. ([source](https://psychiatryonline.org/ajp/ajp_ifora), read 2026-12-18) |
+| **Source URL** | https://psychiatryonline.org/ajp/ajp_ifora |
 
 ### Preprint Policy
 
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Subscription; no open-access option stated on the publisher pages read ([source](https://psychiatryonline.org/apt), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | About 3,000 words for full original research articles (excluding abstract, references, tables/figures); reviews 4,000–6,000 words — third-party (probsee.com; the journal's own guidelines page returns 404) ([source](https://probsee.com/p/american_journal_of_psychotherapy), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Structured, 150–250 words — third-party (probsee.com) ([source](https://probsee.com/p/american_journal_of_psychotherapy), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -262,3 +262,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (word limit and abstract limit (third-party), open access model, time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

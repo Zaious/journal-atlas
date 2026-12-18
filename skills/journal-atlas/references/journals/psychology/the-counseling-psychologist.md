@@ -4,7 +4,7 @@
 
 # The Counseling Psychologist
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 166 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.63 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 28.1% — third-party (JournalCompass, publisher-reported, 2026-12-03) ([source](https://journalcompass.com/en/journals/counseling-psychologist-00110000.html), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [212/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 8 days from submission to first decision; 44 days to first decision after review — third-party (JournalCompass, publisher-reported, 2026-12-03) ([source](https://journalcompass.com/en/journals/counseling-psychologist-00110000.html), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-anonymized (reviewer identity concealed from author); TCP submission guidelines PDF states double-blind; two independent reviews typically required for Revise/Accept decision |
+| **Type** | Double-anonymized (Sage submission guidelines) ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid: optional open access for a fee via Sage Choice ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
+| **APC (if OA chosen)** | $3,650 if open access is chosen — third-party (OpenAlex via JournalCompass, observed 2026-11-01); no fees to submit or publish otherwise ([Sage](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3); [JournalCompass](https://journalcompass.com/en/journals/counseling-psychologist-00110000.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 35 pages maximum for regular manuscripts, including references, tables and figures; more pages allowed for mixed-methods and similar work (limit stated in pages) ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words, unstructured ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review (corrected to double-anonymized), length limit, abstract limit, open access model, APC/decision time/acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

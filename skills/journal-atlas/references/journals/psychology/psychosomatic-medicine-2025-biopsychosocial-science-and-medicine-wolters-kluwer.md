@@ -4,10 +4,11 @@
 
 # Psychosomatic Medicine (2025年更名為 Biopsychosocial Science and Medicine；出版社 Wolters Kluwer/Lippincott；美國心身醫學會 American Psychosomatic Society / Society for Biopsychosocial Science and Medicine 官方期刊)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Status**: renamed — founded in 1939 as Psychosomatic Medicine; first issue under the new name Biopsychosocial Science and Medicine in 2025. Source: https://thesbsm.org/sbsm-journal/, read 2026-12-18.
 
 ---
 
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 本刊官方作者須知頁(journals.lww.com/bsam 及 /psychosomaticmedicine)皆回傳 HTTP 402 付費牆，無法直接讀取期刊專屬 AI 政策頁面，故此為 Wolters Kluwer/Lippincott 出版社層級的通用政策，非本刊逐字確認。政策要點（綜合搜尋結果、非逐字引用）：AI 工具不得列為作者；若使用生成式 AI 輔助寫作須於 Methods 或投稿聲明中揭露工具名稱、版本與用途，且作者須對內容負全責；AI 生成的圖像/圖表禁止用於稿件。因無法確認期刊專屬條款，signal_quality 偏低。 |
-| **Source URL** | https://utsouthwestern.libguides.com/artificial-intelligence/ai-publishing-lww |
+| **Summary** | Publisher-wide (Wolters Kluwer Health, Lippincott journals): generative AI and AI-assisted tools may be used in writing, image/graphic production and data collection or analysis, with transparent disclosure in Materials and Methods (or a similar section) of which tool was used and how. ([source](https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing), read 2026-12-18) |
+| **Source URL** | https://www.wolterskluwer.com/en/solutions/lippincott-journals/lippincott-journals-ethical-best-practices-in-scholarly-publishing |
 
 ### Preprint Policy
 
@@ -102,7 +103,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Open access available for a fee; corresponding authors who are SBSM members get 20% off ([source](https://thesbsm.org/sbsm-journal/), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -264,3 +265,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Status recorded from the publisher/source page. Key submission facts from publisher pages (status (renamed 2025), open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
