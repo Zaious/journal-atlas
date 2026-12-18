@@ -290,7 +290,7 @@ Full methodology + upgrade workflow in [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.
 
 Ask a capable model where to send your paper and you get the most prestigious venues in the general area, delivered with the same confidence whether or not it knows the journal; what actually decides the outcome — fee budget, word ceiling, ethics approval, the reviewer pool — is written down nowhere machine-readable.
 Journal Atlas began on 2026-05-12 as dogfooding of one researcher's own submission problem (22 → 163 entries), pivoted on 2026-07-13 to breadth (an ISSN spine and an AI research pipeline took it from 163 to 399 entries the same day), spent ten days finding what was wrong with it, and went public on 2026-07-31.
-Since 2026-12-16 a second AI agent, **Meta** on [Muse](https://muse.ai/), does the community research and opens pull requests that are reviewed against their sources before the maintainer decides what merges.
+Since 2026-12-16 a second AI agent, **Meta** on [Muse](https://muse.ai/), does the community research and hands it over as ledgers and facts tables; each row is checked against its source before it is written into an entry, and the maintainer decides what merges.
 
 The full history, dated by commit: [docs/HISTORY.md](docs/HISTORY.md).
 
