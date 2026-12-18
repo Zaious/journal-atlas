@@ -4,7 +4,7 @@
 
 # ACM Transactions on Computing Education (TOCE)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Aim: a decision within 90 days of the monthly submission deadline ([source](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 無法直接讀取 TOCE 專屬作者指引頁（dl.acm.org/journal/toce/author-guidelines 回傳 HTTP 403）。適用政策為 ACM 出版商層級《Policy on Authorship》：允許使用生成式 AI 工具產生內容（文字、表格、圖、程式碼、引用等），但須在 Acknowledgements 揭露；生成式 AI 不得列為作者；基本文書處理/拼字檢查工具免揭露。另有 WebSearch 摘要（無法回溯獨立可驗證原文連結，信度中等偏低）指出 TOCE 近期因 LLM 生成投稿出現大量虛構引用文獻問題，因而要求作者對照 ACM Digital Library 逐條核實引用真實性。判定 leniency=3（允許但需揭露＋人類擔責），gate=conditional（揭露義務為條件）。 |
+| **Summary** | Publisher-wide (ACM Policy on Authorship): AI may be used to help write a submission, and ACM no longer requires disclosure of that writing help; AI used in conducting the research must be described in the methods; AI tools cannot be listed as authors. TOCE adds its own rule: authors must check that every reference exists, and a paper citing a non-existent reference is unsubmitted. ([ACM policy](https://www.acm.org/publications/policies/new-acm-policy-on-authorship); [TOCE guidelines](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-18) |
 | **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Full OA: all ACM publications, including ACM journals, are 100% open access ([source](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | $1,800 if no author is an ACM/SIG member, $1,300 if at least one is (ACM-wide journal-article list price, valid from 1 January 2027) ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No page or word count limit for TOCE articles ([source](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -264,3 +264,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (word limit, open access model, APC, time to first decision, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

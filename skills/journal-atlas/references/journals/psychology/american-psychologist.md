@@ -4,7 +4,7 @@
 
 # American Psychologist
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 526 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.17 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 69% rejection rate in 2023, which by the report's own conversion is about 31% acceptance (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [15/657] (心理学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Masked review (APA全期刊通用政策：作者與審稿人身份互相保密；審稿人身份除非其主動署名否則絕不公開)。未找到American Psychologist期刊專屬的審稿制度頁面明確覆述此政策，此為APA集團層級政策外推。 |
+| **Type** | Masked review: the identities of authors and reviewers are kept anonymous ([source](https://www.apa.org/pubs/journals/amp/submit), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid: APC open access is offered for all APA subscription-based journals ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | $3,500 if open access is chosen (APA hybrid-journal APC) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 35 double-spaced pages maximum, including title page, abstract, references, tables and figures (limit stated in pages) ([source](https://www.apa.org/pubs/journals/amp/submit), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 250 words maximum (regular submissions) ([source](https://www.apa.org/pubs/journals/amp/submit), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -265,3 +265,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

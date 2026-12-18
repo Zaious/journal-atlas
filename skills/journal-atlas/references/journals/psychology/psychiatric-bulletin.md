@@ -7,10 +7,11 @@
 > [!CAUTION]
 > **Publication status:** Appears to have ceased publication — OpenAlex records **no publications since 2015** (checked 2026-07-30, ISSN 0955-6036). This entry is retained for historical reference and for rejection-fallback context, but **should not be recommended as a live submission target**. Continued as **BJPsych Bulletin** from 2015 (Cambridge University Press, for the Royal College of Psychiatrists). If this is an OpenAlex indexing gap rather than a real closure, please open an issue (see [docs/GOVERNANCE.md](../../../../../docs/GOVERNANCE.md)).
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Status**: renamed — the title became The Psychiatrist (2010), Psychiatric Bulletin again (2014) and BJPsych Bulletin (2015). Source: https://www.cambridge.org/core/journals/bjpsych-bulletin/article/why-choose-bjpsych-bulletin/51B7D38895CDD1C53610417DCE4C59BD, read 2026-12-18.
 
 ---
 
@@ -245,3 +246,4 @@
 | 2026-07-30 | Flagged as ceased: OpenAlex shows 0 publication(s) in the last 5 years (last active 2015). Entry retained for historical/fallback context but marked not-a-live-target; see scripts/spine/detect_defunct.py. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Status (renamed BJPsych Bulletin, 2015) recorded from a Cambridge Core editorial. | @Zaious (AI-assisted) |

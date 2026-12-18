@@ -4,7 +4,7 @@
 
 # ACM Transactions on Social Computing
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 適用 ACM 全站《Policy on Authorship》(TSC 投稿指南頁面明確指向此政策,未見 TSC 專屬加嚴版本)。生成式 AI 工具不得列為作者;允許用其產生內容(文字/表格/圖/程式碼/資料/引文等),但須在 Acknowledgements 揭露,揭露程度須與 AI 產生內容比例相稱;不確定是否需揭露時,ACM 建議從寬揭露。ACM 保留因誠信問題退稿或事後撤稿之權利。此外 ACM 另有獨立的 Peer Review Policy,明訂審稿人不得將投稿內容上傳至 ChatGPT/Gemini 等第三方 LLM 工具,以避免違反保密與作者匿名。 |
+| **Summary** | Publisher-wide (ACM Policy on Authorship): AI may be used to help write a submission, and ACM no longer requires disclosure of that writing help; AI used in conducting the research must be described in the methods; AI tools cannot be listed as authors. ([source](https://www.acm.org/publications/policies/new-acm-policy-on-authorship), read 2026-12-18) |
 | **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Full OA: all ACM publications are published open access from 1 January 2026 ([source](https://authors.acm.org/open-access/acm-open-for-authors-home), read 2026-12-18) |
+| **APC (if OA chosen)** | $1,800 if no author is an ACM/SIG member, $1,300 if at least one is (ACM-wide journal-article list price) ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -268,3 +268,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

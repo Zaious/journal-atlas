@@ -7,10 +7,11 @@
 > [!CAUTION]
 > **Publication status:** Appears to have ceased publication — OpenAlex records **no publications since 1964** (checked 2026-07-30, ISSN 0096-851X). This entry is retained for historical reference and for rejection-fallback context, but **should not be recommended as a live submission target**. Renamed **Journal of Abnormal Psychology** in 1965 (and **Journal of Personality and Social Psychology** was split off the same year); the abnormal-psychology title has since become **Journal of Psychopathology and Clinical Science**. If this is an OpenAlex indexing gap rather than a real closure, please open an issue (see [docs/GOVERNANCE.md](../../../../../docs/GOVERNANCE.md)).
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Status**: ceased — in January 1965 the journal was split into two periodicals, the Journal of Abnormal Psychology and the Journal of Personality and Social Psychology. Source: https://psycnet.apa.org/record/2005-08895-001, read 2026-12-18.
 
 ---
 
@@ -243,3 +244,4 @@
 | 2026-07-30 | Flagged as ceased: OpenAlex shows 0 publication(s) in the last 5 years (last active 1964). Entry retained for historical/fallback context but marked not-a-live-target; see scripts/spine/detect_defunct.py. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Status (ceased, split 1965) recorded from the APA PsycNet record. | @Zaious (AI-assisted) |
