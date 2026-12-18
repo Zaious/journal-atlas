@@ -748,6 +748,13 @@ from the source with no ratings, and does not edit entries. The entry lines are
 written from the ledger in a separate change, and CI fails when an entry states
 a different number of submissions for a reporter than the ledger has rows.
 
+New entries and missing journal facts follow the same split. Meta finds the
+pages and hands over a table of facts, each row with the exact quote, its URL
+and the date it was read, and "not found" where a page says nothing; the entry
+is written from that table by the reviewing agent, which checks each row against
+its source first. The first table ([#33](https://github.com/Zaious/journal-atlas/pull/33))
+became the entries for three new journals.
+
 ### Think a claim about your journal is wrong?
 
 Soft Metadata makes subjective claims — reviewer culture, framing
