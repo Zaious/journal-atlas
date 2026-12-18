@@ -2,7 +2,7 @@
 
 # ICLR (International Conference on Learning Representations)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Conference
 
@@ -36,7 +36,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~31% (2024); rising with submissions | 2026-05-17 |
+| **Acceptance Rate** | 2025: 32% (3,704 of 11,603 submissions); 2024: 31% (2,260 of 7,262); 2023: 31% (1,574 of 4,938) (official fact sheets for [2025](https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact_Sheet.pdf), [2024](https://media.iclr.cc/Conferences/ICLR2024/ICLR2024-Fact_Sheet.pdf) and [2023](https://media.iclr.cc/Conferences/ICLR2023/ICLR2023-Fact_Sheet.pdf), read 2026-12-18; the compiled list gives 31.75% (3,706 of 11,672), 30.81% (2,250 of 7,304) and 32.0% (1,574 of 4,956): [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate)) | 2026-12-18 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -302,3 +302,4 @@ High. Reviewer cycles within rebuttal demand new experiments. Plan for AC-discus
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
+| 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |

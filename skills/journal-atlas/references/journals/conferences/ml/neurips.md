@@ -2,7 +2,7 @@
 
 # NeurIPS (Neural Information Processing Systems)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Conference
 
@@ -36,7 +36,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~25-27% (2024); historically lower (~21% in 2022) | 2026-05-17 |
+| **Acceptance Rate** | 2025: 24.5% (5,290 of 21,575 papers); 2024: 25.8% (4,037 of 15,671 main-track papers); 2023: 26.1% (3,218 of 12,343 main-track papers) (official fact sheets for [2025](https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf), [2024](https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf) and [2023](https://media.neurips.cc/Conferences/NeurIPS2023/NeurIPS2023-Fact_Sheet.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -302,3 +302,4 @@ High. Reviewer cycles within rebuttal demand new experiments. Plan for AC-discus
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
+| 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |

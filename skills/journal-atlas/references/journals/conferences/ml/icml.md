@@ -2,7 +2,7 @@
 
 # ICML (International Conference on Machine Learning)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Conference
 
@@ -36,7 +36,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~26-28% | 2026-05-17 |
+| **Acceptance Rate** | 2024: 27.5% (2,610 of 9,473 papers); 2023: 27.9% (1,827 of 6,538 papers); 2022: 21.9% (1,235 of 5,630 papers) ([official fact sheet](https://media.icml.cc/Conferences/ICML2024/ICML2024_Fact_Sheet.pdf) for the 2024 rate, which gives the accepted count only as over 2,600; compiled list, long-paper column, for the 2024 counts and for 2023 and 2022: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -302,3 +302,4 @@ High. Reviewer cycles within rebuttal demand new experiments. Plan for AC-discus
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
+| 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 1 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |

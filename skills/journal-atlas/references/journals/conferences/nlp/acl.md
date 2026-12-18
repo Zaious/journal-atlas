@@ -2,7 +2,7 @@
 
 # ACL (Annual Meeting of the Association for Computational Linguistics)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Conference
 
@@ -36,7 +36,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~20-22% (ACL main); higher for short papers | 2026-05-17 |
+| **Acceptance Rate** | 2023: 23.5% (910 of 3,872 long papers); 2022: 604 long papers accepted, 701 main-conference papers in all, which the organisers give as 20.75% (701 of 3,378 papers that chose or were committed to ACL 2022) or 36.54% (701 of 1,918 committed papers), with no long-paper-only rate; 2021: 24.5% (571 of 2,327 long papers) ([official](https://aclanthology.org/2023.acl-long.0.pdf) for 2023 and [official](https://aclanthology.org/2022.acl-long.0.pdf) for 2022, proceedings front matter; compiled list for 2021: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate), read 2026-12-18; the [2021 front matter](https://aclanthology.org/2021.acl-long.0.pdf) confirms 571 long papers accepted and gives 21.2% overall, 710 of 3,350, but no long-paper submission count) | 2026-12-18 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -301,3 +301,4 @@ Medium-High. ARR cycle model allows revision but venue commitment phase still se
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
+| 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 2 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |

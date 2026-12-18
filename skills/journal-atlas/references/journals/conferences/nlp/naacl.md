@@ -2,7 +2,7 @@
 
 # NAACL (North American Chapter of the ACL)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Conference
 
@@ -36,7 +36,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~25-28% | 2026-05-17 |
+| **Acceptance Rate** | 2022: 358 long papers accepted, 442 main-conference papers in all, which the organisers give as 21.96% of papers submitted to ARR in December and January plus the special theme, or 41.19% of papers committed to NAACL, with no long-paper-only rate; 2021: 28% for long papers (350 long papers accepted; the compiled list gives 29.2%, 366 of 1,254); 2019: 26.3% (281 of 1,067 long papers) (official proceedings front matter for [2022](https://aclanthology.org/2022.naacl-main.0.pdf), [2021](https://aclanthology.org/2021.naacl-main.0.pdf) and [2019](https://aclanthology.org/N19-1000.pdf), read 2026-12-18; compiled list: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate)) | 2026-12-18 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -301,3 +301,4 @@ Medium-High. ARR cycle model allows revision but venue commitment phase still se
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
+| 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |

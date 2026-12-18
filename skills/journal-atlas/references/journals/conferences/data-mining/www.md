@@ -2,7 +2,7 @@
 
 # ACM TheWebConf / WWW (International World Wide Web Conference)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Conference
 
@@ -36,7 +36,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~17-20% (Research track) | 2026-05-17 |
+| **Acceptance Rate** | 2023: 19.2% (365 of 1,900 papers); 2022: 17.7% for the research tracks (323 papers accepted; 1,822 submitted per the compiled list); 2021: 20.6% (357 of 1,736 papers) ([official](https://www2022.thewebconf.org/newsletter-06/) for 2022; compiled list, as TheWebConf, long-paper column, for 2023, 2021 and the 2022 submission count: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -298,3 +298,4 @@ Medium-High — scale of experiments required is substantial
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
+| 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 1 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |

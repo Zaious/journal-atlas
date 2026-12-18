@@ -2,7 +2,7 @@
 
 # EMNLP (Empirical Methods in Natural Language Processing)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Conference
 
@@ -36,7 +36,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~25-27% (EMNLP main); Findings track absorbs additional accepts | 2026-05-17 |
+| **Acceptance Rate** | 2023: 23.3% (901 of 3,868 long papers); 2022: 22% (715 of 3,242 long papers); 2021: 25.6% (650 of 2,540 long papers) (official proceedings front matter for [2023](https://aclanthology.org/2023.emnlp-main.0.pdf), [2022](https://aclanthology.org/2022.emnlp-main.0.pdf) and [2021](https://aclanthology.org/2021.emnlp-main.0.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -301,3 +301,4 @@ Medium-High. ARR cycle model allows revision but venue commitment phase still se
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
+| 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
