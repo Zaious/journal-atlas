@@ -4,8 +4,9 @@
 
 # Personality and Social Psychology Bulletin
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0146-1672 |
 | **ISSN (Online)** | 1552-7433 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://psp.sagepub.com/ |
+| **URL** | https://journals.sagepub.com/home/psp |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 365 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 17.4% (previous calendar year) ([source](https://journals.sagepub.com/metrics/psp), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.03 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~2.7 months average (SciRev, n=5) | Community-reported via SciRev; very small sample (5 reviews) including one extreme outlier of 17.3 weeks. Chinese journal-aggregator sites claim 5–13 months but lack traceable first-hand submitter accounts (lower reliability than SciRev). AI-research signal quality: 2/5. |
+| **Time to first decision** | 6 days (median, submission to first decision, previous 12 months) ([source](https://journals.sagepub.com/metrics/psp), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per SAGE default) |
+| **Type** | Double-anonymized ([source](https://journals.sagepub.com/author-instructions/PSP), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — SAGE has cascade for some title families)* |
 | **Reviewer reports published?** | No (per SAGE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows SAGE publisher default) |
 | **Explicit permission gate?** | No — conditional/disclosure-based (assistive use, e.g. language/grammar polishing, is exempt; generative use — content generation, literature review, code, data visualization — must be disclosed at submission) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows SAGE Group-wide AI policy (no PSPB-specific supplementary page found): AI use is split into "assistive" (grammar/language polishing — no disclosure required) and "generative" (content generation, literature review, code, data visualization — disclosure required at submission). AI cannot be listed as author. Explicitly prohibited: fabricating content/data/citations via AI, substituting AI for real interviews, presenting AI-generated images as genuine research data, undisclosed AI use, and reviewers/editors using AI to draft review reports or decision letters. |
+| **Summary** | Publisher-wide (SAGE): AI cannot be an author; AI uses that materially influence the work should be disclosed on the title page and in the main manuscript; minor language or formatting help does not normally need disclosure ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-18) |
 | **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: optional open access for a fee via the Sage Choice program ([source](https://journals.sagepub.com/author-instructions/PSP), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,900 — third-party (OpenAlex figure via JournalCompass) ([source](https://journalcompass.com/en/journals/personality-and-social-psychology-bulletin-01461672.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Not more than 10,000 words including the abstract, references and notes (excluding title page, tables and figures); 8,000 words from 1 January 2027 (abstract, main body, notes and acknowledgements; excluding title page, references, tables and figures) ([source](https://journals.sagepub.com/author-instructions/PSP), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Unstructured, not more than 150 words ([source](https://journals.sagepub.com/author-instructions/PSP), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,67 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (journals.sagepub.com author instructions) and community-aggregator evidence (scirev.org reviewer reports) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international SPSP authorship; cross-cultural quantitative work regularly published (1,431 articles on "Cultural Differences and Values" per OpenAlex) |
-| **Non-Western epistemology openness** | Low-Medium — non-Western data accepted within mainstream personality/social psychology framework |
-| **Diversity topic receptiveness** | High — diversity, race, gender, sexual identity papers regularly published |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Mainstream personality/social psychology — social/intergroup (2,613 articles), cultural differences (1,431), behavioral health (908), moral/emotional judgment (788), evolutionary psychology (584), attachment (534) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must engage **mainstream personality / social psychology** with empirical evidence. SAGE Track submission system. COPE member; confidential ethical peer review.
-- **Consequences of ignoring it**: Authors asked NOT to share decision letters or reviews publicly (confidentiality norm). Split decisions (one reject, one accept-with-minor) can lead to rejection (community evidence: scirev.org reviewer anecdote 2026-05).
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: Split decisions (one reject, one accept-with-minor) can lead to rejection — third-party (community evidence: scirev.org reviewer anecdote 2026-05).
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 1 | Rare in mainstream publication track |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | Occasional |
-| Mixed methods | 2 | Accepted with quantitative dominance |
-| Meta-analysis | 5 | 30 article(s) found (OpenAlex keyword search, 2021-2026, 752 total in window; 4.0%) — confirms the journal publishes this at a meaningful rate |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 30 article(s) found (OpenAlex keyword search, 2021-2026, 752 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA-style formal academic register; personality/social psychology vocabulary; SAGE editorial conventions |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the personality and social psychology research community — SPSP (Society for Personality and Social Psychology) faculty and senior researchers. SAGE Track submission system. COPE member with confidential ethical peer review. Common reviewer demands focused on multi-study programmatic packages, theoretical contribution, and quantitative rigor. Split-decision dynamics (one reject + one accept-with-minor) can lead to rejection (community evidence: scirev anecdote 2026-05).
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Personality + social psychology researchers | https://journals.sagepub.com/author-instructions/psp |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International SPSP-affiliated programs | https://scirev.org/reviews/personality-and-social-psychology-bulletin/ |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Social identity / Intergroup | Very High | Core topic (2,613 articles) |
-| Cultural differences | Very High | Core topic (1,431 articles) |
-| Moral / Emotional judgment | Very High | Core topic (788 articles) |
-| Behavioral health | High | Core topic (908 articles) |
-| Mortality / Existential | High | Terror management adjacent (364 articles on death anxiety/social exclusion) |
-| Race / Ethnicity | High | Strong precedent |
-| LGBTQ | Medium-High |
+| Social identity / Intergroup | *(pending)* |  |
+| Cultural differences | *(pending)* |  |
+| Moral / Emotional judgment | *(pending)* |  |
+| Behavioral health | *(pending)* |  |
+| Mortality / Existential | *(pending)* |  |
+| Race / Ethnicity | *(pending)* | |
+| LGBTQ | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — multi-study designs favored |
-| **Data transparency requirement** | High — open data encouraged (SAGE open-science badges) |
-| **OPSEC compatibility** | Medium — confidentiality norm: authors discouraged from public discussion of reviews |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 遵循 Sage 集團通用 AI 政策(非期刊專屬頁面):AI 分「assistive」(潤稿/文法,不需揭露)與「generative」(生成內容/文獻回顧/程式碼/資料視覺化等,投稿時必須揭露)。禁止:AI 生成不實內容、捏造數據或引用、以 AI 取代真實訪談、將 AI 圖像充作原始研究、未揭露使用、審稿人/編輯以 AI 撰寫決議信或審稿意見。AI 聊天工具不得列為作者。屬 Sage 全站政策,PSPB 投稿頁未見期刊專屬加嚴或放寬條款。
 
@@ -254,44 +241,28 @@ Reviewers drawn primarily from the personality and social psychology research co
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Single-study designs without strong theoretical justification
-- Pure qualitative submissions
 - Public discussion of decision letters or reviews (confidentiality norm; community evidence: journals.sagepub.com 2026-05)
-- Failure to disclose AI use per SAGE publisher policy
-- Manuscripts outside personality/social psychology scope
+- Failure to disclose AI use per SAGE publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for SPSP-aligned multi-study quantitative authors. Free OA option likely via SAGE Choice (no fees to submit or publish under subscription model per community evidence 2026-05).
+*(pending)*
 
 ### Best Suited For
 
-- Multi-study quantitative personality / social psychology programs (peer of JPSP at slightly lower acceptance bar)
-- Social identity, cultural differences, moral judgment empirical work
-- Attachment, relationship-dynamics, social-influence research
-- Terror management theory empirical work
-- Meta-analyses of personality/social-psychology literatures
-- SPSP-community-targeted research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure autoethnography or first-person work
-- Single-case qualitative analyses
-- Critical / discursive psychology (consider Theory & Psychology)
-- Cultural-psychology dialogical-self work (consider Culture & Psychology)
-- Authors needing public reviewer-experience discussion
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Self and Identity](./self-and-identity.md) | Identity-focused empirical psychology; T&F-published; comparable quantitative paradigm |
-| 2 | [Personality and Individual Differences](./personality-and-individual-differences.md) | If individual-differences focused; ISSID; broader methodological tolerance |
-| 3 | [Journal of Personality and Social Psychology](./journal-of-personality-and-social-psychology.md) | Higher-tier same family if work can be developed into full multi-study program |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JPSP as "good but not flagship-level," PSPB is often a better fit because: SPSP-affiliated identical community; comparable empirical-multistudy paradigm; slightly lower acceptance bar; monthly publication accommodates faster turnaround.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -306,3 +277,4 @@ Low for SPSP-aligned multi-study quantitative authors. Free OA option likely via
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

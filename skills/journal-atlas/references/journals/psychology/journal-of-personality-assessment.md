@@ -4,8 +4,9 @@
 
 # Journal of Personality Assessment
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0022-3891 |
 | **ISSN (Online)** | 1532-7752 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.tandfonline.com/action/journalInformation?journalCode=hjpa20 |
+| **URL** | https://www.tandfonline.com/journals/hjpa20 |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 208 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 13% (journal page; for the last full calendar year) ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.32 | 2026-12-16 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 27 days (average, submission to first decision; speed data cover the prior six months) ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per T&F default) |
+| **Type** | Anonymous review by two referees, after initial editor screening ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per T&F default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows Taylor & Francis publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows T&F publisher AI policy: disclosure required for AI use that influences research content. AI cannot be listed as author. |
+| **Summary** | Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) |
+| **APC (if OA chosen)** | An APC may be charged if open access is chosen; amount not published on the journal's page ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No word limit stated; a typical paper should be no more than 40 pages (limit stated in pages) — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/journal-of-personality-assessment), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | No more than 200 words — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/journal-of-personality-assessment), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from T&F publisher pages and domain knowledge of personality assessment editorial culture (SPA — Society for Personality Assessment). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — cross-cultural assessment validation important |
-| **Dominant theoretical tradition** | Personality assessment — MMPI, PAI, Rorschach, projective assessment, self-report assessment, multitrait-multimethod, classical test theory + IRT validation |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **personality assessment contribution** — measurement development, validation, cross-cultural assessment, clinical assessment, psychometric methodology.
-- **Consequences of ignoring it**: Manuscripts without assessment focus redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With empirical validation |
-| Mixed methods | 2 | Outside dominant scope |
-| Meta-analysis | 5 | Welcomed for assessment validation synthesis |
-| Psychometric / IRT / SEM | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Psychometric / IRT / SEM | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | T&F format; personality assessment vocabulary (validity, reliability, IRT, factor structure); statistical reporting standards |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from SPA (Society for Personality Assessment) network and broader assessment-research community. Common demands: "Psychometric rigor?", "Cross-validation?", "Practical clinical / research utility?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Personality assessment — SPA-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | SPA international programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Personality test development | Very High | Core |
-| Test validation | Very High | Core |
-| Cross-cultural assessment | Very High | Core |
-| Projective assessment | Very High | Core (Rorschach legacy) |
-| Clinical assessment | Very High | Core |
-| Dark personality assessment | High |
+| Personality test development | *(pending)* | |
+| Test validation | *(pending)* | |
+| Cross-cultural assessment | *(pending)* | |
+| Projective assessment | *(pending)* | |
+| Clinical assessment | *(pending)* | |
+| Dark personality assessment | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 無 JPA 專屬 AI 政策頁面(About-this-journal AI/editorial-policy 分頁多次回傳 403,無法直接取得期刊層級文字),故此為 Taylor & Francis 出版社通用政策外推(publisher-wide, not journal-specific,已標註)。T&F 規則:作者可用 Generative AI 協助語言潤飾、資料視覺化、流程圖/教學插圖,但禁止用於生成研究內容本身(如摘要、研究結果、臨床樣本、診斷影像等核心學術判斷)。使用須於文中揭露(工具全名、版本、用途、原因)。審稿人被明確禁止將未發表稿件上傳至生成式 AI 工具,也不得用 LLM 產生審稿報告。無需編輯事前逐案批准,但揭露義務具強制性,故列為 conditional gate,寬容度中等(3/5):允許但有明確邊界與強制揭露。
 
@@ -261,41 +238,27 @@ Reviewers from SPA (Society for Personality Assessment) network and broader asse
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without assessment / measurement focus
-- AI use without disclosure per T&F policy
-- Insufficient psychometric rigor
+- AI use without disclosure per T&F policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for psychometric / assessment tradition authors.
+*(pending)*
 
 ### Best Suited For
 
-- Personality test development and validation
-- Cross-cultural assessment studies
-- Projective assessment research (Rorschach, TAT)
-- Clinical personality assessment
-- IRT and factor structure studies
-- Multi-trait multi-method validation
-- Assessment meta-analyses
+*(pending)*
 
 ### Not Recommended For
 
-- Pure personality theory without assessment
-- Pure social psychology
-- Pure qualitative work
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Personality](./journal-of-personality.md) | Wiley peer; broader personality focus |
-| 2 | [Personality and Individual Differences](./personality-and-individual-differences.md) | Elsevier peer; individual differences scope |
-| 3 | [Assessment](../psychology/assessment.md) | SAGE peer for clinical assessment |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a broader personality venue as "too measurement-focused," JPA is the SPA-affiliated home for assessment research.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +271,4 @@ Low for psychometric / assessment tradition authors.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from T&F publisher + SPA personality assessment editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

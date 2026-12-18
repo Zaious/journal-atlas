@@ -4,8 +4,9 @@
 
 # Journal of Experimental Child Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0022-0965 |
 | **ISSN (Online)** | 1096-0457 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.journals.elsevier.com/journal-of-experimental-child-psychology |
+| **URL** | https://www.sciencedirect.com/journal/journal-of-experimental-child-psychology |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 234 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 23% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/journal-of-experimental-child-psychology), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.47 | 2026-12-16 |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per Elsevier default — varies by journal; some are double-blind) |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/journal-of-experimental-child-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
+| **Summary** | Publisher-wide (Elsevier): AI use must be declared in a separate section at the end of the manuscript, immediately before the references ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 ### Preprint Policy
 
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Regular submissions not more than 10,500 words (text plus references); short communications not more than 4,000 words ([source](https://www.sciencedirect.com/journal/journal-of-experimental-child-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/journal-of-experimental-child-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Elsevier publisher pages and domain knowledge of experimental child psychology editorial culture (Cognitive Development Society overlap). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — child diversity sampling encouraged |
-| **Dominant theoretical tradition** | Experimental child psychology — cognitive development, language acquisition, social cognition development, executive function development, theory of mind, numerical cognition |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **experimental child psychology contribution** — controlled studies on child cognitive / social / linguistic development. Multi-experiment programs preferred.
-- **Consequences of ignoring it**: Pure qualitative or observational work without experimental rigor redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With empirical evidence |
-| Mixed methods | 2 | With quant dominance |
-| Meta-analysis | 4 | 2 article(s) found (OpenAlex keyword search, 2021-2026, 938 total in window; 0.2%) — a very low rate — this count does NOT support the high rating, which remains an uncorroborated family-level estimate; note that counts measure published output, not what an editor would accept |
-| Computational modeling | 4 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 1 | 2 article(s) found (OpenAlex keyword search, 2021-2026, 938 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Computational modeling | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Elsevier format; experimental child-psychology vocabulary; precise stimulus/procedure reporting for child paradigms |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from cognitive-developmental psychology community — Cognitive Development Society overlap. Common demands: "Multi-experiment programmatic design?", "Age-control adequacy?", "Generalizability across developmental periods?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Experimental child psychology — cognitive development |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | International cognitive-developmental programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Cognitive development | Very High | Core |
-| Language acquisition | Very High | Core |
-| Social cognition development | Very High | Core |
-| Theory of mind | Very High | Core |
-| Executive function development | Very High | Core |
-| Numerical cognition | Very High | Core |
+| Cognitive development | *(pending)* | |
+| Language acquisition | *(pending)* | |
+| Social cognition development | *(pending)* | |
+| Theory of mind | *(pending)* | |
+| Executive function development | *(pending)* | |
+| Numerical cognition | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; child-protection protocols required |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — child-recruitment infrastructure required |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium — child data anonymization rigorous |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Elsevier 出版社通用政策(非本刊專屬頁面,查無 JECP 專屬 AI 政策頁)。允許 GenAI 輔助潤飾語言/可讀性,禁止用於產生科學洞見、分析資料、下結論;文末須加揭露聲明。圖像/artwork 禁止使用生成式 AI(除非 AI 本身是研究方法的一部分且需在方法段落揭露模型名稱、版本、廠商)。未見 JECP 期刊層級的加嚴或放寬條款,故判定為 gate=conditional(需揭露)、leniency=2(允許潤飾但嚴格限制核心研究工作使用)。
 
@@ -255,42 +232,27 @@ Reviewers from cognitive-developmental psychology community — Cognitive Develo
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside experimental child psychology scope
-- AI use without disclosure per Elsevier policy
-- Insufficient IRB / child-protection documentation
-- Single-cross-sectional designs without strong theoretical justification
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for experimental child psychology tradition authors. 24-month AAM embargo on subscription path.
+*(pending)*
 
 ### Best Suited For
 
-- Experimental cognitive development studies
-- Language acquisition empirical research
-- Theory of mind and social-cognition development
-- Executive function and working memory development
-- Numerical cognition development
-- Multi-experiment child research programs
+*(pending)*
 
 ### Not Recommended For
 
-- Clinical child psychopathology (consider J Abn Child Psych)
-- Pure observational developmental work
-- Pure qualitative work
-- Adolescent / adult research
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Developmental Psychology](./developmental-psychology.md) | APA family; broader lifespan focus |
-| 2 | *(Child Development — community contribution welcome to add SRCD flagship)* | SRCD flagship for cognitive-developmental work |
-| 3 | [Journal of Experimental Psychology Learning Memory and Cognition](../cognitive-science/journal-of-experimental-psychology-learning-memory-and-cognition.md) | If methodology generalizes to adult-cognitive paradigm |
-
-**Reverse direction** *(optional)*: If your paper was rejected from Developmental Psychology as "too cognitive-experimental," JECP is the Elsevier home for experimental child cognitive research.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +266,4 @@ Low for experimental child psychology tradition authors. 24-month AAM embargo on
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Elsevier publisher + Cognitive Development Society editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

@@ -4,8 +4,9 @@
 
 # Journal of Educational Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0022-0663 |
 | **ISSN (Online)** | 1939-2176 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.apa.org/pubs/journals/edu/ |
+| **URL** | https://www.apa.org/pubs/journals/edu |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 457 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 92% rejection rate in 2023 excluding out-of-scope submissions, 93% including them (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.72 | 2026-12-15 |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): AI use in drafting must be disclosed in the methods section and cited; AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: publisher-wide (APA), APC open access is offered for all APA subscription-based journals ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA-wide: the APC for all APA subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -147,82 +148,68 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (apa.org/pubs/journals/edu, Registered Reports submission guide) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international education research authorship; cross-cultural learning studies regularly published |
-| **Non-Western epistemology openness** | Medium — accepts non-Western educational data within mainstream educational-psychology framework |
-| **Diversity topic receptiveness** | High — race, gender, SES, special education papers published with quantitative designs |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Educational psychology + learning sciences — reading/literacy (1,183 articles), achievement/giftedness (820), critical-thinking development (819), early childhood (812), math cognition (792), educational assessments (695) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **substantive educational psychology contribution** — learning processes, instructional design, achievement outcomes, or assessment methodology. Format-free initial submission (since 2022); APA 7th edition required for revisions.
-- **Consequences of ignoring it**: Resubmission moratorium of 1 year after rejection. Plagiarism check against 40M+ scholarly documents at submission.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — RCTs welcomed |
-| Qualitative interviews | 2 | Accepted with mixed-methods or critical-educational framing |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 3 | Accepted when bridging to empirical implications |
-| Mixed methods | 4 | Common pattern in educational psychology |
-| Meta-analysis | 5 | Welcomed; PRISMA reporting expected |
-| Registered Reports | 5 | Stage 1 → Stage 2 model accepted |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Registered Reports | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA 7th edition for revisions; educational-psychology vocabulary; statistical reporting (effect sizes, multilevel modeling for nested classroom data); Editorial Manager submission platform |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the educational psychology and learning sciences community — APA Division 15 (Educational Psychology) faculty and senior researchers in learning, assessment, and instructional design. Expect deep literacy in cognitive learning theory, motivation theory, assessment methodology, and modern educational-research methods (multilevel modeling, growth curve modeling, RCT designs). Common reviewer demands: "Educational impact?", "Generalizability across grade levels?", "Methodological rigor for nested data?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Educational psychology + learning sciences | https://www.apa.org/pubs/journals/edu |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International educational-psychology programs; APA Division 15 affiliations |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Race / Ethnicity × achievement | High | Strong precedent |
-| Gender × STEM education | High | Strong precedent |
-| Special education / Disability | Very High | Core topic |
-| Mental health × education | Medium-High |
-| Substance use × education | Medium |
-| LGBTQ × education | Medium-High |
-| Bullying / Cyberbullying | High |
+| Race / Ethnicity × achievement | *(pending)* | |
+| Gender × STEM education | *(pending)* | |
+| Special education / Disability | *(pending)* | |
+| Mental health × education | *(pending)* | |
+| Substance use × education | *(pending)* | |
+| LGBTQ × education | *(pending)* | |
+| Bullying / Cyberbullying | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work; school-level research approvals required |
-| **Single-author acceptance** | Uncommon — educational research typically collaborative |
-| **Independent scholar friendliness** | Low — school-access infrastructure typically required |
-| **Data transparency requirement** | High — open data and preregistration encouraged (APA badges) |
-| **OPSEC compatibility** | Medium — educational data anonymizable but transparency norms apply |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** APA 出版政策(適用全部 APA 期刊,含 JEP,無 JEP 專屬頁面):允許作者使用生成式 AI 協助撰稿/文獻檢索/程式/資料視覺化等,但 AI 不得列名作者,且須在對應章節(Intro/Methods/Author note 依用途而定)揭露使用之工具與方式,作者對 AI 產出內容(含引用文獻)之正確性負完全責任。無需事前向編輯部申請許可(non-gate),但揭露為強制要求,故標記為 conditional(有條件放行,非全開放亦非全面禁止)。未查到 JEP 特定於此政策外之額外規定。
 
@@ -252,44 +239,28 @@ Reviewers drawn primarily from the educational psychology and learning sciences 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
 - 1-year resubmission moratorium after rejection (community evidence: APA editorial policy 2026-05)
-- Pure qualitative work without educational-psychology framing
-- Failure to disclose AI use per APA publisher policy
-- Plagiarism flagged via APA's 40M+ document check
-- Manuscripts outside educational psychology scope
+- Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for educational-psychology empirical authors. Moderate for cross-disciplinary work — typically requires framing through learning/achievement/instruction lens. Format-free initial submission reduces submission friction; APA 7th edition required only on revision.
+*(pending)*
 
 ### Best Suited For
 
-- Reading and literacy development empirical studies
-- Math cognition and achievement research
-- Educational assessment methodology
-- Innovative teaching and learning method evaluations
-- Registered Reports on replication / theory-test work in educational psychology
-- Meta-analyses of educational-intervention literatures
-- Early childhood and special education research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure autoethnography or first-person teacher narratives
-- Critical / decolonial education theory without empirical test (consider qualitative education venues)
-- Authors needing rapid turnaround
-- Manuscripts framed for non-educational-psychology audiences (consider Journal of Educational Research, Educational Researcher, etc.)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Developmental Psychology](./developmental-psychology.md) | If the work focuses on developmental processes; APA family |
-| 2 | [Journal of Experimental Psychology General](../cognitive-science/journal-of-experimental-psychology-general.md) | If the work has general cognitive-experimental angle |
-| 3 | *(other educational-research journals — community contribution welcome)* | Authors can also consider Educational Researcher, AERA Open, Learning and Instruction (Elsevier) |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top general-psychology venue as "too applied / too education-focused," J Edu Psych is often a better fit because: it specializes in educational psychology with deep reviewer-pool expertise; learning and achievement frameworks are the journal's native scope; and APA Division 15 affiliation provides built-in audience.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +273,4 @@ Low for educational-psychology empirical authors. Moderate for cross-disciplinar
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

@@ -4,8 +4,9 @@
 
 # Social Psychology Quarterly
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0190-2725 |
 | **ISSN (Online)** | 1939-8999 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://spq.sagepub.com/ |
+| **URL** | https://journals.sagepub.com/home/spq |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 200 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 10.7% (journal page; no year stated) ([source](https://journals.sagepub.com/home/spq), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.43 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~1.7 months (avg, low confidence) | AI-research finding: SciRev self-reported data, n=2 reviews only (most recent case ~4.4 weeks). Source: https://scirev.org/journal/social-psychology-quarterly/ |
+| **Time to first decision** | Average review time for a manuscript 7.9 weeks (journal page; not stated as a first-decision time; no year stated) ([source](https://journals.sagepub.com/home/spq), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | ~3.6 months (avg, low confidence) | AI-research finding: SciRev self-reported data, n=2 reviews only. Source: https://scirev.org/journal/social-psychology-quarterly/ |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per SAGE default) |
+| **Type** | Anonymous peer reviewers; authors should keep the manuscript text anonymous ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-social-psychology-quarterly_-sage-journals.pdf), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — SAGE has cascade for some title families)* |
 | **Reviewer reports published?** | No (per SAGE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows SAGE publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows SAGE publisher AI policy (three-tier framework, per SAGE group policy — no SPQ-specific page found): assistive use (language polishing, grammar, structural edits) needs no disclosure; generative use (content generation affecting methodology, analysis, or conclusions) requires disclosure, typically in Methods or Acknowledgements; prohibited uses (fabricated content/citations, AI-generated data, AI substituting for human subjects, AI-generated images presented as findings, AI-drafted peer reviews or editorial decisions) are banned outright. No formal pre-approval gate, but undisclosed misuse can lead to rejection/retraction, and reviewers who misuse AI may be removed from the reviewer pool. AI cannot be listed as author. |
+| **Summary** | Publisher-wide (SAGE): AI cannot be an author; AI uses that materially influence the work should be disclosed on the title page and in the main manuscript; minor language or formatting help does not normally need disclosure ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-18) |
 | **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: a subscription journal in which authors can pay to publish open access — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/social-psychology-quarterly-01902725.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,650 — third-party (OpenAlex figure via JournalCompass); separately, a USD 25 manuscript processing fee is required for submission to any American Sociological Association journal ([JournalCompass](https://journalcompass.com/en/journals/social-psychology-quarterly-01902725.html); [guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-social-psychology-quarterly_-sage-journals.pdf), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Articles: initial submissions 10,000 words or less, including all parts and excluding supplementary materials; notes: not more than 5,000 words ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-social-psychology-quarterly_-sage-journals.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 150 words ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-social-psychology-quarterly_-sage-journals.pdf), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from SAGE/ASA publisher pages and domain knowledge of sociological social psychology editorial culture (ASA Social Psychology Section). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium-High — sociological tradition more pluralist than psychological social-psych |
-| **Diversity topic receptiveness** | Very High — inequality, race, gender, class core sociological concerns |
-| **Dominant theoretical tradition** | Sociological social psychology — symbolic interactionism, identity theory (Stryker), affect control theory, status / power, group processes, social structure × individual |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **sociological social psychology contribution** — structure × individual analysis from sociological lens. ASA Social Psychology Section flagship.
-- **Consequences of ignoring it**: Pure psychological social-psych redirected to JPSP, PSPB, JESP.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Common — laboratory experiments + surveys |
-| Qualitative interviews | 4 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 143 total in window; 2.1%) — confirms the journal publishes this at a meaningful rate |
-| Autoethnography | 2 | Occasional sociological autoethnographic |
-| Theoretical / Conceptual | 4 | Sociological-theoretical welcomed |
-| Mixed methods | 4 | Common |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | 3 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 143 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 143 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Field experiments | 4 | Distinctive strength |
+| Field experiments | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — sociological tradition more flexible than APA |
-| **Expected density** | Low-moderate |
-| **Writing style notes** | SAGE/ASA format; sociological vocabulary (identity theory, affect control, status processes); structure-agency analysis |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from ASA Social Psychology Section + broader sociological social-psychology community. Common demands: "Sociological theoretical contribution?", "Structure × individual analysis?", "Group processes?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Sociological social psychology — ASA-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | ASA Social Psychology Section programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Identity processes | Very High | Core (Stryker tradition) |
-| Symbolic interaction | Very High | Core |
-| Status / Power | Very High | Core |
-| Group processes | Very High | Core |
-| Inequality × identity | Very High | Core |
-| Race / Gender / Class | Very High | Core |
-| Emotion sociology | High |
+| Identity processes | *(pending)* | |
+| Symbolic interaction | *(pending)* | |
+| Status / Power | *(pending)* | |
+| Group processes | *(pending)* | |
+| Inequality × identity | *(pending)* | |
+| Race / Gender / Class | *(pending)* | |
+| Emotion sociology | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 SAGE 出版社統一政策(非 SPQ 期刊專屬頁面明載)。政策區分三類 AI 使用:輔助型(語言潤飾/文法/結構調整)免揭露;生成型(內容生成、影響方法論/分析/結論)須揭露(通常於 Methods 或 Acknowledgements);禁止型(生成造假內容/文獻、以 AI 產生數據、以 AI 取代人類受試者、將 AI 圖像當研究成果、以 AI 撰寫同儕評論或編輯決策)。未強制事前許可審批(no pre-approval gate),但未揭露的不當使用可能導致拒稿或撤稿,審稿人若違規使用 AI 會被除名。SPQ 投稿指南頁(journals.sagepub.com/author-instructions/spq)本身在可抓取內容中未見獨立 AI 條款,推定沿用 SAGE 集團政策。
 
@@ -255,40 +232,27 @@ Reviewers from ASA Social Psychology Section + broader sociological social-psych
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure psychological social-psychology without sociological framing
-- AI use without disclosure per SAGE policy
-- Manuscripts without sociological theoretical contribution
+- AI use without disclosure per SAGE policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for sociological social-psychology tradition. Psychological authors may need substantial reframing.
+*(pending)*
 
 ### Best Suited For
 
-- Identity theory empirical research (Stryker, Burke tradition)
-- Symbolic interactionist studies
-- Status and power research
-- Group processes empirical work
-- Inequality × identity studies
-- Sociological social-psychology meta-analyses
+*(pending)*
 
 ### Not Recommended For
 
-- Pure psychological social-psychology (consider JPSP, PSPB, JESP)
-- Pure sociology without social-psychology angle
-- Pure qualitative without sociological theory
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Personality and Social Psychology Bulletin](./personality-and-social-psychology-bulletin.md) | If psychologically reframed; SPSP |
-| 2 | [Self and Identity](./self-and-identity.md) | If identity-process focus |
-| 3 | *(American Sociological Review / AJS — community contribution welcome)* | If broader sociological focus |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JPSP as "too sociological," SPQ is the ASA Social Psychology Section home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +268,4 @@ Low for sociological social-psychology tradition. Psychological authors may need
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from SAGE/ASA publisher + ASA Social Psychology Section sociological social-psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

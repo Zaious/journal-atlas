@@ -4,8 +4,9 @@
 
 # Social and Personality Psychology Compass
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -18,7 +19,7 @@
 | **Venue type** | Journal |
 | **Publisher** | Wiley |
 | **ISSN (Print)** | 1751-9004 |
-| **ISSN (Online)** |  |
+| **ISSN (Online)** | 1751-9004 ([source](https://compass.onlinelibrary.wiley.com/journal/17519004), read 2026-12-18) |
 | **Founded** | *(fill manually — not in OpenAlex)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/17519004 |
 | **Author Guidelines** | *(fill manually)* |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 173 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 23% (2025) ([source](https://compass.onlinelibrary.wiley.com/journal/17519004/journal-metrics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.76 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~3 months (12.9 weeks) | SciRev n=1 only — low-confidence single data point, not confirmed via official journal source |
+| **Time to first decision** | 9 days (median, submission to first decision, 2025) ([source](https://compass.onlinelibrary.wiley.com/journal/17519004/journal-metrics), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Wiley default — varies by journal) |
+| **Type** | Double-blind, except where otherwise stated ([author guidelines](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291751-9004/homepage/ForAuthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
 | **Reviewer reports published?** | No (per Wiley default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
 | **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Wiley AI policy: generative AI use must be disclosed. AI cannot be listed as author. AI-generated images prohibited unless AI is research method itself. Authors retain responsibility for content. |
-| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/ai-policy.html |
+| **Summary** | Publisher-wide (Wiley): authors must disclose their use of AI technologies when submitting a manuscript ([source](https://authors.wiley.com/ethics-guidelines/index.html), read 2026-12-18) |
+| **Source URL** | https://authors.wiley.com/ethics-guidelines/index.html |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3090 |
+| **Model** | Hybrid: the journal's standard copyright agreement, or OnlineOpen under a Creative Commons licence ([author guidelines](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291751-9004/homepage/ForAuthors.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,570 / GBP 2,380 / EUR 2,980 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | In general 3,000–5,000 words, excluding references; empirical reports 5,000 words ([author guidelines](http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291751-9004/homepage/ForAuthors.html); [journal](https://compass.onlinelibrary.wiley.com/journal/17519004), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
 | **Abstract limit** | *(fill manually)* |
 | **Reference limit** | *(fill manually)* |
@@ -147,79 +148,55 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Wiley publisher pages and domain knowledge of social-personality psychology compass-journal editorial culture (broader-audience accessible reviews). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High |
-| **Dominant theoretical tradition** | Accessible reviews of social and personality psychology — Wiley Compass series style; broader-audience integrative reviews accessible to non-specialists |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong — review venue)
-- **If yes, what kind?** Manuscripts must be **accessible reviews bridging social and personality psychology** to non-specialist audiences. Compass series emphasizes clarity over depth.
-- **Consequences of ignoring it**: Empirical work redirected to JPSP / PSPB / J Personality. Dense specialist reviews redirected to PSPR.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 0 | Outside scope — review venue |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 5 | Core — accessible integrative reviews |
-| Mixed methods | 0 | Outside scope |
-| Meta-analysis | 3 | Welcomed with accessibility |
-| Accessible review | 5 | Flagship format |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Accessible review | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — accessible review register |
-| **Expected density** | Low |
-| **Writing style notes** | Wiley Compass format; accessible to non-specialists; broader-audience-friendly synthesis |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from social and personality psychology research community valuing accessible synthesis. Common demands: "Accessible to non-specialists?", "Synthesis quality?", "Pedagogical value?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Accessible social-personality psychology reviews |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | N/A — synthesis venue |
-| **Discourse community signals (editorial board)** | International social-personality programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Social psychology synthesis | Very High | Core |
-| Personality psychology synthesis | Very High | Core |
-| Cross-discipline social-personality | Very High | Core |
-| Diversity / Equity reviews | High |
+| Social psychology synthesis | *(pending)* | |
+| Personality psychology synthesis | *(pending)* | |
+| Cross-discipline social-personality | *(pending)* | |
+| Diversity / Equity reviews | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A |
-| **Single-author acceptance** | Common |
-| **Independent scholar friendliness** | High |
-| **Data transparency requirement** | N/A |
-| **OPSEC compatibility** | High |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 找不到 SPPC 期刊專屬的 AI 政策頁面；適用的是 Wiley 出版社通用政策(未見期刊層級覆寫)。政策要點(經二手摘要確認,原始 PDF 因 402 付費牆無法直接讀取全文):生成式 AI 工具(如 ChatGPT)不得列名為作者(理由:無法在無人類指導下發起原創研究,依循 COPE 立場聲明);若作者使用 AIGC 工具產出手稿任何部分,須在 Methods 或 Acknowledgements 段落透明揭露使用的工具、原因與人工查核方式。屬於「允許使用但強制揭露、禁止掛名」型政策,故列為 conditional gate、寬容度中等(3/5)。因無法確認是否有 SPPC 期刊層級的補充規定,且原始政策全文未能直接讀取(僅靠 WebSearch 摘要),信號品質定為 2。
 
@@ -250,38 +227,27 @@ Reviewers from social and personality psychology research community valuing acce
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Original empirical work
-- AI use without disclosure per Wiley policy
-- Dense specialist reviews (consider PSPR)
+- AI use without disclosure per Wiley policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for review tradition authors comfortable with accessible writing.
+*(pending)*
 
 ### Best Suited For
 
-- Accessible social-personality psychology reviews
-- Pedagogically-oriented synthesis
-- Broader-audience integrative reviews
-- Cross-discipline social-personality syntheses
+*(pending)*
 
 ### Not Recommended For
 
-- Original empirical work
-- Pure specialist theoretical reviews (consider PSPR)
-- Pure qualitative
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Personality and Social Psychology Review](./personality-and-social-psychology-review.md) | SAGE SPSP peer for theoretical reviews |
-| 2 | [Review of General Psychology](./review-of-general-psychology.md) | APA Division 1 integrative |
-| 3 | [Personality and Social Psychology Bulletin](./personality-and-social-psychology-bulletin.md) | If reframed as empirical-test |
-
-**Reverse direction** *(optional)*: If your paper was rejected from PSPR as "too accessible," SPPC is the Wiley Compass home for broader-audience reviews.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -293,3 +259,4 @@ Low for review tradition authors comfortable with accessible writing.
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + Wiley Compass series accessible-review editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

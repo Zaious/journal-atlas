@@ -4,8 +4,9 @@
 
 # Journal of Experimental Social Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0022-1031 |
 | **ISSN (Online)** | 1096-0465 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.elsevier.com/wps/find/journaldescription.cws_home/622874/description#description |
+| **URL** | https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 300 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 15% — third-party (Journalplexus; year and basis not stated) ([source](https://journalplexus.com/journal/journal-of-experimental-social-psychology/), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.13 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 7 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind); editor suitability screen, then minimum 2 independent reviewers; one formal appeal permitted per submission, appeal decision final (source: ScienceDirect JESP Guide for Authors, 'Peer review' / appeal-policy sections; live-verified 2026-07-20) |
+| **Type** | Double-blind: the manuscript contains no information that can identify the authors ([source](https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
+| **Summary** | Publisher-wide (Elsevier): authors must include a declaration in the manuscript describing their use of AI tools during manuscript preparation ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $2900 |
+| **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,450 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No length restriction for full-length research articles, which normally run to 30–40 pages of text, or roughly 10,000 words; case reports not more than 5,000 words of main text ([source](https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,63 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (sciencedirect.com/journal/journal-of-experimental-social-psychology) and community-aggregator evidence (scirev, replicationindex.com 2024 JESP Replicability Report) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international social-psychology authorship |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High |
-| **Dominant theoretical tradition** | Experimental social psychology — attitude change, social cognition, group dynamics, prejudice/stereotyping, prosocial behavior, decision-making in social contexts |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **experimental social-psychology contribution** meeting JESP's 10-Item Submission Checklist (community evidence: JESP 2022 — a priori power analysis, sample size determination, full reporting of all statistics).
-- **Consequences of ignoring it**: Manuscripts failing checklist face desk rejection. IF (figure not copied) (community evidence: editage 2026-05). ~150 articles per year, 6 issues.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** Manuscripts must meet JESP's 10-Item Submission Checklist — a priori power analysis, sample size determination, full reporting of all statistics (community evidence: JESP 2022).
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core — controlled experiments + survey designs |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | Theoretical-only uncommon; theory-test welcomed |
-| Mixed methods | 2 | Accepted with quantitative dominance |
-| Meta-analysis | 4 | 5 article(s) found (OpenAlex keyword search, 2021-2026, 573 total in window; 0.9%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Replication / Preregistered | 5 | Strong open-science culture post-2022 checklist |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 5 article(s) found (OpenAlex keyword search, 2021-2026, 573 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Replication / Preregistered | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person |
-| **Expected density** | Almost none |
-| **Writing style notes** | Elsevier social-psychology format; power-analysis reporting required; full-statistics transparency expected; checklist compliance |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers from international experimental social-psychology community. Post-2022 10-Item Checklist creates structural rigor expectations. Common demands: "Power analysis a priori?", "Effect sizes + CIs?", "Open materials / preregistration?", "Replication-ready sample size?". Replicability-Index report 2024 noted JESP's improvement on replicability indicators.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Experimental social psychology with open-science emphasis | https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology |
-| **Reviewer competence variance** | Low-Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International experimental social-psychology programs |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Attitudes / Attitude change | Very High | Core |
-| Social cognition | Very High | Core |
-| Group dynamics | Very High | Core |
-| Prejudice / Stereotyping | Very High | Core |
-| Prosocial behavior | Very High | Core |
-| Moral / Decision-making | High |
-| Gender / Race social experiments | High |
+| Attitudes / Attitude change | *(pending)* | |
+| Social cognition | *(pending)* | |
+| Group dynamics | *(pending)* | |
+| Prejudice / Stereotyping | *(pending)* | |
+| Prosocial behavior | *(pending)* | |
+| Moral / Decision-making | *(pending)* | |
+| Gender / Race social experiments | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — sample-size requirements demand resources |
-| **Data transparency requirement** | High — open-materials encouraged post-2022 |
-| **OPSEC compatibility** | Medium — survey data typically aggregable |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 遵循 Elsevier 集團通用生成式 AI 政策(非期刊獨有加嚴版)。作者「可」用 AI 工具輔助寫作,但不得取代人類批判性思考,須在投稿時於文末新增「Declaration of generative AI use」章節揭露工具名稱與用途(基本文法/拼字檢查、輔助身障閱讀的工具則免揭露)。AI 不得列為作者。圖像政策:AI 可用於流程圖/概念圖等說明性圖像,以及由真實數據直接產生、可重現的視覺化(圖表/熱圖等);但不得用於生成或修改「原始觀測/實驗數據」影像(如西方點墨跡、顯微影像、病人影像),包括調整亮度對比等。審稿人/編輯明確被禁止把未發表稿件上傳到生成式 AI 工具,僅能用 AI 輔助潤飾審稿意見文字或做背景文獻搜尋。
 
@@ -253,41 +235,28 @@ Reviewers from international experimental social-psychology community. Post-2022
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
 - Failure to meet JESP's 10-Item Checklist (community evidence: JESP 2022 + ScienceDirect 2026-05)
-- Underpowered designs without a priori power analysis
-- AI-generated images per Elsevier policy
-- Failure to disclose AI use
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Moderate. 10-Item Checklist compliance demands careful preregistration / power planning before submission. 24-month AAM embargo on subscription path.
+*(pending)*
 
 ### Best Suited For
 
-- Experimental social psychology with strong design rigor
-- Replication studies and registered reports
-- Attitude change, social cognition, group dynamics empirical work
-- Prejudice / stereotyping experiments
-- Preregistered theory-test research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure correlational survey work without experimental component
-- Underpowered or pilot studies
-- Pure qualitative submissions
-- Authors unfamiliar with current open-science practices
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Personality and Social Psychology Bulletin](./personality-and-social-psychology-bulletin.md) | SPSP-affiliated; SAGE; comparable empirical paradigm |
-| 2 | [Journal of Applied Social Psychology](./journal-of-applied-social-psychology.md) | If applied-social angle |
-| 3 | [European Journal of Social Psychology](./european-journal-of-social-psychology.md) | EASP-affiliated; European social-psychology |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JPSP as "too narrowly experimental," JESP is often a better fit — specializes in experimental social-psychology rigor with open-science checklist culture.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +271,4 @@ Moderate. 10-Item Checklist compliance demands careful preregistration / power p
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from publisher (ScienceDirect JESP) + replicationindex.com 2024 RR + editage (web search 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

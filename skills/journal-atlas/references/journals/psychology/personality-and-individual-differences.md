@@ -4,8 +4,9 @@
 
 # Personality and Individual Differences
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0191-8869 |
 | **ISSN (Online)** | 1873-3549 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.elsevier.com/locate/paid |
+| **URL** | https://www.sciencedirect.com/journal/personality-and-individual-differences |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | GB |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 360 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(no official published figure — SciRev and Editage both list as n/a; checked 2026-07)* | |
+| **Acceptance Rate** | 20% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/personality-and-individual-differences), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(no official figure; only a tiny self-reported sample exists — fabiaoji n=11, ≈36% desk-reject — too small to generalize; checked 2026-07)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.26 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~1 week (decision to send to external review) | Chinese-forum self-reported estimate (fabiaoji/papertrans); SciRev (n=13) reports a longer first-round average of ~2.5 months — sources diverge, treat as rough range |
+| **Time to first decision** | 7 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences), read 2026-12-18) | |
 | **Time to first review** | ~1 month | Chinese-forum self-reported estimate; review-cycle distribution per papertrans (n=1009): 2-4wk 17.9%, 4-6wk 29.2%, 6-8wk 29.2%, 8-10wk 14.2% |
 | **Time to acceptance (total)** | ~3.3 months | SciRev (n=13) average full cycle for accepted manuscripts; desk-reject-only average ~17 days |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double anonymized（雙盲：作者與審稿人身分皆匿名）— per official Guide for Authors: "This journal follows a double anonymized review process." 該頁亦說明因雙盲審查故稿件送審期間不應公開為 preprint（見 Preprint Policy 一節現有內容仍待與此對齊）。Source: https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors (verified 2026-07-20) |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI in manuscript preparation on submission ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors), read 2026-12-18) |
+| **Source URL** | https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3380 |
+| **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,780 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Single-study research articles not more than 5,000 words; multiple-study articles 10,000 words ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 200 words ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,68 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (Elsevier ScienceDirect author guide) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | High — international ISSID (International Society for the Study of Individual Differences) authorship |
-| **Non-Western epistemology openness** | Medium — non-Western personality data published within mainstream framework |
-| **Diversity topic receptiveness** | High — gender, race, cultural personality differences regularly published |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Personality + individual differences — personality traits (3,131 articles), evolutionary psychology (1,479), personality disorders (1,254), cognitive abilities (1,102), psychological well-being (1,086) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must engage **structure of personality, individual differences, processes, or applications**. Scope welcomes experimental, correlational, theoretical, and expository/review work.
-- **Consequences of ignoring it**: Manuscripts outside individual-differences scope redirected; high publication frequency (16 issues/year) means submission queue is fast-moving.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 2 | Accepted with mixed-methods framing |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 4 | Theoretical articles welcomed |
-| Mixed methods | 4 | Accepted (community evidence: Elsevier guide 2026-05) |
-| Meta-analysis | 5 | 80 article(s) found (OpenAlex keyword search, 2021-2026, 2376 total in window; 3.4%) — confirms the journal publishes this at a meaningful rate |
-| Psychometric / Factor analytic | 5 | Distinctive PAID strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 80 article(s) found (OpenAlex keyword search, 2021-2026, 2376 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Psychometric / Factor analytic | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Elsevier format; individual-differences vocabulary (Big Five, HEXACO, Dark Triad, intelligence factors); psychometric reporting standards |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the ISSID (International Society for the Study of Individual Differences) network and broader personality-psychology community. Minimum 2 reviewers per submitted manuscript. Decision by editors (not by reviewers) — editorial gate is structural. Common reviewer demands focused on methodological rigor in psychometric and individual-differences traditions.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Personality + individual differences researchers | https://www.sciencedirect.com/journal/personality-and-individual-differences |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International ISSID-affiliated programs |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Personality traits / Big Five | Very High | Core topic (3,131 articles) |
-| Personality disorders | Very High | Core topic (1,254 articles) |
-| Evolutionary psychology | Very High | Core topic (1,479 articles) |
-| Cognitive abilities / Intelligence | Very High | Core topic (1,102 articles) |
-| Dark Triad / Dark personality | Very High |
-| Well-being / Life satisfaction | High | Core topic (1,086 articles) |
-| Race / Ethnicity differences | High *(careful framing required)* |
+| Personality traits / Big Five | *(pending)* |  |
+| Personality disorders | *(pending)* |  |
+| Evolutionary psychology | *(pending)* |  |
+| Cognitive abilities / Intelligence | *(pending)* |  |
+| Dark Triad / Dark personality | *(pending)* | |
+| Well-being / Life satisfaction | *(pending)* |  |
+| Race / Ethnicity differences | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Possible — psychometric studies and theoretical papers |
-| **Independent scholar friendliness** | Medium — survey-based work feasible without lab |
-| **Data transparency requirement** | High — Elsevier data-sharing norms |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 遵循 Elsevier 出版社通用 AI 政策(非期刊專屬):作者可在寫作前使用生成式 AI/AI 輔助工具,但僅限改善語言與可讀性,必須在稿件單獨章節揭露使用情形;AI 不得列為作者,不得用於生成科學內容或取代研究判斷。屬「有條件允許+強制揭露」,故 leniency=3、gate=conditional。
 
@@ -256,44 +243,27 @@ Reviewers drawn primarily from the ISSID (International Society for the Study of
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside personality / individual differences scope
-- Pure qualitative work
-- AI-generated images per Elsevier policy
-- Failure to disclose AI use
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for psychometric / personality-tradition authors. High publication frequency (16 issues/year per community evidence: Elsevier 2026-05) means faster turnaround possible. 24-month AAM embargo on subscription path.
+*(pending)*
 
 ### Best Suited For
 
-- Personality structure and individual-differences empirical studies
-- Big Five, HEXACO, Dark Triad personality research
-- Personality disorder dimensional research
-- Cognitive abilities and intelligence research
-- Evolutionary psychology empirical work
-- Psychometric methodology contributions
-- Cross-cultural individual-differences comparative studies
-- Theoretical reviews of personality / individual-differences literatures
+*(pending)*
 
 ### Not Recommended For
 
-- Pure autoethnography or first-person work
-- Manuscripts outside individual-differences scope (consider JPSP, J Applied Psych)
-- Critical / discursive personality work (consider Theory & Psychology)
-- Authors needing rapid OA visibility (24-month AAM embargo)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Personality](./journal-of-personality.md) | Wiley peer; specialized in personality research; comparable individual-differences scope |
-| 2 | [Personality and Social Psychology Bulletin](./personality-and-social-psychology-bulletin.md) | If the work has social-psychology angle; SPSP affiliated |
-| 3 | [Journal of Personality and Social Psychology](./journal-of-personality-and-social-psychology.md) | Higher-tier APA flagship if work can be developed into multi-study program |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top personality-only venue, PAID is often a better fit because: it specializes in individual differences with broad methodological tolerance; ISSID affiliation provides built-in audience; high publication frequency accommodates faster turnaround; experimental, correlational, theoretical, and review formats all welcomed.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +278,4 @@ Low for psychometric / personality-tradition authors. High publication frequency
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

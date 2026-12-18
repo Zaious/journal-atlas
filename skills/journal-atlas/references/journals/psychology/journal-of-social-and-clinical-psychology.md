@@ -4,8 +4,9 @@
 
 # Journal of Social and Clinical Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0736-7236 |
 | **ISSN (Online)** | 1943-2771 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.umi.com/pqdauto |
+| **URL** | https://guilfordjournals.com/journal/jscp |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind by default — author identity appears on the title page and is visible to reviewers unless the author requests anonymous review; double-blind available on request, with identifying information confined to a separate cover page |
+| **Type** | Not anonymized by default: authors wanting an anonymous (double-blind) review should request it in the submission letter ([source](https://www.guilfordjournals.com/journal/jscp/authors), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Guilford Press publisher default) |
 | **Explicit permission gate?** | Yes — Guilford Press publisher policy prohibits using AI to create article content (text, figures, tables, images); AI cannot be listed as author. Narrow exception: AI-assisted grammar checking is permitted (be aware some tools may use submitted text for model training). |
 | **Leniency (1-5)** | 2 |
-| **Summary** | Publisher-wide (Guilford Press) policy — no JSCP-specific AI policy found: AI may not be used to create article content, including figures, tables, images, and text; AI cannot be listed as author. Grammar-checking AI use is the one permitted exception. |
-| **Source URL** | https://www.guilfordjournals.com/page/authors ; corroborated at https://guilfordjournals.com/about (direct fetch 403-blocked; confirmed via identical boilerplate text repeated verbatim on sister-journal author pages, e.g. guilfordjournals.com/journal/pedi/authors, guilfordjournals.com/journal/soco/authors) |
+| **Summary** | Journal's own: the journal does not allow the use of AI to create article content ([source](https://www.guilfordjournals.com/journal/jscp/authors), read 2026-12-18) |
+| **Source URL** | https://www.guilfordjournals.com/journal/jscp/authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Subscription; green open access (self-archiving) permitted ([source](https://www.guilfordjournals.com/journal/jscp/authors), read 2026-12-18) |
+| **APC (if OA chosen)** | None: no fees or charges for publishing in the journal ([source](https://www.guilfordjournals.com/journal/jscp/authors), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Not more than 8,000 words (text and references); exceptions may be made for reports of multiple studies ([source](https://www.guilfordjournals.com/journal/jscp/authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | No word limit stated; abstracts must be structured (Introduction, Methods, Results, Discussion) ([source](https://www.guilfordjournals.com/journal/jscp/authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Guilford publisher pages and domain knowledge of social-clinical psychology interface editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — minority stress, identity-based mental health |
-| **Dominant theoretical tradition** | Social-clinical interface — minority stress (Meyer), attachment × psychopathology, self / identity × mental health, stigma, social rejection × wellbeing |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **social-clinical psychology integration** — social processes influencing mental health, or clinical phenomena interpreted through social-psychological lens.
-- **Consequences of ignoring it**: Pure social psychology redirected to JPSP/PSPB; pure clinical psychology redirected to JCCP.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 2 | Mixed-methods only |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With empirical evidence |
-| Mixed methods | 3 | Common in social-clinical |
-| Meta-analysis | 4 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 123 total in window; 2.4%) — confirms the journal publishes this at a meaningful rate |
-| Longitudinal designs | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 123 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Longitudinal designs | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Guilford format; social-clinical vocabulary (minority stress, attachment, stigma) |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from social-clinical psychology interface — APA Division 8 (SPSP) + Division 12 (Clinical) overlaps. Common demands: "Social-clinical integration?", "Mechanism linking social to clinical?", "Practical implications?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Social-clinical psychology interface |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | International social-clinical programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Minority stress | Very High | Core (Meyer tradition) |
-| Attachment × psychopathology | Very High | Core |
-| Stigma | Very High | Core |
-| Social rejection × wellbeing | Very High | Core |
-| Identity × mental health | Very High | Core |
-| LGBTQ mental health | Very High | Core |
+| Minority stress | *(pending)* | |
+| Attachment × psychopathology | *(pending)* | |
+| Stigma | *(pending)* | |
+| Social rejection × wellbeing | *(pending)* | |
+| Identity × mental health | *(pending)* | |
+| LGBTQ mental health | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** Publisher-wide (Guilford Press) policy, not JSCP-specific: Guilford journals currently do not allow AI to be used to create article content, including figures, tables, images, and other materials. No JSCP-specific AI policy page was found separately from this Guilford-wide 'Information for Authors' statement; treat as inherited from publisher level.
 
@@ -256,40 +233,27 @@ Reviewers from social-clinical psychology interface — APA Division 8 (SPSP) + 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure social psychology without clinical implications
-- Pure clinical psychology without social processes
-- AI use without disclosure per Guilford policy
+- AI used to create article content: the journal does not allow it (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for social-clinical tradition authors. Guilford venue tends to value theoretical depth.
+*(pending)*
 
 ### Best Suited For
 
-- Minority stress research
-- Attachment × psychopathology empirical work
-- Stigma research
-- Identity-based mental health studies
-- Social rejection and wellbeing
-- LGBTQ mental health
+*(pending)*
 
 ### Not Recommended For
 
-- Pure social psychology (consider JPSP, PSPB)
-- Pure clinical without social processes (consider JCCP)
-- Pure qualitative work
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Consulting and Clinical Psychology](./journal-of-consulting-and-clinical-psychology.md) | If treatment-focused; APA flagship |
-| 2 | [Self and Identity](./self-and-identity.md) | If identity-process focus |
-| 3 | [Journal of Applied Social Psychology](./journal-of-applied-social-psychology.md) | If applied social angle |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JCCP as "more social than clinical," JSCP is the Guilford home for social-clinical interface.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -303,3 +267,4 @@ Low for social-clinical tradition authors. Guilford venue tends to value theoret
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Guilford publisher + social-clinical psychology interface editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

@@ -21,8 +21,10 @@
 >
 > This entry is retained as a **cross-reference index** for authors who think of "JEP" as a single venue. Use it to navigate to the correct successor; do not attempt submission here.
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **0/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Status**: ceased — beginning in 1975 it was split into four independently edited and distributed successor journals, with a fifth successor added in 1995 — third-party (Wikipedia). Source: https://en.wikipedia.org/wiki/Journal_of_Experimental_Psychology, read 2026-12-18.
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -164,75 +166,51 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified) — HISTORICAL CROSS-REFERENCE INDEX ONLY** — This entry is the **pre-1975 historical Journal of Experimental Psychology**, which APA split into specialized successor journals (JEP:General, JEP:HPP, JEP:LMC, JEP:Animal Learning, JEP:Applied) in 1975. **DO NOT submit to this name.** Soft Metadata below reflects the historical experimental-psychology paradigm; for actual submission targeting, use the successor JEP titles linked above. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate` only for historical / bibliographic clarification. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **0/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | N/A — historical entry |
-| **Non-Western epistemology openness** | N/A — historical entry |
-| **Diversity topic receptiveness** | N/A — historical entry |
-| **Dominant theoretical tradition** | Classical experimental psychology paradigm (pre-1975) — perception, memory, learning, attention, behaviorism era |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** N/A — DO NOT SUBMIT
-- **If yes, what kind?** N/A — route to JEP:General / HPP / LMC / Animal Learning / Applied based on topic
-- **Consequences of ignoring it**: Submission to this name is not possible — journal was split in 1975.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | N/A | Historical entry — see successor JEP titles |
-| Qualitative interviews | N/A | Outside historical scope |
-| Autoethnography | N/A | Outside historical scope |
-| Theoretical / Conceptual | N/A | Historical paradigm |
-| Mixed methods | N/A | Outside historical scope |
-| Meta-analysis | N/A | Modern method post-dates pre-1975 split |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | N/A — historical entry |
-| **Expected density** | N/A |
-| **Writing style notes** | Historical reference; modern submission should target successor JEP titles for current style guidance |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-N/A — historical entry. Current experimental-psychology reviewers participate in successor JEP venues (JEP:General, JEP:HPP, JEP:LMC, JEP:Animal Learning, JEP:Applied) maintained by APA Division 3 (Experimental Psychology).
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Historical experimental psychology (pre-1975 APA) |
-| **Reviewer competence variance** | N/A — historical entry |
-| **Quantitative mindset bias on qualitative work?** | N/A |
-| **Discourse community signals (editorial board)** | Historical APA Division 3; see successor JEP editorial boards for current information |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| *(N/A — historical entry. Topic-by-successor mapping recommended via JEP:HPP / LMC / General etc.)* | N/A | |
+| *(N/A — historical entry. Topic-by-successor mapping recommended via JEP:HPP / LMC / General etc.)* | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A |
-| **Single-author acceptance** | N/A |
-| **Independent scholar friendliness** | N/A |
-| **Data transparency requirement** | N/A |
-| **OPSEC compatibility** | N/A |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **0/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **0/5**.
 
 **AI-research finding (policy):** 期刊已於 1974/1975 停刊並分拆為多本後繼期刊,不存在現行 AI 使用政策(APA 現行政策掛在各後繼期刊 xge/xhp/xlm/xap/xan 名下,不適用於本 ISSN)。
 
@@ -261,33 +239,27 @@ N/A — historical entry. Current experimental-psychology reviewers participate 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- **Cannot submit** — journal was split into successor titles in 1975.
+- **Cannot submit** — the journal was split into successor titles in 1975 (see Status at the top of this entry)
 
 ### Soft Tax
 
-N/A — historical reference only.
+*(pending)*
 
 ### Best Suited For
 
-- Cross-reference for historical experimental-psychology literature
-- Authors looking up pre-1975 JEP citations
-- Bibliographic disambiguation
+*(pending)*
 
 ### Not Recommended For
 
-- Modern submissions — route to JEP successor titles instead
+- Modern submissions — route to the JEP successor titles instead (see Status at the top of this entry)
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Experimental Psychology General](../cognitive-science/journal-of-experimental-psychology-general.md) | Primary successor for cross-domain experimental work |
-| 2 | [Journal of Experimental Psychology Human Perception and Performance](./journal-of-experimental-psychology-human-perception-and-performance.md) | Successor for perception, action, attention |
-| 3 | [Journal of Experimental Psychology Learning Memory and Cognition](../cognitive-science/journal-of-experimental-psychology-learning-memory-and-cognition.md) | Successor for memory, language, reasoning |
-
-**Reverse direction** *(optional)*: This is a historical entry — authors with experimental-psychology papers should route directly to the successor JEP title appropriate for their topic (see banner table at top).
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +274,4 @@ N/A — historical reference only.
 | 2026-05-16 | Marked HISTORICAL — JEP was split into 5 successors in 1975. Entry retained as cross-reference index pointing to the correct successor for submission. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: status (ceased, split in 1975) recorded from a third-party source; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

@@ -2,8 +2,9 @@
 
 # Memory & Cognition
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -18,7 +19,7 @@
 | **ISSN (Print)** | 0090-502X |
 | **ISSN (Online)** | 1532-5946 |
 | **Founded** | 1973 |
-| **URL** | https://www.springer.com/journal/13421 |
+| **URL** | https://link.springer.com/journal/13421 |
 | **Author / Submission Guidelines** | https://www.springer.com/journal/13421/submission-guidelines |
 | **Society / Association** | Psychonomic Society |
 | **Editorial Board Location** | International |
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 262 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(community estimate)* | |
+| **Acceptance Rate** | 40% acceptance rate (2022) ([source](https://www.psychonomic.org/page/MC), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(community estimate)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~4.6 months | Per SciRev aggregate data; based on a very small sample (3 submitted reviews total) — low statistical confidence |
+| **Time to first decision** | 58 days (average, submission to first decision, 2022) ([source](https://www.psychonomic.org/page/MC), read 2026-12-18) | |
 | **Time to first review** | ~3.0 months (12.1 weeks) | First-round average per SciRev; based on a very small sample (3 submitted reviews total) — low statistical confidence |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://www.springernature.com/gp/policies/editorial-policies/ai |
+| **Summary** | Publisher-wide (Springer Nature): LLM use should be documented in the Methods section ([source](https://www.springernature.com/gp/policies/editorial-policies/artificial-intelligence--ai-/25428500), read 2026-12-18) |
+| **Source URL** | https://www.springernature.com/gp/policies/editorial-policies/artificial-intelligence--ai-/25428500 |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$3,860 |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/13421), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,190 — third-party (OpenAlex figure via JournalCompass) ([source](https://journalcompass.com/en/journals/memory-cognition-0090502x.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -106,7 +107,7 @@
 | **Article types accepted** | Original Research, Brief Reports, Theoretical/Review Articles, Replication Studies |
 | **Word limit** | ~10,000 (Research); ~5,000 (Brief Report) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 250 words (unstructured) |
+| **Abstract limit** | No more than 250 words ([source](https://link.springer.com/journal/13421/submission-guidelines), read 2026-12-18) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,75 +145,54 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium |
-| **Non-Western epistemology openness** | Low-Medium |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical psychology within society's specialty area; methodological rigor expected |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear contribution to the society's specialty (vocational / aging / counseling / etc.) required
-- **Consequences of ignoring it**: Reviewer pushback for off-specialty work; expect 1-2 R&R rounds with substantive revisions
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 3 | Family norm |
-| Autoethnography | 1 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 4 | Family norm |
-| Meta-analysis | 4 | 1 article(s) found (OpenAlex keyword search, 2021-2026, 699 total in window; 0.1%) — a very low rate — this count does NOT support the high rating, which remains an uncorroborated family-level estimate; note that counts measure published output, not what an editor would accept |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 1 | 1 article(s) found (OpenAlex keyword search, 2021-2026, 699 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Standard APA / society-style |
-| **Writing style notes** | APA-style standard; passive voice common in methods/results; first-person increasingly accepted in introduction/discussion |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Society-affiliated specialty community. Reviewer expectations: methodological rigor, specialty-relevance, alignment with society's empirical traditions. R&R cycles common.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical psychology within society specialty | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | High | |
-| **Discourse community signals (editorial board)** | Specialty psychology society leadership | https://www.springer.com/journal/13421 |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human-subjects work | Hard gate (IRB) | Family norm |
-| Vulnerable populations (clinical, elderly, etc.) | Heightened ethics scrutiny | Family norm |
-| Cross-cultural validity | Increasingly expected | Family norm |
-| Pre-registration / Open data | Growing expectation | Family norm |
+| Human-subjects work | *(pending)* | |
+| Vulnerable populations (clinical, elderly, etc.) | *(pending)* | |
+| Cross-cultural validity | *(pending)* | |
+| Pre-registration / Open data | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** publisher-wide (Springer Nature) policy applies to Memory & Cognition; no journal-specific AI clause found. LLMs/generative AI cannot be listed as author; use must be disclosed in the Methods section (or equivalent); AI-generated images/video not permitted; AI-assisted copyediting is exempt from disclosure. This is Springer Nature's group-wide policy, not a Memory & Cognition-specific page — none was found separately.
 
@@ -244,34 +224,27 @@ Society-affiliated specialty community. Reviewer expectations: methodological ri
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Experimental cognitive psychology with strong methodological rigor
-- Memory / attention / learning research
-- Replication studies (welcomed)
-- Authors comfortable with Psychonomic Society publication norms
+*(pending)*
 
 ### Not Recommended For
 
-- Applied cognitive psychology without theoretical depth
-- Pure neuroimaging without behavioral cognitive contribution
-- Theoretical-only work without empirical support
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Experimental Psychology: Learning, Memory, and Cognition](../cognitive-science/journal-of-experimental-psychology-learning-memory-and-cognition.md) | APA flagship experimental cognitive journal |
-| 2 | [Cognition](../cognitive-science/cognition.md) | Elsevier broad cognitive journal |
-| 3 | [Cognitive Psychology](../cognitive-science/cognitive-psychology.md) | Elsevier theoretical cognitive journal |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -284,3 +257,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

@@ -4,8 +4,9 @@
 
 # Journal of Experimental Psychology Human Perception & Performance
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0096-1523 |
 | **ISSN (Online)** | 1939-1277 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.apa.org/pubs/journals/xhp/index.aspx |
+| **URL** | https://www.apa.org/pubs/journals/xhp |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 299 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 73% rejection rate in 2023 excluding out-of-scope submissions, 75% including them (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.51 | 2026-12-16 |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): AI use in drafting must be disclosed in the methods section and cited; AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: publisher-wide (APA), APC open access is offered for all APA subscription-based journals ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA-wide: the APC for all APA subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (APA author guidelines for JEP family) and domain knowledge of APA Division 3 (Experimental Psychology) editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international experimental-psychology authorship |
-| **Non-Western epistemology openness** | N/A — paradigm-unified experimental venue |
-| **Diversity topic receptiveness** | Medium — diversity in perceptual / motor research samples encouraged |
-| **Dominant theoretical tradition** | Experimental psychology of perception, attention, action, motor control, visual / auditory / multisensory processing, perception-action coupling |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **rigorous experimental methodology** in human perception or performance domains — perception, attention, action, motor control. Multi-experiment programmatic designs preferred.
-- **Consequences of ignoring it**: Manuscripts outside perception/performance scope redirected to other JEP titles (JEP:LMC for memory, JEP:Animal Learning, JEP:Applied). APA editorial standards strict on format compliance.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — controlled lab experiments |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | Theoretical analysis when bridging to experimental evidence |
-| Mixed methods | 1 | Outside scope |
-| Meta-analysis | 4 | Welcomed in perception / motor literatures |
-| Computational modeling | 5 | Distinctive strength — perceptual/motor models |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Computational modeling | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA-style formal academic register; experimental-psychology vocabulary; precise reporting of stimuli, procedures, response measures; statistical reporting standards |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers drawn primarily from APA Division 3 (Experimental Psychology) and broader experimental-perception / motor-control community. Expect deep literacy in psychophysics, attention models, motor learning, perception-action research. Common reviewer demands: "Methodological rigor in experimental design?", "Replication across conditions?", "Theoretical contribution?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Experimental psychology of perception, attention, action, motor control |
-| **Reviewer competence variance** | Medium — domain-specialist depth high |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) — venue is quantitative-experimental |
-| **Discourse community signals (editorial board)** | International experimental-psychology programs; APA Division 3 affiliations | https://www.apa.org/pubs/journals/xhp |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Visual / Auditory perception | Very High | Core scope |
-| Attention / Cognitive control | Very High | Core scope |
-| Motor learning / Action | Very High | Core scope |
-| Multisensory integration | Very High | Core scope |
-| Aging × perception | High |
-| Neurodiversity × perception | Medium-High |
-| Applied performance | Medium — adjacent to JEP:Applied |
+| Visual / Auditory perception | *(pending)* | |
+| Attention / Cognitive control | *(pending)* | |
+| Motor learning / Action | *(pending)* | |
+| Multisensory integration | *(pending)* | |
+| Aging × perception | *(pending)* | |
+| Neurodiversity × perception | *(pending)* | |
+| Applied performance | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Possible for theoretical / computational work |
-| **Independent scholar friendliness** | Low — lab equipment typically required for perceptual experiments |
-| **Data transparency requirement** | High — APA open-science badges encouraged |
-| **OPSEC compatibility** | Medium — perceptual-task data typically aggregable |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 此為 APA 出版社統一政策(非本刊獨有頁面)。允許在撰稿/編修中使用生成式 AI,但須在方法或引言段落揭露並引用;AI 不得列為作者;作者需自行查核 AI 產出內容之正確性。無須事前向編輯申請許可,屬事後揭露制(gate=no)。另規定編輯與審稿人不得將投稿內容輸入生成式 AI 工具(保密考量)。政策最後更新 2025-08,原始發布 2023-11。此頁為 APA 全出版社通用政策,未見 XHP 期刊專頁另立特別條款。
 
@@ -255,43 +232,27 @@ Reviewers drawn primarily from APA Division 3 (Experimental Psychology) and broa
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside perception / performance scope (redirected to other JEP titles)
-- Pure qualitative submissions
-- Failure to disclose AI use per APA publisher policy
-- Insufficient experimental rigor (no controls, single-trial designs without justification)
+- Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for perceptual-experimental tradition authors. APA-style formatting standard; long review cycle typical of APA. Multi-experiment programs preferred over single-experiment papers.
+*(pending)*
 
 ### Best Suited For
 
-- Perceptual psychophysics empirical studies
-- Attention and cognitive control experiments
-- Motor learning and action research
-- Visual / auditory / multisensory processing studies
-- Computational modeling of perception / motor control
-- Multi-experiment programmatic perception research
+*(pending)*
 
 ### Not Recommended For
 
-- Memory-specific work (consider JEP:LMC)
-- Cognitive psychology with broad scope (consider JEP:General)
-- Applied perception (consider JEP:Applied)
-- Pure qualitative or first-person work
-- Neuropsychology with clinical-population focus
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Experimental Psychology General](../cognitive-science/journal-of-experimental-psychology-general.md) | If broader-experimental scope; APA family |
-| 2 | [Journal of Experimental Psychology Learning Memory and Cognition](../cognitive-science/journal-of-experimental-psychology-learning-memory-and-cognition.md) | If memory / cognition angle; APA family |
-| 3 | [Cognition](../cognitive-science/cognition.md) | If broader cognitive theoretical advance; Elsevier |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JEP:General as "too perception-specialized," JEP:HPP is the better-fit subfield specialist within the APA JEP family — same paradigm, sharper subfield expertise.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +265,4 @@ Low for perceptual-experimental tradition authors. APA-style formatting standard
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from publisher (apa.org/pubs/journals/xhp) + APA Division 3 editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
