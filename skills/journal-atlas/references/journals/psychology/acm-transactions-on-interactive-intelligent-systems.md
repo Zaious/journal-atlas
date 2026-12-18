@@ -4,8 +4,9 @@
 
 # ACM Transactions on Interactive Intelligent Systems
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 2160-6455 |
 | **ISSN (Online)** | 2160-6463 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://tiis.acm.org |
+| **URL** | https://dl.acm.org/journal/tiis |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous, effective 2025-07-01 (journal-specific policy change — TiiS moved from single- to double-anonymous review starting this date; author identity hidden from reviewers, though the handling associate editor knows it) |
+| **Type** | Double-anonymous: submissions must be prepared for double-anonymous review, except conference extension papers ([source](https://dl.acm.org/journal/tiis/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per ACM default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows ACM publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows ACM Publications Policy on Authorship and Generative AI: authors must disclose use of generative AI in manuscript preparation. AI cannot be listed as author; authors retain full responsibility for content. |
-| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
+| **Summary** | Publisher-wide (ACM): ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
+| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Fully open access: publisher-wide (ACM), all ACM publications are published fully open access as of 1 January 2026, through ACM Open, an APC or a waiver ([source](https://authors.acm.org/open-access/initiatives-services-authors-site), read 2026-12-18) |
+| **APC (if OA chosen)** | Publisher-wide (ACM) list pricing for journal articles: USD 1,800, or USD 1,300 with an ACM / SIG member, for articles processed after 1 January 2027 ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Normally 150–250 words ([source](https://dl.acm.org/journal/tiis/author-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ACM publisher pages and domain knowledge of intelligent user interfaces editorial culture (ACM IUI / Recommender Systems community). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Low |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Intelligent interactive systems — adaptive interfaces, recommender systems, conversational AI, intelligent personal assistants, user modeling, AI-mediated interaction |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **intelligent interactive system contribution** — AI + HCI integration.
-- **Consequences of ignoring it**: Pure HCI without AI redirected to TOCHI; pure ML without interaction redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 3 | Welcomed in user studies |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 3 | With system contribution |
-| Mixed methods | 4 | Common |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 165 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| System + user study | 5 | Distinctive strength |
+| System + user study | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — ACM register |
-| **Expected density** | Low |
-| **Writing style notes** | ACM format; AI + HCI vocabulary; system description + user study reporting |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from ACM IUI + RecSys community. Common demands: "AI + interaction contribution?", "User study validity?", "Recommendation quality metrics?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Intelligent interactive systems — ACM IUI |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | ACM SIGCHI IUI programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Recommender systems | Very High | Core |
-| Conversational AI | Very High | Core |
-| Adaptive interfaces | Very High | Core |
-| User modeling | Very High | Core |
-| AI-mediated interaction | Very High | Core |
-| Explainable AI HCI | High |
+| Recommender systems | *(pending)* | |
+| Conversational AI | *(pending)* | |
+| Adaptive interfaces | *(pending)* | |
+| User modeling | *(pending)* | |
+| AI-mediated interaction | *(pending)* | |
+| Explainable AI HCI | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** ACM (publisher level, applies to TiiS): generative AI use to create content is allowed with mandatory disclosure; word-processing/grammar tools exempted from disclosure; AI cannot be an author; reviewers are separately barred from uploading confidential submissions to LLMs. No TiiS-journal-specific AI clause was found beyond this ACM-wide policy.
 
@@ -256,40 +233,27 @@ Reviewers from ACM IUI + RecSys community. Common demands: "AI + interaction con
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure HCI without AI / intelligent system
-- AI use without disclosure per ACM policy
-- Pure ML without interaction
+*(pending)*
 
 ### Soft Tax
 
-Low for IUI tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Recommender system research
-- Conversational AI / chatbot studies
-- Adaptive UI / personalization
-- User modeling research
-- AI-mediated interaction
-- Explainable AI for users
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI (consider TOCHI)
-- Pure ML (consider NeurIPS, ICML)
-- Pure AI ethics (consider AI & Society)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [ACM Transactions on Computer-Human Interaction](../hci/acm-transactions-on-computer-human-interaction.md) | ACM SIGCHI peer |
-| 2 | [ACM IUI conference proceedings](../conferences/hci/acm-iui.md) | ACM IUI flagship venue |
-| 3 | [AI & Society](../hci/ai-and-society.md) | If AI ethics / society focus |
-
-**Reverse direction** *(optional)*: If your paper was rejected from TOCHI as "too AI-focused," ACM TIIS is the ACM IUI home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +268,4 @@ Low for IUI tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from ACM publisher + ACM IUI / RecSys editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

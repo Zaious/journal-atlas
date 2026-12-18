@@ -2,8 +2,9 @@
 
 # Counselling Psychology Quarterly
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 84 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | ~21% (T&F official, journal metrics page) | 2026-07-13 |
+| **Acceptance Rate** | 21% (journal page; for the last full calendar year) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=ccpq20&show=instructions), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(community estimate)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~11 days (T&F official) | Avg. submission-to-first-decision per publisher's journal metrics page; may include editorial-screening decisions |
+| **Time to first decision** | 4 days (average, submission to first decision) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=ccpq20&show=instructions), read 2026-12-18) | |
 | **Time to first review** | ~125 days (T&F official) | Avg. submission-to-first-post-review-decision per publisher's journal metrics page; publisher's own label, may not map 1:1 onto 'first review' if R&R rounds are involved |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | ~8 days (T&F official) | Avg. acceptance-to-online-publication (Version of Record) per publisher's journal metrics page; measures online posting, not print issue assignment |
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Unclear — T&F's own site self-contradicts for this journal (checked 2026-07-20): the "About this journal" page states "double anonymized... via ScholarOne Manuscripts," while the "Instructions for Authors" page (footer-dated "Updated 22nd June 2026," i.e. more recently and operationally authoritative) states "single anonymous peer reviewed by one independent, anonymous expert" via "Routledge's Submission Portal." Possibly a stale About-page vs. a recently-changed operational policy. Recommend confirming with editorial office before submission; do not assume double-blind norms when preparing anonymization. |
+| **Type** | Double anonymized ([source](https://www.tandfonline.com/journals/ccpq20), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/ai-policy/ |
+| **Summary** | Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
+| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$3,420 |
+| **Model** | Hybrid open access (Open Select) — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/counselling-psychology-quarterly-09515070.html), read 2026-12-18) |
+| **APC (if OA chosen)** | Charged only if open access is chosen; amount not published — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/counselling-psychology-quarterly-09515070.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Original Research, Case Reports, Reviews, Perspectives |
-| **Word limit** | ~8,000 |
+| **Word limit** | Not more than 10,000 words, inclusive of the abstract — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/counselling-psychology-quarterly), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 200 words |
+| **Abstract limit** | No more than 275 words — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/counselling-psychology-quarterly), read 2026-12-18) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,75 +145,54 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium |
-| **Non-Western epistemology openness** | Low-Medium |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical psychology within society's specialty area; methodological rigor expected |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear contribution to the society's specialty (vocational / aging / counseling / etc.) required
-- **Consequences of ignoring it**: Reviewer pushback for off-specialty work; expect 1-2 R&R rounds with substantive revisions
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 3 | Family norm |
-| Autoethnography | 1 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 4 | Family norm |
-| Meta-analysis | 4 | 4 article(s) found (OpenAlex keyword search, 2021-2026, 207 total in window; 1.9%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 4 article(s) found (OpenAlex keyword search, 2021-2026, 207 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Standard APA / society-style |
-| **Writing style notes** | APA-style standard; passive voice common in methods/results; first-person increasingly accepted in introduction/discussion |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Society-affiliated specialty community. Reviewer expectations: methodological rigor, specialty-relevance, alignment with society's empirical traditions. R&R cycles common.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical psychology within society specialty | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | High | |
-| **Discourse community signals (editorial board)** | Specialty psychology society leadership | https://www.tandfonline.com/journals/ccpq20 |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human-subjects work | Hard gate (IRB) | Family norm |
-| Vulnerable populations (clinical, elderly, etc.) | Heightened ethics scrutiny | Family norm |
-| Cross-cultural validity | Increasingly expected | Family norm |
-| Pre-registration / Open data | Growing expectation | Family norm |
+| Human-subjects work | *(pending)* | |
+| Vulnerable populations (clinical, elderly, etc.) | *(pending)* | |
+| Cross-cultural validity | *(pending)* | |
+| Pre-registration / Open data | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Taylor & Francis 出版社通用政策(未查得 CPQ 期刊專屬 AI 頁面,故視為適用但非期刊獨有)。允許生成式 AI 用於研究方法(需遵循 CONSORT-AI/TRIPOD-AI 等報告規範)、文獻回顧/統合分析、語言潤飾、Plain Language Summary。強制揭露:須聲明工具名稱與版本、確認原創性與準確性、確認已檢視工具使用條款、作者對全文完整性(含參考文獻正確性)負全責,並須保留提示詞(prompt)紀錄以備查。AI 工具不得列為作者。同源政策亦見 https://newsroom.taylorandfrancisgroup.com/expanded-guidance-on-ai-application-for-authors-editors-and-reviewers/ 。
 
@@ -244,34 +224,27 @@ Society-affiliated specialty community. Reviewer expectations: methodological ri
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Counseling psychology research with both quantitative and qualitative methods welcome
-- Cross-cultural counseling contributions
-- Counselor education / training research
-- Authors comfortable with counseling-applied (not pure-academic) framing
+*(pending)*
 
 ### Not Recommended For
 
-- Pure clinical psychology without counseling-applied angle
-- Pure intervention efficacy trials (consider clinical psych journals)
-- Counseling-adjacent organizational / I-O work
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Counseling Psychology](./journal-of-counseling-psychology.md) | APA counseling psychology flagship |
-| 2 | *(British Journal of Guidance and Counselling — community contribution welcome)* | T&F UK counseling sister |
-| 3 | Psychology and Psychotherapy: Theory, Research and Practice | BPS counseling peer (not yet in Atlas) |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -285,3 +258,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

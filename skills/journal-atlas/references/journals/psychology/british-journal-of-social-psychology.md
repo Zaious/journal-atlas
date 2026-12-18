@@ -4,8 +4,9 @@
 
 # British Journal of Social Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 191 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 14% (journal page; no year stated on the page) ([source](https://bpspsychub.onlinelibrary.wiley.com/journal/20448309), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.86 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 9 days (median, submission to first decision; no year stated on the page) ([source](https://bpspsychub.onlinelibrary.wiley.com/journal/20448309), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Wiley default — varies by journal) |
+| **Type** | Double-anonymous peer review ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448309/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
 | **Reviewer reports published?** | No (per Wiley default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
 | **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Wiley AI policy: generative AI use must be disclosed. AI cannot be listed as author. AI-generated images prohibited unless AI is research method itself. Authors retain responsibility for content. |
-| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/ai-policy.html |
+| **Summary** | Publisher-wide (Wiley): authors must disclose the use of AI technologies when submitting to a Wiley journal ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
+| **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3970 |
+| **Model** | Hybrid: the journal's standard copyright agreement, or open access under a Creative Commons licence ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448309/homepage/forauthors.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,990 / GBP 2,690 / EUR 3,320 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Not more than 7,000 words, excluding abstract, references, tables and figures ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448309/homepage/forauthors.html), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Between 100 and 200 words ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448309/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Wiley/BPS publisher pages and domain knowledge of BPS Social Psychology Section editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Very High |
-| **Non-Western epistemology openness** | Medium-High — UK critical / discursive tradition |
-| **Diversity topic receptiveness** | High |
-| **Dominant theoretical tradition** | UK / European social psychology — social identity theory (Tajfel, Turner), discursive psychology (Edwards, Potter), critical-realist social psychology, intergroup relations |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **UK / European social-psychology contribution** — SIT, discursive analysis, critical-realist framings welcomed alongside experimental work.
-- **Consequences of ignoring it**: Pure US individualist redirected to JESP / PSPB.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 4 | 27 article(s) found (OpenAlex keyword search, 2021-2026, 562 total in window; 4.8%) — confirms the journal publishes this at a meaningful rate |
-| Autoethnography | 2 | Occasional in critical-discursive |
-| Theoretical / Conceptual | 4 | SIT / discursive welcomed |
-| Mixed methods | 4 | Common |
-| Meta-analysis | 4 | 5 article(s) found (OpenAlex keyword search, 2021-2026, 562 total in window; 0.9%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Discourse analysis | 5 | Distinctive UK strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | 3 | 27 article(s) found (OpenAlex keyword search, 2021-2026, 562 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 5 article(s) found (OpenAlex keyword search, 2021-2026, 562 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Discourse analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — UK / discursive tradition more open than US APA |
-| **Expected density** | Moderate |
-| **Writing style notes** | Wiley/BPS format; UK social-psychology vocabulary (SIT, discursive, critical-realist) |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from BPS Social Psychology Section + EASP / European social-psychology community. Common demands: "European theoretical engagement?", "Intergroup / discursive framing?", "Methodological openness to qualitative?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | UK / European social psychology — BPS-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed — UK discursive tradition opens space |
-| **Discourse community signals (editorial board)** | BPS / EASP European programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Social identity / Intergroup | Very High | Core (Tajfel / Turner legacy) |
-| Discursive psychology | Very High | Core (Edwards / Potter) |
-| Critical social psychology | Very High | Core |
-| Prejudice / Discrimination | Very High | Core |
-| Collective action | Very High | Core |
-| Cross-national European social-psych | High |
+| Social identity / Intergroup | *(pending)* | |
+| Discursive psychology | *(pending)* | |
+| Critical social psychology | *(pending)* | |
+| Prejudice / Discrimination | *(pending)* | |
+| Collective action | *(pending)* | |
+| Cross-national European social-psych | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; UK ethics norms |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 找不到 BJSP 專屬 AI 政策頁（Wiley journal author-guidelines 頁面回傳 402 付費牆，WebFetch 無法讀取），故以 Wiley 出版社層級的通用 Generative AI Policy 代替，並標註為 publisher-level 而非期刊專屬。Wiley 政策：AI/LLM 不得列為作者或共同作者；若使用生成式 AI 協助撰寫手稿內容，須在 Methods 或 Acknowledgements 揭露使用的工具與方式；純文法/拼字校對工具不在揭露範圍內；審稿人與編輯被禁止將手稿全文或部分上傳至 ChatGPT 等生成式 AI 工具（保密政策）。因為允許有條件使用但要求揭露，且不完全禁止，評為 leniency 3（中間值）；gate=conditional（需揭露，非需事先徵求授權）。
 
@@ -256,39 +233,27 @@ Reviewers from BPS Social Psychology Section + EASP / European social-psychology
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure US individualist social-cognition without UK/European framing
-- AI use without disclosure per Wiley/BPS policy
-- Manuscripts ignoring European social-psychology tradition
+- AI use without disclosure per Wiley policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for UK / European social-psychology tradition. US authors may need broader theoretical engagement.
+*(pending)*
 
 ### Best Suited For
 
-- Social identity theory empirical work
-- Discursive psychology research
-- Critical-realist social-psychology
-- Intergroup relations
-- Collective action
-- Qualitative social-psychology
+*(pending)*
 
 ### Not Recommended For
 
-- Pure US individualist social-cognition (consider JESP, PSPB)
-- Pure psychological measurement (consider J Personality Assessment)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [European Journal of Social Psychology](./european-journal-of-social-psychology.md) | EASP peer; broader European focus |
-| 2 | [Personality and Social Psychology Bulletin](./personality-and-social-psychology-bulletin.md) | If US-friendly reframe possible |
-| 3 | [Journal of Applied Social Psychology](./journal-of-applied-social-psychology.md) | If applied focus |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JPSP as "too critical / discursive," BJSP is the BPS home for UK social psychology.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -301,3 +266,4 @@ Low for UK / European social-psychology tradition. US authors may need broader t
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Wiley/BPS publisher + BPS Social Psychology Section UK / European editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

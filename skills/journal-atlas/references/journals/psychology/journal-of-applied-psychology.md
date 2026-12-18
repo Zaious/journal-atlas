@@ -4,8 +4,9 @@
 
 # Journal of Applied Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 606 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 88% rejection rate in 2023 excluding out-of-scope submissions, 90% including them (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.18 | 2026-12-15 |
@@ -49,10 +50,10 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~2.4 months *(low confidence)* | Per SciRev (n=3 reviews only, small sample); roughly cross-checked by a single fabiaoji.com first-hand author account (~2–2.5 months to a rejection decision, 2021 submission) |
+| **Time to first decision** | 47 days (average; no year stated) ([source](https://www.apa.org/pubs/journals/apl/about), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | 1.6 months to first online, 6.0 months to print (average lag from acceptance, 2023; APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | |
 
 ### Publication Frequency
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized / "masked review" (APA's standard terminology — mutual anonymity: neither author nor reviewer identities are revealed to each other; author-side masking requirements are stated at https://www.apa.org/pubs/journals/apl/submit, reviewer-side default confirmed at https://www.apa.org/pubs/journals/resources/preparing-peer-review) |
+| **Type** | Masked review only ([source](https://www.apa.org/pubs/journals/apl/submit), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): AI use in drafting must be disclosed in the methods section and cited; AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: APC open access is offered for all APA subscription-based journals ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA APC for all subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Research Reports no more than 19 manuscript pages, excluding title page, abstract, references, tables and figures; no numeric cap stated for Feature Articles (limit stated in pages) ([source](https://www.apa.org/pubs/journals/apl/submit), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words, on a separate page ([source](https://www.apa.org/pubs/journals/apl/submit), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,68 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices, editorial board statements, and community-aggregator evidence (apa.org, manusights.com, scirev.org) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — global I/O psychology authorship; cross-cultural workplace studies regularly published (490 articles on "Gender Diversity and Inequality" per OpenAlex) |
-| **Non-Western epistemology openness** | Low-Medium — accepts non-Western data within mainstream I/O framework |
-| **Diversity topic receptiveness** | High — workplace diversity, gender, race × employment papers published with quantitative designs |
-| **Dominant theoretical tradition** | Industrial/organizational psychology — job satisfaction (1,896 articles), emotional intelligence (833), HRD/performance (542), team dynamics (483), psychometric methods |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
+| **Dominant theoretical tradition** | Industrial/organizational psychology — job satisfaction (1,896 articles), emotional intelligence (833), HRD/performance (542), team dynamics (483), psychometric methods (394) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **substantive theoretical advance in I/O psychology**, not just reported effects. Multi-study programmatic packages strongly preferred (manusights.com submission guide 2026-05).
-- **Consequences of ignoring it**: Single-study work faces higher desk-rejection unless framed as Research Notes. Initial editorial decision in 6–10 weeks; full review with revisions 6–15 months total cycle.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** Multi-study programmatic packages strongly preferred — third-party (manusights.com submission guide 2026-05).
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Dominant — controlled studies, field experiments, longitudinal surveys |
-| Qualitative interviews | 1 | Rare in mainstream publication track |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | Accepted when proposing testable I/O theory |
-| Mixed methods | 3 | Accepted with quantitative dominance |
-| Meta-analysis | 5 | Welcomed; PRISMA reporting expected |
-| Psychometric | 5 | Core method (394 articles on psychometric methodologies) |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Psychometric | *(pending)* |  |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA-style formal academic register; I/O psychology vocabulary (job satisfaction, organizational citizenship, transformational leadership, psychological capital); statistical reporting (effect sizes, SEM, multilevel modeling) expected |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the I/O psychology and organizational behavior community — strong representation of APA Division 14 (SIOP — Society for Industrial and Organizational Psychology) faculty and senior practitioners. Expect deep literacy in job satisfaction, emotional intelligence, HRD, team dynamics, leadership theory, and modern statistical methods. Common reviewer demands: "Theoretical contribution beyond effect demonstration?", "Multi-study replication?", "Practical implications for workplace?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | I/O psychology, organizational behavior, psychometrics | https://www.apa.org/pubs/journals/apl |
-| **Reviewer competence variance** | Medium — methodological depth high; variance in non-I/O literature familiarity |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International I/O psychology programs; SIOP affiliations | https://www.apa.org/pubs/journals/apl |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Workplace discrimination | High | Published with quantitative diversity framing |
-| Gender / Sexual harassment at work | High | Strong precedent in recent decade |
-| Mental health workplace | Medium-High | Published with empirical-clinical framing |
-| Burnout / Work-family conflict | High | Core topic |
-| Drug use workplace | Medium | Published with empirical framing |
-| Race × employment | High | Core topic |
-| LGBTQ workplace | Medium-High | Published with minority-stress framing |
+| Workplace discrimination | *(pending)* | |
+| Gender / Sexual harassment at work | *(pending)* | |
+| Mental health workplace | *(pending)* | |
+| Burnout / Work-family conflict | *(pending)* | |
+| Drug use workplace | *(pending)* | |
+| Race × employment | *(pending)* | |
+| LGBTQ workplace | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon — multi-study designs typically require collaboration |
-| **Independent scholar friendliness** | Low — lab/field-equipped programs favored |
-| **Data transparency requirement** | High — open data and preregistration encouraged (APA badges) |
-| **OPSEC compatibility** | Medium — workplace data anonymizable but transparency norms apply |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** APA (publisher-wide, applies to JAP as no journal-specific override found) permits authors to use generative AI for drafting/editing/analysis but requires disclosure of tool, prompts, and iterations (typically in Intro/Methods), and authors must preserve AI output records for possible peer-review/post-publication inquiry. AI cannot be listed as an author; authors bear full responsibility for verifying AI-provided content. Separately, editors/reviewers are barred from entering manuscript material into generative AI tools during peer review (confidentiality rule). No advance-permission gate — disclosure-based, not pre-approval-based, hence gate coded 'conditional' rather than strict yes/no. Policy last updated per page content (page states an August 2025 update); this is the general APA journals policy, not one located specifically on the JAP submission-guidelines page.
 
@@ -256,44 +243,29 @@ Reviewers drawn primarily from the I/O psychology and organizational behavior co
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Single-study designs without strong I/O theoretical justification (community evidence: manusights / community-source review 2026-05)
-- Acceptance rate ~10–15% — highly competitive (community evidence: manusights 2026-05)
-- Pure qualitative submissions without quantitative scaffolding
-- Failure to disclose AI use per APA publisher policy
-- Manuscripts outside I/O psychology scope
+- Single-study designs without strong I/O theoretical justification — third-party (community evidence: manusights / community-source review 2026-05)
+- 88% rejection rate in 2023, excluding out-of-scope submissions (see Metrics > Acceptance Rate)
+- Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-High for qualitative or single-study authors — typically requires complete restructuring. For I/O-aligned multi-study quantitative authors, soft tax is moderate: APA-style formatting, theoretical-advance articulation, engagement with current SIOP literature. Long timeline (6–15 months) is normal and should be planned for.
+*(pending)*
 
 ### Best Suited For
 
-- Multi-study quantitative I/O psychology programs
-- Job satisfaction, emotional intelligence, HRD empirical work
-- Team dynamics and leadership research with novel theoretical contribution
-- Workplace diversity and gender × employment studies
-- Psychometric methodology contributions
-- Meta-analyses of major I/O literatures
+*(pending)*
 
 ### Not Recommended For
 
-- Pure autoethnography or first-person workplace narratives
-- Single-case qualitative analyses
-- Critical management / discursive workplace studies (consider organizational-studies journals)
-- Authors needing rapid turnaround
-- Theoretical papers without empirical test
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Personnel Psychology](./personnel-psychology.md) | Closest I/O peer; Wiley-published; comparable empirical-multistudy paradigm |
-| 2 | [Personality and Social Psychology Bulletin](./personality-and-social-psychology-bulletin.md) | If the work has personality / social-psychology angle beyond workplace |
-| 3 | [Journal of Personality and Social Psychology](./journal-of-personality-and-social-psychology.md) | If the work is more personality-focused than I/O; same APA family |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top general-psychology venue as "too applied / too I/O-focused," J Applied Psych is often a better fit because: it specializes in I/O psychology with deep reviewer-pool expertise; multi-study workplace programs are the journal's native format; and SIOP affiliation provides built-in audience.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -307,3 +279,4 @@ High for qualitative or single-study authors — typically requires complete res
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

@@ -4,8 +4,9 @@
 
 # Health Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 293 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | ~26% (APA Division 38 official 'Summary Report of Division Journal Operations, 2023': 697 manuscripts received, 77 accepted, ~74% rejection rate among decided manuscripts) | 2023 (publisher-issued statistic) |
+| **Acceptance Rate** | Rejection rate 81.0% (journal page; no year stated); 74% rejection rate in 2023 (APA 2023 division journal operations report) ([journal](https://www.apa.org/pubs/journals/hea/about); [APA 2023 report](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.26 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 22 days (average; no year stated) ([source](https://www.apa.org/pubs/journals/hea/about), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | 2.3 months (Online First) / 4.6 months (print) | Publisher-reported, APA Division 38 2023 Journal Operations report |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-masked — reviewers are anonymous to authors, but author identity is visible to reviewers (authors should not attempt to mask their own identifying information). Verified directly on APA's official submission page. Source: https://www.apa.org/pubs/journals/hea/submit (fetched 2026-07-20). |
+| **Type** | Single-masked reviews for manuscripts sent out for external peer review ([source](https://www.apa.org/pubs/journals/hea/submit), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): generative AI use in drafting must be disclosed in the methods section and cited; AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/hea/submit), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/hea/submit |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: green (self-archiving) and gold (APC) open access options ([source](https://www.apa.org/pubs/journals/hea/submit), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA APC for all subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Regular articles 30 pages, meta-analyses 35 pages, brief reports 12 pages (limit stated in pages); viewpoints 1,200 words, or 1,000 words with one table or figure ([source](https://www.apa.org/pubs/journals/hea/submit), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Empirical reports: structured abstract of under 250 words; reviews and commentaries: unstructured, 250 words maximum ([source](https://www.apa.org/pubs/journals/hea/submit), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,80 +148,63 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (apa.org/pubs/journals/hea) and community-aggregator evidence (editage, APA statistics) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international health-psychology authorship |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Very High — health disparities, minority-stress, intersectional health |
-| **Dominant theoretical tradition** | Health psychology + behavioral medicine — health behavior change, chronic illness, stress/coping, intervention research |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **health-psychology contribution** with empirical methodology. EIC Kenneth E. Freedland leads APA Division 38.
-- **Consequences of ignoring it**: Initial editorial evaluation may result in rejection without external peer review (community evidence: apa.org/pubs/journals/hea 2026-05). Average 2–3 months to first decision.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: Initial editorial evaluation may result in rejection without external peer review (community evidence: apa.org/pubs/journals/hea 2026-05).
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core — RCTs, longitudinal |
-| Qualitative interviews | 2 | Mixed-methods only |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With empirical implications |
-| Mixed methods | 4 | Common in health psychology |
-| Meta-analysis | 5 | 67 article(s) found (OpenAlex keyword search, 2021-2026, 966 total in window; 6.9%) — confirms the journal publishes this at a meaningful rate |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 67 article(s) found (OpenAlex keyword search, 2021-2026, 966 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA register; CONSORT for trials; effect-size reporting; behavioral-medicine integration |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from APA Division 38 (Health Psychology) and broader behavioral-medicine community. Single-masked review (community evidence: apa.org 2026-05). Common demands: "Health outcome significance?", "Mechanism?", "Intervention fidelity?", "Disparities consideration?".
+Manuscripts sent out for external peer review receive single-masked reviews (see Policies > Peer Review).
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Health psychology + behavioral medicine | https://www.apa.org/pubs/journals/hea |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | APA Division 38 affiliations |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Chronic illness | Very High | Core |
-| Health behavior change | Very High | Core |
-| Stress / Coping | Very High | Core |
-| Health disparities | Very High | Core |
-| Substance use | High |
-| LGBTQ health | Medium-High |
+| Chronic illness | *(pending)* | |
+| Health behavior change | *(pending)* | |
+| Stress / Coping | *(pending)* | |
+| Health disparities | *(pending)* | |
+| Substance use | *(pending)* | |
+| LGBTQ health | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium — health data anonymization strict |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** This is an APA-wide policy applied across all APA journals (not Health Psychology-specific). Authors MAY use generative AI (e.g., for editing, idea generation, coding/analysis support) but MUST disclose the specific tool and how it was used (typically in the Methods or an equivalent section), and must verify all AI-generated content/citations against original sources. AI cannot be listed as an author. No prior editorial permission is required before use, but editors may request additional documentation during review (hence 'conditional' gate rather than a flat yes). Separately, reviewers/editors are explicitly barred from entering submitted manuscript text into AI tools, citing confidentiality.
 
@@ -252,40 +236,27 @@ Reviewers from APA Division 38 (Health Psychology) and broader behavioral-medici
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without health-psychology framing
-- Pure qualitative without mixed-methods backing
-- AI use without disclosure per APA policy
+- AI use without disclosure per APA policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for health-psychology empirical authors. Moderate for adjacent psychology — requires health-outcome framing. 2–3 month decision cycle is reasonable.
+*(pending)*
 
 ### Best Suited For
 
-- Chronic illness management research
-- Health behavior change studies
-- Stress / coping research
-- Health disparities work
-- Behavioral medicine RCTs
-- Meta-analyses of health-intervention literatures
+*(pending)*
 
 ### Not Recommended For
 
-- Pure clinical psychology (consider JCCP)
-- Pure autoethnography
-- Theoretical-only without empirical test
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Consulting and Clinical Psychology](./journal-of-consulting-and-clinical-psychology.md) | If treatment-focused; APA family |
-| 2 | [Journal of Occupational Health Psychology](./journal-of-occupational-health-psychology.md) | If workplace-health focused; APA family |
-| 3 | *(Journal of Behavioral Medicine — community contribution welcome to map fallback)* | If behavioral-medicine specialty |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top behavioral-medicine venue as "too psychology-focused," Health Psychology is often a better fit — APA Division 38 audience, behavior-change frameworks native.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -300,3 +271,4 @@ Low for health-psychology empirical authors. Moderate for adjacent psychology �
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from publisher (apa.org/pubs/journals/hea) + APA Division 38 domain knowledge (web search 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

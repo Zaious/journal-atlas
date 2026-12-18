@@ -4,8 +4,9 @@
 
 # Contemporary Educational Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 23 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology), read 2026-12-18) | |
 | **Time to first review** | ~4.4 months avg (17.3 weeks in latest logged case) | Per SciRev self-reported data (n=2 reviews only) — low confidence, small sample |
 | **Time to acceptance (total)** | ~7.7 months (accepted case) | Per SciRev self-reported data (n=2 reviews, average 2.5 review rounds) — low confidence, single data point |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double anonymized (double-blind) — confirmed via journal's own Guide for Authors on ScienceDirect (verified 2026-07-20): minimum two independent reviewers assess submissions; editors make final decision |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in manuscript preparation on submission ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology/publish/guide-for-authors), read 2026-12-18) |
+| **Source URL** | https://www.sciencedirect.com/journal/contemporary-educational-psychology/publish/guide-for-authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $4050 |
+| **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,030 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Not more than 37 double-spaced pages including title page, abstract, references, tables, figures and notes; multi-study or qualitative manuscripts may exceed 37 but should generally not exceed 52 (limit stated in pages) ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Elsevier publisher pages and domain knowledge of educational-psychology editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High |
-| **Dominant theoretical tradition** | Contemporary educational psychology — motivation theory (achievement goals, self-determination), self-regulated learning, cognitive load theory, instructional design, achievement emotions, technology-enhanced learning |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **contemporary educational psychology contribution** — current theoretical advances in learning, motivation, instruction, or assessment.
-- **Consequences of ignoring it**: Pure educational research without psychology theory redirected to AERA journals.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 2 | Mixed-methods only |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With empirical evidence |
-| Mixed methods | 4 | Common in educational psychology |
-| Meta-analysis | 4 | 6 article(s) found (OpenAlex keyword search, 2021-2026, 358 total in window; 1.7%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Longitudinal classroom studies | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 6 article(s) found (OpenAlex keyword search, 2021-2026, 358 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Longitudinal classroom studies | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Elsevier format; educational psychology vocabulary (achievement goals, SRL, cognitive load); multilevel modeling for nested classroom data |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from educational-psychology research community — APA Division 15 / AERA Division C overlaps. Common demands: "Theoretical contribution to educational psychology?", "Ecological validity in classroom?", "Practical implications for instruction?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Educational psychology — Elsevier flagship for contemporary motivation / SRL / instruction |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International educational-psychology programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Motivation / Achievement goals | Very High | Core |
-| Self-regulated learning | Very High | Core |
-| Cognitive load theory | Very High | Core |
-| Instructional design | Very High | Core |
-| Achievement emotions | Very High | Core |
-| Technology-enhanced learning | Very High | Core |
-| Educational equity | High |
+| Motivation / Achievement goals | *(pending)* | |
+| Self-regulated learning | *(pending)* | |
+| Cognitive load theory | *(pending)* | |
+| Instructional design | *(pending)* | |
+| Achievement emotions | *(pending)* | |
+| Technology-enhanced learning | *(pending)* | |
+| Educational equity | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; school approvals required |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** publisher-level (Elsevier) policy, not journal-specific: authors may use generative AI tools in a limited, supportive way during manuscript preparation but must disclose use (tool name, purpose, extent of oversight) in a mandatory 'Declaration of Generative AI and AI-assisted technologies' statement placed above references; grammar/spelling checks are exempt from disclosure; AI may NOT be listed as an author; AI must not be used to create/alter images (exception: if AI is part of the research design/methods itself, which must then be described in the methods section). No Contemporary-Educational-Psychology-specific AI clause was found beyond this Elsevier-wide policy referenced from the journal's guide-for-authors page (that page itself returned HTTP 403 on fetch, so this is inferred as applying via Elsevier's standard journal template, not confirmed word-for-word on the CEP page).
 
@@ -252,41 +229,27 @@ Reviewers from educational-psychology research community — APA Division 15 / A
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without educational-psychology framing
-- AI use without disclosure per Elsevier policy
-- Pure educational research without psychology theory
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for educational-psychology tradition authors. 24-month AAM embargo on subscription path.
+*(pending)*
 
 ### Best Suited For
 
-- Motivation theory empirical research (achievement goals, SDT)
-- Self-regulated learning studies
-- Cognitive load and instructional design
-- Achievement emotions research
-- Technology-enhanced learning empirical work
-- Multilevel classroom designs
-- Educational psychology meta-analyses
+*(pending)*
 
 ### Not Recommended For
 
-- Pure educational research without psychology theory (consider AERA journals)
-- Pure qualitative work
-- Pure clinical / counseling psychology
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Educational Psychology](./journal-of-educational-psychology.md) | APA flagship for educational psychology |
-| 2 | [Educational Psychology Review](./educational-psychology-review.md) | If reframed as integrative review; Springer |
-| 3 | [British Journal of Educational Psychology](./british-journal-of-educational-psychology.md) | BPS-affiliated; UK educational psychology |
-
-**Reverse direction** *(optional)*: If your paper was rejected from J Edu Psych as "good but not flagship-level," Contemporary Educational Psychology is the Elsevier peer.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -301,3 +264,4 @@ Low for educational-psychology tradition authors. 24-month AAM embargo on subscr
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Elsevier publisher + educational-psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

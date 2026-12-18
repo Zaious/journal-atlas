@@ -4,8 +4,9 @@
 
 # Applied Cognitive Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 178 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 18% (journal page; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/10990720), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.58 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 7 days (median, submission to first decision; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/10990720), read 2026-12-18) | |
 | **Time to first review** | ~2.7 months (~11.7 weeks) | AI-research: based on 1 SciRev self-reported case (n=1); not representative of journal norm |
 | **Time to acceptance (total)** | ~7.6 months (incl. 2 review rounds) | AI-research: based on 1 SciRev self-reported case (n=1); not representative of journal norm |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Wiley default — varies by journal) |
+| **Type** | Double-blind peer review ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
 | **Reviewer reports published?** | No (per Wiley default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
 | **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Wiley AI policy: generative AI use must be disclosed. AI cannot be listed as author. AI-generated images prohibited unless AI is research method itself. Authors retain responsibility for content. |
-| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/ai-policy.html |
+| **Summary** | Publisher-wide (Wiley): authors must disclose the use of AI technologies when submitting to a Wiley journal ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
+| **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $2630 |
+| **Model** | Hybrid: optional open access ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/FundedAccess.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 if open access is chosen (journal page); the Wiley APC list updated 12 October 2026 gives USD 3,040 / GBP 2,020 / EUR 2,520 ([journal](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/FundedAccess.html); [Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Full-length articles normally not more than 8,500 words of main text, excluding references, abstract, tables and figures ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/forauthors.html), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Up to 150 words for all articles ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Wiley publisher pages and domain knowledge of applied cognitive psychology editorial culture (SARMAC). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Applied cognitive psychology — eyewitness memory, autobiographical memory, false memory, applied attention, real-world cognition, forensic cognition, cognitive aging applications |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **applied cognitive psychology contribution** — real-world relevance to memory, attention, judgment, or applied cognition.
-- **Consequences of ignoring it**: Pure basic cognitive work redirected to JEP family or Cognition.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 2 | Mixed-methods only |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With applied implications |
-| Mixed methods | 3 | Common in eyewitness research |
-| Meta-analysis | 4 | 5 article(s) found (OpenAlex keyword search, 2021-2026, 689 total in window; 0.7%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Field experiments | 5 | Distinctive strength (eyewitness, courtroom, classroom) |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 5 article(s) found (OpenAlex keyword search, 2021-2026, 689 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Field experiments | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Wiley format; applied cognitive psychology vocabulary; practical implications emphasized |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from SARMAC (Society for Applied Research in Memory and Cognition) and applied cognition community. Common demands: "Real-world applicability?", "Ecological validity?", "Practical implications?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Applied cognitive psychology — SARMAC-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | International applied-cognitive programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Eyewitness memory | Very High | Core (Loftus tradition) |
-| Autobiographical memory | Very High | Core |
-| False memory | Very High | Core |
-| Forensic cognition | Very High | Core |
-| Cognitive aging applications | High |
-| Educational cognition | High |
+| Eyewitness memory | *(pending)* | |
+| Autobiographical memory | *(pending)* | |
+| False memory | *(pending)* | |
+| Forensic cognition | *(pending)* | |
+| Cognitive aging applications | *(pending)* | |
+| Educational cognition | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 無期刊專屬 AI 政策頁；沿用 Wiley 出版社通用政策：允許生成式 AI 協助語言潤飾、結構調整、構思發想、文獻檢索,但禁止列為作者、禁止用於生成/變造圖像與原始數據、禁止生成未經查證的內容(如摘要/結果/結論);要求投稿時揭露 AI 工具使用情形(cover letter + 揭露附錄)。
 
@@ -253,40 +230,27 @@ Reviewers from SARMAC (Society for Applied Research in Memory and Cognition) and
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without applied cognitive contribution
-- AI use without disclosure per Wiley policy
-- Pure basic cognitive psychology without real-world relevance
+- AI use without disclosure per Wiley policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for applied cognitive tradition authors.
+*(pending)*
 
 ### Best Suited For
 
-- Eyewitness memory research
-- Autobiographical and false memory studies
-- Forensic cognition empirical work
-- Applied attention research
-- Cognitive aging applications
-- Educational cognition studies
+*(pending)*
 
 ### Not Recommended For
 
-- Pure basic cognitive psychology (consider JEP family, Cognition)
-- Pure cognitive neuroscience (consider JoCN)
-- Pure clinical psychology
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Experimental Psychology Learning Memory and Cognition](../cognitive-science/journal-of-experimental-psychology-learning-memory-and-cognition.md) | If basic cognitive reframing; APA |
-| 2 | [Cognitive Psychology](../cognitive-science/cognitive-psychology.md) | If theoretical-cognitive contribution; Elsevier |
-| 3 | [Memory & Cognition](../psychology/memory-and-cognition.md) | Psychonomic Society peer |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JEP:LMC as "too applied," ACP is the Wiley SARMAC-affiliated home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -299,3 +263,4 @@ Low for applied cognitive tradition authors.
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + SARMAC applied cognitive psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

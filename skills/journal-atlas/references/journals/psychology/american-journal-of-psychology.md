@@ -4,8 +4,9 @@
 
 # The American Journal of Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per UIP default) |
+| **Type** | Double-blind: the manuscript file should be free of author information ([source](http://www.press.uillinois.edu/journals/ajp.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows UIP publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows University of Illinois Press publisher AI policy: disclosure required; AI cannot be listed as author. |
+| **Summary** | Publisher-wide (University of Illinois Press): authors must disclose any use of generative AI to their editors; AI tools do not qualify as authors ([source](https://www.press.uillinois.edu/about/ai_policy.html), read 2026-12-18) |
 | **Source URL** | https://www.press.uillinois.edu/about/ai_policy.html |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Subscription; no open access option stated on the journal page ([source](http://www.press.uillinois.edu/journals/ajp.html), read 2026-12-18) |
+| **APC (if OA chosen)** | No cost to submit; no APC stated on the journal page ([source](http://www.press.uillinois.edu/journals/ajp.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words, followed by three to six keywords ([source](http://www.press.uillinois.edu/journals/ajp.html), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,79 +148,65 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher metadata (University of Illinois Press) and historical-context inference gathered 2026-05. The American Journal of Psychology has a long history (founded 1887) but limited recent web-search yield on operational practices. **Lower-confidence entry**: deep evidence harvest not done; encourage community fill via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium *(community estimate — long-running US-anchored venue)* |
-| **Non-Western epistemology openness** | Low-Medium *(community estimate)* |
-| **Diversity topic receptiveness** | Medium *(community estimate)* |
-| **Dominant theoretical tradition** | Traditional / classical experimental psychology — visual perception (426 articles), color perception (423), memory processes (418), academic/historical perspectives (976) per OpenAlex; long-running classical-psychology venue since 1887 |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
+| **Dominant theoretical tradition** | Traditional / classical experimental psychology — visual perception (426 articles), color perception (423), memory processes (418), academic/historical perspectives (976) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must engage **classical experimental psychology** — perception, memory, learning, color/visual processing, historical perspectives on psychology. Modern social/clinical psychology submissions may be redirected.
-- **Consequences of ignoring it**: Topic mismatch likely results in editorial redirect rather than full peer review.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Classical experimental psychology core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | Historical / theoretical psychology accepted |
-| Mixed methods | 2 | Accepted with quantitative dominance |
-| Meta-analysis | 3 | Welcomed |
-| Historical / Conceptual | 4 | Distinctive AJP strength (976 articles on academic/historical perspectives) |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Historical / Conceptual | *(pending)* |  |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 *(community estimate)* |
-| **Expected density** | Low |
-| **Writing style notes** | Traditional academic register; classical-experimental-psychology vocabulary; University of Illinois Press conventions |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewer pool likely composed of senior scholars in classical experimental psychology and history of psychology. 2-year citedness 0.32 (relatively low for h-index 346) suggests older citation accumulation rather than current high-volume citation churn — reviewer pool likely emphasizes traditional methodology over open-science frontier. Common reviewer demands likely focused on methodological rigor in classical traditions.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Classical experimental psychology, history of psychology | OpenAlex top topics |
-| **Reviewer competence variance** | Medium *(community estimate)* |
-| **Quantitative mindset bias on qualitative work?** | Yes *(community estimate)* |
-| **Discourse community signals (editorial board)** | University of Illinois Press; long-history venue | *(community contribution welcome to specify editorial composition)* |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Classical perception research | Very High | Core topic |
-| Memory research | Very High | Core topic (418 articles) |
-| History of psychology | Very High | Core topic (976 articles) |
+| Classical perception research | *(pending)* | |
+| Memory research | *(pending)* |  |
+| History of psychology | *(pending)* |  |
 | *(other topics — community contribution welcome)* | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Common — classical experimental work often single-authored |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium *(community estimate)* |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **1/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **1/5**.
 
 **AI-research finding (policy):** 查無此刊或其出版社(University of Illinois Press／Scholarly Publishing Collective／Scholastica投稿系統)公開發布的AI/生成式AI使用政策頁面。UI Press官方投稿頁與Scholastica「For Authors」頁均只列出APA第7版格式、雙盲審稿、題頁匿名化等要求,未提及AI/ChatGPT使用規範。
 
@@ -252,42 +239,27 @@ Reviewer pool likely composed of senior scholars in classical experimental psych
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Modern social / clinical psychology submissions misaligned with classical-experimental scope
-- Pure qualitative submissions
-- Failure to disclose AI use
-- *(community contribution welcome to specify additional Hard Blockers from submission experience)*
+*(pending)*
 
 ### Soft Tax
 
-*(community estimate)* — likely low for classical-experimental tradition authors. Long publication history suggests traditional review cycle; specific timeline data not widely available.
+*(pending)*
 
 ### Best Suited For
 
-- Classical experimental psychology empirical studies
-- Visual perception and color perception research
-- Memory processes research
-- History of psychology / academic perspectives papers
-- Traditional psychophysics and perception research
-- Authors comfortable with University of Illinois Press classical-psychology venue
+*(pending)*
 
 ### Not Recommended For
 
-- Modern social or clinical psychology (consider JPSP, JCCP)
-- Pure qualitative work
-- Authors needing rapid turnaround or high citation impact (2-yr citedness 0.32)
-- Critical / decolonial psychology
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Experimental Psychology General](../cognitive-science/journal-of-experimental-psychology-general.md) | If the work is general-experimental psychology with broader implications |
-| 2 | [Cognition](../cognitive-science/cognition.md) | If the work has theoretical-cognitive advance |
-| 3 | [Review of General Psychology](./review-of-general-psychology.md) | If the work is integrative-historical psychology |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top experimental-psychology venue as "too historical / too classical," The American Journal of Psychology is often a better fit because: it has 130+ years of classical-experimental tradition; history-of-psychology pieces are a distinctive strength; and the venue prestige (h-index 346) provides a traditional-psychology citation outlet.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -301,3 +273,4 @@ Reviewer pool likely composed of senior scholars in classical experimental psych
 | 2026-05-16 | Soft Metadata filled at Tier 2 — limited evidence per community-source review (deep-search not done for this venue); community contribution especially welcome | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

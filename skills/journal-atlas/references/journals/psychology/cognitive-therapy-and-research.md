@@ -4,8 +4,9 @@
 
 # Cognitive Therapy and Research
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 206 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 24% — third-party (CountryOfPapers; year not stated) ([source](https://countryofpapers.com/journal/cognitive-therapy-and-research), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.23 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 3 days (median, submission to first decision) ([source](https://link.springer.com/journal/10608), read 2026-12-18) | |
 | **Time to first review** | ~2.0 months (AI-research estimate) | SciRev n=2 sample only (scirev.org/journal/cognitive-therapy-and-research) — not statistically representative; average 2.0 review rounds per submission. |
 | **Time to acceptance (total)** | ~3.1 months (AI-research estimate) | SciRev n=2 sample only (scirev.org/journal/cognitive-therapy-and-research) — not statistically representative; total processing time including multiple review rounds. |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Springer default — varies by journal) |
+| **Type** | Blind review: the journal does only blind reviews ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Springer default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Springer Nature publisher default) |
 | **Explicit permission gate?** | No pre-approval required — disclosure is conditional on use type (content-affecting AI use must be disclosed; AI-assisted language polishing alone is exempt) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows Springer Nature AI policy: LLMs/AI tools cannot satisfy authorship criteria. AI use must be disclosed in Materials/Methods or Acknowledgments. |
-| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence-(ai)/25428500 |
+| **Summary** | Journal's own: LLM use should be documented in the Methods section; AI-assisted copy editing does not need to be declared ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
+| **Source URL** | https://link.springer.com/journal/10608/submission-guidelines |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3590 |
+| **Model** | Hybrid (Springer Nature Open Choice) ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,090 — third-party (PeerQuantis, OpenAlex listed APC) ([source](https://peerquantis.org/journals/cognitive-therapy-and-research), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Structured, 150 to 250 words (another section of the same guidelines says preferably about 100–200 words) ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Springer publisher pages and domain knowledge of CBT research editorial culture (ABCT / EABCT). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High |
-| **Dominant theoretical tradition** | Cognitive-behavioral therapy research — Beck's cognitive model, CBT outcome, cognitive processes in psychopathology, third-wave CBT (ACT, DBT, MBCT), mechanism-of-change |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **cognitive / behavioral therapy contribution** — outcome, process, mechanism, or theoretical advance in CBT framework.
-- **Consequences of ignoring it**: Non-CBT clinical work redirected to JCCP or J Psychopathology.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With empirical evidence |
-| Mixed methods | 2 | Quant-dominant |
-| Meta-analysis | 5 | 24 article(s) found (OpenAlex keyword search, 2021-2026, 511 total in window; 4.7%) — confirms the journal publishes this at a meaningful rate |
-| Treatment RCT | 5 | Core method |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 24 article(s) found (OpenAlex keyword search, 2021-2026, 511 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Treatment RCT | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal clinical-research register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Springer clinical format; CBT vocabulary; CONSORT for trials |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from CBT research community — ABCT (Association for Behavioral and Cognitive Therapies), EABCT international networks. Common demands: "Mechanism specification?", "CBT theoretical fidelity?", "Clinical significance?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | CBT research — Springer flagship |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | ABCT / EABCT-affiliated programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Anxiety / Depression CBT | Very High | Core |
-| Cognitive mechanisms | Very High | Core |
-| CBT outcome trials | Very High | Core |
-| Third-wave CBT (ACT/DBT/MBCT) | Very High | Core |
-| OCD / PTSD CBT | Very High | Core |
-| Eating disorder CBT | High |
+| Anxiety / Depression CBT | *(pending)* | |
+| Cognitive mechanisms | *(pending)* | |
+| CBT outcome trials | *(pending)* | |
+| Third-wave CBT (ACT/DBT/MBCT) | *(pending)* | |
+| OCD / PTSD CBT | *(pending)* | |
+| Eating disorder CBT | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium — clinical data anonymization rigorous |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 採用 Springer Nature 通用 AI 政策(非期刊專屬客製條款):LLM(如 ChatGPT)不符合作者資格認定,因其無法承擔問責。使用 LLM 需在 Methods 段落(或適當替代處)揭露。「AI 輔助文字潤色」(僅改善可讀性/文法/拼字/語氣,不變更內容)免揭露。生成式 AI 圖像/影片原則禁止發表,僅有限例外(內容本身即關於 AI 主題)需個案審查。此為 Springer 集團共通政策,非本刊獨有條款,故信心中等。
 
@@ -253,41 +230,27 @@ Reviewers from CBT research community — ABCT (Association for Behavioral and C
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Non-CBT clinical work
-- AI use without disclosure per Springer policy
-- Insufficient mechanism / theoretical specification
+- LLM use not documented in the Methods section, as the journal's guidelines require (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for CBT research tradition authors.
+*(pending)*
 
 ### Best Suited For
 
-- CBT outcome trials
-- Cognitive mechanism research in anxiety / depression / OCD / PTSD
-- Third-wave CBT empirical work (ACT, DBT, MBCT)
-- Mechanism-of-change studies
-- CBT meta-analyses
-- Theoretical CBT contributions with empirical test
+*(pending)*
 
 ### Not Recommended For
 
-- Non-CBT psychotherapy (consider JCCP)
-- Pure psychopathology mechanism without therapy (consider J Psychopathology)
-- Pure qualitative work
-- Pure cognitive psychology
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Consulting and Clinical Psychology](./journal-of-consulting-and-clinical-psychology.md) | APA flagship for broader treatment outcome |
-| 2 | [Clinical Psychology Review](./clinical-psychology-review.md) | If reframed as systematic review; Elsevier |
-| 3 | [Journal of Psychopathology and Clinical Science](./journal-of-psychopathology-and-clinical-science.md) | If mechanism-focused without therapy |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JCCP as "too CBT-specific," CTR is the Springer ABCT-affiliated home for CBT research.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +265,4 @@ Low for CBT research tradition authors.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Springer publisher + ABCT / EABCT CBT research editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

@@ -42,12 +42,12 @@ coverage** percentage alongside its score:
 
 Measured 2026-11-25 with `python skills/journal-atlas/scripts/coverage_by_tier.py` (median over entries, range in brackets):
 
-- **<!--n:estimated-->149<!--/n--> Estimated entries: 100% (55–100).** A family-level estimate fills nearly every
+- **<!--n:estimated-->123<!--/n--> Estimated entries: 100% (55–100).** A family-level estimate fills nearly every
   dimension, so these look fully covered. The estimate is not per-journal evidence: see *What the tier names
   do not mean* in the [README's Tier System](../README.md#tier-system).
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 75% (45–100).** Their claims cite sources; where no source was found
   the field stays blank, so a Sourced entry can be less covered than an Estimated one.
-- **<!--n:ai-->236<!--/n--> AI-Researched entries: 40% (40–90).** These are missing the same four
+- **<!--n:ai-->262<!--/n--> AI-Researched entries: 40% (40–90).** These are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See

@@ -4,8 +4,9 @@
 
 # European Journal of Personality
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0890-2070 |
 | **ISSN (Online)** | 1099-0984 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www3.interscience.wiley.com/journal/4494/home |
+| **URL** | https://journals.sagepub.com/home/erp |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | GB |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 175 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | ~12% (implied by journal's self-reported ~88% overall rejection rate — low confidence, publisher self-report obtained via WebSearch summary, original page 402-blocked, not independently verified; see Soft Metadata > AI-Research Notes) | 2026-07-13 (AI-research pass) |
+| **Acceptance Rate** | 18.0% (previous calendar year) ([source](https://journals.sagepub.com/metrics/erp), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | ~55% (journal self-report via WebSearch summary of publisher "For Authors" page; original page blocked by 402 paywall, not independently verified — see Soft Metadata > AI-Research Notes) | 2026-07-13 (AI-research pass) |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.91 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~20 days (avg., all manuscripts); ~40 days for manuscripts sent to external review | Journal self-report via WebSearch summary (original page 402-blocked, not independently verified) — low confidence, see Soft Metadata > AI-Research Notes |
+| **Time to first decision** | 10 days (median, submission to first decision, previous 12 months); a 2018 editorial gave a mean of around 20 days ([SAGE metrics](https://journals.sagepub.com/metrics/erp); [2018 editorial](https://eapp.org/wp-content/uploads/2018/05/eapp_editorial_2018.pdf), read 2026-12-18) | |
 | **Time to first review** | ~44–64 days (Chinese journal-aggregator sites, e.g. fabiao.com); SciRev (n=1 review): ~1.4 months (~6 weeks) for first review round | Small sample / secondary sources — low confidence, see Soft Metadata > AI-Research Notes |
 | **Time to acceptance (total)** | ~54–82 days (Chinese journal-aggregator sites); SciRev (n=1 review): ~1.5 months total handling time to accepted manuscripts | Small sample / secondary sources — low confidence, see Soft Metadata > AI-Research Notes |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per SAGE default; 經 SAGE 官方投稿頁逐字確認「reviewers' and authors' names are withheld from each other」，即雙向互相匿名) — 另設 **Registered Reports** 軌道(自2018年正式上線：研究提案含理論/實證背景、假設與前導資料，於資料蒐集前送審，接受後不論結果保證刊登)及 **streamlined review** 選項(可檢附前一投稿期刊之決定信與審查意見作為補充材料，供編輯評估是否減少或免除新一輪外審) |
+| **Type** | Anonymized: the reviewers' and authors' names are withheld from each other; the page's key-information box says "All identities visible" (conflict on the page) ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — SAGE has cascade for some title families)* |
 | **Reviewer reports published?** | No (per SAGE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows SAGE publisher default) |
 | **Explicit permission gate?** | No — disclosure-based (conditional：揭露為強制義務，但非「需先取得許可」的許可制；SAGE 明文表示僅因已揭露之 AI 使用不會導致拒稿) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows SAGE publisher AI policy (2026-07-20 逐字核對 sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy 原始頁面確認)：投稿時須揭露會產出內容之 GenAI 工具使用；僅用於語言/文法/結構潤飾之輔助型 AI 工具不需揭露；AI 不得列為作者；作者對所有 AI 產出內容(含引用)之正確性負完全責任；僅因已揭露的 AI 使用本身不構成拒稿理由。 |
+| **Summary** | Publisher-wide (SAGE): AI cannot be an author; AI uses that materially influence the work should be disclosed on the title page and in the main manuscript; minor language or formatting help does not normally need disclosure ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-18) |
 | **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: charged only for open access articles — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/european-journal-of-personality-08902070.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,900 — third-party (OpenAlex figure via JournalCompass) ([source](https://journalcompass.com/en/journals/european-journal-of-personality-08902070.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Regular empirical articles not more than 10,000 words; multi-study articles, theoretical articles and meta-analyses not more than 12,500 words; replications not more than 5,000 words ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Up to 200 words ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from SAGE/EAPP publisher pages and domain knowledge of European Association of Personality Psychology editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Very High — EAPP European tradition |
-| **Non-Western epistemology openness** | Medium-High |
-| **Diversity topic receptiveness** | High |
-| **Dominant theoretical tradition** | European personality psychology — Big Five / HEXACO with European cross-cultural validation, personality process, dynamic personality (within-person variability), self-regulation, person-environment fit |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **personality research with European theoretical / methodological emphasis** — EAPP-affiliated; tradition values dynamic / process / within-person designs.
-- **Consequences of ignoring it**: Pure US-style trait research without process emphasis redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 2 | Rare |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 4 | EAPP welcomes theoretical |
-| Mixed methods | 3 | Accepted |
-| Meta-analysis | 4 | 12 article(s) found (OpenAlex keyword search, 2021-2026, 256 total in window; 4.7%) — confirms the journal publishes this at a meaningful rate |
-| ESM / Diary / Within-person | 5 | Distinctive European strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 12 article(s) found (OpenAlex keyword search, 2021-2026, 256 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| ESM / Diary / Within-person | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | SAGE/EAPP format; European personality vocabulary; multilevel modeling for within-person designs |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from EAPP and broader European personality research community. Common demands: "Within-person / process focus?", "Cross-cultural validation?", "European theoretical engagement?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | European personality — EAPP-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | EAPP European programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Big Five / HEXACO | Very High | Core |
-| Dynamic personality / Within-person | Very High | Core (distinctive European emphasis) |
-| Self-regulation | Very High | Core |
-| Person-environment fit | Very High | Core |
-| ESM / Diary designs | Very High | Core |
-| Cross-cultural personality | High |
+| Big Five / HEXACO | *(pending)* | |
+| Dynamic personality / Within-person | *(pending)* | |
+| Self-regulation | *(pending)* | |
+| Person-environment fit | *(pending)* | |
+| ESM / Diary designs | *(pending)* | |
+| Cross-cultural personality | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 發表方為 SAGE(EJP 現由 SAGE 出版,原 Wiley)。依 SAGE 通用 AI 政策(EJP 未見期刊專屬 AI 政策頁,套用 SAGE 通則):AI 聊天機器人(如 ChatGPT)不得列為作者;若使用生成式 AI 產出文字/圖表/資料摘要等內容,須揭露所用模型與用途(建議寫在 Methods 或 Acknowledgements);作者對 AI 產出內容之正確性、原創性負全責;僅用於語言潤飾/文法/結構改善者可不揭露;僅因使用 AI 不會被直接拒稿。因此判定為「有條件許可」(conditional gate=需揭露,非全面禁止亦非完全自由)。leniency 給 3(可用但要揭露,非全開放)。未能直接抓到 EJP 專屬 AI 政策子頁(嘗試 journals.sagepub.com/page/erp/chatgpt_and_generativeaipolicy 回傳 404),故 signal_quality 偏低,屬 publisher-level 政策推論,非期刊逐字頁面。
 
@@ -255,40 +232,27 @@ Reviewers from EAPP and broader European personality research community. Common 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure US-style trait research without European framing
-- AI use without disclosure per SAGE policy
-- Pure qualitative without process emphasis
+- Material AI use not disclosed, per SAGE policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for EAPP-tradition / within-person designs.
+*(pending)*
 
 ### Best Suited For
 
-- Within-person personality dynamics
-- ESM / diary personality designs
-- Self-regulation empirical work
-- Person-environment fit research
-- Cross-cultural personality validation
-- European personality-process research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure US trait psychology (consider J Personality, PAID)
-- Pure social psychology
-- Pure qualitative
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Personality](./journal-of-personality.md) | Wiley peer; broader personality |
-| 2 | [Journal of Research in Personality](./journal-of-research-in-personality.md) | Elsevier peer; ARP US-affiliated |
-| 3 | [Personality and Individual Differences](./personality-and-individual-differences.md) | Elsevier peer; ISSID |
-
-**Reverse direction** *(optional)*: If your paper was rejected from J Personality as "too European / within-person," EJP is the SAGE EAPP-affiliated home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +266,4 @@ Low for EAPP-tradition / within-person designs.
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from SAGE/EAPP publisher + European personality psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

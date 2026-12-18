@@ -5,10 +5,11 @@
 # Journal of Abnormal Child Psychology
 
 > [!CAUTION]
-> **Publication status:** Appears to have ceased publication — OpenAlex records **no publications since 2020** (checked 2026-07-30, ISSN 0091-0627). This entry is retained for historical reference and for rejection-fallback context, but **should not be recommended as a live submission target**. Renamed **Research on Child and Adolescent Psychopathology** from volume 49(1), January 2021 (Springer). If this is an OpenAlex indexing gap rather than a real closure, please open an issue (see [docs/GOVERNANCE.md](../../../../../docs/GOVERNANCE.md)).
+> **Publication status:** Appears to have ceased publication — OpenAlex records **no publications since 2020** (checked 2026-07-30, ISSN 0091-0627). This entry is retained for historical reference and for rejection-fallback context, but **should not be recommended as a live submission target**. The Springer journal page now carries the title **Research on Child and Adolescent Psychopathology** and describes it as "previously known as the Journal of Abnormal Child Psychology" (see Identity). If this is an OpenAlex indexing gap rather than a real closure, please open an issue (see [docs/GOVERNANCE.md](../../../../../docs/GOVERNANCE.md)).
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -24,6 +25,7 @@
 | **ISSN (Online)** | 1573-2835 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
 | **URL** | http://www.springer.com/10802 |
+| **Title history** | Research on Child and Adolescent Psychopathology is the title on the Springer journal page, which describes the journal as "previously known as the Journal of Abnormal Child Psychology" ([source](https://link.springer.com/journal/10802), read 2026-12-18) |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | NL |
@@ -150,82 +152,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Springer publisher pages and domain knowledge of child clinical-psychology editorial culture. **Note**: Journal renamed to *Research on Child and Adolescent Psychopathology* in 2021 (anti-stigma editorial alignment with broader field shift). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — child mental health diversity, cultural psychopathology |
-| **Dominant theoretical tradition** | Child / adolescent clinical psychology — psychopathology mechanism, developmental psychopathology, family-systems clinical research |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **child / adolescent psychopathology contribution** with empirical mechanism or treatment focus. Anti-stigma framing aligns with 2021 rename.
-- **Consequences of ignoring it**: Manuscripts redirected to JCPP, Dev Psych, or JCCP if scope mismatch.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 2 | Mixed-methods only |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With mechanism focus |
-| Mixed methods | 3 | Common in child clinical |
-| Meta-analysis | 5 | Welcomed |
-| Longitudinal designs | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Longitudinal designs | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Springer clinical-research format; child clinical-psychology vocabulary; DSM-5-TR / ICD-11 diagnostic terms; mechanism-process framing |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from child / adolescent clinical-psychology community — Society of Clinical Child and Adolescent Psychology (APA Division 53) network. Common demands: "Mechanism specificity?", "Developmental trajectory?", "Treatment fidelity for intervention work?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Child / adolescent psychopathology — developmental clinical research |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International child clinical-psychology programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Child / Adolescent psychopathology | Very High | Core |
-| Externalizing / Internalizing disorders | Very High | Core |
-| ADHD / Conduct disorders | Very High | Core |
-| Anxiety / Depression (child) | Very High | Core |
-| Trauma / Abuse (child) | Very High | Standard reporting required |
-| Family / Parenting × child psychopathology | Very High | Core |
-| LGBTQ youth mental health | Medium-High |
+| Child / Adolescent psychopathology | *(pending)* | |
+| Externalizing / Internalizing disorders | *(pending)* | |
+| ADHD / Conduct disorders | *(pending)* | |
+| Anxiety / Depression (child) | *(pending)* | |
+| Trauma / Abuse (child) | *(pending)* | |
+| Family / Parenting × child psychopathology | *(pending)* | |
+| LGBTQ youth mental health | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; child-protection protocols |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium — child-clinical data anonymization rigorous |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** This is Springer Nature's standard publisher-wide AI policy applied to journal 10802 (no journal-specific AI clause found). LLMs do not qualify as authors. Substantive LLM use (e.g. drafting content) must be disclosed in the Methods section (or a suitable alternative section). 'AI-assisted copy editing' (grammar/style/readability polishing of human-written text) is explicitly EXEMPT from disclosure. AI-generated images are barred from publication, and AI-hallucinated/non-existent references are treated as an ethics violation. Journal-specific confirmation could not be independently verified because the journal's own ethics-and-disclosures page 303-redirected to a Springer login wall and could not be fetched directly; this is the generic Springer Nature policy that the journal's submission-guidelines page points to.
 
@@ -258,41 +236,27 @@ Reviewers from child / adolescent clinical-psychology community — Society of C
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without child / adolescent psychopathology focus
-- AI use without disclosure per Springer policy
-- Stigmatizing framing of child mental illness (post-2021 rename signal)
+*(pending)*
 
 ### Soft Tax
 
-Low for child clinical-psychology empirical authors. Springer Nature Choice OA available; preprint policy applies.
+*(pending)*
 
 ### Best Suited For
 
-- Child / adolescent psychopathology mechanism research
-- ADHD, conduct, anxiety, depression empirical work
-- Trauma / abuse mechanism studies
-- Family / parenting clinical research
-- Longitudinal developmental psychopathology
-- Child intervention RCTs
+*(pending)*
 
 ### Not Recommended For
 
-- Adult psychopathology (consider J Psychopathology and Clinical Science)
-- Pure developmental work without clinical focus (consider Dev Psych)
-- Pure autoethnography or first-person work
-- Treatment effectiveness only without mechanism
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Child Psychology and Psychiatry](./journal-of-child-psychology-and-psychiatry.md) | ACAMH / Wiley peer; child/adolescent psychiatry |
-| 2 | [Developmental Psychology](./developmental-psychology.md) | If developmental-process focus; APA |
-| 3 | [Journal of Consulting and Clinical Psychology](./journal-of-consulting-and-clinical-psychology.md) | If treatment-focused; APA |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JCPP as "too child-focused" or from Dev Psych as "too clinical," this Springer venue specializes in the child-psychopathology mechanism niche.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -307,3 +271,4 @@ Low for child clinical-psychology empirical authors. Springer Nature Choice OA a
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from Springer publisher + child clinical-psychology editorial culture domain knowledge. Note: journal renamed to Research on Child and Adolescent Psychopathology in 2021. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

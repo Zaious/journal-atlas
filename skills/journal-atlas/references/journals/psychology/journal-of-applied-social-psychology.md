@@ -4,8 +4,9 @@
 
 # Journal of Applied Social Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 239 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 8% (journal page; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/15591816), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.20 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 5 days (median, submission to first decision; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/15591816), read 2026-12-18) | |
 | **Time to first review** | ~4.6 months (avg, first review round) | *(AI-research/SciRev community survey, n=5 user-reported reviews — small sample, low confidence)* |
 | **Time to acceptance (total)** | ~5.3 months (avg, accepted manuscripts) | *(AI-research/SciRev community survey, n=5 user-reported reviews — small sample, low confidence)* |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Wiley default — varies by journal) |
+| **Type** | Double-blind ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
 | **Reviewer reports published?** | No (per Wiley default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
 | **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Wiley AI policy: generative AI use must be disclosed. AI cannot be listed as author. AI-generated images prohibited unless AI is research method itself. Authors retain responsibility for content. |
-| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/ai-policy.html |
+| **Summary** | Publisher-wide (Wiley): authors must disclose the use of AI technologies when submitting to a Wiley journal ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
+| **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3240 |
+| **Model** | Hybrid: the journal's standard copyright agreement, or OnlineOpen under a Creative Commons licence ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,150 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No word limit stated; free format submission ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | No more than 250 words ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Wiley publisher pages and domain knowledge of applied social-psychology editorial culture (SPSSI overlap). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High |
-| **Dominant theoretical tradition** | Applied social psychology — attitude-behavior interventions, social change, health behavior, environmental behavior, prejudice reduction, applied group dynamics |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **applied real-world social-psychology contribution** — practical implications for social interventions, policy, or behavior change.
-- **Consequences of ignoring it**: Pure basic social-psychology redirected to JESP, PSPB, JPSP.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 3 | Welcomed in applied contexts |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 3 | With applied implications |
-| Mixed methods | 4 | Common in applied work |
-| Meta-analysis | 4 | 2 article(s) found (OpenAlex keyword search, 2021-2026, 457 total in window; 0.4%) — a very low rate — this count does NOT support the high rating, which remains an uncorroborated family-level estimate; note that counts measure published output, not what an editor would accept |
-| Field experiments | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 1 | 2 article(s) found (OpenAlex keyword search, 2021-2026, 457 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Field experiments | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Wiley format; applied social-psychology vocabulary; practical implications emphasized |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from applied social-psychology research community — SPSSI (Society for the Psychological Study of Social Issues) overlap. Common demands: "Practical implications?", "Ecological validity?", "Real-world generalizability?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Applied social psychology — Wiley flagship for real-world social interventions |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | International applied social-psychology programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Behavior change interventions | Very High | Core |
-| Prejudice reduction | Very High | Core |
-| Health behavior | High |
-| Environmental behavior | High |
-| Social change | Very High | Core |
-| Policy-relevant social psychology | High |
+| Behavior change interventions | *(pending)* | |
+| Prejudice reduction | *(pending)* | |
+| Health behavior | *(pending)* | |
+| Environmental behavior | *(pending)* | |
+| Social change | *(pending)* | |
+| Policy-relevant social psychology | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Wiley 出版社通用政策(未能直接驗證 JASP 期刊專屬頁面,因 onlinelibrary.wiley.com 對本工具回傳 402/403)。政策要點:AI 不得列為作者;投稿時須揭露 AI Technology 之使用,包括用途、是否影響關鍵論點或結論、以及作者如何審核驗證 AI 產出內容;僅用於拼字/文法/一般編輯的 AI 工具豁免揭露;作者對全文內容(含引用、分析)負完全責任。未找到 JASP 期刊層級的加嚴或放寬版本,故列為 leniency=2(保守估計,屬揭露強制型而非開放型),並標記本層 signal_quality 低,因為無法直接抓取期刊官方頁面確認是否有期刊特化條款。
 
@@ -255,41 +232,27 @@ Reviewers from applied social-psychology research community — SPSSI (Society f
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without applied implications
-- Pure basic social psychology (consider JESP, PSPB)
-- AI use without disclosure per Wiley policy
+- AI use without disclosure per Wiley policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for applied social-psychology tradition authors.
+*(pending)*
 
 ### Best Suited For
 
-- Behavior change intervention research
-- Prejudice reduction empirical work
-- Health and environmental behavior studies
-- Social change and collective action research
-- Applied group dynamics
-- Field experiments
-- Policy-relevant social psychology
+*(pending)*
 
 ### Not Recommended For
 
-- Pure basic social psychology
-- Pure cognitive social psychology
-- Pure qualitative work without intervention focus
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Personality and Social Psychology Bulletin](./personality-and-social-psychology-bulletin.md) | SPSP peer; if more basic theoretical |
-| 2 | [Journal of Experimental Social Psychology](./journal-of-experimental-social-psychology.md) | If experimental rigor + theoretical |
-| 3 | [Journal of Social and Clinical Psychology](./journal-of-social-and-clinical-psychology.md) | If social-clinical interface |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JESP as "too applied / lacks experimental rigor," JASP is the Wiley home for applied social psychology with practical implications.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -303,3 +266,4 @@ Low for applied social-psychology tradition authors.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + SPSSI-affiliated applied social-psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

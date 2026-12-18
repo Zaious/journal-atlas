@@ -4,8 +4,9 @@
 
 # Journal of Child Psychology and Psychiatry
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0021-9630 |
 | **ISSN (Online)** | 1469-7610 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.blackwellpublishing.com/journal.asp?ref=0021-9630 |
+| **URL** | https://acamh.onlinelibrary.wiley.com/journal/14697610 |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | GB |
@@ -38,8 +39,8 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 397 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | ~50% of submissions rejected without external review, typically within the first week of submission (source: JCPP Author Guidelines, ACAMH/Wiley) | |
+| **Acceptance Rate** | 12% (journal page; no year stated on the page) ([source](https://acamh.onlinelibrary.wiley.com/journal/14697610), read 2026-12-18) | 2026-12-18 |
+| **Desk Rejection Rate** | About 50% of papers are rejected without review, normally within the first week after submission ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) | 2026-12-18 |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.52 | 2026-12-15 |
 | **i10-index** | 4817 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~2.1 months average for manuscripts reaching first review-round decision (SciRev self-reported aggregate, n=5 — small sample, directional only); immediate/desk rejections decided much faster, ~13 days (SciRev) | Sample is tiny (n=5); this figure runs higher than the ~5-week figure quoted in this file's Soft Metadata > Reviewer Pool Characteristics narrative (Tier 2, community estimate) — the two have not been reconciled and are flagged here for maintainer review |
+| **Time to first decision** | 20 days (median, submission to first decision; no year stated on the page); the journal's stated goal is an initial decision within 60 days ([journal](https://acamh.onlinelibrary.wiley.com/journal/14697610); [author guidelines](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | ~3.6 months, submission to publication decision (SciRev aggregate, n=5 reviews; small sample) | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (reviewer identity anonymous to authors; author identity known to reviewers) — confirmed via search-indexed JCPP author-guidelines text ('single blind peer review by multiple referees'), corroborated by sister ACAMH/Wiley journals (JCPP Advances, Child and Adolescent Mental Health) which are also single-blind. Direct fetch of the JCPP author-guidelines page returned HTTP 402 (paywall/bot-block) on repeated attempts, so this is not a first-hand primary-text read; supersedes the prior unverified 'Wiley default = double-anonymized' assumption. |
+| **Type** | Single blind peer review by multiple referees ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
 | **Reviewer reports published?** | No (per Wiley default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
 | **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Wiley AI policy: generative AI use must be disclosed. AI cannot be listed as author. AI-generated images prohibited unless AI is research method itself. Authors retain responsibility for content. |
-| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/ai-policy.html |
+| **Summary** | Journal's own: every article published from July 2026 needs an AI statement beneath the conclusion, even when there is nothing to declare; Wiley's AI policy applies ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) |
+| **Source URL** | https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $4530 |
+| **Model** | Hybrid: optional open access under a Creative Commons licence ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,760 / GBP 3,190 / EUR 3,950 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Original articles not more than 5,000 words, including title page and abstract, not including references and tables ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 300 words, structured (Background, Methods, Results, Conclusions) ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,83 +148,75 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (acamh.onlinelibrary.wiley.com author guide) and community-aggregator evidence (editage.com) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | High — ACAMH (Association for Child & Adolescent Mental Health) is internationally oriented |
-| **Non-Western epistemology openness** | Medium — accepts non-Western data within medical-research framework |
-| **Diversity topic receptiveness** | High — child mental health diversity, neurodiversity, family-structure papers regularly published |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Child and adolescent psychiatry + clinical-developmental research — child/adolescent psychosocial development (2,367 articles), autism research (1,099), ADHD (968), family/disability support (598), child abuse/trauma (520) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **clinical / mechanism contribution to child or adolescent psychiatry**. Editorial assignment to 1 of 8 decision editors specializing in subject domain — domain fit is structural.
-- **Consequences of ignoring it**: Active triage culture — ~50% rejected without review (often within first week). Total acceptance rate ~18%. Getting past the first-week triage is a structural signal.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: About 50% of papers are rejected without review, normally within the first week (see Metrics > Desk Rejection Rate).
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 2 | Accepted with mixed-methods or clinical-narrative framing |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 3 | Accepted with clinical-mechanism focus |
-| Mixed methods | 4 | Common in child-psychiatry research |
-| Meta-analysis | 5 | Welcomed; PRISMA reporting expected |
-| Treatment / Intervention | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Treatment / Intervention | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Wiley clinical-research format; child-psychiatry vocabulary; DSM-5-TR / ICD-11 diagnostic terminology; CONSORT-style reporting for trials |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the child and adolescent psychiatry community — ACAMH-affiliated faculty and senior clinicians. Editorial assignment to 1 of 8 decision editors specializing in subject domain (autism, ADHD, mood disorders, trauma, neurodevelopmental, etc.). Active triage culture: ~50% rejected without review, often within first week. Decision in ~5 weeks (excluding desk rejects). Common reviewer demands: "Clinical significance?", "Mechanism specificity?", "Data availability?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Child + adolescent psychiatry researchers | https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html |
-| **Reviewer competence variance** | Low-Medium — domain-editor matching reduces variance |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International child/adolescent psychiatry; ACAMH leadership |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Autism spectrum disorder | Very High | Core topic (1,099 articles) |
-| ADHD | Very High | Core topic (968 articles) |
-| Child abuse / Trauma | Very High | Core topic (520 articles) |
-| Maternal mental health | Very High | Core topic (333 articles) |
-| Suicide / Self-harm (youth) | Very High | Standard reporting required |
-| LGBTQ youth mental health | High | Adjacent precedent |
-| Family / Caregiver dynamics | Very High | Core topic |
-| Neurodevelopmental disorders | Very High | Core scope |
+| Autism spectrum disorder | *(pending)* |  |
+| ADHD | *(pending)* |  |
+| Child abuse / Trauma | *(pending)* |  |
+| Maternal mental health | *(pending)* |  |
+| Suicide / Self-harm (youth) | *(pending)* | |
+| LGBTQ youth mental health | *(pending)* | |
+| Family / Caregiver dynamics | *(pending)* | |
+| Neurodevelopmental disorders | *(pending)* | |
 
 ### Practical Concerns
 
 | Concern | Detail |
 |---------|--------|
-| **IRB requirement strictness** | Hard gate; child-protection protocols required |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — clinical infrastructure required |
+| **IRB requirement strictness** | *(pending)* |
+| **Single-author acceptance** | *(pending)* |
+| **Independent scholar friendliness** | *(pending)* |
 | **Data transparency requirement** | High — data must be available on request; failure → rejection or retraction (community evidence: ACAMH author guide 2026-05) |
-| **OPSEC compatibility** | Medium — child-clinical data anonymization rigorous; mandatory reporting may apply |
+| **OPSEC compatibility** | *(pending)* |
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 未找到 JCPP 期刊專屬 AI 政策頁面(作者指南頁 onlinelibrary.wiley.com/page/journal/14697610/homepage/forauthors.html 兩次抓取皆回 HTTP 402,無法直接驗證期刊層級文字)。查到的是 Wiley 出版社通用政策:生成式 AI/LLM 不得列為作者或共同作者,作者須對內容負全責、揭露 AI 工具使用於方法/致謝欄,並自行檢視智財風險。leniency=2 為推斷值(僅到出版社通用規範,未見期刊特化文字或明確「禁止 AI 生成內文/僅允許潤色」的分級聲明),故 signal_quality 僅 2。
 
@@ -257,45 +250,28 @@ Reviewers drawn primarily from the child and adolescent psychiatry community —
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
+- About 50% of papers rejected without review, normally within the first week (see Metrics > Desk Rejection Rate)
 - Failure to make data available on request → rejection or retraction (community evidence: ACAMH editorial policy 2026-05)
-- ~50% rejection at first-week triage (community evidence: editage.com 2026-05)
-- Pure qualitative work without clinical-mechanism framing
-- Failure to disclose AI use
-- Manuscripts outside child/adolescent psychiatry scope
 
 ### Soft Tax
 
-Low for child-psychiatry research authors with strong methodology and data-sharing readiness. Moderate for cross-disciplinary work — must align with domain-editor structure. Data-sharing requirement is firm; submissions must be prepared for data-on-request fulfillment.
+*(pending)*
 
 ### Best Suited For
 
-- Child and adolescent psychiatry empirical research
-- Autism, ADHD, neurodevelopmental disorder studies
-- Child trauma / abuse mechanism and intervention research
-- Maternal mental health and perinatal psychiatry
-- Treatment trials in child / adolescent mental health
-- Meta-analyses of child-psychiatry literatures
-- Family / caregiver dynamics research
+*(pending)*
 
 ### Not Recommended For
 
-- Adult-only research (unless explicitly developmental-trajectory framed)
-- Pure autoethnographic or first-person clinical narratives
-- Critical / discursive child mental health work
-- Authors without data-sharing capability
-- Pure theoretical work without clinical impact
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Developmental Psychology](./developmental-psychology.md) | If the work is more developmental-process than clinical; APA family |
-| 2 | [Journal of Consulting and Clinical Psychology](./journal-of-consulting-and-clinical-psychology.md) | If treatment-focused and lifespan-broader; APA family |
-| 3 | [Journal of Psychopathology and Clinical Science](./journal-of-psychopathology-and-clinical-science.md) | If mechanism-focused and clinical-science framing; APA family |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top general-psychiatry venue as "too child-focused," JCPP is often a better fit because: it specializes in child + adolescent psychiatry with deep reviewer-pool expertise; domain-editor structure ensures focused review; and ACAMH affiliation provides built-in clinical audience.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +284,4 @@ Low for child-psychiatry research authors with strong methodology and data-shari
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

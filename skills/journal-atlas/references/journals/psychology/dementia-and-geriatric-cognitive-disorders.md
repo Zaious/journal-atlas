@@ -4,8 +4,9 @@
 
 # Dementia and Geriatric Cognitive Disorders
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 159 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 26.10% (journal page; no year stated) ([source](https://www.karger.com/Journal/Home/224226), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.97 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 27 days (average, submission to first decision; no year stated) ([source](https://www.karger.com/Journal/Home/224226), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymous (single-blind) — reviewers know author identity, authors do not know reviewer identity; per Karger publisher default. Journal is a member of the Neuroscience Peer Review Consortium (NPRC), allowing reviews to be forwarded to other NPRC member journals at the author's request. (Source: https://karger.com/dem/pages/guidelines) |
+| **Type** | Single-anonymized: the authors' identity is known to the editors and the reviewers ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Karger publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows Karger publisher AI policy: disclosure required; AI cannot be listed as author. |
-| **Source URL** | https://www.karger.com/authors-publishing-ethics |
+| **Summary** | Journal's own: AI tools do not qualify as authors; AI use should be disclosed in the cover letter and in the Methods or Acknowledgements section ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
+| **Source URL** | https://www.karger.com/Journal/Guidelines/224226 |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: a standard (non-open-access) licence or an open access (Creative Commons) licence ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
+| **APC (if OA chosen)** | Publisher-wide (Karger hybrid journals): CHF 3,600 / USD 3,950 / EUR 3,750; no journal-specific amount on the journal's pages — third-party (OASPA member page) ([source](https://www.oaspa.org/membership/current-members/karger-publishers/), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No hard limit stated: for guidance, a Research Article is typically 5,000 words with 4 to 8 tables and figures ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
 | **Abstract limit** | *(fill manually)* |
 | **Reference limit** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Karger publisher pages and domain knowledge of geriatric cognitive disorders editorial culture (clinical neurology / geriatric psychiatry overlap). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Low — paradigm-unified clinical medicine |
-| **Diversity topic receptiveness** | High — cross-cultural dementia research |
-| **Dominant theoretical tradition** | Geriatric cognitive disorders — Alzheimer's, vascular dementia, FTD, Lewy body dementia, MCI, cognitive aging clinical research, dementia biomarkers, neuropathology |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **clinical / translational contribution to dementia / geriatric cognitive disorders**.
-- **Consequences of ignoring it**: Pure cognitive aging without dementia focus redirected to Psychology and Aging.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | With clinical implications |
-| Mixed methods | 2 | Quant-dominant |
-| Meta-analysis | 5 | 18 article(s) found (OpenAlex keyword search, 2021-2026, 249 total in window; 7.2%) — confirms the journal publishes this at a meaningful rate |
-| Biomarker / Neuroimaging | 5 | Distinctive strength |
-| Clinical trial | 5 | Core method |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 18 article(s) found (OpenAlex keyword search, 2021-2026, 249 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Biomarker / Neuroimaging | *(pending)* | |
+| Clinical trial | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — clinical-medical register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Karger clinical format; dementia diagnostic vocabulary; CONSORT for trials |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from clinical neurology / geriatric psychiatry / dementia research community. Common demands: "Diagnostic specificity?", "Biomarker validity?", "Clinical applicability?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Clinical dementia research — Karger geriatric-cognitive medicine |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International dementia research programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Alzheimer's disease | Very High | Core |
-| Vascular dementia | Very High | Core |
-| FTD / Lewy body | Very High | Core |
-| MCI | Very High | Core |
-| Dementia biomarkers | Very High | Core |
-| Cognitive aging clinical | Very High | Core |
+| Alzheimer's disease | *(pending)* | |
+| Vascular dementia | *(pending)* | |
+| FTD / Lewy body | *(pending)* | |
+| MCI | *(pending)* | |
+| Dementia biomarkers | *(pending)* | |
+| Cognitive aging clinical | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; vulnerable population protections |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — clinical infrastructure |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** Karger（本刊出版社）政策為出版社統一政策，非本刊獨有：允許作者使用生成式AI/LLM協助寫作（含語言潤飾），但強制要求在Methods或Acknowledgements揭露所用工具、說明如何驗證輸出正確性、並比照軟體引用規範列入參考文獻；AI不得列為作者；審稿人被明文禁止將待審稿件內容輸入LLM（違反保密義務）；出版社內部篩選流程可用AI但一律人工做最終決定。未見本刊（Dementia and Geriatric Cognitive Disorders）獨有的AI政策頁面，僅有出版社層級政策適用。
 
@@ -260,40 +237,27 @@ Reviewers from clinical neurology / geriatric psychiatry / dementia research com
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure cognitive aging without dementia focus (consider Psychology and Aging)
-- AI use without disclosure per Karger policy
-- Inadequate diagnostic specificity
+- AI use without disclosure per the journal's guidelines (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for dementia / geriatric cognitive research tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Alzheimer's disease research
-- Vascular dementia, FTD, Lewy body dementia studies
-- MCI research
-- Dementia biomarker studies
-- Cognitive aging clinical research
-- Dementia clinical trials
+*(pending)*
 
 ### Not Recommended For
 
-- Pure cognitive aging without dementia focus (consider Psychology and Aging)
-- Pure cognitive neuroscience (consider JoCN)
-- Pure clinical psychology without neurodegeneration
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Neuropsychology](../cognitive-science/neuropsychology.md) | APA Division 40 |
-| 2 | [Psychology and Aging](./psychology-and-aging.md) | If broader aging focus; APA Division 20 |
-| 3 | [Alzheimer's & Dementia](../psychology/alzheimers-and-dementia.md) | Wiley flagship for Alzheimer's |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top dementia / neurology venue as "too narrowly clinical-cognitive," DGCD is the Karger home for clinical cognitive aging.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -307,3 +271,4 @@ Low for dementia / geriatric cognitive research tradition.
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Karger publisher + clinical dementia / geriatric cognitive disorders editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
