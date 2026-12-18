@@ -2,7 +2,7 @@
 
 # CVPR (Conference on Computer Vision and Pattern Recognition)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Conference
 
@@ -36,7 +36,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~25-27% | 2026-05-17 |
+| **Acceptance Rate** | 2025: 22% (2,872 of 13,008 papers); 2024: 23.6% (2,719 of 11,532 papers); 2023: 25.8% (2,359 of 9,155 papers; the compiled list gives 2,360) ([official](https://cvpr.thecvf.com/Conferences/2025/News/Technical_Program) for 2025, [official](https://cvpr.thecvf.com/Conferences/2024/News/Wrap_Release) for 2024, [official](https://cvpr.thecvf.com/Conferences/2023/BlogPaperSubmissions) for 2023, read 2026-12-18; compiled list: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate)) | 2026-12-18 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -302,3 +302,4 @@ High. Reviewer cycles within rebuttal demand new experiments. Plan for AC-discus
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
+| 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
