@@ -71,9 +71,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per APA default) |
+| **Type** | *(pending)* |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
-| **Reviewer reports published?** | No (per APA default) |
+| **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
 | **Reviewer recommendations** | *(pending)* |
 ### AI Policy
