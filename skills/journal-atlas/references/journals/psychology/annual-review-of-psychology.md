@@ -4,8 +4,9 @@
 
 # Annual Review of Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Editorial review + invited expert review (Annual Reviews model — not traditional double-blind) |
+| **Type** | Invited articles only; each is reviewed by one or more members of the Editorial Committee and/or an external reviewer chosen by the Committee ([source](https://www.annualreviews.org/page/authors/editorial-policies), read 2026-12-18) |
 | **Transferable / Cascade?** | N/A (invited-author model) |
 | **Reviewer reports published?** | No |
 | **Typical R+R rounds** | Typically 1 editorial round |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Annual Reviews publisher default) |
 | **Explicit permission gate?** | Conditional — publisher-wide policy restricts AI to checking completeness/readability, not first-draft generation; authors must confirm AI use with their Production Editor |
 | **Leniency (1-5)** | 2 |
-| **Summary** | Follows Annual Reviews publisher-wide editorial standard (applies to all AR journals; not confirmed as journal-specific to Annual Review of Psychology): generative AI should not replace authors in generating the initial outline/précis or first draft (text and figures), but may be used to query completeness of content and improve readability. Authors must check with their Production Editor on AI use. AI cannot be listed as author. This purpose-restricted, editor-confirmed arrangement functions as a conditional-use gate rather than pure disclosure. Annual Reviews is primarily an invited-author review journal; the policy is applied within the commissioned-review workflow. (Harmonized 2026-07-20 from existing Tier-2 entry + AI-research supplement, 2026-07-13 — same underlying publisher policy, previously mismatched in leniency score/gate label.) |
-| **Source URL** | https://www.annualreviews.org/page/authors/general-information |
+| **Summary** | Publisher-wide (Annual Reviews): generative AI should not replace expert authors in generating the outline/précis and first draft; any AI use must be noted in an Acknowledgments section ([source](https://www.annualreviews.org/page/authors/editorial-policies), read 2026-12-18) |
+| **Source URL** | https://www.annualreviews.org/page/authors/editorial-policies |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Open access through Subscribe to Open (S2O) since 2023 (publisher-wide) ([source](https://www.annualreviews.org/page/authors/editorial-policies), read 2026-12-18) |
+| **APC (if OA chosen)** | None: open access publication without article charges under S2O ([source](https://www.annualreviews.org/s2o_supplement), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No single limit: each article has a length assigned by the editors in the letter of invitation — third-party host of the publisher's author handbook (revised March 2018) ([source](https://crossfield.ku.edu/8901_2019A/readings/AnnRev_AuthorHandbook.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 150 words maximum — third-party host of the publisher's author handbook (revised March 2018) ([source](https://crossfield.ku.edu/8901_2019A/readings/AnnRev_AuthorHandbook.pdf), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,68 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (annualreviews.org editorial policies) and Wikipedia editorial history gathered 2026-05. **Important**: Annual Review of Psychology is invitation-only; this entry serves as informational reference, not a submission target. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — invited review essays span international psychology programs |
-| **Non-Western epistemology openness** | Medium — committee selection prioritizes synthesis expertise within mainstream psychology |
-| **Diversity topic receptiveness** | Medium-High — diversity, cultural-psychology, race × psychology reviews regularly commissioned |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Broad psychology synthesis across subfields — emotions/moral (196 articles), cultural differences (181), cognitive abilities (140), social psychology (108), child/animal learning (103) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (very strong — invitation-only)
-- **If yes, what kind?** Manuscripts are **commissioned review essays** by the Editorial Committee. Authors do not submit; the committee selects topics and invites senior researchers. Selections based on scholarly reputation, academic achievements, publication records.
-- **Consequences of ignoring it**: Unsolicited submissions are not accepted. Pathway is **scholarly visibility → committee notice → invitation**.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** Invited review articles only: the Editorial Committees invite review articles on salient topics by highly qualified authors (see Policies > Peer Review).
+- **Consequences of ignoring it**: Unsolicited submissions are not the route in: articles are commissioned by the Editorial Committee (see Policies > Peer Review).
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 0 | Original empirical research outside scope |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 5 | Core article type — comprehensive theoretical synthesis |
-| Mixed methods | 0 | Outside scope |
-| Meta-analysis | 4 | Quantitative meta-analysis accepted within review framework |
-| Comprehensive review | 5 | Flagship format |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Comprehensive review | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person scholarly register dominant; first-person occasional for senior-perspective framing |
-| **Expected density** | Low |
-| **Writing style notes** | Annual Reviews flagship synthesis tradition — comprehensive review-essay format; accessible to broad psychology audience; extensive reference engagement; field-shaping summary expected |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers and authors are selected through the Editorial Committee structure: Editor + 1–3 Associate Editors + 5–8 regular Members + occasional Guest Members. Regular member terms 5 years; guest member terms 1 year. Selections based on scholarly reputation, academic achievements, publication records. Coauthorship allowed but invitation is non-transferable.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Senior-researcher psychology synthesis | https://www.annualreviews.org/page/authors/editorial-policies |
-| **Reviewer competence variance** | Low — committee curation ensures high competence |
-| **Quantitative mindset bias on qualitative work?** | N/A — synthesis venue |
-| **Discourse community signals (editorial board)** | International psychology leadership; senior scholars across subfields | https://en.wikipedia.org/wiki/Annual_Review_of_Psychology |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Cultural psychology synthesis | High | Core topic (181 articles) |
-| Emotions / Moral behavior | Very High | Core topic (196 articles) |
-| Mental health synthesis | High | Core topic |
-| Diversity / Race synthesis | Medium-High |
-| LGBTQ psychology synthesis | Medium | Adjacent precedent |
-| Trauma / PTSD synthesis | High |
+| Cultural psychology synthesis | *(pending)* |  |
+| Emotions / Moral behavior | *(pending)* |  |
+| Mental health synthesis | *(pending)* | |
+| Diversity / Race synthesis | *(pending)* | |
+| LGBTQ psychology synthesis | *(pending)* | |
+| Trauma / PTSD synthesis | *(pending)* | |
 | BDSM / Kink | Low | 0 article(s) found (OpenAlex keyword search, 2021-2026, 140 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A — synthesis venue |
-| **Single-author acceptance** | Common for invited reviews |
-| **Independent scholar friendliness** | Very Low — invitation-only based on scholarly reputation |
-| **Data transparency requirement** | N/A for synthesis articles |
-| **OPSEC compatibility** | High — synthesis work does not expose primary data |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **1/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **1/5**.
 
 **AI-research finding (policy):** Annual Reviews (publisher-wide, applies to all journals incl. Annual Review of Psychology): generative AI 'should not replace expert authors in initial generation of the article outline/précis and first draft (including text and figures) but can be used to query completeness of content and to improve the readability of text.' Invited authors are told to check with their Annual Reviews Production Editor on AI use in manuscript creation. This is a publisher-level policy, not confirmed as journal-specific to Annual Review of Psychology.
 
@@ -254,40 +241,27 @@ Reviewers and authors are selected through the Editorial Committee structure: Ed
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Unsolicited submissions (community evidence: annualreviews.org policy 2026-05 — invitation-only)
-- Original empirical research (synthesis venue only)
-- Authors without established scholarly reputation in topic area
-- Lack of committee invitation (the binding constraint)
+- Unsolicited submissions: articles are invited by the Editorial Committee (see Policies > Peer Review)
 
 ### Soft Tax
 
-For invited authors: low — committee selection has already validated the author. The work is shaping a field-defining synthesis essay for the committee's editorial line. For non-invited researchers, "soft tax" is effectively the entire pre-invitation career path — published influential work in topic area until the committee notices.
+*(pending)*
 
 ### Best Suited For
 
-- Established senior researchers commissioned by Editorial Committee
-- Comprehensive review essays on long-developing topics in psychology
-- Field-shaping syntheses across psychology subfields
-- Authors with established reputation in the topic area being commissioned
+*(pending)*
 
 ### Not Recommended For
 
-- Anyone not commissioned (cannot submit directly)
-- Original empirical work (consider JEP:General, JPSP, JCCP for empirical work)
-- Early-career researchers (commissioning favors established scholars)
-- Time-sensitive submissions (committee cycle is annual)
+- Anyone not commissioned (cannot submit directly; see Policies > Peer Review)
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(not applicable — invitation-only model means no traditional rejection-fallback)* | Authors who wish to submit synthesis work can target Trends in Cognitive Sciences (cognitive-science synthesis), Clinical Psychology Review (clinical synthesis), or Psychological Bulletin (broad-psychology synthesis) |
-| 2 | [Trends in Cognitive Sciences](../cognitive-science/trends-in-cognitive-sciences.md) | If the synthesis is cognitive-science focused; Cell Press commissioning model also operates but with pre-submission proposal track |
-| 3 | [Review of General Psychology](./review-of-general-psychology.md) | If the synthesis is broad-psychology integrative; APA Division 1; accepts unsolicited submissions |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top empirical psychology venue as "too synthesis-oriented," Annual Review of Psychology is **not** an alternative submission target — it operates by invitation only. The reverse-direction pathway is to build a publication record sufficient for committee notice over the long term.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +276,4 @@ For invited authors: low — committee selection has already validated the autho
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

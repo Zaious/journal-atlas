@@ -4,8 +4,9 @@
 
 # European Journal of Social Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 225 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 12% (journal page; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/10990992), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.80 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 3 days (median, submission to first decision; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/10990992), read 2026-12-18) | |
 | **Time to first review** | ~3.7 months (SciRev-reported average duration of first review round) | Self-reported via SciRev, n=5 reviews only — low-confidence sample size |
 | **Time to acceptance (total)** | ~3.7 months (SciRev-reported total handling time for accepted manuscripts) | Self-reported via SciRev, n=5 reviews only — low-confidence sample size |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Wiley default — varies by journal) |
+| **Type** | Double-blind ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
 | **Reviewer reports published?** | No (per Wiley default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
 | **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Wiley AI policy: generative AI use must be disclosed. AI cannot be listed as author. AI-generated images prohibited unless AI is research method itself. Authors retain responsibility for content. |
-| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/ai-policy.html |
+| **Summary** | Journal's own: AI use must be disclosed transparently and in detail at submission; AI tools must not be listed as authors ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3660 |
+| **Model** | Hybrid: the journal's standard copyright agreement, or open access under a Creative Commons licence ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,040 / GBP 2,680 / EUR 3,360 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Research Article 3,000–10,000 words excluding abstract, references, tables and figures; Outlook Article 3,000 words excluding references ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | No more than 150 words ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Wiley publisher pages and domain knowledge of European Association of Social Psychology (EASP) editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Very High — EASP affiliated; European theoretical tradition |
-| **Non-Western epistemology openness** | Medium-High — broader than US individualist focus |
-| **Diversity topic receptiveness** | High — intergroup, prejudice, social identity well-represented |
-| **Dominant theoretical tradition** | European social psychology — social identity theory (Tajfel, Turner), self-categorization, intergroup relations, collective action, social representations (Moscovici), discursive psychology |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **European social-psychology theoretical contribution** — social identity, intergroup relations, collective phenomena, social representations.
-- **Consequences of ignoring it**: Manuscripts misaligned with European tradition may face redirection.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 3 | Discursive / social-representations tradition |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 4 | Theoretical SIT contributions welcomed |
-| Mixed methods | 3 | Accepted |
-| Meta-analysis | 4 | 9 article(s) found (OpenAlex keyword search, 2021-2026, 508 total in window; 1.8%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Discourse analysis | 4 | European tradition strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 9 article(s) found (OpenAlex keyword search, 2021-2026, 508 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Discourse analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — formal academic register; first-person occasional in discursive work |
-| **Expected density** | Low |
-| **Writing style notes** | Wiley format; European social-psychology vocabulary (SIT, social representations, intergroup) |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from EASP and broader European social-psychology community. Common demands: "Theoretical engagement with European tradition?", "Intergroup / collective framing?", "Cross-national considerations?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | European social psychology — EASP flagship |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | EASP-affiliated European programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Social identity / Intergroup | Very High | Core |
-| Collective action | Very High | Core |
-| Prejudice / Discrimination | Very High | Core |
-| Social representations | Very High | Core (Moscovici tradition) |
-| Migration / Cultural integration | High |
-| Political psychology | High |
-| Discourse analysis | High |
+| Social identity / Intergroup | *(pending)* | |
+| Collective action | *(pending)* | |
+| Prejudice / Discrimination | *(pending)* | |
+| Social representations | *(pending)* | |
+| Migration / Cultural integration | *(pending)* | |
+| Political psychology | *(pending)* | |
+| Discourse analysis | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** Publisher(Wiley)層級政策適用於此期刊(未見期刊自訂 AI 頁面)。允許用生成式AI輔助語言潤飾、結構調整、構想發展、文獻檢索,但禁止列AI為作者/共同作者、禁止用AI生成或竄改圖像/圖表/原始數據、禁止產出未經查核的內容;要求在Materials/Methods或同等章節揭露AI工具使用。leniency=3(允許輔助但門檻明確、需揭露,非全面禁止亦非完全開放)。gate=conditional(需揭露,非需要編輯部逐案批准)。
 
@@ -254,41 +231,27 @@ Reviewers from EASP and broader European social-psychology community. Common dem
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts ignoring European social-psychology tradition
-- AI use without disclosure per Wiley policy
-- Pure US-individualist framings without intergroup / collective engagement
+- AI use without disclosure per the journal's guidelines (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for European tradition. US authors may need to broaden theoretical engagement.
+*(pending)*
 
 ### Best Suited For
 
-- Social identity theory empirical work
-- Intergroup relations research
-- Collective action and political psychology
-- Social representations work
-- Migration and cultural integration
-- Discursive social psychology
-- Cross-national European research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure US individualist social-cognition (consider JESP, PSPB)
-- Pure personality research (consider EJP, J Personality)
-- Pure applied without European theoretical engagement
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Personality and Social Psychology Bulletin](./personality-and-social-psychology-bulletin.md) | SPSP peer; if US-friendly reframe possible |
-| 2 | [Journal of Experimental Social Psychology](./journal-of-experimental-social-psychology.md) | If experimental rigor emphasis |
-| 3 | [British Journal of Social Psychology](./british-journal-of-social-psychology.md) | BPS-affiliated; UK / European social psychology |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JPSP as "too European-theoretical," EJSP is the natural EASP home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -301,3 +264,4 @@ Low for European tradition. US authors may need to broaden theoretical engagemen
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + EASP European social-psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

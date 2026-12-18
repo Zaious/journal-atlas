@@ -4,8 +4,9 @@
 
 # Computers & composition/Computers and composition
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -17,8 +18,8 @@
 | **Abbreviation** | *(fill manually)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier BV |
-| **ISSN (Print)** | 1873-2011 |
-| **ISSN (Online)** | 8755-4615 |
+| **ISSN (Print)** | 8755-4615 ([source](https://www.sciencedirect.com/journal/computers-and-composition), read 2026-12-18) |
+| **ISSN (Online)** | 1873-2011 ([source](https://www.sciencedirect.com/journal/computers-and-composition), read 2026-12-18) |
 | **Founded** | *(fill manually — not in OpenAlex)* |
 | **URL** | https://www.journals.elsevier.com/computers-and-composition |
 | **Author Guidelines** | *(fill manually)* |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 2 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/computers-and-composition), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) — confirmed via the journal's own Guide for Authors, not merely the generic Elsevier default; authors must anonymize the manuscript (e.g., cite own prior work as "[Anonymous, 2007]", omit affiliation-identifying info from figures; acknowledgements/funding/author details go on the title page only) |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/computers-and-composition/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No formal pre-approval gate, but conditional/disclosure-based: authors may use AI/AI-assisted tools only to polish language/readability (not to generate original content) and must disclose such use; AI-generated/altered images are prohibited unless AI is the research method itself; reviewers/editors are currently barred from using AI during peer review |
 | **Leniency (1-5)** | 2 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in manuscript preparation on submission (the guide's Declaration of generative AI use section) ([source](https://www.sciencedirect.com/journal/computers-and-composition/publish/guide-for-authors), read 2026-12-18) |
+| **Source URL** | https://www.sciencedirect.com/journal/computers-and-composition/publish/guide-for-authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3730 |
+| **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/computers-and-composition), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,130 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/computers-and-composition), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/computers-and-composition/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,80 +148,56 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Elsevier publisher pages and domain knowledge of computers and writing / digital rhetoric editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium-High — rhetoric/composition tradition pluralist |
-| **Diversity topic receptiveness** | Very High — multilingual writing, diverse student populations |
-| **Dominant theoretical tradition** | Computers and writing / digital rhetoric — writing studies, composition pedagogy, digital literacy, multimodal composition, technological writing instruction |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **computers and composition contribution**.
-- **Consequences of ignoring it**: Pure HCI redirected; pure composition without technology focus redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 2 | Occasional |
-| Qualitative interviews | 5 | 7 article(s) found (OpenAlex keyword search, 2021-2026, 228 total in window; 3.1%) — confirms the journal publishes this at a meaningful rate |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | 3 | 7 article(s) found (OpenAlex keyword search, 2021-2026, 228 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 228 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 5 | Core — digital rhetoric theory |
-| Mixed methods | 4 | Common |
-| Meta-analysis | 2 | Rare |
-| Pedagogical case studies | 5 | Distinctive strength |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Pedagogical case studies | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 5 — rhetoric / composition tradition |
-| **Expected density** | High |
-| **Writing style notes** | Elsevier composition format; literary register; first-person scholarly voice |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from Computers and Writing community + 4Cs / CCCC overlap. Common demands: "Pedagogical implications?", "Rhetorical depth?", "Writing studies engagement?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Computers and writing / digital rhetoric |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | No |
-| **Discourse community signals (editorial board)** | Composition / rhetoric programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Writing pedagogy | Very High | Core |
-| Digital rhetoric | Very High | Core |
-| Multimodal composition | Very High | Core |
-| Digital literacy | Very High | Core |
-| AI and writing | Very High | Hot topic |
+| Writing pedagogy | *(pending)* | |
+| Digital rhetoric | *(pending)* | |
+| Multimodal composition | *(pending)* | |
+| Digital literacy | *(pending)* | |
+| AI and writing | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for student-research work |
-| **Single-author acceptance** | Common |
-| **Independent scholar friendliness** | High |
-| **Data transparency requirement** | Flexible |
-| **OPSEC compatibility** | High |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Elsevier 出版社通用政策，非期刊獨立撰寫的政策頁（期刊 Guide for Authors 頁面引用同一套出版社規範，故標記為 publisher-level, journal-referenced）。作者投稿前可用生成式AI/AI輔助工具潤飾語言與可讀性，但須揭露使用情形；圖片/圖表禁止用生成式AI產生或修改（研究方法本身涉及AI者除外）。審稿人與編輯目前『不允許』在同行評審與稿件評估過程中使用生成式AI工具（如ChatGPT），Elsevier表示正評估合規工具、未來可能調整此限制。leniency=2：作者端為條件式允許(僅潤飾+揭露)，圖像生成與審稿端皆封閉，屬中低度寬容。
 
@@ -251,37 +228,27 @@ Reviewers from Computers and Writing community + 4Cs / CCCC overlap. Common dema
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure HCI without composition focus
-- AI use without disclosure per Elsevier policy
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for composition / rhetoric tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Writing pedagogy research
-- Digital rhetoric studies
-- Multimodal composition
-- Digital literacy research
-- AI and writing instruction
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI (consider TOCHI)
-- Pure linguistics (consider Computational Linguistics)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [College Composition and Communication](../qualitative-methods/college-composition-and-communication.md) | 4Cs/CCCC flagship |
-| 2 | [Cultural Studies ↔ Critical Methodologies](../qualitative-methods/cultural-studies-critical-methodologies.md) | If critical-rhetoric focus |
-| 3 | [Qualitative Inquiry](../qualitative-methods/qualitative-inquiry.md) | If qualitative-methodology dominates |
-
-**Reverse direction** *(optional)*: If your paper was rejected from CCC as "too technology-focused," Computers and Composition is the Elsevier digital-rhetoric home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -297,3 +264,4 @@ Low for composition / rhetoric tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Elsevier publisher + Computers and Writing / 4Cs digital rhetoric editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

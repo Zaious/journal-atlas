@@ -4,8 +4,9 @@
 
 # Educational Psychology Review
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 264 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 23% — third-party (CountryOfPapers; source and year not stated) ([source](https://countryofpapers.com/journal/educational-psychology-review), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 24.18 | 2026-12-16 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~3 days (median, publisher self-reported statistic) | Per Springer journal page; low-confidence, publisher-reported figure, not community-forum data — see Soft Metadata > AI-Research Notes for caveat |
+| **Time to first decision** | 3 days (median, submission to first decision) ([source](https://link.springer.com/journal/10648), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Springer default — varies by journal) |
+| **Type** | Double-blind ([source](https://link.springer.com/journal/10648/submission-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Springer default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Springer Nature publisher default) |
 | **Explicit permission gate?** | No advance permission required — post-hoc disclosure only, required for substantive AI use (content generation/analysis assistance); pure grammar/spelling AI-assisted copyediting is exempt from disclosure |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows Springer Nature AI policy: LLMs/AI tools cannot satisfy authorship criteria. AI use must be disclosed in Materials/Methods or Acknowledgments. |
-| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence-(ai)/25428500 |
+| **Summary** | Publisher-wide (Springer Nature): LLM use should be documented in the Methods section ([source](https://link.springer.com/journal/10648/submission-guidelines), read 2026-12-18) |
+| **Source URL** | https://link.springer.com/journal/10648/submission-guidelines |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $4390 |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10648/how-to-publish-with-us), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 3,090 / USD 4,990 / EUR 3,990 if open access is chosen ([source](https://link.springer.com/journal/10648/how-to-publish-with-us), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Not more than 40 pages (or 12,000 words), including title page, abstract, tables, appendices and notes ([source](https://link.springer.com/journal/10648/submission-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 150–250 words ([source](https://link.springer.com/journal/10648/submission-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Springer publisher pages and domain knowledge of educational-psychology review editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High |
-| **Dominant theoretical tradition** | Educational psychology review — integrative reviews of learning sciences, cognitive load theory, self-regulated learning, motivation theory, instructional design, educational interventions |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (very strong — review venue)
-- **If yes, what kind?** Manuscripts must be **integrative reviews or meta-analyses** advancing educational psychology theory. Empirical original research outside scope.
-- **Consequences of ignoring it**: Empirical work redirected to J Edu Psych or Contemporary Edu Psych.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 0 | Outside scope — review venue |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 5 | Core — integrative theoretical reviews |
-| Mixed methods | 0 | Outside scope |
-| Meta-analysis | 5 | 133 article(s) found (OpenAlex keyword search, 2021-2026, 567 total in window; 23.5%) — confirms the journal publishes this at a meaningful rate |
-| Integrative review | 5 | Flagship format |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 133 article(s) found (OpenAlex keyword search, 2021-2026, 567 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Integrative review | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person scholarly register |
-| **Expected density** | Low |
-| **Writing style notes** | Springer review format; educational-psychology vocabulary; learning-sciences integration |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from educational psychology and learning sciences communities — APA Division 15 + AERA Division C overlaps. Common demands: "Theoretical contribution to educational psychology?", "Integration across instruction / learning / motivation literatures?", "PRISMA compliance for systematic reviews?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Educational psychology review |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | N/A — synthesis venue |
-| **Discourse community signals (editorial board)** | International educational-psychology programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Learning sciences synthesis | Very High | Core |
-| Cognitive load theory | Very High | Core |
-| Self-regulated learning | Very High | Core |
-| Motivation theory | Very High | Core |
-| Educational intervention meta-analysis | Very High | Core |
-| Educational equity / Diversity reviews | High |
+| Learning sciences synthesis | *(pending)* | |
+| Cognitive load theory | *(pending)* | |
+| Self-regulated learning | *(pending)* | |
+| Motivation theory | *(pending)* | |
+| Educational intervention meta-analysis | *(pending)* | |
+| Educational equity / Diversity reviews | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A for review articles |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | N/A — synthesis venue |
-| **OPSEC compatibility** | High |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 沿用 Springer Nature 通用政策(期刊層未見客製化額外限制):LLM 不得列為作者;若對成果有實質性使用(如生成內容/協助分析),須在 Methods 段落揭露;僅做文法/拼字/標點的「AI輔助潤稿」不需申報;AI生成圖像須另查 Springer 的生成式AI圖像政策並符合其原則。無需事前申請許可,屬事後揭露制,故 gate 標記 conditional(有條件揭露,非全面禁止也非完全放任)。
 
@@ -257,39 +234,27 @@ Reviewers from educational psychology and learning sciences communities — APA 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Original empirical work (consider J Edu Psych, Contemporary Edu Psych)
-- Literature compilations without theoretical synthesis
-- AI use without disclosure per Springer policy
+- LLM use not documented in the Methods section, per Springer Nature policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Moderate. Integrative-review writing demands extensive engagement with multiple educational-psychology subfield literatures.
+*(pending)*
 
 ### Best Suited For
 
-- Integrative educational-psychology theoretical reviews
-- Cognitive load theory and instructional design synthesis
-- Self-regulated learning and motivation reviews
-- Meta-analyses of educational interventions
-- Learning sciences cross-disciplinary integration
+*(pending)*
 
 ### Not Recommended For
 
-- Original empirical educational research
-- Pure qualitative work
-- Authors unfamiliar with educational-psychology review tradition
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Educational Psychology](./journal-of-educational-psychology.md) | If reframed as empirical-test; APA family |
-| 2 | [Contemporary Educational Psychology](./contemporary-educational-psychology.md) | Elsevier peer for educational psychology |
-| 3 | [Review of General Psychology](./review-of-general-psychology.md) | If broader integrative-psychology scope; APA Division 1 |
-
-**Reverse direction** *(optional)*: If your paper was rejected from J Edu Psych as "needs more theoretical synthesis," Educational Psychology Review is the natural Springer integrative-review home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +269,4 @@ Moderate. Integrative-review writing demands extensive engagement with multiple 
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Springer publisher + educational-psychology review editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

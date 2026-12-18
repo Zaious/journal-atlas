@@ -2,8 +2,9 @@
 
 # Assessment
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 158 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | ~22% (SciRev 樣本 n=4,信心度低) | 2026-07-13 |
+| **Acceptance Rate** | 14.6% (previous calendar year) ([source](https://journals.sagepub.com/metrics/asm), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | ~15% (SciRev 樣本 n=4,信心度低) | 2026-07-13 |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
+| **Time to first decision** | 7 days (median, submission to first decision, previous 12 months) ([source](https://journals.sagepub.com/metrics/asm), read 2026-12-18) | |
 | **Time to first review** | ~3.2 months (~14 weeks) (SciRev 樣本 n=4,信心度低) | |
 | **Time to acceptance (total)** | ~8.3 months (~36 weeks) (SciRev 樣本 n=4,信心度低) | |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) — reviewer and author identities withheld from each other; author may voluntarily disclose identity but this is not standard practice. Verified directly via journal's own author-instructions page, 2026-07-20. |
+| **Type** | Double anonymized ([source](https://journals.sagepub.com/author-instructions/ASM), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai |
+| **Summary** | Publisher-wide (SAGE): AI cannot be an author; AI uses that materially influence the work should be disclosed on the title page and in the main manuscript; minor language or formatting help does not normally need disclosure ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-18) |
+| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$3,500 |
+| **Model** | Hybrid: a subscription journal in which authors can pay to publish open access — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/assessment-10731911.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,900 — third-party (OpenAlex figure via JournalCompass); the publisher's own APC for this title was not verified ([source](https://journalcompass.com/en/journals/assessment-10731911.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Original Research, Brief Reports |
-| **Word limit** | ~9,000 |
+| **Word limit** | Regular articles in general not more than 30 pages of text, excluding title page, abstract, tables, figures, footnotes and references (limit stated in pages) ([source](https://journals.sagepub.com/author-instructions/ASM), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 200 words |
+| **Abstract limit** | Unstructured, 150 words ([source](https://journals.sagepub.com/author-instructions/ASM), read 2026-12-18) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,75 +145,54 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium |
-| **Non-Western epistemology openness** | Low-Medium |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical psychology within society's specialty area; methodological rigor expected |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear contribution to the society's specialty (vocational / aging / counseling / etc.) required
-- **Consequences of ignoring it**: Reviewer pushback for off-specialty work; expect 1-2 R&R rounds with substantive revisions
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 3 | Family norm |
-| Autoethnography | 1 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 4 | Family norm |
-| Meta-analysis | 4 | 14 article(s) found (OpenAlex keyword search, 2021-2026, 542 total in window; 2.6%) — confirms the journal publishes this at a meaningful rate |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 14 article(s) found (OpenAlex keyword search, 2021-2026, 542 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Standard APA / society-style |
-| **Writing style notes** | APA-style standard; passive voice common in methods/results; first-person increasingly accepted in introduction/discussion |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Society-affiliated specialty community. Reviewer expectations: methodological rigor, specialty-relevance, alignment with society's empirical traditions. R&R cycles common.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical psychology within society specialty | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | High | |
-| **Discourse community signals (editorial board)** | Specialty psychology society leadership | https://journals.sagepub.com/home/asm |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human-subjects work | Hard gate (IRB) | Family norm |
-| Vulnerable populations (clinical, elderly, etc.) | Heightened ethics scrutiny | Family norm |
-| Cross-cultural validity | Increasingly expected | Family norm |
-| Pre-registration / Open data | Growing expectation | Family norm |
+| Human-subjects work | *(pending)* | |
+| Vulnerable populations (clinical, elderly, etc.) | *(pending)* | |
+| Cross-cultural validity | *(pending)* | |
+| Pre-registration / Open data | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 SAGE 出版社統一的期刊層級 AI 政策(未找到 Assessment 期刊專屬的加嚴或放寬條款,journal-specific author-instructions 頁面因 SPA 前端無法直接擷取內容,僅能透過搜尋引擎快照佐證)。政策把 AI 使用分三類:輔助性(潤色文字/文法)不需揭露;生成性(影響研究方法、分析、結果或結論的用途,如文獻回顧輔助、程式碼生成、資料視覺化)投稿時必須揭露使用的工具、用途與理由;禁止用途包括:生成虛構文字或捏造數據、以 AI 取代真實受試者進行訪談、將 AI 生成圖像充當原始研究成果、偽造引用文獻、在編輯決策或同行評審過程使用 GenAI、未揭露的不當使用。AI/LLM 一律不得列名為作者或共同作者。已揭露的 GenAI 使用不會單獨導致退稿,但編輯在任何階段發現未揭露的不當使用可拒稿並依 COPE 指引調查。
 
@@ -246,34 +226,27 @@ Society-affiliated specialty community. Reviewer expectations: methodological ri
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Psychometric and assessment-methods research
-- Test development and validation studies
-- Cross-cultural assessment adaptation
-- Diagnostic / clinical assessment innovation
+*(pending)*
 
 ### Not Recommended For
 
-- Substantive personality / clinical research using existing measures
-- Pure theoretical assessment without empirical validation
-- Educational assessment (consider Educational and Psychological Measurement)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Personality Assessment](./journal-of-personality-assessment.md) | T&F personality-assessment specialist |
-| 2 | *(Educational and Psychological Measurement — community contribution welcome)* | SAGE psychometric-methods peer |
-| 3 | *(Psychological Assessment — community contribution welcome)* | APA clinical-assessment peer |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -287,3 +260,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

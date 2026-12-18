@@ -2,8 +2,9 @@
 
 # Alzheimer's & Dementia
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 239 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(no numeric rate found; AI-research pass 2026-07-13: LetPub community reports describe acceptance as competitive/"difficult", no percentage cited, unverified)* | |
+| **Acceptance Rate** | 33% (2025) ([source](https://alz-journals.onlinelibrary.wiley.com/journal/15525279/journal-metrics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(community estimate)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~2-3 months *(low confidence)* | AI-research pass 2026-07-13: Chinese-forum reports conflict — LetPub cites 6-12 weeks; MedSci cites ~96 days; unverified, treat as rough range only |
+| **Time to first decision** | 8 days (median, submission to first decision, 2025) ([source](https://alz-journals.onlinelibrary.wiley.com/journal/15525279/journal-metrics), read 2026-12-18) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | ~5 months *(single case, low confidence)* | AI-research pass 2026-07-13: based on one 2017-2018 muchong.com forum submission timeline (incl. one major-revision round); dated and unverified |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher) |
+| **Type** | Single blind review ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://onlinelibrary.wiley.com/page/journal/15525279/homepage/forauthors.html |
+| **Summary** | Publisher-wide (Wiley): authors must disclose their use of AI technologies when submitting a manuscript ([source](https://authors.wiley.com/ethics-guidelines/index.html), read 2026-12-18) |
+| **Source URL** | https://authors.wiley.com/ethics-guidelines/index.html |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$3,950 |
+| **Model** | Fully open access since 1 January 2024 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,850 / GBP 3,700 / EUR 4,120 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Featured Articles, Research, Brief Reports, Reviews, Perspectives |
-| **Word limit** | ~5,000 (Research); ~3,500 (Brief) |
+| **Word limit** | No limit on the methods and results sections of Research Articles; the introduction may not exceed 650 words and the discussion 1,500 words ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/author-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 275 words (structured for clinical) |
+| **Abstract limit** | Research Articles: structured (IMRaD) abstract of no more than 250 words ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/author-guidelines), read 2026-12-18) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,75 +145,54 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium |
-| **Non-Western epistemology openness** | Low-Medium |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical psychology within society's specialty area; methodological rigor expected |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear contribution to the society's specialty (vocational / aging / counseling / etc.) required
-- **Consequences of ignoring it**: Reviewer pushback for off-specialty work; expect 1-2 R&R rounds with substantive revisions
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 3 | Family norm |
-| Autoethnography | 1 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 4 | Family norm |
-| Meta-analysis | 4 | 129 article(s) found (OpenAlex keyword search, 2021-2026, 10000 total in window; 1.3%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 129 article(s) found (OpenAlex keyword search, 2021-2026, 10000 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Standard APA / society-style |
-| **Writing style notes** | APA-style standard; passive voice common in methods/results; first-person increasingly accepted in introduction/discussion |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Society-affiliated specialty community. Reviewer expectations: methodological rigor, specialty-relevance, alignment with society's empirical traditions. R&R cycles common.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical psychology within society specialty | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | High | |
-| **Discourse community signals (editorial board)** | Specialty psychology society leadership | https://alz-journals.onlinelibrary.wiley.com/journal/15525279 |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human-subjects work | Hard gate (IRB) | Family norm |
-| Vulnerable populations (clinical, elderly, etc.) | Heightened ethics scrutiny | Family norm |
-| Cross-cultural validity | Increasingly expected | Family norm |
-| Pre-registration / Open data | Growing expectation | Family norm |
+| Human-subjects work | *(pending)* | |
+| Vulnerable populations (clinical, elderly, etc.) | *(pending)* | |
+| Cross-cultural validity | *(pending)* | |
+| Pre-registration / Open data | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 期刊採 Wiley/COPE 標準 AI 政策:AI/AI輔助工具(如ChatGPT)可用於改善拼字與文法,但不得列為作者或共同作者,不具備原創研究發起與問責能力。若作者使用此類工具產出手稿任何部分,須在 Methods 或 Acknowledgments 段落揭露。政策為期刊層級公開頁面文字,非該刊獨有(全 Wiley 期刊通用),未見該刊對圖像生成式AI或AI輔助審稿的專屬額外規定。
 
@@ -249,34 +229,27 @@ Society-affiliated specialty community. Reviewer expectations: methodological ri
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- AD / dementia clinical research with strong methodology
-- Biomarker discovery and validation studies
-- Clinical trial reports (with CONSORT compliance)
-- Multidisciplinary AD research (clinical + neuroimaging + biomarkers)
+*(pending)*
 
 ### Not Recommended For
 
-- Pre-clinical animal-model only work (consider Neurobiology of Aging)
-- Non-AD dementias without comparative AD framing
-- Pure psychological-aging without AD/dementia specificity
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Dementia and Geriatric Cognitive Disorders](./dementia-and-geriatric-cognitive-disorders.md) | Karger dementia-research peer |
-| 2 | [Psychology and Aging](./psychology-and-aging.md) | APA cognitive-aging peer |
-| 3 | *(Journal of Alzheimer's Disease — community contribution welcome)* | IOS Press dedicated AD journal |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -289,3 +262,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

@@ -4,8 +4,9 @@
 
 # Clinical Psychology Review
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 385 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 19% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/clinical-psychology-review), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.55 | 2026-12-16 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 11 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/clinical-psychology-review), read 2026-12-18) | |
 | **Time to first review** | ~2.4 months (10.3 weeks) | Per SciRev (n=3 reviews) — small sample, treat as indicative only |
 | **Time to acceptance (total)** | ~3.8 months | Per SciRev (n=3 reviews), avg. ~2.0 review rounds; small sample, treat as indicative only |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per Elsevier default — varies by journal; some are double-blind) |
+| **Type** | Single anonymized ([source](https://www.sciencedirect.com/journal/clinical-psychology-review/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No outright pre-approval gate — conditional/disclosure-based: text-generation AI use is permitted subject to mandatory author disclosure; AI-generated/altered images are prohibited outright |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Publisher-wide (Elsevier): declare AI use, naming the tool and the reason, in a declaration before the references ([source](https://researcheracademy.elsevier.com/uploads/2026-06/genai_factsheet_authors_v1_updated-1.pdf), read 2026-12-18) |
+| **Source URL** | https://researcheracademy.elsevier.com/uploads/2026-06/genai_factsheet_authors_v1_updated-1.pdf |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $4670 |
+| **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/clinical-psychology-review), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 5,360 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/clinical-psychology-review), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Ordinarily not more than 50 pages including references and tables; exceptions with the prior approval of the Editor in Chief (limit stated in pages) ([source](https://www.sciencedirect.com/journal/clinical-psychology-review/publish/guide-for-authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/clinical-psychology-review/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,68 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (Elsevier author guide) and community-aggregator evidence (manusights.com submission and desk-reject guides) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international clinical-review authorship |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — diversity in clinical populations, intervention adaptation reviews published |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Clinical psychology meta-analysis / systematic review — child/adolescent (679 articles), anxiety/depression (484), mental health (326), psychotherapy techniques (258), child abuse/trauma (202), PTSD (179) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **critical synthesis** rather than literature compilation. PRISMA reporting required for systematic reviews. Initial editorial assessment → minimum 2 reviewers.
-- **Consequences of ignoring it**: Reviews lacking critical synthesis (vs literature compilation) get desk-rejected (community evidence: manusights desk-reject guide 2026-05). Editorial-fit issues add 1–2 weeks to timeline.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: Reviews lacking critical synthesis (vs literature compilation) get desk-rejected — third-party (community evidence: manusights desk-reject guide 2026-05).
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 0 | Outside scope — review venue only |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 4 | Critical conceptual reviews accepted |
-| Mixed methods | 1 | Qualitative meta-synthesis acceptable |
-| Meta-analysis | 5 | Core method; PRISMA expected |
-| Systematic review | 5 | Flagship format |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Systematic review | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Elsevier clinical-review format; PRISMA-aligned reporting; critical-synthesis vocabulary; structured systematic review presentation |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the clinical psychology meta-analysis / systematic review community — senior faculty with synthesis expertise. Single-anonymized review per Elsevier default. Minimum 2 reviewers per submission. Common reviewer demands: "Critical synthesis vs literature compilation?", "PRISMA compliance?", "Methodological quality assessment of included studies?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Clinical psychology meta-analysis + systematic review | https://www.elsevier.com/journals/clinical-psychology-review/02727358/guide-for-authors |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | N/A — synthesis venue |
-| **Discourse community signals (editorial board)** | International clinical-psychology synthesis researchers |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Anxiety / Depression treatment synthesis | Very High | Core topic (484 articles) |
-| PTSD synthesis | Very High | Core topic (179 articles) |
-| Child trauma synthesis | Very High | Core topic (202 articles) |
-| Psychotherapy outcome synthesis | Very High | Core topic (258 articles) |
-| Personality disorder synthesis | Very High | Core topic |
-| Suicide / Self-harm synthesis | High | Standard reporting required |
-| BDSM / Kink (clinical) | Untested-Low |
+| Anxiety / Depression treatment synthesis | *(pending)* |  |
+| PTSD synthesis | *(pending)* |  |
+| Child trauma synthesis | *(pending)* |  |
+| Psychotherapy outcome synthesis | *(pending)* |  |
+| Personality disorder synthesis | *(pending)* | |
+| Suicide / Self-harm synthesis | *(pending)* | |
+| BDSM / Kink (clinical) | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A for review articles |
-| **Single-author acceptance** | Possible for theoretical reviews; meta-analyses typically multi-author |
-| **Independent scholar friendliness** | Medium — synthesis work less infrastructure-dependent |
-| **Data transparency requirement** | High — PRISMA search strategy and inclusion/exclusion documentation expected |
-| **OPSEC compatibility** | High — review work does not expose primary data |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Elsevier 出版社統一政策（非期刊專屬頁）：作者可用生成式 AI 輔助改善語言/可讀性，須有人類監督並審閱結果，AI 不得列為作者/共同作者。審稿人與編輯目前禁止在同行評審與稿件評估過程使用生成式 AI 工具（如 ChatGPT），以保護作者權利與研究機密性；Elsevier 表示正評估合規工具，未來可能修訂。未找到 Clinical Psychology Review 期刊專屬（與出版社政策不同的）AI 政策頁面，判斷為沿用 Elsevier 通用政策。
 
@@ -254,44 +241,27 @@ Reviewers drawn primarily from the clinical psychology meta-analysis / systemati
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Literature compilation without critical synthesis (community evidence: manusights desk-reject guide 2026-05)
-- Failure to follow PRISMA reporting for systematic reviews
-- Original empirical research (consider clinical empirical venues)
-- AI-generated images per Elsevier policy
-- Failure to disclose AI use
+- Literature compilation without critical synthesis — third-party (community evidence: manusights desk-reject guide 2026-05)
 
 ### Soft Tax
 
-Low for systematic-review tradition authors comfortable with PRISMA. Moderate for authors transitioning from empirical work — must master critical-synthesis register. 24-month AAM embargo on Elsevier subscription path is a visibility cost.
+*(pending)*
 
 ### Best Suited For
 
-- Systematic reviews and meta-analyses in clinical psychology
-- Critical conceptual reviews of clinical-psychology debates
-- Treatment outcome literature syntheses
-- Child trauma, anxiety, depression, PTSD synthesis work
-- Psychotherapy technique meta-analyses
-- Personality disorder mechanism synthesis
+*(pending)*
 
 ### Not Recommended For
 
-- Original empirical research (consider JCCP, J Psychopathology and Clinical Science)
-- Pure qualitative work
-- Literature compilations without critical synthesis
-- Authors needing rapid OA visibility (24-month AAM embargo)
-- Pure autoethnography
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Consulting and Clinical Psychology](./journal-of-consulting-and-clinical-psychology.md) | If recast as treatment-outcome empirical work; APA family |
-| 2 | [Journal of Psychopathology and Clinical Science](./journal-of-psychopathology-and-clinical-science.md) | If mechanism-focused synthesis; APA family |
-| 3 | [Annual Review of Psychology](./annual-review-of-psychology.md) | Not applicable for direct submission (invitation-only); but informationally adjacent for synthesis tradition |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top clinical-empirical venue as "too synthesis-oriented," Clinical Psychology Review is often a better fit because: it specializes in systematic reviews and meta-analyses; PRISMA-strict editorial culture; and Elsevier reach provides high-prestige outlet for synthesis work.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +274,4 @@ Low for systematic-review tradition authors comfortable with PRISMA. Moderate fo
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

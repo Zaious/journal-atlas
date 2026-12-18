@@ -4,8 +4,9 @@
 
 # Journal of Consulting and Clinical Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 456 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 81% rejection rate in 2023 excluding out-of-scope submissions, 82% including them; 72 accepted of 374 received (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.56 | 2026-12-16 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 20 days (average; no year stated) ([source](https://www.apa.org/pubs/journals/ccp/about), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized — JCCP's own submission guidelines confirm a mandatory "masked reviewing system for all submissions" (verified live 2026-07-20 at apa.org/pubs/journals/ccp/submit; "masked" is APA/psychology's field-specific term for double-anonymized review, not a distinct lighter policy) |
+| **Type** | Masked reviewing system for all submissions ([source](https://www.apa.org/pubs/journals/ccp/submit), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | Conditional / disclosure-based — no editorial pre-approval needed, but disclosure + AI-tool attribution is mandatory in Methods/Acknowledgments (confirmed live 2026-07-20 via APA's publisher-wide generative-AI policy page, apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai) |
 | **Leniency (1-5)** | 4 — APA's policy permits AI use for idea generation, drafting, analysis, and code as long as disclosed/cited; the only hard limits are no AI authorship and no entry of confidential submitted content into AI tools |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): generative AI use in drafting must be disclosed in the methods section and cited; AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/ccp/submit), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/ccp/submit |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: open access offered ([source](https://www.apa.org/pubs/journals/ccp/about), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA APC for all subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Full-length manuscripts not more than 35 pages in total, including cover page, abstract, text, references, tables and figures; never more than 45 pages (limit stated in pages) ([source](https://www.apa.org/pubs/journals/ccp/submit), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Structured, up to 250 words, on a separate page ([source](https://www.apa.org/pubs/journals/ccp/submit), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,83 +148,69 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (apa.org/pubs/journals/ccp) and community-aggregator evidence (editage.com) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — clinical psychology has internationalizing reach; cross-cultural treatment efficacy studies regularly published |
-| **Non-Western epistemology openness** | Medium — accepts non-Western treatment-adaptation data within RCT framework |
-| **Diversity topic receptiveness** | High — race, ethnicity, gender, LGBTQ-affirmative therapy papers regularly published |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Clinical psychology — psychotherapy techniques (1,436 articles), child/adolescent psychosocial development (2,290), anxiety/depression psychometrics (672), substance abuse treatment (620), personality disorders / psychopathology (526) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **clinical psychology treatment or prevention contribution** — RCT-friendly, outcome-focused, with clear clinical implications. EIC Joanne Davila's editorial line prioritizes treatment + prevention.
-- **Consequences of ignoring it**: Format-noncompliant manuscripts returned without review. Desk rejection broadly in 20–50% range across APA psychology journals.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Dominant — RCT and controlled clinical trials core |
-| Qualitative interviews | 1 | Rare; qualitative clinical work typically goes to dedicated qualitative-health venues |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | Occasional; clinical theoretical contributions accepted |
-| Mixed methods | 2 | Accepted with quantitative dominance |
-| Meta-analysis | 5 | Welcomed; PRISMA reporting expected |
-| Treatment outcome | 5 | Core method |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Treatment outcome | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA-style formal academic register; clinical-psychology vocabulary (DSM-5-TR, evidence-based practice, treatment fidelity, effect sizes); CONSORT-style reporting for trials |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from clinical psychology and clinical-health psychology specialists — APA Division 12 (Society of Clinical Psychology) faculty and senior clinicians. Expect deep literacy in CBT, DBT, ACT, IPT, psychodynamic treatments, child/adolescent intervention, substance use treatment, and treatment outcome research methods. Common reviewer demands: "Clinical significance beyond statistical significance?", "Treatment fidelity?", "Long-term follow-up?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Clinical psychology + clinical-health psychology specialists | https://www.apa.org/pubs/journals/ccp |
-| **Reviewer competence variance** | Medium — clinical depth high; variance in specialist-population literacy |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) — RCT methodology is the journal's center of gravity |
-| **Discourse community signals (editorial board)** | International clinical-psychology programs; APA Division 12 affiliations |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Suicide / Self-harm | Very High | Core clinical topic; standard reporting required |
-| Substance use treatment | Very High | Core topic (620 articles) |
-| Personality disorders | Very High | Core topic (526 articles) |
-| Trauma / PTSD | Very High | Core clinical topic |
-| Sexual abuse / Violence | High | Published with clinical-treatment framing |
-| BDSM / Kink (clinical) | Untested-Low | Clinical-affirmative framings of kink relatively rare in mainstream clinical journals |
-| LGBTQ-affirmative therapy | Medium-High | Published with treatment-efficacy framing |
-| Eating disorders | Very High | Core topic |
+| Suicide / Self-harm | *(pending)* | |
+| Substance use treatment | *(pending)* |  |
+| Personality disorders | *(pending)* |  |
+| Trauma / PTSD | *(pending)* | |
+| Sexual abuse / Violence | *(pending)* | |
+| BDSM / Kink (clinical) | *(pending)* | |
+| LGBTQ-affirmative therapy | *(pending)* | |
+| Eating disorders | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work; clinical-trial registration expected |
-| **Single-author acceptance** | Uncommon — clinical trials and treatment studies typically multi-author |
-| **Independent scholar friendliness** | Low — clinical infrastructure typically required |
-| **Data transparency requirement** | High — clinical-trial registration; data-sharing increasingly expected |
-| **OPSEC compatibility** | Medium — clinical data requires careful pseudonymization; mandatory reporting may apply for certain disclosures |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** Publisher-wide APA generative-AI policy, confirmed present verbatim on JCCP's own submission-guidelines page: generative AI/LLM use in drafting a manuscript is permitted but must be disclosed in the Methods section and cited; AI cannot be listed as an author. This is a permission-with-disclosure gate, not a ban and not fully open. No journal-specific deviation from the standard APA policy was found.
 
@@ -253,45 +240,27 @@ Reviewers drawn primarily from clinical psychology and clinical-health psycholog
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Format-noncompliant manuscripts returned without review (community evidence: APA editorial practice 2026-05)
-- Pure qualitative clinical work (consider Qualitative Health Research, qualitative-psychology venues)
-- Manuscripts without treatment / prevention focus
-- Failure to disclose AI use per APA publisher policy
-- Single-case studies without strong theoretical or clinical-impact justification
+- Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for RCT-tradition clinical authors. Moderate for non-RCT empirical authors — typically requires alignment with treatment-outcome framing. APA format and CONSORT reporting are standard expectations. Long APA review cycle should be planned for.
+*(pending)*
 
 ### Best Suited For
 
-- Randomized controlled treatment trials in clinical psychology
-- Child and adolescent psychosocial intervention research
-- Psychotherapy outcome and process research
-- Anxiety, depression, trauma, substance abuse treatment studies
-- Personality disorders and psychopathology research with clinical-impact framing
-- Meta-analyses of clinical-treatment literatures
-- Digital mental health intervention RCTs
+*(pending)*
 
 ### Not Recommended For
 
-- Pure autoethnography or first-person clinical narratives
-- Single-case qualitative analyses (consider qualitative-psychology venues)
-- Critical / discursive clinical-psychology papers (consider Theory & Psychology)
-- Pure theoretical clinical contributions without empirical test
-- Authors needing rapid turnaround
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Clinical Psychology Review](./clinical-psychology-review.md) | If recast as systematic review / meta-analysis; Elsevier; clinical-review specialty |
-| 2 | [Journal of Psychopathology and Clinical Science](./journal-of-psychopathology-and-clinical-science.md) | If the work has psychopathology / mechanism focus; APA family (titled *Journal of Abnormal Psychology* until 2022) |
-| 3 | [Journal of Child Psychology and Psychiatry](./journal-of-child-psychology-and-psychiatry.md) | If the work is child/adolescent focused; ACAMH/Wiley |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top general clinical-psychology venue as "too specialty-focused," JCCP is often a better fit because: it specializes in clinical-treatment outcome research with deep reviewer-pool expertise; RCT-friendly editorial culture; and APA Division 12 affiliation provides built-in clinical audience.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -305,3 +274,4 @@ Low for RCT-tradition clinical authors. Moderate for non-RCT empirical authors �
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

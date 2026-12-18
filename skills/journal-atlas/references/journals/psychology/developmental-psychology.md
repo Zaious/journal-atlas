@@ -4,8 +4,9 @@
 
 # Developmental Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 438 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | ~24.6%（即拒稿率 75.4%，換算而得） | 2026-07-20 擷取自 APA 官方期刊頁面 apa.org/pubs/journals/dev/about（頁面本身未標示統計年份，建議日後覆核是否更新） |
+| **Acceptance Rate** | Rejection rate 75.4% (journal page; no year stated) ([source](https://www.apa.org/pubs/journals/dev/about), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.84 | 2026-12-16 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | 44 天（平均） | 2026-07-20 擷取自 APA 官方期刊頁面 apa.org/pubs/journals/dev/about（頁面本身未標示統計年份） |
+| **Time to first decision** | 44 days (average; no year stated) ([source](https://www.apa.org/pubs/journals/dev/about), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per APA default) |
+| **Type** | Masked review for all submissions ([source](https://www.apa.org/pubs/journals/dev/submit), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): AI use in drafting must be disclosed in the methods section and cited ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: publisher-wide (APA) green self-archiving and gold (APC) open access options ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA APC for all subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Up to 4,500 words for a brief report, 10,500 words for a larger research report, 15,000 words for a report of multiple studies or comprehensive longitudinal studies ([source](https://www.apa.org/pubs/journals/dev/submit), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.apa.org/pubs/journals/dev/submit), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,83 +148,69 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (apa.org/pubs/journals/dev, APA 2019 operating statistics) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international developmental research community |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — race, SES, family-structure diversity papers published |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Lifespan developmental psychology — child/adolescent psychosocial development (2,707 articles), early childhood (1,938), child/animal learning (1,884), attachment (804), cognitive abilities (757), language development (541) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **developmental psychology contribution** — lifespan focus, developmental processes, age-related change, or developmental mechanisms. Empirical contributions emphasized over pure theoretical work.
-- **Consequences of ignoring it**: 72% rejection rate (2019 APA statistics: 711 manuscripts → 195 accepted). Standard APA peer review filters non-developmental submissions.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: 72% rejection rate (2019 APA statistics: 711 manuscripts → 195 accepted).
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 2 | Accepted with mixed-methods framing |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 3 | Accepted with developmental focus |
-| Mixed methods | 4 | Common in developmental research |
-| Meta-analysis | 5 | 23 article(s) found (OpenAlex keyword search, 2021-2026, 1693 total in window; 1.4%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Longitudinal designs | 5 | Distinctive valued strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 23 article(s) found (OpenAlex keyword search, 2021-2026, 1693 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Longitudinal designs | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA-style formal academic register; developmental-psychology vocabulary; longitudinal analysis reporting (growth-curve modeling, multilevel analysis); statistical reporting standards |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the developmental psychology and lifespan psychology community — APA Division 7 (Developmental Psychology) faculty and senior researchers across infancy, child, adolescent, adult, and older-adult developmental specializations. Expect deep literacy in developmental cascades, attachment theory, language development, executive function development, and modern longitudinal-methods. Common reviewer demands: "Developmental significance vs. age-related description?", "Longitudinal design quality?", "Cross-age generalizability?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Lifespan developmental psychology | https://www.apa.org/pubs/journals/dev |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International developmental-psychology programs; APA Division 7 affiliations |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Child / Adolescent mental health | Very High | Core developmental topic |
-| Bullying / Aggression | High | Core topic (462 articles) |
-| Family structure / Divorce | High | Core topic |
-| Digital technology × child development | High | Core topic (689 articles) |
-| Race / Ethnicity development | High | Strong precedent |
-| LGBTQ child / adolescent | Medium-High |
-| Trauma / Abuse | High | Standard reporting required |
-| Disability / Special needs | High | Core topic |
+| Child / Adolescent mental health | *(pending)* | |
+| Bullying / Aggression | *(pending)* |  |
+| Family structure / Divorce | *(pending)* | |
+| Digital technology × child development | *(pending)* |  |
+| Race / Ethnicity development | *(pending)* | |
+| LGBTQ child / adolescent | *(pending)* | |
+| Trauma / Abuse | *(pending)* | |
+| Disability / Special needs | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; child-protection protocols required |
-| **Single-author acceptance** | Uncommon — developmental research typically collaborative |
-| **Independent scholar friendliness** | Low — child-recruitment infrastructure typically required |
-| **Data transparency requirement** | High — open data encouraged (APA badges) |
-| **OPSEC compatibility** | Medium — child-data anonymization rigorous; mandatory reporting protocols apply |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為APA全社通用政策，非期刊專屬頁面明文重述，但Developmental Psychology投稿頁引用適用APA全部政策。事實：AI不得列為作者；若AI用於草擬手稿內容，須在methods章節揭露並引註；審稿人/編輯禁止將待審手稿輸入AI工具（保密考量）；未見「事前需編輯許可」的關卡，屬揭露制而非許可制。因政策為出版社統一政策、非期刊獨有現場證據，信心中等。
 
@@ -256,45 +243,28 @@ Reviewers drawn primarily from the developmental psychology and lifespan psychol
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
 - 72% rejection rate (community evidence: APA 2019 statistics)
-- Manuscripts without developmental focus or lifespan framing
-- Pure qualitative work without developmental-mechanism contribution
-- Failure to disclose AI use per APA publisher policy
-- Inadequate IRB documentation for child / minor participants
+- Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for developmental-tradition empirical authors. Moderate for adjacent-discipline submissions (e.g., social psychology with developmental angle) — must foreground developmental contribution. Long APA review cycle should be planned for.
+*(pending)*
 
 ### Best Suited For
 
-- Child and adolescent psychosocial development empirical studies
-- Early childhood developmental research
-- Language and cognitive development across the lifespan
-- Attachment and family-dynamics research
-- Longitudinal developmental designs
-- Meta-analyses of developmental literatures
-- Bullying, aggression, and peer-relations research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure autoethnography or first-person developmental narratives
-- Single-case qualitative analyses
-- Adult-only research without developmental angle (consider JEP:General, JPSP)
-- Critical / discursive developmental work (consider Theory & Psychology)
-- Authors needing rapid turnaround
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Child Psychology and Psychiatry](./journal-of-child-psychology-and-psychiatry.md) | If the work has clinical / mental-health focus; ACAMH / Wiley |
-| 2 | [Journal of Educational Psychology](./journal-of-educational-psychology.md) | If the work has learning / academic-achievement focus; APA family |
-| 3 | [Journal of Personality and Social Psychology](./journal-of-personality-and-social-psychology.md) | If the work has older-adult / personality-development focus; APA flagship |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top general-psychology venue as "too age-specific," Developmental Psychology is often a better fit because: it specializes in lifespan developmental processes with deep reviewer-pool expertise; longitudinal designs are valued; and APA Division 7 affiliation provides built-in audience.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -309,3 +279,4 @@ Low for developmental-tradition empirical authors. Moderate for adjacent-discipl
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
