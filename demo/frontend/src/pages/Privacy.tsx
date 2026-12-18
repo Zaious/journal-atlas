@@ -80,8 +80,8 @@ export default function Privacy() {
             stopped to ask a question, found nothing, failed, turned away,
             abandoned), the field of the best match, and how many follow-ups were
             asked. No address, no part of your text and no identifier goes into
-            them; they sit in memory, restart from zero with the server, and are
-            public on the <a href="/status/">status page</a>.
+            them; they are saved in a small file on the server so they survive
+            restarts, are kept for 30 days, and are public on the <a href="/status/">status page</a>.
           </li>
           <li>
             If a call to the model provider fails, the error is written to the

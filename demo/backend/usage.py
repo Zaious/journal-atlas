@@ -13,10 +13,14 @@ That is all this module records, and it is deliberately narrow:
 * How many follow-up questions were asked.
 
 It never sees an address, a header, a user agent, or any part of what was
-pasted. Like ``ratelimit.py`` it lives in memory only: the demo persists nothing
-between requests, and a counter file would trade that away. The cost is that the
-numbers restart from zero whenever the process restarts, and the public
-``/api/usage`` says so.
+pasted. The totals are written to one small JSON file (``usage.json`` next to
+the service's data directory, see ``default_path``) after each change, so a
+deploy or restart does not wipe them; the backend is redeployed several times a
+day, and in memory alone nothing ever accumulated (maintainer, 2026-12-19). The
+file holds exactly what ``/api/usage`` serves and nothing else; on load every
+value is checked against the same closed sets, so a hand-edited or damaged file
+cannot put text into the public output. Without a path the counter stays in
+memory, which is what the tests and a local run use.
 
 The one signal that matters for the maintainer is ``no_candidates`` plus a top
 field that is thin: that is where people ask and the corpus has nothing to say.
@@ -24,9 +28,12 @@ field that is thin: that is where people ask and the corpus has nothing to say.
 
 from __future__ import annotations
 
+import json
+import os
 import threading
 import time
 from collections import Counter
+from pathlib import Path
 
 # A closed set, so an unexpected string can never be used to smuggle text in.
 OUTCOMES = (
@@ -46,11 +53,86 @@ def _day(now: float) -> str:
     return time.strftime("%Y-%m-%d", time.gmtime(now))
 
 
+def default_path() -> Path | None:
+    """Where the totals live on the server.
+
+    ``USAGE_FILE`` if set; otherwise ``usage.json`` beside the service's
+    ``APP_DB`` (the Outpost data directory, which deploys never overwrite);
+    otherwise None, meaning memory only.
+    """
+    explicit = os.environ.get("USAGE_FILE")
+    if explicit:
+        return Path(explicit)
+    db = os.environ.get("APP_DB")
+    if db:
+        return Path(db).parent / "usage.json"
+    return None
+
+
+def _valid_day(key: object) -> bool:
+    return (isinstance(key, str) and len(key) == 10
+            and time.strptime(key, "%Y-%m-%d") is not None)
+
+
+def _count(value: object) -> int:
+    return value if isinstance(value, int) and not isinstance(value, bool) and value >= 0 else 0
+
+
 class UsageCounter:
-    def __init__(self) -> None:
+    def __init__(self, path: Path | str | None = None) -> None:
         self._days: dict[str, dict] = {}
         self._lock = threading.Lock()
         self._since = time.time()
+        self._path = Path(path) if path else None
+        if self._path:
+            self._load()
+
+    def _load(self) -> None:
+        try:
+            raw = json.loads(self._path.read_text(encoding="utf-8"))
+        except FileNotFoundError:
+            return
+        except (OSError, ValueError):
+            # A damaged file must not stop the API; start over beside it.
+            return
+        if not isinstance(raw, dict):
+            return
+        since = raw.get("since")
+        if isinstance(since, (int, float)) and 0 < since <= time.time():
+            self._since = float(since)
+        for key, b in (raw.get("days") or {}).items():
+            try:
+                if not _valid_day(key) or not isinstance(b, dict):
+                    continue
+            except ValueError:
+                continue
+            outcomes = Counter({o: _count(b.get("outcomes", {}).get(o)) for o in OUTCOMES})
+            fields = Counter()
+            for name, n in (b.get("top_field") or {}).items():
+                if isinstance(name, str) and len(name) <= _FIELD_MAX_LEN and name.replace("-", "").replace("_", "").isalnum():
+                    fields[name] = _count(n)
+            self._days[key] = {"outcomes": +outcomes, "top_field": +fields,
+                               "followups": _count(b.get("followups"))}
+        for old in sorted(self._days)[:-KEEP_DAYS]:
+            del self._days[old]
+
+    def _save(self) -> None:
+        """Write the totals atomically. Called with the lock held."""
+        if not self._path:
+            return
+        data = {
+            "since": self._since,
+            "days": {k: {"outcomes": dict(b["outcomes"]), "top_field": dict(b["top_field"]),
+                         "followups": b["followups"]} for k, b in self._days.items()},
+        }
+        try:
+            self._path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = self._path.with_suffix(".tmp")
+            tmp.write_text(json.dumps(data, sort_keys=True), encoding="utf-8")
+            os.replace(tmp, self._path)
+        except OSError:
+            # Counting must never break a search; the next change tries again.
+            pass
 
     def _bucket(self, now: float) -> dict:
         day = _day(now)
@@ -71,11 +153,13 @@ class UsageCounter:
             bucket["outcomes"][outcome] += 1
             if top_field and len(top_field) <= _FIELD_MAX_LEN:
                 bucket["top_field"][top_field] += 1
+            self._save()
 
     def record_followup(self, now: float | None = None) -> None:
         now = time.time() if now is None else now
         with self._lock:
             self._bucket(now)["followups"] += 1
+            self._save()
 
     def snapshot(self, days: int = 14) -> dict:
         with self._lock:
@@ -93,7 +177,11 @@ class UsageCounter:
             return {
                 "days": rows,
                 "since": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(self._since)),
-                "note": ("Anonymous totals kept in memory: no address, no text, no "
+                "note": ("Anonymous daily totals, saved to a file on the server so "
+                         "they survive restarts: no address, no text, no identifier. "
+                         "Counting began at 'since', so the first day can be partial."
+                         if self._path else
+                         "Anonymous totals kept in memory: no address, no text, no "
                          "identifier. They restart from zero when the server restarts, "
                          "so a day can be partial."),
             }

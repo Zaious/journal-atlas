@@ -118,8 +118,9 @@ app.add_middleware(
 # follow-ups. /api/coverage and /api/health are not counted: they cost nothing
 # and blocking them would hide the very message explaining the block.
 LIMITER = ratelimit.RateLimiter()
-# Anonymous daily totals, in memory; see usage.py for exactly what is kept.
-USAGE = usage.UsageCounter()
+# Anonymous daily totals, saved to the data directory on the server so a deploy
+# does not wipe them; see usage.py for exactly what is kept.
+USAGE = usage.UsageCounter(usage.default_path())
 
 
 # Input size caps. These bound the cost of a *single* request, which rate

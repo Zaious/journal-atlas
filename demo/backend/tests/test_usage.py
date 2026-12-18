@@ -115,3 +115,53 @@ def test_a_dropped_connection_is_counted_as_abandoned(monkeypatch):
     asyncio.run(run())
     today = main.USAGE.snapshot()["days"][-1]
     assert today["outcomes"]["abandoned"] == 1
+
+
+def test_totals_survive_a_restart_when_a_file_is_given(tmp_path):
+    path = tmp_path / "data" / "usage.json"
+    first = usage.UsageCounter(path)
+    first.record("completed", "psychology", now=0)
+    first.record_followup(now=0)
+    second = usage.UsageCounter(path)
+    row = second.snapshot()["days"][0]
+    assert row["searches"] == 1
+    assert row["top_field"] == {"psychology": 1}
+    assert row["followups"] == 1
+    assert second.snapshot()["since"] == first.snapshot()["since"]
+    assert "survive restarts" in second.snapshot()["note"]
+
+
+def test_the_file_holds_only_the_closed_sets(tmp_path):
+    path = tmp_path / "usage.json"
+    usage.UsageCounter(path).record("completed", "psychology", now=0)
+    stored = json.loads(path.read_text(encoding="utf-8"))
+    assert set(stored) == {"since", "days"}
+    assert set(stored["days"]["1970-01-01"]) == {"outcomes", "top_field", "followups"}
+
+
+def test_a_tampered_or_damaged_file_cannot_put_text_into_the_output(tmp_path):
+    path = tmp_path / "usage.json"
+    path.write_text(json.dumps({"since": 0, "days": {
+        "1970-01-01": {"outcomes": {"completed": 2, SECRET_TEXT: 5},
+                       "top_field": {SECRET_TEXT: 1, "psychology": "9", "hci": 3},
+                       "followups": -4},
+        "not a date": {"outcomes": {"completed": 1}},
+    }}), encoding="utf-8")
+    counter = usage.UsageCounter(path)
+    blob = json.dumps(counter.snapshot())
+    assert "ZEBRA" not in blob and "not a date" not in blob
+    row = counter.snapshot()["days"][0]
+    assert row["searches"] == 2 and row["top_field"] == {"hci": 3} and row["followups"] == 0
+
+    path.write_text("{broken", encoding="utf-8")
+    assert usage.UsageCounter(path).snapshot()["days"] == []
+
+
+def test_default_path_prefers_usage_file_then_app_db(monkeypatch, tmp_path):
+    monkeypatch.delenv("USAGE_FILE", raising=False)
+    monkeypatch.delenv("APP_DB", raising=False)
+    assert usage.default_path() is None
+    monkeypatch.setenv("APP_DB", str(tmp_path / "data" / "x.db"))
+    assert usage.default_path() == tmp_path / "data" / "usage.json"
+    monkeypatch.setenv("USAGE_FILE", str(tmp_path / "u.json"))
+    assert usage.default_path() == tmp_path / "u.json"
