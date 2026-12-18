@@ -4,8 +4,9 @@
 
 # Journal of Personality and Social Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0022-3514 |
 | **ISSN (Online)** | 1939-1315 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.apa.org/pubs/journals/psp/ |
+| **URL** | https://www.apa.org/pubs/journals/psp |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 836 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | Rejection rate 86.0% (journal page; no year stated); 89% rejection rate in 2023 excluding out-of-scope submissions, 89% including them (APA 2023 journal operations report) ([journal](https://web.archive.org/web/20260712085244/https://www.apa.org/pubs/journals/psp/about), archived copy of 12 July 2026; [APA 2023 report](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.42 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 31 days (average; no year stated) ([source](https://web.archive.org/web/20260712085244/https://www.apa.org/pubs/journals/psp/about), archived copy of 12 July 2026) | |
 | **Time to first review** | ~16–25 weeks (~4–6 months), per SciRev | SciRev (n=4, 2014–2017): 16.1 / 21.1 / 25.3 weeks; small, dated sample — no official figure published by journal (source: https://scirev.org/reviews/journal-of-personality-and-social-psychology/) |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Masked review (APA's official term; substantively equivalent to double-anonymized) — manuscript body is anonymized so reviewers do not see author identity; a separate cover letter with author names/affiliations is shown to the editor only, not to reviewers. Rejection by one section editor counts as rejection by all three JPSP sections — a rejected manuscript should not be resubmitted to another section. (Verified: apa.org/pubs/journals/psp/submit) |
+| **Type** | Masked review for all submissions ([source](https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit), archived copy of 16 September 2026) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): AI use in drafting must be disclosed in the methods section and cited; AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: publisher-wide (APA), APC open access is offered for all APA subscription-based journals ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA-wide: the APC for all APA subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No formal word limit on submissions ([source](https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit), archived copy of 16 September 2026) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words, on a separate page ([source](https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit), archived copy of 16 September 2026) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,62 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices, editorial board statements, and community-aggregator evidence (apa.org, manusights.com, scirev.org) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium — cross-cultural quantitative work published (2,097 articles on "Cultural Differences and Values" per OpenAlex), but framings expected to align with mainstream Western personality/social psychology canon |
-| **Non-Western epistemology openness** | Low-Medium — non-Western data accepted; non-Western theoretical frameworks less common |
-| **Diversity topic receptiveness** | Medium-High — race, gender, sexual identity, minority-stress papers regularly published with quantitative experimental designs |
-| **Dominant theoretical tradition** | Mainstream personality theory (Big Five, identity processes), social identity theory (Tajfel/Turner), attachment theory, terror management, evolutionary psychology, moral psychology (per OpenAlex top-10 topics) |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must engage **mainstream personality/social-psychology theory with multi-study programmatic evidence**. APA editorial standard strongly prefers 2–4 studies advancing a single theoretical claim. Theoretical advance must be substantive, not incremental.
-- **Consequences of ignoring it**: Desk reject highly likely for single-study designs without strong theoretical justification; manuscripts that fail to reformat per APA guidelines on revision trigger desk reject without further review.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Dominant — multi-study experimental and survey programs are the journal's center of gravity |
-| Qualitative interviews | 1 | Rare — qualitative work has near-zero precedent at JPSP |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | Occasionally published when proposing testable theory |
-| Mixed methods | 2 | Accepted when quantitative dominates |
-| Meta-analysis | 5 | Welcomed; PRISMA reporting expected |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — strict APA-style third-person scholarly register |
-| **Expected density** | Almost none; first-person reserved for limitations / positionality statements only |
-| **Writing style notes** | APA-style formal academic register; mainstream personality/social-psychology vocabulary; statistical reporting (effect sizes, confidence intervals, mediation/moderation) expected in main text |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the international personality and social-psychology research community — strong representation of APA Division 8 (Society for Personality and Social Psychology), tenure-track and senior faculty at quantitative-empirical programs. Expect deep literacy in social identity theory, identity-process models, attachment theory, terror management theory, evolutionary psychology, and modern statistical methods (SEM, mediation, multilevel modeling). Common reviewer demands: "Where are the multi-study replications?", "Effect sizes and confidence intervals?", "Theoretical contribution beyond effect demonstration?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Mainstream personality/social psychology — multi-study programmatic empirical research | https://www.apa.org/pubs/journals/psp |
-| **Reviewer competence variance** | Medium — strong methodological depth; variance in non-Western or qualitative-methods literacy |
-| **Quantitative mindset bias on qualitative work?** | Yes (very strong) — reviewers apply quantitative-rigor heuristics (representativeness, generalizability, replicability) to any non-experimental submission |
-| **Discourse community signals (editorial board)** | International social-psychology programs; predominantly US/North American institutions; SPSP affiliations | https://www.apa.org/pubs/journals/psp |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| BDSM / Kink | Low | Rare in publication; would require quantitative framing and IRB documentation |
-| Drug use | Medium | Published with quantitative personality/identity framing |
-| Sex work | Untested-Low | No prominent precedent in recent decade |
-| Suicide / Self-harm | Medium-High | Published in attachment / self-esteem / identity-process frameworks |
+| BDSM / Kink | *(pending)* | |
+| Drug use | *(pending)* | |
+| Sex work | *(pending)* | |
+| Suicide / Self-harm | *(pending)* | |
 | Political extremism | Low | 0 article(s) found (OpenAlex keyword search, 2021-2026, 1028 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Sexual identity / LGBTQ | Medium-High | Published within identity-process and minority-stress frameworks |
-| Mortality / Existential | High | Terror management theory is a JPSP-affiliated tradition |
+| Sexual identity / LGBTQ | *(pending)* | |
+| Mortality / Existential | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Uncommon — multi-study designs typically require collaboration |
-| **Independent scholar friendliness** | Low — lab-equipped, multi-study programs favored |
-| **Data transparency requirement** | High — open data and open materials increasingly expected (APA badges, preregistration encouraged) |
-| **OPSEC compatibility** | Medium — survey/experimental data typically aggregable; transparency norms apply but pseudonymization standard |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** APA-wide policy applies to JPSP: generative AI may be used to draft/edit but its use MUST be disclosed and cited in the Method section; AI cannot be named as an author; authors remain responsible for accuracy of AI-provided content and citations; entering submitted/manuscript content into generative-AI tools is prohibited (breaks confidentiality). Allowed-with-mandatory-disclosure, not a ban and not fully open.
 
@@ -256,44 +238,28 @@ Reviewers drawn primarily from the international personality and social-psycholo
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Single-study designs without strong theoretical or replication-package justification (community evidence: manusights / community-source review 2026-05)
-- Reformat-on-resubmit failures (APA editorial practice: desk reject on revision when format guidelines not followed)
-- Pure qualitative or autoethnographic submissions
-- Failure to disclose AI use per APA publisher policy
-- Manuscripts outside mainstream personality / social-psychology canonical framing
+- Single-study designs without strong theoretical or replication-package justification — third-party (community evidence: manusights / community-source review 2026-05)
+- Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-High for qualitative or single-study authors — typically requires complete restructuring with multi-study quantitative scaffolding. For mainstream-aligned authors, soft tax is moderate: APA-style formatting, multi-study programming, theoretical-advance articulation, and engagement with current SPSP literature canon.
+*(pending)*
 
 ### Best Suited For
 
-- Multi-study quantitative / experimental personality and social-psychology programs (2–4 studies advancing a single theoretical claim)
-- Social identity theory, terror management, evolutionary psychology, moral psychology empirical work
-- Big Five / personality-process research with novel theoretical contribution
-- Cross-cultural quantitative comparative studies with strong theoretical framing
-- Meta-analyses of major personality / social-psychology literatures
+*(pending)*
 
 ### Not Recommended For
 
-- Pure autoethnography or first-person reflective work
-- Single-case qualitative analyses
-- Theoretical / conceptual papers without empirical test
-- Cultural-psychology dialogical-self work (better suited to Culture & Psychology)
-- Critical / discursive psychology papers (better suited to Theory & Psychology)
-- Authors needing rapid turnaround (long APA review cycle is normal)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Personality and Social Psychology Bulletin](./personality-and-social-psychology-bulletin.md) | SPSP affiliated; same paradigm; slightly lower acceptance bar; SAGE-published with comparable community |
-| 2 | [Self and Identity](./self-and-identity.md) | If the work is identity-focused quantitative social psychology; T&F published; comparable empirical-multistudy paradigm |
-| 3 | [Personality and Individual Differences](./personality-and-individual-differences.md) | If the paper is individual-differences focused (ISSID affiliation); broader methodological tolerance |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top general-psychology venue (e.g., *Psychological Review*, *Perspectives on Psychological Science*), JPSP is often a better fit because: it specializes in personality/social psychology with deep reviewer-pool expertise; multi-study programmatic packages are the journal's native format; and the SPSP-affiliated audience provides built-in citation community.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +274,4 @@ High for qualitative or single-study authors — typically requires complete res
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

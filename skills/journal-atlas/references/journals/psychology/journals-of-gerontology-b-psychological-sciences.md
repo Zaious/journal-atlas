@@ -2,8 +2,9 @@
 
 # The Journals of Gerontology: Series B (Psychological Sciences)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 247 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(community estimate)* | |
+| **Acceptance Rate** | 21% — third-party (CountryOfPapers; year not stated) ([source](https://countryofpapers.com/journal/journals-of-gerontology---series-b-psychological-sciences-and-social-sciences), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(community estimate)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher) |
+| **Type** | Single-blind (Psychological Sciences section) ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://academic.oup.com/journals/pages/authors/preparing_your_manuscript/ai-policy |
+| **Summary** | Publisher-wide (OUP): any use of generative AI tools should be disclosed in the cover letter to editors and in the Acknowledgements section ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-18) |
+| **Source URL** | https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$3,890 |
+| **Model** | Hybrid: a standard licence or an open access licence ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-18) |
+| **APC (if OA chosen)** | EUR 2,500 for immediate open access — third-party (CountryOfPapers) ([source](https://countryofpapers.com/journal/journals-of-gerontology---series-b-psychological-sciences-and-social-sciences), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research, Brief Reports, Review |
-| **Word limit** | ~6,500 |
+| **Word limit** | Research Article 5,000 words of text; Research Report 2,500 words of text ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 250 words (structured) |
+| **Abstract limit** | Research Article: structured, 250 words ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-18) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,75 +145,54 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium |
-| **Non-Western epistemology openness** | Low-Medium |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical psychology within society's specialty area; methodological rigor expected |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear contribution to the society's specialty (vocational / aging / counseling / etc.) required
-- **Consequences of ignoring it**: Reviewer pushback for off-specialty work; expect 1-2 R&R rounds with substantive revisions
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 3 | Family norm |
-| Autoethnography | 1 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 4 | Family norm |
-| Meta-analysis | 4 | 12 article(s) found (OpenAlex keyword search, 2021-2026, 1124 total in window; 1.1%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 12 article(s) found (OpenAlex keyword search, 2021-2026, 1124 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Standard APA / society-style |
-| **Writing style notes** | APA-style standard; passive voice common in methods/results; first-person increasingly accepted in introduction/discussion |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Society-affiliated specialty community. Reviewer expectations: methodological rigor, specialty-relevance, alignment with society's empirical traditions. R&R cycles common.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical psychology within society specialty | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | High | |
-| **Discourse community signals (editorial board)** | Specialty psychology society leadership | https://academic.oup.com/psychsocgerontology |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human-subjects work | Hard gate (IRB) | Family norm |
-| Vulnerable populations (clinical, elderly, etc.) | Heightened ethics scrutiny | Family norm |
-| Cross-cultural validity | Increasingly expected | Family norm |
-| Pre-registration / Open data | Growing expectation | Family norm |
+| Human-subjects work | *(pending)* | |
+| Vulnerable populations (clinical, elderly, etc.) | *(pending)* | |
+| Cross-cultural validity | *(pending)* | |
+| Pre-registration / Open data | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 期刊指引(2026-07 查詢)採 COPE/ICMJE 立場：AI 工具不得列為作者；作者使用生成式 AI(如 ChatGPT)協助寫作/資料處理時，須在 Methods 中揭露所用工具與用途，作者對含 AI 產出內容之全文負完全責任。未見該刊獨立公告的『全面禁止』或『完全自由』字樣，屬「揭露即可用」的中度寬容政策，故評 3/5。Oxford Academic 旗下另一期刊 Journal of Pediatric Psychology 有更完整的 AI 專頁範例，但 JGB:Psych Sci 頁面本身即為期刊專屬指引，非泛用轉貼。
 
@@ -245,34 +225,27 @@ Society-affiliated specialty community. Reviewer expectations: methodological ri
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Psychological aging research with strong methodology
-- Longitudinal aging studies (Health and Retirement Study, etc.)
-- GSA-community submissions
-- Cross-cultural aging research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure cognitive aging without lifespan / wellbeing framing (consider J Gerontol A — Biological)
-- Clinical-only aging without psychological contribution
-- Younger-population studies without aging-comparison focus
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Psychology and Aging](./psychology-and-aging.md) | APA cognitive-aging peer |
-| 2 | [Dementia and Geriatric Cognitive Disorders](./dementia-and-geriatric-cognitive-disorders.md) | Karger dementia-research peer |
-| 3 | *(Aging and Mental Health — community contribution welcome)* | T&F aging-mental-health peer |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -286,3 +259,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

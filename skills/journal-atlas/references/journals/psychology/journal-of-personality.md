@@ -4,8 +4,9 @@
 
 # Journal of Personality
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0022-3506 |
 | **ISSN (Online)** | 1467-6494 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-6494 |
+| **URL** | https://onlinelibrary.wiley.com/journal/14676494 |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 303 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 16% (2025) ([source](https://onlinelibrary.wiley.com/journal/14676494/journal-metrics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.78 | 2026-12-16 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 7 days (median, submission to first decision, 2025) ([source](https://onlinelibrary.wiley.com/journal/14676494/journal-metrics), read 2026-12-18) | |
 | **Time to first review** | ~2.9 months (SciRev self-reported average; one recent case reported 17.4 weeks ≈ 4 months) | Low-N estimate from SciRev — self-reported, small sample, not a stable statistic |
 | **Time to acceptance (total)** | ~3.2 months total processing time (SciRev self-reported) | Low-N estimate from SciRev — self-reported, small sample; ~1.5 average review rounds reported, not a stable statistic |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Wiley default — varies by journal) |
+| **Type** | Single-blind peer review ([source](https://onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
 | **Reviewer reports published?** | No (per Wiley default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
 | **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Wiley AI policy: generative AI use must be disclosed. AI cannot be listed as author. AI-generated images prohibited unless AI is research method itself. Authors retain responsibility for content. |
-| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/ai-policy.html |
+| **Summary** | Journal's own: generative AI use must be described, transparently and in detail, in the AI Use Declaration Statement during submission ([source](https://onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html), read 2026-12-18) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3710 |
+| **Model** | Hybrid: listed in Wiley's hybrid open access APC list ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,780 / GBP 2,520 / EUR 3,150 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No word limit stated: maximum 36 double-spaced pages, and not more than 46 double-spaced pages in total (limit stated in pages) ([source](https://onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | No longer than 200 words, including the methods and sample size ([source](https://onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (Wiley Journal of Personality) and domain knowledge of personality psychology editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international personality research authorship |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — diversity in personality samples |
-| **Dominant theoretical tradition** | Personality theory — Big Five / HEXACO structure, narrative identity (McAdams tradition), personality development, individual differences process |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must contribute to **understanding of personality structure, process, or development** with empirical rigor. Narrative identity work is a distinctive Journal of Personality strength.
-- **Consequences of ignoring it**: Manuscripts without personality contribution redirected; single-study designs face scrutiny.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 3 | Welcomed in narrative-identity tradition (McAdams approach) |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 4 | Theoretical personality work welcomed |
-| Mixed methods | 4 | Narrative + quantitative common pattern |
-| Meta-analysis | 4 | 9 article(s) found (OpenAlex keyword search, 2021-2026, 494 total in window; 1.8%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Psychometric / Factor analytic | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 9 article(s) found (OpenAlex keyword search, 2021-2026, 494 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Psychometric / Factor analytic | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Wiley personality format; narrative-identity vocabulary when applicable; psychometric reporting; longitudinal designs valued |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from personality-psychology research community — strong representation of personality-structure (Big Five, HEXACO) and narrative-identity (McAdams) traditions. Common demands: "Theoretical contribution?", "Longitudinal evidence?", "Generalizability across populations?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Personality theory + narrative identity research |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed — narrative-identity tradition accommodates qualitative |
-| **Discourse community signals (editorial board)** | International personality programs; ARP (Association for Research in Personality) overlap | https://onlinelibrary.wiley.com/journal/14676494 |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Big Five / HEXACO | Very High | Core |
-| Narrative identity | Very High | Distinctive strength |
-| Personality development | Very High | Core |
-| Dark personality traits | High |
-| Identity / Self | High |
-| Gender / Cultural personality | Medium-High |
+| Big Five / HEXACO | *(pending)* | |
+| Narrative identity | *(pending)* | |
+| Personality development | *(pending)* | |
+| Dark personality traits | *(pending)* | |
+| Identity / Self | *(pending)* | |
+| Gender / Cultural personality | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 未找到 Journal of Personality 專屬 AI 政策頁（作者指南頁 onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html 回傳 HTTP 402，無法直接讀取），故採用 Wiley 出版社通用 Generative AI Policy（2023-09）作為適用推定：允許使用生成式 AI 輔助文字潤飾、結構調整、構思與文獻檢索，但（1）AI/LLM 不得列為作者或共同作者，（2）實質性使用須在 Methods 或 Acknowledgements 中透明揭露工具名稱、版本/存取日期與用途，基礎文字校對可豁免揭露。因未能確認期刊是否有加嚴或加寬之特別條款，leniency 評分基於出版社層級政策，非期刊獨有證據。
 
@@ -251,40 +228,27 @@ Reviewers from personality-psychology research community — strong representati
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside personality scope
-- AI use without disclosure per Wiley policy
-- Pure single-study without theoretical contribution
+- AI use without disclosure per the journal's guidelines (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for personality-tradition empirical authors. Narrative-identity tradition opens space for thoughtful qualitative work uncommon in PAID or JPSP.
+*(pending)*
 
 ### Best Suited For
 
-- Big Five / HEXACO personality research
-- Narrative identity studies (McAdams approach)
-- Personality development across lifespan
-- Dark Triad and personality-process research
-- Longitudinal personality designs
-- Theoretical personality contributions
+*(pending)*
 
 ### Not Recommended For
 
-- Pure social psychology without personality angle (consider JPSP, PSPB)
-- Applied I/O personality (consider Personnel Psych)
-- Pure autoethnography
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Personality and Individual Differences](./personality-and-individual-differences.md) | Elsevier peer; broader individual-differences scope; ISSID |
-| 2 | [European Journal of Personality](./european-journal-of-personality.md) | EAPP-affiliated; European personality community |
-| 3 | [Journal of Research in Personality](./journal-of-research-in-personality.md) | Elsevier peer; personality research scope |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JPSP as "too personality-specialized," J Personality is the natural home — Wiley personality flagship with narrative-identity strength.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -298,3 +262,4 @@ Low for personality-tradition empirical authors. Narrative-identity tradition op
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher pages + personality-psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

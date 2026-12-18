@@ -4,8 +4,9 @@
 
 # Journal of Environmental Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0272-4944 |
 | **ISSN (Online)** | 1522-9610 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.elsevier.com/wps/find/journaldescription.cws_home/622872/description |
+| **URL** | https://www.sciencedirect.com/journal/journal-of-environmental-psychology |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | GB |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 295 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 21% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/journal-of-environmental-psychology), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.06 | 2026-12-15 |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) — journal-specific policy, not the Elsevier single-blind default. Authors submit an anonymized manuscript (no author names/affiliations/acknowledgements) plus a separate title page. Empirical manuscripts typically reviewed by 3 independent expert reviewers; other submission types typically reviewed by Editorial Board members. Verified 2026-07-20 via web search against the journal's own Guide for Authors (direct fetch returned 403; confirmed through repeated, consistent search-engine snippets of that page). Source: https://www.sciencedirect.com/journal/journal-of-environmental-psychology/publish/guide-for-authors |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/journal-of-environmental-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
+| **Summary** | Publisher-wide (Elsevier): AI use must be declared in a separate section at the end of the manuscript, immediately before the references ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 ### Preprint Policy
 
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Single-study articles: 7,000 words ([source](https://www.sciencedirect.com/journal/journal-of-environmental-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/journal-of-environmental-psychology/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,79 +148,55 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Elsevier publisher pages and domain knowledge of environmental-psychology editorial culture (IAPS / EDRA networks) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium-High — indigenous place knowledge welcomed |
-| **Diversity topic receptiveness** | High — environmental justice, intersectional environment |
-| **Dominant theoretical tradition** | Environmental psychology — place attachment, restorative environments, pro-environmental behavior, environmental stress, design psychology |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **person-environment relation** contribution.
-- **Consequences of ignoring it**: Manuscripts redirected to general-psychology or environmental-science venues if env-psych contribution unclear.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 3 | Welcomed in place-attachment tradition |
-| Autoethnography | 2 | Occasional |
-| Theoretical / Conceptual | 4 | Welcomed |
-| Mixed methods | 5 | Distinctive strength |
-| Meta-analysis | 4 | 37 article(s) found (OpenAlex keyword search, 2021-2026, 1200 total in window; 3.1%) — confirms the journal publishes this at a meaningful rate |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 37 article(s) found (OpenAlex keyword search, 2021-2026, 1200 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person; first-person occasional in phenomenological tradition |
-| **Expected density** | Low |
-| **Writing style notes** | Elsevier format; env-psych vocabulary (place attachment, restorativeness, PEB); accessible to architecture / urban planning readers |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from IAPS (International Association for People-Environment Studies), EDRA, env-psych communities. Common demands: "Theoretical place / behavior contribution?", "Cross-disciplinary implications?", "Ecological validity?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Environmental psychology — IAPS / EDRA networks |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed — phenomenological place studies open space for qualitative |
-| **Discourse community signals (editorial board)** | International env-psych programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Place attachment | Very High | Core |
-| Pro-environmental behavior | Very High | Core |
-| Restorative environments | Very High | Core |
-| Climate psychology | Very High | Hot topic |
-| Environmental justice | High |
+| Place attachment | *(pending)* | |
+| Pro-environmental behavior | *(pending)* | |
+| Restorative environments | *(pending)* | |
+| Climate psychology | *(pending)* | |
+| Environmental justice | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 遵循 Elsevier 集團通用 GenAI 政策(非期刊專屬頁面):寫作準備階段可用 AI/AI輔助工具(文獻整理、語言潤飾等),但投稿時須揭露使用情況;圖像/artwork 禁止用生成式AI創作或修改,除非AI本身是研究方法的一部分且須在方法段落詳述模型名稱/版本/廠商。未見 JEP 專屬(與集團政策不同)之加嚴或放寬條款。
 
@@ -251,40 +228,27 @@ Reviewers from IAPS (International Association for People-Environment Studies), 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside env-psych scope
-- AI use without disclosure per Elsevier
-- Pure environmental science without psychology theory
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for env-psych tradition. Cross-disciplinary accessibility valued.
+*(pending)*
 
 ### Best Suited For
 
-- Place attachment empirical research
-- Pro-environmental behavior change studies
-- Restorative environments / nature psychology
-- Climate psychology and sustainability behavior
-- Urban design and environmental affordances
-- Mixed-methods place studies
+*(pending)*
 
 ### Not Recommended For
 
-- Pure environmental science (consider env-science venues)
-- General psychology without env angle
-- Pure architecture without psychology theory
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Environment and Behavior](../psychology/environment-and-behavior.md) | SAGE peer; env-psych specialty |
-| 2 | [Health Psychology](./health-psychology.md) | If health-environment angle |
-| 3 | [Frontiers in Psychology env-psych section](../psychology/frontiers-in-psychology.md) | OA alternative |
-
-**Reverse direction** *(optional)*: If your paper was rejected from general-psychology as "too environment-focused," J Env Psych is the Elsevier home for place / behavior / design psychology.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -299,3 +263,4 @@ Low for env-psych tradition. Cross-disciplinary accessibility valued.
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from Elsevier publisher + IAPS / EDRA env-psych editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

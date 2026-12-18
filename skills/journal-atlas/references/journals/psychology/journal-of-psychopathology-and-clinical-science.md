@@ -5,8 +5,9 @@
 # Journal of Psychopathology and Clinical Science
 
 > ⚠️ **Renamed in 2022**: Formerly *Journal of Abnormal Psychology*. Editorial decision driven by anti-stigma framing — see Wikipedia / APA editorial.
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 0021-843X |
 | **ISSN (Online)** | 1939-1846 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.apa.org/journals/abn/ |
+| **URL** | https://www.apa.org/pubs/journals/abn |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -39,7 +40,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 366 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 82% rejection rate in 2023 excluding out-of-scope submissions, 83% including them (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.00 | 2026-05-16 |
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): AI use in drafting must be disclosed in the methods section and cited; AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -97,8 +98,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: publisher-wide (APA), APC open access is offered for all APA subscription-based journals ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA-wide: the APC for all APA subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -148,83 +149,69 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (apa.org/pubs/journals/abn) and Wikipedia editorial history gathered 2026-05. **Note**: Journal renamed from *Journal of Abnormal Psychology* to *Journal of Psychopathology and Clinical Science* in 2022 (anti-stigma editorial decision). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international clinical-science authorship; cross-cultural psychopathology mechanism research published |
-| **Non-Western epistemology openness** | Medium — non-Western data accepted; non-Western theoretical frameworks less common |
-| **Diversity topic receptiveness** | High — anti-stigma editorial line; framing of mental illness as part of human diversity rather than deviation |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Clinical science mechanism research — child/adolescent (1,542 articles), mental health (1,091), anxiety/depression mechanisms (774), personality disorders (641), schizophrenia (556) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **mechanism-focused clinical-science contribution** — psychopathology process, treatment mechanism, or transdiagnostic mechanism research. Anti-stigma framing expected (mental illness as part of human diversity, per 2022 rename rationale).
-- **Consequences of ignoring it**: Format-noncompliant manuscripts returned without review. Stigmatizing language (e.g., "abnormal," "disordered") may receive editorial comment.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 1 | Rare in mainstream publication track |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | Accepted with mechanism focus |
-| Mixed methods | 2 | Accepted with quantitative dominance |
-| Meta-analysis | 5 | Welcomed; PRISMA reporting expected |
-| Preregistered / Open science | 5 | Strong editorial emphasis (community evidence: APA editorial direction 2026-05) |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Preregistered / Open science | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA 7th edition for revisions; clinical-science vocabulary; anti-stigma terminology preferred; mechanism-process language; ScholarOne Manuscripts platform |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn primarily from the clinical-science + psychopathology mechanism research community — APA Division 12 (Society of Clinical Psychology) faculty plus clinical-neuroscience researchers. Strong reproducibility / open-science emphasis. Common reviewer demands: "Mechanism specificity?", "Transdiagnostic relevance?", "Open data and preregistration?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Clinical science + psychopathology mechanism research | https://www.apa.org/pubs/journals/abn |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International clinical-science programs; APA Division 12 affiliations | https://en.wikipedia.org/wiki/Journal_of_Abnormal_Psychology |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Psychopathology mechanisms | Very High | Core scope |
-| Suicide / Self-harm | Very High | Standard reporting required |
-| Substance use disorders | Very High |
-| Eating disorders | Very High | Core topic (314 articles) |
-| Schizophrenia / Psychosis | Very High | Core topic (556 articles) |
-| Personality disorders | Very High | Core topic (641 articles) |
-| Trauma / PTSD | Very High |
-| BDSM / Paraphilia | Untested-Low | Non-pathologizing framings less common in mainstream clinical journals |
+| Psychopathology mechanisms | *(pending)* | |
+| Suicide / Self-harm | *(pending)* | |
+| Substance use disorders | *(pending)* | |
+| Eating disorders | *(pending)* |  |
+| Schizophrenia / Psychosis | *(pending)* |  |
+| Personality disorders | *(pending)* |  |
+| Trauma / PTSD | *(pending)* | |
+| BDSM / Paraphilia | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon — clinical-science research typically collaborative |
-| **Independent scholar friendliness** | Low — clinical infrastructure typically required |
-| **Data transparency requirement** | High — strong open-science emphasis post-2022 rename |
-| **OPSEC compatibility** | Medium — clinical data pseudonymization rigorous |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** This is the APA-wide (all APA journals, not JPCS-specific) generative AI policy, linked from the JPCS submission-guidelines page. No permission gate: AI use is permitted but must be disclosed in the Methods (or most relevant) section with tool name and, where relevant, prompts cited; AI cannot be listed as an author; authors bear full responsibility for accuracy of AI-assisted content. No JPCS-specific AI statement was found beyond a link to this general policy, so this is publisher-policy-level signal only (not journal-specific first-hand evidence), hence signal_quality capped at 2.
 
@@ -259,44 +246,28 @@ Reviewers drawn primarily from the clinical-science + psychopathology mechanism 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
 - Stigmatizing framing of mental illness (community evidence: 2022 rename rationale)
-- Pure qualitative submissions
-- Failure to disclose AI use per APA publisher policy
-- Manuscripts outside psychopathology / clinical-science scope
-- Format-noncompliant submissions returned without review
+- Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for clinical-science mechanism authors aligned with open-science values. Moderate for pathologizing-framework authors — must adapt to anti-stigma editorial line. Format-free initial submission; APA 7th edition required on revision.
+*(pending)*
 
 ### Best Suited For
 
-- Psychopathology mechanism research
-- Transdiagnostic process studies
-- Mental health treatment mechanism research
-- Clinical-science empirical work with open-science / preregistration
-- Schizophrenia, eating disorders, personality disorders mechanism research
-- Meta-analyses of psychopathology mechanism literatures
+*(pending)*
 
 ### Not Recommended For
 
-- Pure autoethnography or first-person mental-illness narratives
-- Critical / discursive mental-health work (consider Theory & Psychology)
-- Treatment outcome RCTs (consider JCCP)
-- Manuscripts using stigmatizing terminology
-- Authors needing rapid turnaround
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Consulting and Clinical Psychology](./journal-of-consulting-and-clinical-psychology.md) | If recast as treatment-outcome work; APA family |
-| 2 | [Clinical Psychology Review](./clinical-psychology-review.md) | If recast as systematic review; Elsevier; clinical-review specialty |
-| 3 | [Journal of Child Psychology and Psychiatry](./journal-of-child-psychology-and-psychiatry.md) | If child/adolescent focused; ACAMH / Wiley |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top general clinical-psychology venue as "too mechanism-focused," J Psychopathology and Clinical Science is often a better fit because: it specializes in psychopathology mechanism research; strong open-science / preregistration culture; anti-stigma editorial line provides framing safety; and APA Division 12 affiliation provides built-in clinical audience.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -311,3 +282,4 @@ Low for clinical-science mechanism authors aligned with open-science values. Mod
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05). Sidecar entry references former name "Journal of Abnormal Psychology"; 2022 rename to current title noted. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

@@ -4,8 +4,9 @@
 
 # Psychology and Aging
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0882-7974 |
 | **ISSN (Online)** | 1939-1498 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.apa.org/pubs/journals/pag/index.aspx |
+| **URL** | https://www.apa.org/pubs/journals/pag |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 274 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 76% rejection rate in 2023 excluding out-of-scope submissions, 78% including them (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.90 | 2026-12-15 |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per APA default) |
+| **Type** | Masked review: author names and affiliations appear in the cover letter but not on the manuscript ([source](https://web.archive.org/web/20261014104001/https://www.apa.org/pubs/journals/pag/submit), archived copy of 14 October 2026) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy: authors must disclose use of generative AI tools (ChatGPT, etc.) in manuscript preparation. AI cannot satisfy authorship criteria. APA requires explicit disclosure in the Methods/Acknowledgments section. |
-| **Source URL** | https://www.apa.org/pubs/journals/policies/ |
+| **Summary** | Publisher-wide (APA): AI use in drafting must be disclosed in the methods section and cited ([source](https://web.archive.org/web/20261014104001/https://www.apa.org/pubs/journals/pag/submit), archived copy of 14 October 2026) |
+| **Source URL** | https://www.apa.org/pubs/journals/pag/submit |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: self-archiving (green) and APC (gold) open access options ([source](https://web.archive.org/web/20261014104001/https://www.apa.org/pubs/journals/pag/submit), archived copy of 14 October 2026) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA-wide: the APC for all APA subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Articles typically not more than 8,000 words; brief reports typically not more than 3,500 words (both excluding references, tables and figures) ([source](https://web.archive.org/web/20261014104001/https://www.apa.org/pubs/journals/pag/submit), archived copy of 14 October 2026) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://web.archive.org/web/20261014104001/https://www.apa.org/pubs/journals/pag/submit), archived copy of 14 October 2026) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,63 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from APA publisher pages (apa.org/pubs/journals/pag) and domain knowledge of APA Division 20 (Adult Development and Aging) editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — aging × race, gender, SES, LGBTQ aging published |
-| **Dominant theoretical tradition** | Lifespan developmental psychology of aging — cognitive aging, emotional aging, socioemotional selectivity (Carstensen), successful aging, dementia precursors |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **adult / older-adult focus** with developmental-aging framework. Cross-sectional age-comparison and longitudinal designs both welcomed; longitudinal preferred for trajectory claims.
-- **Consequences of ignoring it**: Manuscripts without adult-aging focus redirected to JEP:General or Developmental Psychology.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 2 | Mixed-methods only |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With aging-developmental focus |
-| Mixed methods | 3 | Common |
-| Meta-analysis | 5 | 24 article(s) found (OpenAlex keyword search, 2021-2026, 634 total in window; 3.8%) — confirms the journal publishes this at a meaningful rate |
-| Longitudinal designs | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 24 article(s) found (OpenAlex keyword search, 2021-2026, 634 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Longitudinal designs | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA register; aging vocabulary (cohort, cross-sectional vs longitudinal, age-graded); growth-curve modeling reporting; cognitive-vs-emotional-vs-social aging frameworks |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers from APA Division 20 (Adult Development and Aging) and broader gerontology community. Common demands: "Age-trajectory clarity?", "Cohort vs aging distinction?", "Longitudinal evidence?", "Generalizability across older-adult subgroups?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Lifespan developmental aging psychology | https://www.apa.org/pubs/journals/pag |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International aging-psychology programs; APA Division 20 |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Cognitive aging | Very High | Core |
-| Emotional aging / Wellbeing | Very High | Core |
-| Dementia / Cognitive decline | Very High | Core |
-| Social aging | Very High | Core |
-| Retirement / Late-life transitions | High |
-| Aging caregiving | High |
-| LGBTQ aging | Medium-High |
+| Cognitive aging | *(pending)* | |
+| Emotional aging / Wellbeing | *(pending)* | |
+| Dementia / Cognitive decline | *(pending)* | |
+| Social aging | *(pending)* | |
+| Retirement / Late-life transitions | *(pending)* | |
+| Aging caregiving | *(pending)* | |
+| LGBTQ aging | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — longitudinal infrastructure preferred |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** This is a publisher-wide (APA) policy, not Psychology-and-Aging-specific. Disclosure of generative AI use is mandatory (drafting, literature review assist, code, data viz all allowed with disclosure); AI-assisted copyediting for readability/style needs no disclosure; AI cannot be an author; confidential/submitted material must not be entered into AI tools by anyone in the process.
 
@@ -255,40 +237,27 @@ Reviewers from APA Division 20 (Adult Development and Aging) and broader geronto
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without adult-aging focus
-- AI use without disclosure per APA policy
-- Single-cross-sectional designs without longitudinal context
+- AI use without disclosure per APA policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for aging-tradition empirical authors. Long APA review cycle.
+*(pending)*
 
 ### Best Suited For
 
-- Cognitive aging empirical research
-- Emotional aging and wellbeing (Carstensen socioemotional selectivity tradition)
-- Dementia precursors and cognitive-decline studies
-- Social aging and relationship dynamics in later life
-- Longitudinal aging designs
-- Aging × diversity meta-analyses
+*(pending)*
 
 ### Not Recommended For
 
-- Younger-adult only research (consider JPSP, Dev Psych)
-- Pure clinical-dementia work (consider clinical-geriatric venues)
-- Authors needing rapid turnaround
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Developmental Psychology](./developmental-psychology.md) | APA family; lifespan developmental scope |
-| 2 | [Journals of Gerontology B Psychological Sciences](../psychology/journals-of-gerontology-b-psychological-sciences.md) | Gerontological Society of America peer |
-| 3 | [Health Psychology](./health-psychology.md) | If aging × health |
-
-**Reverse direction** *(optional)*: If your paper was rejected from Developmental Psychology as "too aging-specialized," Psychology and Aging is the natural APA Division 20 home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +271,4 @@ Low for aging-tradition empirical authors. Long APA review cycle.
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from APA publisher pages + APA Division 20 aging-psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

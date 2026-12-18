@@ -4,8 +4,9 @@
 
 # Social Cognitive and Affective Neuroscience
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 1749-5016 |
 | **ISSN (Online)** | 1749-5024 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://scan.oxfordjournals.org/ |
+| **URL** | https://academic.oup.com/scan |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | GB |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 18.5 days (median, submission to first decision, 2025) ([source](https://academic.oup.com/scan/pages/About), read 2026-12-18) | |
 | **Time to first review** | ~1.7 months (first round, AI-research/SciRev n=5) | Self-reported via SciRev; very small sample (n=5), not statistically representative — treat as indicative only |
 | **Time to acceptance (total)** | ~4.2 months (one case ~7.7 weeks) | Self-reported via SciRev (n=5); very small sample, not statistically representative — treat as indicative only |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized (single-blind) — per SCAN's own author guidelines (verified 2026-07-20): author identities are known to editors and reviewers; reviewer identities are known only to editors and hidden from authors. Manuscripts typically sent to 2 reviewers. (source: https://academic.oup.com/scan/pages/author-guidelines) |
+| **Type** | Single-anonymized ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Oxford UP default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | Yes — SCAN's own author-guidelines page states the policy directly (substance aligns with the OUP group default, but hosted and enforced at journal level) |
 | **Explicit permission gate?** | No — disclosure-based (no pre-approval required; must disclose AI use in the cover letter AND in the Methods or Acknowledgements section) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Per SCAN's own author guidelines (verified 2026-07-20): generative AI use (e.g. content/image generation, code, data processing, translation) must be disclosed both in the cover letter to editors and in the Methods or Acknowledgements section of the manuscript. AI does not qualify as an author; the journal screens author lists for AI listed as authors. References COPE's position statement on Authorship and AI. |
+| **Summary** | Journal's own: AI use should be disclosed both in the cover letter to editors and in the Methods or Acknowledgements section ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
 | **Source URL** | https://academic.oup.com/scan/pages/author-guidelines |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | $2158 |
+| **Model** | Fully open access ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,265 — third-party (DOAJ figure via PeerQuantis) ([source](https://peerquantis.org/journals/social-cognitive-and-affective-neuroscience), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Original research 5,000 words; reviews 10,000 words; editorials and letters to the editor 1,000 words ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 200 words, followed by up to six keywords ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from OUP publisher pages and domain knowledge of social cognitive affective neuroscience editorial culture (SANS). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Low-Medium — paradigm-unified neuroscience |
-| **Diversity topic receptiveness** | High — cultural neuroscience, intersectional brain research |
-| **Dominant theoretical tradition** | Social-affective neuroscience — social cognition neural correlates, emotion regulation, theory of mind, empathy, moral neuroscience, neuroeconomics, cultural neuroscience |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **brain-behavior contribution at social-cognitive-affective intersection**. Neuroimaging / psychophysiology methodology expected.
-- **Consequences of ignoring it**: Pure social psychology without neural measurement redirected; pure cognitive neuroscience without social-affective also redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core — fMRI, EEG, psychophysiology |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | With neural-mechanism focus |
-| Mixed methods | 1 | Quant-dominant |
-| Meta-analysis | 5 | 4 article(s) found (OpenAlex keyword search, 2021-2026, 471 total in window; 0.8%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Neuroimaging | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 4 article(s) found (OpenAlex keyword search, 2021-2026, 471 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Neuroimaging | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | OUP format; social-affective neuroscience vocabulary; neuroimaging reporting standards |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from SANS (Social and Affective Neuroscience Society) network. Common demands: "Neural mechanism specification?", "Functional connectivity?", "Statistical reporting for fMRI?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Social-affective neuroscience — SANS-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (very strong) |
-| **Discourse community signals (editorial board)** | SANS / international neuroscience programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Social cognition neural correlates | Very High | Core |
-| Theory of mind / Empathy | Very High | Core |
-| Emotion regulation | Very High | Core |
-| Moral neuroscience | Very High | Core |
-| Neuroeconomics | Very High | Core |
-| Cultural neuroscience | High |
-| Developmental social-affective neuroscience | High |
+| Social cognition neural correlates | *(pending)* | |
+| Theory of mind / Empathy | *(pending)* | |
+| Emotion regulation | *(pending)* | |
+| Moral neuroscience | *(pending)* | |
+| Neuroeconomics | *(pending)* | |
+| Cultural neuroscience | *(pending)* | |
+| Developmental social-affective neuroscience | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; ethics for neuroimaging |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — neuroimaging infrastructure required |
-| **Data transparency requirement** | Very High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 允許使用生成式AI(如協助生成內容/圖片、寫程式、處理資料、翻譯),但強制要求在cover letter及Methods或Acknowledgements中揭露。AI不得列為作者,期刊會篩查作者名單。屬OUP集團政策在SCAN頁面的具體落地(非泛用集團page,是journal-specific author guidelines頁)。
 
@@ -252,41 +229,27 @@ Reviewers from SANS (Social and Affective Neuroscience Society) network. Common 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without neural measurement
-- AI use without disclosure per OUP policy
-- Pure cognitive neuroscience without social-affective dimension
+- AI use without disclosure per the journal's guidelines (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for SANS tradition authors. OA available via OUP.
+*(pending)*
 
 ### Best Suited For
 
-- fMRI / EEG studies of social cognition
-- Empathy and theory of mind neural research
-- Emotion regulation neural mechanisms
-- Moral neuroscience
-- Neuroeconomics
-- Cultural neuroscience
-- Neuroimaging meta-analyses on social-affective topics
+*(pending)*
 
 ### Not Recommended For
 
-- Pure social psychology behavioral work (consider JPSP, PSPB)
-- Pure cognitive neuroscience without social-affective (consider JoCN)
-- Pure clinical neuropsychology (consider Neuropsychology)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Cognitive Neuroscience](../cognitive-science/journal-of-cognitive-neuroscience.md) | MIT Press; broader cognitive-neuroscience |
-| 2 | [Neuropsychology](../cognitive-science/neuropsychology.md) | If clinical-population focused; APA |
-| 3 | [Cerebral Cortex](../cognitive-science/cerebral-cortex.md) / [NeuroImage](../cognitive-science/neuroimage.md) | Broader neuroscience venues |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JoCN as "too social-affective," SCAN is the OUP SANS-affiliated home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -300,3 +263,4 @@ Low for SANS tradition authors. OA available via OUP.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from OUP publisher + SANS social-affective neuroscience editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

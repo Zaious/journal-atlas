@@ -4,8 +4,9 @@
 
 # Personnel Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 300 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 5% (2025) ([source](https://onlinelibrary.wiley.com/journal/17446570/journal-metrics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.54 | 2026-12-16 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 26 days (median, submission to first decision, 2025) ([source](https://onlinelibrary.wiley.com/journal/17446570/journal-metrics), read 2026-12-18) | |
 | **Time to first review** | ~6.9 weeks (~1.6 months) | Per SciRev (n=3, very small sample); LetPub speed rating 7.0/10 (n=50, no specific weeks given) is directionally consistent (fast) |
 | **Time to acceptance (total)** | ~2.1 months | Per SciRev, total processing time for accepted manuscripts (n=3, very small sample) |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Wiley default — varies by journal) |
+| **Type** | Double-anonymous peer review for applicable article types ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Wiley operates cross-journal transfer for some manuscripts)* |
 | **Reviewer reports published?** | No (per Wiley default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Wiley publisher default) |
 | **Explicit permission gate?** | No — disclosure-based; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Wiley AI policy: generative AI use must be disclosed. AI cannot be listed as author. AI-generated images prohibited unless AI is research method itself. Authors retain responsibility for content. |
-| **Source URL** | https://authorservices.wiley.com/ethics-guidelines/ai-policy.html |
+| **Summary** | Journal's own: if AI has been used to substantially edit, develop or translate any part of the manuscript, its use must be described transparently and declared in accordance with Wiley's guidance ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-18) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3090 |
+| **Model** | Hybrid: a subscription journal with an open access publication option ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,570 / GBP 2,380 / EUR 2,980 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No strict page or word limit; most manuscripts are shorter than 50 pages, including references, tables and figures ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Unstructured, not more than 200 words ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (Wiley Personnel Psychology) and domain knowledge of I/O psychology editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international I/O psychology authorship |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — workplace diversity, gender, race × employment well-represented |
-| **Dominant theoretical tradition** | Industrial / organizational psychology — selection, recruitment, performance management, leadership, training, work motivation, organizational behavior |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **substantial I/O psychology contribution** — selection / performance / leadership / motivation theory + empirical test. Strong methodological rigor expected (SIOP-aligned).
-- **Consequences of ignoring it**: Manuscripts redirected to broader management or general-psychology venues if I/O contribution unclear.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 1 | Rare in publication track |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | Theoretical I/O work welcomed |
-| Mixed methods | 3 | Accepted with quantitative dominance |
-| Meta-analysis | 5 | Welcomed — Personnel Psych has strong meta-analysis tradition |
-| Psychometric | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Psychometric | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal academic register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Wiley I/O format; selection / performance / leadership / motivation vocabulary; SEM / multilevel modeling reporting |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from I/O psychology research community — SIOP-affiliated faculty and senior practitioners. Common demands: "Practical workplace implications?", "Multi-source / multi-method validation?", "Generalizability across organizations?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | I/O psychology — Wiley flagship for selection / performance research |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International I/O psychology programs; SIOP overlap | https://onlinelibrary.wiley.com/journal/17446570 |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Selection / Recruitment | Very High | Core |
-| Performance management | Very High | Core |
-| Leadership | Very High | Core |
-| Work motivation / Engagement | Very High | Core |
-| Training | Very High | Core |
-| Workplace diversity / Discrimination | High |
-| Organizational behavior | Very High | Core |
+| Selection / Recruitment | *(pending)* | |
+| Performance management | *(pending)* | |
+| Leadership | *(pending)* | |
+| Work motivation / Engagement | *(pending)* | |
+| Training | *(pending)* | |
+| Workplace diversity / Discrimination | *(pending)* | |
+| Organizational behavior | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; organizational consent often needed |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — workplace access required |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium — organizational data anonymization required |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 找不到 Personnel Psychology 期刊專屬的 AI 政策頁（forauthors.html 回傳 402 無法直接抓取）。適用的是 Wiley 出版社通用政策：AI 不得列為作者/共同作者，僅能用於語言潤飾、結構調整、文獻分類等輔助工作，且須在 Methods 或 Acknowledgements 中「透明揭露」使用細節；基礎編輯工具豁免揭露。未見到針對本刊的加嚴或放寬條款，故標記為「僅出版社層級政策，非刊物專屬證實」。
 
@@ -255,43 +232,27 @@ Reviewers from I/O psychology research community — SIOP-affiliated faculty and
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside I/O psychology scope
-- Pure qualitative submissions without I/O empirical backing
-- AI use without disclosure
-- Manuscripts framed primarily for non-I/O audiences (consider Journal of Management, Academy of Management Journal)
+- AI use without disclosure per the journal's guidelines (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for I/O empirical tradition authors. Wiley editorial cycle moderate; meta-analyses are a strong fit.
+*(pending)*
 
 ### Best Suited For
 
-- Selection / personnel testing research
-- Performance management studies
-- Leadership empirical work
-- Work motivation and engagement
-- Training and development RCTs
-- I/O meta-analyses
-- Workplace diversity quantitative studies
+*(pending)*
 
 ### Not Recommended For
 
-- Pure qualitative workplace ethnography
-- Critical / discursive workplace studies
-- Non-I/O management focus (consider AMJ, JoM)
-- Pure social psychology
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Applied Psychology](./journal-of-applied-psychology.md) | APA flagship I/O peer; comparable scope |
-| 2 | [Journal of Occupational Health Psychology](./journal-of-occupational-health-psychology.md) | If workplace-health focused |
-| 3 | [Journal of Applied Social Psychology](./journal-of-applied-social-psychology.md) | If applied-social angle |
-
-**Reverse direction** *(optional)*: If your paper was rejected from J Applied Psych as "good but not flagship-level," Personnel Psychology is the closest Wiley peer with similar empirical-multistudy paradigm.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +265,4 @@ Low for I/O empirical tradition authors. Wiley editorial cycle moderate; meta-an
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher pages + SIOP-affiliated I/O editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

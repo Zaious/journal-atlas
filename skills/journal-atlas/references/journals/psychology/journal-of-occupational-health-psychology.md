@@ -4,8 +4,9 @@
 
 # Journal of Occupational Health Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 1076-8998 |
 | **ISSN (Online)** | 1939-1307 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.apa.org/pubs/journals/ocp |
+| **URL** | https://www.apa.org/pubs/journals/ocp |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows APA publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows APA publisher AI policy (generic across APA journals, not JOHP-specific): authors must disclose use of generative AI tools (e.g., ChatGPT) in the Methods section and cite the tool/prompt used. AI cannot satisfy authorship criteria; authors remain fully responsible for the accuracy of any AI-assisted content. Authors must NOT enter confidential material (e.g., research data or participant/client notes that could identify a participant) into open generative AI tools. No pre-approval required — disclosure-based only. Leniency score (4) is the original maintainer judgment call; an independent AI research pass scored the same facts as 3/5 — flagged here as a scale-calibration disagreement, not a factual one, pending a defined scoring rubric. |
-| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai (verified 2026-07-20; generic policy also linked from https://www.apa.org/pubs/journals/policies/) |
+| **Summary** | Publisher-wide (APA): AI use in drafting must be disclosed in the methods section and cited; AI cannot be named as an author ([source](https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai), read 2026-12-18) |
+| **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: publisher-wide (APA), APC open access is offered for all APA subscription-based journals ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA-wide: the APC for all APA subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from APA publisher pages (apa.org/pubs/journals/ocp) and domain knowledge of occupational health psychology editorial culture (SOHP affiliation). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — workplace diversity × health |
-| **Dominant theoretical tradition** | Occupational health psychology — work stress, burnout, work-family conflict, workplace safety, recovery from work, job demands-resources |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **workplace + health/wellbeing intersection**. SOHP affiliated.
-- **Consequences of ignoring it**: Pure I/O redirected to J Applied Psych / Personnel Psych; pure health redirected to Health Psychology.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 2 | Mixed-methods only |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With empirical evidence |
-| Mixed methods | 4 | Common |
-| Meta-analysis | 5 | 11 article(s) found (OpenAlex keyword search, 2021-2026, 215 total in window; 5.1%) — confirms the journal publishes this at a meaningful rate |
-| Diary / Experience sampling | 5 | Distinctive OHP strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 11 article(s) found (OpenAlex keyword search, 2021-2026, 215 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Diary / Experience sampling | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — APA-style third-person |
-| **Expected density** | Almost none |
-| **Writing style notes** | APA register; OHP vocabulary (JD-R, burnout, recovery, work engagement); multilevel modeling for diary designs |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from SOHP and broader work-stress / burnout research community. Common demands: "Theoretical contribution to OHP?", "Multilevel / longitudinal design?", "Practical workplace implications?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Occupational health psychology |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | SOHP-affiliated international programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Work stress / Burnout | Very High | Core |
-| Work-family conflict | Very High | Core |
-| Workplace safety | Very High | Core |
-| Recovery from work | Very High | Core |
-| Workplace mental health | Very High | Core |
-| JD-R model | Very High | Core |
+| Work stress / Burnout | *(pending)* | |
+| Work-family conflict | *(pending)* | |
+| Workplace safety | *(pending)* | |
+| Recovery from work | *(pending)* | |
+| Workplace mental health | *(pending)* | |
+| JD-R model | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; organizational consent often needed |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 APA 全出版社通用政策(非期刊專屬頁面另訂),要求:AI 不得列為作者;若用於草擬手稿需在 Methods 揭露並引用工具/提示;作者對 AI 產出內容之正確性負全責;不得將機密受試者資料輸入公開 AI 工具。屬「揭露制」而非「禁止制」或「事前核准制」,故評 3/5(中度寬容:允許但要揭露)。JOHP 期刊頁(apa.org/pubs/journals/ocp)僅連結到此通用政策頁,未見期刊專屬加嚴或放寬條款。
 
@@ -255,41 +232,27 @@ Reviewers from SOHP and broader work-stress / burnout research community. Common
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without workplace + health intersection
-- AI use without disclosure per APA policy
-- Pure correlational without theoretical contribution
+- AI use without disclosure per APA policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for OHP tradition authors. Diary / ESM designs are distinctive editorial strength.
+*(pending)*
 
 ### Best Suited For
 
-- Work stress and burnout research
-- Work-family conflict studies
-- Recovery from work research
-- Workplace safety empirical work
-- Workplace mental health interventions
-- JD-R model empirical tests
-- Experience sampling / diary studies at work
+*(pending)*
 
 ### Not Recommended For
 
-- Pure I/O selection / performance (consider Personnel Psych)
-- Pure clinical psychology (consider JCCP)
-- Pure health psychology without workplace (consider Health Psychology)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Health Psychology](./health-psychology.md) | If health dominates over workplace; APA family |
-| 2 | [Journal of Applied Psychology](./journal-of-applied-psychology.md) | If broader I/O angle; APA flagship |
-| 3 | [Personnel Psychology](./personnel-psychology.md) | If I/O selection / performance angle; Wiley |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JCCP as "more workplace than clinical," JOHP is the natural APA SOHP home for occupational health.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +267,4 @@ Low for OHP tradition authors. Diary / ESM designs are distinctive editorial str
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from APA publisher + SOHP-affiliated occupational health psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

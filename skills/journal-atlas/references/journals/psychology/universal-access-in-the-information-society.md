@@ -4,8 +4,9 @@
 
 # Universal Access in the Information Society
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -49,9 +50,9 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 8 days (median, submission to first decision) ([source](https://link.springer.com/journal/10209), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
+| **Time to acceptance (total)** | 275 days (median, submission to acceptance, 74 articles over the last 24 months) — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/universal-access-in-the-information-society-16155289.html), read 2026-12-18) | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
 
 ### Publication Frequency
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized (single-blind), two-referee minimum — no article accepted without two complete reviews (journal-specific; per Springer submission guidelines page: https://link.springer.com/journal/10209/submission-guidelines) |
+| **Type** | Single-blind ([source](https://link.springer.com/journal/10209/submission-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Springer default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Springer Nature publisher default) |
 | **Explicit permission gate?** | Conditional — no gate for AI-assisted text (disclosure required in Methods/Acknowledgments or equivalent, no prior permission needed); hard prohibition (gate) on AI-generated images/figures except narrow exceptions (licensed stock imagery, AI-as-research-subject imagery, attributable/verifiable scientific-data-generated figures) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Springer Nature AI policy: LLMs/AI tools cannot satisfy authorship criteria. AI use must be disclosed in Materials/Methods or Acknowledgments. |
-| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence-(ai)/25428500 |
+| **Summary** | Publisher-wide (Springer Nature): LLM use should be documented in the Methods section ([source](https://link.springer.com/journal/10209/submission-guidelines), read 2026-12-18) |
+| **Source URL** | https://link.springer.com/journal/10209/submission-guidelines |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $2990 |
+| **Model** | Hybrid (Springer Nature Open Choice) ([source](https://link.springer.com/journal/10209/submission-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,190 — third-party (OpenAlex figure via JournalCompass) ([source](https://journalcompass.com/en/journals/universal-access-in-the-information-society-16155289.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No word limit stated in the submission guidelines; the journal's topical-collection calls give a typical manuscript length of 20–30 pages (limit stated in pages) ([guidelines](https://link.springer.com/journal/10209/submission-guidelines); [call](https://link.springer.com/journal/10209/updates/27847192), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Structured, 150 to 250 words ([source](https://link.springer.com/journal/10209/submission-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,80 +148,56 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Springer publisher pages and domain knowledge of accessibility research editorial culture (ACM SIGACCESS overlap, accessibility / inclusive design community). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Very High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Very High — disability, aging, inclusion core scope |
-| **Dominant theoretical tradition** | Universal access / inclusive design — accessibility, assistive technology, disability HCI, aging × technology, inclusive design |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **universal access / inclusion contribution**.
-- **Consequences of ignoring it**: Pure HCI without accessibility focus redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Common |
-| Qualitative interviews | 5 | Common with disability participants |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 534 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 4 | Inclusive design theory welcomed |
-| Mixed methods | 5 | Distinctive strength |
-| Meta-analysis | 3 | Welcomed |
-| Participatory design | 5 | Distinctive strength |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Participatory design | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — accessibility community more open |
-| **Expected density** | Moderate |
-| **Writing style notes** | Springer format; accessibility vocabulary; person-first language |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from accessibility / inclusive design community. Common demands: "Disability community participation?", "Accessibility metric validity?", "Inclusion-by-design?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Universal access / inclusive design |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | No |
-| **Discourse community signals (editorial board)** | International accessibility programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Disability accessibility | Very High | Core |
-| Assistive technology | Very High | Core |
-| Aging × technology | Very High | Core |
-| Inclusive design | Very High | Core |
-| Neurodiversity HCI | High |
+| Disability accessibility | *(pending)* | |
+| Assistive technology | *(pending)* | |
+| Aging × technology | *(pending)* | |
+| Inclusive design | *(pending)* | |
+| Neurodiversity HCI | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; disability-population protections |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 此為 Springer Nature 出版社通用政策（未找到本刊專屬 AI 政策頁）。LLM 不可列為作者（無法承擔究責）。若使用 LLM/生成式 AI 協助撰寫內容，須在 Methods 章節（或適當替代處）揭露；純粹的「AI 輔助文字潤色」（文法/拼字/語氣校對，非生成新內容）則免揭露。AI 生成圖像/圖表一律不接受發表，僅有限例外（如有合約授權的圖庫、以 AI 為研究主題本身的圖片、可歸因驗證之科學數據生成圖）。故評為條件式允許（3/5）：非全面禁止，但生成內容需揭露、生成圖像被禁。
 
@@ -256,38 +233,27 @@ Reviewers from accessibility / inclusive design community. Common demands: "Disa
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure HCI without accessibility focus
-- AI use without disclosure per Springer policy
+- AI use without disclosure per Springer Nature policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for accessibility tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Accessibility research
-- Assistive technology
-- Aging × technology
-- Inclusive / universal design
-- Disability HCI
-- Participatory design with disability communities
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI (consider TOCHI)
-- Pure engineering (consider IEEE)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [ACM Transactions on Accessible Computing](../hci/acm-transactions-on-accessible-computing.md) | ACM SIGACCESS flagship |
-| 2 | [International Journal of Human-Computer Interaction](../hci/international-journal-of-human-computer-interaction.md) | Broader applied HCI |
-| 3 | [ACM Transactions on Computer-Human Interaction](../hci/acm-transactions-on-computer-human-interaction.md) | ACM SIGCHI |
-
-**Reverse direction** *(optional)*: If your paper was rejected from TOCHI as "too accessibility-specialized," UAIS is the Springer accessibility community home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +268,4 @@ Low for accessibility tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Springer publisher + accessibility research / ACM SIGACCESS community editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
