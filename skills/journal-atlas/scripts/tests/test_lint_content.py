@@ -452,3 +452,16 @@ def test_long_cjk_quotation_fails():
 def test_quote_marks_inside_code_are_ignored():
     line = '- regex `"' + "x" * 250 + '"` counted\n'
     assert not lint_content.check_no_long_quotations(line)
+
+
+def _fh(line):
+    return f"### First-hand reports\n\n{line}\n\n### AI-Research Notes\n"
+
+
+def test_first_hand_report_without_venue_signal_flagged():
+    base = "- year: 2026 | role: author | outcome: {o} | reporter: A B | via: public log https://x.org | public: yes"
+    for o in ("withdrawn by author", "transferred in, then retired", "published | notes: publication announcement only"):
+        assert any("says nothing about how the venue" in p
+                   for p in lint_content.check_first_hand_items(_fh(base.format(o=o)))), o
+    for o in ("desk rejection", "published | notes: submitted 2026-01-02, accepted 2026-04-01"):
+        assert not any("says nothing" in p for p in lint_content.check_first_hand_items(_fh(base.format(o=o)))), o

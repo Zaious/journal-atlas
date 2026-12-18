@@ -19,6 +19,11 @@ from it. This checks the two against each other:
     unmarked row of the same reporter and journal; the two may not carry
     different submission IDs; the evidence may not be empty. When the marker
     may be used is in research-inbox/README.md ("Two rows, one submission").
+  * a row whose notes start `not used: <reason>` stays in the ledger but is
+    not counted and no report line is expected for it: the source records the
+    submission but says nothing a reader could use to choose a venue (a
+    publication announcement, a withdrawal by the author). The reason may not
+    be empty. When to use it is in research-inbox/README.md ("Rows not used").
 
 Exit 0 when consistent, 1 otherwise.
 
@@ -51,6 +56,7 @@ COLUMNS = [
 REQUIRED = ("reporter", "source_url", "journal_name", "outcome")
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 SAME = re.compile(r"same submission as\s+([^:]+?)\s*:\s*(.*)", re.I | re.S)
+NOT_USED = re.compile(r"not used\s*:\s*(.*)", re.I | re.S)
 
 
 def read_ledgers(inbox: Path, journals: Path) -> tuple[list[dict[str, str]], list[str]]:
@@ -80,6 +86,10 @@ def read_ledgers(inbox: Path, journals: Path) -> tuple[list[dict[str, str]], lis
                 if same and not same.group(2).strip():
                     errors.append(f"{where}: 'same submission as {row['_same_as']}' needs the evidence "
                                   "from the source after the colon")
+                unused = NOT_USED.match(row["notes"])
+                row["_not_used"] = bool(unused)
+                if unused and not unused.group(1).strip():
+                    errors.append(f"{where}: 'not used:' needs the reason after the colon")
                 row["_where"] = where
                 rows.append(row)
     return rows, errors
@@ -134,7 +144,7 @@ def check(inbox: Path = INBOX, journals: Path = JOURNALS, strict: bool = False) 
     errors += check_same_submission(rows)
     ledger_count = Counter(
         (fit_score.reporter_key(r["reporter"]), r["entry"])
-        for r in rows if r["entry"] and r["reporter"] and not r["_same_as"]
+        for r in rows if r["entry"] and r["reporter"] and not r["_same_as"] and not r["_not_used"]
     )
     reporters = {fit_score.reporter_key(r["reporter"]) for r in rows if r["reporter"]}
     reports = entry_reports(journals)

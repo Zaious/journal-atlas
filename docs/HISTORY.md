@@ -114,7 +114,7 @@ What it can do: rank real venues against real constraints, cite article counts
 per topic, tell you the evidence behind each score, and say "I don't have data
 on this." What it cannot do: cover most of the academy, tell you anything
 trustworthy about reviewer culture at most of its <!--n:total-->502<!--/n--> entries (none carried a
-first-hand report then; <!--n:first_hand-->15<!--/n--> do now), or replace one
+first-hand report then; <!--n:first_hand-->12<!--/n--> do now), or replace one
 colleague who has published there. See
 [Coverage and Inclusion Status](../README.md#coverage-and-inclusion-status) for the numbers,
 and [PROJECT_COMPLETION.md](status/PROJECT_COMPLETION.md) for what finished would

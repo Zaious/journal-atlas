@@ -151,3 +151,27 @@ def test_wrong_header_fails(tmp_path):
     inbox, journals = setup(tmp_path, {}, [], header="journal,count")
     errors, _ = check_inbox.check(inbox, journals)
     assert errors and "header must be exactly" in errors[0]
+
+
+NOT_USED = "not used: publication announcement only; says nothing about the journal's handling"
+
+
+def test_a_not_used_row_is_neither_counted_nor_pending(tmp_path):
+    inbox, journals = setup(
+        tmp_path, {"field/j-one": entry("Ann Lee", 1), "field/j-two": entry()},
+        [paper_row("Paper 06", "EPI-1"), paper_row("Paper 07", notes=NOT_USED),
+         paper_row("Paper 08", notes=NOT_USED, entry_path="field/j-two", journal="J Two")],
+    )
+    assert check_inbox.check(inbox, journals, strict=True) == ([], [])
+
+
+def test_a_report_line_resting_only_on_not_used_rows_fails(tmp_path):
+    inbox, journals = setup(tmp_path, {"field/j-one": entry("Ann Lee", 1)}, [paper_row("Paper 07", notes=NOT_USED)])
+    errors, _ = check_inbox.check(inbox, journals)
+    assert any("no row" in e for e in errors)
+
+
+def test_not_used_needs_a_reason(tmp_path):
+    inbox, journals = setup(tmp_path, {"field/j-one": entry()}, [paper_row("Paper 07", notes="not used: ")])
+    errors, _ = check_inbox.check(inbox, journals)
+    assert any("needs the reason" in e for e in errors)
