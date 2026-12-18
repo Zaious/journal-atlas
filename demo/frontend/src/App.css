@@ -99,6 +99,29 @@ html:lang(zh-Hant) body {
   text-decoration: underline;
 }
 
+/* The repository link looks like the usual "GitHub" button: the mark, the
+   name, a thin border. Drawn inline, so no third-party script or image. */
+.nav-list a.nav-github {
+  gap: 0.4rem;
+  min-height: 2.25rem;
+  margin: 0.25rem 0 0.25rem 0.2rem;
+  padding: 0 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--fg-strong);
+  font-weight: 600;
+}
+
+.nav-list a.nav-github:hover {
+  background: var(--surface-hover);
+  text-decoration: none;
+}
+
+.nav-github-mark {
+  flex: none;
+}
+
 .nav-list a[aria-current="page"] {
   color: var(--fg-strong);
   font-weight: 700;
