@@ -99,7 +99,7 @@ export const STATUS: Record<Lang, StatusText> = {
       `${l.global_used_today} / ${l.global_daily_limit}（所有人共用；每位訪客每小時 ${l.per_client_hourly_limit} 次）`,
     entriesServed: "提供的條目數",
     recentUse: "近期使用",
-    recentNote: "匿名彙總，只存在記憶體中：不含位址、不含文字、不含識別碼。伺服器重新啟動時會從零開始，所以某一天的數字可能不完整。",
+    recentNote: "匿名彙總，存成伺服器上的檔案，重新啟動不會歸零：不含位址、不含文字、不含識別碼。從開始計數的時間算起，所以第一天的數字可能不完整。",
     recentIntro: (note) => (
       <>
         日期以 UTC 計。{note}最有用的是「沒找到」那一欄：那是有人問了、而知識庫裡沒有合適條目的地方。

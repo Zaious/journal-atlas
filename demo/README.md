@@ -3,10 +3,13 @@
 A throwaway-simple web front end for the [Journal Atlas skill](../skills/journal-atlas/SKILL.md):
 paste a paper description, get a cited journal recommendation. No account,
 no database — every request is stateless. The only state the process keeps
-between requests is in memory: the rate-limit counters and anonymous daily
-totals (`GET /api/usage`: searches per UTC day, how each ended, field of the
-best match; no address, no text; see [`backend/usage.py`](backend/usage.py)).
-Both restart from zero with the process.
+between requests is the rate-limit counters, in memory (they restart from zero
+with the process), and anonymous daily totals (`GET /api/usage`: searches per
+UTC day, how each ended, field of the best match; no address, no text; see
+[`backend/usage.py`](backend/usage.py)), which are saved to one small JSON file
+in the service's data directory (`USAGE_FILE`, or `usage.json` beside
+`APP_DB`) so a redeploy does not wipe them. With neither variable set they stay
+in memory.
 
 ## Architecture
 

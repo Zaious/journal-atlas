@@ -215,8 +215,10 @@ Written up here, not decided or built.
    only (`demo/backend/usage.py`, public `GET /api/usage`, shown on the Status
    page, disclosed on the Privacy page). Per UTC day: searches, how each ended,
    field directory of the best match, follow-ups. No address, no text, no
-   identifier; in memory, restarts from zero with the process. No third party,
-   no cookie, no script. Needs a backend restart to take effect. Tests:
+   identifier. Since 2026-12-19 saved to `usage.json` in the service's data
+   directory so deploys do not reset them (before that they lived in memory and
+   never accumulated, because the backend is redeployed several times a day).
+   No third party, no cookie, no script. Needs a backend restart to take effect. Tests:
    `demo/backend/tests/test_usage.py`. Original description follows. Siblings split: none (basesmall, smallol), first-party
    de-identified (summonlibrary), consented PostHog (riftbound). Built: none.
    Options: stay at none and learn nothing about use; first-party counters on
