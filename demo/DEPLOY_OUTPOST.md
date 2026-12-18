@@ -113,9 +113,16 @@ TRUST_PROXY=1
 RATE_LIMIT_PER_HOUR=10
 RATE_LIMIT_PER_DAY=30
 GLOBAL_DAILY_LIMIT=250
+USAGE_FILE=/srv/journal-atlas-api/data/usage.json
 EOF
 sudo chmod 600 /etc/outpost/journal-atlas-api.env
 ```
+
+`USAGE_FILE` is where the anonymous daily totals behind `/api/usage` are
+saved (see `backend/usage.py`). `/srv/<name>/data` is not touched by
+redeploys, so the totals survive them; without the variable they live in
+memory and reset on every deploy, which is what happened until 2026-12-19.
+The `/api/usage` note says which mode is running.
 
 `TRUST_PROXY` is a **hop count**, and `1` is correct for the deployed
 topology (`client → Caddy`). It must become `2` if Cloudflare is ever put in
