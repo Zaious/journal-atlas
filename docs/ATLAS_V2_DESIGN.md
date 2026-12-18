@@ -48,7 +48,7 @@ expensive layer uniformly.
 ### Layer S — Structural / Ranking (cheap, scalable, deterministic)
 Identity, metrics, indexing status, quality tiers. **Never AI-answered** —
 imported from authoritative sources, ISSN-keyed, snapshot-dated. This is the
-[spine](#5-data-model) and the first thing built. See [§6.1](#61-structuralranking-importers).
+[spine](#5-data-model) and the first thing built. See [§6.1](#61-structural--ranking-importers).
 
 ### Layer P — Positioning / Scope (scalable, mostly free)
 What the journal actually accepts *now*. Recoverable even for the long tail:
@@ -61,7 +61,7 @@ What the journal actually accepts *now*. Recoverable even for the long tail:
   abstracts 2024-11; Springer Nature ~48%). Abstracts help most for *method /
   framing*, which titles hide.
 - **Current signals:** special-issue CFPs + new-editor editorials + taglines —
-  fresher than static aims&scope, usually unwalled. See [§6.3](#63-current-signals).
+  fresher than static aims&scope, usually unwalled. See [§6.3](#63-current-signals-layer-p--p).
 
 ### Layer E — Experiential (most wanted, least recoverable, honest-blank on the tail)
 Acceptance difficulty, review speed, reviewer behavior, desk-reject patterns.

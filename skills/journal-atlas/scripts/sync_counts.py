@@ -43,6 +43,11 @@ DOCUMENTS = [
     "README.zh-Hant.md",
     "SEED_DATA_QUALITY.md",
     "docs/status/PROJECT_COMPLETION.md",
+    # Sections moved out of the READMEs on 2026-12-18 that still carry counts.
+    "docs/COMMANDS.md",
+    "docs/COVERAGE.md",
+    "docs/HISTORY.md",
+    "docs/zh-Hant/COMMANDS.md",
 ]
 
 MARKER = re.compile(r"<!--n:([a-z_]+)-->(.*?)<!--/n-->")

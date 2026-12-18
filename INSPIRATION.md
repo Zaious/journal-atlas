@@ -19,7 +19,7 @@ We may add `habanero` (Crossref Python client, BSD) in a future release for DOI-
 
 ## Predecessor Systems (referenced, not adapted)
 
-Journal Atlas is the latest in a 20-year lineage of journal recommender tools. We reference these systems in our [Lineage](README.md#lineage) section but do **not** incorporate their code.
+Journal Atlas is the latest in a 20-year lineage of journal recommender tools. We reference these systems in our [Lineage](docs/LINEAGE.md) section but do **not** incorporate their code.
 
 ### Open Journal Matcher (OJM) — Mark E. Eaton, 2020–2022
 
