@@ -4,7 +4,7 @@
 
 # Pacific Philosophical Quarterly
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | The initial intra-departmental review usually takes 2–3 weeks (initial review; not stated as a single time to first decision) ([source](https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Triple-blind (managing editor at USC handles all submissions so author identity is withheld from both reviewers and editors during review; editors as a body also blinded) |
+| **Type** | Blind review: manuscripts are prepared for blind review (whether reviewers are anonymous to authors is not stated) ([source](https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No PPQ-specific AI policy page found; journal follows Wiley's publisher-wide Generative AI Guidelines (Sept 2023, updated 2025). AI/LLM tools may be used only as a writing companion (language/grammar polish, structural clarity, idea exploration, literature-search aid) — never for generating unverified manuscript content, data, or images. AI cannot be listed as author/co-author. Disclosure of tool name, version, and use is required (Acknowledgments or Methods). No evidence PPQ imposes a stricter or looser journal-specific rule on top of this. |
-| **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Summary** | Publisher-wide (Wiley): authors who used AI-assisted technologies must comply with Wiley's guidelines on the use of artificial intelligence ([source](https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html), read 2026-12-18) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid: subscription with a paid open access option (CC BY, CC BY-NC or CC BY-NC-ND) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,040 / GBP 2,020 / EUR 2,520 if open access is chosen (Wiley list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Approx. 150 words ([source](https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -248,3 +248,4 @@
 | 2026-07-21 | Added a numeric Top Topics table (10 topics, OpenAlex Source topic counts) — section previously had no numeric rows, so fit_score.py's topic-density scoring defaulted to neutral for this entry regardless of match quality. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC, initial review time, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

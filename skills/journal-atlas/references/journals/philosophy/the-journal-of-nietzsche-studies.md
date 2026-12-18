@@ -4,7 +4,7 @@
 
 # The Journal of Nietzsche Studies
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 36 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.52 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | About 10% of manuscripts submitted for blind review (journal-stated) ([source](https://philosophy.gsu.edu/jns/about/), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [41/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | The editorship aims to return decisions within eight weeks of submission ([source](https://philosophy.gsu.edu/jns/about/), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous/blind peer review (JNS submission guidance: 'manuscripts prepared for blind review with all identifying references and notes deleted'; typically 2, occasionally 3, referees after initial editorial screening). PSUP journals generally use 'double anonymized' review per publisher policy, though JNS's own page describes it only as 'anonymous review' without explicitly confirming double- vs single-anonymous on the reviewer side. |
+| **Type** | Blind peer review; the journal typically secures two referees ([source](https://philosophy.gsu.edu/jns/about/), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | This is a Penn State University Press (PSUP) publisher-wide policy, not JNS-specific (no separate JNS AI policy page found). PSUP requires full disclosure if AI was used in any way to complete a submitted article, distinguishing 'assistive AI' (editing/formatting/proofreading) from 'generative AI' (content creation/idea generation); editors and PSUP 'evaluate AI use to ensure it does not overstep ethical and professional publishing standards' — i.e. disclosure is mandatory and generative-AI use is subject to editorial discretion/approval rather than freely permitted. No mention of AI use in peer review specifically. |
-| **Source URL** | https://www.psupress.org/journals/jnls_ethics_policies.html |
+| **Summary** | Publisher-wide (Penn State University Press): AI technology may support scholarly work but may not replace human credit, responsibility, judgment, or authorship; the policy takes effect 1 January 2027 and applies to projects contracted on or after that date ([source](https://www.psupress.org/about/AI_policy.html), read 2026-12-18) |
+| **Source URL** | https://www.psupress.org/about/AI_policy.html |
 
 ### Preprint Policy
 
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Publisher-wide (Penn State University Press ethics policies): subscription titles may include funded open access content with approval from the editor and the press ([source](https://www.psupress.org/journals/jnls_ethics_policies.html), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Suggested length 8,000 words including notes; longer works of exceptional quality are considered; submissions over 10,000 words (including notes) may be sent back ([source](https://philosophy.gsu.edu/jns/about/), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150–200 words, with 3–5 keywords ([source](https://philosophy.gsu.edu/jns/style-guide/), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -249,3 +249,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model (publisher-wide), time to decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

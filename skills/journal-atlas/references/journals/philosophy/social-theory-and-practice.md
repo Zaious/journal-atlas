@@ -4,7 +4,7 @@
 
 # Social Theory and Practice
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | The review process is typically completed within 3 to 4 months (review duration; not stated as a first-decision time) ([source](https://www.pdcnet.org/pdc/bvdb.nsf/journaldetail?OpenForm&Seq=4&journal=pdc_soctheory&cat=guideline), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Blind review ([source](https://www.pdcnet.org/pdc/bvdb.nsf/journaldetail?OpenForm&Seq=4&journal=pdc_soctheory&cat=guideline), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 查無 Social Theory and Practice 或其出版單位 Philosophy Documentation Center 的公開 AI 使用政策頁面。期刊官網 stp.philosophy.fsu.edu 因 SSL 憑證與網域不符（憑證僅涵蓋 *.fsu.edu）無法自動擷取，pdcnet.org/soctheory/Submission-Guidelines 對自動化請求回傳 403 Forbidden，Google 搜尋亦未命中任何期刊專屬或 PDC 全站的生成式 AI／ChatGPT 政策聲明。此欄位刻意留白，不編造。 |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal's own: authors' use of AI tools must be disclosed to the editors at submission; use of an LLM or other AI tool for AI-assisted copy editing does not need to be disclosed ([source](https://www.pdcnet.org/pdc/bvdb.nsf/journaldetail?OpenForm&Seq=4&journal=pdc_soctheory&cat=guideline), read 2026-12-18) |
+| **Source URL** | https://www.pdcnet.org/pdc/bvdb.nsf/journaldetail?OpenForm&Seq=4&journal=pdc_soctheory&cat=guideline |
 
 ### Preprint Policy
 
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Subscription; authors may post a non-formatted version of the article as submitted to open access web sites ([source](https://www.pdcnet.org/pdc/bvdb.nsf/journaldetail?OpenForm&Seq=2&journal=pdc_soctheory&cat=rights), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 8,000–12,000 words preferred; shorter or longer papers may also be considered ([source](https://www.pdcnet.org/pdc/bvdb.nsf/journaldetail?OpenForm&Seq=4&journal=pdc_soctheory&cat=guideline), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 80–100 words ([source](https://www.pdcnet.org/pdc/bvdb.nsf/journaldetail?OpenForm&Seq=4&journal=pdc_soctheory&cat=guideline), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -244,3 +244,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, review duration, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

@@ -4,7 +4,7 @@
 
 # Revue Philosophique de Louvain
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | On average, evaluation does not exceed four months from acknowledgement of receipt (evaluation time; not stated as a first-decision time) ([source](https://uclouvain.be/en/research-institutes/isp/vous-etes-auteur-e-et-souhaitez-nous-soumettre-un-article), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind peer review by invited referees (anonymous editorial committee assessment); publisher states typical evaluation time does not exceed 4 months from acknowledgement of receipt |
+| **Type** | Double-blind peer review ([source](https://uclouvain.be/en/research-institutes/isp/vous-etes-auteur-e-et-souhaitez-nous-soumettre-un-article), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription; articles become freely available via Persée after a 3-year moving wall ([source](https://uclouvain.be/en/research-institutes/isp/la-rpl-en-ligne), read 2026-12-18) |
+| **APC (if OA chosen)** | Publisher-wide (Peeters): authors of accepted articles can opt to pay an APC for open access; the page does not name this journal; amount not stated ([source](https://Poj.Peeters-Leuven.Be/content.php?url=CMS.php&section=open_access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles 60,000 characters, critical studies 22,000 characters, spaces excluded (limit stated in characters; author instructions dated July 2014) ([source](https://cdn.uclouvain.be/groups/cms-editors-isp/Instructions_auteurs_-_RPL_-_072014.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | A French abstract of no more than ten lines (limit stated in lines) ([source](https://uclouvain.be/en/research-institutes/isp/vous-etes-auteur-e-et-souhaitez-nous-soumettre-un-article), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -247,3 +247,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract limit, open access model, APC (publisher-wide), evaluation time), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

@@ -4,7 +4,7 @@
 
 # The Journal of Speculative Philosophy
 
-> **Last verified**: 2026-07-13
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0891-625X |
 | **ISSN (Online)** | 1527-9383 |
 | **Founded** | *(pending)* |
-| **URL** | http://philosophy.emory.edu/stuhr/journalofspeculativephilosophy/index.html |
+| **URL** | https://www.psupress.org/journals/jnls_jsp.html |
 | **Author / Submission Guidelines** | *(pending)* |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Final decisions typically within three months (time to final decision; not stated as a first-decision time) ([source](https://www.psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double anonymous review for unsolicited article manuscripts ([source](https://www.psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 找不到本刊或 Penn State University Press (PSUP) 專屬的 AI/生成式 AI 使用政策公開頁面。搜尋僅命中 University of Pennsylvania Press（賓大出版社,非賓州州立大學出版社,常被混淆）的政策,不能誤植為本刊政策。投稿指南 PDF（psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf）全文掃描亦未提及 AI/ChatGPT/generative 字樣。 |
-| **Source URL** | *(pending)* |
+| **Summary** | Publisher-wide (Penn State University Press): AI technology may support scholarly work but may not replace human credit, responsibility, judgment, or authorship; the policy takes effect 1 January 2027 and applies to projects contracted on or after that date ([source](https://www.psupress.org/about/AI_policy.html), read 2026-12-18) |
+| **Source URL** | https://www.psupress.org/about/AI_policy.html |
 
 ### Preprint Policy
 
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Publisher-wide (Penn State University Press ethics policies): subscription titles may include funded open access content with approval from the editor and the press ([source](https://www.psupress.org/journals/jnls_ethics_policies.html), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 4,000–6,500 words, exclusive of the works cited and the abstract ([source](https://www.psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 200 words maximum, with at most 5 keywords ([source](https://www.psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -245,3 +245,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model (publisher-wide), time to final decision, AI policy (publisher-wide); journal URL updated to the publisher page), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

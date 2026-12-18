@@ -4,7 +4,7 @@
 
 # Philosophical Papers
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 49 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.17 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 3% (journal page) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [282/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 27 days average from submission to first decision (journal page) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Initial editor screening, then refereeing by usually two referees (journal-stated); double-blind — third-party (Articlo summary of the author instructions) ([journal](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions); [Articlo](https://www.getarticlo.com/journals/philosophical-papers), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Taylor & Francis 出版社層級的通用 AI 政策（未見 Philosophical Papers 期刊專屬頁面；taylorandfrancis.com/our-policies/ai-policy/ 與 tandfonline.com 對本工具均回傳 403，故引用第三方摘要頁 Enago 作為替代來源）。事實：允許語言潤飾、翻譯、文獻搜尋輔助（LLM 加強搜尋引擎）、程式協助；禁止用生成式 AI 產生研究數據視覺化、原始研究數據、投稿中的 AI 生成程式碼，且不得將 AI 列為作者。允許使用時須在 Methods 或 Acknowledgments 揭露工具全名版本、用途、原因。未見要求投稿前需編輯部逐案事前核准，故 gate 標記 conditional（依用途分級允許/禁止，非逐案審批）。因無法直接讀取出版社原始政策頁且未找到期刊專屬 AI 政策，signal_quality 偏低。 |
-| **Source URL** | https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/tandf-ai-guidelines |
+| **Summary** | Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
+| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) |
+| **APC (if OA chosen)** | An Article Publishing Charge may be asked if open access is chosen; amount not stated on the journal page; USD 2,950 — third-party (JournalsFinder) ([journal](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions); [JournalsFinder](https://journalsfinder.com/journal/philosophical-papers), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit stated for original articles; unsolicited re-readings of 4,000–7,000 words; essays of 6,000–9,000 words as stated in the call for papers for the Essay Prize for Emerging Scholars from Africa ([journal](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions); [call for papers](https://callforpapers.taylorandfrancis.com/special_issues/philosophical-papers-essay-prize-for-emerging-scholars-from-africa/), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | No more than 200 words (100–200 words) — third-party (Articlo summary of the author instructions) ([source](https://www.getarticlo.com/journals/philosophical-papers), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -249,3 +249,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit (third-party), open access model, APC, time to first decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
