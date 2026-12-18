@@ -2,8 +2,9 @@
 
 # ACM Transactions on Human-Robot Interaction
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 63 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(community estimate; varies by year)* | |
+| **Acceptance Rate** | 67% (2023 table on an HRI community publishing-guide page) — third-party; the journal itself reports no rate ([source](https://www.human-robot-interaction.org/2023/09/22/the-hri-journal-publishing-guide/), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(community estimate)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | THRI author guidelines confirm an EIC triage stage (return-without-review for out-of-scope submissions) exists prior to full peer review; no quantitative desk-reject rate or first-decision timeframe is published (AI-research pass 2026-07-13; source: dl.acm.org/journal/thri/author-guidelines). |
+| **Time to first decision** | No first-decision figure stated; the journal aims to complete the process from submission to decision in 3 months (stated target) ([source](https://dl.acm.org/journal/thri/author-guidelines), read 2026-12-18) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | Not a direct total-time measure, but author guidelines set revision turnaround windows: minor revisions expected back within 2 months, major revisions within 3 months of decision. Corroborated via independent search 2026-07-20 (source: dl.acm.org/journal/thri/author-guidelines). |
 | **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous (double-blind); standard ~3 reviewers spanning disciplines; conference-extension papers are an exception and are not double-anonymous. Verified 2026-07-20 against THRI's own author-guidelines page (dl.acm.org/journal/thri/author-guidelines). |
+| **Type** | Double-blind, except for conference extension papers ([source](https://dl.acm.org/journal/thri/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at the journal's author guidelines. |
-| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
+| **Summary** | Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
+| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$700-2,500 (ACM Open) |
+| **Model** | Fully open access: all ACM publications, including ACM journals, are 100% open access ([source](https://dl.acm.org/journal/thri/author-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 1,800 list price, USD 1,300 ACM/SIG member price (publisher-wide ACM open access list price for a journal article) ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, Survey papers, Special issues |
-| **Word limit** | No strict limit; recommended ≤30 pages |
+| **Word limit** | No specified page limit; articles should have length commensurate with their contribution ([source](https://dl.acm.org/journal/thri/author-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible with editor approval) |
 | **Abstract limit** | 150 words |
 | **Reference limit** | None (or generous; verify per article type) |
@@ -144,74 +145,53 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ACM HCI Transactions family conventions (TOHRI / TACCESS / TOCHI editorial norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Empirical HCI with extended-format research; longer-form than conference papers; cumulative / programmatic work welcomed |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position clear contribution to the journal's specific subfield (HRI / Accessibility / general HCI)
-- **Consequences of ignoring it**: Reviewer pushback for off-subfield work; revise-and-resubmit common
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Family norm |
-| Qualitative interviews | 4 | 7 article(s) found (OpenAlex keyword search, 2021-2026, 346 total in window; 2.0%) — confirms the journal publishes this at a meaningful rate |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | 3 | 7 article(s) found (OpenAlex keyword search, 2021-2026, 346 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 346 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 5 | Family norm |
-| Meta-analysis | 4 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 346 total in window; 0.9%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 346 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 |
-| **Expected density** | Standard ACM journal format; longer-form than conference |
-| **Writing style notes** | ACM template; first-person acceptable; longer methods sections expected; cumulative programmatic work welcomed |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-ACM journal review (independent of conference cycle). 2-3 external reviewers + AE. Revise-and-resubmit cycles common.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical HCI in journal-specific subfield (HRI / Accessibility / general) | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | Low-Medium | |
-| **Discourse community signals (editorial board)** | ACM SIGCHI / specialty SIG leadership | https://dl.acm.org/journal/thri |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Accessibility / Disability | Very High (TACCESS core) | Family norm |
-| HRI ethics | High (TOHRI core) | Family norm |
-| Diversity in user populations | High | Family norm |
+| Accessibility / Disability | *(pending)* | |
+| HRI ethics | *(pending)* | |
+| Diversity in user populations | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** This is ACM's org-wide Policy on Authorship (not THRI-specific — THRI's author guidelines page links out to it). Fact: use of generative AI tools to create content (text, tables, graphs, code, data, citations) is permitted but must be fully disclosed, typically in the Acknowledgements section; generative AI tools cannot be listed as authors; basic word-processing/grammar tools are exempt from disclosure. No THRI-specific stricter or looser variant found in this search pass, so confidence is publisher-policy-level, not journal-verified.
 
@@ -246,33 +226,27 @@ ACM journal review (independent of conference cycle). 2-3 external reviewers + A
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate based on family norm; submission experience welcome to refine)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope statement.
+*(pending)*
 
 ### Best Suited For
 
-- Empirical HRI studies with users
-- Robot design and interaction-paradigm contributions
-- Robot ethics, value-sensitive HRI work
-- Longer-format HRI research (vs. IEEE HRI conference 6-8pp)
+*(pending)*
 
 ### Not Recommended For
 
-- Pure robotics / control engineering without human-interaction focus
-- Conceptual papers without empirical or design contribution
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [IEEE HRI Conference](../conferences/hci/ieee-hri.md) | Premier HRI conference; if shorter paper or strong system+study mix |
-| 2 | [International Journal of Social Robotics](./international-journal-of-social-robotics.md) | Springer social-robotics peer journal |
-| 3 | [ACM CHI](../conferences/hci/acm-chi.md) | Broader HCI venue; if HCI contribution dominates over HRI specifics |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -287,3 +261,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from ACM HCI Transactions family conventions (TOHRI / TACCESS / TOCHI editorial norms). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

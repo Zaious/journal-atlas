@@ -2,8 +2,9 @@
 
 # IEEE Pervasive Computing
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher) |
+| **Type** | Peer reviewed; the review model is not stated on the pages checked ([source](https://wpcms.computer.org/digital-library/magazines/pvc/cfp-pervasive-computing), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://www.ieee.org/publications/about/use-of-ai.html |
+| **Summary** | Publisher-wide (IEEE): the use of AI-generated content in an article (including but not limited to text, figures, images, and code) shall be disclosed in the acknowledgments section ([source](https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/), read 2026-12-18) |
+| **Source URL** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$2,250 (IEEE Open Access) |
+| **Model** | Hybrid: traditional and open access options ([source](https://wpcms.computer.org/digital-library/magazines/pvc/cfp-pervasive-computing), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,995 — third-party (JournalCompass); the journal's pages do not state the amount ([source](https://journalcompass.com/en/journals/ieee-pervasive-computing-15361268.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Feature Articles, Department articles (themed columns), Industry Perspectives |
-| **Word limit** | ~6,000 (typical magazine format) |
+| **Word limit** | Not more than 6,000 words, including abstract, references and figure/table text (each figure or table counts as 250 words) ([source](https://wpcms.computer.org/digital-library/magazines/pvc/cfp-pervasive-computing), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 150 words |
+| **Abstract limit** | Not more than 150 words ([source](https://wpcms.computer.org/digital-library/magazines/pvc/cfp-pervasive-computing), read 2026-12-18) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,74 +145,53 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from HCI magazine + design-research family conventions (IEEE Pervasive / Interactions / Design Studies / Design Issues norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Design research + HCI practitioner-bridge writing; accessible style; mixed methods welcomed |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position clear contribution to design or pervasive-computing practice, with accessible writing for cross-discipline audience
-- **Consequences of ignoring it**: Reviewer pushback on dense academic style; expect accessible prose; design contribution must be argued, not assumed
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 3 | Family norm |
-| Qualitative interviews | 5 | 1 article(s) found (OpenAlex keyword search, 2021-2026, 383 total in window; 0.3%) — a very low rate — this count does NOT support the high rating, which remains an uncorroborated family-level estimate; note that counts measure published output, not what an editor would accept |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | 1 | 1 article(s) found (OpenAlex keyword search, 2021-2026, 383 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 383 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 4 | Family norm |
-| Mixed methods | 5 | Family norm |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 383 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 4 |
-| **Expected density** | Accessible-academic; reflective sections in design research |
-| **Writing style notes** | First-person common in design research; visual / image-heavy formatting accepted; cross-cultural design vocabulary appreciated |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Design research + HCI practitioner-bridge community. Reviewer expectations: cross-discipline accessibility, design rigor, reflective methodology, contextual richness.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Design research + HCI practitioner-bridge | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | Low | |
-| **Discourse community signals (editorial board)** | Design research / HCI community leadership | https://www.computer.org/csdl/magazine/pc |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Design ethics and value-sensitive design | High | Family norm |
-| Cross-cultural design contexts | High | Family norm |
-| Practitioner / industry collaboration | Medium-High | Family norm |
+| Design ethics and value-sensitive design | *(pending)* | |
+| Cross-cultural design contexts | *(pending)* | |
+| Practitioner / industry collaboration | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Soft expectation |
-| **Single-author acceptance** | Common in design research |
-| **Independent scholar friendliness** | Medium-High |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium-High |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** IEEE 出版總則(非本刊專屬):AI 不得列為作者;論文中使用生成式 AI 產生的內容(文字、圖表、程式碼等)須在 acknowledgments 揭露 AI 系統名稱與使用範圍;純文法/編輯用途建議揭露但非強制;審稿人不得將機密稿件輸入公開 AI 平台。未找到 IEEE Pervasive Computing 期刊專屬的 AI 政策頁,適用的是 IEEE 出版部門通則。
 
@@ -246,34 +226,27 @@ Design research + HCI practitioner-bridge community. Reviewer expectations: cros
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Magazine-style accessible pervasive-computing articles
-- Industry-practitioner-oriented pervasive computing work
-- Bridge papers connecting research to practice
-- Authors preferring shorter / more accessible format
+*(pending)*
 
 ### Not Recommended For
 
-- Deep technical research with extensive methodology (consider PACM IMWUT)
-- Pure theoretical / formal-methods work
-- Highly specialized subfield work needing peer-research depth
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Proceedings of the ACM IMWUT (PACM IMWUT)](./acm-pacm-imwut.md) | ACM ubicomp research-format peer; longer/deeper format |
-| 2 | [Personal and Ubiquitous Computing](./personal-and-ubiquitous-computing.md) | Springer ubicomp journal peer |
-| 3 | *(IEEE Computer — community contribution welcome)* | IEEE magazine sister; broader CS audience |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -287,3 +260,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from HCI magazine + design-research family conventions (IEEE Pervasive / Interactions / Design Studies / Design Issues norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

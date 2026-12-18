@@ -3,8 +3,9 @@
 
 # Nature Machine Intelligence
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -16,8 +17,8 @@
 | **Abbreviation** | *(fill manually)* |
 | **Venue type** | Journal |
 | **Publisher** | Nature Portfolio |
-| **ISSN (Print)** | 2522-5839 |
-| **ISSN (Online)** |  |
+| **ISSN (Print)** | Not stated: the journal gives only an electronic ISSN ([source](https://www.nature.com/natmachintell/journal-information), read 2026-12-18) |
+| **ISSN (Online)** | 2522-5839 ([source](https://www.nature.com/natmachintell/journal-information), read 2026-12-18) |
 | **Founded** | *(fill manually — not in OpenAlex)* |
 | **URL** | https://www.nature.com/natmachintell/ |
 | **Author Guidelines** | *(fill manually)* |
@@ -48,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~2.3 months (median) | SciRev, n=4 reviews only — very small sample; low confidence |
+| **Time to first decision** | 10 days (median, submission to first editorial decision) ([source](https://www.nature.com/natmachintell/journal-impact), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | ~3.5 months (mean) | SciRev, n=4 reviews only — very small sample; low confidence |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized by default; double-anonymized available as an author-selected option (authors must opt in and self-anonymize the manuscript) |
+| **Type** | Reviewers are not identified to the authors, except at the reviewer's request; a double-anonymized option is available ([source](https://www.nature.com/natmachintell/submission-guidelines/editorial-process), read 2026-12-18) |
 | **Transferable / Cascade?** | *(fill manually)* |
 | **Reviewer reports published?** | *(fill manually)* |
 | **Typical R+R rounds** | *(fill manually)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No NMI-specific policy page could be verified (blocked by cookie/SSO redirect loop); journal follows the Nature Portfolio group-wide AI policy |
 | **Explicit permission gate?** | Conditional — disclosure required if AI/LLM used to generate manuscript content (in Methods or relevant section); AI/LLM cannot be listed as author; disclosure NOT required for AI-assisted copyediting/polishing only. Not a strict pre-approval gate. |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Nature Portfolio 通用 AI 政策(非 NMI 專屬頁,NMI 專屬 editorial-policies 頁因 cookie/SSO 重導向迴圈無法直接讀取):LLM/生成式 AI 不得列為作者(無法承擔問責);若用於論文寫作內容生成須在 Methods 或適當章節揭露;僅用於「AI 輔助文字潤飾/copy editing」(改善可讀性與風格,非生成新內容)則不需揭露。 |
-| **Source URL** | https://www.nature.com/nature-portfolio/editorial-policies/ai (general Nature Portfolio policy; NMI-specific page unverified) |
+| **Summary** | Publisher-wide (Springer Nature): the use of generative AI tools should be declared in the manuscript ([source](https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144), read 2026-12-18) |
+| **Source URL** | https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 |
 
 ### Preprint Policy
 
@@ -98,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $11690 |
+| **Model** | Hybrid: subscription, or gold open access with an article processing charge ([source](https://www.nature.com/natmachintell/submission-guidelines/publishing-options), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 9,390 / USD 12,850 / EUR 10,850 for gold open access ([source](https://www.nature.com/natmachintell/submission-guidelines/publishing-options), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,9 +110,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Articles on AI/ML applications across disciplines |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Articles: main text up to 3,500 words, excluding abstract, Methods, references and figure legends ([source](https://www.nature.com/natmachintell/content), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Articles: up to 150 words, unreferenced ([source](https://www.nature.com/natmachintell/content), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -149,82 +150,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Nature Portfolio publisher pages and domain knowledge of AI / ML high-impact venue editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | N/A — paradigm-unified AI/ML |
-| **Diversity topic receptiveness** | Medium-High — AI fairness, ethical AI |
-| **Dominant theoretical tradition** | AI / Machine Intelligence — ML, deep learning, neural networks, AI applications, AI ethics, AI in science |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (very strong)
-- **If yes, what kind?** Manuscripts must demonstrate **substantial AI/ML advance with broad cross-disciplinary impact**. Nature Portfolio broad-significance editorial standard applies.
-- **Consequences of ignoring it**: ~85%+ desk rejection. Scope misfit drives most.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core — ML benchmarking |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | With empirical validation |
-| Mixed methods | 1 | Outside scope |
-| Meta-analysis | 3 | ML surveys welcomed |
-| ML / Algorithm development | 5 | Core |
-| AI in science | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| ML / Algorithm development | *(pending)* | |
+| AI in science | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — Nature-family slightly more open |
-| **Expected density** | Low |
-| **Writing style notes** | Nature-family broad-significance opening; accessible to non-specialists; mathematical notation; benchmark tables; code availability emphasized |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from international AI/ML research community — professional Nature Portfolio editors filter initially; external reviewers from leading ML labs. Common demands: "Substantial advance over state of the art?", "Cross-disciplinary impact?", "Reproducibility?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | AI / ML — Nature Portfolio professional editorial curation |
-| **Reviewer competence variance** | Low |
-| **Quantitative mindset bias on qualitative work?** | N/A |
-| **Discourse community signals (editorial board)** | Nature Portfolio + international AI/ML leadership |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| ML / Deep learning advances | Very High | Core |
-| AI in science | Very High | Core |
-| AI ethics / Fairness | Very High | Hot topic |
-| Foundation models / LLMs | Very High | Hot topic |
-| AI safety | Very High | Hot topic |
-| Reinforcement learning | Very High | Core |
+| ML / Deep learning advances | *(pending)* | |
+| AI in science | *(pending)* | |
+| AI ethics / Fairness | *(pending)* | |
+| Foundation models / LLMs | *(pending)* | |
+| AI safety | *(pending)* | |
+| Reinforcement learning | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-AI interaction |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — computational infrastructure required |
-| **Data transparency requirement** | Very High — code + data + benchmarks expected |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Nature Portfolio 通用 AI 政策(非 NMI 專屬頁,NMI 專屬 editorial-policies 頁因 cookie/SSO 重導向迴圈無法直接讀取):LLM/生成式 AI 不得列為作者(無法承擔問責);若用於論文寫作內容生成須在 Methods 或適當章節揭露;僅用於「AI 輔助文字潤飾/copy editing」(改善可讀性與風格,非生成新內容)則不需揭露。編輯部本身偶爾用 AI 輔助摘要/檢索,但決策仍由人類編輯做出。屬於『可用但需揭露』模式而非強制事前許可,故列為 conditional gate、寬鬆度中等(3/5)。
 
@@ -256,39 +233,27 @@ Reviewers from international AI/ML research community — professional Nature Po
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Incremental ML advances without cross-disciplinary impact
-- AI use without disclosure per Nature Portfolio policy
-- Code / data not shared
+- AI use without disclosure per Springer Nature policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-High. Nature-family broad-significance framing demands substantial rewriting from specialist register.
+*(pending)*
 
 ### Best Suited For
 
-- Foundation models / LLMs with broad impact
-- AI for scientific discovery
-- AI ethics / safety / fairness research
-- ML method breakthroughs with cross-discipline applications
-- Reinforcement learning advances
+*(pending)*
 
 ### Not Recommended For
 
-- Incremental ML method papers (consider NeurIPS, ICML, ICLR)
-- Pure theoretical ML (consider JMLR)
-- HCI without ML method advance (consider TOCHI)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [AI & Society](./ai-and-society.md) | If AI ethics / society focus; Springer |
-| 2 | [NeurIPS](../conferences/ml/neurips.md) / [ICML](../conferences/ml/icml.md) / [ICLR proceedings](../conferences/ml/iclr.md) | Top ML conference venues |
-| 3 | [Frontiers in Computer Science](./frontiers-in-computer-science.md) | OA CS venue; broader scope |
-
-**Reverse direction** *(optional)*: If your paper was rejected from Nature or Science as "too AI/ML-specialized," Nature Machine Intelligence is the natural Nature Portfolio home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +267,4 @@ High. Nature-family broad-significance framing demands substantial rewriting fro
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > Nature Methods/Biotech/MI (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

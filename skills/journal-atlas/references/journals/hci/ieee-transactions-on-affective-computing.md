@@ -4,8 +4,9 @@
 
 # IEEE Transactions on Affective Computing
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -17,10 +18,10 @@
 | **Abbreviation** | *(fill manually)* |
 | **Venue type** | Journal |
 | **Publisher** | Institute of Electrical and Electronics Engineers |
-| **ISSN (Print)** | 1949-3045 |
-| **ISSN (Online)** | 2371-9850 |
+| **ISSN (Print)** | No print ISSN listed; the ISSN Portal lists 1949-3045 as the online edition and 2371-9850 as an optical disk (CD-ROM) edition ([source](https://portal.issn.org/resource/ISSN-L/1949-3045), read 2026-12-18) |
+| **ISSN (Online)** | 1949-3045 ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=5165369), read 2026-12-18) |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://ieeexplore.ieee.org/servlet/opac?punumber=5165369 |
+| **URL** | https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5165369 |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per IEEE default — some are double-blind) |
+| **Type** | Single and/or double anonymous, by a minimum of two independent reviewers ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=5165369), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per IEEE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows IEEE publisher default) |
 | **Explicit permission gate?** | No pre-approval required — conditional disclosure (mandatory for AI-generated technical content; recommended-only for editing/grammar-only use) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows IEEE generative AI policy: disclosure required when AI used to generate technical content. AI cannot be listed as author. Authors retain full responsibility. |
-| **Source URL** | https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/ |
+| **Summary** | Publisher-wide (IEEE): the use of AI-generated content in an article (including but not limited to text, figures, images, and code) shall be disclosed in the acknowledgments section ([source](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies), read 2026-12-18) |
+| **Source URL** | https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: supported by subscriptions and applicable article processing charges ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5165369), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,800 if open access is chosen ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5165369), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No word limit stated; regular papers 12 formatted pages for Transactions, including references and author biographies (IEEE Computer Society page-length policy; limit stated in pages) ([source](https://ieeecs-media.computer.org/assets/pdf/MOPC_policy.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 150–250 words — third-party (IEEE template guidance; no journal-specific limit found on the journal's pages) ([source](https://docshare.wps.com/template/introduction-preparation-of-papers-for-ieee-transactions-and-journals/189588/), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from IEEE publisher pages and domain knowledge of affective computing editorial culture (ACII community). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Low-Medium |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Affective computing — emotion recognition (facial, speech, physiological), affect generation, sentiment analysis, multimodal emotion, emotion-aware HCI |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **affective computing contribution**. Pure HCI without affect redirected.
-- **Consequences of ignoring it**: Pure HCI redirected to TOCHI; pure psychology emotion research redirected to APA emotion venues.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | With empirical validation |
-| Mixed methods | 2 | Quant-dominant |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 944 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| ML / Pattern recognition | 5 | Distinctive strength |
-| Multimodal sensing | 5 | Core |
+| ML / Pattern recognition | *(pending)* | |
+| Multimodal sensing | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — IEEE formal register |
-| **Expected density** | Almost none |
-| **Writing style notes** | IEEE format; affective computing vocabulary; ML benchmark reporting; multimodal methodology |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from ACII and IEEE affective computing community. Common demands: "Algorithm performance + cross-validation?", "Multimodal integration?", "Ground truth quality?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Affective computing — IEEE affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (very strong) |
-| **Discourse community signals (editorial board)** | IEEE affective computing programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Emotion recognition | Very High | Core |
-| Sentiment analysis | Very High | Core |
-| Multimodal emotion | Very High | Core |
-| Physiological emotion | Very High | Core |
-| Emotion-aware HCI | Very High | Core |
-| Affective bias / Fairness | High |
+| Emotion recognition | *(pending)* | |
+| Sentiment analysis | *(pending)* | |
+| Multimodal emotion | *(pending)* | |
+| Physiological emotion | *(pending)* | |
+| Emotion-aware HCI | *(pending)* | |
+| Affective bias / Fairness | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-emotion-data work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 查無 T-AFFC 期刊專屬 AI 政策頁；適用 IEEE 全社通用規則（2023 年生效，涵蓋所有 IEEE 期刊含本刊）：AI 不得列名作者；使用 AI 生成內容（文字/圖/程式碼）須於 acknowledgments 揭露並註明使用的 AI 系統與程度；僅供文法潤飾/編輯用途則不強制揭露（建議揭露）；審稿中的稿件內容不得上傳至公開 AI 平台（視為違反保密義務）。因是 publisher-wide 而非 journal-specific 頁面，signal_quality 定為 2。
 
@@ -258,39 +235,27 @@ Reviewers from ACII and IEEE affective computing community. Common demands: "Alg
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure HCI without affect component
-- AI use without disclosure per IEEE policy
-- No benchmarking against existing affective computing methods
+- AI use without disclosure per IEEE policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for affective computing tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Facial / speech / physiological emotion recognition
-- Sentiment analysis advances
-- Multimodal emotion integration
-- Emotion-aware HCI systems
-- Affective computing meta-analyses
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI without affect (consider TOCHI)
-- Pure psychology emotion research
-- Pure ML without affect application
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [IEEE Transactions on Human-Machine Systems](./ieee-transactions-on-human-machine-systems.md) | IEEE peer |
-| 2 | [IEEE Access](./ieee-access.md) | IEEE OA mega-journal |
-| 3 | [ACII conference proceedings](../conferences/hci/acii.md) | Affective computing conference venue |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a general AI venue as "too affect-specialized," IEEE TAC is the IEEE ACII-affiliated home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +269,4 @@ Low for affective computing tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from IEEE publisher + ACII affective computing editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

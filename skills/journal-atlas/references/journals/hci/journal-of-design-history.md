@@ -2,8 +2,9 @@
 
 # Journal of Design History
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) peer review; at least two independent referees per manuscript (verified via journal's own General Instructions page, https://academic.oup.com/jdh/pages/general_instructions, checked 2026-07-20) |
+| **Type** | Double-anonymized ([source](https://academic.oup.com/JDH/pages/General_Instructions), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | No dedicated JDH AI-policy page found (https://academic.oup.com/jdh/pages/ai-policy returns 404; JDH General Instructions page, checked 2026-07-20, contains no AI-related section) — follows OUP's standard journal-level AI policy template |
 | **Explicit permission gate?** | No — disclosure-based (no prior written-permission requirement for journal articles; OUP's stricter "written permission" rule at academic.oup.com/pages/for-authors/books/author-use-of-artificial-intelligence is explicitly scoped to books/reference works and directs journal authors to their journal's own Instructions for Authors instead) |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI/LLM tools may not be listed as authors; use must be disclosed both in the cover letter to editors and in the Methods/Acknowledgements section. JDH has no dedicated AI-policy page; policy inferred from OUP's standard journal-level AI-policy template, confirmed live via a comparable OUP journal's own AI-policy page (Journal of Pediatric Psychology, checked 2026-07-20). |
-| **Source URL** | https://academic.oup.com/jpepsy/pages/ai-policy (representative live example of OUP's standard journal-level AI policy template; JDH itself has no dedicated page — see General Instructions: https://academic.oup.com/jdh/pages/general_instructions) |
+| **Summary** | Publisher-wide (OUP): generative AI use must be disclosed; AI tools cannot be authors ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-18) |
+| **Source URL** | https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$3,890 |
+| **Model** | Hybrid: a standard licence or an open access licence ([source](https://academic.oup.com/JDH/pages/General_Instructions), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,741 — third-party (OpenAlex figure via JournalCompass); OUP's journal pages state no amount ([source](https://journalcompass.com/en/journals/journal-of-design-history-09524649.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research, Book Reviews, Exhibition Reviews |
-| **Word limit** | ~8,000 (Research); ~3,000 (Review) |
+| **Word limit** | Original articles: maximum 8,000 words including references, and up to 8 figures ([source](https://academic.oup.com/JDH/pages/General_Instructions), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 200 words |
+| **Abstract limit** | A 200-word summary ([source](https://academic.oup.com/JDH/pages/General_Instructions), read 2026-12-18) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,74 +145,53 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from HCI magazine + design-research family conventions (IEEE Pervasive / Interactions / Design Studies / Design Issues norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Design research + HCI practitioner-bridge writing; accessible style; mixed methods welcomed |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position clear contribution to design or pervasive-computing practice, with accessible writing for cross-discipline audience
-- **Consequences of ignoring it**: Reviewer pushback on dense academic style; expect accessible prose; design contribution must be argued, not assumed
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 3 | Family norm |
+| Quantitative experimental | *(pending)* | |
 | Qualitative interviews | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 256 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 256 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 4 | Family norm |
-| Mixed methods | 5 | Family norm |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 256 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 4 |
-| **Expected density** | Accessible-academic; reflective sections in design research |
-| **Writing style notes** | First-person common in design research; visual / image-heavy formatting accepted; cross-cultural design vocabulary appreciated |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Design research + HCI practitioner-bridge community. Reviewer expectations: cross-discipline accessibility, design rigor, reflective methodology, contextual richness.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Design research + HCI practitioner-bridge | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | Low | |
-| **Discourse community signals (editorial board)** | Design research / HCI community leadership | https://academic.oup.com/jdh |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Design ethics and value-sensitive design | High | Family norm |
-| Cross-cultural design contexts | High | Family norm |
-| Practitioner / industry collaboration | Medium-High | Family norm |
+| Design ethics and value-sensitive design | *(pending)* | |
+| Cross-cultural design contexts | *(pending)* | |
+| Practitioner / industry collaboration | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Soft expectation |
-| **Single-author acceptance** | Common in design research |
-| **Independent scholar friendliness** | Medium-High |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium-High |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此頁面為 Oxford University Press 出版社層級的通用 AI 政策(非 JDH 期刊專屬頁面;嘗試存取 https://academic.oup.com/jdh/pages/ai-policy 得到 404,故 JDH 本身未見獨立 AI 政策頁)。OUP 政策要點(轉述,非逐字):生成式 AI 不得列為作者;不得用於執行「主要著者責任」(如產生論點、科學洞見、撰寫分析或下結論);若在投稿中使用生成式 AI,須在 cover letter 及正文 Methods/Acknowledgements 註明使用地點、工具、版本、使用方式與驗證步驟;AI 生成內容需經 OUP 書面許可,必要時須以人工內容替換;作者對內容準確性與原創性負全責。因為找不到 JDH 專屬版本,評級保守(2/5=偏嚴,需揭露且需許可),signal_quality 偏低因為是出版社通用政策而非期刊專屬確認。
 
@@ -245,34 +225,27 @@ Design research + HCI practitioner-bridge community. Reviewer expectations: cros
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Historical design research with archival rigor
-- Cross-cultural design history
-- Material-culture and design studies
-- Design education historiography
+*(pending)*
 
 ### Not Recommended For
 
-- Contemporary design research (consider Design Studies / Design Issues)
-- HCI-engineering work with no historical framing
-- Pure art history without design focus
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Design Issues](./design-issues.md) | MIT Press design-history sister |
-| 2 | [Design Studies](./design-studies.md) | Elsevier contemporary-design peer |
-| 3 | *(Design and Culture — community contribution welcome)* | T&F design-cultural-studies peer |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -286,3 +259,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from HCI magazine + design-research family conventions (IEEE Pervasive / Interactions / Design Studies / Design Issues norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

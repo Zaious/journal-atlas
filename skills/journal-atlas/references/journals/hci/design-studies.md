@@ -4,8 +4,9 @@
 
 # Design Studies
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0142-694X |
 | **ISSN (Online)** | 1872-6909 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.journals.elsevier.com/design-studies |
+| **URL** | https://www.sciencedirect.com/journal/design-studies |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | GB |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 7 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/design-studies), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per Elsevier default — varies by journal; some are double-blind) |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/design-studies/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | Conditional — no prior permission needed for text (disclosure-based: declaration required at submission); image generation/alteration prohibited except where AI is the research method itself |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in the manuscript preparation process on submission ([source](https://www.sciencedirect.com/journal/design-studies/publish/guide-for-authors), read 2026-12-18) |
+| **Source URL** | https://www.sciencedirect.com/journal/design-studies/publish/guide-for-authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3500 |
+| **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/design-studies), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 5,020 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/design-studies), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Research papers 5,000–8,000 words (other article types have their own ranges) ([source](https://www.sciencedirect.com/journal/design-studies/publish/guide-for-authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/design-studies/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,83 +148,59 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Elsevier publisher pages and domain knowledge of design research editorial culture (DRS — Design Research Society). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium-High — design tradition more pluralist |
-| **Diversity topic receptiveness** | High — inclusive design, design for diverse populations |
-| **Dominant theoretical tradition** | Design research — design thinking, design cognition, design methodology, engineering design, design education, design epistemology, protocol analysis of designers |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **design research contribution** — DRS-affiliated. Focus on design process, design cognition, design methodology, not just design outputs.
-- **Consequences of ignoring it**: Pure HCI redirected to TOCHI / HCI journal; pure engineering design redirected to engineering venues.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Common — protocol analysis, experimental design studies |
-| Qualitative interviews | 4 | Welcomed in design research |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 189 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 4 | Design theory welcomed |
-| Mixed methods | 5 | Common pattern |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 189 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Protocol analysis | 5 | Distinctive Design Studies strength |
-| Research-through-design | 4 | Welcomed |
+| Protocol analysis | *(pending)* | |
+| Research-through-design | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — design research tradition more open |
-| **Expected density** | Moderate |
-| **Writing style notes** | Elsevier design research format; design cognition vocabulary; visual / figurative communication encouraged |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from DRS (Design Research Society) and broader design research community. Common demands: "Design research contribution?", "Methodological transparency for design protocols?", "Cross-design generalizability?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Design research — DRS-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed — design research accommodates both |
-| **Discourse community signals (editorial board)** | International design research programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Design cognition | Very High | Core |
-| Design methodology | Very High | Core |
-| Design thinking | Very High | Core |
-| Engineering design | Very High | Core |
-| Design education | High |
-| Inclusive design | High |
-| Design epistemology | Very High |
+| Design cognition | *(pending)* | |
+| Design methodology | *(pending)* | |
+| Design thinking | *(pending)* | |
+| Engineering design | *(pending)* | |
+| Design education | *(pending)* | |
+| Inclusive design | *(pending)* | |
+| Design epistemology | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Soft expectation for human-design-participant work |
-| **Single-author acceptance** | Common |
-| **Independent scholar friendliness** | Medium-High |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** No Design Studies-specific AI policy page could be retrieved (ScienceDirect guide-for-authors returned HTTP 403 to automated fetch on 2026-07-13, and no journal-specific override was found via search). Applying Elsevier's PUBLISHER-WIDE default (journals inherit this unless they post a stricter override, which none was found for Design Studies): authors may use generative AI/AI-assisted tools to prepare a manuscript with human oversight, must disclose use in a declaration statement at submission, AI/LLMs cannot be listed as author, and AI use in formal research design/methods must be described in the Methods section. This is a publisher policy, not confirmed journal-specific — treat leniency/gate as inherited, not verified for this title.
 
@@ -253,41 +230,27 @@ Reviewers from DRS (Design Research Society) and broader design research communi
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure design outputs without research contribution
-- AI use without disclosure per Elsevier policy
-- Pure HCI without design-research framing
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for design research tradition authors.
+*(pending)*
 
 ### Best Suited For
 
-- Design cognition empirical research
-- Design methodology studies
-- Design thinking research
-- Engineering design process studies
-- Design education research
-- Protocol analysis of designers
-- Research-through-design
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI usability (consider TOCHI, HCI journal)
-- Pure engineering design without research lens
-- Pure architecture without research lens
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Design Issues](./design-issues.md) | MIT Press peer; design history and theory |
-| 2 | [International Journal of Design](../hci/international-journal-of-design.md) | OA design research peer |
-| 3 | [ACM Transactions on Computer-Human Interaction](./acm-transactions-on-computer-human-interaction.md) | If HCI angle dominates |
-
-**Reverse direction** *(optional)*: If your paper was rejected from TOCHI as "too design-process-focused," Design Studies is the Elsevier DRS-affiliated home for design research.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -301,3 +264,4 @@ Low for design research tradition authors.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Elsevier publisher + DRS design research editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

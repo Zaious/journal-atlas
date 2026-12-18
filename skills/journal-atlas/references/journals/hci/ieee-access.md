@@ -3,8 +3,9 @@
 
 # IEEE Access
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -16,10 +17,10 @@
 | **Abbreviation** | *(fill manually)* |
 | **Venue type** | Journal |
 | **Publisher** | Institute of Electrical and Electronics Engineers |
-| **ISSN (Print)** | 2169-3536 |
-| **ISSN (Online)** |  |
+| **ISSN (Print)** | None: online-only journal ([source](https://ieeeaccess.ieee.org/), read 2026-12-18) |
+| **ISSN (Online)** | 2169-3536 ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6287639), read 2026-12-18) |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://ieeexplore.ieee.org/servlet/opac?punumber=6287639 |
+| **URL** | https://ieeeaccess.ieee.org/ |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -37,7 +38,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 442 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | ~20% (IEEE Access 官方「At a Glance」統計:"Average Acceptance Rate: 20%"; 注意:社群/二手來源估計偏高,manusights ~27%、AI研究補充引述中文論壇 ~30%〔近年由~50%降至~30%〕,可能反映歷史或非官方推估,以官方數字為準). Source: https://ieeeaccess.ieee.org/about/, https://ieeeaccess.ieee.org/about/rapid-peer-review/ | 2026-07-20 |
+| **Acceptance Rate** | 20% (average acceptance rate) ([source](https://ieeeaccess.ieee.org/about/), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.58 | 2026-12-15 |
@@ -48,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~4-6 weeks (initial review to first decision) | IEEE Access self-reported average ~4 weeks submission→accept/reject; SciRev community data ~1.5 months for first review round (cross-source synthesis by AI-research). Source: https://ieeeaccess.ieee.org/about/rapid-peer-review/, https://scirev.org/journal/ieee-access/ (AI-research research pass 2026-07-13) |
+| **Time to first decision** | About 4 weeks (average, submission to accept or reject decision) — third-party (Manusights report of the journal's figure); the journal's own page gives submission to publication of 4 to 6 weeks ([Manusights](https://manusights.com/blog/ieee-access-acceptance-rate); [journal](https://ieeeaccess.ieee.org/about/), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | ~2-3 months (average) | SciRev community data: avg ~2.8 months for accepted manuscripts (avg 2.8 review reports, 1.7 review rounds). Source: https://scirev.org/journal/ieee-access/ (AI-research research pass 2026-07-13) |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized (single-blind); minimum 2 independent reviewers; binary accept/reject decision; editorial-board Associate Editor managed rapid review. Source: https://ieeeaccess.ieee.org/about/rapid-peer-review/ (AI-research research pass 2026-07-13) |
+| **Type** | Single and/or double anonymous, by a minimum of two independent reviewers ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6287639), read 2026-12-18) |
 | **Transferable / Cascade?** | *(fill manually)* |
 | **Reviewer reports published?** | *(fill manually)* |
 | **Typical R+R rounds** | *(fill manually)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No IEEE Access-specific policy page found; the IEEE publisher-wide (company-level) AI policy applies to this journal. |
 | **Explicit permission gate?** | Conditional — AI-generated content (text/figures/images/code) must be disclosed in acknowledgments (AI system used, sections involved, extent of use); grammar/editing-only AI use is generally exempt from this disclosure requirement (though disclosure is still recommended); AI/AI tools cannot be listed as author or co-author; reviewers may not input manuscript content into public AI platforms (treated as a confidentiality breach). |
 | **Leniency (1-5)** | 3 |
-| **Summary** | IEEE-wide policy (applies to IEEE Access): AI-generated content must be disclosed in acknowledgments (system used, sections involved, extent); AI/AI tools cannot be author or co-author; reviewers barred from inputting manuscripts into public AI platforms. No IEEE Access-specific stricter version found — this is a company-level policy extrapolation, not a journal-specific one. |
-| **Source URL** | https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/ |
+| **Summary** | Publisher-wide (IEEE): the use of AI-generated content in an article (including but not limited to text, figures, images, and code) shall be disclosed in the acknowledgments section ([source](https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/), read 2026-12-18) |
+| **Source URL** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
 
 ### Preprint Policy
 
@@ -98,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | $1850 |
+| **Model** | Gold fully open access (100% open access) ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6287639), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,160 ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6287639), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,9 +110,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research Articles, Reviews, Comments, Replications |
-| **Word limit** | No strict word count; typically 8-15 pages in IEEE 2-column format |
+| **Word limit** | No page or word limit stated on the journal's Preparing Your Article page; keeping the article under 20 pages is recommended — third-party (LetX) ([journal](https://ieeeaccess.ieee.org/authors/preparing-your-article/); [LetX](http://letx.app/learn/ieee-access-latex-template/), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | One paragraph of 150–250 words — third-party (LetX) ([source](http://letx.app/learn/ieee-access-latex-template/), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -149,82 +150,63 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (ieeeaccess.ieee.org peer review stages + reviewer guidelines) and community-aggregator evidence (manusights.com, scirev.org) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — global IEEE engineering authorship |
-| **Non-Western epistemology openness** | N/A — engineering venue |
-| **Diversity topic receptiveness** | Medium — IEEE diversity initiatives but engineering-empirical focus |
-| **Dominant theoretical tradition** | Broad IEEE scope — electrical, electronics, computer engineering, AI/ML, signal processing, communications, biomedical engineering, robotics, materials |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **technical novelty within broad IEEE scope** (electrical / electronics / computer engineering). Multidisciplinary OA mega-journal — broader than specialty IEEE Transactions.
-- **Consequences of ignoring it**: Desk reject in 1–2 weeks for scope misfit, formatting/language issues, minor extensions of existing work, or insufficient technical novelty (community evidence: manusights / ieeeaccess.ieee.org 2026-05).
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: Desk reject in 1–2 weeks for scope misfit, formatting/language issues, minor extensions of existing work, or insufficient technical novelty — third-party (community evidence: manusights / ieeeaccess.ieee.org 2026-05).
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 1 | Rare; engineering venue |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | Accepted with empirical or simulation validation |
-| Mixed methods | 2 | Accepted with quantitative dominance |
-| Meta-analysis | 3 | Engineering systematic reviews welcomed |
-| Simulation / Computational | 5 | Common |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Simulation / Computational | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — IEEE engineering convention is third-person; first-person occasional |
-| **Expected density** | Low |
-| **Writing style notes** | IEEE format; engineering technical register; mathematical notation expected; figures/tables heavy; supplementary materials supported |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Associate Editors (AE) provide initial vetting + invite reviewers. Final decision rests with the AE; reviewers provide recommendations only. ~27% average acceptance rate (community evidence: manusights 2026-05). First decision typically 3–6 weeks. Mixed reviewer experience reported on SciRev — most reviews of good quality, some inconsistencies between reviewer recommendations and AE decisions.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Broad IEEE engineering — multi-subfield | https://ieeeaccess.ieee.org/authors/stages-of-peer-review/ |
-| **Reviewer competence variance** | Medium-High — broad scope means variable specialist depth |
-| **Quantitative mindset bias on qualitative work?** | Yes — engineering empirical focus |
-| **Discourse community signals (editorial board)** | IEEE-affiliated AE network across engineering subfields |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| AI / Machine learning | Very High | Core scope |
-| Signal processing / Communications | Very High | Core scope |
-| Robotics / Autonomous systems | Very High | Core scope |
-| Biomedical engineering | High | Core scope |
-| Cybersecurity | Very High | Core scope |
-| HCI applied | Medium-High — HCI-engineering crossover only |
-| Sustainability / Energy | High |
+| AI / Machine learning | *(pending)* | |
+| Signal processing / Communications | *(pending)* | |
+| Robotics / Autonomous systems | *(pending)* | |
+| Biomedical engineering | *(pending)* | |
+| Cybersecurity | *(pending)* | |
+| HCI applied | *(pending)* | |
+| Sustainability / Energy | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects component |
-| **Single-author acceptance** | Possible in theoretical / simulation work |
-| **Independent scholar friendliness** | Medium — APC barrier (consider IEEE membership discounts) |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium — engineering data typically aggregable |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** IEEE 全刊通用政策(IEEE Access 適用): AI 生成內容(文字/圖/圖像/程式碼)須在 acknowledgments 揭露,需標明使用的 AI 系統、涉及段落與使用程度說明;文法/編輯用途的 AI 一般不在此揭露要求範圍內(但建議揭露);AI/AI輔助工具不得列為作者或共同作者;審稿人不得將待審稿件內容輸入公開 AI 平台(視為機密外洩)。此為 IEEE 出版社層級政策,未見 IEEE Access 期刊專屬加嚴版本,故標記為公司層級政策外推。
 
@@ -256,44 +238,28 @@ Associate Editors (AE) provide initial vetting + invite reviewers. Final decisio
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Papers outside broad IEEE engineering scope (community evidence: manusights 2026-05)
-- Insufficient technical novelty / minor extensions of existing work
-- Formatting or English-language issues failing initial vetting
-- AI-generated content without disclosure per IEEE policy
-- Manuscripts targeting non-engineering audiences
+- Papers outside broad IEEE engineering scope — third-party (community evidence: manusights 2026-05)
+- AI-generated content without disclosure per IEEE policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for engineering-tradition authors. APC ($1,950+ range) is a barrier for low-budget research; IEEE membership provides discounts. Mixed reviewer experiences suggest preparing for AE-driven decisions that may diverge from individual reviewer recommendations.
+*(pending)*
 
 ### Best Suited For
 
-- AI / ML engineering applications
-- Signal processing, communications, networking advances
-- Robotics and autonomous systems
-- Biomedical engineering work
-- Cybersecurity research
-- Engineering interdisciplinary work (electronics + biology, electronics + materials, etc.)
-- HCI work with strong engineering / system contribution
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI design without engineering / system advance (consider TOCHI, HCI journal)
-- Pure psychology / behavioral work
-- Non-engineering audiences as primary readers
-- Authors prioritizing high-prestige specialty IEEE Transactions
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [IEEE Transactions on Human-Machine Systems](../hci/ieee-transactions-on-human-machine-systems.md) | If HCI-engineering angle |
-| 2 | *(Specialty IEEE Transactions in relevant subfield — community contribution welcome)* | IEEE specialty venues |
-| 3 | *(Sensors / Electronics MDPI — community contribution welcome)* | OA alternative outside IEEE family |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a specialty IEEE Transactions as "outside narrow specialty scope," IEEE Access is often a better fit because: it explicitly bridges IEEE subfields; multidisciplinary scope accommodates broader work; OA visibility supplements specialty venues; and 3–6 week first decision provides faster turnaround.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +274,4 @@ Low for engineering-tradition authors. APC ($1,950+ range) is a barrier for low-
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > IEEE Access (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

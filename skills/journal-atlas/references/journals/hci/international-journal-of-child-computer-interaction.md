@@ -4,8 +4,9 @@
 
 # International Journal of Child-Computer Interaction
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 2212-8689 |
 | **ISSN (Online)** | 2212-8697 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.journals.elsevier.com/international-journal-of-child-computer-interaction |
+| **URL** | https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | NL |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 8 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind, minimum 2 referees (journal-specific — confirmed via Elsevier's own journal shop page, not generic Elsevier default; source: https://shop.elsevier.com/journals/international-journal-of-child-computer-interaction/2212-8689) |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in the manuscript preparation process on submission ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction/publish/guide-for-authors), read 2026-12-18) |
+| **Source URL** | https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction/publish/guide-for-authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3250 |
+| **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,520 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,80 +148,56 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Elsevier publisher pages and domain knowledge of child-computer interaction editorial culture (ACM IDC conference community). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High — neurodiversity children, inclusion |
-| **Dominant theoretical tradition** | Child-computer interaction — co-design with children, educational technology, children's UX, child safety, children's online behavior |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **child-computer interaction contribution**.
-- **Consequences of ignoring it**: Pure adult HCI redirected to TOCHI; pure education redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Common |
-| Qualitative interviews | 4 | Common with child participants |
-| Autoethnography | 2 | Occasional |
-| Theoretical / Conceptual | 4 | Welcomed |
-| Mixed methods | 5 | Distinctive strength |
-| Meta-analysis | 3 | Welcomed |
-| Co-design with children | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Co-design with children | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — moderate |
-| **Expected density** | Moderate |
-| **Writing style notes** | Elsevier format; child HCI vocabulary; ethics emphasis |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from ACM IDC community + child development HCI overlap. Common demands: "Child-appropriate methodology?", "Ethics for child participants?", "Developmental sensitivity?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Child-computer interaction — IDC affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | IDC international programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Co-design with children | Very High | Core |
-| Educational technology for children | Very High | Core |
-| Children's UX | Very High | Core |
-| Child safety / Online | Very High | Core |
-| Neurodiversity children | High |
+| Co-design with children | *(pending)* | |
+| Educational technology for children | *(pending)* | |
+| Children's UX | *(pending)* | |
+| Child safety / Online | *(pending)* | |
+| Neurodiversity children | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate; child protection rigorous |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Elsevier 出版社通用政策，非該刊獨立頁面(guide-for-authors 頁面回傳 403 無法直接驗證期刊專屬版本)。文字生成類 AI 工具用於文獻整理、內容組織、語言潤飾等須揭露(投稿須附「Declaration of Generative AI and AI-assisted technologies」聲明,註明工具名稱與用途)；基礎文法/拼字檢查與傳統(非生成式)文獻管理工具免揭露。AI 不得列為作者。禁止使用生成式 AI 製作或修改圖片/圖像摘要(除非 AI 本身是研究方法的一部分,須在方法章節詳述模型名稱、版本、廠商)。門檻判定為「conditional」：允許使用但強制揭露＋人類監督責任聲明，非全面禁止亦非完全開放。
 
@@ -253,39 +230,27 @@ Reviewers from ACM IDC community + child development HCI overlap. Common demands
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure adult HCI
-- AI use without disclosure per Elsevier policy
-- Inadequate child protection / consent
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for IDC tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Co-design with children
-- Educational technology for children
-- Children's UX research
-- Child online safety
-- Children's digital wellbeing
-- Neurodiversity child HCI
+*(pending)*
 
 ### Not Recommended For
 
-- Pure adult HCI (consider TOCHI)
-- Pure education without HCI
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [ACM IDC conference proceedings](../conferences/hci/acm-idc.md) | IDC flagship venue |
-| 2 | [International Journal of Human-Computer Interaction](./international-journal-of-human-computer-interaction.md) | Broader applied HCI |
-| 3 | [ACM Transactions on Computer-Human Interaction](./acm-transactions-on-computer-human-interaction.md) | ACM SIGCHI |
-
-**Reverse direction** *(optional)*: If your paper was rejected from TOCHI as "too child-specialized," IJCCI is the Elsevier IDC home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -299,3 +264,4 @@ Low for IDC tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Elsevier publisher + ACM IDC child-computer interaction editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
