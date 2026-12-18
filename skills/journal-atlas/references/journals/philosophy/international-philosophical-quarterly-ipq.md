@@ -4,7 +4,7 @@
 
 # International Philosophical Quarterly (IPQ)
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 34 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.00 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 57.14% — third-party (APA Journal Survey, author reports, n=14) ([source](https://apasurvey.philx.org/?direction=desc&order=acceptance_rate), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [439/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 3.6 months average response time — third-party (APA Journal Survey, author reports, n=14); the survey gives response time, not a first-decision measure ([source](https://apasurvey.philx.org/?direction=desc&order=acceptance_rate), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Anonymous review ([source](https://www.pdcnet.org/ipq/Submission-Guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 查無 IPQ 或其出版方 Philosophy Documentation Center (PDC) 公開的 generative AI 使用政策頁面。多次搜尋 PDC 網站與一般 AI 政策資料庫均未命中該刊或該出版社的具體聲明。pdcnet.org 網域對 WebFetch 回傳 403,無法直接讀取 Submission Guidelines 頁面全文以核實是否內嵌 AI 條款。 |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content or citations of manuscripts submitted to IPQ; any other use of AI tools must be disclosed to the editors at submission ([source](https://www.pdcnet.org/ipq/Submission-Guidelines), read 2026-12-18) |
+| **Source URL** | https://www.pdcnet.org/ipq/Submission-Guidelines |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription (print and online prices listed; no open access option stated) ([source](http://www.pdcnet.org/ipq), read 2026-12-18) |
+| **APC (if OA chosen)** | None: no payment is required for submission or publication ([source](https://www.pdcnet.org/ipq/Submission-Guidelines), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles 10,000 words, inclusive of notes and abstract ([source](https://www.pdcnet.org/ipq/Submission-Guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words ([source](https://www.pdcnet.org/ipq/Submission-Guidelines), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, time to first decision and acceptance rate (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

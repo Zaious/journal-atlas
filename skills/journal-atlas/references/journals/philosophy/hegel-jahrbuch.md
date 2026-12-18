@@ -4,7 +4,7 @@
 
 # Hegel-Jahrbuch
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind peer review (confirmed independently by both the International Hegel Society page and the journal's Duncker & Humblot OJS submission guidelines) |
+| **Type** | Single-blind review ([source](https://www.duncker-humblot.de/_files_media/mediathek/download/hgjb_style_sheet_en_489.pdf), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI/generative-AI policy could be located for the journal itself or its current publisher. Publisher history matters here: the journal moved from De Gruyter (issues 1999-2018) to Duncker & Humblot (all volumes after 2018, including current 2026 volumes). De Gruyter does publish a general AI policy (degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence: AI-generated papers not accepted as authored works; AI use must be disclosed if it significantly contributed to the manuscript; AI may not be used to manipulate images/figures/data; peer review responsibility rests exclusively with humans), but since D&H is the CURRENT publisher governing 2026 submissions, that De Gruyter policy is stale/inapplicable and was deliberately NOT used to fill this field. Duncker & Humblot's general author-guidance page (duncker-humblot.de/services-fuer-autoren-und-herausgeber/hinweise-zur-manuskripterstellung) returned HTTP 403 on fetch, and the journal's own OJS 'about/submissions' and homepage (ojs.duncker-humblot.de/ojs/index.php/hgjb) contain no mention of AI at all. |
-| **Source URL** | *(pending)* |
+| **Summary** | Publisher-wide (Duncker & Humblot): authors must disclose any use of generative AI tools during manuscript preparation; responsibility stays with the human authors ([source](https://www.duncker-humblot.de/en/services/for-authors-and-editors/general-statement-on-the-use-of-generative-artificial-intelligence-genai/c-959), read 2026-12-18) |
+| **Source URL** | https://www.duncker-humblot.de/en/services/for-authors-and-editors/general-statement-on-the-use-of-generative-artificial-intelligence-genai/c-959 |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription, with hybrid Gold Open Access available ([source](https://www.duncker-humblot.de/en/services-open-access-open-access-for-journals/article-processing-charges-per-journal/c-579), read 2026-12-18) |
+| **APC (if OA chosen)** | EUR 1,500 (excluding VAT) for hybrid Gold OA ([source](https://www.duncker-humblot.de/en/services-open-access-open-access-for-journals/article-processing-charges-per-journal/c-579), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Section papers 20,000 characters, plenary papers 35,000 characters, including spaces and all references (limit stated in characters) ([source](https://www.duncker-humblot.de/_files_media/mediathek/download/hgjb_style_sheet_en_489.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -247,3 +247,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

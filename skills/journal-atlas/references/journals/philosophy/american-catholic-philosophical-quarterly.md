@@ -4,7 +4,7 @@
 
 # American Catholic Philosophical Quarterly
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 35 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.03 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 官方文件僅稱『整個審查流程通常需要數個月（several months）』，未給出具體週數／月數（來源：ACPQ Article Submission Guidelines PDF，2015年版，一手公開文件）。搜尋引擎的 AI 摘要曾一度給出「8-9週審稿、10-15%接受率、12-15個月出版等候」等具體數字，但追查其源頭（APA Journal Survey Project @ apasurvey.philx.org、Editage、SciRev）均查無 ACPQ 的實際數據——apasurvey.philx.org 頁面明確不含此刊、Editage 頁面明確聲明無 acceptance rate/review time 資料、SciRev 該刊頁面顯示『尚無人提交評論（No reviews have yet been submitted）』。判定該組具體數字為搜尋引擎生成式摘要的臆造/混淆，予以捨棄，不採用。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Approximately 10–15% in recent years (journal-stated) ([source](https://www.pdcnet.org/acpq/Submission-Guidelines), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [456/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | The editorial team tries to communicate its decisions within two to three months; average review time was 8–9 weeks in the 2018–2019 academic year (journal-stated) ([source](https://www.pdcnet.org/acpq/Submission-Guidelines), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Blind review（單盲，作者身份對審稿人匿名；文件明確要求稿件去識別化，未通過去識別化格式者「將直接被拒」）。編輯或副編輯先做初審，通過者送外部審稿人。未明確聲稱『double-blind』一詞，僅稱 blind review。 |
+| **Type** | Blind review: manuscripts that pass an initial review by the Editor or an Associate Editor go to one or more external referees ([source](https://www.pdcnet.org/acpq/Submission-Guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 查無 ACPQ 或其出版方 Philosophy Documentation Center (PDC)、主辦方 American Catholic Philosophical Association (ACPA) 公開發布的 AI/生成式 AI 使用政策。官方投稿指引 PDF（Rev. 04/2015，https://cas.stthomas.edu/_media-library/_documents/philosophy/acpq-article-submission-guidelines.pdf，已下載讀取全文確認）完全未提及 AI，且該文件早於 generative AI 議題興起（2015年版）。pdcnet.org 官網（www.pdcnet.org/acpq）對自動化工具回傳 403，人工搜尋亦未找到 PDC 通用 AI 政策頁。此為誠實空白，非任何寬鬆/嚴格立場的證據。 |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content, style, or citations of manuscripts submitted to ACPQ; any other use of AI tools must be disclosed to the editors at submission ([source](https://www.pdcnet.org/acpq/Submission-Guidelines), read 2026-12-18) |
+| **Source URL** | https://www.pdcnet.org/acpq/Submission-Guidelines |
 
 ### Preprint Policy
 
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Subscription (institutional print $90 / 4 issues; institutional print+online $277) ([source](http://www.pdcnet.org/acpq), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles of fewer than 12,000 words (including notes) are preferred (a preference, not a hard limit) ([source](https://www.pdcnet.org/acpq/Submission-Guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words maximum ([source](https://cas.stthomas.edu/_media-library/_documents/philosophy/acpq-article-submission-guidelines.pdf), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -248,3 +248,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (preferred length), abstract limit, open access model, time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

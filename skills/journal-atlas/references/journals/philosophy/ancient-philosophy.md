@@ -4,7 +4,7 @@
 
 # Ancient Philosophy
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 同儕匿名審查 (blind/referee review)；官方頁面未明確聲明是否為 double-anonymous |
+| **Type** | Anonymous review; information identifying the author appears only on a separate page ([source](https://www.pdcnet.org/ancientphil/Submission-Guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 查閱 PDC 官方 Submission Guidelines 頁面與 Seton Hall (scholarship.shu.edu/ancientphil) Policies 頁面，均未提及生成式 AI／ChatGPT 使用政策；Philosophy Documentation Center 平台整體也查無公開的 AI 政策聲明。此期刊規模小、由 Duquesne 大學單一主編 (Ronald Polansky) 經營，很可能尚未制定正式 AI 政策。 |
+| **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content, style, or citations of manuscripts submitted to Ancient Philosophy; any other use of AI tools must be disclosed to the editors at submission ([source](https://www.pdcnet.org/ancientphil/Submission-Guidelines), read 2026-12-18) |
 | **Source URL** | https://www.pdcnet.org/ancientphil/Submission-Guidelines |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription by default; optional open access under a CC BY-NC licence through an open access publication agreement ([source](https://www.pdcnet.org/ancientphil/Submission-Guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | US$1,600 for the open access option; no payment is required for submission or standard publication ([OA agreement](https://www.pdcnet.org/wp/wp-content/uploads/2025/07/Ancient-Philosophy_OA_Publication-Agreement_2.pdf); [guidelines](https://www.pdcnet.org/ancientphil/Submission-Guidelines), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 70 words ([source](https://www.pdcnet.org/ancientphil/Submission-Guidelines), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

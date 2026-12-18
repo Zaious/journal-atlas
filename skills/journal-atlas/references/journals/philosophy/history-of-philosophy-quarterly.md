@@ -4,7 +4,7 @@
 
 # History of Philosophy Quarterly
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 35 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.80 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 期刊自陳整體接受率約 10%，且呈下降趨勢（來源：期刊自述，非投稿者第一手回報） | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | About 10% and declining (journal-stated) ([source](http://www.press.uillinois.edu/journals/hpq.html), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Not stated; the journal says arranging readers, evaluation, revision, reconsideration and final revision can take six or more months ([source](http://www.press.uillinois.edu/journals/hpq.html), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | 六個月以上（期刊自述 'six or more months' 的多步驟審查流程） | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous (blind) peer review — 多數投稿送交兩位該領域專家哲學史學者匿名審查，審查者來自 HPQ Board of Consultants 及全球學者 |
+| **Type** | Blind review: the great majority of submissions are sent blind to two philosophers expert in the topic ([source](http://www.press.uillinois.edu/journals/hpq.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 查無公開的 AI/生成式 AI 使用政策。已查核 Scholastica 投稿頁 (press-hpq.scholasticahq.com 及 /for-authors) 與 University of Illinois Press 期刊頁，均未提及 AI/ChatGPT/生成式工具的立場。UIP 為小型人文期刊出版社，未見統一集團級 AI 政策公告。 |
-| **Source URL** | *(pending)* |
+| **Summary** | Publisher-wide (University of Illinois Press): AI tools do not qualify as authors; authors must disclose to their editors any use of generative AI in their work ([source](https://www.press.uillinois.edu/about/ai_policy.html), read 2026-12-18) |
+| **Source URL** | https://www.press.uillinois.edu/about/ai_policy.html |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription; open access on request for accepted articles ([source](http://www.press.uillinois.edu/journals/hpq.html), read 2026-12-18) |
+| **APC (if OA chosen)** | Amount not stated; no cost to submit or publish unless open access is requested for an accepted article ([source](http://www.press.uillinois.edu/journals/hpq.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 3,000–8,500 words, including endnotes and bibliography ([source](http://www.press.uillinois.edu/journals/hpq.html), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Fewer than 100 words ([source](https://franklin.press.uillinois.edu/cms/serve/other/Books_and_Journals/Journals/HPQ%20Guidelines%20for%20Authors.August.2025.pdf), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, review duration, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

@@ -4,7 +4,7 @@
 
 # Augustinus (revista trimestral publicada por los Padres Agustinos Recoletos)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Described only generically as "revisión por pares" (peer review) in the Dialnet journal record; no detail on single/double-blind, editorial board composition of reviewers, or process length is publicly documented. |
+| **Type** | Blind review: each submission is reviewed blind by the Editor and one Associate Editor, then by two external readers ([source](https://www.pdcnet.org/augustinus/Submission-Guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No publicly findable AI-use policy for this journal. It is a small (CIRC rank C), non-indexed-in-citation-databases Spanish theology journal published by the Padres Agustinos Recoletos via the Philosophy Documentation Center (pdcnet.org); its Submission Guidelines page (https://www.pdcnet.org/augustinus/Submission-Guidelines) returned HTTP 403 on fetch attempts and no cached/indexed text mentioning AI, ChatGPT, or generative-AI disclosure was found via search. No parent-publisher (PDC) blanket AI policy page was located either. |
-| **Source URL** | *(pending)* |
+| **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content or citations of manuscripts submitted to Augustinus; any other use of AI tools must be disclosed to the editors at submission ([source](https://www.pdcnet.org/augustinus/Submission-Guidelines), read 2026-12-18) |
+| **Source URL** | https://www.pdcnet.org/augustinus/Submission-Guidelines |
 
 ### Preprint Policy
 
@@ -102,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Subscription (individual access 12 months $60) ([source](https://www.pdcnet.org/augustinus), read 2026-12-18) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 5,000–10,000 words, maximum 10,000 words including footnotes ([source](https://www.pdcnet.org/augustinus/Submission-Guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 200 words or fewer, single paragraph, in Spanish and English ([source](https://www.pdcnet.org/augustinus/Submission-Guidelines), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -247,3 +247,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
