@@ -7,7 +7,7 @@
 > **Last verified**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 supported and 1 partial of 12 sampled pairs over two independent rounds. No first-hand human reports at that pass; one has since been added (2026-12-16), quoted from an author's public submission log; not human-verified.
+> **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 supported and 1 partial of 12 sampled pairs over two independent rounds. No first-hand human reports; not human-verified.
 
 ---
 
@@ -264,21 +264,9 @@ raise the experiential score.
 | Undated | Editors (aims and scope) | Guidelines | Seeks dialogue between moral philosophy and ICT; welcomes conceptual analysis plus work from technology assessment, cultural studies, public policy, cognitive science, social and anthropological studies, mass communication, legal studies, and history of ideas; stated general policy is to publish high-quality work regardless of school of thought or philosophical tradition (stated stance only) | https://rd.springer.com/journal/10676?error=cookies_not_supported&code=ad03d2a2-4a24-4864-a503-8d6e9b26e3db (read 2026-12-16) | Current |
 | 2026-12-31 | Editors | Special issue CFP (deadline 2026-12-31) | Open collection "Governing AI in Healthcare: Critical Perspectives on the EU AI Act"; the only open collection on the journal's collections page, all 17 others listed are Closed | https://link.springer.com/journal/10676/collections (read 2026-12-16) | Current |
 
-### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
-
-- year: 2026 | role: author | outcome: withdrawn by author | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/index.html | public: yes | submissions: 1 | verified: no | notes: index-only, the Paper 04 page states Submission identification is not currently available and records no journal, ID, dates or withdrawal; journal and status from the portfolio-index row only
-
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
-**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-07-02, aims 2026-07-26, so close to the live site; editors page copy 2023-06-12 and possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 65.4% abstract coverage over 347 records, so counts are lower bounds; no received dates, so no acceptance-time figure); experiential 1/5 (journal median only, APA Journal Survey n=13 from 2009 to 2023, SciRev n=0, LetPub 2 reviews without values or text, no first-hand reports at that pass; one public-log report added 2026-12-16, see First-hand reports).
+**Overall signal_quality: 3/5.** Layer scores: policy and format 4/5 (guidelines copy dated 2026-07-02, aims 2026-07-26, so close to the live site; editors page copy 2023-06-12 and possibly outdated); soft-metadata counts 3/5 (Crossref counts, keyword-based, 65.4% abstract coverage over 347 records, so counts are lower bounds; no received dates, so no acceptance-time figure); experiential 1/5 (journal median only, APA Journal Survey n=13 from 2009 to 2023, SciRev n=0, LetPub 2 reviews without values or text, no first-hand reports).
 
 **Method note:** the live OpenAlex API was out of budget on 2026-11-23 (HTTP 429, daily budget used). All keyword counts therefore use Crossref-deposited records, not OpenAlex. The spine snapshot of 2026-07-13 supplies the OpenAlex-derived metrics. Counts come from regex matching on title plus abstract; some families are broad (for example the "environment" and "power" patterns were noisy and are not used in the tables, and the military row uses a stricter pattern than the general war family because "defence" and "defense" also occur as argument words).
 
@@ -373,3 +361,4 @@ raise the experiential score.
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, withdrawn by author, index-only, see First-hand reports note) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |
+| 2026-12-18 | Removed the First-hand reports line: it records a withdrawal by the author, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |

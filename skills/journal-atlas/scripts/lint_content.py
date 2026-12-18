@@ -36,7 +36,9 @@ Checks:
      ... | reporter: ... | via: ... | public: ...`, and a reporter appears
      once (several submissions go in `submissions: N`). Check 5 counts
      reporters, so one person's ten submissions are n=1, not n=10. `via` is
-     `contributor` or `public log <URL>`.
+     `contributor` or `public log <URL>`. A report that cannot inform the
+     choice of venue (a bare publication announcement, a withdrawal or
+     retirement by the author) is not written.
   8. **Editorial statements score on its own 0-4 scale.** What an editor
      says is not what a journal does, so the score of `### Editorial
      Statements` stops at 4 and is written as N/4, never N/5.
@@ -375,6 +377,14 @@ def check_no_value_cell_not_read(content: str) -> list[str]:
 # demo API) also read, so the lint and the published numbers see the same items.
 first_hand_items = fit_score.first_hand_items
 
+# 2026-12-18 (maintainer): first-hand material that cannot inform the choice of
+# venue stays out of the Atlas. A bare publication announcement or the author
+# withdrawing or retiring a paper says nothing about the venue's handling.
+NO_VENUE_SIGNAL = re.compile(
+    r"announcement only|outcome:\s*(?:withdrawn by (?:the )?author|retired"
+    r"|transferred in, then retired)\s*\|",
+    re.IGNORECASE)
+
 
 def check_first_hand_items(content: str) -> list[str]:
     """Each first-hand report is one line with the six fields, one per reporter.
@@ -402,6 +412,12 @@ def check_first_hand_items(content: str) -> list[str]:
             problems.append(
                 f"First-hand reports: via must be 'contributor' (the reporter wrote it here) or "
                 f"'public log <URL>' (quoted from the author's own public submission log), got {fields['via']!r}.")
+        if NO_VENUE_SIGNAL.search(line):
+            problems.append(
+                f"First-hand reports: {line.strip()[:80]!r} says nothing about how the venue handled the "
+                "submission (a publication announcement, a withdrawal or retirement by the author). A report "
+                "goes in only if it can inform the choice of venue; leave it out and mark the ledger row "
+                "'not used: <reason>'.")
         n = fields.get("submissions")
         if n is not None and not re.fullmatch(r"[1-9]\d*", n):
             problems.append(f"First-hand reports: submissions must be a whole number, got {n!r}.")

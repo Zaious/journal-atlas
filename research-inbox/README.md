@@ -69,6 +69,17 @@ leave both rows counted and say in the PR description why they might be one.
 **In the entry.** The report line counts the submission once. Its `notes`
 names both labels, so a reader can find either row in the source.
 
+## Rows not used
+
+A report goes into an entry only if it can inform the choice of venue: a
+decision and what led to it, the time a step took, the number of reviewers
+or rounds, the reviewers' tone, the reason for a desk rejection, how an APC
+was handled. A bare publication or acceptance announcement, or a paper the
+author withdrew or retired, tells a reader nothing about the venue. Such a row
+stays in the ledger, because it is what the source says, and its `notes` cell
+starts `not used: <reason>`, e.g. `not used: publication announcement only`.
+It is not counted and no report line is expected for it.
+
 ## What the check enforces
 
 * Every row has a reporter, an https source, a journal name and an outcome;

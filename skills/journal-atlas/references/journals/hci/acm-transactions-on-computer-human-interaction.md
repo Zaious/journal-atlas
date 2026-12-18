@@ -196,18 +196,6 @@
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
-### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
-
-- year: 2025 | role: author | outcome: published | reporter: Brett Halperin | via: public log https://bretthalperin.substack.com/p/ai-is-soulless-hollywood-film-workers | public: yes | submissions: 1 | verified: no | notes: publication announcement only (post dated 2025-02-19) for “AI is Soulless”: Hollywood Film Workers' Strike and Emerging Perceptions of Generative Cinema; no submission or decision dates and nothing on the review process
-
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
@@ -230,7 +218,7 @@
 **Fields no evidence was found for:**
 - **experiential.review_time_months**: SciRev shows 0 reviews for this journal (all fields n/a); no first-hand forum posts found on muchong, zhihu, fabiaoji, or Reddit r/AskAcademia. The only number available (~60 days to first decision) comes from TOCHI's own official author guidelines, not from author/reviewer experiential reports, so per the hard rule it is excluded from this experiential-only field rather than reported as if it were experiential data.
 - **experiential.desk_reject_pct**: No SciRev data (0 reviews) and no forum/community discussion (Chinese or English) mentioning a desk-reject rate for TOCHI was found.
-- **experiential.acceptance_note**: No first-hand acceptance/rejection narratives found in any of the checked cross-language sources (as of 2026-07-13; one publication announcement was added under First-hand reports on 2026-12-17).
+- **experiential.acceptance_note**: No first-hand acceptance/rejection narratives found in any of the checked cross-language sources (as of 2026-07-13).
 - **experiential.reviewer_culture**: No concrete first-hand accounts of reviewer tone/culture were found in muchong, zhihu, fabiaoji, or Reddit; fabricating a generic narrative is disallowed by the work order's hard rules.
 - **positioning.accepts_now**: Could not directly fetch dl.acm.org/journal/tochi (403 Forbidden on WebFetch) to review an actual recent table-of-contents/article-title list; positioning is inferred from CFP/special-issue titles and aims-and-scope snippets surfaced via search only, hence signal_quality capped at 2.
 
@@ -281,3 +269,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-17 | Added first-hand report via public log (Brett Halperin, 1 submission, published; publication announcement only, no review process) | AI-assisted (maintainer-directed) |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-18 | Removed the First-hand reports line: it records a publication announcement only, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
