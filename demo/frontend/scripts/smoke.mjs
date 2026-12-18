@@ -68,26 +68,22 @@ check("headers: Referrer-Policy", h("referrer-policy") === "strict-origin-when-c
 check("headers: X-Frame-Options or frame-ancestors", h("x-frame-options") === "DENY" || /frame-ancestors/.test(h("content-security-policy")));
 check("headers: no cookie is set", !home.r?.headers.get("set-cookie"), home.r?.headers.get("set-cookie") ?? "");
 // The build gate checks dist/; this checks what is actually served, which the
-// CDN can change. The site says it loads no analytics or third-party scripts.
+// CDN can change. The site says its only third-party script is the Cloudflare
+// Web Analytics beacon, which Cloudflare injects into browser requests and the
+// CSP allows (maintainer, 2026-12-19; docs/status/SITE_SPEC.md). Anything else
+// third-party, or a CSP that opens more than the beacon's two hosts, fails.
 const thirdParty = [...home.text.matchAll(/<script\b[^>]*\bsrc="(https?:)?\/\/[^"]*"/g)].map((m) => m[0]);
 const analytics = /cloudflareinsights|googletagmanager|google-analytics|gtag\(|posthog|plausible\.io|adsbygoogle|googlesyndication/i;
-// Cloudflare Web Analytics is switched on for the Pages project, and Cloudflare
-// injects its beacon into browser requests. The maintainer decided on 2026-11-24
-// to leave that setting on (docs/status/SITE_SPEC.md, "Deployment state"). The
-// CSP allows scripts from 'self' only, so the browser refuses the beacon and
-// nothing is loaded or sent; the footer's "loads no analytics" stays true. So
-// the beacon, and only the beacon, is EXPECTED while the CSP still blocks it.
-const beaconOnly = thirdParty.length > 0 && thirdParty.every((t) => /static\.cloudflareinsights\.com\/beacon/.test(t));
+const beaconOnly = thirdParty.every((t) => /src="https:\/\/static\.cloudflareinsights\.com\/beacon/.test(t));
 const otherAnalytics = analytics.test(home.text.replace(/<script\b[^>]*static\.cloudflareinsights\.com[^>]*>(<\/script>)?/g, ""));
-const cspBlocksIt = /script-src 'self'(;|$)/.test(h("content-security-policy")) && !/cloudflareinsights/.test(h("content-security-policy"));
-if (beaconOnly && !otherAnalytics && cspBlocksIt) {
-  expected(
-    "served HTML has no third-party or analytics script",
-    "Cloudflare Web Analytics beacon injected by Cloudflare; left on by decision, blocked by the CSP (script-src 'self'), so nothing loads",
-  );
-} else {
-  check("served HTML has no third-party or analytics script", thirdParty.length === 0 && !analytics.test(home.text), thirdParty.join(" ").slice(0, 160));
-}
+check("served HTML has no third-party or analytics script other than the Cloudflare beacon", beaconOnly && !otherAnalytics, thirdParty.join(" ").slice(0, 160));
+const csp = h("content-security-policy");
+check(
+  "CSP allows the beacon's script and report hosts and no other third party",
+  /script-src 'self' https:\/\/static\.cloudflareinsights\.com(;|$)/.test(csp) &&
+    /connect-src 'self' https:\/\/api\.journal-atlas\.chroniclecore\.com https:\/\/cloudflareinsights\.com(;|$)/.test(csp),
+  csp,
+);
 
 // Cloudflare's Email Address Obfuscation injects a same-origin script the CSP
 // cannot block; prerender wraps the address in <!--email_off--> so it does not.

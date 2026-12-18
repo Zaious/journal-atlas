@@ -22,7 +22,8 @@
  *
  * 2. Security headers, the set the sibling product sites send
  *    (docs/status/SITE_SPEC.md, P3). The CSP is as strict as the app allows:
- *    its own origin, plus fetches to the API. The pages contain no inline
+ *    its own origin, plus fetches to the API, plus the Cloudflare Web Analytics
+ *    beacon (script host and report host, nothing else). The pages contain no inline
  *    script (the JSON-LD blocks are data, not executed) and no inline style.
  *    scripts/check-site.mjs fails the build if either appears, or if the API
  *    origin the bundle was built for is not the one allowed here.
@@ -45,14 +46,20 @@
 
 const CANONICAL_HOST = "journal-atlas.chroniclecore.com";
 const API_ORIGIN = "https://api.journal-atlas.chroniclecore.com";
+const BEACON_SCRIPT = "https://static.cloudflareinsights.com";
+const BEACON_REPORT = "https://cloudflareinsights.com";
 
 function contentSecurityPolicy(env) {
   // `CSP_CONNECT_EXTRA` is for scripts/preview.mjs, which points the built
   // bundle at a local API. It is not set on Cloudflare.
-  const connect = ["'self'", API_ORIGIN, env && env.CSP_CONNECT_EXTRA].filter(Boolean).join(" ");
+  const connect = ["'self'", API_ORIGIN, BEACON_REPORT, env && env.CSP_CONNECT_EXTRA].filter(Boolean).join(" ");
   return [
     "default-src 'self'",
-    "script-src 'self'",
+    // Cloudflare Web Analytics: Cloudflare injects its beacon into served pages
+    // (switched on for the Pages project), the beacon script comes from
+    // static.cloudflareinsights.com and reports to cloudflareinsights.com.
+    // Allowed since 2026-12-19 by the maintainer's decision; nothing else is.
+    `script-src 'self' ${BEACON_SCRIPT}`,
     "style-src 'self'",
     "img-src 'self' data:",
     "font-src 'self'",

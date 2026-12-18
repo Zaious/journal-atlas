@@ -2,7 +2,7 @@ import { providerLabel, useHealth } from "../../api";
 import { ISSUES_URL, SITE } from "../../site";
 
 /** Bump with any change to what the site or API collects or who receives it. Same date as the English page. */
-const EFFECTIVE = "2026-11-23";
+const EFFECTIVE = "2026-12-19";
 
 /**
  * 繁體中文版 of pages/Privacy.tsx, written section for section against it. The
@@ -63,7 +63,7 @@ export default function Privacy() {
             如果呼叫模型供應商失敗，錯誤會寫進伺服器日誌，讓維護者能修復。那是供應商的錯誤訊息，不是你的文字，但供應商可能回傳的每一種錯誤格式並未逐一稽核。
           </li>
           <li>
-            站前面的網頁伺服器與 API 以網頁伺服器通常的方式處理請求，可能在自己的日誌中記錄位址、網址、時間與瀏覽器的 user-agent 字串。本專案沒有在這之上加任何分析腳本或追蹤；上述匿名彙總是它唯一做的計數。
+            站前面的網頁伺服器與 API 以網頁伺服器通常的方式處理請求，可能在自己的日誌中記錄位址、網址、時間與瀏覽器的 user-agent 字串。此外，本站頁面會載入 Cloudflare Web Analytics（見下方）；除此之外與上述匿名彙總，本專案不做其他計數。
           </li>
         </ul>
       </section>
@@ -71,7 +71,7 @@ export default function Privacy() {
       <section>
         <h2>在你的瀏覽器中</h2>
         <p>
-          本站不設 cookie、不使用 local 或 session storage，也不載入分析、廣告或第三方的腳本、字型與圖片；若這一點不再成立，建置就會失敗。通往 GitHub 與其他地方的連結在你點擊之前不會做任何事，點擊之後則適用該網站自己的政策。
+          本站不設 cookie，也不使用 local 或 session storage。本站載入一個第三方腳本：由 Cloudflare 加進頁面的 Cloudflare Web Analytics。它同樣不設 cookie、不使用 local storage，送給 Cloudflare 的是彙總數字：瀏覽了哪一頁、來源網址、國家、瀏覽器與裝置類型，以及頁面載入時間。詳見{" "}<a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noreferrer">Cloudflare Web Analytics</a>{" "}與{" "}<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noreferrer">Cloudflare 隱私權政策</a>。本站沒有廣告，也沒有其他第三方的分析、字型或圖片；若出現其他第三方資源，建置就會失敗。通往 GitHub 與其他地方的連結在你點擊之前不會做任何事，點擊之後則適用該網站自己的政策。
         </p>
       </section>
 
@@ -88,7 +88,7 @@ export default function Privacy() {
           <tbody>
             <tr>
               <th scope="row">Cloudflare</th>
-              <td>提供本站的頁面，並看到對這些頁面的一般網頁請求。你貼上的文字直接送到 API 主機；API 的位址目前沒有經過 Cloudflare。</td>
+              <td>提供本站的頁面，並看到對這些頁面的一般網頁請求。你貼上的文字直接送到 API 主機；API 的位址目前沒有經過 Cloudflare。另在頁面上執行 Cloudflare Web Analytics（頁面瀏覽、來源網址、國家、瀏覽器與裝置類型的彙總數字；不設 cookie）。</td>
             </tr>
             <tr>
               <th scope="row">API 主機</th>

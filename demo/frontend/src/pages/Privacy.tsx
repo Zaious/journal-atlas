@@ -2,7 +2,7 @@ import { providerLabel, useHealth } from "../api";
 import { ISSUES_URL, SITE } from "../site";
 
 /** Bump with any change to what the site or API collects or who receives it. */
-const EFFECTIVE = "2026-11-23";
+const EFFECTIVE = "2026-12-19";
 
 /**
  * What happens to the text a visitor pastes.
@@ -10,8 +10,9 @@ const EFFECTIVE = "2026-11-23";
  * Written from the code, not from intent: the API has no database
  * (demo/backend/main.py), keeps the visitor's address only in the limiter's
  * memory (demo/backend/ratelimit.py), and the front end sets no cookies and
- * loads nothing from a third party (scripts/check-site.mjs enforces the last
- * two on every build). Where the code cannot answer — what a model provider
+ * loads nothing from a third party except the Cloudflare Web Analytics beacon,
+ * which Cloudflare injects and the CSP allows (maintainer, 2026-12-19;
+ * scripts/check-site.mjs fails the build on any other third-party resource). Where the code cannot answer — what a model provider
  * or a CDN keeps — the page says so rather than guessing, per skill
  * `ccweb-footer`: a privacy text is only as good as its latest vendor change.
  */
@@ -92,9 +93,9 @@ export default function Privacy() {
           <li>
             The web servers in front of the site and the API process requests the
             way web servers do, and may record the address, the URL, the time and
-            the browser&apos;s user-agent string in their own logs. This project adds
-            no analytics script or tracking on top of them; the anonymous totals
-            above are the only counting it does.
+            the browser&apos;s user-agent string in their own logs. On top of that the
+            site&apos;s pages load Cloudflare Web Analytics (see below); apart from
+            that and the anonymous totals above, the project does no counting.
           </li>
         </ul>
       </section>
@@ -102,9 +103,16 @@ export default function Privacy() {
       <section>
         <h2>In your browser</h2>
         <p>
-          The site sets no cookies, uses no local or session storage, and loads no
-          analytics, advertising or third-party scripts, fonts or images; the build
-          fails if that stops being true. Links to GitHub and elsewhere do nothing
+          The site sets no cookies and uses no local or session storage. It loads
+          one third-party script, Cloudflare Web Analytics, which Cloudflare adds
+          to the pages; it sets no cookies and uses no local storage either, and
+          sends Cloudflare aggregate figures: which page was viewed, the referring
+          address, the country, the browser and device type, and page-load timings.
+          See{" "}
+          <a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noreferrer">Cloudflare Web Analytics</a> and{" "}
+          <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noreferrer">Cloudflare&apos;s privacy policy</a>.
+          There are no ads and no other analytics, fonts or images from third
+          parties; the build fails if any other appears. Links to GitHub and elsewhere do nothing
           until you click them, and then that site&apos;s own policy applies.
         </p>
       </section>
@@ -122,7 +130,7 @@ export default function Privacy() {
           <tbody>
             <tr>
               <th scope="row">Cloudflare</th>
-              <td>Serves the site&apos;s pages, and sees ordinary web requests for them. The text you paste goes to the API host directly; the API&apos;s address is currently not routed through Cloudflare.</td>
+              <td>Serves the site&apos;s pages, and sees ordinary web requests for them. The text you paste goes to the API host directly; the API&apos;s address is currently not routed through Cloudflare. Also runs Cloudflare Web Analytics on the pages (aggregate page views, referrer, country, browser and device type; no cookies).</td>
             </tr>
             <tr>
               <th scope="row">The API host</th>

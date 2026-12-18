@@ -382,7 +382,8 @@ export const HOME: Record<Lang, HomeText> = {
           <h2 id="f-trust">Nothing to sign up for.</h2>
           <p>
             No account, no cookies, no ads. What you paste goes to a language-model provider to be read and is not saved
-            by this site; the API keeps only anonymous daily totals, with no address and no text.{" "}
+            by this site; the API keeps only anonymous daily totals, with no address and no text, and Cloudflare Web
+            Analytics counts page views without cookies.{" "}
             <a href="/privacy/">Privacy</a>
           </p>
         </section>
@@ -671,7 +672,7 @@ export const HOME: Record<Lang, HomeText> = {
         <section className="trust" aria-labelledby="f-trust">
           <h2 id="f-trust">什麼都不用註冊。</h2>
           <p>
-            沒有帳號、不設 cookie、沒有廣告。你貼上的內容會送到語言模型供應商閱讀，本站不會儲存；API 只保存匿名的每日彙總，不含位址、也不含文字。
+            沒有帳號、不設 cookie、沒有廣告。你貼上的內容會送到語言模型供應商閱讀，本站不會儲存；API 只保存匿名的每日彙總，不含位址、也不含文字；頁面瀏覽由 Cloudflare Web Analytics 計數，不設 cookie。
             <a href="/zh-hant/privacy/">隱私</a>
           </p>
         </section>

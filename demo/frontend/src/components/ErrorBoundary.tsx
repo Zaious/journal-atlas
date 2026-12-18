@@ -15,7 +15,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode; lang: Lang }
   }
 
   componentDidCatch(error: unknown) {
-    // No reporting endpoint exists on purpose (no analytics); the console is
+    // No reporting endpoint exists on purpose (no error reporting); the console is
     // where someone who files an issue can copy it from.
     console.error("Journal Atlas render error:", error);
   }
