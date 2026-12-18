@@ -4,7 +4,7 @@
 
 # Kennedy Institute of Ethics Journal
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 79 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.79 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 23.53% — third-party (APA Journal Survey, author reports, n=17) ([source](https://apasurvey.philx.org/?direction=desc&order=name&page=2), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [329/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 4.1 months average response time — third-party (APA Journal Survey, author reports, n=17); the survey gives response time, not a first-decision measure ([source](https://apasurvey.philx.org/?direction=desc&order=name&page=2), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymized peer review (submission guidelines instruct authors to strip all author-identifying information for "anonymous/blind review"). One WebSearch AI-summary snippet characterized it as "double anonymized," but direct fetches of both kiej.georgetown.edu/about and kiej.scholasticahq.com/for-authors only confirm author-side anonymization is required — reviewer-side anonymity (i.e., true double-blind vs. single-blind) is not explicitly stated on the pages themselves, so treat "double-blind" as unconfirmed. |
+| **Type** | Anonymous review: all author information is removed before review ([source](https://kiej.georgetown.edu/submit-to-the-kiej/), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | no permission gate — flat prohibition; authors must confirm NON-use of generative AI for content, style, or citations at submission; violation found post-publication can trigger public retraction |
 | **Leniency (1-5)** | 1 |
-| **Summary** | Journal-specific policy (added to submission guidelines, first-hand from journal's own announcement page): generative AI use is banned for manuscript content, style, and citations. Authors must affirmatively confirm non-use upon submission — there is no disclosure-and-permit path, only a ban with a retraction deterrent. No effective date given in the announcement text itself. |
-| **Source URL** | https://kiej.georgetown.edu/announcements/ai-policy-added-to-kiej-submission-guidelines/ |
+| **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content, style, or citations of their manuscripts; a breach may lead to public retraction ([source](https://kiej.georgetown.edu/submit-to-the-kiej/), read 2026-12-18) |
+| **Source URL** | https://kiej.georgetown.edu/submit-to-the-kiej/ |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription, with green and gold open access options (publisher-wide, Johns Hopkins University Press) ([source](https://press.jhu.edu/journals/journal-authors/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | Gold OA available for an article processing charge; amount not stated (publisher-wide) ([source](https://press.jhu.edu/journals/journal-authors/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Average 8,000–12,000 words for in-depth articles (stated as an average, not a hard limit) ([source](https://kiej.georgetown.edu/submit-to-the-kiej/), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 100–150 words ([source](https://kiej.georgetown.edu/submit-to-the-kiej/), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (average), abstract limit, open access model and APC (publisher-wide), time to first decision and acceptance rate (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

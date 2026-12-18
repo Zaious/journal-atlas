@@ -4,7 +4,7 @@
 
 # Environmental Ethics
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous (author identity removed for review); journal self-describes as a "peer-reviewed forum" |
+| **Type** | Anonymous review: authors must not be identifiable in the text (the page does not call it double-blind) ([source](https://www.pdcnet.org/enviroethics/Submission-Guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No journal-specific or Philosophy Documentation Center (publisher)-wide generative-AI use policy was found on the journal's UNT (cep.unt.edu) submission-guidelines page or in web search of pdcnet.org. The UNT page covers format, word limits, anonymization, and citation style but is silent on AI. PDC publishes many small philosophy journals and does not appear to have a public umbrella AI policy (unlike large STEM publishers found in search, e.g. Elsevier/ACS titles). Treat as unstated/blank rather than inferring a stance. |
+| **Summary** | Journal's own: authors must confirm that they have not used generative AI to contribute to the content, style, or citations of manuscripts submitted to Environmental Ethics; any other use of AI tools must be disclosed to the editors at submission ([source](https://www.pdcnet.org/enviroethics/Submission-Guidelines), read 2026-12-18) |
 | **Source URL** | https://www.pdcnet.org/enviroethics/Submission-Guidelines |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription; an open access agreement (CC BY-NC-ND) may be offered with editorial approval ([source](https://www.pdcnet.org/enviroethics/Submission-Guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | No payment for submission or standard publication; the open access option carries an open access publishing fee whose amount is not stated ([source](https://www.pdcnet.org/enviroethics/Submission-Guidelines), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 9,000 words maximum, including title, abstract, body and notes, excluding the bibliography ([source](https://www.pdcnet.org/enviroethics/Submission-Guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words ([source](https://www.pdcnet.org/enviroethics/Submission-Guidelines), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -247,3 +247,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

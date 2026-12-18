@@ -4,7 +4,7 @@
 
 # Notre Dame Journal of Formal Logic
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 依領域而異:哲學類稿件為雙盲審(double-blind),數學類稿件僅隱匿審稿人身份(single-blind,不隱匿作者) |
+| **Type** | Philosophy papers typically double-blind; mathematical papers usually refereed with only the referee's identity confidential ([source](https://ndjfl.nd.edu/for-authors/), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Subscription; subscribers and institutions with electronic access read it on Project Euclid ([source](https://www.dukeupress.edu/notre-dame-journal-of-formal-logic), read 2026-12-18) |
+| **APC (if OA chosen)** | None: Duke University Press charges authors no submission or article-processing fees (publisher-wide) ([source](https://www.dukeupress.edu/journals/journal-authors-editors/ethics-statement-for-journals), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words or less ([source](https://www.dukeupress.edu/notre-dame-journal-of-formal-logic), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

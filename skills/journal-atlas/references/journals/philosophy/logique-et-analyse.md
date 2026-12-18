@@ -4,7 +4,7 @@
 
 # Logique et Analyse
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 32 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.00 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 63.64% — third-party (APA Journal Survey, author reports, n=11) ([source](https://apasurvey.philx.org/?direction=desc&minimum_survey_count=1&order=average_editor_experience&page=4), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 5.9 months average response time — third-party (APA Journal Survey, author reports, n=11); the survey gives response time, not a first-decision measure ([source](https://apasurvey.philx.org/?direction=desc&minimum_survey_count=1&order=average_editor_experience&page=4), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind or single-blind, decided case-by-case depending on whether author identity is discernible from the manuscript; editors always see both identities (journal states it follows NISO/STM Working Group on Peer Review Terminology definitions). Initial editorial-board vetting precedes evaluation by one or two external referees. |
+| **Type** | Double-blind or single-blind, depending on whether the author's identity is clear from the manuscript ([source](https://www.logiqueetanalyse.be/submissions.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Delayed open access: versions of record free after a 5-year embargo; accepted versions may be deposited with no embargo; immediate open access if an APC is paid ([source](https://www.logiqueetanalyse.be/publications.html), read 2026-12-18) |
+| **APC (if OA chosen)** | Amount not stated; immediate open access if an APC is paid to the publisher ([source](https://www.logiqueetanalyse.be/publications.html), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Approximately 15 to 20 pages (limit stated in pages) ([source](http://poj.peeters-leuven.be/content.php?url=journal&journal_code=LEA), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | An abstract is required; no length stated ([source](https://www.logiqueetanalyse.be/submissions.html), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -248,3 +248,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract, open access model, APC, time to first decision and acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

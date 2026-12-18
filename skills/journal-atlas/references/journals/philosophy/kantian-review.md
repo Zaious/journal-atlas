@@ -4,7 +4,7 @@
 
 # Kantian Review
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,7 +39,7 @@
 | **h-index** | 45 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.39 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 66.67% — third-party (APA Journal Survey, author reports, n=3) ([source](https://apasurvey.philx.org/?direction=desc&minimum_survey_count=1&order=average_editor_experience&page=2), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [55/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | Initial editorial decision generally within 12 weeks of submission (journal-stated); 3.8 months average response time — third-party (APA Journal Survey, n=3) ([journal](https://www.cambridge.org/core/journals/kantian-review/information/peer-review-information/review-process); [APA survey](https://apasurvey.philx.org/?direction=desc&minimum_survey_count=1&order=average_editor_experience&page=2), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymous (double-blind) |
+| **Type** | Double-anonymized: neither author nor reviewers know each other's identity ([source](https://www.cambridge.org/core/journals/kantian-review/information/peer-review-information/review-process), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 無 Kantian Review 期刊專屬 AI 政策公開頁;僅查得 Cambridge University Press 出版社層級通用政策:允許使用生成式 AI 輔助寫作,但必須揭露/說明使用方式(如同揭露其他工具/方法),AI/LLM 不得列為作者,且使用不得違反 Cambridge 抄襲政策。未找到 Kantian Review 專屬更嚴格或更寬鬆的補充條款,故僅能以出版社通用政策代入,signal_quality 偏低。 |
-| **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **Summary** | Publisher-wide (Cambridge University Press): AI and LLM tools may not be listed as an author ([source](https://www.cambridge.org/core/journals/kantian-review/information/author-instructions/preparing-your-materials), read 2026-12-18) |
+| **Source URL** | https://www.cambridge.org/core/journals/kantian-review/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid (journal-stated) ([source](https://www.cambridge.org/core/journals/kantian-review/information/author-instructions/fees-and-pricing), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,610 / USD 3,655 for Gold OA (additional taxes may apply) ([source](https://www.cambridge.org/core/journals/kantian-review/information/author-instructions/fees-and-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | In general 6,000–10,000 words, including notes and references ([source](http://assets.cambridge.org/KRV/KRV_ifc.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 100 words ([source](http://assets.cambridge.org/KRV/KRV_ifc.pdf), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, time to first decision, acceptance rate (third-party), AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |

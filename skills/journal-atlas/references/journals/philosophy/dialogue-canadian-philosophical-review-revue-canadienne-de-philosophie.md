@@ -4,7 +4,7 @@
 
 # Dialogue: Canadian Philosophical Review / Revue canadienne de philosophie
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -47,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 58 days average from submission to decision for original articles, in 2018 (journal-stated; dated figure) ([source](https://www.acpcpa.ca/cpages/dialogue-submissions), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymous (double-blind) external peer review |
+| **Type** | Double-anonymous peer review by expert referees ([source](https://www.cambridge.org/core/journals/dialogue-canadian-philosophical-review-revue-canadienne-de-philosophie/information/author-instructions), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No journal-specific AI-use policy page was found for Dialogue itself; the applicable rule is publisher-wide Cambridge University Press policy (announced 2023): generative AI/LLM tools may not be listed as an author; any use of generative AI in preparing a submission must be declared/explained (similar to disclosing other software/tools); authors remain fully accountable for accuracy, originality, and avoiding plagiarism. This is a disclosure-gated conditional-use policy, not an outright ban on AI assistance, but AI authorship is banned. Could not verify a Dialogue-specific supplementary policy beyond this Cambridge-wide baseline; leniency score is an inference from the publisher policy applied to this journal, not a journal-specific statement, hence the low signal_quality. |
-| **Source URL** | https://www.cambridge.org/core/journals/dialogue-canadian-philosophical-review-revue-canadienne-de-philosophie/information/author-instructions |
+| **Summary** | Publisher-wide (Cambridge University Press): AI and LLM tools may not be listed as an author ([source](https://www.cambridge.org/core/journals/dialogue-canadian-philosophical-review-revue-canadienne-de-philosophie/information/author-instructions/preparing-your-materials), read 2026-12-18) |
+| **Source URL** | https://www.cambridge.org/core/journals/dialogue-canadian-philosophical-review-revue-canadienne-de-philosophie/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid: subscription journal with a Gold open access option ([source](https://www.cambridge.org/core/journals/dialogue-canadian-philosophical-review-revue-canadienne-de-philosophie/information/author-instructions/fees-and-pricing), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,610 / USD 3,655 for Gold OA (additional taxes may apply) ([source](https://www.cambridge.org/core/journals/dialogue-canadian-philosophical-review-revue-canadienne-de-philosophie/information/author-instructions/fees-and-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles approximately 10,000 words; book reviews a maximum of 1,000 words ([source](https://dialogue.acpcpa.ca/en/Dialogue_submission_style_guide_English.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Maximum 100 words each, in English and in French ([source](https://www.acpcpa.ca/cpages/dialogue-submissions), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -245,3 +245,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, time to first decision, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
