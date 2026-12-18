@@ -4,8 +4,9 @@
 
 # International Journal of Social Robotics
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 1875-4791 |
 | **ISSN (Online)** | 1875-4805 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.springer.com/journal/12369 |
+| **URL** | https://link.springer.com/journal/12369 |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | NL |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 61 days (median, submission to first decision) ([source](https://link.springer.com/journal/12369), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (confirmed via journal's own Submission Guidelines page, which states "This journal follows a single-blind reviewing procedure" — reviewers see author identity, authors do not see reviewer identity) |
+| **Type** | Single-blind ([source](https://link.springer.com/journal/12369/submission-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Springer default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Springer Nature publisher default) |
 | **Explicit permission gate?** | Conditional — disclosure required if AI/LLM used to generate manuscript content (in Methods or an appropriate section); AI/LLM cannot be listed as author; disclosure NOT required for AI-assisted copyediting/polishing only; AI-generated images are generally not permitted in the published work. Not a strict pre-approval gate. |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Springer Nature AI policy: LLMs/AI tools cannot satisfy authorship criteria. AI use must be disclosed in Materials/Methods or Acknowledgments. |
-| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence-(ai)/25428500 |
+| **Summary** | Publisher-wide (Springer Nature): LLMs such as ChatGPT do not satisfy authorship criteria; LLM use should be documented in the Methods section; AI-assisted copy editing need not be declared ([source](https://link.springer.com/journal/12369/submission-guidelines), read 2026-12-18) |
+| **Source URL** | https://link.springer.com/journal/12369/submission-guidelines |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3690 |
+| **Model** | Hybrid (Springer Nature Open Choice) ([source](https://link.springer.com/journal/12369/submission-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,890 / USD 4,390 / EUR 3,290 if open access is chosen (current APC for the journal) ([source](https://link.springer.com/journal/12369/how-to-publish-with-us), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/12369/submission-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Springer publisher pages and domain knowledge of HRI / social robotics editorial culture (HRI conference community). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Very High — international HRI; East Asian and European robotics traditions strong |
-| **Non-Western epistemology openness** | Medium-High |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Social robotics — HRI, robot design, robot ethics, embodiment, robot in care / education / companion roles, anthropomorphism |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **social robotics contribution**.
-- **Consequences of ignoring it**: Pure robotics engineering redirected to IEEE; pure HCI redirected to TOCHI.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 4 | Common in long-term deployments |
-| Autoethnography | 2 | Occasional |
-| Theoretical / Conceptual | 4 | Robot ethics + design theory welcomed |
-| Mixed methods | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 610 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Robot deployment / Field studies | 5 | Distinctive strength |
+| Robot deployment / Field studies | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — moderate |
-| **Expected density** | Low |
-| **Writing style notes** | Springer HRI format |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from HRI conference community + IEEE robotics overlap. Common demands: "Robot design contribution?", "User study rigor?", "Real-world deployment evidence?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Social robotics — international HRI community |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | International HRI programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| HRI empirical research | Very High | Core |
-| Robot ethics | Very High | Core |
-| Robot in care / elderly | Very High | Core |
-| Robot in education | Very High | Core |
-| Anthropomorphism | Very High | Core |
-| Sex robots | Medium-High *(careful framing)* |
+| HRI empirical research | *(pending)* | |
+| Robot ethics | *(pending)* | |
+| Robot in care / elderly | *(pending)* | |
+| Robot in education | *(pending)* | |
+| Anthropomorphism | *(pending)* | |
+| Sex robots | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — robot infrastructure |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 跟隨 Springer Nature 標準政策(非期刊特有客製條款)。LLM(如 ChatGPT)不符合作者資格認定標準(因無法承擔當責),但可用於寫作輔助,須在 Methods 章節(或適當替代處)揭露使用情形。「AI 輔助文字潤色」(改善可讀性、文法、拼寫,不涉及內容生成)則免揭露。生成式 AI 圖像:依 Springer Nature 通用政策,原則上不允許出版品中含 AI 生成圖像。此為 permission gate=conditional(可用但需揭露,非全開放亦非全面禁止)。
 
@@ -258,38 +235,27 @@ Reviewers from HRI conference community + IEEE robotics overlap. Common demands:
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure robotics engineering without HRI
-- AI use without disclosure per Springer policy
-- No user study evidence
+- AI use without disclosure per Springer Nature policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for HRI tradition.
+*(pending)*
 
 ### Best Suited For
 
-- HRI empirical research
-- Robot ethics
-- Social robot design
-- Care / education / companion robotics
-- Anthropomorphism research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure robotics engineering (consider IEEE Robotics)
-- Pure HCI without robot focus (consider TOCHI)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Interaction Studies](./interaction-studies.md) | HRI + linguistics; Benjamins |
-| 2 | [AI & Society](./ai-and-society.md) | If robot ethics focus; Springer |
-| 3 | [ACM Transactions on Human-Robot Interaction](../hci/acm-transactions-on-human-robot-interaction.md) | ACM HRI flagship |
-
-**Reverse direction** *(optional)*: If your paper was rejected from ACM/IEEE robotics as "too HCI-focused," IJSR is the Springer HRI community home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +270,4 @@ Low for HRI tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Springer publisher + HRI conference community editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

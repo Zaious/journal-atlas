@@ -2,8 +2,9 @@
 
 # ACM Interactions
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -44,7 +45,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Typically rapid (weeks) — magazine format | |
+| **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | *(typically 1-2 issues out)* | |
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Editorial review (magazine model — not traditional double-anonymized peer review) |
+| **Type** | Editorial review by the editors in chief and forum editors, then ACM's senior editor and copy editor ([source](https://interactions.acm.org/submissions), read 2026-12-18) |
 | **Transferable / Cascade?** | N/A (editorial model) |
 | **Reviewer reports published?** | No |
 | **Typical R+R rounds** | Editor-led revisions (typically 1 round) |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | Follows ACM publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 (disclosure-based) |
-| **Summary** | Follows ACM Publications Policy on AI: disclosure required; AI cannot be listed as author. |
-| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
+| **Summary** | Publisher-wide (ACM): Interactions contributors are subject to all ACM publications policies, including the authorship policy, which covers the use of AI tools ([source](https://interactions.acm.org/submissions), read 2026-12-18) |
+| **Source URL** | https://interactions.acm.org/submissions |
 
 ### Preprint Policy
 
@@ -94,8 +95,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (Subscription + ACM Open OA option) |
-| **APC (if OA chosen)** | ACM Open APC applies |
+| **Model** | Fully open access: as of 1 January 2026, ACM magazines are open access ([source](https://authors.acm.org/magazines/interactions-overview), read 2026-12-18) |
+| **APC (if OA chosen)** | None: magazine articles are published open access without APCs (publisher-wide, ACM magazines) ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Subscription submission cost** | $0 |
 | **Read & Publish agreements** | ACM Open institutional model |
 
@@ -108,9 +109,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Features, Forums, Columns, Day-in-the-Lab, P-articles, Reviews, Cover Stories — **practitioner-oriented thought pieces, not traditional research articles** |
-| **Word limit** | Varies by article type — features typically 1,500–3,500 words |
+| **Word limit** | Features 3,000 words maximum (potential cover stories up to 4,000); forums 2,200; waves, space and blogs 1,400; Exhibit X 500 ([source](https://interactions.acm.org/submissions), read 2026-12-18) |
 | **Word limit negotiability** | Soft (editorial judgment; magazine format) |
-| **Abstract limit** | Not standard for magazine format |
+| **Abstract limit** | No abstract stated; features and forum articles include Insights, 2–3 bullet points of 50 words maximum ([source](https://interactions.acm.org/submissions), read 2026-12-18) |
 | **Reference limit** | Light reference style (not full academic) |
 | **Supplementary material** | *(per ACM default)* |
 | **Figure/Table limits** | Highly encouraged — magazine emphasizes visual design |
@@ -145,88 +146,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below was authored from
-> community knowledge of HCI as a field rather than journal-specific evidence
-> harvesting. Claims with cited article counts (under Subject Density, or
-> methodology receptiveness rows with numbers attached) are evidence-backed.
-> Subjective assessments (Reviewer Pool Characteristics, Framing Requirements,
-> sensitive-topic receptiveness without article counts) should be treated as
-> initial community estimates pending contributor validation — including via
-> `scripts/topic_trend_scan.py` to fact-check keyword presence. See
-> [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Sourced /
-> Estimated distinction.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Very High — ICT4D and global-perspective features regularly published (224 articles on "ICT in Developing Communities" per OpenAlex) |
-| **Non-Western epistemology openness** | High — accessible-prose format encourages diverse epistemological voices; less methodologically gated than research journals |
-| **Diversity topic receptiveness** | Very High — accessibility, gender, race, sexuality, decolonial design featured regularly |
-| **Dominant theoretical tradition** | Practitioner-oriented HCI thought leadership; design provocations, manifestos, critical commentary, reflective essays |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes
-- **If yes, what kind?** Manuscripts must be **accessible, opinionated, and timely** — Interactions is a magazine, not a research journal. Pieces must speak to a broad HCI community (researchers + practitioners + designers + students). Academic-paper register is misaligned.
-- **Consequences of ignoring it**: Editorial rejection; pieces will be returned with feedback to "make it more accessible / less technical."
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 1 | Not the magazine's format; empirical data can be cited but not the article's center |
-| Qualitative interviews | 2 | Quotes and vignettes from qualitative work appear, not full methods |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 576 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 5 | Provocations, manifestos, conceptual essays are core |
-| Design / Artifact | 4 | "Day in the Lab" and design-focused columns showcase artifacts |
-| Methodology critique | 5 | Welcomed as accessible thought pieces |
+| Theoretical / Conceptual | *(pending)* | |
+| Design / Artifact | *(pending)* | |
+| Methodology critique | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 5 — magazine register welcomes first-person, opinionated, conversational tone |
-| **Expected density** | High; first-person is the default register |
-| **Writing style notes** | Accessible journalistic-academic hybrid; jargon discouraged; strong opening hooks; visual design integral (figures, photographs, illustrations encouraged) |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Editorial review by Interactions editorial board (not double-anonymized peer review). Editors are SIGCHI community veterans with broad cross-domain awareness. Common editorial demands: "What's the take?", "Who's the audience?", "Can a CHI student understand this?". The Interactions editorial filter is for **resonance and accessibility**, not methodological rigor.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Practitioner HCI thought leadership | Editorial board |
-| **Reviewer competence variance** | Low — small, curated editorial team |
-| **Quantitative mindset bias on qualitative work?** | No — magazine welcomes all framings |
-| **Discourse community signals (editorial board)** | International SIGCHI veterans; design + research + practice mix | https://interactions.acm.org/about |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Accessibility / Disability | Very High | Frequent feature topic |
-| Mental health | Medium-High | Reflective pieces published |
-| LGBTQ / Gender | High | Diverse-voices features regularly |
-| AI ethics / Surveillance | Very High | Hot topic — frequent provocations |
-| Decolonial / ICT4D | Very High | OpenAlex top topic |
-| BDSM / Sex tech | Untested-Low | Adjacent intimate-computing thought pieces possible |
-| Children / Education | High | "Designing for kids" features regular |
+| Accessibility / Disability | *(pending)* | |
+| Mental health | *(pending)* | |
+| LGBTQ / Gender | *(pending)* | |
+| AI ethics / Surveillance | *(pending)* | |
+| Decolonial / ICT4D | *(pending)* |  |
+| BDSM / Sex tech | *(pending)* | |
+| Children / Education | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A — magazine format does not present human-subjects data |
-| **Single-author acceptance** | Very common — magazine encourages individual voice |
-| **Independent scholar friendliness** | Very High — accessible to practitioners, designers, independent thinkers |
-| **Data transparency requirement** | N/A |
-| **OPSEC compatibility** | Very High — no data sharing required |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** This is an ACM-wide policy, not Interactions-specific (no separate Interactions AI policy page found). ACM permits authors to use generative AI/LLM tools to create content, provided the use is fully disclosed (e.g. in Acknowledgements); GenAI tools cannot be listed as authors; basic word processors are exempt from disclosure; authors remain fully responsible for any fabricated/plagiarized AI-generated content (e.g. fake citations). No explicit editor pre-approval step beyond mandatory disclosure, so coded 'conditional' rather than fully open. Search snippets indicate ACM issued an updated authorship policy around June 2026 revising the 2023 version; could not directly read the live page (403 on WebFetch), so this is reconstructed from secondary/cached sources, hence signal_quality capped at 3.
 
@@ -259,42 +229,27 @@ Editorial review by Interactions editorial board (not double-anonymized peer rev
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts in academic-paper register (too long, too technical, not opinionated)
-- Pieces without clear "take" or contribution to HCI community discourse
-- Visual-design-incompatible submissions (no figures, no narrative structure)
-- Failure to disclose AI use per ACM policy
+*(pending)*
 
 ### Soft Tax
 
-Low for thought pieces and reflective essays. Moderate for academic researchers — typically requires substantial register shift (jargon stripping, first-person voice, narrative hook, accessible language). Magazine format requires figures, photographs, or illustrations.
+*(pending)*
 
 ### Best Suited For
 
-- HCI manifestos, provocations, critical commentary
-- Practitioner reflections and "Day in the Lab" features
-- Accessible field overviews and trend pieces
-- Design-research provocations
-- Cross-disciplinary HCI thought leadership
+*(pending)*
 
 ### Not Recommended For
 
-- Full empirical research papers (consider TOCHI, HCI journal, IJHCS)
-- Methodologically-rigorous user studies (wrong format)
-- Manuscripts requiring extensive reference engagement
-- Authors needing JCR-indexed impact-factor venues
-- Submissions requiring formal academic peer review for tenure cases
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Frontiers in Computer Science](./frontiers-in-computer-science.md) | If the piece is reframed as Hypothesis & Theory article; OA practitioner reach |
-| 2 | [AI & Society](./ai-and-society.md) | If the piece engages AI / society / ethics; Springer; broader-than-HCI audience |
-| 3 | [ACM TOCHI](./acm-transactions-on-computer-human-interaction.md) | If the piece can be developed into a full empirical or theoretical research paper |
-
-**Reverse direction** *(optional)*: If your full research paper was rejected from TOCHI or HCI journal as "more provocation than evaluation," ACM Interactions is often a better fit because: it explicitly welcomes opinionated thought pieces; its accessible register avoids the empirical-rigor demands; and the SIGCHI editorial team values community-resonant ideas over methodological completeness.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +263,4 @@ Low for thought pieces and reflective essays. Moderate for academic researchers 
 | 2026-05-13 | Initial entry — practitioner magazine format flagged distinctly from research journal pattern. Schema v1.2 from inception. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

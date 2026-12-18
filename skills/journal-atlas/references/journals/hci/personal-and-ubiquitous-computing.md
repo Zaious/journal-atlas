@@ -4,8 +4,9 @@
 
 # Personal and Ubiquitous Computing
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 1617-4909 |
 | **ISSN (Online)** | 1617-4917 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.springer.com/computer/hci/journal/779 |
+| **URL** | https://link.springer.com/journal/779 |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | GB |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 139 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 25% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/personal-and-ubiquitous-computing), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.73 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~6-12 weeks *(per LetPub aggregated submitter reports; single low-confidence source, no sample size disclosed)* | See Soft Metadata > AI-Research Notes |
+| **Time to first decision** | 16 days (median, submission to first decision) ([source](https://link.springer.com/journal/779), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Springer default — varies by journal) |
+| **Type** | *(pending)* |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Springer default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Springer Nature publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows Springer Nature AI policy: LLMs/AI tools cannot satisfy authorship criteria. AI use must be disclosed in Materials/Methods or Acknowledgments. |
-| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence-(ai)/25428500 |
+| **Summary** | Publisher-wide (Springer Nature): LLMs such as ChatGPT do not satisfy authorship criteria; LLM use should be documented in the Methods section; AI-assisted copy editing need not be declared ([source](https://www.springer.com/journal/779/submission-guidelines), read 2026-12-18) |
+| **Source URL** | https://www.springer.com/journal/779/submission-guidelines |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3090 |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/779/how-to-publish-with-us), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,390 / USD 3,390 / EUR 2,690 if open access is chosen (current APC for the journal) ([source](https://link.springer.com/journal/779/how-to-publish-with-us), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 150 to 250 words ([source](https://www.springer.com/journal/779/submission-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Springer publisher pages and domain knowledge of ubiquitous computing editorial culture (UbiComp / ISWC community). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Personal / ubiquitous computing — mobile HCI, wearables, IoT, smart environments, context-aware computing, ambient intelligence |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **personal / ubiquitous computing contribution** — mobile, wearable, IoT, smart environments.
-- **Consequences of ignoring it**: Pure HCI without ubicomp framing redirected; pure IoT engineering without HCI angle redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 3 | Common in field deployments |
-| Autoethnography | 2 | Occasional |
-| Theoretical / Conceptual | 3 | Welcomed |
-| Mixed methods | 5 | Distinctive strength — field studies |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 255 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Field deployments | 5 | Core method |
+| Field deployments | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — moderate flexibility |
-| **Expected density** | Low |
-| **Writing style notes** | Springer ubicomp format; system + study reporting |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from UbiComp / ISWC / MobileHCI communities. Common demands: "System contribution?", "Field deployment evidence?", "Mobile/ubicomp specificity?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Personal / ubiquitous computing |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | UbiComp / ISWC / MobileHCI programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Mobile HCI | Very High | Core |
-| Wearables | Very High | Core |
-| IoT | Very High | Core |
-| Smart environments | Very High | Core |
-| Context-aware computing | Very High | Core |
-| Ubicomp privacy | High |
+| Mobile HCI | *(pending)* | |
+| Wearables | *(pending)* | |
+| IoT | *(pending)* | |
+| Smart environments | *(pending)* | |
+| Context-aware computing | *(pending)* | |
+| Ubicomp privacy | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — hardware infrastructure |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 標準 Springer Nature AI 政策(非期刊特有頁面,經 WebSearch 摘要 Springer 條款):LLM 不可列為作者(無法承擔責任);LLM 使用須在 Methods 章節(或替代段落)揭露;僅供潤飾文字/文法/風格的 AI 輔助編輯('AI assisted copy editing')不需揭露;生成式 AI 圖片需另遵 Springer 圖片政策。未見期刊特有加嚴或放寬版本,判定為 Springer 集團標準政策,gate=conditional(揭露即可,非全面允許也非全面禁止)。
 
@@ -253,40 +230,27 @@ Reviewers from UbiComp / ISWC / MobileHCI communities. Common demands: "System c
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure HCI without ubicomp framing
-- Pure IoT engineering without HCI angle
-- AI use without disclosure per Springer policy
+- AI use without disclosure per Springer Nature policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for ubicomp tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Mobile HCI empirical research
-- Wearable interaction studies
-- IoT user experience research
-- Smart environment design
-- Context-aware computing
-- Field deployment studies
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI usability (consider TOCHI)
-- Pure IoT engineering (consider IEEE)
-- Pure ubicomp engineering without user studies
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [ACM Transactions on Computer-Human Interaction](./acm-transactions-on-computer-human-interaction.md) | ACM SIGCHI flagship |
-| 2 | [ACM PACM IMWUT](../hci/acm-pacm-imwut.md) | UbiComp/ISWC proceedings journal |
-| 3 | [International Journal of Human-Computer Studies](./international-journal-of-human-computer-studies.md) | Elsevier cognitive-HCI |
-
-**Reverse direction** *(optional)*: If your paper was rejected from TOCHI as "too ubicomp-specialized," PUC is the Springer home for personal/ubicomp HCI.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -300,3 +264,4 @@ Low for ubicomp tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Springer publisher + UbiComp / ISWC ubiquitous computing editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

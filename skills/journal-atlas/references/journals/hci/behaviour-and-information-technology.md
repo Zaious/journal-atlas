@@ -2,8 +2,9 @@
 
 # Behaviour & Information Technology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -36,7 +37,7 @@
 | **Total Works** | 3800 | 2026-12-16 (OpenAlex) |
 | **Impact Factor** | *(pending)* | |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(not disclosed by publisher)* | |
+| **Acceptance Rate** | 7% (last full calendar year, 2025) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=tbit20), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending — typically Q2 in HCI)* | |
 
@@ -44,7 +45,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~6.0 months (avg., self-reported, LetPub aggregator) | Self-reported average across respondent submissions on LetPub; not officially disclosed by publisher. Individual case reports vary — see muchong.com (~2 months to first review in one case) and fabiaoji.com (~1–2 months to desk rejection in two cases). |
+| **Time to first decision** | 10 days (average, submission to first decision, over manuscripts decided in the last six months, desk rejections included) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=tbit20), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per T&F default) |
+| **Type** | Double-anonymous peer review ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per T&F default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | Follows Taylor & Francis publisher AI policy |
 | **Explicit permission gate?** | No — not a pre-approval gate; conditional on mandatory disclosure (tool name, purpose, rationale in Methods/Acknowledgments) |
 | **Leniency (1-5)** | 4 (disclosure-based; AI cannot be listed as author) |
-| **Summary** | Follows T&F AI policy: disclosure required; AI cannot be listed as author. |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Publisher-wide (Taylor & Francis): AI tools must not be listed as a co-author; any use of generative AI tools must be clearly acknowledged within the article ([source](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/), read 2026-12-18) |
+| **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/ |
 
 ### Preprint Policy
 
@@ -94,8 +95,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid |
-| **APC (if OA chosen)** | *(pending — typically $2,500–$3,500 USD for T&F hybrid)* |
+| **Model** | Hybrid: optional open access via Taylor & Francis Open Select ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
+| **APC (if OA chosen)** | An APC applies to Open Select open access; the amount is not published on the journal's pages (T&F APC finder); no submission, publication or page charges ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
 | **Subscription submission cost** | $0 |
 | **Read & Publish agreements** | Available through participating institutions |
 
@@ -106,9 +107,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, Reviews, Special issue contributions |
-| **Word limit** | *(pending)* |
+| **Word limit** | No word limits ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending — typically 150-250 words for T&F)* |
+| **Abstract limit** | Unstructured abstract of 200 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tbit20), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per T&F default)* |
@@ -143,89 +144,63 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below was authored from
-> community knowledge of HCI as a field rather than journal-specific evidence
-> harvesting. Claims with cited article counts (under Subject Density, or
-> methodology receptiveness rows with numbers attached) are evidence-backed.
-> Subjective assessments (Reviewer Pool Characteristics, Framing Requirements,
-> sensitive-topic receptiveness without article counts) should be treated as
-> initial community estimates pending contributor validation — including via
-> `scripts/topic_trend_scan.py` to fact-check keyword presence. See
-> [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Sourced /
-> Estimated distinction.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international authorship; technology-behavior studies span global contexts |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Medium-High — adolescent technology impact (426 articles) and social-media studies welcome diversity dimensions |
-| **Dominant theoretical tradition** | Technology adoption (TAM, UTAUT), digital-behavior research, social-media studies, knowledge management; IT/HCI bridge |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **behavioral or organizational implications of information technology**. Broader than pure HCI — includes social-media behavior, knowledge management, adolescent technology impact. Pure UI/UX design papers without behavioral framing misaligned.
-- **Consequences of ignoring it**: Manuscripts redirected to HCI-specific journals if behavior/IT angle is missing.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Common — survey, behavioral lab, online studies |
-| Qualitative interviews | 3 | Welcomed with mixed-methods framing |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 3 | Accepted when bridging to empirical applications |
-| Mixed methods | 4 | Common pattern |
-| Meta-analysis | 4 | 8 article(s) found (OpenAlex keyword search, 2021-2026, 1153 total in window; 0.7%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Survey / Behavioral | 5 | Core method |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 8 article(s) found (OpenAlex keyword search, 2021-2026, 1153 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Survey / Behavioral | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Formal academic register; technology-adoption vocabulary; statistical-reporting standards |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers from technology-adoption, social-media, and applied-HCI communities. Mid-tier T&F outlet — less specialist than top HCI journals but more accommodating of broad scope. Common reviewer demands: "Theoretical contribution beyond TAM extension?", "Sample generalizability?", "Practical implications?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Technology adoption, digital behavior, social media, knowledge management | https://www.tandfonline.com/journals/tbit20 |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | International IT/behavior researchers |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Adolescent technology / Screen time | Very High | Core topic (426 articles) |
-| Social media behavior | Very High | Core topic (447 articles) |
-| Digital wellbeing | High | Published with empirical framing |
-| Mental health | Medium-High | Published with technology framing |
-| Accessibility | Medium |
-| AI ethics | Medium-High |
-| BDSM / Sex tech | Untested-Low |
+| Adolescent technology / Screen time | *(pending)* | |
+| Social media behavior | *(pending)* | |
+| Digital wellbeing | *(pending)* | |
+| Mental health | *(pending)* | |
+| Accessibility | *(pending)* | |
+| AI ethics | *(pending)* | |
+| BDSM / Sex tech | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 無法直接抓取該期刊專屬的 Instructions for Authors 頁面（tandfonline 回傳 403），故僅能確認 Taylor & Francis 集團通用 AI 政策，未找到 Behaviour & Information Technology 期刊層級的加嚴或放寬版本。集團政策：允許 GenAI 用於語言潤飾、文獻檢索/分類、輔助程式撰寫；禁止列為作者；要求在 Methods 或 Acknowledgments 揭露工具全名、用途與理由；作者仍需對內容原創性與正確性負全責。部分期刊可能有更嚴格規定，需查該刊 Instructions for Authors（此次因 403 未能查證）。
 
@@ -259,41 +234,27 @@ Reviewers from technology-adoption, social-media, and applied-HCI communities. M
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without IT/behavior framing
-- Pure design or pure cognitive-engineering papers
-- Failure to disclose AI use per T&F publisher policy
+- Failure to disclose AI use per T&F publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for technology-adoption / social-media empirical authors. Moderate for HCI-canonical work needing behavioral framing.
+*(pending)*
 
 ### Best Suited For
 
-- Technology adoption empirical studies
-- Social-media behavior and digital-marketing research
-- Adolescent technology impact studies
-- Digital wellbeing and screen-time work
-- Knowledge management with IT focus
-- Mid-tier-publication outlet for solid empirical IT/behavior work
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI design provocations
-- Pure cognitive engineering
-- Theoretical-philosophical pieces
-- Authors needing top-tier HCI reputation signaling (consider TOCHI, HCI journal)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [International Journal of Human-Computer Interaction](./international-journal-of-human-computer-interaction.md) | Same T&F family; closer HCI scope |
-| 2 | [Computers in Human Behavior](./computers-in-human-behavior.md) | Larger Elsevier outlet; technology-psychology crossover |
-| 3 | [International Journal of Human-Computer Studies](./international-journal-of-human-computer-studies.md) | If the work has cognitive-engineering angle |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top HCI journal as "more behavioral than HCI," BIT is often a better fit because: its scope explicitly bridges behavior and IT; technology adoption is a core topic; and the editorial culture rewards applied empirical contributions.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +269,4 @@ Low for technology-adoption / social-media empirical authors. Moderate for HCI-c
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

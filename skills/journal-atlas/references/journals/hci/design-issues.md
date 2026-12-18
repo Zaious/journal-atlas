@@ -4,8 +4,9 @@
 
 # Design Issues
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0747-9360 |
 | **ISSN (Online)** | 1531-4790 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.mitpressjournals.org/loi/desi |
+| **URL** | https://direct.mit.edu/desi |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 105 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | Approximately 15–20% (journal page; no year stated) ([source](https://designissues.scholasticahq.com/), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.53 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 2–4 months (average, submission to first decision) ([source](https://designissues.scholasticahq.com/), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per MIT Press general practice, standard across several MIT Press journals but varies by journal). Not explicitly stated in Design Issues' own submission guidelines, which describe a confidential 3-stage editor/board-mediated process (new submission → reviewer feedback → revised manuscript) without naming a blind type — but reviewer comments are referred to there as "blinded peer reviewer comments" when shared with authors, consistent with at least reviewer-side anonymity. |
+| **Type** | Double-anonymized ([source](https://designissues.scholasticahq.com/for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per MIT Press default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows MIT Press publisher default) |
 | **Explicit permission gate?** | No — disclosure-based (i.e., conditional: AI use is permitted provided it is disclosed per MIT Press policy; not an outright ban) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows MIT Press publisher AI policy: disclosure required; AI cannot be listed as author. |
-| **Source URL** | https://direct.mit.edu/pages/authorinformation |
+| **Summary** | Journal's own: authors must disclose any use of AI tools in the manuscript and in the cover letter ([source](https://designissues.scholasticahq.com/), read 2026-12-18) |
+| **Source URL** | https://designissues.scholasticahq.com/ |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Subscription-based, with online and print access provided by MIT Press ([source](https://designissues.scholasticahq.com/), read 2026-12-18) |
+| **APC (if OA chosen)** | None: no article processing charges or submission fees ([source](https://designissues.scholasticahq.com/), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Articles and essays at most 5,500 words (not including footnotes and image captions); letters at most 1,500 words ([source](https://designissues.scholasticahq.com/for-authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 150–200 words, with up to 8 keywords ([source](https://designissues.scholasticahq.com/for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,79 +148,55 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from MIT Press publisher pages and domain knowledge of design history / theory / criticism editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Very High |
-| **Non-Western epistemology openness** | High — design history tradition pluralist |
-| **Diversity topic receptiveness** | High |
-| **Dominant theoretical tradition** | Design history, design theory, design criticism — humanities-oriented design discourse, design ideology, design and society |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **design history / theory / criticism contribution** — humanities-oriented.
-- **Consequences of ignoring it**: Empirical / engineering design redirected to Design Studies.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 0 | Outside scope |
-| Qualitative interviews | 2 | Occasional |
-| Autoethnography | 3 | Design-history reflective work |
-| Theoretical / Conceptual | 5 | Core |
-| Mixed methods | 1 | Outside scope |
-| Meta-analysis | 1 | Outside scope |
-| Historical analysis | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Historical analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 4 — humanities register |
-| **Expected density** | High |
-| **Writing style notes** | MIT Press humanities design format; literary register |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from design history / theory / criticism humanities community. Common demands: "Theoretical contribution to design discourse?", "Historical specificity?", "Critical engagement?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Design history / theory / criticism |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | No |
-| **Discourse community signals (editorial board)** | International design history programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Design history | Very High | Core |
-| Design theory | Very High | Core |
-| Design criticism | Very High | Core |
-| Design and society | High |
+| Design history | *(pending)* | |
+| Design theory | *(pending)* | |
+| Design criticism | *(pending)* | |
+| Design and society | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A |
-| **Single-author acceptance** | Very common |
-| **Independent scholar friendliness** | High |
-| **Data transparency requirement** | N/A |
-| **OPSEC compatibility** | High |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 依 MIT Press 政策(非期刊自訂),作者若在稿件撰寫過程使用 AI 工具(如 ChatGPT)產生文字/圖像或蒐集資料,須於投稿信告知編輯,並於稿件內以透明方式揭露給讀者。AI 不得列為作者。同一 MIT Press 通用政策明文禁止在同行評審過程使用 LLM/AI 工具協助審稿(來源:MIT Press Publication Ethics 頁,https://direct.mit.edu/journals/pages/publication-ethics)。未見 Design Issues 專屬(不同於 MIT Press 通用政策)之加嚴或放寬條款,故此為出版社層級政策套用於本刊,非期刊獨有裁量。leniency 給 3(允許使用但需揭露,非全面禁止亦非放任),因未見對特定使用情境(如僅用於語言潤色 vs 內容生成)有差異化規則,可信度中高但非期刊獨家細則。
 
@@ -252,37 +229,27 @@ Reviewers from design history / theory / criticism humanities community. Common 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Empirical / engineering design research (consider Design Studies)
-- Pure HCI research
-- AI use without disclosure per MIT Press policy
+- AI use without disclosure per the journal's guidelines (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for design history / theory tradition authors.
+*(pending)*
 
 ### Best Suited For
 
-- Design history scholarship
-- Design theory / criticism essays
-- Design and society analyses
-- Humanities-oriented design discourse
+*(pending)*
 
 ### Not Recommended For
 
-- Empirical design research (consider Design Studies)
-- Pure HCI (consider TOCHI)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Design Studies](./design-studies.md) | Empirical design peer; Elsevier |
-| 2 | [Journal of Design History](../hci/journal-of-design-history.md) | OUP design history peer |
-| 3 | [AI & Society](./ai-and-society.md) | If design + AI/STS focus |
-
-**Reverse direction** *(optional)*: If your paper was rejected from Design Studies as "too humanities / not empirical," Design Issues is the MIT Press home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -295,3 +262,4 @@ Low for design history / theory tradition authors.
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from MIT Press publisher + design history / theory / criticism humanities editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

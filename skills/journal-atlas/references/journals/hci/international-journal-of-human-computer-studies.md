@@ -2,8 +2,9 @@
 
 # International Journal of Human-Computer Studies
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -17,7 +18,7 @@
 | **ISSN (Print)** | 1071-5819 |
 | **ISSN (Online)** | 1095-9300 |
 | **Founded** | 1969 (as International Journal of Man-Machine Studies; renamed 1994) |
-| **URL** | https://www.journals.elsevier.com/international-journal-of-human-computer-studies |
+| **URL** | https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies/publish/guide-for-authors |
 | **Society / Association** | *(pending — independent Elsevier journal)* |
 | **Editorial Board Location** | *(pending verification)* |
@@ -45,7 +46,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 25 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending — Elsevier typical 4-6 months)* | |
 | **Time to publication (after acceptance)** | Rapid (online-first on ScienceDirect) | |
@@ -66,7 +67,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per Elsevier default — verify for IJHCS) |
+| **Type** | Single anonymized ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | *(Elsevier operates cross-journal transfer)* |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -79,7 +80,7 @@
 | **Has journal-specific AI policy?** | Follows Elsevier publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based for text; image restriction applies |
 | **Leniency (1-5)** | 3 (text disclosure-based; images prohibited unless AI is research method) |
-| **Summary** | Follows Elsevier Generative AI Policies: authors must declare AI use in manuscript preparation. AI-generated/altered images prohibited unless AI is the research method itself. AI cannot be listed as authors. |
+| **Summary** | Publisher-wide (Elsevier): authors must include a declaration in the manuscript describing their use of AI tools during manuscript preparation ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 
 ### Preprint Policy
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (Subscription + OA option) |
-| **APC (if OA chosen)** | $3,640 USD |
+| **Model** | Hybrid: supports open access; no publication fee on the subscription route ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,000 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies), read 2026-12-18) |
 | **Subscription submission cost** | $0 (with 24-month AAM embargo) |
 | **Waiver mechanism** | Elsevier "best price promise"; country/institution discounts available |
 | **Read & Publish agreements** | Available through participating institutions |
@@ -111,9 +112,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research papers, Reviews, Methodological papers, Tutorials |
-| **Word limit** | *(pending — no strict word cap; typical research papers 8,000–15,000 words)* |
+| **Word limit** | No manuscript word limit stated ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies/publish/guide-for-authors), read 2026-12-18) |
 | **Word limit negotiability** | Flexible (case-by-case; long papers acceptable if content justifies) |
-| **Abstract limit** | 250 words (typical Elsevier format) |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted via ScienceDirect |
 | **Figure/Table limits** | *(per Elsevier default)* |
@@ -148,88 +149,62 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below was authored from
-> community knowledge of HCI as a field rather than journal-specific evidence
-> harvesting. Claims with cited article counts (under Subject Density, or
-> methodology receptiveness rows with numbers attached) are evidence-backed.
-> Subjective assessments (Reviewer Pool Characteristics, Framing Requirements,
-> sensitive-topic receptiveness without article counts) should be treated as
-> initial community estimates pending contributor validation — including via
-> `scripts/topic_trend_scan.py` to fact-check keyword presence. See
-> [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Sourced /
-> Estimated distinction.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international authorship; cognitive-engineering and applied-perception work spans global contexts |
-| **Non-Western epistemology openness** | Medium — accepts non-Western HCI when articulated in cognitive-engineering vocabulary |
-| **Diversity topic receptiveness** | Medium-High — accessibility and inclusive-design papers published |
-| **Dominant theoretical tradition** | Cognitive engineering, distributed cognition, applied perception, formal models of interaction; less third-wave / critical HCI than TOCHI |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must engage **HCI with empirical or formal-model rigor** — cognitive engineering, controlled studies, computational models, or formal evaluation methods. Design-only or pure-critical-theory papers misaligned.
-- **Consequences of ignoring it**: Desk reject for papers without empirical or formal contribution.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 3 | Accepted when methodologically rigorous |
-| Autoethnography | 1 | Rare; cognitive-engineering tradition not autoethnographic |
-| Theoretical / Conceptual | 4 | Welcomed when bridging to empirical implications |
-| Mixed methods | 4 | Accepted with quantitative dominance |
-| Meta-analysis | 4 | 4 article(s) found (OpenAlex keyword search, 2021-2026, 752 total in window; 0.5%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Formal / Computational models | 5 | Distinctive IJHCS strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 4 article(s) found (OpenAlex keyword search, 2021-2026, 752 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Formal / Computational models | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — strict third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Formal academic register; cognitive-engineering vocabulary; statistical reporting expected; Elsevier ScienceDirect format |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers are drawn primarily from the cognitive-engineering and applied-HCI communities — international academic faculty with strong empirical-methods backgrounds. Common reviewer demands: "Where is the experimental control?", "Effect sizes?", "Statistical power?". Less hospitable to design-research or critical-HCI framings.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Cognitive engineering, distributed cognition, applied perception, formal HCI models | https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies |
-| **Reviewer competence variance** | Medium — depth in cognitive-engineering high |
-| **Quantitative mindset bias on qualitative work?** | Yes — quantitative-rigor heuristics applied broadly |
-| **Discourse community signals (editorial board)** | International cognitive-engineering and HCI programs |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Disability / Accessibility | High | Strong precedent |
-| Mental health | Medium | Published with cognitive / behavioral framing |
-| LGBTQ / Gender | Medium | Published with empirical framing |
-| AI ethics | Medium-High | Published with formal evaluation |
-| BDSM / Sex tech | Untested-Low | Adjacent intimate-computing rare |
-| Children / Vulnerable populations | Medium-High | Published with strong methodology |
+| Disability / Accessibility | *(pending)* | |
+| Mental health | *(pending)* | |
+| LGBTQ / Gender | *(pending)* | |
+| AI ethics | *(pending)* | |
+| BDSM / Sex tech | *(pending)* | |
+| Children / Vulnerable populations | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Possible for theoretical / formal-model papers |
-| **Independent scholar friendliness** | Medium — lab-based empirical work favored |
-| **Data transparency requirement** | Medium — Elsevier data-sharing norms apply |
-| **OPSEC compatibility** | Medium — 24-month AAM embargo on subscription path |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 屬 Elsevier 全刊通用政策(非期刊專屬)。作者:可用生成式 AI 輔助語言潤飾,但若 AI 對句構/內容有實質修改需在正文最後、參考文獻前以「Declaration of Generative AI and AI-assisted technologies in the writing process」聲明揭露;不得取代人類判斷,作者對內容負全責。編輯:不得將作者稿件上傳至生成式 AI 工具(保密/資料隱私考量),也不得用 AI 協助評估稿件實質內容。審稿人:稿件視為機密,同樣不得上傳至 AI 工具;可用 AI 輔助潤飾審查報告文字或做背景文獻搜尋。
 
@@ -263,42 +238,27 @@ Reviewers are drawn primarily from the cognitive-engineering and applied-HCI com
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without empirical or formal-model contribution
-- Pure design provocations or critical-theory pieces
-- AI-generated images per Elsevier policy
-- Failure to disclose AI use
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for cognitive-engineering empirical authors. Moderate for design-research or third-wave HCI submissions — requires recasting through cognitive-engineering or formal-evaluation lens. 24-month AAM embargo is a visibility cost; preprint strategy recommended.
+*(pending)*
 
 ### Best Suited For
 
-- Cognitive-engineering HCI empirical studies
-- Formal models of interaction, computational HCI
-- Applied perception, multimodal interaction, haptics
-- Methodological contributions to HCI experimental design
-- Cross-cultural HCI usability studies with strong empirical rigor
+*(pending)*
 
 ### Not Recommended For
 
-- Pure design-research provocations
-- Autoethnography or first-person work
-- Critical / decolonial HCI theory pieces
-- Authors needing rapid OA visibility (24-month AAM embargo)
-- Manuscripts without experimental or formal-evaluation methodology
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Human-Computer Interaction (T&F)](./human-computer-interaction.md) | Top-tier peer; broader methodological tolerance; no AAM embargo gap |
-| 2 | [ACM TOCHI](./acm-transactions-on-computer-human-interaction.md) | ACM SIGCHI alternative; broader scope including design-research |
-| 3 | [International Journal of Human-Computer Interaction](./international-journal-of-human-computer-interaction.md) | Same T&F family of journals but more design-leaning |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top cognitive-psychology venue as "too HCI / too applied," IJHCS is often a better fit because: it welcomes cognitive-engineering empirical work explicitly; formal models of human performance are a journal strength; and the cognitive-HCI bridge is the journal's distinctive identity.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -311,3 +271,4 @@ Low for cognitive-engineering empirical authors. Moderate for design-research or
 | 2026-05-13 | Initial entry — Identity, Metrics, Policies, Format, Subject Density populated from OpenAlex + Elsevier defaults. APC and 24-month AAM embargo confirmed. Soft Metadata and Strategic Notes reserved for community. Schema v1.2 from inception. | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

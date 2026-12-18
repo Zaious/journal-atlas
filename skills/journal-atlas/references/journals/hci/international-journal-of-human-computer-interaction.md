@@ -2,8 +2,9 @@
 
 # International Journal of Human-Computer Interaction
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 > ⚠️ **Disambiguation**: This is **IJHCI** (Taylor & Francis), distinct from **IJHCS** (International Journal of Human-Computer **Studies**, Elsevier). They are different journals — see `international-journal-of-human-computer-studies.md` for the Elsevier journal.
 
@@ -38,7 +39,7 @@
 | **Total Works** | 5732 | 2026-12-16 (OpenAlex) |
 | **Impact Factor** | *(pending)* | |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(not disclosed by publisher)* | |
+| **Acceptance Rate** | 16% (calendar year 2025) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=hihc20), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
 
@@ -46,7 +47,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 42 days (average, submission to first decision) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=hihc20), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | *(pending)* | |
@@ -67,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per T&F default) |
+| **Type** | Single anonymous peer review by two independent anonymous expert referees ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per T&F default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,8 +81,8 @@
 | **Has journal-specific AI policy?** | Follows Taylor & Francis publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows T&F AI policy: disclosure required; AI cannot be listed as author. |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Publisher-wide (Taylor & Francis): manuscripts must include a statement disclosing whether and how generative AI has been used in the research and manuscript preparation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20 |
 
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid |
-| **APC (if OA chosen)** | *(pending — typically $2,500–$3,500 USD)* |
+| **Model** | Hybrid: optional open access via Taylor & Francis Open Select ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18) |
+| **APC (if OA chosen)** | An APC applies to Open Select open access; the amount is not stated on the journal's pages (T&F APC finder) ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18) |
 | **Subscription submission cost** | $0 |
 | **Read & Publish agreements** | Available through participating institutions |
 
@@ -108,9 +109,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, Reviews, Theoretical contributions |
-| **Word limit** | *(pending)* |
+| **Word limit** | No word limits ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending — typically 150-250 words)* |
+| **Abstract limit** | Unstructured abstract of 150 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hihc20), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per T&F default)* |
@@ -145,88 +146,62 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below was authored from
-> community knowledge of HCI as a field rather than journal-specific evidence
-> harvesting. Claims with cited article counts (under Subject Density, or
-> methodology receptiveness rows with numbers attached) are evidence-backed.
-> Subjective assessments (Reviewer Pool Characteristics, Framing Requirements,
-> sensitive-topic receptiveness without article counts) should be treated as
-> initial community estimates pending contributor validation — including via
-> `scripts/topic_trend_scan.py` to fact-check keyword presence. See
-> [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Sourced /
-> Estimated distinction.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — strong international authorship base; technology adoption studies span global contexts |
-| **Non-Western epistemology openness** | Medium — accepts non-Western HCI within mainstream-empirical framework |
-| **Diversity topic receptiveness** | Medium-High — diversity in technology adoption, accessibility, gender × technology published |
-| **Dominant theoretical tradition** | Technology adoption (TAM, UTAUT), human-automation interaction, VR/AR user experience, AI-service interaction; bridges HCI and Information Systems |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **applied HCI contribution** — technology adoption, automation safety, VR/AR user studies, or AI-service interaction. Less theoretical-canonical than HCI journal (T&F); more empirical-applied than TOCHI.
-- **Consequences of ignoring it**: Manuscripts outside applied-HCI scope may be redirected; pure design or pure theory pieces less welcome.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method |
-| Qualitative interviews | 3 | Welcomed with applied-HCI framing |
-| Autoethnography | 1 | Rare; applied tradition not autoethnographic |
-| Theoretical / Conceptual | 3 | Accepted when bridging to empirical applications |
-| Mixed methods | 4 | Common |
-| Meta-analysis | 4 | 24 article(s) found (OpenAlex keyword search, 2021-2026, 3333 total in window; 0.7%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Survey / Adoption studies | 5 | Core IJHCI strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 24 article(s) found (OpenAlex keyword search, 2021-2026, 3333 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Survey / Adoption studies | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — strict third-person scholarly register |
-| **Expected density** | Almost none |
-| **Writing style notes** | Formal academic register; TAM/UTAUT vocabulary in adoption work; structural-equation-modeling reporting common |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers are drawn primarily from applied-HCI and Information Systems communities — strong technology-adoption and human-automation traditions. Common reviewer demands: "TAM extension?", "SEM model fit?", "Practical implications?". Less hospitable to design-research provocations or critical-HCI framings.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Applied HCI, technology adoption, human-automation interaction | https://www.tandfonline.com/journals/hihc20 |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | International applied-HCI and IS programs |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Disability / Accessibility | High | Strong precedent |
-| Automation safety / Human factors | High | Core topic (566 articles) |
-| VR/AR / Immersive | Very High | Core topic (508 articles) |
-| AI in services | Very High | Core topic (429 articles) |
-| Mental health | Medium | Published with empirical framing |
-| BDSM / Sex tech | Untested-Low | Adjacent intimate-computing rare |
+| Disability / Accessibility | *(pending)* | |
+| Automation safety / Human factors | *(pending)* | |
+| VR/AR / Immersive | *(pending)* | |
+| AI in services | *(pending)* | |
+| Mental health | *(pending)* | |
+| BDSM / Sex tech | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low-Medium |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** Publisher-level (Taylor & Francis) policy, not confirmed journal-specific (hihc20 author-instructions page returned 403 and could not be verified directly). Generative AI may not be listed as author (no accountability/copyright capacity). Permitted uses: idea generation/exploration, language/grammar improvement, LLM-enhanced literature search, literature classification, coding/script-writing support. Prohibited: generating or manipulating research data, images, figures, visuals. Mandatory disclosure of tool name/version, purpose and method, placed in Methods or Acknowledgments. T&F explicitly notes individual journals may be stricter (language-improvement-only) so this is a publisher default, not a verified hihc20-specific rule.
 
@@ -262,43 +237,27 @@ Reviewers are drawn primarily from applied-HCI and Information Systems communiti
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside applied-HCI / IS / VR/AR / AI-service scope
-- Pure design provocations without empirical evaluation
-- Failure to disclose AI use per T&F publisher policy
-- Pure theoretical critique without applied implications
+- Failure to disclose AI use per T&F publisher policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for technology-adoption empirical authors. Moderate for HCI-canonical empirical work that needs adoption / automation / VR / AI-services framing. T&F editorial cycle moderate.
+*(pending)*
 
 ### Best Suited For
 
-- Technology adoption studies (TAM, UTAUT extensions)
-- Human-automation interaction and safety
-- VR / AR / immersive UX evaluation
-- AI-service interaction studies
-- Cross-cultural technology adoption work
-- Quantitative usability studies with strong empirical methodology
+*(pending)*
 
 ### Not Recommended For
 
-- Pure design-research provocations
-- Critical / decolonial HCI theory pieces
-- Autoethnographic or first-person work
-- Pure cognitive engineering without applied scope (consider IJHCS)
-- Authors needing rapid OA visibility (T&F hybrid default)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Behaviour and Information Technology](./behaviour-and-information-technology.md) | Same T&F family; broader IT/HCI scope; mid-tier accommodation |
-| 2 | [International Journal of Human-Computer Studies](./international-journal-of-human-computer-studies.md) | Closer to cognitive-engineering side; Elsevier; complementary scope |
-| 3 | [Computers in Human Behavior](./computers-in-human-behavior.md) | Larger Elsevier outlet; technology-psychology crossover; broader scope |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top Information Systems journal as "too HCI-focused," IJHCI is often a better fit because: its scope explicitly bridges HCI and IS; technology adoption and human-automation are core topics; and its editorial culture rewards applied empirical contributions over pure-IS theoretical work.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -312,3 +271,4 @@ Low for technology-adoption empirical authors. Moderate for HCI-canonical empiri
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

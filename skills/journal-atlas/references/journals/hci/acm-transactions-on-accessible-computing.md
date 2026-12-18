@@ -2,8 +2,9 @@
 
 # ACM Transactions on Accessible Computing
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -45,7 +46,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(community estimate)* | |
 | **Time to first review** | *(community estimate)* | |
-| **Time to acceptance (total)** | *(community estimate)* | |
+| **Time to acceptance (total)** | 337 days (median, submission to acceptance, 39 articles over the last 24 months, from Crossref dates) — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/acm-transactions-on-accessible-computing-19367228.html), read 2026-12-18) | |
 | **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
 
 ### Publication Frequency
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher policy) |
+| **Type** | Peer reviewed: the Editor-in-Chief assigns each article to 3–4 reviewers; blinding is not stated ([source](https://dl.acm.org/journal/taccess/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
 | **Explicit permission gate?** | No — disclosure-based (routine grammar/spell-check tools exempt) |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | ACM 全站政策(TACCESS 未見期刊層級獨立頁面):生成式 AI 不得列為作者;實質使用生成式 AI 產生文字、表格、圖表、程式碼或資料,須於 Acknowledgements 章節完整揭露工具名稱與用途;僅基礎文書處理系統之拼字/文法檢查工具豁免揭露義務。(2026-07-20 查核排除先前AI研究補充中「AI 撰寫文稿現已免揭露」之說法,未獲官方原文佐證。) |
-| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship ; https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Summary** | Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
+| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA (as of 2026-01-01) — ACM converted all publications (journals, magazines, conference proceedings, books) to 100% Open Access, replacing the prior Hybrid/ACM Open model; a "Pay-to-Read" to "Pay-to-Publish" shift |
-| **APC (if OA chosen)** | Standard 2026 journal APC ~$1,450; ACM is subsidizing a discounted transitional rate of $250 (ACM member) / $350 (non-member) for 2026, or $0 if the author's institution has a Read & Publish agreement |
+| **Model** | Fully open access: all ACM publications, including ACM journals, are 100% open access ([source](https://dl.acm.org/journal/taccess/author-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 1,800 list price, USD 1,300 ACM/SIG member price (publisher-wide ACM open access list price for a journal article) ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library — waives the APC where in place)* |
 
 (Updated 2026-07-20 — corrected during the conflict-resolution pass; independently confirmed via ACM's own SIG bulletins (SIGGRAPH, SIGCHI/DIS, HRI) and independent tech-press coverage, not just a single source. This was originally flagged out of scope for that pass since Open Access wasn't in its editing remit — added as a direct follow-up.)
@@ -106,9 +107,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, Surveys, Special issues |
-| **Word limit** | No strict limit; recommended ≤30 pages |
+| **Word limit** | Up to 11,000 words is common, although longer papers are also considered ([source](https://dl.acm.org/journal/taccess/author-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible with editor approval) |
-| **Abstract limit** | 150 words |
+| **Abstract limit** | 150 to 200 words ([source](https://dl.acm.org/journal/taccess/author-guidelines), read 2026-12-18) |
 | **Reference limit** | None (or generous; verify per article type) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type; verify author guidelines)* |
@@ -146,74 +147,53 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ACM HCI Transactions family conventions (TOHRI / TACCESS / TOCHI editorial norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Medium-High |
-| **Dominant theoretical tradition** | Empirical HCI with extended-format research; longer-form than conference papers; cumulative / programmatic work welcomed |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position clear contribution to the journal's specific subfield (HRI / Accessibility / general HCI)
-- **Consequences of ignoring it**: Reviewer pushback for off-subfield work; revise-and-resubmit common
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Family norm |
-| Qualitative interviews | 4 | 6 article(s) found (OpenAlex keyword search, 2021-2026, 129 total in window; 4.7%) — confirms the journal publishes this at a meaningful rate |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | 3 | 6 article(s) found (OpenAlex keyword search, 2021-2026, 129 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 129 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 5 | Family norm |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 129 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 |
-| **Expected density** | Standard ACM journal format; longer-form than conference |
-| **Writing style notes** | ACM template; first-person acceptable; longer methods sections expected; cumulative programmatic work welcomed |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-ACM journal review (independent of conference cycle). 2-3 external reviewers + AE. Revise-and-resubmit cycles common.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical HCI in journal-specific subfield (HRI / Accessibility / general) | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | Low-Medium | |
-| **Discourse community signals (editorial board)** | ACM SIGCHI / specialty SIG leadership | https://dl.acm.org/journal/taccess |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Accessibility / Disability | Very High (TACCESS core) | Family norm |
-| HRI ethics | High (TOHRI core) | Family norm |
-| Diversity in user populations | High | Family norm |
+| Accessibility / Disability | *(pending)* | |
+| HRI ethics | *(pending)* | |
+| Diversity in user populations | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 ACM 出版社統一政策(非 TACCESS 專屬頁面)。AI 生成工具不得列為作者;使用 AI 撰寫文稿現已「不再要求揭露」;但若 AI 被用於研究執行本身(方法設計、資料生成、程式碼、分析、模擬等),則必須在方法章節詳述用途。所有掛名作者對內容(含 AI 產出部分)負完全責任,發現誠信問題可導致拒稿或已發表文章撤稿。截至查證時(2026-07-13)未找到 TACCESS 期刊層級的獨立 AI 政策頁面,推定沿用 ACM 全站政策。
 
@@ -246,34 +226,27 @@ ACM journal review (independent of conference cycle). 2-3 external reviewers + A
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate based on family norm; submission experience welcome to refine)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope statement.
+*(pending)*
 
 ### Best Suited For
 
-- Accessibility research with disabled users (participatory / co-design)
-- Assistive technology design and evaluation
-- Inclusive / universal design contributions
-- Long-form accessibility research (vs. ASSETS conference 4-8pp)
+*(pending)*
 
 ### Not Recommended For
 
-- Accessibility-adjacent work without primary accessibility contribution
-- Pure technical work without user-population evaluation
-- Mainstream HCI work that incidentally mentions accessibility
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [ACM ASSETS conference proceedings](../conferences/hci/acm-assets.md) | Premier accessibility conference |
-| 2 | [Universal Access in the Information Society](../psychology/universal-access-in-the-information-society.md) | Springer accessibility peer journal |
-| 3 | [ACM CHI](../conferences/hci/acm-chi.md) | Broader HCI venue; if HCI contribution dominates |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -289,3 +262,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from ACM HCI Transactions family conventions (TOHRI / TACCESS / TOCHI editorial norms). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

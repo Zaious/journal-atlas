@@ -4,8 +4,9 @@
 
 # Computer Supported Cooperative Work (CSCW)
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0925-9724 |
 | **ISSN (Online)** | 1573-7551 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.springer.com/journal/10606 |
+| **URL** | https://link.springer.com/journal/10606 |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | NL |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 17 days (median, submission to first decision) ([source](https://link.springer.com/journal/10606), read 2026-12-18) | |
 | **Time to first review** | ~30.7 weeks (~7.1 months) per SciRev (small/undisclosed sample size; 1.0 avg review rounds, 2.0 reviewer reports per submission); LetPub separately reports avg review speed ">12周" (>12 weeks) | AI-research draft, signal quality 3/5 — approximate, figures from different aggregators broadly agree but are not first-hand accounts (2026-07-13) |
 | **Time to acceptance (total)** | ~5 months (review-to-acceptance cycle), per one Chinese ranking-guide aggregator summary | AI-research draft, signal quality 3/5 — single aggregator source, low confidence (2026-07-13) |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind — reviewers anonymous to authors, author identities known to reviewers. Manuscripts reviewed by 3 referees plus 1 Associate Editor; no article accepted without 3 complete and final reviews (per Springer JCSCW submission guidelines, reached via search-engine cache — direct fetch blocked by Springer IDP login wall). Independently corroborated by EUSSET's ECSCW journal-track pages (which feed papers into this same journal), which state explicitly: "The review process is single-blind." Verified live 2026-07-20: https://ecscw.eusset.eu/2025/index.php/journal-papers/ , https://ecscw.eusset.eu/2022/papers/ |
+| **Type** | Single-blind ([source](https://www.springer.com/journal/10606/submission-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Springer default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Springer Nature publisher default) |
 | **Explicit permission gate?** | No formal pre-approval gate — functionally a conditional-use policy: AI/LLM tools may be used without prior permission, but use must be disclosed in Methods/Acknowledgments; undisclosed use violates the policy |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows Springer Nature AI policy: LLMs/AI tools cannot satisfy authorship criteria. AI use must be disclosed in Materials/Methods or Acknowledgments. |
-| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence-(ai)/25428500 |
+| **Summary** | Publisher-wide (Springer Nature): LLMs such as ChatGPT do not satisfy authorship criteria; LLM use should be documented in the Methods section; AI-assisted copy editing need not be declared ([source](https://www.springer.com/journal/10606/submission-guidelines), read 2026-12-18) |
+| **Source URL** | https://www.springer.com/journal/10606/submission-guidelines |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $2790 |
+| **Model** | Hybrid (Springer Nature Open Choice) ([source](https://www.springer.com/journal/10606/submission-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,390 / USD 3,390 / EUR 2,790 if open access is chosen (current APC for the journal) ([source](https://link.springer.com/journal/10606/how-to-publish-with-us), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 150 to 250 words ([source](https://www.springer.com/journal/10606/submission-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Springer publisher pages and domain knowledge of CSCW community editorial culture (CSCW / ECSCW community). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium-High — CSCW tradition pluralist |
-| **Diversity topic receptiveness** | High — workplace diversity, marginalized communities |
-| **Dominant theoretical tradition** | CSCW — workplace studies, ethnomethodology, distributed cognition, social informatics, articulation work, awareness systems, online communities |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **CSCW contribution** — cooperative / collaborative work / technology mediating group interaction. CSCW tradition very accommodating of ethnographic / qualitative methods.
-- **Consequences of ignoring it**: Pure HCI single-user redirected to TOCHI.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 3 | Common but not dominant |
-| Qualitative interviews | 5 | Core — ethnographic CSCW tradition |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 142 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 4 | CSCW theory welcomed |
-| Mixed methods | 5 | Common pattern |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 142 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Workplace ethnography | 5 | Distinctive CSCW strength |
+| Workplace ethnography | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — CSCW tradition more open than US ACM SIGCHI |
-| **Expected density** | Moderate |
-| **Writing style notes** | Springer CSCW format; ethnomethodology vocabulary; "articulation work" / "common information spaces" / "boundary objects" |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from CSCW / ECSCW community. Common demands: "Cooperative phenomena specificity?", "Ethnographic depth?", "Workplace / community ecological validity?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | CSCW — workplace studies, ethnomethodology |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | No |
-| **Discourse community signals (editorial board)** | CSCW / ECSCW programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Workplace cooperation | Very High | Core |
-| Distributed teams | Very High | Core |
-| Online communities | Very High | Core |
-| Awareness systems | Very High | Core |
-| Articulation work | Very High | Core |
-| Boundary objects / Infrastructure | Very High | Core |
-| Marginalized communities × technology | High |
+| Workplace cooperation | *(pending)* | |
+| Distributed teams | *(pending)* | |
+| Online communities | *(pending)* | |
+| Awareness systems | *(pending)* | |
+| Articulation work | *(pending)* | |
+| Boundary objects / Infrastructure | *(pending)* | |
+| Marginalized communities × technology | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Flexible — qualitative pseudonymization |
-| **OPSEC compatibility** | High |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** This is Springer Nature's PUBLISHER-WIDE policy (not a CSCW-journal-specific page — the journal's own submission-guidelines page redirected to a login wall and could not be directly verified). LLMs do not qualify for authorship (no accountability). Use of an LLM/AI tool in producing the manuscript must be disclosed in the Methods section (or equivalent). Exception: 'AI-assisted copy editing' (grammar/style/wording polish of human-written text, no autonomous content generation) does NOT need to be declared. AI-generated images are subject to a separate Springer image policy. No CSCW-journal-specific deviation from this default was found.
 
@@ -254,40 +231,27 @@ Reviewers from CSCW / ECSCW community. Common demands: "Cooperative phenomena sp
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure single-user HCI without cooperative dimension
-- AI use without disclosure per Springer policy
-- Pure quantitative without CSCW theoretical framing
+- AI use without disclosure per Springer Nature policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for CSCW tradition authors. CSCW journal (Springer JCSCW) distinct from PACM CSCW (ACM proceedings).
+*(pending)*
 
 ### Best Suited For
 
-- Workplace cooperation studies
-- Distributed team research
-- Online community research
-- Awareness and articulation systems
-- Boundary objects / infrastructure studies
-- Long-form ethnographic CSCW work
+*(pending)*
 
 ### Not Recommended For
 
-- Pure single-user HCI (consider TOCHI)
-- Pure quantitative usability
-- Pure social psychology
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [ACM Transactions on Computer-Human Interaction](./acm-transactions-on-computer-human-interaction.md) | If reframed as broader HCI |
-| 2 | [ACM PACM CSCW](../hci/acm-pacm-cscw.md) | ACM CSCW proceedings journal |
-| 3 | [Human-Computer Interaction (T&F)](./human-computer-interaction.md) | T&F HCI peer |
-
-**Reverse direction** *(optional)*: If your paper was rejected from TOCHI as "too workplace-ethnographic," CSCW (Springer JCSCW) is the natural CSCW community home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +266,4 @@ Low for CSCW tradition authors. CSCW journal (Springer JCSCW) distinct from PACM
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Springer publisher + CSCW / ECSCW community editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

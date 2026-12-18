@@ -4,8 +4,9 @@
 
 # IEEE Transactions on Human-Machine Systems
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 2168-2291 |
 | **ISSN (Online)** | 2168-2305 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037 |
+| **URL** | https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037 |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Contested: publisher target ~2.5–3 months vs. observed ~5–8.9 months (low-n) | Publisher-stated goal ~10 weeks (ieeesmc.org policy target, not an observed outcome); SciRev (n=1) reports 8.9 months for round 1; one unverified secondhand Chinese-language source (Zhihu, WebFetch blocked 403, only WebSearch snippet available) cites ~5 months for first round. AI-research signal_quality 2/5 — no reliable consensus, treat with caution. |
+| **Time to first decision** | Goal of review results in approximately ten weeks (stated goal, not an average) ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | Contested: ~10–12.4 months per limited/unverified sources (publisher target elsewhere cited as ~3 months) | SciRev (n=1) reports 12.4 months total handling; one unverified secondhand Chinese-language source (Zhihu, 403 on fetch) cites a 10-12 month total cycle. LetPub states a publisher target of ~3 months but no user-submitted numeric data surfaced on this fetch. AI-research signal_quality 2/5 — treat with caution. |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per IEEE default — some are double-blind) |
+| **Type** | Single and/or double anonymous peer review ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6221037), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per IEEE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows IEEE publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows IEEE generative AI policy: disclosure required when AI used to generate technical content. AI cannot be listed as author. Authors retain full responsibility. |
-| **Source URL** | https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/ |
+| **Summary** | Publisher-wide (IEEE): the use of AI-generated content in an article (including but not limited to text, figures, images, and code) shall be disclosed in the acknowledgments section ([source](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies), read 2026-12-18) |
+| **Source URL** | https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid: supported by subscriptions and applicable article processing charges ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,800 if open access is chosen ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No word limit stated; regular papers 10 Transactions pages, technical correspondences 5 Transactions pages (limits stated in pages) ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 100 to 250 words ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,79 +148,55 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from IEEE publisher pages and domain knowledge of IEEE SMC (Systems, Man, and Cybernetics) Society editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Low — paradigm-unified engineering |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Human-machine systems engineering — human-automation, supervisory control, human factors engineering, cybernetics, intelligent system interfaces |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **engineering / systems contribution to human-machine interaction**. IEEE SMC Society scope.
-- **Consequences of ignoring it**: Pure HCI redirected to TOCHI; pure psychology redirected to Human Factors.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | With engineering implications |
-| Mixed methods | 1 | Quant-dominant |
-| Meta-analysis | 3 | Welcomed |
-| System design / simulation | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| System design / simulation | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — IEEE formal register |
-| **Expected density** | None |
-| **Writing style notes** | IEEE format; engineering vocabulary; mathematical notation; system block diagrams |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from IEEE SMC Society. Common demands: "Engineering contribution?", "System performance metrics?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Human-machine systems engineering |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | IEEE SMC programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human-automation interaction | Very High | Core |
-| Supervisory control | Very High | Core |
-| Intelligent interfaces | Very High | Core |
-| Cybernetics | Very High | Core |
+| Human-automation interaction | *(pending)* | |
+| Supervisory control | *(pending)* | |
+| Intelligent interfaces | *(pending)* | |
+| Cybernetics | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** IEEE publisher-wide policy (applies to this journal; no THMS-specific AI policy page found). AI-generated content (text/figures/images/code) is permitted for use in manuscript preparation but must be disclosed in the Acknowledgments section: the AI system must be named, the specific sections using AI output identified, and the level of AI involvement explained. Grammar/editing-only AI use is explicitly exempted from mandatory disclosure (recommended but not required). No outright ban; disclosure is the governing mechanism, so this is not a hard permission gate but a mandatory-disclosure condition. Separately, IEEE prohibits crediting AI as an author/co-author, and prohibits reviewers from entering under-review manuscript content into public AI tools (confidentiality).
 
@@ -254,37 +231,27 @@ Reviewers from IEEE SMC Society. Common demands: "Engineering contribution?", "S
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure HCI without engineering / systems focus
-- AI use without disclosure per IEEE policy
+- AI use without disclosure per IEEE policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for IEEE SMC tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Human-automation engineering
-- Supervisory control systems
-- Intelligent interface engineering
-- Cybernetics applications
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI (consider TOCHI)
-- Pure psychology (consider Human Factors)
-- Pure AI without human-system framing
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [IEEE Access](./ieee-access.md) | IEEE OA mega-journal |
-| 2 | [Human Factors](./human-factors.md) | HFES ergonomics if applied focus |
-| 3 | [International Journal of Human-Computer Interaction](./international-journal-of-human-computer-interaction.md) | T&F applied HCI |
-
-**Reverse direction** *(optional)*: If your paper was rejected from Human Factors as "too engineering," IEEE THMS is the IEEE SMC home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -297,3 +264,4 @@ Low for IEEE SMC tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from IEEE publisher + IEEE SMC Society editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

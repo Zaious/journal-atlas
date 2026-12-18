@@ -2,8 +2,9 @@
 
 # Human Factors
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -37,7 +38,7 @@
 | **Total Works** | 4843 | 2026-12-15 (OpenAlex) |
 | **Impact Factor** | *(pending — JCR-indexed)* | |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | *(not disclosed by publisher)* | |
+| **Acceptance Rate** | 13.0% (SAGE journal metrics); the submission guidelines say about 15% ([metrics](https://journals.sagepub.com/metrics/hfs); [guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | Q1 (Human Factors / Ergonomics) | SCImago |
 
@@ -45,7 +46,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(pending)* | |
+| **Time to first decision** | 3 days (median, all submissions; SAGE journal metrics); 32 days (average turnaround, submission to first decision; submission guidelines) ([metrics](https://journals.sagepub.com/metrics/hfs); [guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | Rapid (Sage online-first) | |
@@ -66,7 +67,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized (single-blind) by default; double-anonymized available on request — author notes the preference in the cover letter and uploads a separate title page with author names/affiliations/biographies (omitted from the main manuscript to preserve anonymization). Verified 2026-07-20 directly against the journal's own Submission Guidelines (https://journals.sagepub.com/author-instructions/hfs — PDF: "NOTE: HF has a single-anonymized review process, but in case you prefer a double anonymized review, please make a note of it in your cover letter..."), which supersedes the generic Sage-group default previously assumed. |
+| **Type** | Single-anonymized; double-anonymized review on request, noted in the cover letter ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9); [author instructions](https://journals.sagepub.com/author-instructions/HFS), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Sage default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -79,8 +80,8 @@
 | **Has journal-specific AI policy?** | Follows Sage publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 — disclosure-gated rather than a blanket permission gate: assistive/language-editing AI needs no disclosure; generative AI use (literature synthesis, translation, code generation, data visualization, figures, debugging, reference organizing) must be disclosed in Methods/Acknowledgements; fabrication, full-manuscript generation, substituting AI for real human-subject interviews/thematic analysis/editorial decisions/peer review are hard-prohibited. Disclosed, legitimate use is not penalized; undisclosed misuse can trigger rejection at any stage. |
-| **Summary** | Follows Sage publisher AI policy: disclosure required if AI use affects research content; AI cannot be listed as author. |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Summary** | Journal's own: LLMs may be used solely to improve readability and language of the text; the manuscript must not list or cite AI as an author ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) |
+| **Source URL** | https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9 |
 
 ### Preprint Policy
 
@@ -95,8 +96,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (Subscription + Sage Choice OA) |
-| **APC (if OA chosen)** | Sage Choice OA pricing (institution-dependent) |
+| **Model** | Hybrid: no cost to submit or publish unless the open access option is chosen on acceptance ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) |
+| **APC (if OA chosen)** | Optional open access for a fee via the Sage Choice program; the current author instructions give no amount; the submission guidelines PDF gives USD 1,500 ([author instructions](https://journals.sagepub.com/author-instructions/HFS); [guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) |
 | **Subscription submission cost** | $0 |
 | **Read & Publish agreements** | Available through participating institutions |
 
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, Reviews, Methodological papers, Brief reports |
-| **Word limit** | *(pending — Sage HFES typical 6,000–10,000 words)* |
+| **Word limit** | Research articles not more than 4,500 words, excluding the abstract, key points, tables and references ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending — typically 250 words)* |
+| **Abstract limit** | Structured, not more than 250 words ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per Sage default)* |
@@ -144,90 +145,64 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below was authored from
-> community knowledge of HCI as a field rather than journal-specific evidence
-> harvesting. Claims with cited article counts (under Subject Density, or
-> methodology receptiveness rows with numbers attached) are evidence-backed.
-> Subjective assessments (Reviewer Pool Characteristics, Framing Requirements,
-> sensitive-topic receptiveness without article counts) should be treated as
-> initial community estimates pending contributor validation — including via
-> `scripts/topic_trend_scan.py` to fact-check keyword presence. See
-> [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Sourced /
-> Estimated distinction.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — ergonomics is internationally practiced; HFES affiliation slightly US-anchored |
-| **Non-Western epistemology openness** | Medium — accepts when articulated in ergonomics-empirical vocabulary |
-| **Diversity topic receptiveness** | Medium-High — accessibility, aging, gender ergonomics published |
-| **Dominant theoretical tradition** | Ergonomics, human factors, human-automation interaction, applied perception, safety science; HFES-anchored mainstream applied-psychology tradition |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **applied human factors / ergonomics contribution** — automation safety, physical ergonomics, traffic/aviation safety, occupational health, or applied performance. Critical-theory or qualitative-only work misaligned.
-- **Consequences of ignoring it**: Desk reject likely outside HFES scope.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — controlled studies, field experiments, simulator studies |
-| Qualitative interviews | 2 | Rare; accepted when paired with quantitative measures |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 3 | Accepted when bridging to applied practice |
-| Mixed methods | 3 | Accepted with quant dominance |
-| Meta-analysis | 4 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 411 total in window; 0.7%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Physiological / Biomechanics | 5 | Distinctive Human Factors strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 3 article(s) found (OpenAlex keyword search, 2021-2026, 411 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Physiological / Biomechanics | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 0-1 — strict third-person scholarly register |
-| **Expected density** | None |
-| **Writing style notes** | Formal academic register; ergonomics / human-factors vocabulary; quantitative reporting standards (ANOVA, effect sizes); applied implications expected |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers from HFES (Human Factors and Ergonomics Society) network and adjacent applied-psychology communities. Strong representation of automation-safety, ergonomics, and traffic/aviation research. Common reviewer demands: "Statistical power?", "Applied implications?", "Generalizability to operational settings?". Less hospitable to design-research, critical, or qualitative framings.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Ergonomics, human factors, safety science | HFES affiliation; https://journals.sagepub.com/home/hfs |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes (very strong) |
-| **Discourse community signals (editorial board)** | International HFES network; applied-psychology programs |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Automation safety | Very High | Core topic (1,655 articles) |
-| Ergonomics / Musculoskeletal | Very High | Core topic |
-| Traffic / Aviation safety | Very High | Core topic (462 articles) |
-| Disability / Aging ergonomics | High | Strong precedent |
-| Mental health workplace | Medium |
-| Workplace stress | High |
-| AI in operations | Medium-High |
-| LGBTQ / Sex tech | Low-Untested | Outside scope |
+| Automation safety | *(pending)* | |
+| Ergonomics / Musculoskeletal | *(pending)* | |
+| Traffic / Aviation safety | *(pending)* | |
+| Disability / Aging ergonomics | *(pending)* | |
+| Mental health workplace | *(pending)* | |
+| Workplace stress | *(pending)* | |
+| AI in operations | *(pending)* | |
+| LGBTQ / Sex tech | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — lab-equipped applied research favored |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** SAGE(出版社統一政策,未見 Human Factors 期刊專屬加嚴版本): assistive AI(文法/語言潤飾)免揭露;generative AI(文獻整理、翻譯、程式碼生成、資料視覺化、圖表、程式除錯、參考文獻整理)須在 Methods 或 Acknowledgements 揭露;禁止用 AI 生成造假內容/整篇稿件/取代真實受試者訪談/生成主題分析/編輯決策或同行評審。已揭露且正當使用不會僅因此被拒稿;未揭露的不當使用可在流程任何階段導致拒稿。未找到 Human Factors 期刊自訂的加嚴版本,視為採用 SAGE 集團預設政策。
 
@@ -258,43 +233,27 @@ Reviewers from HFES (Human Factors and Ergonomics Society) network and adjacent 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside ergonomics / human factors / safety scope
-- Pure design or critical-theory pieces
-- Qualitative-only single-case studies
-- Failure to disclose AI use per Sage publisher policy
+*(pending)*
 
 ### Soft Tax
 
-Low for HFES-tradition authors. Very high for HCI design or critical work — typically requires complete restructuring with applied-ergonomics framing.
+*(pending)*
 
 ### Best Suited For
 
-- Human-automation interaction and safety studies
-- Physical ergonomics and occupational biomechanics
-- Traffic, aviation, and operational safety research
-- Applied human factors empirical work
-- Accessibility / aging ergonomics
-- Meta-analyses of safety / ergonomics literature
+*(pending)*
 
 ### Not Recommended For
 
-- HCI design provocations
-- Critical / decolonial HCI work
-- Qualitative or autoethnographic submissions
-- Pure cognitive engineering (consider IJHCS)
-- Pure social-media / digital-behavior work (consider CHB)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [International Journal of Human-Computer Studies](./international-journal-of-human-computer-studies.md) | Closer to cognitive-engineering; broader HCI scope |
-| 2 | [Behaviour and Information Technology](./behaviour-and-information-technology.md) | If the work has IT-behavior angle; mid-tier |
-| 3 | [International Journal of Human-Computer Interaction](./international-journal-of-human-computer-interaction.md) | Applied HCI; technology-adoption neighbor |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top applied-psychology venue as "too applied / too ergonomics-focused," Human Factors is often a better fit because: its scope is explicitly ergonomics × human factors; safety and automation are core topics; and HFES affiliation provides built-in audience.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -308,3 +267,4 @@ Low for HFES-tradition authors. Very high for HCI design or critical work — ty
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

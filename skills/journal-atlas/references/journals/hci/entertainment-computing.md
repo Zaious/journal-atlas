@@ -4,8 +4,9 @@
 
 # Entertainment Computing
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 1875-9521 |
 | **ISSN (Online)** | 1875-953X |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.journals.elsevier.com/entertainment-computing |
+| **URL** | https://www.sciencedirect.com/journal/entertainment-computing |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | NL |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 4 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/entertainment-computing), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per Elsevier default — varies by journal; some are double-blind) |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in the manuscript preparation process on submission ([source](https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors), read 2026-12-18) |
+| **Source URL** | https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $2900 |
+| **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/entertainment-computing), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,760 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/entertainment-computing), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Elsevier publisher pages and domain knowledge of games / entertainment HCI editorial culture (IFIP TC14 Entertainment Computing community). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium-High — game studies pluralist |
-| **Diversity topic receptiveness** | High — inclusive game design |
-| **Dominant theoretical tradition** | Entertainment computing — game design, serious games, player experience (PX), interactive entertainment, gamification, esports, game UX |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **entertainment / games contribution**.
-- **Consequences of ignoring it**: Pure HCI without games framing redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core — game user studies |
-| Qualitative interviews | 4 | Common in PX research |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
 | Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 707 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Theoretical / Conceptual | 4 | Game theory welcomed |
-| Mixed methods | 5 | Distinctive strength |
-| Meta-analysis | 3 | Welcomed |
-| Game design / Artifact | 5 | Distinctive strength |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Game design / Artifact | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — game design reflective work |
-| **Expected density** | Moderate |
-| **Writing style notes** | Elsevier games format; game design + user study reporting |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from IFIP TC14 Entertainment Computing community + ACM CHI Play overlap. Common demands: "Game design contribution?", "Player experience evidence?", "Replayable methodology?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Entertainment computing — IFIP TC14 |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | International games HCI programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Game design | Very High | Core |
-| Serious games | Very High | Core |
-| Player experience (PX) | Very High | Core |
-| Gamification | Very High | Core |
-| Esports | Very High |
-| Inclusive game design | High |
-| Violence / Mature content | Medium *(careful framing)* |
+| Game design | *(pending)* | |
+| Serious games | *(pending)* | |
+| Player experience (PX) | *(pending)* | |
+| Gamification | *(pending)* | |
+| Esports | *(pending)* | |
+| Inclusive game design | *(pending)* | |
+| Violence / Mature content | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 採 Elsevier 通用政策(非期刊專屬頁面,查無 Entertainment Computing 專屬 AI 政策頁):作者可用生成式 AI 輔助寫作(如語言潤飾、文獻綜述輔助),但須人類監督、對內容負全責、投稿時需揭露聲明;基本文法/拼字檢查免揭露;AI 不得列為作者。審稿人/編輯僅能用「不留存資料」的私有 AI 工具做語言潤飾或背景文獻搜尋,禁止將稿件內容上傳至公開 AI 工具(保密考量),且須揭露使用情形。WebSearch 摘要另指出 Entertainment Computing 目前不允許審稿人/編輯在同行評審過程使用生成式 AI,但該說法來自搜尋引擎聚合摘要,未能在期刊官方頁面(Guide for Authors 因 403 無法直接讀取)一次性核實,故信心中等。
 
@@ -257,39 +234,27 @@ Reviewers from IFIP TC14 Entertainment Computing community + ACM CHI Play overla
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure HCI without games / entertainment framing
-- AI use without disclosure per Elsevier policy
+- AI use without disclosure per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for entertainment computing tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Game design empirical research
-- Serious games / health games
-- Player experience studies
-- Gamification research
-- Esports research
-- Interactive entertainment design
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI (consider TOCHI)
-- Pure game studies humanities (consider Game Studies journal)
-- Pure psychology of games (consider Computers in Human Behavior)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [ACM CHI Play conference proceedings](../conferences/hci/acm-chi-play.md) | ACM CHI Play games HCI flagship |
-| 2 | [International Journal of Human-Computer Interaction](./international-journal-of-human-computer-interaction.md) | Broader applied HCI |
-| 3 | [Computers in Human Behavior](./computers-in-human-behavior.md) | If psychology of games angle |
-
-**Reverse direction** *(optional)*: If your paper was rejected from TOCHI as "too games-specialized," Entertainment Computing is the Elsevier IFIP TC14 home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +267,4 @@ Low for entertainment computing tradition.
 | 2026-05-16 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Elsevier publisher + IFIP TC14 Entertainment Computing editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

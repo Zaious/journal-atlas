@@ -2,8 +2,9 @@
 
 # Frontiers in Computer Science — Human-Media Interaction
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 > ℹ️ **Note**: This entry covers the **Human-Media Interaction section** of Frontiers in Computer Science. The journal as a whole has multiple sections; this entry focuses on the HCI-relevant section but uses overall journal metrics (sections share ISSN).
 
@@ -39,7 +40,7 @@
 | **Total Works** | 1282 | 2026-12-16 (OpenAlex — whole journal) |
 | **Impact Factor** | *(pending — Frontiers in CS is younger journal, IF emerging)* | |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | High (~50%+) — reflects Frontiers editorial model | |
+| **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(pending)* | |
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized, two-stage collaborative peer review — reviewers know authors' identities, but authors do not know reviewers' identities until the article is published; after an initial independent review stage, reviewers and authors interact directly in a private collaborative forum to resolve outstanding issues; handling editor's and reviewers' names are published with the accepted article |
+| **Type** | Single anonymized ([source](https://www.frontiersin.org/journals/computer-science/sections/human-media-interaction/about), read 2026-12-18) |
 | **Transferable / Cascade?** | Cross-section transfer within Frontiers family possible |
 | **Reviewer reports published?** | Yes — reviewers' names typically published with accepted articles |
 | **Typical R+R rounds** | *(pending — collaborative model, ongoing dialogue rather than discrete rounds)* |
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | Follows Frontiers publisher AI policy |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows Frontiers publisher AI policy: disclosure required; AI cannot be listed as author. |
-| **Source URL** | https://www.frontiersin.org/about/policies-and-publication-ethics |
+| **Summary** | Publisher-wide (Frontiers): a generative AI technology must not be listed as a co-author or author of a submitted manuscript ([source](https://registration-ui.frontiersin.org/guidelines/author-guidelines), read 2026-12-18) |
+| **Source URL** | https://registration-ui.frontiersin.org/guidelines/author-guidelines |
 
 ### Preprint Policy
 
@@ -99,8 +100,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | **Fully Open Access** |
-| **APC** | **$1,150 USD** (lower than Frontiers in Psychology's PSP section A-Type APC of $4,032 — Frontiers in CS is a newer, lower-APC journal) |
+| **Model** | Fully open access: free online access to all research publications ([source](https://www.frontiersin.org/journals/computer-science/sections/human-media-interaction/about), read 2026-12-18) |
+| **APC** | CHF 1,795 for A-type articles (including Original Research); CHF 1,440 for B-type articles; free for C-type articles (corrections, editorials) ([source](https://www.frontiersin.org/journals/computer-science/sections/human-media-interaction/for-authors/publishing-fees), read 2026-12-18) |
 | **Subscription submission cost** | N/A — fully OA |
 | **Currency note** | Invoices in CHF; exchange rate risk for authors |
 | **Waiver / Discount** | Low/middle-income country waivers via World Bank classification; institutional partnerships |
@@ -120,9 +121,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | A-Type, B-Type, C-Type (varies by type) |
-| **Word limit** | *(varies by article type — pending detailed verification)* |
+| **Word limit** | Original Research: maximum 12,000 words (other article types have their own maxima) ([source](https://www.frontiersin.org/journals/computer-science/sections/human-media-interaction/for-authors/article-types), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | No word limit stated; the abstract should be structured with section labelling, if applicable ([source](https://registration-ui.frontiersin.org/guidelines/author-guidelines), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(pending)* |
@@ -157,90 +158,64 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below was authored from
-> community knowledge of HCI as a field rather than journal-specific evidence
-> harvesting. Claims with cited article counts (under Subject Density, or
-> methodology receptiveness rows with numbers attached) are evidence-backed.
-> Subjective assessments (Reviewer Pool Characteristics, Framing Requirements,
-> sensitive-topic receptiveness without article counts) should be treated as
-> initial community estimates pending contributor validation — including via
-> `scripts/topic_trend_scan.py` to fact-check keyword presence. See
-> [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Sourced /
-> Estimated distinction.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — global Frontiers authorship base |
-| **Non-Western epistemology openness** | Medium-High — accommodated within Hypothesis & Theory framing |
-| **Diversity topic receptiveness** | High — Frontiers OA values inclusive scholarship |
-| **Dominant theoretical tradition** | Emerging — younger journal; HMI section anchors interaction-design, AI ethics, VR/AR work |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (article-type-specific)
-- **If yes, what kind?** Manuscripts must fit a Frontiers article type — A-Type for substantive contributions (Original Research, Hypothesis & Theory, Methods); B-Type for shorter pieces. Misalignment with article-type expectations causes editorial friction.
-- **Consequences of ignoring it**: Manuscripts re-categorized or returned for restructuring.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Common A-Type Original Research pattern |
-| Qualitative interviews | 3 | Accepted with mixed-methods or specific section openness |
-| Autoethnography | 2 | Possible in HMI section as Perspective / Opinion (B-Type) |
-| Theoretical / Conceptual | 4 | Hypothesis & Theory A-Type welcomes |
-| Mixed methods | 4 | Common |
-| Meta-analysis | 4 | 2 article(s) found (OpenAlex keyword search, 2021-2026, 972 total in window; 0.2%) — a very low rate — this count does NOT support the high rating, which remains an uncorroborated family-level estimate; note that counts measure published output, not what an editor would accept |
-| Design / Prototype | 4 | HMI section accepts |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 1 | 2 article(s) found (OpenAlex keyword search, 2021-2026, 972 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Design / Prototype | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — accepted in Perspective and Opinion pieces; less common in Original Research |
-| **Expected density** | Moderate |
-| **Writing style notes** | Formal academic register; Frontiers production system; reviewer-author interactive review style |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers from interdisciplinary CS / HMI / AI ethics communities. Younger journal with smaller specialist pool than Frontiers in Psychology. Frontiers collaborative peer review model (reviewer names typically published). Common reviewer demands depend on article type; HMI section reviewers familiar with HCI methodologies.
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Emerging — section-specific reviewer pools | https://www.frontiersin.org/journals/computer-science/editors |
-| **Reviewer competence variance** | Medium-High |
-| **Quantitative mindset bias on qualitative work?** | Mixed |
-| **Discourse community signals (editorial board)** | International, distributed Section Chiefs |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| VR / AR | Very High | Core topic (58 articles) |
-| AI ethics | Very High | Core topic (38 articles) |
-| Emotion recognition | High | Core topic (42 articles) |
-| AI in services | Very High | Core topic |
-| Accessibility | High |
-| Mental health × technology | Medium-High |
-| BDSM / Sex tech | Untested-Low |
-| Decolonial / ICT4D | Medium-High |
+| VR / AR | *(pending)* | |
+| AI ethics | *(pending)* | |
+| Emotion recognition | *(pending)* | |
+| AI in services | *(pending)* | |
+| Accessibility | *(pending)* | |
+| Mental health × technology | *(pending)* | |
+| BDSM / Sex tech | *(pending)* | |
+| Decolonial / ICT4D | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Possible — Hypothesis & Theory, Perspective, Opinion can be single-authored |
-| **Independent scholar friendliness** | Medium — APC $1,150 (lower than Frontiers in Psychology PSP $4,032); waivers available |
-| **Data transparency requirement** | Medium-High — Frontiers supports open science |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 此為 Frontiers 出版社通用政策（非本刊獨有頁面）。允許作者使用生成式 AI 協助寫作/編輯，但須在致謝（acknowledgements）中揭露所用工具之名稱、版本、模型與來源；若 AI 產生圖片或影響方法內容，須於 methods 一併說明。AI 不得列為共同作者（無法承擔文責）。作者對 AI 產出內容（含引文、參考文獻）之事實正確性與抄襲檢查負全責。出版社鼓勵（非強制）上傳 prompt 與輸出作為補充材料。因未找到本刊 for-authors 頁面單獨列出 AI 政策，判定為集團層級政策沿用到本刊，非本刊獨有頁。
 
@@ -273,42 +248,27 @@ Reviewers from interdisciplinary CS / HMI / AI ethics communities. Younger journ
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Inability to fit any Frontiers article type
-- APC inability to pay (no general waiver fund — institution / country-based)
-- Failure to disclose AI use per Frontiers policy
-- Manuscripts outside the journal's CS / HMI / AI scope
+*(pending)*
 
 ### Soft Tax
 
-Variable. For HCI-conceptual papers fitting Hypothesis & Theory: low-moderate. For longer empirical work: moderate — must articulate article-type fit clearly. APC ($1,150) lower than Frontiers in Psychology — more accessible for independent / lower-budget researchers. Currency risk (CHF-invoiced) noted but moderate compared to higher-APC journals.
+*(pending)*
 
 ### Best Suited For
 
-- HMI section: HCI papers with empirical or conceptual contribution
-- AI ethics / AI in services research
-- VR / AR user experience studies
-- Hypothesis & Theory papers proposing new HCI / CS conceptual frameworks
-- Perspective and Opinion pieces on CS / HMI trends
-- Authors needing rapid OA visibility with moderate APC
+*(pending)*
 
 ### Not Recommended For
 
-- Authors needing top-tier HCI reputation signaling exclusively (consider TOCHI, HCI journal)
-- Pure design provocations (consider ACM Interactions)
-- Authors prioritizing zero-APC paths (consider subscription HCI journals)
-- Methodologically-rigorous studies needing established-journal-prestige signaling
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [AI & Society](./ai-and-society.md) | If the piece engages AI ethics / society; Springer hybrid; broader audience |
-| 2 | [ACM Interactions](./acm-interactions.md) | If the piece is provocation / manifesto style |
-| 3 | [International Journal of Human-Computer Interaction](./international-journal-of-human-computer-interaction.md) | If the piece is applied HCI with empirical evaluation |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a more selective HCI venue, Frontiers in Computer Science HMI section is often a better fit because: it offers OA visibility with moderate APC; Hypothesis & Theory and Perspective article types open routes for non-traditional contributions; and the section-specific editorial structure provides focused review.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -323,3 +283,4 @@ Variable. For HCI-conceptual papers fitting Hypothesis & Theory: low-moderate. F
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

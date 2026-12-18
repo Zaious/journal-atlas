@@ -2,8 +2,9 @@
 
 # Proceedings of the ACM on Human-Computer Interaction — CSCW (PACM CSCW)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Proceedings-Journal
 
 ---
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 143 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *Historical only, not current*: CSCW main track ~25–36% (2013–2019; openaccept.org, verified 2026-07-20 as 24.87%–35.64%) — predates CSCW's shift to rolling/multi-round review, so not representative of the current cycle. Other PACM HCI tracks vary independently and are not officially unified: MobileHCI 2025 track ~27.2% (147 submissions, 40 accepted); ISS/ETRA-adjacent special issues ~30%. No official post-rolling-review acceptance-rate figure has been published as of this verification. | 2026-07-20 |
+| **Acceptance Rate** | 30.5% (194 of 637 submissions, 2026 cycle) — third-party (JournalCompass) ([source](https://journalcompass.com/en/conferences/cscw.html), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | CSCW track only, 2026-cycle projection (official ACM CSCW process page — not a community estimate): ~15–20% desk-rejected at first round; a further ~30% rejected at the assisted-desk-reject stage; ~50% proceed to external review | 2026-07-13 |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
+| **Time to first decision** | Roughly 2 months from initial submission to a decision, returned with the reviews ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind for CSCW track (fully anonymized submissions required — author names/affiliations/institutions and self-citations must be anonymized); journal-style multi-round review: desk reject → assisted desk reject → external review → revise-and-resubmit round. Verified 2026-07-20 via https://cscw.acm.org/2026/blog/reviewprocess.html and CSCW Call for Papers anonymization requirements. Other PACM HCI tracks (EICS / MobileHCI / ISS / CHI PLAY) may run track-specific processes — verify per track before relying on this. |
+| **Type** | Anonymous reviewing: submissions must have authors' names and affiliations removed ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at the journal's author guidelines. |
-| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
+| **Summary** | Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
+| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA (ACM Open Access available) |
-| **APC (if OA chosen)** | ~$700-2,500 (ACM Open) |
+| **Model** | Fully open access: all ACM publications, including ACM journals, are 100% open access ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 1,000 list price, USD 700 ACM/SIG member price (publisher-wide ACM open access list price for a Proceedings of the ACM article) ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles (CSCW track), presented annually at CSCW conference |
-| **Word limit** | Submission: no formal page limit; recommended ≤25 pages excluding references |
+| **Word limit** | No fixed limit; a paper shorter than 5,000 words or longer than 12,000 words is subject to additional scrutiny ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible with editor approval) |
 | **Abstract limit** | 150 words |
 | **Reference limit** | None (or generous; verify per article type) |
@@ -144,76 +145,55 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ACM SIGCHI conference family conventions (CHI / CSCW / UbiComp norms applied in proceedings-journal format). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (international rotating editors) |
-| **Non-Western epistemology openness** | Medium (HCI community internationally diverse but Western-anchored) |
-| **Diversity topic receptiveness** | Medium-High (diversity initiatives common in SIGCHI governance) |
-| **Dominant theoretical tradition** | Empirical HCI / CSCW / UbiComp; mixed-methods welcomed; design-research and critical perspectives represented |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position clear HCI contribution (empirical / artifact / methodological / theoretical)
-- **Consequences of ignoring it**: Desk reject if HCI contribution unclear; PACM journals follow CHI subcommittee review pipeline
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Family norm |
-| Qualitative interviews | 4 | 148 article(s) found (OpenAlex keyword search, 2021-2026, 2700 total in window; 5.5%) — confirms the journal publishes this at a meaningful rate |
-| Autoethnography | 3 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 5 | Family norm |
-| Meta-analysis | 3 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | 3 | 148 article(s) found (OpenAlex keyword search, 2021-2026, 2700 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 |
-| **Expected density** | Standard for ACM SIGCHI venues |
-| **Writing style notes** | ACM template; first-person used in design-research / critical sections; HCI vocabulary expected |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-ACM SIGCHI community; reviewer pipeline identical to CSCW / UbiComp conferences (PACM papers are conference papers in journal format). 3+ external reviewers + AC + meta-review.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical HCI + CSCW / UbiComp specialization | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | Low-Medium — qualitative welcomed | |
-| **Discourse community signals (editorial board)** | ACM SIGCHI community leadership | https://dl.acm.org/journal/pacmhci |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Accessibility / Disability | Very High | Family norm |
-| LGBTQ / Gender / Identity | High | Family norm |
-| AI ethics / Surveillance | High | Family norm |
-| Children / Vulnerable populations | High | Family norm |
-| Mental health | Medium-High | Family norm |
+| Accessibility / Disability | *(pending)* | |
+| LGBTQ / Gender / Identity | *(pending)* | |
+| AI ethics / Surveillance | *(pending)* | |
+| Children / Vulnerable populations | *(pending)* | |
+| Mental health | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** PACM HCI 遵循 ACM 全站的《Policy on Authorship》(2026-06 更新版),非期刊專屬政策。核心規則:生成式 AI 工具不得列名為作者;用生成式 AI 產出研究內容(非純文書處理)須揭露,作者對 AI 產出內容(含抄襲/捏造)負全責。WebSearch 摘要指出 2026-06 更新後,對『純輔助寫作』(如文法潤飾)的 AI 使用不再要求揭露,僅『用於研究本身』的 AI 使用仍須揭露——但因 ACM 官方頁面回傳 403,此更新細節僅來自 WebSearch 摘要轉述,未能直接讀取原文逐字核實,信心中等。CSCW track 額外要求投稿完全匿名化(雙盲審)。
 
@@ -249,34 +229,27 @@ ACM SIGCHI community; reviewer pipeline identical to CSCW / UbiComp conferences 
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate based on family norm; submission experience welcome to refine)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope statement.
+*(pending)*
 
 ### Best Suited For
 
-- CSCW / social computing research presented at the CSCW conference
-- Empirical studies of online communities, work collaboration, social platforms
-- Mixed-methods HCI research with rich qualitative components
-- Critical / value-sensitive design work on collaborative systems
+*(pending)*
 
 ### Not Recommended For
 
-- Pure interaction-technique demonstrations (consider UIST / DIS)
-- Cognitive psychology without CSCW angle
-- AI/ML systems papers without collaboration / human-team focus
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [ACM CSCW Conference](../conferences/hci/acm-cscw.md) | Same venue and review pipeline (PACM CSCW papers are CSCW conference papers) |
-| 2 | [ACM CHI](../conferences/hci/acm-chi.md) | Broader HCI venue; if CHI subcommittee fits better |
-| 3 | [Computer Supported Cooperative Work (CSCW)](./computer-supported-cooperative-work-cscw.md) | Springer journal peer; longer-format / retrospective CSCW papers |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -290,3 +263,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from ACM SIGCHI conference family conventions (CHI / CSCW / UbiComp norms applied in proceedings-journal format). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

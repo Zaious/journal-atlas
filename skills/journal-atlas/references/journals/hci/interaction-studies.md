@@ -2,8 +2,9 @@
 
 # Interaction Studies
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ---
 
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Benjamins default) |
+| **Type** | Peer reviewed; the review model is not stated on the journal's pages ([source](https://www.benjamins.com/catalog/is), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Benjamins default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | No — publisher-level policy (John Benjamins Author Ethics / Statement on AI), not a journal-specific page (per AI-research research pass, 2026-07-13; signal quality 2/5) |
 | **Explicit permission gate?** | Conditional — AI may not be listed as an author; no explicit author-disclosure clause found for AI-assisted writing (per AI-research research pass, 2026-07-13) |
 | **Leniency (1-5)** | 2 (per AI-research research pass, 2026-07-13) |
-| **Summary** | Publisher-level (John Benjamins) policy, not journal-specific: no AI may be listed as an author ("no Artificial Intelligence qualifies as author", per Author's Responsibilities). Reviewers explicitly barred from using generative AI (e.g. ChatGPT) to produce review reports, citing confidentiality risk. No clear clause found on whether authors must disclose AI-assisted writing. See Soft Metadata > AI-Research Notes below for full AI-research finding (signal quality: 2/5). |
-| **Source URL** | https://benjamins.com/content/authors/ethics |
+| **Summary** | Publisher-wide (John Benjamins): any GenAI use in the research or preparation of the paper should be disclosed at submission ([source](https://www.benjamins.com/content/authors/ai-policy), read 2026-12-18) |
+| **Source URL** | https://www.benjamins.com/content/authors/ai-policy |
 
 ### Preprint Policy
 
@@ -94,8 +95,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (Subscription + OA option via Benjamins Open) |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid: accepted articles can be made open access by paying an article publication charge ([source](https://www.benjamins.com/catalog/is), read 2026-12-18) |
+| **APC (if OA chosen)** | EUR 1,800 (+ VAT/tax if applicable) if open access is chosen ([source](https://www.benjamins.com/catalog/is), read 2026-12-18) |
 | **Subscription submission cost** | $0 |
 | **Read & Publish agreements** | *(pending — Benjamins has some Read & Publish deals)* |
 
@@ -106,9 +107,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, Reviews |
-| **Word limit** | *(pending)* |
+| **Word limit** | Research articles not more than 8,000 words ([source](https://www.benjamins.com/catalog/is/guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 150 words, self-contained, in English ([source](https://www.benjamins.com/catalog/is/guidelines), read 2026-12-18) |
 | **Reference limit** | No specific limit |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -143,90 +144,64 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below was authored from
-> community knowledge of HCI as a field rather than journal-specific evidence
-> harvesting. Claims with cited article counts (under Subject Density, or
-> methodology receptiveness rows with numbers attached) are evidence-backed.
-> Subjective assessments (Reviewer Pool Characteristics, Framing Requirements,
-> sensitive-topic receptiveness without article counts) should be treated as
-> initial community estimates pending contributor validation — including via
-> `scripts/topic_trend_scan.py` to fact-check keyword presence. See
-> [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Sourced /
-> Estimated distinction.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international authorship; linguistics-anchored cross-cultural communication studies |
-| **Non-Western epistemology openness** | Medium-High — language and cultural evolution work welcomes non-Western traditions |
-| **Diversity topic receptiveness** | Medium-High — gender / cultural / species diversity in interaction studies |
-| **Dominant theoretical tradition** | Social robotics (HRI), interactional linguistics, comparative cognition, animal communication, embodied cognition, semiotic studies |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes
-- **If yes, what kind?** Manuscripts must engage **interaction as a phenomenon across species, modalities, or technological systems**. Pure HCI usability or pure cognitive psychology misaligned; pure linguistics also misaligned without interactional anchor.
-- **Consequences of ignoring it**: Desk reject likely outside HRI / linguistics / comparative-cognition scope.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Common — controlled HRI studies, linguistic experiments |
-| Qualitative interviews | 4 | Welcomed in interactional-sociolinguistics tradition |
-| Autoethnography | 2 | Rare; possible in linguistic-anthropology work |
-| Theoretical / Conceptual | 4 | Welcomed when bridging interaction theory |
-| Mixed methods | 4 | Common |
-| Conversation analysis | 5 | Distinctive strength — interactional-linguistics tradition |
-| Comparative / Cross-species | 5 | Distinctive Interaction Studies strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Conversation analysis | *(pending)* | |
+| Comparative / Cross-species | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person scholarly register; first-person in linguistic-anthropology positioning |
-| **Expected density** | Low-moderate |
-| **Writing style notes** | Formal academic register; comfortable with linguistics / HRI / comparative-cognition vocabulary; Benjamins format conventions |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers from social-robotics (HRI), interactional-linguistics, comparative-cognition, and animal-communication communities. Small, specialized reviewer pool reflecting the niche-crossover scope. Common reviewer demands: "Theoretical contribution to interaction studies?", "Cross-domain comparability?", "Engagement with interactional canon?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | HRI, interactional linguistics, comparative cognition | https://benjamins.com/catalog/is |
-| **Reviewer competence variance** | Medium — depth in specialty high; cross-domain bridging variable |
-| **Quantitative mindset bias on qualitative work?** | No — methodologically pluralistic |
-| **Discourse community signals (editorial board)** | International linguistics + HRI + cognitive-science programs |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Social robotics / HRI | Very High | Core topic (127 articles) |
-| Animal cognition / communication | Very High | Core topic (79 articles) |
-| Language evolution / Cultural | Very High | Core topic (93 articles) |
-| Disability / Communication | High | Adjacent precedent |
-| AI ethics × interaction | Medium-High |
-| Mental health interaction | Medium |
-| BDSM / Sex tech | Untested-Low |
-| Gender × communication | Medium-High |
+| Social robotics / HRI | *(pending)* | |
+| Animal cognition / communication | *(pending)* | |
+| Language evolution / Cultural | *(pending)* | |
+| Disability / Communication | *(pending)* | |
+| AI ethics × interaction | *(pending)* | |
+| Mental health interaction | *(pending)* | |
+| BDSM / Sex tech | *(pending)* | |
+| Gender × communication | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work; IACUC standards for animal work |
-| **Single-author acceptance** | Possible for theoretical / linguistic-analysis work |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium — transcript / corpus sharing increasingly expected |
-| **OPSEC compatibility** | Medium — interactional data pseudonymization standard |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **1/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **1/5**.
 
 **AI-research finding (policy):** 發布者(John Benjamins)層級政策,非期刊專屬頁面。明文:任何 AI 不得列為作者("no Artificial Intelligence qualifies as author"),此為 Author's Responsibilities 段落明載。審稿人明文禁止使用生成式 AI(如 ChatGPT)產生審稿意見,理由是上傳稿件內容到 AI 訓練/知識庫會破壞保密義務(此句取自搜尋引擎擷取之政策摘要,非逐字引用原文,原始頁面 'Statement on Artificial Intelligence' 完整章節內容因頁面渲染/交互限制未能直接讀取全文,僅讀到導覽錨點與旁註 '► See our statement on AI use')。未查到作者撰寫論文時使用生成式 AI 輔助寫作是否需要揭露的明確條款,故 permission_gate 標記為 conditional 且信心不高。
 
@@ -262,42 +237,27 @@ Reviewers from social-robotics (HRI), interactional-linguistics, comparative-cog
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts outside HRI / linguistics / comparative-cognition scope
-- Pure usability HCI without interaction-theory framing
-- Pure cognitive psychology without interactional anchor
-- Failure to disclose AI use per Benjamins policy
+- Failure to disclose AI use per John Benjamins policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for niche-specialty researchers. Moderate for mainstream HCI authors — requires recasting through interaction-as-phenomenon framing. Benjamins is a smaller publisher; readership niche.
+*(pending)*
 
 ### Best Suited For
 
-- Social robotics and HRI empirical / theoretical work
-- Interactional linguistics and conversation analysis
-- Comparative cognition and animal communication studies
-- Language and cultural evolution research
-- Action observation and synchronization studies
-- Cross-species / cross-modal interaction theory
+*(pending)*
 
 ### Not Recommended For
 
-- Mainstream HCI usability papers (consider TOCHI, HCI journal)
-- Pure cognitive psychology
-- Pure design provocations
-- Authors needing top-tier broad-HCI reputation signaling
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [AI & Society](./ai-and-society.md) | If the HRI / robot-ethics angle is foregrounded; broader audience |
-| 2 | [Frontiers in Computer Science](./frontiers-in-computer-science.md) | OA alternative; HMI section accommodates HRI work |
-| 3 | [International Journal of Human-Computer Studies](./international-journal-of-human-computer-studies.md) | If the work has cognitive-engineering angle within HRI |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a mainstream cognitive-science or HCI venue as "too specialized / too HRI-focused," Interaction Studies is often a better fit because: it specifically welcomes HRI, linguistics, and comparative-cognition crossover; small specialty community provides focused review; and its niche identity rewards depth over breadth.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -309,3 +269,4 @@ Low for niche-specialty researchers. Moderate for mainstream HCI authors — req
 | 2026-05-13 | Initial entry — Schema v1.2 from inception. Specialty journal at HRI/linguistics/cognitive science crossover. Multiple fields flagged pending due to less-documented publisher (Benjamins). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |

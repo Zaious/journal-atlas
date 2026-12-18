@@ -4,8 +4,9 @@
 
 # Multimodal Technologies and Interaction
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-18
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -17,10 +18,10 @@
 | **Abbreviation** | *(fill manually)* |
 | **Venue type** | Journal |
 | **Publisher** | Multidisciplinary Digital Publishing Institute |
-| **ISSN (Print)** | 2414-4088 |
-| **ISSN (Online)** |  |
+| **ISSN (Print)** | None stated; the journal gives a single ISSN, 2414-4088 ([source](https://www.mdpi.com/journal/mti/about), read 2026-12-18) |
+| **ISSN (Online)** | 2414-4088 ([source](https://www.mdpi.com/journal/mti/about), read 2026-12-18) |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.mdpi.com/journal/mti |
+| **URL** | https://www.mdpi.com/journal/mti |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | CH |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~21.7 days (median) | MDPI self-reported stat (H2 2025); publisher-level figure, not journal-specific first-party verification; signal_quality 1/5 |
+| **Time to first decision** | About 22.8 days (median, submission to first decision, papers published in the first half of 2026) ([source](https://www.mdpi.com/journal/MTI), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per MDPI default) |
+| **Type** | Single-anonymized (single-blind): reviewers are aware of the authors' identities ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (MDPI default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows MDPI publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Follows MDPI publisher AI policy: disclosure required; AI cannot be listed as author. |
+| **Summary** | Publisher-wide (MDPI): authors are expected to declare all use of AI tools (generative and others) during the conduct and reporting of the research in the manuscript ([source](https://www.mdpi.com/ethics), read 2026-12-18) |
 | **Source URL** | https://www.mdpi.com/ethics |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | $1732 |
+| **Model** | Fully open access (CC BY) ([source](https://www.mdpi.com/journal/mti/about), read 2026-12-18) |
+| **APC (if OA chosen)** | CHF 1,800 ([source](https://www.mdpi.com/journal/mti/special_issues/Speech_Based_Interaction), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No restriction on the maximum length of papers ([source](https://www.mdpi.com/journal/mti/about), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | About 200 words maximum ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from MDPI publisher pages and domain knowledge of multimodal HCI / VR / AR editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-18)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Low |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Multimodal interaction — VR / AR, gesture, voice, haptic, multimodal sensing, embodied interaction, immersive media |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **multimodal interaction technology contribution**.
-- **Consequences of ignoring it**: Pure HCI without multimodal angle redirected.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 3 | Common in UX studies |
-| Autoethnography | 1 | Rare |
-| Theoretical / Conceptual | 3 | With system contribution |
-| Mixed methods | 4 | Common |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 581 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| System + user study | 5 | Distinctive strength |
+| System + user study | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — formal |
-| **Expected density** | Low |
-| **Writing style notes** | MDPI OA format; multimodal vocabulary |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from VR/AR + multimodal HCI community. MDPI OA fast publication. Common demands: "System novelty?", "User experience evidence?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Multimodal interaction — VR/AR HCI |
-| **Reviewer competence variance** | Medium-High |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | International multimodal HCI programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| VR / AR / XR | Very High | Core |
-| Gesture interaction | Very High | Core |
-| Voice / Speech interaction | Very High | Core |
-| Haptics | Very High | Core |
-| Multimodal sensing | Very High | Core |
-| Embodied interaction | Very High | Core |
+| VR / AR / XR | *(pending)* | |
+| Gesture interaction | *(pending)* | |
+| Voice / Speech interaction | *(pending)* | |
+| Haptics | *(pending)* | |
+| Multimodal sensing | *(pending)* | |
+| Embodied interaction | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為MDPI出版社統一政策，非期刊專屬條款（MTI官網未見額外加碼規定）。事實：(1) 生成式AI/LLM不得列為作者；(2) 若作者使用ChatGPT等工具產生內容，須在Materials & Methods章節揭露並說明使用方式；(3) 僅做基礎語言潤飾（文法/標點/格式）則免揭露；(4) 審稿人被禁止將稿件全文/部分內容、圖表上傳至任何GenAI工具（保密政策）。屬有條件放行（disclosure gate），非全面禁止也非完全開放，故評leniency 3/5。因是通用出版社政策而非本刊獨有立場，且mdpi.com/ethics原頁因反爬蟲機制回傳403無法直接一手截取，資訊透過WebSearch摘要交叉比對取得，signal_quality定為2（政策頁/範疇層級，非期刊獨有一手資料）。
 
@@ -255,39 +232,27 @@ Reviewers from VR/AR + multimodal HCI community. MDPI OA fast publication. Commo
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-18. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure HCI without multimodal angle
-- AI use without disclosure per MDPI policy
+- AI use without disclosure per MDPI policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low. MDPI APC required. Fast publication cycle.
+*(pending)*
 
 ### Best Suited For
 
-- VR / AR / XR user research
-- Gesture interaction studies
-- Voice / speech UX
-- Haptic interaction
-- Multimodal sensing applications
-- Embodied interaction research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure HCI (consider TOCHI)
-- Pure ML (consider NeurIPS, ICML)
-- Authors needing high-prestige signaling exclusively (MDPI reputation considerations)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Entertainment Computing](./entertainment-computing.md) | If gaming/entertainment focus; Elsevier |
-| 2 | [Personal and Ubiquitous Computing](./personal-and-ubiquitous-computing.md) | Springer ubicomp peer |
-| 3 | [ACM Transactions on Computer-Human Interaction](./acm-transactions-on-computer-human-interaction.md) | ACM SIGCHI |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a high-IF HCI venue, MTI offers a fast OA alternative — but authors should consider MDPI reputation factors.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +267,4 @@ Low. MDPI APC required. Fast publication cycle.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from MDPI publisher + multimodal HCI / VR-AR editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
