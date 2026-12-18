@@ -76,8 +76,9 @@ export const LAYOUT: Record<Lang, LayoutText> = {
           <a href={SITE.license.codeUrl} target="_blank" rel="noreferrer">
             {SITE.license.code}
           </a>
-          . The site sets no cookies and loads no ads, analytics or third-party
-          scripts.
+          . The site sets no cookies and shows no ads; the only third-party script
+          is Cloudflare Web Analytics (cookie-free page-view totals; see{" "}
+          <a href={localePath(lang, "/privacy/")}>Privacy</a>).
         </p>
       </>
     ),
@@ -128,7 +129,7 @@ export const LAYOUT: Record<Lang, LayoutText> = {
           <a href={SITE.license.codeUrl} target="_blank" rel="noreferrer">
             {SITE.license.code}
           </a>
-          。本站不設 cookie，也不載入廣告、分析或第三方腳本。
+          。本站不設 cookie、沒有廣告；唯一的第三方腳本是 Cloudflare Web Analytics（不設 cookie 的頁面瀏覽彙總，見<a href={localePath(lang, "/privacy/")}>隱私</a>）。
         </p>
         <p className="translation-note">中文為英文原文的翻譯，兩者有出入時以英文為準。</p>
       </>

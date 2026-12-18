@@ -87,8 +87,8 @@ function SiteHeader({ page }: { page: PageMeta }) {
  * (locales/layout.tsx).
  *
  * What it asserts is limited to what the build can check: no ads, no cookies,
- * no analytics (scripts/check-site.mjs fails on a third-party script or on
- * storage APIs in src/), the licences from LICENSE and LICENSE-CODE, and a
+ * no third-party script but the Cloudflare Web Analytics beacon
+ * (scripts/check-site.mjs fails on any other, and on storage APIs in src/), the licences from LICENSE and LICENSE-CODE, and a
  * non-endorsement line for the venues and data providers the site names.
  */
 function SiteFooter({ page }: { page: PageMeta }) {

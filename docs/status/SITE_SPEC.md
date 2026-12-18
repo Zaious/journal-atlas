@@ -310,12 +310,15 @@ Written up here, not decided or built.
   contributors, recorded 2026-11-23) and `/api/usage`.
 - **Frontend: live, built from the same `main`.** Both went out together so the
   pages and the API use the same tier names.
-- **Cloudflare Web Analytics stays on** (maintainer, 2026-11-24). Cloudflare
-  injects its beacon into browser requests; the CSP (`script-src 'self'`)
-  blocks it, so nothing loads and the footer's "loads no analytics" stays true.
-  `scripts/smoke.mjs` reports that one line as **EXPECTED**, not as a pass and
-  not hidden, and only while the beacon is the sole third-party script and the
-  CSP still blocks it; anything else is a failure.
+- **Cloudflare Web Analytics is on and loads** (maintainer, 2026-12-19,
+  replacing the 2026-11-24 "on but blocked by the CSP" state). Cloudflare
+  injects its beacon into browser requests; the CSP allows
+  `https://static.cloudflareinsights.com` (script) and
+  `https://cloudflareinsights.com` (connect) and no other third party. The
+  footer and the Privacy page (EN and zh-Hant) say so. `scripts/check-site.mjs`
+  allows that one beacon tag and still fails on any other third-party resource
+  or analytics code; `scripts/smoke.mjs` checks the served page has no other
+  third-party script and the CSP names exactly those two hosts.
 - **Topic vocabulary gate.** The committed `topic_vocabulary.json` was 155
   topics short of the corpus (second time; the first was 2026-09-03), which also
   made the deploy record a "-dirty" version. It was regenerated, and

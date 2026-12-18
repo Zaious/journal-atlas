@@ -150,6 +150,12 @@ const ENTRY_FORBIDDEN = /human[- ]verified|expert[- ]reviewed|verified by (a |an
 /** English-only generated pages every language may link to (site.ts JOURNALS_PATH). */
 const EN_ONLY_PREFIX = "/journals/";
 const THIRD_PARTY_CODE = /adsbygoogle|googlesyndication|doubleclick|posthog|gtag\(|google-analytics|googletagmanager|cloudflareinsights|plausible\.io|hotjar|mixpanel/i;
+// The one third-party script allowed (maintainer, 2026-12-19): the Cloudflare
+// Web Analytics beacon. Cloudflare injects it at the edge, so dist/ normally
+// has none; if a page ever carries it, only this exact tag shape passes, and
+// every other third-party resource or analytics code still fails the build.
+const ALLOWED_BEACON = /<script\b[^>]*\bsrc="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js[^"]*"[^>]*>(?:<\/script>)?/g;
+const withoutBeacon = (html) => html.replace(ALLOWED_BEACON, "");
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}/;
 
 function pageFile(page) {
@@ -229,7 +235,7 @@ async function checkPages({ PAGES, SITE, absoluteUrl, LANG_TAG, LANGS, DEFAULT_L
     need(!/<script(?![^>]*type="application\/ld\+json")(?![^>]*\ssrc=)[^>]*>/.test(html), "inline <script> (the CSP blocks it)");
     need(!/<style[\s>]/.test(html) && !/\sstyle="/.test(html), "inline style (the CSP blocks it)");
     // No third-party resource: every script, stylesheet, image or icon is same-origin.
-    for (const [tag] of html.matchAll(/<(?:script|img|iframe|source|link)\b[^>]*>/g)) {
+    for (const [tag] of withoutBeacon(html).matchAll(/<(?:script|img|iframe|source|link)\b[^>]*>/g)) {
       const rel = tag.match(/rel="([^"]*)"/)?.[1] ?? "";
       if (tag.startsWith("<link") && /canonical|alternate/.test(rel)) continue;
       const ref = tag.match(/\b(?:src|href)="(https?:)?\/\/[^"]*"/);
@@ -237,7 +243,7 @@ async function checkPages({ PAGES, SITE, absoluteUrl, LANG_TAG, LANGS, DEFAULT_L
     }
 
     const text = textOf(html);
-    need(!THIRD_PARTY_CODE.test(html), "analytics or ad code found (a decision for the maintainer, see SITE_SPEC.md part 3)");
+    need(!THIRD_PARTY_CODE.test(withoutBeacon(html)), "analytics or ad code found (a decision for the maintainer, see SITE_SPEC.md part 3)");
     // Both rules apply to every page: an English phrase can sit in a Chinese
     // page (a quoted term) and the other way round.
     need(!FORBIDDEN_CLAIMS.test(text), `wording claims human verification: "${text.match(FORBIDDEN_CLAIMS)?.[0]}"`);
@@ -378,7 +384,7 @@ async function checkGenerated({ PAGES, absoluteUrl }, generated) {
       if (tag.startsWith("<link") && /canonical|alternate/.test(rel)) continue;
       if (/\b(?:src|href)="(https?:)?\/\/[^"]*"/.test(tag)) fail(where, `third-party resource: ${tag.slice(0, 120)}`);
     }
-    need(!THIRD_PARTY_CODE.test(html), "analytics or ad code found");
+    need(!THIRD_PARTY_CODE.test(withoutBeacon(html)), "analytics or ad code found");
     // Entry text sits in elements marked entry-source-text (the facts list,
     // the entry, the provenance note); everything else is the site's own words.
     const sourceParts = [...html.matchAll(/<(article|dl|div)\b[^>]*class="[^"]*\bentry-source-text\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2]);
@@ -519,8 +525,8 @@ async function checkWorker({ SITE }, js) {
   const home = await get("/");
   const csp = home.headers.get("content-security-policy") ?? "";
   need("/", home.status === 200, `status ${home.status}`);
-  need("/", /default-src 'self'/.test(csp) && /script-src 'self'(;|$)/.test(csp) && !/unsafe-/.test(csp), "CSP is missing or allows unsafe-inline/eval");
-  need("/", csp.includes(`connect-src 'self' ${SITE.apiUrl}`), "CSP connect-src does not name the API origin");
+  need("/", /default-src 'self'/.test(csp) && /script-src 'self' https:\/\/static\.cloudflareinsights\.com(;|$)/.test(csp) && !/unsafe-/.test(csp), "CSP is missing, allows unsafe-inline/eval, or allows a script host other than the Cloudflare beacon");
+  need("/", csp.includes(`connect-src 'self' ${SITE.apiUrl} https://cloudflareinsights.com`), "CSP connect-src does not name exactly the API origin and the beacon's report host");
   need("/", /frame-ancestors 'none'/.test(csp) && /object-src 'none'/.test(csp), "CSP lacks frame-ancestors/object-src 'none'");
   need("/", /max-age=31536000/.test(home.headers.get("strict-transport-security") ?? ""), "no HSTS");
   need("/", home.headers.get("x-content-type-options") === "nosniff", "no nosniff");
