@@ -2,8 +2,9 @@
 
 # Neuroscience of Consciousness
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Conflicting figures reported: publisher's Journal Policies page states an average of ~6 weeks to first decision; multiple Chinese aggregator sites (ablesci / fabiao, possibly same underlying database) report ~19 weeks. SciRev shows 0 reviewer submissions, so neither figure is independently corroborated. | |
+| **Time to first decision** | 35 days (median, submission to first decision, 2025) ([source](https://academic.oup.com/nc/pages/About), read 2026-12-18) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | Special issue: Is There More to Consciousness Than Computation? (deadline 28 February 2027) ([source](https://academic.oup.com/nc), read 2026-12-19) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher) |
+| **Type** | Single-anonymized: authors' identities are known to the editors and reviewers ([source](https://academic.oup.com/nc/pages/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://academic.oup.com/journals/pages/authors/preparing_your_manuscript/ai-policy |
+| **Summary** | Journal's own: AI use must be disclosed in cover letters to the editors and in the Methods or Acknowledgements section ([source](https://academic.oup.com/nc/pages/author-guidelines), read 2026-12-18) |
+| **Source URL** | https://academic.oup.com/nc/pages/author-guidelines |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full Open Access |
-| **APC (if OA chosen)** | ~$2,950 |
+| **Model** | Fully open access ([source](https://academic.oup.com/nc/pages/journal_policies), read 2026-12-18) |
+| **APC (if OA chosen)** | $2,364 (CC BY or CC BY-NC licence) ([source](https://academic.oup.com/nc/pages/journal_policies), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, Reviews, Opinions, Tools and Methods |
-| **Word limit** | ~8,000 (Research); ~3,000 (Opinion) |
+| **Word limit** | Research Articles 9,000 words; Review Articles 10,000; Rapid Communications 3,000; Registered Reports 7,000 (stage 1) / 9,000 (stage 2); Methods/Resources 7,000; Spotlight Commentaries 1,500; Perspectives 3,000 ([source](https://academic.oup.com/nc/pages/author-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 250 words |
+| **Abstract limit** | Suggested maximum 250 words (Research, Review, Rapid Communications); Spotlight Commentaries 100 words ([source](https://academic.oup.com/nc/pages/author-guidelines), read 2026-12-18) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,75 +145,54 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from neuroscience / cognitive-neuroscience family conventions (Cerebral Cortex / NeuroImage / J Cog Neurosci norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High |
-| **Non-Western epistemology openness** | Low-Medium |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical cognitive / clinical neuroscience with strong methodological rigor |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear neuroscience contribution required; behavioral psychology without neural measures less competitive
-- **Consequences of ignoring it**: Reviewer scrutiny on methodology (sample size, multiple comparisons, replication); statistical rigor expected
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 1 | Family norm |
-| Autoethnography | 0 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 2 | Family norm |
-| Meta-analysis | 4 | 1 article(s) found (OpenAlex keyword search, 2021-2026, 205 total in window; 0.5%) — a very low rate — this count does NOT support the high rating, which remains an uncorroborated family-level estimate; note that counts measure published output, not what an editor would accept |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 1 | 1 article(s) found (OpenAlex keyword search, 2021-2026, 205 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Low — formal scientific prose |
-| **Writing style notes** | Standard neuroscience paper; extensive methods (especially imaging analysis pipelines); LaTeX or Word |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Cognitive / clinical neuroscience community. Reviewer expectations: rigorous methodology, appropriate statistical thresholds, multiple-comparisons correction, replication or pre-registration where feasible.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical cognitive / clinical neuroscience | Family norm |
-| **Reviewer competence variance** | Low-Medium | |
-| **Quantitative mindset bias on qualitative work?** | Very High | |
-| **Discourse community signals (editorial board)** | Neuroscience research community leadership | https://academic.oup.com/nc |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human-subjects neuroimaging | Hard gate (IRB + consent) | Family norm |
-| Clinical populations / vulnerable groups | Heightened consent / ethical scrutiny | Family norm |
-| Reproducibility / Open data | High (BIDS / OpenNeuro encouraged) | Family norm |
-| Pre-registration | Increasingly expected | Family norm |
+| Human-subjects neuroimaging | *(pending)* | |
+| Clinical populations / vulnerable groups | *(pending)* | |
+| Reproducibility / Open data | *(pending)* | |
+| Pre-registration | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low (imaging infrastructure required) |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 期刊層級(非泛用OUP頁面,OUP通用AI政策頁面WebFetch兩次均無法取得實質內容,可能受JS渲染阻擋)。Author Guidelines明確要求:若使用AI輔助工具需在投稿信與正文Methods或Acknowledgements中揭露;AI工具不得列為作者,期刊會篩查作者列表中的AI具名情形;依循COPE「Authorship and AI」立場聲明處理AI相關作者資格爭議。未見「完全禁止」或「完全開放不需揭露」的字眼,屬於「允許但需揭露」的中等寬容度,故列3分。未找到journal-specific的獨立AI政策頁(即非套用OUP集團模板的證據),故信心非滿分。
 
@@ -251,34 +231,27 @@ Cognitive / clinical neuroscience community. Reviewer expectations: rigorous met
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Consciousness research with rigorous neuroscience grounding
-- Theoretical models of consciousness (IIT / GWT / HOT)
-- Empirical studies of NCCs (neural correlates of consciousness)
-- Authors committed to ASSC community framing
+*(pending)*
 
 ### Not Recommended For
 
-- Pure philosophy of mind without empirical or computational content
-- General cognitive neuroscience without consciousness specificity
-- Speculative work without theoretical or methodological rigor
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Consciousness and Cognition](./consciousness-and-cognition.md) | Elsevier consciousness-research peer journal |
-| 2 | [Phenomenology and the Cognitive Sciences](../psychology/phenomenology-and-the-cognitive-sciences.md) | Springer phenomenology + 4E cognition peer |
-| 3 | *(Frontiers in Consciousness Research — community contribution welcome)* | Frontiers OA section |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -291,3 +264,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from neuroscience / cognitive-neuroscience family conventions (Cerebral Cortex / NeuroImage / J Cog Neurosci norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

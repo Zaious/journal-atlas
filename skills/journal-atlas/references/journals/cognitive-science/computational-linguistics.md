@@ -4,8 +4,9 @@
 
 # Computational Linguistics
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0891-2017 |
 | **ISSN (Online)** | 1530-9312 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://mitpress.mit.edu/catalog/item/default.asp?ttype=4&tid=10 |
+| **URL** | https://cljournal.org/index.php/cljournal |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 156 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 24% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/computational-linguistics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 33.50 | 2026-12-16 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 16.5 days (average time to first decision; 55.0 days excluding desk rejections) ([source](https://cljournal.org/index.php/cljournal), read 2026-12-18) | |
 | **Time to first review** | ~6.5 weeks (~1.5 months) | SciRev (n=1 review only) — anecdotal, extremely low sample size, not representative (AI-research signal_quality 1/5) |
 | **Time to acceptance (total)** | ~3 months (avg. 2 review rounds) | SciRev (n=1 review only) — anecdotal, extremely low sample size, not representative (AI-research signal_quality 1/5) |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 348 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No open call: the special-issue deadline was 11 December 2026 ([source](https://cljournal.org/index.php/cljournal), read 2026-12-18) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized (NOT double-blind) — author names/affiliations are known to the editorial board and reviewers; reviewer identities are not disclosed to authors. This diverges from the ACL conference-track default of double-anonymized review. (Source: journal's own submissions page, https://cljournal.org/submissions.html — verified 2026-07-20: "Computational Linguistics does not do double-blind review: authorship of submissions is known to the editorial board and the reviewers.") |
+| **Type** | Single-blind ([source](https://cljournal.org/index.php/cljournal/about/submissions), read 2026-12-19) |
 | **Transferable / Cascade?** | ACL Rolling Review supports cross-venue transfer |
 | **Reviewer reports published?** | No |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows ACL publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows ACL AI policy: disclosure required for AI use; AI cannot be listed as author. |
-| **Source URL** | https://www.aclweb.org/portal/ |
+| **Summary** | Society-wide (ACL Policy on Publication Ethics): any use of generative AI tools to create content must be fully disclosed in the Acknowledgements section ([source](https://www.aclweb.org/adminwiki/images/archive/f/fe/20240618043944!ACL_Publication_Ethics_Policy.pdf), read 2026-12-18) |
+| **Source URL** | https://www.aclweb.org/adminwiki/images/archive/f/fe/20240618043944!ACL_Publication_Ethics_Policy.pdf |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Fully open access, free to read ([source](https://cljournal.org/index.php/cljournal/about), read 2026-12-18) |
+| **APC (if OA chosen)** | None: no submission, processing or publication fees ([source](https://cljournal.org/index.php/cljournal/about/submissions), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Long Papers typically up to 40 pages of main text; Short Papers typically up to 20 pages (final version up to 25) (stated in pages) ([source](https://cljournal.org/index.php/cljournal/about/submissions), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | 150–250 words, per the journal's style guide (a page last modified 9 July 2013, now offline; archived copy of 14 May 2026); the current submissions page asks only for an abstract in English ([archived style guide](https://web.archive.org/web/20260514/https://www.cljournal.org/style_guide_general.html); [submissions page](https://cljournal.org/index.php/cljournal/about/submissions), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,57 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from MIT Press publisher pages and domain knowledge of ACL (Association for Computational Linguistics) editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international NLP authorship |
-| **Non-Western epistemology openness** | Medium — multilingual NLP welcomes diverse languages |
-| **Diversity topic receptiveness** | Medium — low-resource languages, multilingual fairness |
-| **Dominant theoretical tradition** | Computational linguistics — formal linguistics + NLP, syntax / semantics / pragmatics computational treatment, multilingual NLP, LLM linguistic analysis |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (very strong)
-- **If yes, what kind?** Manuscripts must demonstrate **substantial computational linguistics contribution** — ACL flagship venue. Pure ML without linguistic insight redirected.
-- **Consequences of ignoring it**: Pure ML / engineering NLP redirected to ACL conferences or TACL.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 4 | Formal linguistic theory welcomed |
-| Mixed methods | 1 | Outside scope |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 200 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Formal / Computational models | 5 | Distinctive strength |
+| Formal / Computational models | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — formal academic register |
-| **Expected density** | Low |
-| **Writing style notes** | MIT Press CL format; ACL conventions; mathematical notation; benchmark reporting |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from ACL community — senior NLP researchers. Common demands: "Linguistic insight beyond benchmark performance?", "Theoretical contribution?", "Reproducibility?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Computational linguistics — ACL flagship |
-| **Reviewer competence variance** | Low |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | ACL international leadership |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Formal linguistics × NLP | Very High | Core |
-| Multilingual NLP | Very High | Core |
-| LLM linguistic analysis | Very High | Hot topic |
-| Low-resource languages | High |
-| NLP fairness / bias | High |
-| Semantic parsing | Very High |
+| Formal linguistics × NLP | *(pending)* | |
+| Multilingual NLP | *(pending)* | |
+| LLM linguistic analysis | *(pending)* | |
+| Low-resource languages | *(pending)* | |
+| NLP fairness / bias | *(pending)* | |
+| Semantic parsing | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-annotation work |
-| **Single-author acceptance** | Possible for theoretical work |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Very High — code + data + benchmark expected |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** No AI/LLM-specific policy text found on the Computational Linguistics journal's own submissions pages (cljournal.org/submissions.html, submissions.cljournal.org) as of 2026-07-13 — confirmed by direct fetch, no mention of AI, ChatGPT, or generative AI. CL is published for the Association for Computational Linguistics (ACL), whose 2024 ACL Policy on Publication Ethics states authors must disclose use of AI writing assistants/LLMs; generative AI cannot be listed as an author. The ACL 2023 conference-specific policy (a precursor, for ACL conferences not necessarily CL journal) explicitly said the AI-use question 'is not meant for automatic desk-rejections' — case-by-case, not gated. Because none of this is confirmed as CL-journal-specific (it is org-level ACL policy of uncertain direct applicability to the journal), leniency/gate are inferred, not journal-confirmed.
 
@@ -256,40 +233,27 @@ Reviewers from ACL community — senior NLP researchers. Common demands: "Lingui
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure ML / engineering NLP without linguistic insight
-- AI use without disclosure per MIT Press policy
-- No reproducibility (code + data sharing)
+- Generative-AI content without disclosure per the ACL publication-ethics policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for ACL-tradition computational linguistics authors.
+*(pending)*
 
 ### Best Suited For
 
-- Formal computational linguistics
-- Multilingual NLP research
-- LLM linguistic analysis
-- Semantic parsing / discourse processing
-- Low-resource language NLP
-- Linguistically-motivated NLP method advances
+*(pending)*
 
 ### Not Recommended For
 
-- Pure ML benchmarking without linguistic insight
-- Pure NLP applications (consider TACL, ACL conferences)
-- Pure HCI dialogue systems (consider TOCHI)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [TACL — Transactions of ACL](./transactions-of-acl.md) | ACL OA peer venue |
-| 2 | [ACL](../conferences/nlp/acl.md) / [EMNLP](../conferences/nlp/emnlp.md) / [NAACL proceedings](../conferences/nlp/naacl.md) | ACL conference venues |
-| 3 | [Cognition](./cognition.md) | If cognitive-linguistic theoretical contribution |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top general ML venue as "too linguistic," Computational Linguistics is the ACL flagship home for formal CL.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -304,3 +268,4 @@ Low for ACL-tradition computational linguistics authors.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from MIT Press publisher + ACL computational linguistics editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

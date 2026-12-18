@@ -2,8 +2,9 @@
 
 # ACM ASSETS (Conference on Computers and Accessibility)
 
-> **Last verified**: 2026-05-17
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-18–2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
 
 ---
@@ -17,9 +18,9 @@
 | **Publisher** | Association for Computing Machinery (ACM) |
 | **ISSN (Print)** | *(N/A — conference proceedings)* |
 | **ISSN (Online)** | *(N/A)* |
-| **Series ID** | ACM Digital Library / SIGACCESS Proceedings series |
+| **Series ID** | ISBN 979-8-4007-2521-0 (ASSETS '26 proceedings) ([source](https://dl.acm.org/doi/proceedings/10.1145/3797867), read 2026-12-19) |
 | **Founded** | 1994 |
-| **URL** | https://assets24.sigaccess.org/ |
+| **URL** | https://assets26.sigaccess.org/ |
 | **Author / Submission Guidelines** | https://assets24.sigaccess.org/cfp_papers.html |
 | **Society / Association** | ACM SIGACCESS |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
@@ -36,7 +37,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | ~25-30% (2023-2024) | 2026-05-17 |
+| **Acceptance Rate** | 30% (184 of 622 submissions; ASSETS '26 paper acceptance rate, ACM Digital Library) ([source](https://dl.acm.org/doi/proceedings/10.1145/3797867), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -44,9 +45,9 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~12 weeks (notification) | |
+| **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(see Submission Cycle)* | |
-| **Time to acceptance (total)** | ~12 weeks | |
+| **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | ~6 weeks after notification (camera-ready) | |
 
 ### Publication Frequency
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind |
+| **Type** | Double-anonymous; three PC members review each paper, one of them as lead reviewer ([source](https://assets26.sigaccess.org/updates.html), read 2026-12-18) |
 | **Transferable / Cascade?** | *(typical: no transfer; new submission required)* |
 | **Reviewer reports published?** | No (typical conference) |
 | **Typical R+R rounds** | Single decision per submission cycle |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | Yes — society/conference disclosure policies (2023+) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing requires acknowledgment; AI listed as author prohibited; verify per-year CFP. |
-| **Source URL** | https://assets24.sigaccess.org/ |
+| **Summary** | Publisher-wide (ACM Policy on Authorship): generative AI tools cannot be listed as authors on ACM works ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
+| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
 
 ### Preprint Policy
 
@@ -94,7 +95,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Conference-specific (ACM: hybrid OA; IEEE: hybrid OA) |
+| **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(varies by year; ACM Open Access ~$700-2500)* |
 | **Read & Publish agreements** | Publisher-level TAP/OA agreements |
 
@@ -105,7 +106,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, doctoral consortium |
-| **Word limit** | 8 pages (Technical Papers) + unlimited references |
+| **Word limit** | Most accepted technical papers are 7,500–10,000 words (short technical papers 4,000–5,000); references do not count ([source](https://assets26.sigaccess.org/technical_papers.html), read 2026-12-18) |
 | **Word limit negotiability** | Hard (page limits strictly enforced) |
 | **Abstract limit** | *(per conference; typically 150-300 words)* |
 | **Reference limit** | None (unlimited references) |
@@ -136,71 +137,50 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ACM SIGACCESS / IEEE-affiliated accessibility & affective-computing conference family conventions. Specific conference may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the venue's own pages (calls for papers, conference blogs, the ACM Digital Library) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this venue, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-venue research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | Very High (accessibility / disability community) |
-| **Dominant theoretical tradition** | Empirical accessibility research + participatory / co-design with disabled users |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position clear accessibility / affective-computing contribution
-- **Consequences of ignoring it**: Reviewer expects participant-population reporting; participatory methods welcomed; pure-tech-demo work pushback
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Family norm |
-| Qualitative interviews | 5 | Family norm |
-| Autoethnography | 4 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 5 | Family norm |
-| Meta-analysis | 3 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 4 |
-| **Expected density** | Standard ACM / IEEE conference format |
-| **Writing style notes** | ACM template; first-person in participatory / design-research sections accepted; accessible documents and alt-text mandatory |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (disabled users / affective ground truth), accessibility / affective-validity, ethical participatory methods, methodological rigor.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Accessibility / affective-computing community | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | Low-Medium | |
-| **Discourse community signals (editorial board)** | ACM SIGACCESS / AAAC community leadership | https://assets24.sigaccess.org/ |
+*(pending — no per-venue source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Accessibility / Disability (participants) | Very High — co-design and ethical norms expected | Family norm |
-| Affective state / Emotion / Mental health | High — sensitive participant data | Family norm |
-| Vulnerable populations | High — heightened consent + ethical scrutiny | Family norm |
-| Open data with anonymized participant info | Medium — balance with privacy | Family norm |
+| Accessibility / Disability (participants) | *(pending)* | |
+| Affective state / Emotion / Mental health | *(pending)* | |
+| Vulnerable populations | *(pending)* | |
+| Open data with anonymized participant info | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
@@ -210,11 +190,11 @@ ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (d
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | Annual May abstracts + early-June full papers |
-| **Acceptance rate (recent year)** | ~25-30% (2023-2024) |
+| **Submission deadline pattern** | Technical papers: 22 April 2026 (2026 cycle) ([source](https://assets26.sigaccess.org/technical_papers.html), read 2026-12-18) |
+| **Acceptance rate (recent year)** | 30% (184 of 622 submissions, ASSETS '26) ([source](https://dl.acm.org/doi/proceedings/10.1145/3797867), read 2026-12-18) |
 | **Notification timeline** | ~12 weeks |
 | **Camera-ready deadline** | ~6 weeks after notification |
-| **Rebuttal allowed?** | Yes, ~5000-character author response |
+| **Rebuttal allowed?** | Yes: reviews sent 3 June 2026, rebuttal phase closes 10 June 2026 ([source](https://assets26.sigaccess.org/technical_papers.html), read 2026-12-18) |
 
 ### Program Committee
 
@@ -222,14 +202,14 @@ ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (d
 |--------|--------|
 | **PC Structure** | PC chairs + ACs + 3 reviewers |
 | **Track / Subcommittee structure** | Single PC pool (topic-tagged) |
-| **Reviewer count per paper** | 3 external reviewers + 1-2 ACs |
+| **Reviewer count per paper** | Three PC members, one of them assigned the lead reviewer role ([source](https://assets26.sigaccess.org/updates.html), read 2026-12-18) |
 | **Meta-review process** | AC meta-review synthesizing reviewer + rebuttal; final PC discussion |
 
 ### Submission Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | 8 pages (Technical Papers) + unlimited references |
+| **Page limit (submission)** | *(stated in words: see Format > Word limit)* |
 | **Page limit (camera-ready)** | Same as submission |
 | **Format requirements** | ACM template (acmart) |
 | **Supplementary material** | Allowed; videos / accessible documents required for accessibility validation |
@@ -240,7 +220,7 @@ ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (d
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind |
+| **Anonymization** | Double-anonymous ([source](https://assets26.sigaccess.org/updates.html), read 2026-12-18) |
 | **Author response (rebuttal)** | 5000 characters single submission |
 | **Discussion phase** | Yes — reviewer + AC discussion before decision |
 | **Re-submission policy** | Major revisions require new submission to next ASSETS cycle |
@@ -250,43 +230,34 @@ ACM SIGACCESS or AAAC community. Reviewer expectations: participant reporting (d
 
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
-| 2025 | *(see CFP)* | | | |
-| 2026 | *(see CFP)* | | | |
+| 2026 | 22 April 2026 (technical papers) ([source](https://assets26.sigaccess.org/technical_papers.html), read 2026-12-18) |  | 25–28 October 2026 ([source](https://assets26.sigaccess.org/), read 2026-12-18) | Porto, Portugal ([source](https://assets26.sigaccess.org/), read 2026-12-18) |
+| 2027 |  |  | 24–27 October 2027 ([source](https://assets27.sigaccess.org/), read 2026-12-18) | Tokyo, Japan ([source](https://assets27.sigaccess.org/), read 2026-12-18) |
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-venue source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure technical work without target-population (disability / affect) evaluation
-- Missing participant reporting (consent, ethical review, demographics)
-- Inaccessible submission documents (no alt-text, no accessible PDF)
+*(pending)*
 
 ### Soft Tax
 
-Variable. Pure technical work: moderate (requires accessibility / affect framing). Critical / participatory work: low (already aligned).
+*(pending)*
 
 ### Best Suited For
 
-- Accessibility research with disabled participants (participatory / co-design)
-- Assistive technology design and evaluation
-- Inclusive / universal design contributions
-- Cross-disability and intersectional accessibility work
+*(pending)*
 
 ### Not Recommended For
 
-- General HCI work that incidentally addresses accessibility
-- Pure technical assistive-tech work without user-population evaluation
-- Accessibility-policy work without empirical / design contribution
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [ACM Transactions on Accessible Computing](../../hci/acm-transactions-on-accessible-computing.md) | ACM SIGACCESS journal; longer-format alternative |
-| 2 | [ACM CHI](./acm-chi.md) | Broader HCI venue; if HCI contribution dominates over accessibility-specifics |
-| 3 | [Universal Access in the Information Society](../../psychology/universal-access-in-the-information-society.md) | Springer accessibility peer journal |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -295,3 +266,4 @@ Variable. Pure technical work: moderate (requires accessibility / affect framing
 | Date | Change | By |
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Soft Metadata adapted from ACM SIGACCESS / IEEE-affiliated accessibility & affective-computing conference family conventions. | @Zaious |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |

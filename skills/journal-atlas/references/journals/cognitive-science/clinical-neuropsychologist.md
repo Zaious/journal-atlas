@@ -2,8 +2,9 @@
 
 # The Clinical Neuropsychologist
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 140 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | ~30% (publisher self-reported, 2024 metric; unverified — SciRev shows 0 user reviews) | 2026-07-13 |
+| **Acceptance Rate** | 30% ([source](https://www.tandfonline.com/journals/ntcn20/about-this-journal), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(community estimate)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~4 days | Publisher self-reported average (may include desk rejections); not independently verified (SciRev: 0 reviews) |
+| **Time to first decision** | 4 days (average, submission to first decision) ([source](https://www.tandfonline.com/journals/ntcn20/about-this-journal), read 2026-12-19) | |
 | **Time to first review** | ~47 days (to post-review first decision) | Publisher self-reported average; not independently verified |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | Open call: Advancing the science and practice of neuropsychology: current challenges and future directions (manuscript deadline 20 February 2027) ([source](https://think.taylorandfrancis.com/special_issues/advancing-science-practice-neuropsychology-current-challenges-and-future-directions/), read 2026-12-19) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher) |
+| **Type** | Single anonymized ([source](https://www.tandfonline.com/journals/ntcn20), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | No dedicated "AI Policy" section, but TCN's own Instructions for Authors (footer-dated "Updated 22nd June 2026") includes a journal-level submission-checklist item: "Declaration of generative AI use... a statement disclosing whether and how generative AI has been used." Substance follows the Taylor & Francis group-wide AI policy; this is a required journal-level touchpoint, not a separate expanded overlay (verified 2026-07-20 via direct primary-source fetch, bypassing the earlier 403 block). |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 2 (conditional/disclosure-gated — Generative AI use is permitted but T&F's group policy requires disclosure for *any* use, full tool name + version + reason, with no exemption for minor edits e.g. copyediting; AI cannot be listed as author) |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/ai-policy/ |
+| **Summary** | Publisher-wide (Taylor & Francis): a Declaration of generative AI use statement is required, disclosing whether and how generative AI was used in the research and manuscript preparation ([source](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/), read 2026-12-18) |
+| **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/ |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$3,420 |
+| **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/journals/ntcn20/about-this-journal), read 2026-12-19) |
+| **APC (if OA chosen)** | An APC may apply to open access; the amount is not published on the journal's pages (T&F APC finder) ([source](https://www.tandfonline.com/journals/ntcn20/about-this-journal), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research, Brief Reports, Case Reports, Reviews, Position Papers |
-| **Word limit** | ~8,000 (Research); ~5,000 (Brief Report) |
+| **Word limit** | No word limits for papers ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ntcn20), read 2026-12-19) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 250 words (structured) |
+| **Abstract limit** | Structured abstract of 250 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ntcn20), read 2026-12-19) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,75 +145,54 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from neuroscience / cognitive-neuroscience family conventions (Cerebral Cortex / NeuroImage / J Cog Neurosci norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High |
-| **Non-Western epistemology openness** | Low-Medium |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical cognitive / clinical neuroscience with strong methodological rigor |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear neuroscience contribution required; behavioral psychology without neural measures less competitive
-- **Consequences of ignoring it**: Reviewer scrutiny on methodology (sample size, multiple comparisons, replication); statistical rigor expected
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 1 | Family norm |
-| Autoethnography | 0 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 2 | Family norm |
-| Meta-analysis | 4 | 17 article(s) found (OpenAlex keyword search, 2021-2026, 529 total in window; 3.2%) — confirms the journal publishes this at a meaningful rate |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 17 article(s) found (OpenAlex keyword search, 2021-2026, 529 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Low — formal scientific prose |
-| **Writing style notes** | Standard neuroscience paper; extensive methods (especially imaging analysis pipelines); LaTeX or Word |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Cognitive / clinical neuroscience community. Reviewer expectations: rigorous methodology, appropriate statistical thresholds, multiple-comparisons correction, replication or pre-registration where feasible.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical cognitive / clinical neuroscience | Family norm |
-| **Reviewer competence variance** | Low-Medium | |
-| **Quantitative mindset bias on qualitative work?** | Very High | |
-| **Discourse community signals (editorial board)** | Neuroscience research community leadership | https://www.tandfonline.com/journals/ntcn20 |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human-subjects neuroimaging | Hard gate (IRB + consent) | Family norm |
-| Clinical populations / vulnerable groups | Heightened consent / ethical scrutiny | Family norm |
-| Reproducibility / Open data | High (BIDS / OpenNeuro encouraged) | Family norm |
-| Pre-registration | Increasingly expected | Family norm |
+| Human-subjects neuroimaging | *(pending)* | |
+| Clinical populations / vulnerable groups | *(pending)* | |
+| Reproducibility / Open data | *(pending)* | |
+| Pre-registration | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low (imaging infrastructure required) |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 未見期刊專屬 AI 政策頁,僅有出版社(Taylor & Francis)集團層級政策可查(WebFetch 被 403 擋下,以下轉引自 WebSearch 摘要,非逐字):生成式 AI 不得列為作者;若使用生成式 AI 協助寫作,須在文中揭露工具全名、版本與用途;作者對內容正確性負最終責任。另有搜尋摘要提到「Taylor & Francis 不允許將生成式 AI 用於產生或竄改研究/臨床測試的輸出結果」,但此句來自 AI 搜尋引擎二次摘要而非我方直接讀到原文,故信度打折,標記為 conditional/leniency=2(允許用但要揭露,非全面禁止但也非開放)。找不到 TCN 期刊層級的加嚴或放寬版本。
 
@@ -247,34 +227,27 @@ Cognitive / clinical neuroscience community. Reviewer expectations: rigorous met
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Clinical neuropsychology research with strong methodology
-- Test validation and normative studies
-- Cross-cultural neuropsychological adaptation
-- Authors affiliated with NAN community
+*(pending)*
 
 ### Not Recommended For
 
-- Pure basic neuroscience without clinical application
-- Single-case reports without broader methodological / clinical contribution
-- Cognitive psychology without clinical population angle
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Archives of Clinical Neuropsychology](./archives-of-clinical-neuropsychology.md) | NAN peer journal (OUP); similar audience |
-| 2 | [Neuropsychology](./neuropsychology.md) | APA clinical-neuropsychology peer |
-| 3 | [Journal of Clinical and Experimental Neuropsychology](./journal-of-clinical-and-experimental-neuropsychology.md) | T&F sister journal with experimental focus |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -288,3 +261,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from neuroscience / cognitive-neuroscience family conventions (Cerebral Cortex / NeuroImage / J Cog Neurosci norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

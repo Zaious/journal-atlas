@@ -4,8 +4,9 @@
 
 # Cognitive Psychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -20,7 +21,7 @@
 | **ISSN (Print)** | 0010-0285 |
 | **ISSN (Online)** | 1095-5623 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.journals.elsevier.com/cognitive-psychology |
+| **URL** | https://www.sciencedirect.com/journal/cognitive-psychology |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 295 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 23% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/cognitive-psychology), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.91 | 2026-12-16 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 2 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/cognitive-psychology/about/insights), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 346 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No special-issue call listed on the journal's page ([source](https://www.sciencedirect.com/journal/cognitive-psychology), read 2026-12-18) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per Elsevier default — varies by journal; some are double-blind) |
+| **Type** | Single anonymized; submissions typically go to a minimum of two reviewers ([source](https://www.sciencedirect.com/journal/cognitive-psychology/publish/guide-for-authors), read 2026-12-19) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | Conditional — no formal pre-approval required, but disclosure is mandatory for AI-assisted text (declaration statement placed before references); image generation/alteration prohibited unless AI is the research method itself |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Publisher-wide (Elsevier): AI use in preparing the manuscript, including images, must be declared just before the references ([source](https://researcheracademy.elsevier.com/uploads/2026-06/genai_factsheet_authors_v1_updated-1.pdf), read 2026-12-18) |
+| **Source URL** | https://researcheracademy.elsevier.com/uploads/2026-06/genai_factsheet_authors_v1_updated-1.pdf |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3240 |
+| **Model** | Hybrid: subscription (no publication fee) or open access ([source](https://www.sciencedirect.com/journal/cognitive-psychology), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,730 (excluding taxes) ([source](https://www.sciencedirect.com/journal/cognitive-psychology), read 2026-12-19) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,7 +110,7 @@
 | **Article types accepted** | *(fill manually)* |
 | **Word limit** | *(fill manually)* |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/cognitive-psychology/publish/guide-for-authors), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,63 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (Elsevier Cognitive Psychology guide-for-authors) and domain knowledge of cognitive psychology editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international cognitive-psychology authorship |
-| **Non-Western epistemology openness** | N/A — paradigm-unified |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Cognitive psychology theory-empirical bridge — memory, attention, perception, categorization, problem-solving, reasoning, computational cognitive modeling |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **substantive theoretical contribution backed by rigorous experimental evidence**. Cognitive Psychology (Elsevier) historically prefers long-form theoretical-empirical work with strong computational/formal modeling.
-- **Consequences of ignoring it**: Pure empirical work without theoretical advance face skepticism. Single-experiment designs uncommon.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — multi-experiment programs |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 5 | Theoretical contribution is journal's signature |
-| Mixed methods | 1 | Outside scope |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
 | Meta-analysis | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 188 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
-| Computational modeling | 5 | Distinctive Cognitive Psychology strength |
+| Computational modeling | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person scholarly register |
-| **Expected density** | Low |
-| **Writing style notes** | Elsevier format; cognitive-psychology vocabulary; long-form theoretical-empirical articles; mathematical / computational modeling notation |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers drawn from cognitive psychology theoretical community — senior researchers with deep theoretical + experimental expertise. Single-blind per Elsevier default. Common reviewer demands: "Theoretical advance beyond effect demonstration?", "Computational model fit?", "Multi-experiment replication?", "Integration with existing theory?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Cognitive psychology theory-empirical work | https://www.elsevier.com/journals/cognitive-psychology/00100285/guide-for-authors |
-| **Reviewer competence variance** | Low — senior theoretical-cognitive reviewers |
-| **Quantitative mindset bias on qualitative work?** | Yes (strong) |
-| **Discourse community signals (editorial board)** | International cognitive-psychology theoretical programs |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Memory theory | Very High | Core scope |
-| Attention theory | Very High | Core scope |
-| Categorization / Concept formation | Very High | Core scope |
-| Problem-solving / Reasoning | Very High | Core scope |
-| Language processing | Very High | Core scope |
-| Decision-making (cognitive) | Very High | Core scope |
-| Computational cognitive models | Very High | Distinctive strength |
+| Memory theory | *(pending)* | |
+| Attention theory | *(pending)* | |
+| Categorization / Concept formation | *(pending)* | |
+| Problem-solving / Reasoning | *(pending)* | |
+| Language processing | *(pending)* | |
+| Decision-making (cognitive) | *(pending)* | |
+| Computational cognitive models | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work |
-| **Single-author acceptance** | Possible for theoretical / computational work |
-| **Independent scholar friendliness** | Low — lab + computational resources typically required |
-| **Data transparency requirement** | High — Elsevier data-sharing |
-| **OPSEC compatibility** | Medium — 24-month AAM embargo on subscription path |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 生成式 AI 可用於協助寫作(如語言潤飾、文獻整理、找研究缺口),但不得取代人類判斷;作者須對內容負全責並逐句查核 AI 輸出(含引用是否捏造)。若使用(單純文法/拼字檢查除外),須在參考文獻前加註「Declaration of Generative AI and AI-assisted technologies in the writing process」聲明,載明工具名稱、用途與監督程度。AI 不得列為作者或共同作者。禁止用 AI 生成/修改圖片(研究方法本身需要者除外),禁止把受著作權保護或未發表內容上傳至外部 AI 工具。此為 Elsevier 出版社通用政策,期刊 Guide for Authors 頁面引用同一政策,未見該刊獨有的加嚴或放寬條款,故 signal_quality 定為 2(僅出版社政策層級,非期刊獨有第一手資料)。
 
@@ -252,43 +234,27 @@ Reviewers drawn from cognitive psychology theoretical community — senior resea
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Pure empirical work without theoretical contribution
-- AI-generated images per Elsevier policy
-- Failure to disclose AI use
-- Single-experiment work without strong justification
+- AI use without declaration per Elsevier policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Moderate. Long-form theoretical-empirical writing demands; computational modeling adds expertise barrier. 24-month AAM embargo on subscription path; preprint strategy recommended.
+*(pending)*
 
 ### Best Suited For
 
-- Long-form theoretical-empirical cognitive psychology
-- Computational cognitive modeling (memory, attention, categorization, etc.)
-- Multi-experiment programmatic cognitive research
-- Theoretical advances in cognitive psychology subfields
-- Integration / synthesis with computational implementation
-- Authors comfortable with senior-reviewer theoretical demands
+*(pending)*
 
 ### Not Recommended For
 
-- Single-experiment empirical work without theoretical advance
-- Pure applied cognition (consider JEP:Applied, Cognitive Research)
-- Authors needing rapid OA visibility (24-month AAM embargo)
-- Brief reports
-- Pure qualitative work
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Cognition](./cognition.md) | Closest Elsevier peer; theoretical advance similarly valued |
-| 2 | [Journal of Experimental Psychology General](./journal-of-experimental-psychology-general.md) | APA flagship for general experimental psychology |
-| 3 | [Journal of Experimental Psychology Learning Memory and Cognition](./journal-of-experimental-psychology-learning-memory-and-cognition.md) | If memory/cognition focused; APA family |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top APA experimental venue as "too theoretical," Cognitive Psychology (Elsevier) is often a better fit because: it specializes in theoretical-empirical integration with computational modeling welcomed; long-form articles preferred; and senior-reviewer theoretical depth supports complex contributions.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -303,3 +269,4 @@ Moderate. Long-form theoretical-empirical writing demands; computational modelin
 | 2026-05-16 | Soft Metadata filled at Tier 2 — adapted from publisher (Elsevier guide-for-authors) + cognitive psychology theoretical-empirical editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

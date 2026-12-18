@@ -4,8 +4,9 @@
 
 # Archives of Clinical Neuropsychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 29 days (median, submission to first decision, 2025) ([source](https://academic.oup.com/acn/pages/about), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 2664 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No dated open call found; the homepage features a Brain Health Research collection ([source](https://academic.oup.com/acn), read 2026-12-18) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per Oxford UP default — varies by journal) |
+| **Type** | Double-anonymized ([source](https://academic.oup.com/acn/pages/author-guidelines), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Oxford UP default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Oxford UP publisher default) |
 | **Explicit permission gate?** | No — disclosure-based (verified 2026-07-20 via academic.oup.com/acn/pages/General_Instructions: AI use "should be disclosed both in cover letters to editors and in the Methods or Acknowledgements section of manuscripts" — no pre-submission approval required for journal articles) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Journal's own General Instructions require AI use to be disclosed in the cover letter and in Methods/Acknowledgements; AI cannot be listed as author (COPE position referenced). No pre-submission permission gate applies to journal articles — OUP's stricter "written permission" requirement (mistakenly cited by the prior AI-research pass) belongs to OUP's *Books* AI policy (academic.oup.com/pages/for-authors/books/author-use-of-artificial-intelligence) and does not govern journal submissions. Authors retain full responsibility for accuracy. |
-| **Source URL** | https://academic.oup.com/acn/pages/General_Instructions (verified 2026-07-20) |
+| **Summary** | Journal's own: AI use must be disclosed in the cover letter to the editors and in the Methods or Acknowledgements section ([source](https://academic.oup.com/acn/pages/author-guidelines), read 2026-12-18) |
+| **Source URL** | https://academic.oup.com/acn/pages/author-guidelines |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $4416 |
+| **Model** | Hybrid: optional open access for a charge ([source](https://academic.oup.com/acn/pages/why-publish), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,823 — third-party (OpenAlex); the journal's pages give no amount and point to OUP's APC tool ([source](https://academic.oup.com/acn/pages/author-guidelines); [source](https://api.openalex.org/sources/issn:0887-6177), read 2026-12-19) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No fixed limit for original articles; Brief Reports at most 2,500 words (not including abstract, tables, figures, or references) ([source](https://academic.oup.com/acn/pages/author-guidelines), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Structured abstract of at most 250 words (Brief Reports: 150 words) ([source](https://academic.oup.com/acn/pages/author-guidelines), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from OUP publisher pages and domain knowledge of National Academy of Neuropsychology (NAN) editorial culture. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Low-Medium — paradigm-unified |
-| **Diversity topic receptiveness** | High — cultural / cross-linguistic neuropsychology |
-| **Dominant theoretical tradition** | Clinical neuropsychology practice — neuropsychological assessment, forensic neuropsychology, performance validity testing (PVT), TBI clinical, dementia clinical |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **clinical neuropsychology practice contribution** — NAN-affiliated clinical, forensic, assessment-practice focus.
-- **Consequences of ignoring it**: Pure experimental neuropsychology redirected to JCEN; pure cognitive neuroscience redirected to JoCN.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | With clinical implications |
-| Mixed methods | 2 | Quant-dominant |
-| Meta-analysis | 5 | 36 article(s) found (OpenAlex keyword search, 2021-2026, 2208 total in window; 1.6%) — shows the journal does publish this, but uncommonly — the high rating is a family-level estimate that this output rate does not by itself support |
-| Assessment validation | 5 | Distinctive strength |
-| Performance validity (PVT) | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 2 | 36 article(s) found (OpenAlex keyword search, 2021-2026, 2208 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Assessment validation | *(pending)* | |
+| Performance validity (PVT) | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal clinical register |
-| **Expected density** | Almost none |
-| **Writing style notes** | OUP format; clinical neuropsychology vocabulary; assessment / forensic reporting standards |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from NAN (National Academy of Neuropsychology) and broader clinical neuropsychology practice community. Common demands: "Clinical practice relevance?", "Assessment validity?", "Forensic applicability?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Clinical neuropsychology practice — NAN-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | NAN-affiliated programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Clinical neuropsychological assessment | Very High | Core |
-| Forensic neuropsychology | Very High | Core |
-| Performance validity testing (PVT) | Very High | Core |
-| TBI clinical | Very High | Core |
-| Dementia clinical | Very High | Core |
-| Cross-cultural neuropsychology assessment | High |
+| Clinical neuropsychological assessment | *(pending)* | |
+| Forensic neuropsychology | *(pending)* | |
+| Performance validity testing (PVT) | *(pending)* | |
+| TBI clinical | *(pending)* | |
+| Dementia clinical | *(pending)* | |
+| Cross-cultural neuropsychology assessment | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low — clinical practice infrastructure |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium — clinical data anonymization rigorous |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **1/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **1/5**.
 
 **AI-research finding (policy):** 查到的是 Oxford University Press 出版社層級的通用 Gen AI 政策，非本刊獨立頁面（本刊 General Instructions 頁未列出 AI 專屬條款）。OUP 通用政策：Gen AI 不得列為作者、不得用於產生論點/科學洞見/分析結論等『主要著作責任』；若使用須在投稿時揭露使用地點、工具、版本、使用方式與驗證步驟；若要提交 Gen AI 生成內容（含圖像）需另取得 OUP 書面許可；作者對內容之準確性與原創性負全責。因是出版社層級而非本刊訂製條款，寬容度評為 2（近乎需事前許可 gate，但非全面禁止），信心不高。
 
@@ -257,40 +234,27 @@ Reviewers from NAN (National Academy of Neuropsychology) and broader clinical ne
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without clinical neuropsychology practice focus
-- AI use without disclosure per OUP policy
-- Pure experimental neuropsychology without clinical practice
+- AI use without disclosure per the journal's guidelines (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for NAN clinical practice tradition.
+*(pending)*
 
 ### Best Suited For
 
-- Clinical neuropsychological assessment research
-- Forensic neuropsychology
-- Performance validity testing (PVT) research
-- TBI / dementia clinical neuropsychology
-- Cross-cultural assessment validation
-- NAN-community clinical practice research
+*(pending)*
 
 ### Not Recommended For
 
-- Pure experimental neuropsychology (consider JCEN)
-- Pure cognitive neuroscience (consider JoCN)
-- Pure cognitive psychology
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Journal of Clinical and Experimental Neuropsychology](./journal-of-clinical-and-experimental-neuropsychology.md) | INS peer; T&F |
-| 2 | [Neuropsychology](./neuropsychology.md) | APA Division 40 |
-| 3 | [Clinical Neuropsychologist](../cognitive-science/clinical-neuropsychologist.md) | T&F NAN peer journal |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JCEN as "too clinical-practice / not experimental enough," ACN is the OUP NAN-affiliated home for clinical neuropsychology practice.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -305,3 +269,4 @@ Low for NAN clinical practice tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from OUP publisher + NAN clinical neuropsychology practice editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

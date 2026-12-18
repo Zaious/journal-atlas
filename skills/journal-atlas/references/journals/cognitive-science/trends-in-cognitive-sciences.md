@@ -4,8 +4,9 @@
 
 # Trends in Cognitive Sciences
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 862 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No dated special-issue call; articles are generally commissioned by the Editor ([source](https://www.cell.com/trends/cognitive-sciences/authors), read 2026-12-18) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (per Elsevier default — varies by journal; some are double-blind) |
+| **Type** | Single-anonymous (Cell Press standard across all journals) ([source](https://www.cell.com/information-for-authors/after-you-submit), read 2026-12-18) |
 | **Transferable / Cascade?** | Elsevier operates cross-journal transfer for some manuscripts |
 | **Reviewer reports published?** | No (per Elsevier default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No / Conditional — disclosure-based for text (no prior approval required, but AI use must be declared in the manuscript); image generation prohibited unless AI is the research method itself |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Follows Elsevier generative AI policies: authors must declare AI use in manuscript preparation (statement before references). AI-generated/altered images prohibited unless AI is research method itself. AI cannot be authors. Reviewers/editors not permitted to use AI during peer review. |
+| **Summary** | Publisher-wide (Elsevier): a separate declaration of generative AI use is required at the end of the manuscript, immediately before the references ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-18) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
 ### Preprint Policy
 
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $6830 |
+| **Model** | Hybrid: supports open access ([source](https://www.sciencedirect.com/journal/trends-in-cognitive-sciences), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 7,030 (excluding taxes) ([source](https://www.sciencedirect.com/journal/trends-in-cognitive-sciences), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Reviews: 4,000 words (excluding boxes, tables, figure legends, abstract, references) ([source](https://www.cell.com/trends/cognitive-sciences/authors), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Reviews: 100–120 words, without reference citations ([source](https://www.cell.com/trends/cognitive-sciences/authors), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,81 +148,62 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (cell.com/trends/cognitive-sciences submission guidelines) and community-aggregator evidence (manusights.com) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international authorship; cognitive-science synthesis across global laboratories |
-| **Non-Western epistemology openness** | Medium — accepts non-Western data when articulated within cognitive-science canonical vocabulary |
-| **Diversity topic receptiveness** | Medium-High — neurodiversity, developmental, cross-species perspectives published |
-| **Dominant theoretical tradition** | Cognitive science synthesis — neural dynamics, memory mechanisms, perception, multisensory integration, embodied cognition, learning and development (per OpenAlex top-10 topics) |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong — commissioned model)
-- **If yes, what kind?** Manuscripts must be **review essays presenting balanced accounts of newly emerging or rapidly progressing cognitive-science fields**. Most articles are commissioned by editorial team; unsolicited proposals accepted via pre-submission inquiry but full unsolicited manuscripts discouraged.
-- **Consequences of ignoring it**: Unsolicited full manuscripts typically redirected to pre-submission proposal track; manuscripts that fail the review-essay format are returned for restructuring.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 1 | Primary research outside scope — TiCS publishes reviews, not original empirical work |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 5 | Core article type — theoretical synthesis of empirical literature |
-| Mixed methods | 0 | Outside scope |
-| Meta-analysis | 3 | Quantitative meta-analysis accepted when paired with theoretical synthesis |
-| Review essay | 5 | Flagship format |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Review essay | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person scholarly register dominant; first-person occasionally in opinion or perspective-style pieces |
-| **Expected density** | Low |
-| **Writing style notes** | Cell Press flagship review-essay tradition — accessible to broad cognitive-science audience; conceptual figures emphasized; reference engagement broad but selective (5–10 key recent references foregrounded per topic) |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers are commissioned by the editorial team — leading cognitive scientists with synthesis expertise in the proposal topic. Reviewer turnaround ~10 days (high efficiency due to editorial selection). Editorial commission then peer review structure provides quality control while maintaining commissioning model. Common reviewer demands: "Balanced account of contested debates?", "Engagement with most recent (past 4yr) primary literature?", "Clear synthesis-level contribution beyond literature compilation?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Cognitive science synthesis — leading lab heads commissioned by editors | https://www.cell.com/trends/cognitive-sciences/authors |
-| **Reviewer competence variance** | Low — editorial commissioning selects high-competence reviewers |
-| **Quantitative mindset bias on qualitative work?** | N/A — synthesis venue; methodology-pluralistic in source literature |
-| **Discourse community signals (editorial board)** | Cell Press flagship; international cognitive-science leadership | https://www.cell.com/trends/cognitive-sciences |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Neurodiversity / Autism | High | Cognitive science synthesis topic |
-| Mental health cognition | Medium-High | Published with cognitive-mechanism framing |
-| AI / Machine learning × cognition | Very High | Hot topic in field |
-| Embodied cognition | High | Core topic |
-| Cross-species cognition | Very High | Core topic (452 articles on child/animal learning development) |
-| BDSM / Sex tech | Untested-Low | Outside typical scope |
+| Neurodiversity / Autism | *(pending)* | |
+| Mental health cognition | *(pending)* | |
+| AI / Machine learning × cognition | *(pending)* | |
+| Embodied cognition | *(pending)* | |
+| Cross-species cognition | *(pending)* |  |
+| BDSM / Sex tech | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A — synthesis venue |
-| **Single-author acceptance** | Common for invited reviews |
-| **Independent scholar friendliness** | Low — commissioning favors established lab heads |
-| **Data transparency requirement** | N/A for synthesis articles |
-| **OPSEC compatibility** | High — synthesis work does not expose primary data |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Elsevier 出版社通用 AI 政策(適用於 Trends in Cognitive Sciences,未見期刊專屬版本)。允許作者用生成式 AI 輔助語言潤飾、文獻整理、可讀性改善,但不得直接產出正文而未經實質修改,不得用 AI 生成/修改圖像(研究方法論紀錄除外),AI 不得列名作者。投稿時須揭露使用的工具名稱與用途(聲明置於正文末、參考文獻前)。基礎文法/拼字檢查免揭露。TiCS 本身另有一篇 2024 年發表的評論文章'Towards an AI policy framework in scholarly publishing'(cell.com/trends/cognitive-sciences/abstract/S1364-6613(23)00288-7)討論 AI 政策框架,但那是內容文章而非期刊自身投稿規範,故不採用其文字作為政策依據。
 
@@ -255,43 +237,27 @@ Reviewers are commissioned by the editorial team — leading cognitive scientist
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Original empirical research (TiCS does not publish primary data)
 - Unsolicited full manuscripts (community evidence: cell.com pre-submission guide 2026-05 — pre-submission proposal preferred)
-- Literature compilations without synthesis-level contribution
-- Topics outside emerging / rapidly progressing cognitive science
-- Failure to engage 5–10 key recent primary references in proposal stage
 
 ### Soft Tax
 
-Variable. For established cognitive-science synthesists: low — commissioning track is straightforward. For unsolicited authors: moderate-high — must first pass pre-submission proposal gate; this requires careful editorial-fit articulation and curated reference selection. Review-essay length and format strict.
+*(pending)*
 
 ### Best Suited For
 
-- Commissioned review essays on emerging cognitive-science topics
-- Pre-submission proposals from established researchers in rapidly progressing fields
-- Synthesis of empirical literature across cognitive-science subfields
-- Perspective and opinion pieces on field-shaping debates
-- Cross-disciplinary cognitive-science contributions (neuroscience, psychology, AI, linguistics, philosophy)
+*(pending)*
 
 ### Not Recommended For
 
-- Original empirical research (consider Cognition, JoCN, JEP:General)
-- Authors unfamiliar with cognitive-science synthesis genre
-- Pure single-subfield reviews without cross-disciplinary stakes
-- Independent scholars without established publication record (commissioning model)
-- Qualitative or autoethnographic work
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Cognition](cognition.md) | If recast as original empirical work; top cognitive-psychology venue; Elsevier |
-| 2 | [Journal of Cognitive Neuroscience](./journal-of-cognitive-neuroscience.md) | If the work has neuroscience grounding; cross-disciplinary scope |
-| 3 | [Journal of Experimental Psychology General](journal-of-experimental-psychology-general.md) | If the work is a general-cognitive empirical synthesis; APA flagship |
-
-**Reverse direction** *(optional)*: If your paper was rejected from a top empirical cognitive-science venue as "too synthesis-oriented / not enough original data," TiCS is often a better fit because: it specializes in review-essay synthesis; commissioning model rewards established expertise; and Cell Press flagship reputation provides high-prestige outlet for synthesis work.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -305,3 +271,4 @@ Variable. For established cognitive-science synthesists: low — commissioning t
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

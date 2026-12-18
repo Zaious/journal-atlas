@@ -4,8 +4,9 @@
 
 # Journal of Clinical and Experimental Neuropsychology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -38,7 +39,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 195 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 32% ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.43 | 2026-12-15 |
@@ -49,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 9 days (average, submission to first decision) ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -60,7 +61,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 610 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | Open call: Neurotoxicant Exposures and Neuropsychological Outcomes (manuscript deadline 15 January 2027) ([source](https://think.taylorandfrancis.com/special_issues/neurotoxicant-exposures-and-neuropsychological-outcomes/), read 2026-12-19) |
 
 ---
 
@@ -70,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymized (single-blind); editor-mediated initial appraisal before referee assignment (journal's own "About this journal" page states "All peer review is single anonymized" — confirmed 2026-07-20, supersedes earlier T&F-default double-anonymized assumption) |
+| **Type** | Single anonymized ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per T&F default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | No (follows Taylor & Francis publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Follows T&F publisher AI policy: disclosure required for AI use that influences research content. AI cannot be listed as author. |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Journal-level: authors must state whether and how generative AI was used in the research and manuscript preparation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20), read 2026-12-18) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20 |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -96,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) |
+| **APC (if OA chosen)** | An APC may apply to open access; no fixed amount is stated on the journal's pages (T&F APC finder) ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -107,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No word limits for papers; Brief Reports at most 2,500 words (not including abstract, tables, figures, or references) ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20), read 2026-12-18) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Structured abstract of 300 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20), read 2026-12-18) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -147,82 +148,58 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from T&F publisher pages and domain knowledge of clinical neuropsychology editorial culture (INS — International Neuropsychological Society). Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **2/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international clinical neuropsychology |
-| **Non-Western epistemology openness** | Low-Medium — paradigm-unified |
-| **Diversity topic receptiveness** | High — cultural neuropsychology |
-| **Dominant theoretical tradition** | Clinical + experimental neuropsychology — TBI, stroke, dementia, neuropsychological assessment, cognitive rehabilitation, lesion-symptom mapping, experimental cognitive neuroscience with clinical implications |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (strong)
-- **If yes, what kind?** Manuscripts must demonstrate **clinical + experimental neuropsychology contribution** — bridges INS-affiliated clinical work and experimental cognitive neuroscience.
-- **Consequences of ignoring it**: Pure cognitive neuroscience redirected to JoCN; pure cognitive psychology redirected to JEP family.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core |
-| Qualitative interviews | 1 | Rare |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | With clinical implications |
-| Mixed methods | 2 | Quant-dominant |
-| Meta-analysis | 5 | 10 article(s) found (OpenAlex keyword search, 2021-2026, 388 total in window; 2.6%) — confirms the journal publishes this at a meaningful rate |
-| Neuropsychological assessment | 5 | Core method |
-| Lesion-behavior studies | 5 | Distinctive strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | 3 | 10 article(s) found (OpenAlex keyword search, 2021-2026, 388 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Neuropsychological assessment | *(pending)* | |
+| Lesion-behavior studies | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — formal clinical-research register |
-| **Expected density** | Almost none |
-| **Writing style notes** | T&F format; clinical neuropsychology vocabulary; assessment reporting standards |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers from INS (International Neuropsychological Society) and broader clinical neuropsychology community. Common demands: "Clinical-experimental integration?", "Assessment specificity?", "Lesion-behavior mapping rigor?".
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Clinical + experimental neuropsychology — INS-affiliated |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | Yes |
-| **Discourse community signals (editorial board)** | INS international programs |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| TBI / Stroke neuropsychology | Very High | Core |
-| Dementia | Very High | Core |
-| Lesion-symptom mapping | Very High | Core |
-| Cognitive rehabilitation | Very High | Core |
-| Neuropsychological assessment | Very High | Core |
-| Cross-cultural neuropsychology | High |
+| TBI / Stroke neuropsychology | *(pending)* | |
+| Dementia | *(pending)* | |
+| Lesion-symptom mapping | *(pending)* | |
+| Cognitive rehabilitation | *(pending)* | |
+| Neuropsychological assessment | *(pending)* | |
+| Cross-cultural neuropsychology | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** This is the PUBLISHER-WIDE Taylor & Francis policy (dated 2024-06-12), not a journal-specific page for JCEN (JCEN has no separate AI policy page found; its own 'Instructions for Authors' page on tandfonline.com/journals/ncen20 returned HTTP 403 to automated fetch, so journal-level reproduction could not be independently confirmed). Per T&F: generative AI is permitted for idea generation, coding, language improvement, and research dissemination; AI cannot be credited as author; authors must disclose/acknowledge AI use; AI use that risks inaccuracy, bias, IP violation, or breaches of confidentiality is prohibited; editors/reviewers barred from using AI in ways that undermine peer-review confidentiality/quality. No explicit statement found on AI-generated images/figures. Scored 3/5: broadly permissive with mandatory disclosure gate, not a ban, not fully open.
 
@@ -254,40 +231,27 @@ Reviewers from INS (International Neuropsychological Society) and broader clinic
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Manuscripts without clinical-experimental neuropsychology focus
-- AI use without disclosure per T&F policy
-- Pure cognitive neuroscience without clinical population
+- AI use without a disclosure statement per the journal's instructions (see Policies > AI Policy)
 
 ### Soft Tax
 
-Low for INS clinical-experimental tradition.
+*(pending)*
 
 ### Best Suited For
 
-- TBI / stroke / dementia neuropsychological research
-- Lesion-symptom mapping studies
-- Cognitive rehabilitation
-- Neuropsychological assessment development
-- Clinical-experimental cognitive neuroscience
-- INS-community clinical neuropsychology
+*(pending)*
 
 ### Not Recommended For
 
-- Pure cognitive neuroscience (consider JoCN)
-- Pure cognitive psychology (consider JEP family)
-- Pure clinical psychology without neuropsychology (consider JCCP)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Neuropsychology](./neuropsychology.md) | APA Division 40 peer |
-| 2 | [Archives of Clinical Neuropsychology](./archives-of-clinical-neuropsychology.md) | NAN-affiliated clinical neuropsychology |
-| 3 | [Journal of Cognitive Neuroscience](./journal-of-cognitive-neuroscience.md) | If cognitive-mechanism focus dominates |
-
-**Reverse direction** *(optional)*: If your paper was rejected from JoCN as "too clinical," JCEN is the T&F INS-affiliated home.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +266,4 @@ Low for INS clinical-experimental tradition.
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from T&F publisher + INS clinical neuropsychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
