@@ -2,8 +2,9 @@
 
 # Cell Reports
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -15,7 +16,7 @@
 | **Abbreviation** | Cell Rep |
 | **Venue type** | Journal |
 | **Publisher** | Cell Press (Elsevier) |
-| **ISSN (Print)** | *(N/A — online only)* |
+| **ISSN (Print)** | 2639-1856 ([source](https://www.cell.com/cell-reports/home), read 2026-12-19) |
 | **ISSN (Online)** | 2211-1247 |
 | **Founded** | 2012 |
 | **URL** | https://www.cell.com/cell-reports/home |
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
+| **Time to first decision** | 5 days (median, submission to first editorial decision) ([source](https://www.cell.com/cell-reports/information-for-authors), read 2026-12-19) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online (rolling) |
 | **Articles per year (approx.)** | *(see publisher / journal homepage)* |
-| **Special issues?** | Yes (themed issues / database issues per journal-specific tradition) |
+| **Special issues?** | Open calls: Aging and healthy longevity (deadline 28 February 2027); New approach methodologies (NAMs) (31 March 2027); Abiotic stress in plants: response and adaptation (31 May 2027) ([aging call](https://www.cell.com/cp/special-issues/call-for-papers/aging-and-healthy-longevity); [NAMs call](https://www.cell.com/cp/special-issues/call-for-papers/new-approach-methodologies); [plant call](https://www.cell.com/cp/special-issues/call-for-papers/plant-abiotic-stress), read 2026-12-19) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher policy) |
+| **Type** | Single-anonymous (Cell Press standard across all journals) ([source](https://www.cell.com/information-for-authors/after-you-submit), read 2026-12-19) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at the journal's author guidelines. |
-| **Source URL** | https://www.cell.com/policies |
+| **Summary** | A declaration section is required for any paper in which generative AI and AI-assisted technologies were used in preparing the manuscript ([source](https://www.cell.com/cell-reports/information-for-authors/revise-manuscript), read 2026-12-19) |
+| **Source URL** | https://www.cell.com/cell-reports/information-for-authors/revise-manuscript |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full Open Access |
-| **APC (if OA chosen)** | ~$5,250 (2026) |
+| **Model** | Gold open access ([source](https://www.cell.com/cell-reports/home), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 5,790 (no year stated) ([source](https://www.cell.com/cell-reports/home), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Articles, Reports, Resources, Theory papers, Reviews, Previews, Snapshots |
-| **Word limit** | ~5,500 (Articles); 2,500 (Reports) |
+| **Word limit** | Reports 4,000 words; research articles 7,000; resources 7,000; reviews 5,000–7,000; previews 1,000 ([source](https://www.cell.com/cell-reports/information-for-authors/article-types), read 2026-12-19) |
 | **Word limit negotiability** | Soft (extensions possible with editor approval) |
-| **Abstract limit** | 150 words |
+| **Abstract limit** | Summary: a single paragraph of no more than 150 words ([source](https://www.cell.com/cell-reports/information-for-authors/revise-manuscript#summary), read 2026-12-19) |
 | **Reference limit** | None (or generous; verify per article type) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type; verify author guidelines)* |
@@ -144,105 +145,77 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from biology / OA molecular-biology family conventions (PLOS / Cell Press OA / OUP Bioinformatics norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (international authorship; English-language venue) |
-| **Non-Western epistemology openness** | Low-Medium (Western-anchored editorial board; non-Western methods welcome if framed for international biology community) |
-| **Diversity topic receptiveness** | Medium (diversity in biological samples / model organisms encouraged; less emphasis on author-diversity initiatives than HCI) |
-| **Dominant theoretical tradition** | Empirical biology with computational / molecular methods; mechanistic emphasis |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear biological mechanism or community-adoptable methods contribution required
-- **Consequences of ignoring it**: Reviewer pushback on under-validated methods; desk-reject for pure phenotype-without-mechanism or pure tool-without-biological-validation
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 1 | Family norm |
-| Autoethnography | 0 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 3 | Family norm |
-| Meta-analysis | 3 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Low — formal scientific prose |
-| **Writing style notes** | Standard biology-paper style; methods sections rigorous and reproducible; figures-heavy; supplementary materials extensive; LaTeX or Word |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Biology-methods community + computational biologists for tool/algorithm papers. Reviewer expectations: methods reproducibility, biological validation of computational claims (or vice versa), benchmark comparisons against state-of-the-art, code/data sharing.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical / mechanistic / computational biology — multi-subfield | Family norm |
-| **Reviewer competence variance** | Low-Medium — community-experienced editorial curation | |
-| **Quantitative mindset bias on qualitative work?** | Very High — quantitative claims expected with statistical significance, effect sizes | |
-| **Discourse community signals (editorial board)** | Biology research community leadership | https://www.cell.com/cell-reports/home |
+*(pending — no per-journal source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human subjects / clinical samples | Medium-High — IRB / consent required | Family norm |
-| Animal welfare / model organisms | Medium-High — IACUC required for vertebrates | Family norm |
-| Dual-use research concerns (gain-of-function, bioweapons) | Medium — heightened editorial scrutiny | Family norm |
-| Reproducibility / Data sharing | Very High — code + data deposition expected | Family norm |
-| Conflicts of interest | High — disclosure required | Family norm |
+| Human subjects / clinical samples | *(pending)* | |
+| Animal welfare / model organisms | *(pending)* | |
+| Dual-use research concerns (gain-of-function, bioweapons) | *(pending)* | |
+| Reproducibility / Data sharing | *(pending)* | |
+| Conflicts of interest | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects / animal-subjects work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low (lab infrastructure typically required) |
-| **Data transparency requirement** | Very High (code, data, materials sharing required) |
-| **OPSEC compatibility** | Medium (commercial tools can be partially protected via reasonable supplementary) |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate based on family norm; submission experience welcome to refine)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope statement.
+*(pending)*
 
 ### Best Suited For
 
-- Broad-scope cell/molecular biology with strong reproducibility
-- Papers rejected from Cell that retain significance / mechanism
-- Mechanistic studies with cross-discipline appeal
-- OA-mandate authors needing Cell Press venue
+*(pending)*
 
 ### Not Recommended For
 
-- Highly specialized subfield work (consider Cell Press specialty journals)
-- Incremental confirmatory studies
-- Pure methods papers (consider Cell Reports Methods)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [PLOS Biology](./plos-biology.md) | OA broad biology peer |
-| 2 | [Nature Communications](../multidisciplinary/nature-communications.md) | OA broad-scope alternative |
-| 3 | [eLife](../biology/elife.md) | OA peer with public review reports |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -253,3 +226,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-21 | Added a numeric Top Topics table (10 topics, OpenAlex Source topic counts) — section previously had no numeric rows, so fit_score.py's topic-density scoring defaulted to neutral for this entry regardless of match quality. | @Zaious (AI-assisted) |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from biology / OA molecular-biology family conventions (PLOS / Cell Press OA / OUP Bioinformatics norms). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

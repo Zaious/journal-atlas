@@ -3,8 +3,9 @@
 
 # PLoS Computational Biology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -19,7 +20,7 @@
 | **ISSN (Print)** | 1553-734X |
 | **ISSN (Online)** | 1553-7358 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://journals.plos.org/ploscompbiol/ |
+| **URL** | https://journals.plos.org/ploscompbiol/ |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -37,7 +38,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 304 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 33% (2025; PLOS gives the acceptance rate as an average percentage) ([source](https://plos.org/metrics), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.45 | 2026-12-15 |
@@ -48,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 41 days (median, time to first decision, 2025) ([source](https://plos.org/metrics), read 2026-12-19) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -59,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 2538 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No dated open call found; the collections page lists published collections ([source](https://journals.plos.org/ploscompbiol/s/collections), read 2026-12-19) |
 
 ---
 
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(fill manually)* |
+| **Type** | Single-anonymized; reviewers stay anonymous unless they sign their review ([source](https://journals.plos.org/ploscompbiol/s/editorial-and-peer-review-process), read 2026-12-19) |
 | **Transferable / Cascade?** | *(fill manually)* |
 | **Reviewer reports published?** | *(fill manually)* |
 | **Typical R+R rounds** | *(fill manually)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
 | **Explicit permission gate?** | *(fill manually)* |
 | **Leniency (1-5)** | *(fill manually)* |
-| **Summary** | *(fill manually)* |
-| **Source URL** | *(fill manually)* |
+| **Summary** | AI tools may be used to support development or revision of a submission; AI tools cannot be listed as authors; AI use must be clearly disclosed ([source](https://journals.plos.org/ploscompbiol/s/ethical-publishing-practice), read 2026-12-19) |
+| **Source URL** | https://journals.plos.org/ploscompbiol/s/ethical-publishing-practice |
 
 ### Preprint Policy
 
@@ -98,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | $2655 |
+| **Model** | Fully open access, CC BY licence ([source](https://journals.plos.org/ploscompbiol/s/journal-information), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 3,165 (research article) ([source](https://plos.org/publish/fees/), read 2026-12-19) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,9 +110,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research Articles, Methods, Reviews, Education, Software |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | No restrictions on word count: manuscripts can be any length ([source](https://journals.plos.org/ploscompbiol/s/submission-guidelines), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | At most 300 words ([source](https://journals.plos.org/ploscompbiol/s/submission-guidelines), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -149,120 +150,87 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (journals.plos.org/ploscompbiol editorial process + reviewer guidelines) and PLOS-wide metrics page gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — global computational-biology authorship |
-| **Non-Western epistemology openness** | N/A — paradigm-unified computational science |
-| **Diversity topic receptiveness** | Medium — PLOS-wide diversity initiatives |
-| **Dominant theoretical tradition** | Computational biology — bioinformatics, systems biology, computational neuroscience, evolutionary computation, structural bioinformatics, ML in biology |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (soft)
-- **If yes, what kind?** Manuscripts must demonstrate **significance, originality, rigorous methodology, substantial evidence** with biological insight. Pure ML methods without biology, or pure biology without computational advance, less aligned.
-- **Consequences of ignoring it**: ~35% acceptance rate; 44 days to first decision; 227 days to publication (community evidence: PLOS metrics 2026-05).
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Computational-experimental hybrid common |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 4 | Theoretical / mathematical biology welcomed |
-| Mixed methods | 1 | Outside scope |
-| Meta-analysis | 3 | Computational meta-analyses welcomed |
-| Bioinformatics / Computational | 5 | Core method |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Bioinformatics / Computational | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person scientific register; first-person occasional |
-| **Expected density** | Low |
-| **Writing style notes** | OA format; mathematical notation; code-data availability emphasized; biological insight required alongside computational method |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers from computational biology, bioinformatics, computational neuroscience, systems biology communities. PLOS editorial assessment + 2+ external reviewers. Single-anonymized by default; opt-in published peer review. Common reviewer demands: "Biological insight beyond method?", "Code/data availability?", "Benchmarking against existing computational approaches?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Computational biology — multi-subfield | https://journals.plos.org/ploscompbiol/s/editorial-and-peer-review-process |
-| **Reviewer competence variance** | Medium |
-| **Quantitative mindset bias on qualitative work?** | N/A |
-| **Discourse community signals (editorial board)** | PLOS-affiliated; ISCB (International Society for Computational Biology) overlap |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Bioinformatics | Very High | Core scope |
-| Systems biology | Very High | Core scope |
-| Computational neuroscience | Very High | Core scope |
-| ML / AI in biology | Very High | Hot topic |
-| Structural bioinformatics | Very High | Core scope |
-| Evolutionary computation | High |
-| Single-cell computational | Very High | Hot topic |
+| Bioinformatics | *(pending)* | |
+| Systems biology | *(pending)* | |
+| Computational neuroscience | *(pending)* | |
+| ML / AI in biology | *(pending)* | |
+| Structural bioinformatics | *(pending)* | |
+| Evolutionary computation | *(pending)* | |
+| Single-cell computational | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-data components |
-| **Single-author acceptance** | Possible — computational work often single-authored |
-| **Independent scholar friendliness** | Medium — APC barrier; computational work feasible without lab |
-| **Data transparency requirement** | Very High — PLOS open-data policy; code-sharing expected |
-| **OPSEC compatibility** | Medium — code/data sharing requirement |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
 - Methods without biological insight (community evidence: PLOS editorial scope 2026-05)
 - Failure to share code per PLOS computational reporting standards
-- Failure to disclose AI use
-- 2-year-old computational work in fast-moving subfields may be considered outdated
+- AI use not disclosed, per PLOS policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Moderate. APC barrier; open-code/open-data demands. Editorial cycle 44 days to first decision is reasonable but full path to publication 227 days. ISCB community ties provide visibility.
+*(pending)*
 
 ### Best Suited For
 
-- Computational biology methods with biological application
-- Bioinformatics tool papers with biological validation
-- Systems biology modeling
-- Computational neuroscience theoretical/modeling work
-- ML / AI applied to biological problems
-- Single-cell computational methods
-- Authors comfortable with OA + open-code + opt-in published peer review
+*(pending)*
 
 ### Not Recommended For
 
-- Pure ML method papers without biology (consider ML venues)
-- Pure biology without computational method (consider PLOS Biology, specialty biology venues)
-- Authors needing closed peer review
-- Low-budget research without OA funding
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [PLOS Biology](./plos-biology.md) | If biology insight dominates over computational method; same PLOS family |
-| 2 | [Nature Methods](./nature-methods.md) | If computational method has cross-subfield impact; Nature Portfolio |
-| 3 | *(Bioinformatics / Nucleic Acids Research / [NeurIPS](../conferences/ml/neurips.md) — community contribution welcome for remaining)* | Specialty venues depending on subfield |
-
-**Reverse direction** *(optional)*: If your paper was rejected from Bioinformatics or Nature Methods as "too specialized application," PLOS Computational Biology is often a better fit because: it specializes in computational biology with broad scope; OA visibility + ISCB ties provide community reach; and methodology + biological insight together are explicitly valued.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -275,3 +243,4 @@ Moderate. APC barrier; open-code/open-data demands. Editorial cycle 44 days to f
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > PLOS Biology et al. (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

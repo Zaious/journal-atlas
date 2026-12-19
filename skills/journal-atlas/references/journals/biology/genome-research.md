@@ -2,8 +2,9 @@
 
 # Genome Research
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
+| **Time to first decision** | 30 days average turnaround time for review (all papers); the page does not call it time to first decision ([source](https://genome.cshlp.org/ifora_overview), read 2026-12-19) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher) |
+| **Type** | Peer-reviewed once the editor selects a paper as within scope; review anonymity not stated on the journal's pages ([source](https://genome.cshlp.org/ifora_overview), read 2026-12-19) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://genome.cshlp.org/site/misc/ifora.xhtml#AI |
+| **Summary** | CSHL Press journals: AI tools and LLMs may not be listed as authors ([source](https://genome.cshlp.org/ifora_Artificial), read 2026-12-19) |
+| **Source URL** | https://genome.cshlp.org/ifora_Artificial |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA (subscription with optional open access) |
-| **APC (if OA chosen)** | ~$2,500 |
+| **Model** | Hybrid: all papers are free online six months after publication unless an open access APC is paid for immediate access ([source](https://genome.cshlp.org/open_access), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 3,700 for immediate open access (no year stated) ([source](https://genome.cshlp.org/open_access), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research, Method, Resource, Letter, Perspective |
-| **Word limit** | Research: ~6,000-8,000; Methods: ~8,000 |
+| **Word limit** | Between 2 and 12 journal pages (stated in pages) ([source](https://genome.cshlp.org/ifora_mspreparation), read 2026-12-19) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 250 words |
+| **Abstract limit** | At most 250 words ([source](https://genome.cshlp.org/ifora_mspreparation), read 2026-12-19) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,103 +145,75 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from biology / OA molecular-biology family conventions (PLOS / Cell Press OA / OUP Bioinformatics norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (international authorship; English-language venue) |
-| **Non-Western epistemology openness** | Low-Medium (Western-anchored editorial board) |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical biology with computational / molecular methods; mechanistic emphasis |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — clear biological mechanism or community-adoptable methods contribution required
-- **Consequences of ignoring it**: Reviewer pushback on under-validated methods; desk-reject for pure phenotype-without-mechanism or pure tool-without-biological-validation
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 1 | Family norm |
-| Autoethnography | 0 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 3 | Family norm |
-| Meta-analysis | 3 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Low — formal scientific prose |
-| **Writing style notes** | Standard biology-paper style; methods rigorous; figures-heavy |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Biology-methods community + computational biologists. Reviewer expectations: reproducibility, biological validation, benchmark comparisons, code/data sharing.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical / mechanistic / computational biology | Family norm |
-| **Reviewer competence variance** | Low-Medium | |
-| **Quantitative mindset bias on qualitative work?** | Very High | |
-| **Discourse community signals (editorial board)** | Biology research community leadership | https://genome.cshlp.org/ |
+*(pending — no per-journal source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Human subjects / clinical samples | Medium-High — IRB / consent required | Family norm |
-| Animal welfare / model organisms | Medium-High | Family norm |
-| Reproducibility / Data sharing | Very High | Family norm |
+| Human subjects / clinical samples | *(pending)* | |
+| Animal welfare / model organisms | *(pending)* | |
+| Reproducibility / Data sharing | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects / animal-subjects work |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Low |
-| **Data transparency requirement** | Very High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Genomics research with mechanistic or evolutionary insight
-- Functional genomics / epigenomics studies
-- Method papers for genomic analysis (with biological validation)
-- Population / comparative genomics
+*(pending)*
 
 ### Not Recommended For
 
-- Pure database papers (consider NAR Database Issue)
-- Single-organism phenotypic studies without genomic depth
-- Pure clinical genomics without methodological / mechanistic contribution
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Nucleic Acids Research](./nucleic-acids-research.md) | OUP OA molecular biology peer |
-| 2 | [Bioinformatics](./bioinformatics.md) | If methods-focused |
-| 3 | *(Genome Biology — community contribution welcome)* | Springer Nature OA genomics peer |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -251,3 +224,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-21 | Added a numeric Top Topics table (10 topics, OpenAlex Source topic counts) — section previously had no numeric rows, so fit_score.py's topic-density scoring defaulted to neutral for this entry regardless of match quality. | @Zaious (AI-assisted) |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from biology / OA molecular-biology family conventions (PLOS / Cell Press OA / OUP Bioinformatics norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

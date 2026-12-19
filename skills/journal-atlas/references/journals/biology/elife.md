@@ -2,8 +2,9 @@
 
 # eLife
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 329 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | *(community estimate)* | |
+| **Acceptance Rate** | No accept or reject decision after review; 35% of submissions were sent for peer review in 2025 (page figure; 1,013 of 2,853 = 35.5% computed) ([source](https://elifesciences.org/inside-elife/7da92a51/the-elife-model-three-year-update), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(community estimate)* | |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
+| **Time to first decision** | 8 days (median, submission to decision, for articles not selected for peer review, 2025) ([source](https://elifesciences.org/inside-elife/7da92a51/the-elife-model-three-year-update), read 2026-12-19) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | No special-issue call found; eLife added Physiology as a subject area in 2026 ([source](https://elifesciences.org/inside-elife/ecb8ed2a/publishing-with-elife-meet-our-physiology-editors), read 2026-12-19) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher) |
+| **Type** | Reviewed-preprint model: no accept or reject decision after peer review; every reviewed article is published as a Reviewed Preprint with public reviews and an eLife Assessment ([source](https://elifesciences.org/about/peer-review), read 2026-12-19) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://elifesciences.org/inside-elife/8f93ab2c/elife-s-ai-and-llms-policy |
+| **Summary** | Generative AI tools cannot be listed as or serve as co-authors; their use must be clearly described in the Materials and Methods section ([source](https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html), read 2026-12-19) |
+| **Source URL** | https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full Open Access (revised 2023: Reviewed Preprints model) |
-| **APC (if OA chosen)** | ~$2,000 (post-review fee) |
+| **Model** | Fully open access, publishing open access since 2013 (DOAJ record) ([source](https://doaj.org/toc/2050-084X), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 3,750 for submissions from 1 July 2026, charged when eLife commits to peer review ([source](https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research Articles, Tools and Resources, Short Reports, Research Advances, Reviews |
-| **Word limit** | No strict limit; typical ~5,000-8,000 |
+| **Word limit** | No maximum length for Research Articles; authors are asked not to exceed about 5,000 words of main text ([source](https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html), read 2026-12-19) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 200 words |
+| **Abstract limit** | Normally 150–200 words; medical submissions around 250 words, with subheadings ([source](https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html), read 2026-12-19) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,103 +145,75 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from biology OA family conventions adapted for eLife's Reviewed Preprints model (2023+ public-review framing). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High (international authorship strongly encouraged) |
-| **Non-Western epistemology openness** | Medium |
-| **Diversity topic receptiveness** | High (eLife governance commits to diversity initiatives) |
-| **Dominant theoretical tradition** | Empirical biology with transparent peer review; community-trust framing |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must demonstrate rigorous biology; transparent-review compatibility expected
-- **Consequences of ignoring it**: Public review reports mean reviewers may publicly critique; framing should anticipate post-publication discussion
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 1 | Family norm |
-| Autoethnography | 0 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 3 | Family norm |
-| Meta-analysis | 3 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Low |
-| **Writing style notes** | Standard biology paper; methods reproducible; comfortable with public review framing |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewing editors (RE) handle papers; reviewers write public reports. Reviewer expectations: methodological rigor, transparent uncertainty acknowledgment, openness to public dialogue.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Cross-discipline biology with transparency framing | Family norm |
-| **Reviewer competence variance** | Low (curated RE assignment) | |
-| **Quantitative mindset bias on qualitative work?** | High | |
-| **Discourse community signals (editorial board)** | eLife reviewing editors community | https://elifesciences.org/ |
+*(pending — no per-journal source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Reproducibility / Data sharing | Very High | Family norm |
-| Open peer review (public reports) | Mandatory | Family norm |
-| Preprint-first model | Author opt-in required | Family norm |
+| Reproducibility / Data sharing | *(pending)* | |
+| Open peer review (public reports) | *(pending)* | |
+| Preprint-first model | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects |
-| **Single-author acceptance** | Uncommon |
-| **Independent scholar friendliness** | Medium-Low |
-| **Data transparency requirement** | Very High |
-| **OPSEC compatibility** | Low — public review reports limit confidentiality |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Original biology research with strong reproducibility commitments
-- Authors comfortable with the public 'Reviewed Preprints' model (post-2023)
-- Cross-discipline biology work
-- Authors valuing transparent peer review (reviews published with paper)
+*(pending)*
 
 ### Not Recommended For
 
-- Authors needing JCR Impact Factor for tenure/career evaluation
-- Confidential / sensitive work (review reports are public)
-- Authors avoiding preprint-first models
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [PLOS Biology](./plos-biology.md) | OA broad-scope biology peer with traditional review model |
-| 2 | [Cell Reports](./cell-reports.md) | Cell Press OA alternative |
-| 3 | [*(Nature Communications — already in Atlas)*](../multidisciplinary/nature-communications.md) | Nature OA broad-scope sister |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -251,3 +224,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-21 | Added a numeric Top Topics table (10 topics, OpenAlex Source topic counts) — section previously had no numeric rows, so fit_score.py's topic-density scoring defaulted to neutral for this entry regardless of match quality. | @Zaious (AI-assisted) |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from biology OA family conventions adapted for eLife's Reviewed Preprints model (2023+ public-review framing). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

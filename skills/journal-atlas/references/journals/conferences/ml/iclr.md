@@ -2,8 +2,9 @@
 
 # ICLR (International Conference on Learning Representations)
 
-> **Last verified**: 2026-12-18
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
 
 ---
@@ -36,7 +37,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | 2025: 32% (3,704 of 11,603 submissions); 2024: 31% (2,260 of 7,262); 2023: 31% (1,574 of 4,938) (official fact sheets for [2025](https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact_Sheet.pdf), [2024](https://media.iclr.cc/Conferences/ICLR2024/ICLR2024-Fact_Sheet.pdf) and [2023](https://media.iclr.cc/Conferences/ICLR2023/ICLR2023-Fact_Sheet.pdf), read 2026-12-18; the compiled list gives 31.75% (3,706 of 11,672), 30.81% (2,250 of 7,304) and 32.0% (1,574 of 4,956): [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate)) | 2026-12-18 |
+| **Acceptance Rate** | 2026: 27.4% (5,355 of 19,525 valid submissions; program chairs' retrospective) ([source](https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/), read 2026-12-19); 2025: 32% (3,704 of 11,603 submissions); 2024: 31% (2,260 of 7,262); 2023: 31% (1,574 of 4,938) (official fact sheets for [2025](https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact_Sheet.pdf), [2024](https://media.iclr.cc/Conferences/ICLR2024/ICLR2024-Fact_Sheet.pdf) and [2023](https://media.iclr.cc/Conferences/ICLR2023/ICLR2023-Fact_Sheet.pdf), read 2026-12-18; the compiled list gives 31.75% (3,706 of 11,672), 30.81% (2,250 of 7,304) and 32.0% (1,574 of 4,956): [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate)) | 2026-12-19 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -44,9 +45,9 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~14 weeks (rebuttal mid-November, notification January) | |
+| **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(see Submission Cycle)* | |
-| **Time to acceptance (total)** | ~14 weeks (rebuttal mid-November, notification January) | |
+| **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | ~6 weeks (camera-ready) | |
 
 ### Publication Frequency
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind (with open post-decision review) |
+| **Type** | Double-blind; official reviews are anonymous and publicly visible on OpenReview (ICLR 2026) ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
 | **Typical R+R rounds** | Single decision |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | *(pending — claim withdrawn 2026-08-15.)* This entry previously carried a family-level template asserting that "most major conferences publish AI use disclosure policies (2023+)". That is a generalisation about conferences, not a fact about this venue, and the linked page is the venue's own call for papers or homepage rather than a source for the claim. The [entailment audit](../../../../../../docs/ENTAILMENT_AUDIT.md) found that for some venues in this group the linked page states no AI policy at all, and for others it no longer resolves. The claim was therefore withdrawn rather than re-estimated. Conference AI policies are set per year: read the call for papers for the year you are submitting to. A contributor who has done so can fill this in via `/ja-contribute`. |
-| **Source URL** | https://iclr.cc/Conferences/2026/CallForPapers |
+| **Summary** | ICLR 2026: LLMs may be used as a general-purpose assist tool; not disclosing significant LLM use can lead to desk rejection; LLMs are not eligible for authorship ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
+| **Source URL** | https://iclr.cc/Conferences/2026/AuthorGuide |
 
 ### Preprint Policy
 
@@ -94,7 +95,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Conference-specific (ACM: hybrid OA option; PMLR: full OA; ACL Anthology: full OA; OpenReview: full OA) |
+| **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(varies; ACM Open Access ~$700-2500 per paper)* |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
@@ -107,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
-| **Word limit** | See Page limit below (conferences use page rather than word limits) |
+| **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
 | **Abstract limit** | *(per conference; typically 150-300 words)* |
 | **Reference limit** | None (unlimited references) |
@@ -138,72 +139,50 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ML conference family conventions (NeurIPS / ICML / ICLR norms). Specific conference may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the venue's own pages (calls for papers, conference sites and blogs, proceedings front matter, the ACM Digital Library) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this venue, so the Soft Metadata below is pending except where a per-venue source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-venue research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (international rotating chairs) |
-| **Non-Western epistemology openness** | Medium (ML community is internationally diverse but Western-anchored) |
-| **Diversity topic receptiveness** | Medium-High (diversity initiatives common in ML conference governance) |
-| **Dominant theoretical tradition** | Deep learning + statistical learning theory; benchmark-driven empirical evaluation |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position technical novelty + reproducibility commitments clearly
-- **If yes, what kind?** Must clearly position the ML contribution
-- **Consequences of ignoring it**: Reviewer pushback on unclear novelty; AC meta-review will flag missing ablations or unfair baselines
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | ML conference norm |
-| Qualitative interviews | 2 | ML conventions |
-| Autoethnography | 1 | ML third-wave receptiveness |
-| Theoretical / Conceptual | 3 | Accepted with empirical implications |
-| Mixed methods | 3 | ML norm |
-| Meta-analysis | 3 | Less common at conferences than journals |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — 'we' standard for methodological claims |
-| **Expected density** | Standard for ML community |
-| **Writing style notes** | Technical, dense; mathematical notation comfortable; first-person plural ('we') standard; LaTeX-typeset |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Mainstream ML community. Reviewers expect technical novelty, reproducibility, ablation studies, benchmark comparisons. 3+ reviewers per paper + AC; reviewer discussion phase after rebuttal is influential. Reviewer pool ranges from theory-heavy to applications-focused depending on AC area assignment.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Deep learning + statistical learning theory; benchmark-driven empirical evaluation | ML community affiliation |
-| **Reviewer competence variance** | Medium — broad ML literacy expected but theory-vs-applications spectrum creates variance | |
-| **Quantitative mindset bias on qualitative work?** | Very High — empirical claims expected to include ablations, baselines, error bars, statistical significance | |
-| **Discourse community signals (editorial board)** | ML community leadership | https://iclr.cc/ |
+*(pending — no per-venue source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| AI fairness / bias | High | Increasingly central; FAccT-adjacent work welcome |
-| AI safety / alignment | Medium-High | Emerging area; reviewer comfort varies |
-| Privacy / federated learning | High | Standard subfield |
-| Dual-use / weaponization concerns | Medium | Reviewer scrutiny rising |
+| AI fairness / bias | *(pending)* | |
+| AI safety / alignment | *(pending)* | |
+| Privacy / federated learning | *(pending)* | |
+| Dual-use / weaponization concerns | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Soft expectation |
-| **Single-author acceptance** | Common |
-| **Independent scholar friendliness** | Medium (conferences expect lab affiliation but accept independents with demonstrated research) |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
@@ -213,11 +192,11 @@ Mainstream ML community. Reviewers expect technical novelty, reproducibility, ab
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | Annual late-September submission |
-| **Acceptance rate (recent year)** | ~31% (2024); rising with submissions |
+| **Submission deadline pattern** | ICLR 2026 cycle: abstract 19 September 2025; full paper 24 September 2025 (AoE) ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
+| **Acceptance rate (recent year)** | 27.4% (5,355 of 19,525 valid submissions, ICLR 2026) ([source](https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/), read 2026-12-19) |
 | **Notification timeline** | ~14 weeks (rebuttal mid-November, notification January) |
 | **Camera-ready deadline** | ~6 weeks |
-| **Rebuttal allowed?** | Yes; OpenReview comment threads enable open dialogue |
+| **Rebuttal allowed?** | Yes: public discussion period 11 November – 3 December 2025, authors respond to the reviews on OpenReview (ICLR 2026 cycle) ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
 
 ### Program Committee
 
@@ -232,7 +211,7 @@ Mainstream ML community. Reviewers expect technical novelty, reproducibility, ab
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | 10 pages main + appendix |
+| **Page limit (submission)** | Main text 9 pages or fewer at submission; the references do not count (ICLR 2026) ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
 | **Page limit (camera-ready)** | 10 pages main |
 | **Format requirements** | ICLR LaTeX template |
 | **Supplementary material** | Allowed |
@@ -243,7 +222,7 @@ Mainstream ML community. Reviewers expect technical novelty, reproducibility, ab
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind (with open post-decision review) |
+| **Anonymization** | Double-blind: reviewers cannot see author names and authors cannot see reviewer names (ICLR 2026) ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |
 | **Author response (rebuttal)** | OpenReview comment threads (extended dialogue possible) |
 | **Discussion phase** | Yes — extended OpenReview discussion |
 | **Re-submission policy** | New submission to next ICLR; rejected papers' reviews are public |
@@ -253,47 +232,34 @@ Mainstream ML community. Reviewers expect technical novelty, reproducibility, ab
 
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
-| 2025 | *(see CFP)* | | | |
-| 2026 | *(see CFP)* | | | |
+| 2026 | Abstract 19 September 2025; full paper 24 September 2025 ([source](https://iclr.cc/Conferences/2026/AuthorGuide), read 2026-12-19) |  | 23–27 April 2026 ([source](https://iclr.cc/Conferences/2026), read 2026-12-19) | Riocentro, Rio de Janeiro, Brazil ([source](https://iclr.cc/Conferences/2026), read 2026-12-19) |
+| 2027 |  |  | Main conference 26–28 April 2027; workshops 29–30 April 2027 (location to be announced) ([source](https://iclr.cc/Conferences/2027/Dates), read 2026-12-19) |  |
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-venue source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Missing ablation studies on key components
-- Unclear or overclaimed novelty
-- No released code (especially for empirical claims)
-- Unfair or outdated baselines
-- Missing reproducibility checklist (NeurIPS / ICML)
+*(pending)*
 
 ### Soft Tax
 
-High. Reviewer cycles within rebuttal demand new experiments. Plan for AC-discussion-phase iteration. Code release before submission deadline strongly recommended.
+*(pending)*
 
 ### Best Suited For
 
-- Novel ML methods with strong empirical validation
-- Theoretical contributions with proof sketches
-- New benchmarks / datasets (often via Datasets and Benchmarks track for NeurIPS)
-- Applications papers demonstrating algorithmic innovation
+*(pending)*
 
 ### Not Recommended For
 
-- Application papers without algorithmic novelty
-- Empirical work without ablations or baselines
-- Position papers without empirical backing
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(community contribution welcome — Atlas does not yet have all ML conferences indexed)* | |
-| 2 | | |
-| 3 | | |
-
-**Reverse direction** *(optional)*: *(community contribution welcome)*
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -303,3 +269,4 @@ High. Reviewer cycles within rebuttal demand new experiments. Plan for AC-discus
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |

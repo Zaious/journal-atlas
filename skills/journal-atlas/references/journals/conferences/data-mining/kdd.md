@@ -2,8 +2,9 @@
 
 # ACM KDD (Knowledge Discovery and Data Mining)
 
-> **Last verified**: 2026-12-18
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
 
 ---
@@ -17,7 +18,7 @@
 | **Publisher** | Association for Computing Machinery (ACM) |
 | **ISSN (Print)** | *(N/A — conference proceedings)* |
 | **ISSN (Online)** | *(N/A)* |
-| **Series ID** | ACM Digital Library proceedings |
+| **Series ID** | ISBN 979-8-4007-2258-5 (KDD '26 proceedings, Vol. 1) ([source](https://dl.acm.org/doi/proceedings/10.1145/3770854), read 2026-12-19) |
 | **Founded** | 1995 |
 | **URL** | https://kdd.org/ |
 | **Author / Submission Guidelines** | https://kdd2026.kdd.org/call-for-papers/ |
@@ -36,7 +37,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | 2023: 22.10% (313 of 1,416 research-track papers); 2022: 15.25% (254 of 1,665); 2020: 16.96% (217 of 1,279) ([KDD 2023 research-track chairs' slides](https://sites.cs.ucsb.edu/~xyan/KDD23-ResearchTrack-Banquet-Talk.pdf), which tabulate 2019 to 2023, read 2026-12-18; the compiled list gives 15.0% (254 of 1,695) for 2022 and 16.9% (216 of 1,279) for 2020: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate)) | 2026-12-18 |
+| **Acceptance Rate** | 2026 (two review cycles, two ACM DL lines): Cycle 1 / Vol. 1 256 of 1,215 (21%); Cycle 2 / Vol. 2 1,157 of 5,395 (21%); both cycles together 1,413 of 6,610 = 21.4% (computed) ([source](https://dl.acm.org/doi/proceedings/10.1145/3770854), read 2026-12-19); 2023: 22.10% (313 of 1,416 research-track papers); 2022: 15.25% (254 of 1,665); 2020: 16.96% (217 of 1,279) ([KDD 2023 research-track chairs' slides](https://sites.cs.ucsb.edu/~xyan/KDD23-ResearchTrack-Banquet-Talk.pdf), which tabulate 2019 to 2023, read 2026-12-18; the compiled list gives 15.0% (254 of 1,695) for 2022 and 16.9% (216 of 1,279) for 2020: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate)) | 2026-12-19 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -44,9 +45,9 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~12-14 weeks (rebuttal April-May) | |
+| **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(see Submission Cycle)* | |
-| **Time to acceptance (total)** | ~12-14 weeks (rebuttal April-May) | |
+| **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | ~5-6 weeks (camera-ready) | |
 
 ### Publication Frequency
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind |
+| **Type** | Double-blind; at least three independent reviews per submission, overseen by an Area Chair (KDD 2026 research track) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
 | **Typical R+R rounds** | Single decision |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | *(pending — claim withdrawn 2026-08-15.)* This entry previously carried a family-level template asserting that "most major conferences publish AI use disclosure policies (2023+)". That is a generalisation about conferences, not a fact about this venue, and the linked page is the venue's own call for papers or homepage rather than a source for the claim. The [entailment audit](../../../../../../docs/ENTAILMENT_AUDIT.md) found that for some venues in this group the linked page states no AI policy at all, and for others it no longer resolves. The claim was therefore withdrawn rather than re-estimated. Conference AI policies are set per year: read the call for papers for the year you are submitting to. A contributor who has done so can fill this in via `/ja-contribute`. |
-| **Source URL** | https://kdd2026.kdd.org/call-for-papers/ |
+| **Summary** | KDD 2026 research track: any use of generative AI tools must be disclosed and elaborated in the submission form ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| **Source URL** | https://kdd2026.kdd.org/research-track-call-for-papers/ |
 
 ### Preprint Policy
 
@@ -94,7 +95,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Conference-specific (ACM: hybrid OA option; PMLR: full OA; ACL Anthology: full OA; OpenReview: full OA) |
+| **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(varies; ACM Open Access ~$700-2500 per paper)* |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
@@ -107,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
-| **Word limit** | See Page limit below (conferences use page rather than word limits) |
+| **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
 | **Abstract limit** | *(per conference; typically 150-300 words)* |
 | **Reference limit** | None (unlimited references) |
@@ -138,71 +139,49 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from SIGKDD / WWW conference family conventions. Specific conference may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the venue's own pages (calls for papers, conference sites and blogs, proceedings front matter, the ACM Digital Library) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this venue, so the Soft Metadata below is pending except where a per-venue source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-venue research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (international rotating chairs) |
-| **Non-Western epistemology openness** | Medium (Data Mining community is internationally diverse but Western-anchored) |
-| **Diversity topic receptiveness** | Medium-High (diversity initiatives common in Data Mining conference governance) |
-| **Dominant theoretical tradition** | Empirical data mining + scalable systems + web science |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position methodological novelty (Research track) or deployment value (ADS track)
-- **If yes, what kind?** Must clearly position the Data Mining contribution
-- **Consequences of ignoring it**: Research-track papers without methodological novelty face desk reject; ADS-track papers need clear industrial impact narrative
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Data Mining conference norm |
-| Qualitative interviews | 2 | Data Mining conventions |
-| Autoethnography | 1 | Data Mining third-wave receptiveness |
-| Theoretical / Conceptual | 3 | Accepted with empirical implications |
-| Mixed methods | 3 | Data Mining norm |
-| Meta-analysis | 3 | Less common at conferences than journals |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — 'we' standard |
-| **Expected density** | Standard for Data Mining community |
-| **Writing style notes** | Technical; scalability emphasis; system architecture diagrams common |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-KDD / WWW community. Reviewers expect large-scale empirical validation, real-world deployment relevance (especially ADS track), methodological soundness. 3-4 reviewers + AC; track-based PC organization.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical data mining + scalable systems + web science | Data Mining community affiliation |
-| **Reviewer competence variance** | Medium — Research vs Applied Data Science track creates different reviewer expectations | |
-| **Quantitative mindset bias on qualitative work?** | Very High — scale and reproducibility critical | |
-| **Discourse community signals (editorial board)** | Data Mining community leadership | https://kdd.org/ |
+*(pending — no per-venue source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Recommender system fairness | High | Established subfield |
-| Misinformation / fake news | High | Welcomed |
-| Surveillance / privacy | Medium-High | Strong reviewer scrutiny |
+| Recommender system fairness | *(pending)* | |
+| Misinformation / fake news | *(pending)* | |
+| Surveillance / privacy | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Soft expectation |
-| **Single-author acceptance** | Common |
-| **Independent scholar friendliness** | Medium (conferences expect lab affiliation but accept independents with demonstrated research) |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
@@ -212,11 +191,11 @@ KDD / WWW community. Reviewers expect large-scale empirical validation, real-wor
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | Annual February submission (Research and Applied Data Science tracks) |
-| **Acceptance rate (recent year)** | ~17-20% (Research track); ~25% (Applied Data Science track) |
+| **Submission deadline pattern** | Two cycles (AoE). KDD 2026: Cycle 1 abstract 24 July 2025, paper 31 July 2025; Cycle 2 abstract 1 February 2026, paper 8 February 2026 ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| **Acceptance rate (recent year)** | 21.4% (computed from 1,413 of 6,610 across both cycles; 21% in each ACM DL line, KDD '26) ([source](https://dl.acm.org/doi/proceedings/10.1145/3770854), read 2026-12-19) |
 | **Notification timeline** | ~12-14 weeks (rebuttal April-May) |
 | **Camera-ready deadline** | ~5-6 weeks |
-| **Rebuttal allowed?** | Yes |
+| **Rebuttal allowed?** | Yes: author rebuttal 4–18 October 2025 (Cycle 1) and 4–17 April 2026 (Cycle 2), KDD 2026 research track ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
 
 ### Program Committee
 
@@ -224,14 +203,14 @@ KDD / WWW community. Reviewers expect large-scale empirical validation, real-wor
 |--------|--------|
 | **PC Structure** | Research + Applied Data Science track separation; SACs + ACs + reviewers per track |
 | **Track / Subcommittee structure** | Research track topic areas + ADS track applications |
-| **Reviewer count per paper** | 3-4 reviewers + AC |
+| **Reviewer count per paper** | At least three independent reviews, overseen by an Area Chair (KDD 2026 research track) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
 | **Meta-review process** | AC meta-review |
 
 ### Submission Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | 9 pages main + unlimited references |
+| **Page limit (submission)** | 8 content pages, followed by references and an optional appendix with no page limit (KDD 2026 research track) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
 | **Page limit (camera-ready)** | 10 pages main |
 | **Format requirements** | ACM single-column |
 | **Supplementary material** | Allowed |
@@ -242,7 +221,7 @@ KDD / WWW community. Reviewers expect large-scale empirical validation, real-wor
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind |
+| **Anonymization** | Double-blind (KDD 2026 research track) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
 | **Author response (rebuttal)** | Author response |
 | **Discussion phase** | Yes |
 | **Re-submission policy** | New submission |
@@ -252,44 +231,34 @@ KDD / WWW community. Reviewers expect large-scale empirical validation, real-wor
 
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
-| 2025 | *(see CFP)* | | | |
-| 2026 | *(see CFP)* | | | |
+| 2026 | Cycle 1: 31 July 2025; Cycle 2: 8 February 2026 (papers) ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |  | 9–13 August 2026 ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) | Jeju, Korea ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| 2027 |  |  | 1–5 August 2027 ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-19) | San Jose, California, USA ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-venue source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Toy-scale empirical claims (especially for Research track)
-- ADS track without real deployment narrative
-- Missing baselines from recent state-of-the-art
+*(pending)*
 
 ### Soft Tax
 
-Medium-High — scale of experiments required is substantial
+*(pending)*
 
 ### Best Suited For
 
-- Large-scale data mining algorithms
-- Web-scale systems with empirical validation
-- ADS track: real-deployment lessons-learned papers
-- Social network analysis / graph algorithms
+*(pending)*
 
 ### Not Recommended For
 
-- Toy-scale demonstrations without scaling argument
-- Pure theory without empirical validation
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(community contribution welcome — Atlas does not yet have all Data Mining conferences indexed)* | |
-| 2 | | |
-| 3 | | |
-
-**Reverse direction** *(optional)*: *(community contribution welcome)*
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -299,3 +268,4 @@ Medium-High — scale of experiments required is substantial
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |

@@ -2,8 +2,9 @@
 
 # ACL (Annual Meeting of the Association for Computational Linguistics)
 
-> **Last verified**: 2026-12-18
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
 
 ---
@@ -17,7 +18,7 @@
 | **Publisher** | Association for Computational Linguistics (ACL Anthology) |
 | **ISSN (Print)** | *(N/A — conference proceedings)* |
 | **ISSN (Online)** | *(N/A)* |
-| **Series ID** | aclanthology.org |
+| **Series ID** | ISBN 979-8-89176-390-6 (ACL 2026 long-papers volume); ISSN 0736-587X (print) — third-party (university repository) ([proceedings front matter](https://aclanthology.org/2026.acl-long.0.pdf); [university repository](https://eprints.whiterose.ac.uk/id/eprint/247726/), read 2026-12-19) |
 | **Founded** | 1963 |
 | **URL** | https://www.aclweb.org/ |
 | **Author / Submission Guidelines** | https://2026.aclweb.org/calls/main_conference/ |
@@ -36,7 +37,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | 2023: 23.5% (910 of 3,872 long papers); 2022: 604 long papers accepted, 701 main-conference papers in all, which the organisers give as 20.75% (701 of 3,378 papers that chose or were committed to ACL 2022) or 36.54% (701 of 1,918 committed papers), with no long-paper-only rate; 2021: 24.5% (571 of 2,327 long papers) ([official](https://aclanthology.org/2023.acl-long.0.pdf) for 2023 and [official](https://aclanthology.org/2022.acl-long.0.pdf) for 2022, proceedings front matter; compiled list for 2021: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate), read 2026-12-18; the [2021 front matter](https://aclanthology.org/2021.acl-long.0.pdf) confirms 571 long papers accepted and gives 21.2% overall, 710 of 3,350, but no long-paper submission count) | 2026-12-18 |
+| **Acceptance Rate** | 2026: 18.9% main conference (2,296 of 12,148 unique submissions from the ARR October 2025 and January 2026 cycles); Findings 17.8% (2,163) (proceedings front matter) ([source](https://aclanthology.org/2026.acl-long.0.pdf), read 2026-12-19); 2023: 23.5% (910 of 3,872 long papers); 2022: 604 long papers accepted, 701 main-conference papers in all, which the organisers give as 20.75% (701 of 3,378 papers that chose or were committed to ACL 2022) or 36.54% (701 of 1,918 committed papers), with no long-paper-only rate; 2021: 24.5% (571 of 2,327 long papers) ([official](https://aclanthology.org/2023.acl-long.0.pdf) for 2023 and [official](https://aclanthology.org/2022.acl-long.0.pdf) for 2022, proceedings front matter; compiled list for 2021: [Conference-Acceptance-Rate, MIT licence](https://github.com/lixin4ever/Conference-Acceptance-Rate), read 2026-12-18; the [2021 front matter](https://aclanthology.org/2021.acl-long.0.pdf) confirms 571 long papers accepted and gives 21.2% overall, 710 of 3,350, but no long-paper submission count) | 2026-12-19 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -44,9 +45,9 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~8 weeks within ARR cycle + venue commitment phase | |
+| **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(see Submission Cycle)* | |
-| **Time to acceptance (total)** | ~8 weeks within ARR cycle + venue commitment phase | |
+| **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | ~6 weeks after venue acceptance (camera-ready) | |
 
 ### Publication Frequency
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind |
+| **Type** | Double-blind via ACL Rolling Review (ARR); at least three reviews per submission (ARR reviewing page, marked as a legacy page) ([source](https://aclrollingreview.org/reviewing), read 2026-12-19) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
 | **Typical R+R rounds** | ARR rolling model permits multiple review cycles before venue commitment |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | *(pending — claim withdrawn 2026-08-15.)* This entry previously carried a family-level template asserting that "most major conferences publish AI use disclosure policies (2023+)". That is a generalisation about conferences, not a fact about this venue, and the linked page is the venue's own call for papers or homepage rather than a source for the claim. The [entailment audit](../../../../../../docs/ENTAILMENT_AUDIT.md) found that for some venues in this group the linked page states no AI policy at all, and for others it no longer resolves. The claim was therefore withdrawn rather than re-estimated. Conference AI policies are set per year: read the call for papers for the year you are submitting to. A contributor who has done so can fill this in via `/ja-contribute`. |
-| **Source URL** | https://2026.aclweb.org/calls/main_conference/ |
+| **Summary** | ARR/ACL policy: generative AI tools do not qualify for authorship; their use for writing or coding, and its scope, must be disclosed in the Responsible NLP Checklist ([source](https://aclrollingreview.org/cfp), read 2026-12-19) |
+| **Source URL** | https://aclrollingreview.org/cfp |
 
 ### Preprint Policy
 
@@ -94,7 +95,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Conference-specific (ACM: hybrid OA option; PMLR: full OA; ACL Anthology: full OA; OpenReview: full OA) |
+| **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(varies; ACM Open Access ~$700-2500 per paper)* |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
@@ -107,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
-| **Word limit** | See Page limit below (conferences use page rather than word limits) |
+| **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
 | **Abstract limit** | *(per conference; typically 150-300 words)* |
 | **Reference limit** | None (unlimited references) |
@@ -138,72 +139,50 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ACL community conventions (ARR rolling review). Specific conference may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the venue's own pages (calls for papers, conference sites and blogs, proceedings front matter, the ACM Digital Library) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this venue, so the Soft Metadata below is pending except where a per-venue source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-venue research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (international rotating chairs) |
-| **Non-Western epistemology openness** | Medium (NLP community is internationally diverse but Western-anchored) |
-| **Diversity topic receptiveness** | Medium-High (diversity initiatives common in NLP conference governance) |
-| **Dominant theoretical tradition** | Empirical NLP + computational linguistics + (more recently) LLM research |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position task contribution + dataset / method novelty
-- **If yes, what kind?** Must clearly position the NLP contribution
-- **Consequences of ignoring it**: Reviewer pushback on monolingual-only claims (multilingual fairness expected); unclear task formulation triggers AC concern
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | NLP conference norm |
-| Qualitative interviews | 2 | NLP conventions |
-| Autoethnography | 1 | NLP third-wave receptiveness |
-| Theoretical / Conceptual | 3 | Accepted with empirical implications |
-| Mixed methods | 3 | NLP norm |
-| Meta-analysis | 3 | Less common at conferences than journals |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — 'we' standard |
-| **Expected density** | Standard for NLP community |
-| **Writing style notes** | Technical; benchmark tables prominent; LaTeX-typeset; first-person plural standard |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-ACL community. Reviewers expect linguistic awareness, dataset documentation, multilingual considerations, error analysis. ARR rolling review model means reviewer assignment may span cycles. 3 reviewers + AC; SAC oversees consolidation.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Empirical NLP + computational linguistics + (more recently) LLM research | NLP community affiliation |
-| **Reviewer competence variance** | Medium — linguistic-heavy vs ML-heavy submissions get different reviewer mixes | |
-| **Quantitative mindset bias on qualitative work?** | High — benchmark performance expected; qualitative error analysis welcomed alongside | |
-| **Discourse community signals (editorial board)** | NLP community leadership | https://www.aclweb.org/ |
+*(pending — no per-venue source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Hate speech / toxicity | High | Established subfield; ethical review required |
-| Privacy / dataset deanonymization | High | Strong norms post-2020 |
-| Low-resource languages / endangered languages | High | Welcomed area |
-| LLM safety / red-teaming | Medium-High | Emerging; venue-dependent |
+| Hate speech / toxicity | *(pending)* | |
+| Privacy / dataset deanonymization | *(pending)* | |
+| Low-resource languages / endangered languages | *(pending)* | |
+| LLM safety / red-teaming | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Soft expectation |
-| **Single-author acceptance** | Common |
-| **Independent scholar friendliness** | Medium (conferences expect lab affiliation but accept independents with demonstrated research) |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
@@ -213,11 +192,11 @@ ACL community. Reviewers expect linguistic awareness, dataset documentation, mul
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | ACL Rolling Review (ARR) — bimonthly cycles, then committed to ACL for venue assignment |
-| **Acceptance rate (recent year)** | ~20-22% (ACL main); higher for short papers |
+| **Submission deadline pattern** | ACL 2026: all papers are submitted to ARR; January 2026 cycle deadline 5 January 2026, commitment to ACL 2026 by 14 March 2026 ([source](https://2026.aclweb.org/calls/main_conference_papers/), read 2026-12-19) |
+| **Acceptance rate (recent year)** | 18.9% main conference, 17.8% Findings (2,296 and 2,163 of 12,148, ACL 2026) ([source](https://aclanthology.org/2026.acl-long.0.pdf), read 2026-12-19) |
 | **Notification timeline** | ~8 weeks within ARR cycle + venue commitment phase |
 | **Camera-ready deadline** | ~6 weeks after venue acceptance |
-| **Rebuttal allowed?** | Yes (within ARR) |
+| **Rebuttal allowed?** | Yes, within ARR: author response 18–24 November 2025 (ARR October 2025 cycle) and 15–21 February 2026 (ARR January 2026 cycle), the two cycles feeding ACL 2026 ([ARR dates page, archived 9 February 2026](http://web.archive.org/web/20260209151422/https://aclrollingreview.org/dates), read 2026-12-19) |
 
 ### Program Committee
 
@@ -225,14 +204,14 @@ ACL community. Reviewers expect linguistic awareness, dataset documentation, mul
 |--------|--------|
 | **PC Structure** | Senior Area Chairs (SACs) + Area Chairs (ACs) + reviewers; topic areas tied to ACL areas |
 | **Track / Subcommittee structure** | ACL track areas (Computational Social Science / Dialogue / Generation / Machine Learning for NLP / etc.) |
-| **Reviewer count per paper** | 3 reviewers + AC |
+| **Reviewer count per paper** | At least three reviews per submission (ARR reviewing page, marked as a legacy page) ([source](https://aclrollingreview.org/reviewing), read 2026-12-19) |
 | **Meta-review process** | AC meta-review; SAC consolidation |
 
 ### Submission Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | 8 pages main (long); 4 pages main (short); unlimited references; limited appendix |
+| **Page limit (submission)** | Long papers up to 8 pages of content; short papers up to 4 pages of content (ARR call for papers) ([source](https://aclrollingreview.org/cfp), read 2026-12-19) |
 | **Page limit (camera-ready)** | 9 pages main (long); 5 pages main (short) |
 | **Format requirements** | ACL LaTeX template |
 | **Supplementary material** | Allowed |
@@ -243,7 +222,7 @@ ACL community. Reviewers expect linguistic awareness, dataset documentation, mul
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind |
+| **Anonymization** | Double-blind via ARR ([source](https://aclrollingreview.org/reviewing), read 2026-12-19) |
 | **Author response (rebuttal)** | Author response per ARR cycle |
 | **Discussion phase** | Yes within ARR |
 | **Re-submission policy** | ARR allows revision-and-recommit for next cycle; committed papers go to next ACL/EMNLP/NAACL |
@@ -253,46 +232,34 @@ ACL community. Reviewers expect linguistic awareness, dataset documentation, mul
 
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
-| 2025 | *(see CFP)* | | | |
-| 2026 | *(see CFP)* | | | |
+| 2026 | ARR January 2026 cycle: 5 January 2026; commitment 14 March 2026 ([source](https://2026.aclweb.org/calls/main_conference_papers/), read 2026-12-19) |  | 2–7 July 2026 ([source](https://2026.aclweb.org/), read 2026-12-19) | San Diego, California, USA ([source](https://2026.aclweb.org/), read 2026-12-19) |
+| 2027 |  |  | 17–22 August 2027 ([source](https://2027.aclweb.org/), read 2026-12-19) | Kyoto, Japan ([source](https://2027.aclweb.org/), read 2026-12-19) |
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-venue source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- English-only claims without multilingual disclaimer
-- Missing dataset documentation (data sheets / model cards)
-- Missing error analysis for empirical NLP claims
-- Unethical data collection without disclosure
+*(pending)*
 
 ### Soft Tax
 
-Medium-High. ARR cycle model allows revision but venue commitment phase still selective.
+*(pending)*
 
 ### Best Suited For
 
-- Novel NLP tasks with dataset release
-- Multilingual / low-resource language work
-- Computational linguistics with rigorous evaluation
-- LLM analysis / probing papers
+*(pending)*
 
 ### Not Recommended For
 
-- English-monolingual claims without justification
-- Pure prompt engineering without methodological contribution
-- Position papers without empirical backing
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(community contribution welcome — Atlas does not yet have all NLP conferences indexed)* | |
-| 2 | | |
-| 3 | | |
-
-**Reverse direction** *(optional)*: *(community contribution welcome)*
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -302,3 +269,4 @@ Medium-High. ARR cycle model allows revision but venue commitment phase still se
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 2 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
