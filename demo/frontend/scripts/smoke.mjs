@@ -2,7 +2,8 @@
  * Post-deploy check, against any base URL. The list is the one the sibling
  * product sites keep in their release gate (docs/status/SITE_SPEC.md, O2):
  * the pages, robots.txt, sitemap.xml, llms.txt, an unknown URL that must be a
- * 404, and the response headers. It reads only; it sends no body and no cookie.
+ * 404, and the response headers. It reads, and sends one POST that is invalid on
+ * purpose (consent missing), so it can never add a contribution; no cookie.
  *
  *   npm run smoke                                       local preview (npm run preview)
  *   node scripts/smoke.mjs https://journal-atlas.chroniclecore.com
@@ -42,7 +43,7 @@ async function get(url) {
 
 // Every page in both languages. The Chinese ones live under /zh-hant/ and must
 // say so in <html lang> and point back at their English counterpart.
-const PAGES = ["/", "/about/", "/ai/", "/privacy/", "/status/"];
+const PAGES = ["/", "/about/", "/ai/", "/contribute/", "/privacy/", "/status/"];
 for (const lang of ["en", "zh-Hant"]) {
   for (const page of PAGES) {
     const path = lang === "en" ? page : `/zh-hant${page}`;
@@ -146,6 +147,18 @@ try {
 } catch {
   /* reported below */
 }
+// The contribution endpoint exists and validates. The body is invalid on purpose
+// (no consent), so this can never put anything into the review queue.
+let contrib = null;
+try {
+  contrib = await fetch(api + "/api/contribute", {
+    method: "POST",
+    headers: { ...headers, "content-type": "application/json" },
+    body: JSON.stringify({ kind: "other", message: "smoke test", source: "site", consent: false }),
+  });
+} catch {}
+check("API POST /api/contribute answers an invalid body with 422", contrib?.status === 422, contrib ? String(contrib.status) : "no response");
+check("API /api/health reports how many contributions wait (a number only)", typeof health?.contributions_pending === "number", health ? String(health.contributions_pending) : "no JSON");
 check("API /api/health names the provider and both models", Boolean(health?.provider && health?.extraction_model && health?.synthesis_model), health ? JSON.stringify({ provider: health.provider }) : "no JSON");
 
 const failed = results.filter((x) => !x.ok);

@@ -98,6 +98,8 @@ const TEXT_PAIRS = [
   ["on-accent", "accent"], ["on-accent", "accent-hover"],
   ["warn-fg", "warn-bg"], ["danger-fg", "danger-bg"],
   ["tier1-fg", "tier1-bg"], ["tier2-fg", "tier2-bg"], ["tierai-fg", "tierai-bg"],
+  // The Contribute page: the sent notice, an over-length counter, the diagram's labels.
+  ["fg", "tier1-bg"], ["danger-fg", "bg"], ["fg-strong", "surface"],
 ];
 const NONTEXT_PAIRS = [
   ["control", "bg"], ["control", "surface"], ["control", "info-bg"], ["control", "raised"],
@@ -257,7 +259,9 @@ async function checkPages({ PAGES, SITE, absoluteUrl, LANG_TAG, LANGS, DEFAULT_L
 
     // Links and fragments that point inside the site must land somewhere.
     for (const [tag, href] of html.matchAll(/<a [^>]*href="(\/[^"]*)"/g)) {
-      const [path, frag] = decode(href).split("#");
+      // A query string ("/contribute/?venue=x") does not change which file is served.
+      const [withQuery, frag] = decode(href).split("#");
+      const path = withQuery.split("?")[0];
       // A page links to its own language's pages; only the language switch crosses over.
       if (!/class="lang-switch"/.test(tag) && !/^\/(assets|favicon)/.test(path) && !path.startsWith(EN_ONLY_PREFIX) && langOfPath(path) !== page.lang) {
         fail(where, `links to ${href}, a page in the other language (only the language switch may)`);
@@ -400,7 +404,7 @@ async function checkGenerated({ PAGES, absoluteUrl }, generated) {
     const email = frame.match(EMAIL)?.[0];
     if (email && email !== SITE_EMAIL) fail(where, `an email address is visible outside the entry: ${email}`);
     for (const [, href] of html.matchAll(/<a [^>]*href="(\/[^"#]*)(?:#[^"]*)?"/g)) {
-      const path = decode(href);
+      const path = decode(href).split("?")[0];
       if (path !== "/" && !(await exists(join(DIST, path)))) fail(where, `link to ${path} does not resolve`);
     }
     for (const [, frag] of html.matchAll(/<a [^>]*href="#([^"]+)"/g)) {

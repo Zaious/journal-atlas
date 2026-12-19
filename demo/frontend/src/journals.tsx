@@ -273,8 +273,9 @@ export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, 
           <a href="/ai/">{TIER_LINE[e.tier]}</a>
           {page.lastmod && <> File last changed {page.lastmod}.</>}{" "}
           <a href={source} target="_blank" rel="noreferrer">
-            Markdown source
+            Source file on GitHub
           </a>{" "}
+          · <a href={`/contribute/?venue=${encodeURIComponent(e.slug)}`}>Suggest a change</a>{" "}
           ·{" "}
           <a href={ISSUES_URL} target="_blank" rel="noreferrer">
             Report a mistake

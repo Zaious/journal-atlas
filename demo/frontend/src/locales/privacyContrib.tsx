@@ -1,0 +1,65 @@
+/**
+ * The privacy page's section on contributions, read only by the build
+ * (entry-server.tsx renders it into prerendered.ts) so its text costs the
+ * bundle nothing. Plain prose with no live values. The English is the
+ * original; the Chinese says the same and no more reassuringly.
+ */
+import type { ReactNode } from "react";
+import type { Lang } from "../i18n";
+
+export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
+  en: (
+    <section id="contributions">
+      <h2>What you send to contribute</h2>
+      <p>
+        The <a href="/contribute/">contribute form</a>, and the contribute skill
+        when you tell it to send, are the one place where the project keeps what
+        you write. This applies only if you choose to send something.
+      </p>
+      <ul>
+        <li>
+          What is kept: the fields you filled in (what kind of contribution, the
+          venue, your message, where and when, and a contact if you gave one),
+          your agreement to publication, whether it came from the site or the
+          skill, a random reference number and the time it arrived. Your address
+          and your browser&apos;s details are not stored with it.
+        </li>
+        <li>
+          Where: in files on the project&apos;s API host, until it is reviewed.
+          Claude checks it against sources and the maintainer decides; nothing is
+          published automatically.
+        </li>
+        <li>
+          For how long: a submission that is not used is deleted within 90 days
+          of that decision. One that is used is kept until it is written into the
+          public repository, then deleted; the public edit is the record.
+        </li>
+        <li>
+          Your contact is never published. Your text may be published in the
+          knowledge base under CC BY-SA 4.0, as you agreed when sending.
+        </li>
+        <li>
+          To limit abuse, the API counts submissions per address (a few an hour)
+          in memory only, as it does for searches.
+        </li>
+      </ul>
+    </section>
+  ),
+  "zh-Hant": (
+    <section id="contributions">
+      <h2>你為貢獻而送出的內容</h2>
+      <p>
+        <a href="/zh-hant/contribute/">貢獻表單</a>，以及你要求貢獻 skill 送出時，是本專案唯一會保存你所寫內容的地方。這只在你自己選擇送出時才適用。
+      </p>
+      <ul>
+        <li>
+          保存的內容：你填寫的欄位（貢獻類型、期刊或研討會、你的訊息、出處與時間，以及你若有留下的聯絡方式）、你對公開的同意、內容來自本站還是 skill、一個隨機編號與送達時間。你的位址與瀏覽器資訊不會和它一起保存。
+        </li>
+        <li>保存在哪裡：專案 API 主機上的檔案，直到審閱完畢。Claude 會對照來源檢查，由維護者決定；不會自動公開任何東西。</li>
+        <li>保存多久：未採用的內容會在決定後 90 天內刪除。採用的內容保存到寫進公開儲存庫為止，之後刪除；那次公開修改就是紀錄。</li>
+        <li>你的聯絡方式永遠不會公開。你的文字可能依 CC BY-SA 4.0 公開在知識庫中，這是你送出時同意的。</li>
+        <li>為了限制濫用，API 會依位址計算送出次數（每小時幾次），只存在記憶體中，和搜尋相同。</li>
+      </ul>
+    </section>
+  ),
+};

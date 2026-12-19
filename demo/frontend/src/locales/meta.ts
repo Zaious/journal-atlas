@@ -9,7 +9,7 @@
  */
 import type { Lang } from "../i18n";
 
-export type PageId = "home" | "about" | "ai" | "glossary" | "privacy" | "status" | "notfound";
+export type PageId = "home" | "about" | "ai" | "glossary" | "contribute" | "privacy" | "status" | "notfound";
 
 export interface PageText {
   title: string;
@@ -41,6 +41,12 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       description:
         "What SSCI, SCIE, ESCI and AHCI cover, why a JCR Q1 and a Scimago Q1 can differ, and what APC and diamond, gold and hybrid open access mean. Key rules link to sources.",
       navLabel: "Glossary",
+    },
+    contribute: {
+      title: "Contribute to Journal Atlas: share what you know about a journal",
+      description:
+        "Correct an entry or share a submission or review experience, with no account: a short form, an AI interview, or GitHub. What open data means here and what happens after you send.",
+      navLabel: "Contribute",
     },
     privacy: {
       title: "Privacy: what happens to the text you paste",
@@ -80,6 +86,12 @@ export const PAGE_TEXT: Record<Lang, Record<PageId, PageText>> = {
       description:
         "SSCI、ESCI、TSSCI 差在哪？JCR 的 Q1 和 Scimago 的 Q1 為什麼不一樣？APC、鑽石與金色開放取用是什麼意思？關鍵規則附原始出處。",
       navLabel: "名詞解釋",
+    },
+    contribute: {
+      title: "參與 Journal Atlas：分享你對某本期刊的了解",
+      description:
+        "不需帳號就能修正條目，或分享投稿與審稿經驗：一份簡短表單、AI 訪談，或 GitHub。說明這裡的「開放資料」是什麼意思，以及送出之後會發生什麼。",
+      navLabel: "參與貢獻",
     },
     privacy: {
       title: "隱私：你貼上的文字會怎麼處理",

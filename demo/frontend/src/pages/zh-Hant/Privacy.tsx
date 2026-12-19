@@ -1,10 +1,12 @@
 import { RailLayout, sections } from "../../components/PageRail";
 import { providerLabel, useHealth } from "../../api";
+import { prerendered } from "../../prerendered";
 import { ISSUES_URL, SITE } from "../../site";
 
 const S = sections([
   ["your-text", "你貼上的文字"],
   ["api-keeps", "API 保存什麼"],
+  ["contributions", "你為貢獻而送出的內容"],
   ["browser", "在你的瀏覽器中"],
   ["others", "還有誰涉入"],
   ["questions", "問題與請求"],
@@ -41,7 +43,7 @@ export default function Privacy() {
             {provider ? `（目前為 ${provider}，依 API 回報）` : ""}
             。供應商閱讀它以擷取你論文的屬性；而為了撰寫推薦與任何追問，會再連同知識庫的摘錄收到一次。
           </li>
-          <li>API 沒有資料庫，也不會把你的文字寫到任何地方。它只在請求進行的期間存在於記憶體中。</li>
+          <li>API 沒有資料庫，也不會把你貼上的文字寫到任何地方。它只在請求進行的期間存在於記憶體中。</li>
           <li>
             供應商保留什麼、保留多久，由供應商自己的條款決定，不由本專案決定。在貼上任何你不會直接送給該供應商的內容之前，請先閱讀這些條款。
           </li>
@@ -78,6 +80,9 @@ export default function Privacy() {
         </ul>
       </section>
 
+      {/* Build-time markup (locales/privacyContrib.tsx via prerendered.ts): plain prose, kept out of the bundle. */}
+      <div className="privacy-contrib" dangerouslySetInnerHTML={{ __html: prerendered("privacy-contrib:zh-Hant", ".privacy-contrib") }} />
+
       <section id="browser">
         <h2>{S.h("browser")}</h2>
         <p>
@@ -102,7 +107,7 @@ export default function Privacy() {
             </tr>
             <tr>
               <th scope="row">API 主機</th>
-              <td>由維護者營運的一台租用虛擬伺服器。它接收你貼上的文字，並轉交給下面的供應商。</td>
+              <td>由維護者營運的一台租用虛擬伺服器。它接收你貼上的文字，並轉交給下面的供應商；也保存你選擇送出的貢獻，直到審閱完畢。</td>
             </tr>
             {SITE.contact.email && (
               <tr>
@@ -122,7 +127,7 @@ export default function Privacy() {
       <section id="questions">
         <h2>{S.h("questions")}</h2>
         <p>
-          由於專案沒有儲存任何能識別你的東西，這一側沒有什麼可以查詢或刪除。其他事情請在 GitHub{" "}
+          除非你透過貢獻表單或 skill 送出過內容，專案沒有儲存任何能識別你的東西，這一側沒有什麼可以查詢或刪除。要撤回一份貢獻，請附上你拿到的編號。其他事情請在 GitHub{" "}
           <a href={ISSUES_URL} target="_blank" rel="noreferrer">
             開一則 issue
           </a>

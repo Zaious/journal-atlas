@@ -163,6 +163,14 @@ const BASE: PageBase[] = [
     },
   },
   {
+    id: "contribute",
+    path: "/contribute/",
+    sources: {
+      en: ["src/pages/Contribute.tsx", "src/locales/contribute.tsx", "src/components/ContributeForm.tsx"],
+      "zh-Hant": ["src/pages/Contribute.tsx", "src/locales/contribute.tsx", "src/components/ContributeForm.tsx"],
+    },
+  },
+  {
     id: "privacy",
     path: "/privacy/",
     sources: { en: ["src/pages/Privacy.tsx"], "zh-Hant": ["src/pages/zh-Hant/Privacy.tsx"] },

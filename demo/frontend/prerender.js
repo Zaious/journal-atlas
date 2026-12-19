@@ -52,7 +52,7 @@ const emailOff = (html) =>
   html.replace(/<a href="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>/g, (link) => `<!--email_off-->${link}<!--/email_off-->`);
 const SEO_MARKER = "<!--seo-->";
 
-const { render, PAGES, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage } = await import(
+const { render, prepareContribute, PAGES, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage } = await import(
   "./dist-ssr/entry-server.js"
 );
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -62,6 +62,32 @@ if (!template.includes(EMPTY_ROOT) || !template.includes(SEO_MARKER)) {
   console.error(`prerender: dist/index.html needs an empty ${EMPTY_ROOT} and a ${SEO_MARKER} marker`);
   process.exit(1);
 }
+
+/**
+ * The last commits that touched the entries, for the Contribute page's "Recent
+ * changes" list. Read at build time; with no git or no history (an exported
+ * tarball, a shallow clone with no entry commits) the list is empty and the
+ * page leaves the section out rather than failing the build.
+ */
+function recentChanges(limit = 15) {
+  try {
+    const out = execFileSync(
+      "git",
+      ["log", "--no-merges", `-${limit}`, "--format=%H%x09%cs%x09%s", "--", "skills/journal-atlas/references/journals/"],
+      { cwd: join(ROOT, "..", ".."), encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] },
+    );
+    return out
+      .split("\n")
+      .map((line) => line.split("\t"))
+      .filter(([hash, date, subject]) => /^[0-9a-f]{40}$/.test(hash ?? "") && /^\d{4}-\d{2}-\d{2}$/.test(date ?? "") && subject)
+      .map(([hash, date, ...rest]) => ({ hash, date, subject: rest.join(" ") }));
+  } catch {
+    return [];
+  }
+}
+const changes = recentChanges();
+prepareContribute(changes);
+console.log(`prerender: ${changes.length} recent changes for the Contribute page`);
 
 function outFile(page) {
   if (page.path === "/") return join(DIST, "index.html");
