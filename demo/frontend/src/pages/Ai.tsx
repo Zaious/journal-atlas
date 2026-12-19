@@ -1,7 +1,17 @@
+import { RailLayout, sections } from "../components/PageRail";
+import { FieldMap } from "../components/FieldMap";
 import { providerLabel, useCoverage, useHealth } from "../api";
 import { HumanEvidence } from "../components/HumanEvidence";
 import { VersionLine } from "../components/VersionLine";
 import { SITE } from "../site";
+
+const S = sections([
+  ["first-hand", "First-hand reports"],
+  ["written-by", "What was written by what"],
+  ["how-recommendation", "How a recommendation is produced"],
+  ["will-not", "What the project will not do"],
+  ["studying", "Studying it"],
+] as const);
 
 /**
  * What is AI here, said in one place and next to what no entry yet records.
@@ -19,6 +29,7 @@ export default function Ai() {
   const provider = providerLabel(health?.provider);
 
   return (
+    <RailLayout toc={S.items} top={<FieldMap placement="rail" />}>
     <article className="prose">
       <h1>How Journal Atlas is made, and what is AI</h1>
       <p className="lede">
@@ -27,8 +38,8 @@ export default function Ai() {
         and what the project will not claim.
       </p>
 
-      <section>
-        <h2>First-hand reports</h2>
+      <section id="first-hand">
+        <h2>{S.h("first-hand")}</h2>
         <p className="callout">
           {coverage
             ? coverage.human_evidence
@@ -45,8 +56,8 @@ export default function Ai() {
         </p>
       </section>
 
-      <section>
-        <h2>What was written by what</h2>
+      <section id="written-by">
+        <h2>{S.h("written-by")}</h2>
         <table className="plain-table">
           <caption className="sr-only">Parts of the project, their basis, and how each is marked</caption>
           <thead>
@@ -76,6 +87,10 @@ export default function Ai() {
                 An AI model researched each journal against public sources
                 (publisher policy pages, recent publications, review-time
                 aggregators). Where no public source existed the field is blank.
+                Since 2026-12-16 the per-venue facts and first-hand ledgers are
+                gathered by Meta, an AI research agent on <a href="https://muse.ai/" target="_blank" rel="noreferrer">Muse</a>; Claude checks
+                every row against its source page before writing it into an entry,
+                and the maintainer decides what merges.
               </td>
               <td>
                 A note banner, a per-field <code>signal_quality</code> score from
@@ -126,6 +141,7 @@ export default function Ai() {
             </tr>
           </tbody>
         </table>
+        <FieldMap placement="inline" />
         <p className="footnote">
           Where each tier&apos;s entries came from is documented in the repository,
           in <code>SEED_DATA_QUALITY.md</code>. This page makes no claim about who
@@ -133,8 +149,8 @@ export default function Ai() {
         </p>
       </section>
 
-      <section>
-        <h2>How a recommendation is produced</h2>
+      <section id="how-recommendation">
+        <h2>{S.h("how-recommendation")}</h2>
         <ol>
           <li>
             <strong>Reading your description.</strong>{" "}
@@ -183,8 +199,8 @@ export default function Ai() {
         </p>
       </section>
 
-      <section>
-        <h2>What the project will not do</h2>
+      <section id="will-not">
+        <h2>{S.h("will-not")}</h2>
         <ul>
           <li>Present an AI-researched or Estimated entry as verified, or let a tier badge stand in for a person having checked it.</li>
           <li>Fill an unknown field with a plausible value. A blank stays blank and is shown as blank.</li>
@@ -194,8 +210,8 @@ export default function Ai() {
         </ul>
       </section>
 
-      <section>
-        <h2>Studying it</h2>
+      <section id="studying">
+        <h2>{S.h("studying")}</h2>
         <p>
           The knowledge base, the scoring script and the per-tier coverage
           measurements are public under {SITE.license.content} and{" "}
@@ -205,5 +221,6 @@ export default function Ai() {
         <VersionLine version={coverage?.version} />
       </section>
     </article>
+    </RailLayout>
   );
 }

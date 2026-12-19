@@ -1746,3 +1746,379 @@ html:lang(zh-Hant) .faq h2 {
 .entry-about {
   margin-top: 2rem;
 }
+
+/* ---------- right rail (About, How it's made, Glossary, Privacy) ---------- */
+
+/* Below the breakpoint the rail is not shown and the page is the one text
+   column it always was. From it up, the frame's empty right side carries the
+   page's section list (and, on How it's made, the field chart), and the text
+   column keeps its measure. components/PageRail.tsx. */
+.page-rail {
+  display: none;
+}
+
+.prose section[id] {
+  scroll-margin-top: 1rem;
+}
+
+@media (min-width: 1100px) {
+  .rail-layout {
+    display: grid;
+    grid-template-columns: minmax(0, var(--measure)) minmax(0, 1fr);
+    column-gap: 3.5rem;
+  }
+
+  .page-rail {
+    display: block;
+    padding-top: 1.6rem;
+  }
+
+  /* The field chart is shown here, so its copy in the text column is not. */
+  .fieldmap--inline {
+    display: none;
+  }
+}
+
+.rail-toc {
+  position: sticky;
+  top: 1.5rem;
+  margin-top: 1.5rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--line);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.page-rail > .rail-toc:first-child {
+  margin-top: 0;
+}
+
+.rail-title {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.rail-toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rail-toc li + li {
+  margin-top: 0.15rem;
+}
+
+.rail-toc a {
+  display: block;
+  padding: 0.3rem 0;
+  color: var(--accent-text);
+  text-decoration: none;
+}
+
+.rail-toc a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- field chart (components/FieldMap.tsx) ---------- */
+
+.fieldmap {
+  margin: 1.2rem 0 1.4rem;
+  padding: 1.1rem 1.2rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--raised);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.page-rail .fieldmap {
+  margin: 0;
+}
+
+.fieldmap-title {
+  margin: 0 0 0.8rem;
+  color: var(--fg-strong);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.fieldmap-state {
+  margin: 0;
+  color: var(--muted);
+}
+
+.fieldmap-donut {
+  display: grid;
+  grid-template-columns: minmax(0, 10.5rem) minmax(0, 1fr);
+  gap: 0.4rem 1rem;
+  align-items: center;
+}
+
+.donut {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.slice {
+  stroke: var(--raised);
+  stroke-width: 2;
+  transition: opacity 0.15s ease;
+}
+
+.slice:focus-visible {
+  outline: none;
+  stroke: var(--focus);
+  stroke-width: 4;
+}
+
+.slice.is-dim {
+  opacity: 0.35;
+}
+
+.slice.cat-1 { fill: var(--cat-1); }
+.slice.cat-2 { fill: var(--cat-2); }
+.slice.cat-3 { fill: var(--cat-3); }
+.slice.cat-4 { fill: var(--cat-4); }
+.slice.cat-5 { fill: var(--cat-5); }
+.slice.cat-6 { fill: var(--cat-6); }
+.slice.cat-7 { fill: var(--cat-7); }
+.slice.cat-other { fill: var(--cat-other); }
+
+.donut-total {
+  fill: var(--fg-strong);
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.donut-unit {
+  fill: var(--muted);
+  /* SVG units: the donut is drawn at about 0.8 of its viewBox, so this lands
+     at 12 px or more on screen. */
+  font-size: 1rem;
+}
+
+.donut-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.fieldmap .legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  width: 100%;
+  min-height: 1.9rem;
+  margin: 0;
+  padding: 0.15rem 0.35rem;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--fg);
+  font-size: 0.85rem;
+  font-weight: 400;
+  text-align: left;
+}
+
+.fieldmap .legend-item:hover:not(:disabled),
+.fieldmap .legend-item.is-active,
+.fieldmap .legend-item[aria-pressed="true"] {
+  background: var(--surface-hover);
+}
+
+.fieldmap .legend-item:active:not(:disabled) {
+  transform: none;
+}
+
+.swatch {
+  flex-shrink: 0;
+  width: 0.7rem;
+  height: 0.7rem;
+}
+
+.legend-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.legend-count {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.fieldmap-readout,
+.fieldmap-hint {
+  grid-column: 1 / -1;
+  margin: 0.3rem 0 0;
+  min-height: 2.6em;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.fieldmap-hint {
+  min-height: 0;
+}
+
+.fieldmap-bars {
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.fieldmap-bars-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.fieldmap-subtitle {
+  margin: 0;
+  color: var(--fg-strong);
+  font-weight: 600;
+}
+
+.seg-toggle {
+  display: inline-flex;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.seg-toggle button {
+  margin: 0;
+  min-height: 2rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent-text);
+  font-size: 0.8rem;
+}
+
+.seg-toggle button + button {
+  border-left: 1px solid var(--control);
+}
+
+.seg-toggle button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.seg-toggle button:hover:not(:disabled):not([aria-pressed="true"]) {
+  background: var(--surface-hover);
+}
+
+.tier-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.9rem;
+  list-style: none;
+  margin: 0.6rem 0 0.4rem;
+  padding: 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.tier-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.seg-tier1 { fill: var(--tier1-fg); }
+.seg-ai { fill: var(--tierai-fg); }
+.seg-tier2 { fill: var(--tier2-fg); }
+
+.row-track {
+  fill: var(--surface-2);
+}
+
+.fieldmap-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.fieldmap-row {
+  display: block;
+  padding: 0.25rem 0.35rem 0.3rem;
+  border-radius: 6px;
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.fieldmap-row:hover,
+.fieldmap-row.is-active {
+  background: var(--surface-hover);
+}
+
+.row-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+}
+
+.row-total {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.row-bar {
+  display: block;
+  width: 100%;
+  height: 0.5rem;
+  margin-top: 0.15rem;
+}
+
+.row-detail {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 480px) {
+  .fieldmap-donut {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .donut {
+    max-width: 11rem;
+    margin: 0 auto;
+  }
+}
+
+/* Inside a .prose column the chart keeps its own list, paragraph and link
+   styles rather than the running text's. */
+.fieldmap ul {
+  margin: 0;
+  padding: 0;
+}
+
+.fieldmap li + li {
+  margin-top: 0;
+}
+
+.fieldmap p {
+  margin-bottom: 0;
+}
+
+.fieldmap .fieldmap-row {
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.fieldmap .tier-legend {
+  margin: 0.6rem 0 0.4rem;
+}
+
+.slice:focus {
+  outline: none;
+}

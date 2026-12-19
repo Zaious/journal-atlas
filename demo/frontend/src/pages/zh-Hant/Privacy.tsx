@@ -1,5 +1,14 @@
+import { RailLayout, sections } from "../../components/PageRail";
 import { providerLabel, useHealth } from "../../api";
 import { ISSUES_URL, SITE } from "../../site";
+
+const S = sections([
+  ["your-text", "你貼上的文字"],
+  ["api-keeps", "API 保存什麼"],
+  ["browser", "在你的瀏覽器中"],
+  ["others", "還有誰涉入"],
+  ["questions", "問題與請求"],
+] as const);
 
 /** Bump with any change to what the site or API collects or who receives it. Same date as the English page. */
 const EFFECTIVE = "2026-12-19";
@@ -16,6 +25,7 @@ export default function Privacy() {
   const limits = health?.limits;
 
   return (
+    <RailLayout toc={S.items}>
     <article className="prose">
       <h1>隱私：你貼上的文字會怎麼處理</h1>
       <p className="lede">
@@ -23,8 +33,8 @@ export default function Privacy() {
       </p>
       <p className="footnote">生效日 {EFFECTIVE}。儲存庫的歷史紀錄就是本頁的變更紀錄。</p>
 
-      <section>
-        <h2>你貼上的文字</h2>
+      <section id="your-text">
+        <h2>{S.h("your-text")}</h2>
         <ul>
           <li>
             它從你的瀏覽器送到示範的 API，再由 API 送到語言模型供應商
@@ -45,8 +55,8 @@ export default function Privacy() {
         </p>
       </section>
 
-      <section>
-        <h2>API 保存什麼</h2>
+      <section id="api-keeps">
+        <h2>{S.h("api-keeps")}</h2>
         <ul>
           <li>
             為了執行上限，它會依訪客位址計算請求次數
@@ -68,15 +78,15 @@ export default function Privacy() {
         </ul>
       </section>
 
-      <section>
-        <h2>在你的瀏覽器中</h2>
+      <section id="browser">
+        <h2>{S.h("browser")}</h2>
         <p>
           本站不設 cookie，也不使用 local 或 session storage。本站載入一個第三方腳本：由 Cloudflare 加進頁面的 Cloudflare Web Analytics。它同樣不設 cookie、不使用 local storage，送給 Cloudflare 的是彙總數字：瀏覽了哪一頁、來源網址、國家、瀏覽器與裝置類型，以及頁面載入時間。詳見{" "}<a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noreferrer">Cloudflare Web Analytics</a>{" "}與{" "}<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noreferrer">Cloudflare 隱私權政策</a>。本站沒有廣告，也沒有其他第三方的分析、字型或圖片；若出現其他第三方資源，建置就會失敗。通往 GitHub 與其他地方的連結在你點擊之前不會做任何事，點擊之後則適用該網站自己的政策。
         </p>
       </section>
 
-      <section>
-        <h2>還有誰涉入</h2>
+      <section id="others">
+        <h2>{S.h("others")}</h2>
         <table className="plain-table">
           <caption className="sr-only">第三方及其處理的內容</caption>
           <thead>
@@ -109,8 +119,8 @@ export default function Privacy() {
         <p className="footnote">這個表格會與供應商或主機的任何更動在同一次變更中一起修改。上面的供應商名稱是從 API 讀取的。</p>
       </section>
 
-      <section>
-        <h2>問題與請求</h2>
+      <section id="questions">
+        <h2>{S.h("questions")}</h2>
         <p>
           由於專案沒有儲存任何能識別你的東西，這一側沒有什麼可以查詢或刪除。其他事情請在 GitHub{" "}
           <a href={ISSUES_URL} target="_blank" rel="noreferrer">
@@ -125,5 +135,6 @@ export default function Privacy() {
         </p>
       </section>
     </article>
+    </RailLayout>
   );
 }

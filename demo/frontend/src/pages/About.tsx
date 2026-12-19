@@ -1,5 +1,15 @@
+import { RailLayout, sections } from "../components/PageRail";
 import { useCoverage } from "../api";
 import { ISSUES_URL, SITE } from "../site";
+
+const S = sections([
+  ["what", "What it is, and what it is not"],
+  ["who", "Who made this, and why"],
+  ["lineage", "Picking up where Open Journal Matcher left off"],
+  ["paper", "The paper"],
+  ["contact", "Contact, corrections, and contributing"],
+  ["licence", "Licence"],
+] as const);
 
 /**
  * Who is behind this, why it exists, and where to say it is wrong.
@@ -12,6 +22,7 @@ export default function About() {
   const coverage = useCoverage().data;
 
   return (
+    <RailLayout toc={S.items}>
     <article className="prose">
       <h1>About Journal Atlas</h1>
       <p className="lede">
@@ -20,8 +31,8 @@ export default function About() {
         is a window onto it.
       </p>
 
-      <section>
-        <h2>What it is, and what it is not</h2>
+      <section id="what">
+        <h2>{S.h("what")}</h2>
         <p>
           Each journal or conference is one Markdown file in a Git repository.
           An entry holds the facts you can look up (publisher, fees, review
@@ -39,7 +50,7 @@ export default function About() {
       </section>
 
       <section id="who">
-        <h2>Who made this, and why</h2>
+        <h2>{S.h("who")}</h2>
         <p>
           I&apos;m{" "}
           <a href={SITE.author.url} target="_blank" rel="noreferrer">
@@ -66,8 +77,8 @@ export default function About() {
         </p>
       </section>
 
-      <section>
-        <h2>Picking up where Open Journal Matcher left off</h2>
+      <section id="lineage">
+        <h2>{S.h("lineage")}</h2>
         <p>
           There is a twenty-year line of journal recommenders, and most of them
           are switched off. The one this project owes most to is{" "}
@@ -117,7 +128,7 @@ export default function About() {
       </section>
 
       <section id="paper">
-        <h2>The paper</h2>
+        <h2>{S.h("paper")}</h2>
         <p>
           <strong>
             {SITE.paper.author}. {SITE.paper.year}. {SITE.paper.title}.
@@ -148,7 +159,7 @@ export default function About() {
       </section>
 
       <section id="contact">
-        <h2>Contact, corrections, and contributing</h2>
+        <h2>{S.h("contact")}</h2>
         <p>
           Corrections and contributions go through GitHub issues, in public, so a
           correction helps the next reader too.
@@ -198,8 +209,8 @@ export default function About() {
         </p>
       </section>
 
-      <section>
-        <h2>Licence</h2>
+      <section id="licence">
+        <h2>{S.h("licence")}</h2>
         <p>
           The knowledge base is{" "}
           <a href={SITE.license.contentUrl} target="_blank" rel="noreferrer">
@@ -213,5 +224,6 @@ export default function About() {
         </p>
       </section>
     </article>
+    </RailLayout>
   );
 }
