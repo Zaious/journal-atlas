@@ -35,7 +35,8 @@ REPO = SCRIPTS.parents[2]
 BOARDS = REPO / "data" / "editorial-boards"
 INDEX_NAME = "people-index.json"
 ALIASES_NAME = "aliases.json"
-NON_VENUE = {INDEX_NAME, ALIASES_NAME}
+REMOVALS_NAME = "removals.json"
+NON_VENUE = {INDEX_NAME, ALIASES_NAME, REMOVALS_NAME}
 
 RANK = ["editor-in-chief", "editor", "associate-editor", "board", "advisory", "other"]
 

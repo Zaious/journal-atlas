@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import json
 import re
 import sys
@@ -40,6 +41,8 @@ FORBIDDEN = {"email", "e-mail", "mail", "country", "nationality", "photo", "pict
 ORCID = re.compile(r"^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 STALE_DAYS = 365
+# The board README must keep telling listed people they can be removed.
+REMOVAL_SENTENCE = "Anyone listed here can ask to have their entry removed"
 
 
 def _walk(value, path, errors):
@@ -170,6 +173,43 @@ def validate_aliases(path: Path, listings: set[tuple[str, str]]) -> list[str]:
     return errors
 
 
+def removal_hash(name: str) -> str:
+    """The key a removal is stored under: sha256 of the normalized name, so the
+    list of people who asked to be removed does not itself name them."""
+    return hashlib.sha256(build_board_index.norm_name(name).encode("utf-8")).hexdigest()
+
+
+def validate_removals(boards: Path) -> list[str]:
+    """Anyone who asked to be removed must stay out of every venue file,
+    including after a board is re-read (removals.json: a list of
+    {"name_sha256": ..., "requested": "YYYY-MM-DD"})."""
+    path = boards / build_board_index.REMOVALS_NAME
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        return [f"{path.name}: not valid JSON ({e})"]
+    if not isinstance(data, list):
+        return [f"{path.name}: must be a list"]
+    errors: list[str] = []
+    wanted: set[str] = set()
+    for i, r in enumerate(data):
+        where = f"{path.name}[{i}]"
+        if not isinstance(r, dict) or set(r) != {"name_sha256", "requested"}:
+            errors.append(f"{where}: must be exactly {{name_sha256, requested}}")
+            continue
+        if not re.fullmatch(r"[0-9a-f]{64}", str(r["name_sha256"])):
+            errors.append(f"{where}.name_sha256 must be 64 hex characters")
+        if not DATE.match(str(r["requested"])):
+            errors.append(f"{where}.requested must be a date, YYYY-MM-DD")
+        wanted.add(str(r["name_sha256"]))
+    for listing in build_board_index.load_listings(boards):
+        if removal_hash(listing["name"]) in wanted:
+            errors.append(f"{listing['venue']}: lists a person who asked to be removed (see {path.name})")
+    return errors
+
+
 def validate(boards: Path = BOARDS, journals: Path = JOURNALS, today: dt.date | None = None) -> tuple[int, list[str]]:
     """Return (error count, printable lines)."""
     today = today or dt.date.today()
@@ -198,6 +238,14 @@ def validate(boards: Path = BOARDS, journals: Path = JOURNALS, today: dt.date | 
         n_err += len(alias_errors)
         lines.append(f"FAIL {build_board_index.ALIASES_NAME}")
         lines += [f"     {e}" for e in alias_errors]
+    removal_errors = validate_removals(boards) if venue_ok else []
+    readme = boards / "README.md"
+    if readme.exists() and REMOVAL_SENTENCE not in readme.read_text(encoding="utf-8"):
+        removal_errors.append(f"README.md must keep the removal route: '{REMOVAL_SENTENCE}'")
+    if removal_errors:
+        n_err += len(removal_errors)
+        lines.append(f"FAIL {build_board_index.REMOVALS_NAME}")
+        lines += [f"     {e}" for e in removal_errors]
     if venue_ok and not alias_errors:
         problems = build_board_index.check(boards)
         n_err += len(problems)

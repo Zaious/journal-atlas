@@ -7,6 +7,7 @@ const S = sections([
   ["your-text", "The text you paste"],
   ["api-keeps", "What the API keeps"],
   ["contributions", "What you send to contribute"],
+  ["editorial-boards", "People listed on editorial boards"],
   ["browser", "In your browser"],
   ["others", "Who else is involved"],
   ["questions", "Questions and requests"],

@@ -144,3 +144,30 @@ def test_same_person_rule(tmp_path):
 def test_committed_board_data_is_valid():
     n, out = validate_boards.validate()
     assert n == 0, out
+
+
+def test_removed_person_listed_again_fails(tmp_path):
+    boards, journals = _setup(tmp_path, [_venue()])
+    removal = [{"name_sha256": validate_boards.removal_hash("Dr. Ben  Sample"), "requested": "2026-12-19"}]
+    (boards / "removals.json").write_text(json.dumps(removal), encoding="utf-8")
+    n, out = _run(boards, journals)
+    assert n > 0 and "asked to be removed" in out
+
+
+def test_removal_list_with_a_name_fails(tmp_path):
+    boards, journals = _setup(tmp_path, [_venue()])
+    (boards / "removals.json").write_text(json.dumps([{"name": "Someone", "requested": "2026-12-19"}]), encoding="utf-8")
+    n, out = _run(boards, journals)
+    assert n > 0 and "name_sha256" in out
+
+
+def test_readme_without_removal_route_fails(tmp_path):
+    boards, journals = _setup(tmp_path, [_venue()])
+    (boards / "README.md").write_text("# Boards\n\n## Corrections\n", encoding="utf-8")
+    n, out = _run(boards, journals)
+    assert n > 0 and "removal route" in out
+
+
+def test_real_readme_keeps_removal_route():
+    text = (validate_boards.BOARDS / "README.md").read_text(encoding="utf-8")
+    assert validate_boards.REMOVAL_SENTENCE in text
