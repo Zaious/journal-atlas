@@ -26,6 +26,8 @@
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
+> **Conferences**: IEEE VIS full papers and the journal-track IEEE VR papers are published in TVCG special issues; the conferences' cycles and venues are in the [IEEE VIS](../conferences/hci/ieee-vis.md) and [IEEE VR](../conferences/hci/ieee-vr.md) entries.
+
 ---
 
 ## Metrics
@@ -261,3 +263,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Added links to the new IEEE VIS and IEEE VR conference entries, whose papers are published here (batch 10). | AI-assisted (maintainer-directed) |

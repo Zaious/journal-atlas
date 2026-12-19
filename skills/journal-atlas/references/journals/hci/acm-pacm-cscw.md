@@ -24,6 +24,8 @@
 | **Society / Association** | ACM SIGCHI / SIGMOD |
 | **Editorial Board Location** | International (rotating editors) |
 
+> **Conferences**: this is the main entry for CSCW. CSCW conference papers are published in this journal's CSCW track; the conference's deadlines, cycle and venue are in the [ACM CSCW conference entry](../conferences/hci/acm-cscw.md). MobileHCI full papers are published in the same journal's MOBILE track: see the [MobileHCI entry](../conferences/hci/acm-mobilehci.md).
+
 ---
 
 ## Metrics
@@ -267,3 +269,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-19 | Acceptance rate re-cited to the CSCW 2026 final-decisions blog post (was a third-party page); added the CSCW 2026 review-cycle outcomes note under Metrics (batch 7, shared with conferences/hci/acm-cscw). | AI-assisted (maintainer-directed) |
+| 2026-12-19 | Main entry for CSCW: the conference entry (conferences/hci/acm-cscw) is now a cross-reference to this one; added links to it and to the new MobileHCI entry (batch 10). | AI-assisted (maintainer-directed) |
