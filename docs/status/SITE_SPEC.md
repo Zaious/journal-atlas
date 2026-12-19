@@ -390,6 +390,41 @@ first screen.
   `python demo/backend/make_hero_sample.py` whenever the corpus or the scorer
   changes.
 
+### Contributing without GitHub (decision 14, 2026-12-19)
+
+Non-engineering scholars and students may not know why the knowledge base is
+open data or how to take part, and many have no GitHub account. GitHub cannot
+be embedded (it refuses framing) and the site loads no third-party script but
+the Cloudflare beacon, so nothing is loaded from GitHub at runtime. The
+maintainer chose option A:
+
+- **`POST /api/contribute`** (`demo/backend/contribute.py`). The site's form and
+  the contribute skill both send to it. Fields: `kind` (experience, correction,
+  new_venue, patch, other), `venue`, `message`, `evidence`, `contact`, `consent`
+  (must be true: the text may be published under CC BY-SA 4.0 after review; the
+  contact never is), `source` (site or skill). Each accepted submission is one
+  JSON line in a file per UTC day under `CONTRIB_DIR` on the API host. No
+  address, header or user agent is written.
+- **Review, not publication.** Claude checks a submission against sources, the
+  maintainer decides, and only then is an entry changed, by an ordinary public
+  commit. Nothing is published automatically.
+  `demo/backend/review_contributions.py` lists the queue and records verdicts.
+- **Retention.** Rejected submissions deleted within 90 days; accepted ones
+  kept until written into the repository, then deleted (the commit is the
+  record). The privacy page says so in both languages.
+- **AI agents are welcome.** A person may have an AI agent fill in or send the
+  form; there is no user-agent, header or timing check. The form's trap field
+  is labelled "Leave this field empty", and a submission that fills it is kept
+  apart in `suspect/` (own daily cap) rather than dropped, so a real person is
+  not lost. The only limits are a per-client rate limit (5 an hour, 20 a day,
+  in memory), a daily cap (300) and a size cap on the directory (50 MB).
+- **`/contribute/` page** (both languages): what open data means here, a
+  diagram (text file, entry page, recommendations), the three ways to take part
+  easiest first (form, skill, GitHub), what happens after sending, the API's
+  field list for agents and scripts, and the last commits to the entries,
+  listed at build time from `git log`. Each entry page links to its source file
+  on GitHub and to "Suggest a change".
+
 ### Decided not to do
 
 - **IndexNow** (decision 12, 2026-11-23): not done. Crawlers will find the

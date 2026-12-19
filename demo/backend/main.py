@@ -54,6 +54,7 @@ sys.path.insert(0, str(SKILL_SCRIPTS))
 import fit_score  # noqa: E402
 
 import providers  # noqa: E402 - local module, imported after sys.path is set
+import contribute  # noqa: E402 - local module, imported after sys.path is set
 import ratelimit  # noqa: E402 - local module, imported after sys.path is set
 import usage  # noqa: E402 - local module, imported after sys.path is set
 
@@ -121,6 +122,10 @@ LIMITER = ratelimit.RateLimiter()
 # Anonymous daily totals, saved to the data directory on the server so a deploy
 # does not wipe them; see usage.py for exactly what is kept.
 USAGE = usage.UsageCounter(usage.default_path())
+# Contributions sent without GitHub (contribute.py): their own small per-client
+# limit, separate from the LLM budget above, and a daily and size cap on disk.
+CONTRIB_LIMITER = contribute.ClientLimiter()
+CONTRIB_STORE = contribute.Store()
 
 
 # Input size caps. These bound the cost of a *single* request, which rate
@@ -928,6 +933,12 @@ async def usage_totals():
     return USAGE.snapshot()
 
 
+@app.post("/api/contribute")
+async def contribute_endpoint(request: Request):
+    """Queue a contribution for review (contribute.py). Publishes nothing."""
+    return await contribute.handle(request, CONTRIB_LIMITER, CONTRIB_STORE, ratelimit.client_key(request))
+
+
 @app.get("/healthz")
 async def healthz():
     """Liveness probe.
@@ -950,5 +961,7 @@ async def health():
         "provider_ready": PROVIDER is not None,
         "provider_error": PROVIDER_ERROR,
         "limits": LIMITER.snapshot(),
+        # How many contributions wait for review: a number, never content.
+        "contributions_pending": contribute.pending_count(),
         "version": VERSION,
     }

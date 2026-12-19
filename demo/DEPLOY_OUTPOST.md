@@ -114,6 +114,7 @@ RATE_LIMIT_PER_HOUR=10
 RATE_LIMIT_PER_DAY=30
 GLOBAL_DAILY_LIMIT=250
 USAGE_FILE=/srv/journal-atlas-api/data/usage.json
+CONTRIB_DIR=/srv/journal-atlas-api/data/contributions
 EOF
 sudo chmod 600 /etc/outpost/journal-atlas-api.env
 ```
@@ -190,6 +191,8 @@ curl -s https://api.journal-atlas.chroniclecore.com/healthz
 curl -s https://api.journal-atlas.chroniclecore.com/api/health
 #    want: provider_ready true, journals_root_exists true, a limits block
 
+#    and contributions_pending: a number (null means CONTRIB_DIR is not set)
+
 # 3. Corpus actually readable — 399 across 13 fields
 curl -s https://api.journal-atlas.chroniclecore.com/api/coverage
 ```
@@ -257,6 +260,62 @@ Restarting the service is required for **any** change to the env file —
 `systemd`'s `EnvironmentFile` is read at start, so editing it and testing with
 `curl` from the box will appear to work (your shell has the new value) while
 the running process still holds the old one.
+
+## Contributions queue (`/api/contribute`)
+
+Submissions from the site's form and the contribute skill
+(`backend/contribute.py`; decision 14 in `docs/status/SITE_SPEC.md`). They are
+kept on this box for review; nothing is published automatically.
+
+**Env line** (in `/etc/outpost/journal-atlas-api.env`, then restart):
+
+```
+CONTRIB_DIR=/srv/journal-atlas-api/data/contributions
+```
+
+Without it the directory defaults to `contributions/` beside `USAGE_FILE`
+(the same path); with neither `CONTRIB_DIR`, `USAGE_FILE` nor `APP_DB` the
+endpoint answers 503 "not configured". The service user must be able to create
+the directory; it lives under `data/`, which redeploys do not touch. Optional
+knobs, defaults shown: `CONTRIB_PER_HOUR=5`, `CONTRIB_PER_DAY=20` (per client,
+in memory), `CONTRIB_GLOBAL_PER_DAY=300`, `CONTRIB_SUSPECT_PER_DAY=50`,
+`CONTRIB_MAX_BYTES=52428800` (503 once the directory reaches it).
+
+Layout: `YYYY-MM-DD.jsonl` (pending, one JSON object per line), `suspect/`
+(the form's trap field was filled; may still be a real person whose AI agent
+filled it, so read them too), `reviewed/` (verdicts). Records hold the fields
+the sender typed, a random id and the arrival time; never an address, header or
+user agent.
+
+**Check the queue size** without reading anything:
+`curl -s https://api.journal-atlas.chroniclecore.com/api/health` →
+`contributions_pending`.
+
+**Review** with `backend/review_contributions.py` (stdlib only). On the box,
+as the service user. The user name and the unpacked app path below are
+assumptions; read the real ones with
+`systemctl show -p User -p WorkingDirectory journal-atlas-api` first.
+
+```sh
+cd /srv/journal-atlas-api/app/demo/backend   # the WorkingDirectory's demo/backend
+sudo -u journal-atlas-api python3 review_contributions.py --dir /srv/journal-atlas-api/data/contributions list
+sudo -u journal-atlas-api python3 review_contributions.py --dir ... list --suspect
+sudo -u journal-atlas-api python3 review_contributions.py --dir ... show c-0123456789ab
+sudo -u journal-atlas-api python3 review_contributions.py --dir ... verdict c-0123456789ab accept --note "checked against the journal's guidelines page"
+sudo -u journal-atlas-api python3 review_contributions.py --dir ... written c-0123456789ab   # after the repo commit
+sudo -u journal-atlas-api python3 review_contributions.py --dir ... purge
+```
+
+Or pull a copy to read it locally (`scp -r outpost:/srv/journal-atlas-api/data/contributions ./contrib-copy`
+then `python demo/backend/review_contributions.py --dir ./contrib-copy list`);
+verdicts must be recorded on the box, since the server's pending count reads
+the box's files.
+
+**Retention, and run `purge` at least monthly:** rejected submissions are
+deleted within 90 days of the verdict (`purge`); accepted ones are kept until
+written into the repository, then deleted with `written` (the public commit is
+the record). The privacy page promises this. Suspect submissions follow the
+same rule once given a verdict.
 
 ## Still pending
 

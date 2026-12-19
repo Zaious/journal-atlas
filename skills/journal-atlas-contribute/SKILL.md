@@ -6,7 +6,8 @@ description: >
   wants to verify existing journal soft metadata, or says they want to help
   improve Journal Atlas. Supports two modes: contributing new data from scratch
   (Mode A) and validating/augmenting existing entries (Mode B). Generates
-  structured Markdown patches that can be submitted as GitHub PRs.
+  structured Markdown patches that can be submitted as GitHub PRs, or sent to
+  the maintainers without a GitHub account.
 ---
 
 # Journal Atlas — Contribution Assistant
@@ -157,8 +158,51 @@ When the patch is ready (either Mode A full entry or Mode B diff):
    - The exact file path
    - A copy-paste instruction: "Open this file, copy the content, and paste into a new PR on https://github.com/Zaious/journal-atlas — fork the repo, edit `skills/journal-atlas/references/journals/<field>/<slug>.md`, replace/add the section, and open the PR."
    - Offer to walk them through the GitHub PR mechanics if they're not familiar
+   - A second route for people without a GitHub account: "I can also send this
+     file to the Journal Atlas maintainers for you, no GitHub needed." See
+     [Sending without GitHub](#sending-without-github) below.
 
 4. Do NOT mark the session done until step 2 is verified complete.
+
+### Sending without GitHub
+
+Offer this as the alternative to a PR. Never send without the user's explicit
+"yes" in this session; an earlier general agreement does not count.
+
+1. **Explain consent in one sentence first**: "If you send it, the maintainers
+   may publish your text in the knowledge base under CC BY-SA 4.0 after review;
+   a contact address, if you give one, is never published."
+2. **Ask** whether they want to give a contact (email or handle) so the
+   maintainers can ask follow-up questions. Optional; leave it out if they do
+   not give one. Do not fill it from anything you know about them.
+3. **Show exactly what will be sent** before sending: the JSON body below with
+   the file content, venue, and contact (if any). Ask for the "yes".
+4. **Send** with a plain HTTP call (curl), building the JSON with a tool that
+   escapes it correctly, for example:
+
+   ```sh
+   python3 -c 'import json,sys; print(json.dumps({"kind":"patch","source":"skill","venue":sys.argv[1],"message":open(sys.argv[2],encoding="utf-8").read(),"consent":True}))' \
+     "<venue slug or name>" "dist/patch_<slug>_<YYYY-MM-DD>.md" \
+   | curl -sS -X POST https://api.journal-atlas.chroniclecore.com/api/contribute \
+       -H 'Content-Type: application/json' --data-binary @-
+   ```
+
+   Add `"contact": "..."` only if the user gave one; `"evidence"` (up to 1,000
+   characters: where and when, a link, a date) is optional. Limits: `message`
+   up to 20,000 characters for a patch; `venue` up to 200.
+5. **Report the result**. A `202` answer looks like
+   `{"id": "c-…", "received": "…"}`: tell the user the id (they can quote it to
+   ask about or withdraw the submission) and that a person-directed review
+   follows (Claude checks it against sources, the maintainer decides), that it
+   can take time, and that nothing goes live automatically.
+6. **If it fails** (no network, `429` rate limit, `503` unavailable, `413`
+   too long, `422` with a reason): say so plainly, keep the `dist/` file, and
+   offer the other routes: the web form at
+   https://journal-atlas.chroniclecore.com/contribute/ (paste the file's
+   content), or the PR route above. Fix a `422` only if the reason is clear
+   (for example a missing venue); do not retry a `429` or `503` in a loop.
+
+The PR route stays exactly as it is; this is an extra door, not a replacement.
 
 ### Why this matters
 
@@ -172,7 +216,8 @@ Without persisted output, a 30-minute interview becomes throwaway work the momen
 - Does not compare journals (that's `/ja-compare`)
 - Does not search for papers (that's `/ja-related`)
 - Does not modify journal files directly — it generates patches for human
-  review via PR
+  review via PR or the review queue; nothing it sends is published
+  automatically
 
 ## Coverage of Mode B
 

@@ -1,10 +1,12 @@
 import { RailLayout, sections } from "../components/PageRail";
 import { providerLabel, useHealth } from "../api";
+import { prerendered } from "../prerendered";
 import { ISSUES_URL, SITE } from "../site";
 
 const S = sections([
   ["your-text", "The text you paste"],
   ["api-keeps", "What the API keeps"],
+  ["contributions", "What you send to contribute"],
   ["browser", "In your browser"],
   ["others", "Who else is involved"],
   ["questions", "Questions and requests"],
@@ -16,9 +18,11 @@ const EFFECTIVE = "2026-12-19";
 /**
  * What happens to the text a visitor pastes.
  *
- * Written from the code, not from intent: the API has no database
- * (demo/backend/main.py), keeps the visitor's address only in the limiter's
- * memory (demo/backend/ratelimit.py), and the front end sets no cookies and
+ * Written from the code, not from intent: the API has no database and does not
+ * store pasted text (demo/backend/main.py), keeps the visitor's address only in
+ * the limiters' memory (demo/backend/ratelimit.py, contribute.py), stores only
+ * what a person sends through the contribute form or skill, without address or
+ * browser data, until it is reviewed (demo/backend/contribute.py), and the front end sets no cookies and
  * loads nothing from a third party except the Cloudflare Web Analytics beacon,
  * which Cloudflare injects and the CSP allows (maintainer, 2026-12-19;
  * scripts/check-site.mjs fails the build on any other third-party resource). Where the code cannot answer — what a model provider
@@ -53,8 +57,8 @@ export default function Privacy() {
             with excerpts from the knowledge base.
           </li>
           <li>
-            The API has no database and does not write your text anywhere. It
-            exists in memory for as long as the request takes.
+            The API has no database and does not write the text you paste
+            anywhere. It exists in memory for as long as the request takes.
           </li>
           <li>
             What the provider keeps, and for how long, is set by the provider&apos;s
@@ -110,6 +114,9 @@ export default function Privacy() {
         </ul>
       </section>
 
+      {/* Build-time markup (locales/privacyContrib.tsx via prerendered.ts): plain prose, kept out of the bundle. */}
+      <div className="privacy-contrib" dangerouslySetInnerHTML={{ __html: prerendered("privacy-contrib:en", ".privacy-contrib") }} />
+
       <section id="browser">
         <h2>{S.h("browser")}</h2>
         <p>
@@ -144,7 +151,7 @@ export default function Privacy() {
             </tr>
             <tr>
               <th scope="row">The API host</th>
-              <td>A rented virtual server run by the maintainer. It receives the text you paste and relays it to the provider below.</td>
+              <td>A rented virtual server run by the maintainer. It receives the text you paste and relays it to the provider below, and keeps contributions you choose to send until they are reviewed.</td>
             </tr>
             {SITE.contact.email && (
               <tr>
@@ -167,8 +174,10 @@ export default function Privacy() {
       <section id="questions">
         <h2>{S.h("questions")}</h2>
         <p>
-          Because nothing identifying you is stored by the project, there is nothing
-          to look up or delete on this side. For anything else, open an{" "}
+          Unless you sent something through the contribute form or skill, nothing
+          identifying you is stored by the project, so there is nothing to look up
+          or delete on this side. To withdraw a contribution, quote the reference
+          number you were given. For anything else, open an{" "}
           <a href={ISSUES_URL} target="_blank" rel="noreferrer">
             issue on GitHub
           </a>

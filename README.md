@@ -87,7 +87,7 @@ You'll get a ranked recommendation with evidence citations from the knowledge ba
 
 [`demo/`](demo/) is the web app behind it, running the same pipeline the skill uses:
 freeform description → `fit_score.py` screening across every entry → a
-streamed recommendation. Three stages, no database, nothing persisted between
+streamed recommendation. Three stages, no database, nothing you paste persisted between
 requests.
 
 It reuses `fit_score.py` unmodified rather than reimplementing the scoring, and

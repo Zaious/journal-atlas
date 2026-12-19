@@ -110,6 +110,9 @@ function SiteFooter({ page }: { page: PageMeta }) {
           <a href={label("glossary").path}>{text.footerLinks.glossary}</a>
         </li>
         <li>
+          <a href={label("contribute").path}>{text.footerLinks.contribute}</a>
+        </li>
+        <li>
           <a href={label("privacy").path}>{text.footerLinks.privacy}</a>
         </li>
         <li>

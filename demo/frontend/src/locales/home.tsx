@@ -314,11 +314,11 @@ export const HOME: Record<Lang, HomeText> = {
             is people who will correct entries about journals they know.
           </p>
           <div className="cta-actions">
-            <a className="button-link primary" href={ISSUES_URL} target="_blank" rel="noreferrer">
-              Report a wrong entry
+            <a className="button-link primary" href="/contribute/">
+              Correct or add, no account needed
             </a>
             <a className="button-link secondary" href={`${SITE.repoUrl}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noreferrer">
-              Contribute an entry
+              Contribute on GitHub
             </a>
           </div>
         </section>
@@ -393,7 +393,8 @@ export const HOME: Record<Lang, HomeText> = {
           <h2 id="f-trust">Nothing to sign up for.</h2>
           <p>
             No account, no cookies, no ads. What you paste goes to a language-model provider to be read and is not saved
-            by this site; the API keeps only anonymous daily totals, with no address and no text, and Cloudflare Web
+            by this site; the API keeps anonymous daily totals, with no address and no text, plus whatever you choose to
+            send through the <a href="/contribute/">contribute form</a> until it is reviewed, and Cloudflare Web
             Analytics counts page views without cookies.{" "}
             <a href="/privacy/">Privacy</a>
           </p>
@@ -611,11 +612,11 @@ export const HOME: Record<Lang, HomeText> = {
             ）確保沒有人會被擋在 fork 之外。它最需要的，是願意更正自己熟悉期刊條目的人。
           </p>
           <div className="cta-actions">
-            <a className="button-link primary" href={ISSUES_URL} target="_blank" rel="noreferrer">
-              回報錯誤的條目
+            <a className="button-link primary" href="/zh-hant/contribute/">
+              修正或補充，不需帳號
             </a>
             <a className="button-link secondary" href={`${SITE.repoUrl}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noreferrer">
-              貢獻一個條目
+              在 GitHub 上貢獻
             </a>
           </div>
         </section>
@@ -683,7 +684,7 @@ export const HOME: Record<Lang, HomeText> = {
         <section className="trust" aria-labelledby="f-trust">
           <h2 id="f-trust">什麼都不用註冊。</h2>
           <p>
-            沒有帳號、不設 cookie、沒有廣告。你貼上的內容會送到語言模型供應商閱讀，本站不會儲存；API 只保存匿名的每日彙總，不含位址、也不含文字；頁面瀏覽由 Cloudflare Web Analytics 計數，不設 cookie。
+            沒有帳號、不設 cookie、沒有廣告。你貼上的內容會送到語言模型供應商閱讀，本站不會儲存；API 保存匿名的每日彙總，不含位址、也不含文字，另外只保存你自己選擇透過<a href="/zh-hant/contribute/">貢獻表單</a>送出的內容，直到審閱完畢；頁面瀏覽由 Cloudflare Web Analytics 計數，不設 cookie。
             <a href="/zh-hant/privacy/">隱私</a>
           </p>
         </section>
