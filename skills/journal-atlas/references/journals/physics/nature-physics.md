@@ -2,8 +2,9 @@
 
 # Nature Physics
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
+| **Time to first decision** | 11 days (median, submission to first editorial decision) ([source](https://www.nature.com/nphys/journal-impact), read 2026-12-19) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online (rolling) |
 | **Articles per year (approx.)** | *(see publisher / journal homepage)* |
-| **Special issues?** | Yes (themed issues / database issues per journal-specific tradition) |
+| **Special issues?** | No collection marked open for submissions; the Focus issue Beyond spintronics is a published collection ([source](https://www.nature.com/nphys/collections), read 2026-12-19) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher policy) |
+| **Type** | Reviewers anonymous: identities of reviewers are not released; manuscripts are typically sent to two or three reviewers (Nature Portfolio-wide policy) ([source](https://www.nature.com/nature-portfolio/editorial-policies/peer-review), read 2026-12-19) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,7 +78,7 @@
 | **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at the journal's author guidelines. |
+| **Summary** | Nature Portfolio-wide policy: AI is treated as a supporting technology; scholarly judgement, accountability and responsibility always remain human; AI use is to be transparently declared ([source](https://www.nature.com/nature-portfolio/editorial-policies/ai), read 2026-12-19) |
 | **Source URL** | https://www.nature.com/nature-portfolio/editorial-policies/ai |
 
 ### Preprint Policy
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid OA |
-| **APC (if OA chosen)** | ~$12,290 (2026 Gold OA) |
+| **Model** | Hybrid: open access option for primary research (Nature Research Journals) ([source](https://www.nature.com/nature-portfolio/open-access), read 2026-12-19) |
+| **APC (if OA chosen)** | £9,390 / $12,850 / €10,850 for gold open access (no year stated) ([source](https://www.nature.com/nphys/submission-guidelines/publishing-options), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Articles, Letters, Reviews, Perspectives, Commentaries, News & Views |
-| **Word limit** | ~3,500 (Articles); 1,500-2,000 (Letters) |
+| **Word limit** | Article main text up to 3,000 words, excluding abstract, Methods, references and figure captions ([source](https://www.nature.com/nphys/about/content), read 2026-12-19) |
 | **Word limit negotiability** | Soft (extensions possible with editor approval) |
-| **Abstract limit** | 150 words |
+| **Abstract limit** | Article abstract up to 200 words, unreferenced ([source](https://www.nature.com/nphys/about/content), read 2026-12-19) |
 | **Reference limit** | None (or generous; verify per article type) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type; verify author guidelines)* |
@@ -144,103 +145,75 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from Nature Portfolio physics conventions (Nature Physics editorial culture + Nature-family broad-significance norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High (international physics community) |
-| **Non-Western epistemology openness** | N/A (physics is methodologically Western-anchored but topic-agnostic) |
-| **Diversity topic receptiveness** | Medium (diversity initiatives in editorial governance increasing post-2020) |
-| **Dominant theoretical tradition** | Experimental / theoretical physics with broad-physics-community significance |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (very strong) — must demonstrate broad-physics significance, not just subfield advance
-- **Consequences of ignoring it**: Desk reject if work is narrow-subfield without conceptual reach; ~80% desk rejection rate
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 0 | Family norm |
-| Autoethnography | 0 | Family norm |
-| Theoretical / Conceptual | 5 | Family norm |
-| Mixed methods | 1 | Family norm |
-| Meta-analysis | 2 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 |
-| **Expected density** | Low — Nature-family broad-significance opening; figures-heavy |
-| **Writing style notes** | Standard physics-paper style; tight 3,500-word format requires careful scoping; LaTeX expected; Nature template strict |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Full-time professional editors handle aggressive initial triage. External reviewers from physics community across subfields. Reviewer expectations: conceptual significance for broad physics audience, technical rigor, cross-subfield accessibility.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Physics — multi-subfield | Family norm |
-| **Reviewer competence variance** | Low — professional editorial curation | |
-| **Quantitative mindset bias on qualitative work?** | N/A (physics is quantitative by nature) | |
-| **Discourse community signals (editorial board)** | Nature Portfolio professional editors | https://www.nature.com/nphys/ |
+*(pending — no per-journal source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Dual-use physics (nuclear, weapons) | Medium — heightened editorial scrutiny | Family norm |
-| Ethics / Diversity in physics | Medium — Comments/Perspectives format | Family norm |
-| Open data / Code sharing | Medium-High | Family norm |
+| Dual-use physics (nuclear, weapons) | *(pending)* | |
+| Ethics / Diversity in physics | *(pending)* | |
+| Open data / Code sharing | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A for most physics work |
-| **Single-author acceptance** | Uncommon — theoretical papers possible |
-| **Independent scholar friendliness** | Low (institutional infrastructure typically required) |
-| **Data transparency requirement** | Medium-High (data sharing per Nature policy) |
-| **OPSEC compatibility** | Medium-High (theoretical / computational data sharing flexible) |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate based on family norm; submission experience welcome to refine)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope statement.
+*(pending)*
 
 ### Best Suited For
 
-- Conceptually significant physics with broad-physics-community appeal
-- Experimental breakthroughs with theoretical context
-- Quantum information / computing milestones
-- Cross-subfield work bridging condensed matter / biology / information
+*(pending)*
 
 ### Not Recommended For
 
-- Incremental advances in a narrow subfield
-- Papers requiring substantial prior subfield expertise to appreciate
-- Method-only papers without physical discovery
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Physical Review Letters](./physical-review-letters.md) | APS flagship rapid-communication letters |
-| 2 | [Physical Review Research](./physical-review-research.md) | APS OA generalist; broader acceptance |
-| 3 | [Nature Communications](../multidisciplinary/nature-communications.md) | Nature Portfolio OA broad-scope sister |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -252,3 +225,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from Nature Portfolio physics conventions (Nature Physics editorial culture + Nature-family broad-significance norms). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |

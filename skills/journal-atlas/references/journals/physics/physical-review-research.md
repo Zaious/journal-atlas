@@ -2,8 +2,9 @@
 
 # Physical Review Research
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
+| **Time to first decision** | No figure: APS makes no commitment on the timeframe of review ([source](https://journals.aps.org/authors/editorial-policies-peer-review), read 2026-12-19) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical for OA journals: 2-6 weeks after acceptance)* | |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online (rolling) |
 | **Articles per year (approx.)** | *(see publisher / journal homepage)* |
-| **Special issues?** | Yes (themed issues / database issues per journal-specific tradition) |
+| **Special issues?** | No dated open call found on the homepage or author pages ([source](https://journals.aps.org/prresearch), read 2026-12-19) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher policy) |
+| **Type** | Single-anonymized (all APS journals) ([source](https://journals.aps.org/prresearch/authors), read 2026-12-19) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at the journal's author guidelines. |
-| **Source URL** | https://journals.aps.org/authors/editorial-policies-practices#ai-use |
+| **Summary** | An AI program cannot be held accountable and cannot be listed as an author; substantive uses of AI must be disclosed in the paper ([source](https://journals.aps.org/prresearch/authors), read 2026-12-19) |
+| **Source URL** | https://journals.aps.org/prresearch/authors |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full Open Access |
-| **APC (if OA chosen)** | ~$2,675 (APS member discount available) |
+| **Model** | Fully open access (gold): all articles freely available to readers anywhere ([source](https://journals.aps.org/prresearch/about), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 2,910 (2026 APC) ([source](https://journals.aps.org/authors/apcs), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles (all subfields of physics) |
-| **Word limit** | No strict length cap; recommend ≤25 pages |
+| **Word limit** | Regular Articles: no length limit; Letters: 4,500 words ([source](https://journals.aps.org/prresearch/authors), read 2026-12-19) |
 | **Word limit negotiability** | Soft (extensions possible with editor approval) |
-| **Abstract limit** | 200 words |
+| **Abstract limit** | About 5% of the article and under 500 words (APS style basics) ([source](https://journals.aps.org/authors/style-basics), read 2026-12-19) |
 | **Reference limit** | None (or generous; verify per article type) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type; verify author guidelines)* |
@@ -144,102 +145,75 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from American Physical Society OA generalist conventions (PRR editorial culture + APS-family norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High (international APS membership) |
-| **Non-Western epistemology openness** | N/A |
-| **Diversity topic receptiveness** | Medium (APS diversity initiatives) |
-| **Dominant theoretical tradition** | Physics across subfields; methodology-agnostic; emphasis on technical correctness over broad significance |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must demonstrate technical correctness + non-trivial physics contribution; broad significance not required
-- **Consequences of ignoring it**: Reviewer focus on technical claims; PRR is more accepting of subfield-significant work than PRL
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Family norm |
-| Qualitative interviews | 0 | Family norm |
-| Autoethnography | 0 | Family norm |
-| Theoretical / Conceptual | 5 | Family norm |
-| Mixed methods | 1 | Family norm |
-| Meta-analysis | 2 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Standard APS-format; longer formats acceptable than PRL |
-| **Writing style notes** | REVTeX-style; standard physics-paper structure; no rigid page limit |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-APS community editors (volunteer DAEs) handle assignment. Editorial culture: less aggressive triage than Nature Physics; emphasis on technical correctness over broad-impact framing.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Physics — all subfields | Family norm |
-| **Reviewer competence variance** | Medium — DAE community editors | |
-| **Quantitative mindset bias on qualitative work?** | N/A | |
-| **Discourse community signals (editorial board)** | APS community editorial board | https://journals.aps.org/prresearch/ |
+*(pending — no per-journal source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Dual-use physics | Medium | Family norm |
-| Open data / Code sharing | Medium | Family norm |
-| Reproducibility | Medium-High | Family norm |
+| Dual-use physics | *(pending)* | |
+| Open data / Code sharing | *(pending)* | |
+| Reproducibility | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A for most physics work |
-| **Single-author acceptance** | Uncommon but accepted |
-| **Independent scholar friendliness** | Medium (less institutional gatekeeping than Nature) |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium-High |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate based on family norm; submission experience welcome to refine)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope statement.
+*(pending)*
 
 ### Best Suited For
 
-- Solid physics research without need for PRL-level broad-physics significance
-- OA-mandate authors needing APS venue
-- Interdisciplinary work spanning APS specialty journals
-- Authors rejected from PRL on novelty grounds but retaining technical merit
+*(pending)*
 
 ### Not Recommended For
 
-- Work better matched to APS specialty Phys Rev (e.g., PRA / PRB / PRD)
-- Papers requiring rapid publication (PRL is faster)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Physical Review Letters](./physical-review-letters.md) | APS rapid-communication flagship |
-| 2 | *(Specialty Physical Review journal — community contribution welcome)* | PRA / PRB / PRD / PRE per subfield |
-| 3 | [Scientific Reports](../multidisciplinary/scientific-reports.md) | Nature Portfolio OA generalist |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -250,3 +224,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-21 | Added a numeric Top Topics table (10 topics, OpenAlex Source topic counts) — section previously had no numeric rows, so fit_score.py's topic-density scoring defaulted to neutral for this entry regardless of match quality. | @Zaious (AI-assisted) |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from American Physical Society OA generalist conventions (PRR editorial culture + APS-family norms). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |

@@ -2,8 +2,9 @@
 
 # Scientific Reports
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(community estimate)* | |
+| **Time to first decision** | Aim: a first decision within 45 days of submission (an aim, not a measured median) ([source](https://www.nature.com/srep/about/editorial-process), read 2026-12-19) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | Many open Guest Edited Collections (page 1 of 64: 10 open, deadlines 14–17 September 2027) ([source](https://www.nature.com/srep/calls-for-papers), read 2026-12-19) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher) |
+| **Type** | Single-anonymized: reviewers are not identified to the authors unless the reviewer asks; two or three peer reviewers ([source](https://www.nature.com/srep/about/editorial-process), read 2026-12-19) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,8 +78,8 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | AI-assisted writing typically requires acknowledgment; AI listed as author prohibited; verify current policy at journal author guidelines. |
-| **Source URL** | https://www.nature.com/nature-portfolio/editorial-policies/ai |
+| **Summary** | Large Language Models such as ChatGPT do not currently satisfy the journal's authorship criteria ([source](https://www.nature.com/srep/author-instructions/submission-guidelines), read 2026-12-19) |
+| **Source URL** | https://www.nature.com/srep/author-instructions/submission-guidelines |
 
 ### Preprint Policy
 
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full Open Access |
-| **APC (if OA chosen)** | ~$2,490 |
+| **Model** | Fully open access: articles are free and permanently available on publication ([source](https://www.nature.com/srep/about/open-access-funding-and-payment), read 2026-12-19) |
+| **APC (if OA chosen)** | £2,290 / $2,850 / €2,490 (current APC) ([source](https://www.nature.com/srep/about/open-access-funding-and-payment), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Articles (original research only) |
-| **Word limit** | No strict limit; recommended ≤6,000 |
+| **Word limit** | No strict limits in most cases; main text ideally at most 4,500 words (excluding Abstract, Methods, References and figure legends) and at most 11 typeset pages ([source](https://www.nature.com/srep/author-instructions/submission-guidelines), read 2026-12-19) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 200 words |
+| **Abstract limit** | At most 200 words ([source](https://www.nature.com/srep/author-instructions/submission-guidelines), read 2026-12-19) |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,102 +145,74 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from OA generalist family conventions (Scientific Reports / PLOS ONE / Heliyon norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High |
-| **Non-Western epistemology openness** | Medium-High |
-| **Diversity topic receptiveness** | Medium |
-| **Dominant theoretical tradition** | Empirical science across all disciplines; soundness over significance |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must demonstrate methodological soundness; broad significance NOT required
-- **Consequences of ignoring it**: Reviewer focus on technical correctness; if soundness met, generally accepted
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 4 | Family norm |
-| Qualitative interviews | 2 | Family norm |
-| Autoethnography | 1 | Family norm |
-| Theoretical / Conceptual | 3 | Family norm |
-| Mixed methods | 3 | Family norm |
-| Meta-analysis | 3 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 |
-| **Expected density** | Standard scientific prose |
-| **Writing style notes** | Cross-discipline accessibility expected; figures-heavy; standard scientific reporting |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Distributed editorial board (Scientific Reports: 150+ editors). Reviewer expectations: technical correctness, methodological soundness. Acceptance based on soundness rather than broad significance.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Cross-discipline empirical science | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | Medium | |
-| **Discourse community signals (editorial board)** | Distributed editorial community | https://www.nature.com/srep/ |
+*(pending — no per-journal source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Discipline-specific ethical requirements | Variable by topic | Family norm |
-| Data sharing | Encouraged | Family norm |
+| Discipline-specific ethical requirements | *(pending)* | |
+| Data sharing | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Per-discipline-norm |
-| **Single-author acceptance** | Possible |
-| **Independent scholar friendliness** | Medium |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Sound original research that lacks broad-Nature-significance angle
-- OA-mandate authors needing Nature Portfolio venue without selectivity barriers
-- Cross-discipline work that doesn't fit specialty journals
-- Authors rejected from Nature / Nature Communications on novelty grounds
+*(pending)*
 
 ### Not Recommended For
 
-- High-impact discoveries (consider Nature / Nature Comms)
-- Specialty subfield work better served by domain-specific journal
-- Authors needing high-IF venue for career evaluation
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Nature Communications](./nature-communications.md) | Nature Portfolio higher-selectivity OA flagship |
-| 2 | [PLOS ONE](./plos-one.md) | PLOS OA generalist peer |
-| 3 | *(Heliyon — community contribution welcome)* | Cell Press OA generalist |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -250,3 +223,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-21 | Added a numeric Top Topics table (10 topics, OpenAlex Source topic counts) — section previously had no numeric rows, so fit_score.py's topic-density scoring defaulted to neutral for this entry regardless of match quality. | @Zaious (AI-assisted) |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from OA generalist family conventions (Scientific Reports / PLOS ONE / Heliyon norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
