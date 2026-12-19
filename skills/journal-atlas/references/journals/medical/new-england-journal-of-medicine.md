@@ -3,8 +3,9 @@
 
 # New England Journal of Medicine
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -19,7 +20,7 @@
 | **ISSN (Print)** | 0028-4793 |
 | **ISSN (Online)** | 1533-4406 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.nejm.org/ |
+| **URL** | https://www.nejm.org/ |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -37,7 +38,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 1594 | 2026-12-16 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | About 5% of original research submissions are published ([source](https://www.nejm.org/about-nejm/about-nejm), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 31.40 | 2026-12-16 |
@@ -48,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | Rapid Review track: an initial decision typically within two weeks; no overall figure stated ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -59,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 38049 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No open call found ([source](https://www.nejm.org/), read 2026-12-19) |
 
 ---
 
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(fill manually)* |
+| **Type** | At least two peer reviewers per submission; most published research manuscripts undergo at least one statistical review; anonymity not stated on the journal's pages ([source](https://www.nejm.org/media-center/publication-process), read 2026-12-19) |
 | **Transferable / Cascade?** | *(fill manually)* |
 | **Reviewer reports published?** | *(fill manually)* |
 | **Typical R+R rounds** | *(fill manually)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
 | **Explicit permission gate?** | *(fill manually)* |
 | **Leniency (1-5)** | *(fill manually)* |
-| **Summary** | *(fill manually)* |
-| **Source URL** | *(fill manually)* |
+| **Summary** | Authors must disclose at submission whether AI-assisted technologies were used to produce the work (ICMJE policy adopted by NEJM); AI tools cannot be authors ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
+| **Source URL** | https://www.nejm.org/about-nejm/editorial-policies |
 
 ### Preprint Policy
 
@@ -98,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription / Unknown — verify manually |
-| **APC (if OA chosen)** | *(verify on journal site)* |
+| **Model** | Subscription; articles of global and public health importance are free to all readers on publication ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
+| **APC (if OA chosen)** | None: NEJM does not charge authors any submission or publication fees ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,9 +110,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Original Articles, Brief Reports, Special Articles, Reviews, Perspectives, Editorials |
-| **Word limit** | Original Articles: ~2,700 words; Brief Reports: ~1,500 words |
+| **Word limit** | Original Article: at most 2,700 words, introduction through conclusion or discussion ([source](https://www.nejm.org/author-center/article-types), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | <=250 words, structured (Background / Methods / Results / Conclusions) |
+| **Abstract limit** | At most 250 words, four labelled paragraphs (Background, Methods, Results, Conclusions) ([source](https://www.nejm.org/author-center/new-manuscripts), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -149,104 +150,73 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below has been adapted from family-level reference material rather than journal-specific evidence harvesting. Structural data (Identity / Metrics / Format) is evidence-backed; subjective assessments (Reviewer Pool / Framing / Hard Blockers / Voice & Style) are community-estimate framings derived from venue-family conventions. Use `/ja-validate` if you've submitted to this specific journal to upgrade individual claims with first-hand evidence. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton -> Estimated -> Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | *(community estimate)* |
-| **Non-Western epistemology openness** | *(community estimate)* |
-| **Diversity topic receptiveness** | *(community estimate)* |
-| **Dominant theoretical tradition** | *(fill manually)* |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes
-- **If yes, what kind?** Clinical-relevance framing — every finding must connect to patient outcomes or practice change
-- **Consequences of ignoring it**: Editorial desk-reject if clinical implications are unclear; reviewers will demand explicit practice-change implications
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | | |
-| Qualitative interviews | | |
-| Autoethnography | | |
-| Theoretical / Conceptual | | |
-| Mixed methods | | |
-| Meta-analysis | | |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 1 — strictly third-person clinical register |
-| **Expected density** | |
-| **Writing style notes** | Formal evidence-focused tone. Structured abstract mandatory (Background / Methods / Results / Conclusions). Hedged conclusions where confidence intervals are wide. Causal language only when randomized evidence supports it. Absolute risk reductions preferred over relative; NNT often expected |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Dedicated statistical reviewer plus subspecialty clinical experts. Reviews focus on clinical relevance (will this change practice?), CONSORT/STROBE compliance, statistical power, and generalizability to broader populations. Multiple revision rounds common
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Evidence-based medicine with structured reporting (CONSORT, STROBE, PRISMA) | |
-| **Reviewer competence variance** | Low — reviewers share a common evidence-grading framework | |
-| **Quantitative mindset bias on qualitative work?** | Very high — RCTs and prospective cohort designs are the dominant register. Effect sizes with confidence intervals expected; p-values alone insufficient. Power calculations and sample size justification required | |
-| **Discourse community signals (editorial board)** | | |
+*(pending — no per-journal source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| | | |
+|  | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | |
-| **Single-author acceptance** | |
-| **Independent scholar friendliness** | |
-| **Data transparency requirement** | |
-| **OPSEC compatibility** | |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Underpowered study without explicit power calculation
-- Inappropriate control or comparator group
-- Confounding not addressed in design or analysis
-- Selective outcome reporting; protocol deviations not pre-specified
-- Missing safety data for interventional studies
-- Claims exceed evidence; causal language without randomized support
+*(pending)*
 
 ### Soft Tax
 
-Medium-high — adapting a non-medical paper for these venues requires substantial framing work (clinical relevance section, structured abstract, CONSORT/STROBE compliance check)
+*(pending)*
 
 ### Best Suited For
 
-Randomized clinical trials with practice-change implications, large prospective cohorts, systematic reviews with meta-analysis, health policy analyses with clinical translation
+*(pending)*
 
 ### Not Recommended For
 
-Mechanism-only basic research; small case series without broader implications; qualitative-only studies (consider BMJ Open or specialty qualitative venues); modelling studies without clinical validation
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(fill manually)* | *(fill manually)* |
-| 2 | | |
-| 3 | | |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -259,3 +229,4 @@ Mechanism-only basic research; small case series without broader implications; q
 | 2026-05-16 | Soft Metadata adapted at family level (Reviewer Pool / Framing / Voice / Hard Blockers / Best & Not Recommended For) — data adapted from ScienceClaw venue-templates reviewer_expectations.md + medical_journal_styles.md + venue_writing_styles.md (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |

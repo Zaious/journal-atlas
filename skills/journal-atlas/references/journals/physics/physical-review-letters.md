@@ -3,8 +3,9 @@
 
 # Physical Review Letters
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -19,7 +20,7 @@
 | **ISSN (Print)** | 0031-9007 |
 | **ISSN (Online)** | 1079-7114 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://journals.aps.org/prl/ |
+| **URL** | https://journals.aps.org/prl |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -48,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | No figure: APS makes no commitment on the timeframe of review ([source](https://journals.aps.org/authors/editorial-policies-peer-review), read 2026-12-19) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -59,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 29121 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No dated open call found on the homepage or author pages ([source](https://journals.aps.org/prl), read 2026-12-19) |
 
 ---
 
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(fill manually)* |
+| **Type** | Single-anonymized (all APS journals) ([source](https://journals.aps.org/prl/authors), read 2026-12-19) |
 | **Transferable / Cascade?** | *(fill manually)* |
 | **Reviewer reports published?** | *(fill manually)* |
 | **Typical R+R rounds** | *(fill manually)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
 | **Explicit permission gate?** | *(fill manually)* |
 | **Leniency (1-5)** | *(fill manually)* |
-| **Summary** | *(fill manually)* |
-| **Source URL** | *(fill manually)* |
+| **Summary** | An AI program cannot be held accountable and cannot be listed as an author; substantive uses of AI must be disclosed in the paper ([source](https://journals.aps.org/prl/authors), read 2026-12-19) |
+| **Source URL** | https://journals.aps.org/prl/authors |
 
 ### Preprint Policy
 
@@ -98,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $3750 |
+| **Model** | Hybrid: authors can pay an APC for immediate open access under CC BY 4.0 ([source](https://journals.aps.org/prl/about), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 4,140 (2026 APC, hybrid open access option) ([source](https://journals.aps.org/authors/apcs), read 2026-12-19) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,9 +110,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Letters (short, high-impact physics) |
-| **Word limit** | 4 pages (including figures and references) |
+| **Word limit** | Letters: 3,750 words, about four journal pages for the core of the paper ([source](https://journals.aps.org/prl/authors), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | <=600 characters |
+| **Abstract limit** | About 5% of the article and under 500 words (APS style basics) ([source](https://journals.aps.org/authors/style-basics), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -149,121 +150,93 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (journals.aps.org/prl/about) and community-aggregator evidence (manusights.com, scirev.org, arxiv.org 1308.1552) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Cross-cultural friendliness** | Medium-High — international physics authorship; APS member-affiliated but global submission base |
-| **Non-Western epistemology openness** | N/A — physics is paradigm-unified; non-Western interpretive frameworks not applicable |
-| **Diversity topic receptiveness** | N/A — venue is physics-empirical; identity-diversity papers outside scope |
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
 | **Dominant theoretical tradition** | Mainstream physics — superconductivity/magnetism (16,351 articles), quantum transport (14,635), particle physics (12,662), cold-atom/BEC (11,733), QCD (11,061), quantum information (8,698) per OpenAlex |
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (very strong)
-- **If yes, what kind?** Manuscripts must demonstrate **"broad interest to the physics community"** — PRL's defining editorial test (community evidence: journals.aps.org/prl/about 2026-05). Findings significant only within narrow subfield are systematically desk-rejected.
-- **Consequences of ignoring it**: Desk rejection typically within 1–2 weeks (community evidence: manusights.com 2026-05). Scope misfit drives most desk rejections, not weak methodology.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** Manuscripts must demonstrate **"broad interest to the physics community"** — PRL's defining editorial test (community evidence: journals.aps.org/prl/about 2026-05).
+- **Consequences of ignoring it**: Desk rejection typically within 1–2 weeks — third-party (community evidence: manusights.com 2026-05).
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — physics-experimental work |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 5 | Theoretical physics equally welcomed |
-| Mixed methods | 0 | Outside scope |
-| Meta-analysis | 0 | Outside scope for physics-empirical work |
-| Computational simulation | 5 | Distinctive PRL strength |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Computational simulation | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — physics convention is third-person passive; first-person occasional |
-| **Expected density** | Low |
-| **Writing style notes** | Strict 4-page limit (including figures, references); abstract ≤600 characters; physics-formal register; broad-interest opening expected; APS LaTeX template |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Reviewers drawn from APS-affiliated physics community — expert referees in topic subfield. PRL has a reputation for thorough review from expert referees (community evidence: scirev.org 2026-05). First-decision typically 6–10 weeks for papers sent to peer review. Common reviewer demands: "Broad-interest claim justified?", "Novelty?", "Generalizability beyond your specific system?".
+PRL has a reputation for thorough review from expert referees — third-party (community evidence: scirev.org 2026-05).
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Mainstream physics — experimental + theoretical + computational | https://journals.aps.org/prl/about |
-| **Reviewer competence variance** | Low — APS-curated expert reviewer pool |
-| **Quantitative mindset bias on qualitative work?** | N/A — venue is quantitative-physics |
-| **Discourse community signals (editorial board)** | American Physical Society; international physics leadership |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Superconductivity / Magnetism | Very High | Core topic (16,351 articles) |
-| Quantum information | Very High | Core topic (8,698 articles) |
-| Particle physics | Very High | Core topic (12,662 articles) |
-| Cold atoms / BEC | Very High | Core topic (11,733 articles) |
-| Astrophysics | Medium-High | Adjacent precedent |
-| Biophysics | Medium | Adjacent venue (consider PRX Life, PRE) |
-| Soft matter | Very High |
+| Superconductivity / Magnetism | *(pending)* |  |
+| Quantum information | *(pending)* |  |
+| Particle physics | *(pending)* |  |
+| Cold atoms / BEC | *(pending)* |  |
+| Astrophysics | *(pending)* | |
+| Biophysics | *(pending)* | |
+| Soft matter | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | N/A — physics venue (no human-subjects work) |
-| **Single-author acceptance** | Common in theoretical / computational work |
-| **Independent scholar friendliness** | Low-Medium — experimental work requires lab infrastructure |
-| **Data transparency requirement** | High — APS data-sharing norms; supplementary materials encouraged |
-| **OPSEC compatibility** | N/A for physics; high for theoretical work |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
 - Manuscripts lacking "broad interest to the physics community" (community evidence: journals.aps.org/prl 2026-05 — the defining editorial test)
-- Findings significant only within a narrow subfield
-- Submissions exceeding 4-page limit (strict including figures and references)
-- Abstracts exceeding 600 characters
-- AI-generated content without disclosure per APS policy
+- Substantive AI use not disclosed in the paper, per APS policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-Moderate-High. The 4-page hard limit (including figures and references) demands ruthless compression — most submissions originate at 8–10 pages and require substantial cutting. Broad-interest framing also adds substantial rewriting if originating from subfield-specialist tradition. PRL's desk-rejection rate is high but rapid (1–2 weeks), so authors get fast feedback.
+*(pending)*
 
 ### Best Suited For
 
-- High-impact physics findings with broad-community implications
-- Theoretical physics advances bridging subfields
-- Quantum information / quantum computing breakthroughs
-- Condensed matter, particle physics, cold-atom, astrophysics work
-- Computational physics with novel methods
-- Authors comfortable with strict 4-page format
+*(pending)*
 
 ### Not Recommended For
 
-- Incremental subfield advances (consider Physical Review B, D, or E)
-- Long-form theoretical derivations (consider Physical Review X or PRD/PRE)
-- Pedagogical / review work (consider Reviews of Modern Physics)
-- Authors needing flexible length
-- Cross-disciplinary work primarily targeting non-physics audiences (consider Nature Physics, Science, PNAS)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(Physical Review B / D / E / X — community contribution welcome to develop subfield-specific fallback chains)* | APS family covers subfield-specific journals (B: condensed matter, D: particles/fields, E: statistical/biological/soft matter, X: long-form high-impact); no AAM embargo within APS |
-| 2 | [Nature Physics](../physics/nature-physics.md) | If broad-interest is maintained but PRL format too restrictive |
-| 3 | [Physical Review Research](../physics/physical-review-research.md) | APS open-access general-physics journal; same APS family editorial culture |
-
-**Reverse direction** *(optional)*: If your paper was rejected from Nature Physics or Science as "too physics-specialized," PRL is often a better fit because: it specializes in physics with deep reviewer-pool expertise across all subfields; APS family provides cross-journal transfer pathway; and 4-page format forces sharp claim articulation.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -276,3 +249,4 @@ Moderate-High. The 4-page hard limit (including figures and references) demands 
 | 2026-05-16 | Format fields enriched (Word limit / Abstract / Article types) - data adapted from ScienceClaw journals_formatting.md > Physical Review Letters (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |

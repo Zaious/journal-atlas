@@ -3,8 +3,9 @@
 
 # Nature Communications
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -16,10 +17,10 @@
 | **Abbreviation** | *(fill manually)* |
 | **Venue type** | Journal |
 | **Publisher** | Nature Portfolio |
-| **ISSN (Print)** | 2041-1723 |
-| **ISSN (Online)** |  |
+| **ISSN (Print)** | None: online-only journal (ISSN Portal record: Medium: Online) ([source](https://portal.issn.org/resource/ISSN/2041-1723), read 2026-12-19) |
+| **ISSN (Online)** | 2041-1723 ([source](https://portal.issn.org/resource/ISSN/2041-1723), read 2026-12-19) |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.nature.com/ncomms/index.html |
+| **URL** | https://www.nature.com/ncomms |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | GB |
@@ -48,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 9 days (median, submission to first editorial decision, 2025) ([source](https://www.nature.com/ncomms/journal-impact), read 2026-12-19) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -59,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 17667 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | Many open Collections on the calls page (page 1 of 20: 10 open, deadlines 28 January 2027 to 24 August 2027), e.g. Peptide drug design (deadline 28 January 2027) ([source](https://www.nature.com/ncomms/calls-for-papers), read 2026-12-19) |
 
 ---
 
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(fill manually)* |
+| **Type** | Reviewers anonymous: identities of reviewers are not released; manuscripts are typically sent to two or three reviewers (Nature Portfolio-wide policy) ([source](https://www.nature.com/nature-portfolio/editorial-policies/peer-review), read 2026-12-19) |
 | **Transferable / Cascade?** | *(fill manually)* |
 | **Reviewer reports published?** | *(fill manually)* |
 | **Typical R+R rounds** | *(fill manually)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
 | **Explicit permission gate?** | *(fill manually)* |
 | **Leniency (1-5)** | *(fill manually)* |
-| **Summary** | *(fill manually)* |
-| **Source URL** | *(fill manually)* |
+| **Summary** | Nature Portfolio-wide policy: AI is treated as a supporting technology; scholarly judgement, accountability and responsibility always remain human ([source](https://www.nature.com/nature-portfolio/editorial-policies/ai), read 2026-12-19) |
+| **Source URL** | https://www.nature.com/nature-portfolio/editorial-policies/ai |
 
 ### Preprint Policy
 
@@ -98,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | $4808 |
+| **Model** | Fully open access ([source](https://www.nature.com/ncomms/journal-information), read 2026-12-19) |
+| **APC (if OA chosen)** | £5,490 / $7,350 / €6,150 (no year stated) ([source](https://www.nature.com/ncomms/open-access), read 2026-12-19) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,9 +110,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Articles, Reviews, Comments, Perspectives |
-| **Word limit** | No strict limit (typically 5,000-8,000 words) |
+| **Word limit** | Article main text ideally at most 5,000 words, excluding Abstract, Methods, References and figure legends ([source](https://www.nature.com/ncomms/submit/article), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | Single paragraph, no subheadings |
+| **Abstract limit** | At most 200 words, no references ([source](https://www.nature.com/ncomms/submit/article), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -149,103 +150,73 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below has been adapted from family-level reference material rather than journal-specific evidence harvesting. Structural data (Identity / Metrics / Format) is evidence-backed; subjective assessments (Reviewer Pool / Framing / Hard Blockers / Voice & Style) are community-estimate framings derived from venue-family conventions. Use `/ja-validate` if you've submitted to this specific journal to upgrade individual claims with first-hand evidence. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton -> Estimated -> Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | *(community estimate)* |
-| **Non-Western epistemology openness** | *(community estimate)* |
-| **Diversity topic receptiveness** | *(community estimate)* |
-| **Dominant theoretical tradition** | *(fill manually)* |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes
-- **If yes, what kind?** Broad-significance framing — findings must be relevant beyond the immediate subfield
-- **Consequences of ignoring it**: Editorial desk-reject is the dominant gatekeeper. Nature rejects ~92% of submissions without external review; this filter screens primarily for 'broad significance', not technical merit
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | | |
-| Qualitative interviews | | |
-| Autoethnography | | |
-| Theoretical / Conceptual | | |
-| Mixed methods | | |
-| Meta-analysis | | |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — used selectively for narrative flow, not as methodological positioning |
-| **Expected density** | |
-| **Writing style notes** | Accessible to educated non-specialists. Active voice acceptable, first-person occasional. Avoid jargon. Open with broad significance, not field-specific motivation. Conceptual figures preferred over raw data plots. |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Cross-disciplinary panel. Reviewers prioritize broad significance over technical specialization; at least one reviewer is typically a non-specialist evaluating accessibility to a general scientific audience. Selection emphasizes findings that reframe understanding for readers outside the immediate subfield.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Multidisciplinary natural / behavioural sciences with emphasis on broad-significance framing | |
-| **Reviewer competence variance** | High — by design, one or more reviewers will be outside the paper's narrow subfield | |
-| **Quantitative mindset bias on qualitative work?** | Mixed — quantitative methodology is the default in these venues, but qualitative work is accepted when the contribution is methodologically distinctive or addresses a broad-significance question. Expect reviewers to probe whether the finding generalizes. | |
-| **Discourse community signals (editorial board)** | | |
+*(pending — no per-journal source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| | | |
+|  | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | |
-| **Single-author acceptance** | |
-| **Independent scholar friendliness** | |
-| **Data transparency requirement** | |
-| **OPSEC compatibility** | |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Findings significant only within a specialized subfield without broader implications
-- Incremental advance over prior work without a major conceptual shift
-- Topic outside current editorial interests (check recent issues)
-- Writing inaccessible to non-specialists (heavy domain-specific terminology)
-- Missing critical controls or alternative interpretations
+*(pending)*
 
 ### Soft Tax
 
-High — adapting a specialized paper for a general-audience framing typically requires substantial rewriting of introduction and discussion sections, plus addition of conceptual figures. Allow multiple revision passes.
+*(pending)*
 
 ### Best Suited For
 
-Papers whose findings genuinely reframe understanding for non-specialists, with strong methodological rigor and clear cross-disciplinary implications
+*(pending)*
 
 ### Not Recommended For
 
-Incremental subfield advances; replication studies; methodology-focused papers without broader claims; qualitative work without strong methodological innovation argument
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(fill manually)* | *(fill manually)* |
-| 2 | | |
-| 3 | | |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -258,3 +229,4 @@ Incremental subfield advances; replication studies; methodology-focused papers w
 | 2026-05-16 | Soft Metadata adapted at family level (Reviewer Pool / Framing / Voice / Hard Blockers / Best & Not Recommended For) — data adapted from ScienceClaw venue-templates reviewer_expectations.md + venue_writing_styles.md + nature_science_style.md (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |

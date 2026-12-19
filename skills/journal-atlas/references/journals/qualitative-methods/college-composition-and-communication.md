@@ -2,8 +2,9 @@
 
 # College Composition and Communication
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
 ---
@@ -14,12 +15,12 @@
 |-------|-------|
 | **Abbreviation** | CCC |
 | **Venue type** | Journal |
-| **Publisher** | National Council of Teachers of English (NCTE) |
+| **Publisher** | National Council of Teachers of English (NCTE); NCTE publishes CCC under its copyright through the December 2026 issue (78.2) ([transition update](https://cccc.ncte.org/cccc/transition-team); [journal page](https://cccc.ncte.org/cccc/ccc), read 2026-12-19) |
 | **ISSN (Print)** | 0010-096X |
 | **ISSN (Online)** | 1939-9006 |
 | **Founded** | 1950 |
-| **URL** | https://ncte.org/resources/journals/college-composition-and-communication/ |
-| **Author / Submission Guidelines** | https://ncte.org/resources/journals/college-composition-and-communication/write-for-ccc/ |
+| **URL** | https://cccc.ncte.org/cccc/ccc |
+| **Author / Submission Guidelines** | https://cccc.ncte.org/cccc/ccc/write |
 | **Society / Association** | Conference on College Composition and Communication (4Cs / CCCC) — flagship |
 | **Editorial Board Location** | USA |
 
@@ -35,7 +36,7 @@
 | **5-Year IF** | *(see JCR)* | |
 | **h-index** | 141 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
-| **Acceptance Rate** | ~10-15% (per publisher submission guidance; overall rejection ~75% incl. desk rejects, ~25% receive Revise & Resubmit) | 2026-07-13 |
+| **Acceptance Rate** | 10–15% overall; close to 75% of manuscripts submitted for initial review are rejected ([source](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(not separately quantified)* — common desk-reject triggers per publisher: failure to anonymize manuscript, exceeding ~8,000-word limit, insufficient engagement with recent composition/rhetoric field literature | 2026-07-13 |
 | **Quartile (by field)** | *(see SCImago)* | |
 
@@ -43,7 +44,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~75-90 days (~2.5-3 months), per publisher submission guidance | 2026-07-13 |
+| **Time to first decision** | 75–90 days (average, submission to first decision) ([source](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) | |
 | **Time to first review** | *(community estimate)* | |
 | **Time to acceptance (total)** | *(community estimate)* | |
 | **Time to publication (after acceptance)** | ~3-6 months (up to 2 quarterly issues) | Journal is quarterly (~4 issues/yr); publisher states no current backlog — "accepted submissions typically published within the next two issues" (verified 2026-07-20, https://cccc.ncte.org/cccc/ccc/write) |
@@ -54,7 +55,7 @@
 |--------|--------|
 | **Schedule** | Continuous online / Issue-based (see publisher) |
 | **Articles per year (approx.)** | *(see publisher)* |
-| **Special issues?** | Yes (themed issues per journal tradition) |
+| **Special issues?** | No journal call found; the transition page's call for proposals concerns transition projects ([source](https://cccc.ncte.org/cccc/ccc), read 2026-12-19) |
 
 ---
 
@@ -64,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (typical journal default; check publisher) |
+| **Type** | Anonymous review: submissions must be anonymized (no name on the title page, in the text or in the works cited) ([source](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -77,7 +78,7 @@
 | **Has journal-specific AI policy?** | Yes — CCC Generative AI Policy (effective 2025-10) |
 | **Explicit permission gate?** | No — disclosure-based (mandatory ≤200-word disclosure statement listing tools used, tasks supported, and % human authorship; disclosure itself does not affect the publication decision) |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Authors may use GenAI tools to "support, but not act as a substitute for, scholarly labor"; a ≤200-word disclosure statement is required (tools, supported tasks, % human authorship), and authors remain fully accountable for originality/ethics. Reviewers are barred from inputting any manuscript content into GenAI platforms (may use GenAI only to help draft their own review comments) and may decline a review on GenAI-use grounds. |
+| **Summary** | GenAI use in the rhetorical decision-making, research and writing processes must be disclosed; the disclosure is at most 200 words, names the tools and tasks and the percentage of human authorship, and does not affect publication decisions (policy of October 2025) ([source](https://cccc.ncte.org/cccc/ccc-generative-ai-policy/), read 2026-12-19) |
 | **Source URL** | https://cccc.ncte.org/cccc/ccc-generative-ai-policy/ |
 
 ### Preprint Policy
@@ -93,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription (member access; some open content) |
-| **APC (if OA chosen)** | *(N/A — subscription)* |
+| **Model** | Subscription; no open-access option or author fee is stated on the journal's pages ([journal page](https://publicationsncte.org/content/journals/ccc); [submission guidelines](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) |
+| **APC (if OA chosen)** | None stated: no author fee on the journal's pages or submission guidelines ([journal page](https://publicationsncte.org/content/journals/ccc); [submission guidelines](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -104,9 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, Review essays, Position statements (CCCC), Disciplinary debates |
-| **Word limit** | ~8,500-10,000 |
+| **Word limit** | Article submissions at most 8,000 words, MLA style ([source](https://cccc.ncte.org/cccc/ccc/write), read 2026-12-19) |
 | **Word limit negotiability** | Soft (extensions possible) |
-| **Abstract limit** | 150 words |
+| **Abstract limit** | *(pending)* |
 | **Reference limit** | None (typical) |
 | **Supplementary material** | Accepted |
 | **Figure/Table limits** | *(per article type)* |
@@ -144,74 +145,53 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from rhetoric and composition / writing-studies family conventions (NCTE / 4Cs / CCCC norms). Specific journal may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the fields below were researched per-journal from public sources (publisher policy pages, recent publications, SciRev, and mandatory cross-language checks against 小木虫/fabiaoji/知乎) rather than adapted from a family-level template. Every populated field cites its source; fields with no public evidence were left `(pending)` rather than estimated — see "AI-Research Notes" at the end of this section for exactly what was checked and why any field is blank. This entry's overall `signal_quality` is **3/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (translingual / multilingual writing welcomed) |
-| **Non-Western epistemology openness** | Medium-High (decolonial writing studies growing) |
-| **Diversity topic receptiveness** | High (4Cs / NCTE strong diversity commitments) |
-| **Dominant theoretical tradition** | Rhetoric and composition / writing studies; critical / cultural framings welcomed |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position clear contribution to the writing-studies / rhetoric-and-composition field
-- **Consequences of ignoring it**: Reviewer pushback for non-writing-studies framings; field-specific theory (Bourdieu, Burke, etc.) appreciated
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 2 | Family norm |
-| Qualitative interviews | 5 | 5 article(s) found (OpenAlex keyword search, 2021-2026, 175 total in window; 2.9%) — confirms the journal publishes this at a meaningful rate |
-| Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 175 total in window) — an actual zero count contradicts the previous high rating, which carried no evidence |
-| Theoretical / Conceptual | 5 | Family norm |
-| Mixed methods | 4 | Family norm |
-| Meta-analysis | 2 | Family norm |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | 3 | 5 article(s) found (OpenAlex keyword search, 2021-2026, 175 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Autoethnography | 0 | 0 article(s) found (OpenAlex keyword search, 2021-2026, 175 total in window) — automated evidence-only estimate, capped conservatively; does not confirm higher receptiveness, only rules out near-absence |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 5 |
-| **Expected density** | Reflective-essayistic with theoretical depth |
-| **Writing style notes** | First-person voice fully accepted; reflective / cultural framing welcomed; essay-style + research-essay hybrids common |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-NCTE / 4Cs writing-studies community. Reviewer expectations: field-specific theoretical engagement, methodologically rigorous qualitative work, cultural / critical framings appreciated.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Rhetoric and composition / writing studies | Family norm |
-| **Reviewer competence variance** | Medium | |
-| **Quantitative mindset bias on qualitative work?** | Low | |
-| **Discourse community signals (editorial board)** | NCTE / 4Cs community leadership | https://ncte.org/resources/journals/college-composition-and-communication/ |
+*(pending — no per-journal source; see "AI-Research Notes" below for the public sources that were checked)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Race / class / gender in writing instruction | High | Family norm |
-| Translingualism / multilingual writers | High | Family norm |
-| Decolonial / critical pedagogy | High | Family norm |
+| Race / class / gender in writing instruction | *(pending)* | |
+| Translingualism / multilingual writers | *(pending)* | |
+| Decolonial / critical pedagogy | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Soft expectation for empirical work |
-| **Single-author acceptance** | Common |
-| **Independent scholar friendliness** | Medium-High |
-| **Data transparency requirement** | Medium |
-| **OPSEC compatibility** | Medium-High |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 期刊專屬政策(CCC Generative AI Policy,2025年10月採行)。作者可使用GenAI工具「支援」而非「取代」學術勞動,須附不超過200字的揭露聲明,列出使用的工具、支援的任務、人類作者比例,並確認對原創性與倫理負全責。揭露本身不構成拒稿理由。審稿人則被明確禁止將手稿任何部分輸入GenAI平台做摘要或評估;僅能在不外洩手稿內容的前提下用AI輔助撰寫自己的審稿意見。整體屬「有條件開放、需揭露」的中度寬容政策,非全面禁止但管制嚴格,故評3/5。
 
@@ -241,34 +221,27 @@ NCTE / 4Cs writing-studies community. Reviewer expectations: field-specific theo
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- *(community estimate; submission experience welcome)*
+*(pending)*
 
 ### Soft Tax
 
-Variable; depends on closeness of fit between manuscript framing and the journal's scope.
+*(pending)*
 
 ### Best Suited For
 
-- Rhetoric and composition flagship submissions
-- Writing studies and composition pedagogy research
-- Critical / cultural studies of writing instruction
-- Authors aligned with 4Cs / NCTE community
+*(pending)*
 
 ### Not Recommended For
 
-- General educational psychology (consider Journal of Educational Psychology)
-- L2 / applied linguistics without composition framing
-- Quantitative reading-research (consider reading-research venues)
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Computers and Composition](../psychology/computers-and-compositioncomputers-and-composition.md) | NCTE digital-writing sister |
-| 2 | *(Research in the Teaching of English — community contribution welcome)* | NCTE secondary-writing peer |
-| 3 | *(College English — community contribution welcome)* | NCTE English-studies peer |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -282,3 +255,4 @@ Variable; depends on closeness of fit between manuscript framing and the journal
 | 2026-07-13 | Added AI-research AI-research supplement (see Soft Metadata > AI-Research Notes) — independent research pass, does not alter existing Tier assessment. | @Zaious |
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from rhetoric and composition / writing-studies family conventions (NCTE / 4Cs / CCCC norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
