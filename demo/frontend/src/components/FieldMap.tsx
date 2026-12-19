@@ -331,17 +331,30 @@ export function FieldMap({ placement }: { placement: "rail" | "inline" }) {
   const lang = useLang();
   const t = TEXT[lang];
   const { data, settled } = useCoverage();
+  const body =
+    data && data.fields.length > 0 ? (
+      <>
+        <Donut coverage={data} lang={lang} />
+        <Bars coverage={data} lang={lang} />
+      </>
+    ) : (
+      <p className="fieldmap-state">{settled ? t.failed : t.loading}</p>
+    );
+  // In the text column (narrow screens) the chart is long, so it starts
+  // collapsed behind its title (maintainer, 2026-12-19). <details> needs no
+  // script, so it also works in the prerendered page before hydration.
+  if (placement === "inline") {
+    return (
+      <details className="fieldmap fieldmap--inline">
+        <summary className="fieldmap-title fieldmap-summary">{t.title}</summary>
+        <div className="fieldmap-body">{body}</div>
+      </details>
+    );
+  }
   return (
-    <figure className={`fieldmap fieldmap--${placement}`}>
+    <figure className="fieldmap fieldmap--rail">
       <figcaption className="fieldmap-title">{t.title}</figcaption>
-      {data && data.fields.length > 0 ? (
-        <>
-          <Donut coverage={data} lang={lang} />
-          <Bars coverage={data} lang={lang} />
-        </>
-      ) : (
-        <p className="fieldmap-state">{settled ? t.failed : t.loading}</p>
-      )}
+      {body}
     </figure>
   );
 }

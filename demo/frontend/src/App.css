@@ -1835,6 +1835,22 @@ html:lang(zh-Hant) .faq h2 {
   line-height: 1.45;
 }
 
+.fieldmap-summary {
+  cursor: pointer;
+  margin: 0;
+  padding: 0.1rem 0;
+}
+
+.fieldmap-summary:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.fieldmap--inline[open] .fieldmap-summary {
+  margin-bottom: 0.8rem;
+}
+
 .page-rail .fieldmap {
   margin: 0;
 }
