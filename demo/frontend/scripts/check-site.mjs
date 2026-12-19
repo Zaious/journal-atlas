@@ -43,7 +43,11 @@ const SRC = join(ROOT, "src");
 // than an accident. Raise it deliberately, with the reason in the commit.
 // Raised 125 -> 140 KB on 2026-11-23 (maintainer's decision): the page now ships
 // both languages' text and the recorded screening sample for the product shot.
-const BUDGET = { jsGz: 140 * 1024, cssGz: 12 * 1024, ogBytes: 200 * 1024 };
+// Split 2026-12-19 (maintainer's OK): `jsGz` now counts only the JS a page
+// loads up front (the <script src> and modulepreload files of any built page);
+// a chunk loaded on demand (e.g. the contribute form) has its own cap, and all
+// JS together has a ceiling, so lazy loading cannot hide unbounded growth.
+const BUDGET = { jsGz: 140 * 1024, lazyChunkGz: 40 * 1024, jsTotalGz: 200 * 1024, cssGz: 12 * 1024, ogBytes: 200 * 1024 };
 
 const failures = [];
 const fail = (where, msg) => failures.push(`${where}: ${msg}`);
@@ -494,9 +498,24 @@ async function checkSourceAndBundle() {
   const js = assets.filter((f) => extname(f) === ".js");
   const css = assets.filter((f) => extname(f) === ".css");
   const gz = async (list) => (await Promise.all(list.map(async (f) => gzipSync(await readFile(f)).length))).reduce((a, b) => a + b, 0);
-  const jsGz = await gz(js);
+  // JS a page loads up front: every /assets/*.js named by a script src or a
+  // modulepreload link in any built HTML page.
+  const upfront = new Set();
+  for (const page of (await walk(DIST)).filter((f) => f.endsWith(".html"))) {
+    for (const [, src] of (await read(page)).matchAll(/(?:src|href)="\/assets\/([^"]+\.js)"/g)) upfront.add(join(DIST, "assets", src));
+  }
+  const initial = js.filter((f) => upfront.has(f));
+  const lazy = js.filter((f) => !upfront.has(f));
+  if (initial.length === 0) fail("bundle", "no page loads any /assets/*.js; the up-front JS budget measured nothing");
+  const jsGz = await gz(initial);
+  const jsTotalGz = await gz(js);
   const cssGz = await gz(css);
-  if (jsGz > BUDGET.jsGz) fail("bundle", `JS is ${(jsGz / 1024).toFixed(1)} KB gzip, budget ${BUDGET.jsGz / 1024} KB`);
+  if (jsGz > BUDGET.jsGz) fail("bundle", `up-front JS is ${(jsGz / 1024).toFixed(1)} KB gzip, budget ${BUDGET.jsGz / 1024} KB`);
+  if (jsTotalGz > BUDGET.jsTotalGz) fail("bundle", `all JS is ${(jsTotalGz / 1024).toFixed(1)} KB gzip, ceiling ${BUDGET.jsTotalGz / 1024} KB`);
+  for (const f of lazy) {
+    const g = await gz([f]);
+    if (g > BUDGET.lazyChunkGz) fail(relative(DIST, f), `on-demand chunk is ${(g / 1024).toFixed(1)} KB gzip, cap ${BUDGET.lazyChunkGz / 1024} KB`);
+  }
   if (cssGz > BUDGET.cssGz) fail("bundle", `CSS is ${(cssGz / 1024).toFixed(1)} KB gzip, budget ${BUDGET.cssGz / 1024} KB`);
 
   for (const f of css) {
@@ -507,7 +526,7 @@ async function checkSourceAndBundle() {
     }
   }
 
-  return { js, jsGz, cssGz };
+  return { js, jsGz, jsTotalGz, cssGz };
 }
 
 async function checkApiOrigin({ SITE }, js) {
@@ -584,7 +603,7 @@ await checkPages(ssr);
 await checkGenerated(ssr, generated);
 await checkEmailOff();
 await checkCrawlerFiles(ssr, generated);
-const { js, jsGz, cssGz } = await checkSourceAndBundle();
+const { js, jsGz, jsTotalGz, cssGz } = await checkSourceAndBundle();
 await checkApiOrigin(ssr, js);
 await checkWorker(ssr, js);
 
@@ -593,5 +612,5 @@ if (failures.length) {
   process.exit(1);
 }
 console.log(
-  `check-site: ok (${ssr.PAGES.length} pages, ${generated.length} generated, JS ${(jsGz / 1024).toFixed(1)} KB gzip, CSS ${(cssGz / 1024).toFixed(1)} KB gzip)`
+  `check-site: ok (${ssr.PAGES.length} pages, ${generated.length} generated, JS ${(jsGz / 1024).toFixed(1)} KB gzip up front + ${((jsTotalGz - jsGz) / 1024).toFixed(1)} KB on demand, CSS ${(cssGz / 1024).toFixed(1)} KB gzip)`
 );
