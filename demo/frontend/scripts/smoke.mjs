@@ -43,7 +43,7 @@ async function get(url) {
 
 // Every page in both languages. The Chinese ones live under /zh-hant/ and must
 // say so in <html lang> and point back at their English counterpart.
-const PAGES = ["/", "/about/", "/ai/", "/contribute/", "/privacy/", "/status/"];
+const PAGES = ["/", "/about/", "/ai/", "/contribute/", "/privacy/", "/status/", "/boards/"];
 for (const lang of ["en", "zh-Hant"]) {
   for (const page of PAGES) {
     const path = lang === "en" ? page : `/zh-hant${page}`;
@@ -123,6 +123,20 @@ for (const [tier, path] of firstOfTier) {
   check(`${path} (${tier}) is noindex exactly when the sitemap leaves it out`, noindex === !inSitemap, `${robots}; in sitemap: ${inSitemap}`);
   if (tier === "Estimated" || tier === "Skeleton") check(`${path} (${tier}) is noindex`, noindex, robots);
   check(`${path} ships no script of its own`, ![...text.matchAll(/<script\b[^>]*>/g)].some(([t]) => !/application\/ld\+json/.test(t) && !/cloudflareinsights/.test(t)));
+}
+
+// Editorial boards (src/boards.tsx): the cross-board page lists people, and the
+// first journal it lists shows its board on its entry page.
+const boardsPage = await get(base + "/boards/");
+const people = (boardsPage.text.match(/class="board-person"/g) ?? []).length;
+check("/boards/ is a 200 page with one <h1> that lists at least one person", boardsPage.r?.status === 200 && (boardsPage.text.match(/<h1[\s>]/g) ?? []).length === 1 && people > 0, boardsPage.r ? `${boardsPage.r.status}, ${people} people` : "no response");
+check("/sitemap.xml lists /boards/", /\/boards\/<\/loc>/.test(sitemap.text));
+const boardEntry = boardsPage.text.match(/<a href="(\/journals\/[a-z0-9-]+\/)#editorial-board">/)?.[1];
+if (boardEntry) {
+  const { r, text } = await get(base + boardEntry);
+  check(`${boardEntry} has the "Editorial board" section`, r?.status === 200 && text.includes('<h2 id="editorial-board">Editorial board</h2>'), r ? String(r.status) : "no response");
+} else {
+  check("/boards/ links an entry page with a board", false, "no /journals/<slug>/#editorial-board link found");
 }
 
 const llms = await get(base + "/llms.txt");

@@ -115,3 +115,20 @@ export const OG_IMAGE_ALT: Record<Lang, string> = {
   en: "Journal Atlas: journal fit with the evidence shown",
   "zh-Hant": "Journal Atlas：附上證據程度的期刊適配建議",
 };
+
+/**
+ * The cross-board page (/boards/), which prerender.js builds from the board
+ * data (src/boards.tsx). Not in PageId: it is a generated page, not in PAGES.
+ */
+export const BOARDS_TEXT: Record<Lang, PageText> = {
+  en: {
+    title: "Editorial boards across journals: who sits on more than one",
+    description:
+      "Who sits on the editorial board of more than one journal covered by Journal Atlas, as each journal's own board page lists it, with the date it was read and how to ask for a correction or removal.",
+  },
+  "zh-Hant": {
+    title: "跨刊編委：誰同時在多本期刊的編輯委員會",
+    description:
+      "Journal Atlas 收錄的期刊中，誰同時在不只一本期刊的編輯委員會。依各刊自己的編委頁面列出，附讀取日期，以及申請更正或移除的方式。",
+  },
+};

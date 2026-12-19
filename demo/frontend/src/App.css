@@ -1747,6 +1747,78 @@ html:lang(zh-Hant) .faq h2 {
   margin-top: 2rem;
 }
 
+/* ---------- editorial boards (entry pages and /boards/, src/boards.tsx) ---------- */
+
+.entry-board {
+  margin-top: 1.5rem;
+}
+
+.board-details {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin: 0.6rem 0 0.9rem;
+}
+
+.board-details > summary {
+  min-height: 2.75rem;
+  padding: 0.6rem 0;
+  color: var(--fg-strong);
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.board-details > summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.board-group h3 {
+  margin: 1rem 0 0.3rem;
+  font-size: 0.95rem;
+}
+
+.board-list,
+.board-people {
+  padding-left: 1.1rem;
+}
+
+.board-list li,
+.board-people > li {
+  line-height: 1.5;
+}
+
+.board-list li + li {
+  margin-top: 0.2rem;
+}
+
+.board-list a,
+.board-people a {
+  color: var(--accent-text);
+}
+
+.board-also,
+.board-count {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.board-person {
+  color: var(--fg-strong);
+  font-weight: 600;
+}
+
+.board-people > li + li {
+  margin-top: 0.6rem;
+}
+
+.board-people ul {
+  margin: 0.15rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 /* ---------- right rail (About, How it's made, Glossary, Privacy) ---------- */
 
 /* Below the breakpoint the rail is not shown and the page is the one text

@@ -244,9 +244,10 @@ const TOOL_LINK = <a href="/">Have an abstract? See which journals fit it</a>;
 
 /**
  * One entry's page: the venue's name and its own facts first, then where the
- * entry comes from, then the entry, then the entry's provenance note.
+ * entry comes from, then the venue's editorial board if one has been read
+ * (`board`, from boards.tsx), then the entry, then the entry's provenance note.
  */
-export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, aboutHtml: string): string {
+export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, aboutHtml: string, board: ReactNode = null): string {
   const source = `${SITE.repoUrl}/blob/main/${ENTRY_ROOT}/${e.path}`;
   return renderToString(
     <Frame page={page}>
@@ -282,6 +283,8 @@ export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, 
           </a>
         </p>
       </div>
+      {/* The venue's editorial board, where one has been read (boards.tsx). */}
+      {board}
       <article className="prose entry entry-source-text" dangerouslySetInnerHTML={{ __html: html }} />
       <section className="prose entry-about" aria-labelledby="about-this-entry">
         <h2 id="about-this-entry">About this entry</h2>
