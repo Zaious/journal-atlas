@@ -30,6 +30,7 @@ import remarkGfm from "remark-gfm";
 import { Layout } from "./components/Layout";
 import { LangContext } from "./i18n";
 import { ISSUES_URL, JOURNALS_PATH, SITE, type PageMeta } from "./site";
+import { slugify } from "./slug";
 
 /** One item of site_manifest.py's output. */
 export interface ManifestEntry {
@@ -129,14 +130,6 @@ export function indexPage(lastmod: string | null): PageMeta {
   };
 }
 
-/** GitHub's heading slug, so anchors written for GitHub land on the page too. */
-function slugify(text: string): string {
-  return text
-    .trim()
-    .toLowerCase()
-    .replace(/[^\p{L}\p{N}\s-]/gu, "")
-    .replace(/\s/g, "-");
-}
 
 const textOf = (children: ReactNode): string =>
   typeof children === "string" || typeof children === "number"

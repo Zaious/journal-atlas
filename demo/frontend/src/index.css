@@ -46,6 +46,17 @@
   --tier2-fg: #7f560a;
   --tierai-bg: #e9e6fb;
   --tierai-fg: #4c3da8;
+  /* Categorical marks (the field donut, components/FieldMap.tsx). Each is at
+     least 3:1 on --bg and --raised in its theme; slices are also separated by a
+     gap and named in a legend, so colour is never the only cue. */
+  --cat-1: #4d3fc7;
+  --cat-2: #0f7b8a;
+  --cat-3: #b4561c;
+  --cat-4: #2f7d32;
+  --cat-5: #a3337a;
+  --cat-6: #6b5a12;
+  --cat-7: #1f5fa8;
+  --cat-other: #7d7798;
 
   --font: system-ui, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -89,6 +100,14 @@
     --tier2-fg: #e0b155;
     --tierai-bg: #2a2547;
     --tierai-fg: #b3a7f0;
+    --cat-1: #a89cf5;
+    --cat-2: #4fc4d0;
+    --cat-3: #f0a060;
+    --cat-4: #7fcf7f;
+    --cat-5: #e88cc4;
+    --cat-6: #d4c060;
+    --cat-7: #7fb0f0;
+    --cat-other: #8f8aa6;
     color-scheme: dark;
   }
 }
@@ -126,6 +145,14 @@
   --tier2-fg: #e0b155;
   --tierai-bg: #2a2547;
   --tierai-fg: #b3a7f0;
+  --cat-1: #a89cf5;
+  --cat-2: #4fc4d0;
+  --cat-3: #f0a060;
+  --cat-4: #7fcf7f;
+  --cat-5: #e88cc4;
+  --cat-6: #d4c060;
+  --cat-7: #7fb0f0;
+  --cat-other: #8f8aa6;
   color-scheme: dark;
 }
 

@@ -1,5 +1,15 @@
+import { RailLayout, sections } from "../../components/PageRail";
 import { useCoverage } from "../../api";
 import { ISSUES_URL, SITE } from "../../site";
+
+const S = sections([
+  ["what", "它是什麼，以及它不是什麼"],
+  ["who", "誰做的，為什麼"],
+  ["lineage", "接續 Open Journal Matcher 未竟之處"],
+  ["paper", "論文"],
+  ["contact", "聯絡、更正與貢獻"],
+  ["licence", "授權"],
+] as const);
 
 /**
  * 繁體中文版 of pages/About.tsx, written section for section against it. The
@@ -11,14 +21,15 @@ export default function About() {
   const coverage = useCoverage().data;
 
   return (
+    <RailLayout toc={S.items}>
     <article className="prose">
       <h1>關於 Journal Atlas</h1>
       <p className="lede">
         Journal Atlas 是一個關於學術論文適合投往何處的開放知識庫，加上一個搜尋它的示範。知識庫才是產品；本站只是通往它的一扇窗。
       </p>
 
-      <section>
-        <h2>它是什麼，以及它不是什麼</h2>
+      <section id="what">
+        <h2>{S.h("what")}</h2>
         <p>
           每一本期刊或研討會就是 Git 儲存庫裡的一個 Markdown 檔。條目記載你查得到的事實（出版社、費用、審查模式、政策），以及你通常查不到的軟性中介資料（soft metadata）：審稿人群體期待什麼、該刊如何界定自己的範圍、容忍哪些主題。每個條目都標明它是怎麼寫成的、有多少內容有證據，而在沒有任何已知資訊之處，什麼都不會填。
         </p>
@@ -28,7 +39,7 @@ export default function About() {
       </section>
 
       <section id="who">
-        <h2>誰做的，為什麼</h2>
+        <h2>{S.h("who")}</h2>
         <p>
           我是{" "}
           <a href={SITE.author.url} target="_blank" rel="noreferrer">
@@ -48,8 +59,8 @@ export default function About() {
         </p>
       </section>
 
-      <section>
-        <h2>接續 Open Journal Matcher 未竟之處</h2>
+      <section id="lineage">
+        <h2>{S.h("lineage")}</h2>
         <p>
           期刊推薦工具有二十年的脈絡，而其中多數已經關閉。本專案最受惠的一個是{" "}
           <a href="https://github.com/MarkEEaton/open-journal-matcher" target="_blank" rel="noreferrer">
@@ -86,7 +97,7 @@ export default function About() {
       </section>
 
       <section id="paper">
-        <h2>論文</h2>
+        <h2>{S.h("paper")}</h2>
         <p>
           <strong>
             {SITE.paper.author}. {SITE.paper.year}. {SITE.paper.title}.
@@ -115,7 +126,7 @@ export default function About() {
       </section>
 
       <section id="contact">
-        <h2>聯絡、更正與貢獻</h2>
+        <h2>{S.h("contact")}</h2>
         <p>
           更正與貢獻都透過 GitHub issue、公開進行，這樣一次更正也能幫到下一位讀者。
           {SITE.contact.email && "若你不使用 GitHub，請寫信到下方的專案信箱。"}
@@ -159,8 +170,8 @@ export default function About() {
         </p>
       </section>
 
-      <section>
-        <h2>授權</h2>
+      <section id="licence">
+        <h2>{S.h("licence")}</h2>
         <p>
           知識庫採用{" "}
           <a href={SITE.license.contentUrl} target="_blank" rel="noreferrer">
@@ -174,5 +185,6 @@ export default function About() {
         </p>
       </section>
     </article>
+    </RailLayout>
   );
 }

@@ -1,7 +1,17 @@
+import { RailLayout, sections } from "../../components/PageRail";
+import { FieldMap } from "../../components/FieldMap";
 import { providerLabel, useCoverage, useHealth } from "../../api";
 import { HumanEvidence } from "../../components/HumanEvidence";
 import { VersionLine } from "../../components/VersionLine";
 import { SITE } from "../../site";
+
+const S = sections([
+  ["first-hand", "第一手報告"],
+  ["written-by", "什麼是由什麼寫的"],
+  ["how-recommendation", "一次推薦是怎麼產生的"],
+  ["will-not", "本專案不會做的事"],
+  ["studying", "研究它"],
+] as const);
 
 /**
  * 繁體中文版 of pages/Ai.tsx, written section for section against it. The
@@ -15,14 +25,15 @@ export default function Ai() {
   const provider = providerLabel(health?.provider);
 
   return (
+    <RailLayout toc={S.items} top={<FieldMap placement="rail" />}>
     <article className="prose">
       <h1>Journal Atlas 如何製作，哪些部分是 AI</h1>
       <p className="lede">
         這個專案有很大一部分由 AI 撰寫。本頁說明是哪些部分、示範目前由哪些模型運行、目前還沒有哪些條目記錄第一手報告，以及本專案不會宣稱什麼。
       </p>
 
-      <section>
-        <h2>第一手報告</h2>
+      <section id="first-hand">
+        <h2>{S.h("first-hand")}</h2>
         <p className="callout">
           {coverage
             ? coverage.human_evidence
@@ -37,8 +48,8 @@ export default function Ai() {
         </p>
       </section>
 
-      <section>
-        <h2>什麼是由什麼寫的</h2>
+      <section id="written-by">
+        <h2>{S.h("written-by")}</h2>
         <table className="plain-table">
           <caption className="sr-only">專案的各個部分、其依據，以及各自如何標示</caption>
           <thead>
@@ -62,7 +73,7 @@ export default function Ai() {
                 {coverage ? `（${coverage.tiers.ai}）` : ""}
               </th>
               <td>
-                AI 模型針對公開來源（出版社政策頁、近期出版品、審稿時間彙整站）逐一研究每本期刊。沒有公開來源的欄位就留白。
+                AI 模型針對公開來源（出版社政策頁、近期出版品、審稿時間彙整站）逐一研究每本期刊。沒有公開來源的欄位就留白。自 2026-12-16 起，各場地的事實與第一手紀錄帳由 Meta（<a href="https://muse.ai/" target="_blank" rel="noreferrer">Muse</a> 上的 AI 研究代理）蒐集；Claude 在寫入條目前逐列對照其來源頁面檢查，由維護者決定合併哪些。
               </td>
               <td>
                 一則註記橫幅、每個欄位 0 到 5 的 <code>signal_quality</code> 分數，以及查證了哪些來源的清單。未記錄任何人工複核。
@@ -98,14 +109,15 @@ export default function Ai() {
             </tr>
           </tbody>
         </table>
+        <FieldMap placement="inline" />
         <p className="footnote">
           各 tier 的條目來源記錄在儲存庫的 <code>SEED_DATA_QUALITY.md</code>
           。除了該檔案所說的之外，本頁不對單一 Sourced 或 Estimated 條目是誰打字的做任何主張。
         </p>
       </section>
 
-      <section>
-        <h2>一次推薦是怎麼產生的</h2>
+      <section id="how-recommendation">
+        <h2>{S.h("how-recommendation")}</h2>
         <ol>
           <li>
             <strong>讀取你的描述。</strong>{" "}
@@ -137,8 +149,8 @@ export default function Ai() {
         <p className="footnote">模型可能在程式碼不變的情況下更換；上面的名稱是在你開啟本頁時從 API 讀取的。</p>
       </section>
 
-      <section>
-        <h2>本專案不會做的事</h2>
+      <section id="will-not">
+        <h2>{S.h("will-not")}</h2>
         <ul>
           <li>把 AI 研究或 Estimated 條目呈現為已驗證，或讓 tier 標章取代「有人檢查過」。</li>
           <li>用看似合理的值填補未知欄位。空白就維持空白，並顯示為空白。</li>
@@ -148,8 +160,8 @@ export default function Ai() {
         </ul>
       </section>
 
-      <section>
-        <h2>研究它</h2>
+      <section id="studying">
+        <h2>{S.h("studying")}</h2>
         <p>
           知識庫、評分腳本與各 tier 涵蓋率的量測，依 {SITE.license.content} 與 {SITE.license.code}{" "}
           公開，因此本頁的每一項陳述都能對照儲存庫檢查。
@@ -157,5 +169,6 @@ export default function Ai() {
         <VersionLine version={coverage?.version} />
       </section>
     </article>
+    </RailLayout>
   );
 }

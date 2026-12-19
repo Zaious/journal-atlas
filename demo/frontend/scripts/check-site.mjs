@@ -102,6 +102,9 @@ const TEXT_PAIRS = [
 const NONTEXT_PAIRS = [
   ["control", "bg"], ["control", "surface"], ["control", "info-bg"], ["control", "raised"],
   ["focus", "bg"], ["focus", "surface"], ["focus", "raised"],
+  // The field chart's marks (components/FieldMap.tsx), on the page and on a card.
+  ...["tier1-fg", "tier2-fg", "tierai-fg", "cat-1", "cat-2", "cat-3", "cat-4", "cat-5", "cat-6", "cat-7", "cat-other"]
+    .flatMap((t) => [[t, "bg"], [t, "raised"]]),
 ];
 
 async function checkTokens() {

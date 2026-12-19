@@ -29,6 +29,17 @@ const FIELD_ZH: Record<string, string> = {
   "conferences/nlp": "NLP 研討會",
   physics: "物理學",
   "conferences/data-mining": "資料探勘研討會",
+  education: "教育",
+  "ai-society": "AI 與社會",
+  economics: "經濟學",
+  "game-studies": "遊戲研究",
+  management: "組織與管理",
+  "library-science": "圖書資訊學",
+  "political-science": "政治學",
+  anthropology: "人類學",
+  communication: "傳播與媒體",
+  linguistics: "語言學",
+  sociology: "社會學",
 };
 
 const ABSENT_ZH: Record<string, string> = {

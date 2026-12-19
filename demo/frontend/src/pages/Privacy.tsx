@@ -1,5 +1,14 @@
+import { RailLayout, sections } from "../components/PageRail";
 import { providerLabel, useHealth } from "../api";
 import { ISSUES_URL, SITE } from "../site";
+
+const S = sections([
+  ["your-text", "The text you paste"],
+  ["api-keeps", "What the API keeps"],
+  ["browser", "In your browser"],
+  ["others", "Who else is involved"],
+  ["questions", "Questions and requests"],
+] as const);
 
 /** Bump with any change to what the site or API collects or who receives it. */
 const EFFECTIVE = "2026-12-19";
@@ -22,6 +31,7 @@ export default function Privacy() {
   const limits = health?.limits;
 
   return (
+    <RailLayout toc={S.items}>
     <article className="prose">
       <h1>Privacy: what happens to the text you paste</h1>
       <p className="lede">
@@ -31,8 +41,8 @@ export default function Privacy() {
       </p>
       <p className="footnote">Effective {EFFECTIVE}. The repository history is the changelog for this page.</p>
 
-      <section>
-        <h2>The text you paste</h2>
+      <section id="your-text">
+        <h2>{S.h("your-text")}</h2>
         <ul>
           <li>
             It is sent from your browser to the demo&apos;s API, and from there to a
@@ -64,8 +74,8 @@ export default function Privacy() {
         </p>
       </section>
 
-      <section>
-        <h2>What the API keeps</h2>
+      <section id="api-keeps">
+        <h2>{S.h("api-keeps")}</h2>
         <ul>
           <li>
             To enforce its limits it counts requests per visitor address
@@ -100,8 +110,8 @@ export default function Privacy() {
         </ul>
       </section>
 
-      <section>
-        <h2>In your browser</h2>
+      <section id="browser">
+        <h2>{S.h("browser")}</h2>
         <p>
           The site sets no cookies and uses no local or session storage. It loads
           one third-party script, Cloudflare Web Analytics, which Cloudflare adds
@@ -117,8 +127,8 @@ export default function Privacy() {
         </p>
       </section>
 
-      <section>
-        <h2>Who else is involved</h2>
+      <section id="others">
+        <h2>{S.h("others")}</h2>
         <table className="plain-table">
           <caption className="sr-only">Third parties and what they handle</caption>
           <thead>
@@ -154,8 +164,8 @@ export default function Privacy() {
         </p>
       </section>
 
-      <section>
-        <h2>Questions and requests</h2>
+      <section id="questions">
+        <h2>{S.h("questions")}</h2>
         <p>
           Because nothing identifying you is stored by the project, there is nothing
           to look up or delete on this side. For anything else, open an{" "}
@@ -173,5 +183,6 @@ export default function Privacy() {
         </p>
       </section>
     </article>
+    </RailLayout>
   );
 }
