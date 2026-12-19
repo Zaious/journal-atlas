@@ -9,6 +9,7 @@ import type { Lang } from "../i18n";
 
 export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
   en: (
+    <>
     <section id="contributions">
       <h2>What you send to contribute</h2>
       <p>
@@ -44,8 +45,34 @@ export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
         </li>
       </ul>
     </section>
+    <section id="editorial-boards">
+      <h2>People listed on editorial boards</h2>
+      <p>
+        The repository also holds a list of who sits on which journal&apos;s
+        editorial board, so that authors can see the editorial networks behind
+        the venues they are choosing between. It covers 20 journals so far.
+      </p>
+      <ul>
+        <li>
+          What is recorded: a person&apos;s name, role and institution, and an
+          ORCID if the journal&apos;s page links one, with the address of that
+          page and the date it was read. All of it is copied from the
+          journals&apos; own public editorial-board pages.
+        </li>
+        <li>No e-mail address, nationality, photograph or description of anyone is recorded.</li>
+        <li>
+          If you are listed and something is wrong, or you want your entry
+          removed, say so through the <a href="/contribute/">contribute form</a>{" "}
+          or a GitHub issue. A removal is made without asking why, and the aim is
+          to make it within 7 days; how it works is described in the{" "}
+          <a href="https://github.com/Zaious/journal-atlas/blob/main/data/editorial-boards/README.md">board data&apos;s README</a>.
+        </li>
+      </ul>
+    </section>
+    </>
   ),
   "zh-Hant": (
+    <>
     <section id="contributions">
       <h2>你為貢獻而送出的內容</h2>
       <p>
@@ -61,5 +88,17 @@ export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
         <li>為了限制濫用，API 會依位址計算送出次數（每小時幾次），只存在記憶體中，和搜尋相同。</li>
       </ul>
     </section>
+    <section id="editorial-boards">
+      <h2>列在編輯委員會名單上的人</h2>
+      <p>儲存庫也保存一份「誰在哪本期刊的編輯委員會」名單，讓作者在挑選投稿對象時看得到期刊背後的編輯網絡。目前涵蓋 20 本期刊。</p>
+      <ul>
+        <li>記錄的內容：姓名、職稱、所屬機構，以及期刊頁面有連結時的 ORCID，並附上該頁網址與讀取日期。全部抄自期刊自己公開的編委頁面。</li>
+        <li>不記錄任何人的 email、國籍、照片或描述。</li>
+        <li>
+          如果你在名單上，發現資料有誤，或希望移除自己的資料，請透過<a href="/zh-hant/contribute/">貢獻表單</a>或 GitHub issue 告訴我們。移除不需要說明理由，目標是在 7 天內完成；做法寫在<a href="https://github.com/Zaious/journal-atlas/blob/main/data/editorial-boards/README.md">編委資料的說明文件</a>。
+        </li>
+      </ul>
+    </section>
+    </>
   ),
 };

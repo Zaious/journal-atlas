@@ -59,6 +59,25 @@ checked, use the "Suggest a change" form at
 (no GitHub account needed) or open a pull request that edits the venue file and
 reruns `python skills/journal-atlas/scripts/build_board_index.py`.
 
+## Removal on request
+
+Anyone listed here can ask to have their entry removed, and it is removed
+without asking why. Send the request through the form at
+[journal-atlas.chroniclecore.com/contribute/](https://journal-atlas.chroniclecore.com/contribute/)
+(choose "Something else"; no account needed) or open an issue on GitHub. Say
+your name as listed and, if you like, which boards; otherwise every listing
+under that name is removed.
+
+What is removed: your row in each venue file, which also takes you out of the
+cross-board index (`people-index.json`) the next time it is regenerated, in
+the same change. So that a later re-read of a board does not add you back, the
+removal is recorded in `removals.json` only as a SHA-256 hash of the
+normalized name plus the request date, never as the name itself; the validator
+refuses any venue file that lists a removed name. Earlier versions remain in
+the repository's public history, as for any edit.
+
+The aim is to remove an entry within 7 days of the request.
+
 ## Refresh
 
 Boards change without notice and no page in the pilot carries a "last updated"

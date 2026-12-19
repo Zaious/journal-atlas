@@ -7,6 +7,7 @@ const S = sections([
   ["your-text", "你貼上的文字"],
   ["api-keeps", "API 保存什麼"],
   ["contributions", "你為貢獻而送出的內容"],
+  ["editorial-boards", "列在編輯委員會名單上的人"],
   ["browser", "在你的瀏覽器中"],
   ["others", "還有誰涉入"],
   ["questions", "問題與請求"],
