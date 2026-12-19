@@ -51,10 +51,21 @@ as separate people until a reviewer adds an alias with the evidence for it.
 `UNRESOLVED.md` lists the candidates found so far. Two different people with
 the same name at the same institution would be merged wrongly; none is known.
 
+## On the site
+
+Each venue's board is shown on its entry page
+(`journal-atlas.chroniclecore.com/journals/<venue>/`, section "Editorial
+board"), and the people on two or more boards are listed on
+[journal-atlas.chroniclecore.com/boards/](https://journal-atlas.chroniclecore.com/boards/)
+(also in Traditional Chinese under `/zh-hant/boards/`). Both are built from
+these files when the site is built and may be indexed by search engines; a
+correction or removal here reaches them at the next deploy.
+
 ## Corrections
 
 If a listing is wrong, out of date, or you are on a board and want your entry
-checked, use the "Suggest a change" form at
+checked, use the "Suggest a change" form (linked from the board section of each
+journal's page on the site, and from `/boards/`) at
 [journal-atlas.chroniclecore.com/contribute/](https://journal-atlas.chroniclecore.com/contribute/)
 (no GitHub account needed) or open a pull request that edits the venue file and
 reruns `python skills/journal-atlas/scripts/build_board_index.py`.
@@ -70,7 +81,8 @@ under that name is removed.
 
 What is removed: your row in each venue file, which also takes you out of the
 cross-board index (`people-index.json`) the next time it is regenerated, in
-the same change. So that a later re-read of a board does not add you back, the
+the same change, and off the site's entry pages and `/boards/` at the next
+deploy. Each of those pages has a link to the form for this. So that a later re-read of a board does not add you back, the
 removal is recorded in `removals.json` only as a SHA-256 hash of the
 normalized name plus the request date, never as the name itself; the validator
 refuses any venue file that lists a removed name. Earlier versions remain in

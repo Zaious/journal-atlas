@@ -92,8 +92,16 @@ export type { PageId };
  * entries are written in English and there is no translation to pair them with.
  * They are not in PAGES; they share the frame, the head tags and the gate.
  */
-export type GeneratedPageId = "journal" | "journals";
+export type GeneratedPageId = "journal" | "journals" | "boards";
 export const JOURNALS_PATH = "/journals/";
+
+/**
+ * The cross-board page (/boards/, /zh-hant/boards/), built by prerender.js from
+ * data/editorial-boards/ (src/boards.tsx). In both languages, but not in PAGES:
+ * like the entry pages it is static HTML with no script, so the board data
+ * never enters the browser bundle.
+ */
+export const BOARDS_PATH = "/boards/";
 
 /** What the structured data says about the venue an entry page describes. */
 export interface VenueFacts {
@@ -109,6 +117,11 @@ export interface PageMeta {
   enOnly?: boolean;
   /** For an entry page: the venue it describes. */
   venue?: VenueFacts;
+  /**
+   * For a generated page that exists in every language (not in PAGES): its path
+   * per language, for hreflang and the sitemap.
+   */
+  langPaths?: Record<Lang, string>;
   /** For generated pages: the date of the last commit to the source file. */
   lastmod?: string | null;
   lang: Lang;
@@ -173,7 +186,7 @@ const BASE: PageBase[] = [
   {
     id: "privacy",
     path: "/privacy/",
-    sources: { en: ["src/pages/Privacy.tsx"], "zh-Hant": ["src/pages/zh-Hant/Privacy.tsx"] },
+    sources: { en: ["src/pages/Privacy.tsx", "src/locales/privacyContrib.tsx"], "zh-Hant": ["src/pages/zh-Hant/Privacy.tsx", "src/locales/privacyContrib.tsx"] },
   },
   {
     id: "status",
@@ -222,6 +235,11 @@ export function resolvePage(pathname: string): PageMeta {
 /** The same page in another language. */
 export function pageInLang(page: PageMeta, lang: Lang): PageMeta {
   return PAGES.find((p) => p.lang === lang && p.id === page.id)!;
+}
+
+/** The path of the same page in another language, for pages in PAGES and generated ones. */
+export function pathInLang(page: PageMeta, lang: Lang): string {
+  return page.langPaths ? page.langPaths[lang] : pageInLang(page, lang).path;
 }
 
 export { DEFAULT_LANG };

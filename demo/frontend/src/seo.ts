@@ -11,7 +11,7 @@
 import { GLOSSARY } from "virtual:glossary";
 import { DEFAULT_LANG, LANGS, LANG_TAG, OG_LOCALE, localePath } from "./i18n";
 import { OG_IMAGE_ALT } from "./locales/meta";
-import { JOURNALS_PATH, PAGES, SITE, absoluteUrl, pageInLang, type PageMeta } from "./site";
+import { BOARDS_PATH, JOURNALS_PATH, PAGES, SITE, absoluteUrl, pathInLang, type PageMeta } from "./site";
 
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -144,6 +144,23 @@ export function jsonLd(page: PageMeta): object[] {
       },
     ];
   }
+  if (page.id === "boards") {
+    // The page lists people by name; the structured data names none of them
+    // (no schema.org Person), only the page itself.
+    return [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: page.title,
+        description: page.description,
+        url,
+        inLanguage: LANG_TAG[page.lang],
+        isPartOf: { "@id": `${home}#website` },
+        ...(page.lastmod ? { dateModified: page.lastmod } : {}),
+        license: SITE.license.contentUrl,
+      },
+    ];
+  }
   if (page.id === "journals") {
     return [
       {
@@ -201,9 +218,9 @@ export function headTags(page: PageMeta): string {
         ]
       : [
         ...LANGS.map(
-          (l) => `<link rel="alternate" hreflang="${LANG_TAG[l]}" href="${esc(absoluteUrl(pageInLang(page, l).path))}" />`,
+          (l) => `<link rel="alternate" hreflang="${LANG_TAG[l]}" href="${esc(absoluteUrl(pathInLang(page, l)))}" />`,
         ),
-        `<link rel="alternate" hreflang="x-default" href="${esc(absoluteUrl(pageInLang(page, DEFAULT_LANG).path))}" />`,
+        `<link rel="alternate" hreflang="x-default" href="${esc(absoluteUrl(pathInLang(page, DEFAULT_LANG)))}" />`,
       ];
   const otherLocales = page.noindex || page.enOnly
     ? []
@@ -248,7 +265,8 @@ const indexable = () => PAGES.filter((p) => !p.noindex);
 export function sitemapXml(lastmod: (page: PageMeta) => string | null, generated: PageMeta[] = []): string {
   const urls = [...indexable(), ...generated.filter((p) => !p.noindex)]
     .map((p) => {
-      const lm = p.enOnly ? (p.lastmod ?? null) : lastmod(p);
+      // Generated pages carry their own date (null when git has none); the rest are dated by their sources.
+      const lm = p.lastmod !== undefined ? p.lastmod : lastmod(p);
       // Every URL lists the full set of its language versions, itself included,
       // as hreflang requires, plus x-default. An English-only page has one.
       const alternates = (
@@ -258,8 +276,8 @@ export function sitemapXml(lastmod: (page: PageMeta) => string | null, generated
               { hreflang: "x-default", href: absoluteUrl(p.path) },
             ]
           : [
-              ...LANGS.map((l) => ({ hreflang: LANG_TAG[l], href: absoluteUrl(pageInLang(p, l).path) })),
-              { hreflang: "x-default", href: absoluteUrl(pageInLang(p, DEFAULT_LANG).path) },
+              ...LANGS.map((l) => ({ hreflang: LANG_TAG[l], href: absoluteUrl(pathInLang(p, l)) })),
+              { hreflang: "x-default", href: absoluteUrl(pathInLang(p, DEFAULT_LANG)) },
             ]
       )
         .map((a) => `\n    <xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${esc(a.href)}" />`)
@@ -306,6 +324,7 @@ export function llmsTxt(): string {
 ${PAGES.filter((p) => p.lang === DEFAULT_LANG && p.id !== "notfound" && !p.noindex).map(pageLine).join("\n")}
 
 - [All journals and conferences](${absoluteUrl(JOURNALS_PATH)}): one page per knowledge-base entry, rendered from its Markdown file. Pages of entries estimated from similar venues (tier Estimated) are kept out of search results.
+- [Editorial boards across journals](${absoluteUrl(BOARDS_PATH)}): who sits on the editorial board of more than one of the journals whose boards have been read so far, as each journal's own board page lists it, with the date it was read. Names, roles and institutions only; the same people are also listed on each journal's entry page. Anyone listed can have their entry corrected or removed through ${absoluteUrl("/contribute/")}.
 
 ## Paper
 

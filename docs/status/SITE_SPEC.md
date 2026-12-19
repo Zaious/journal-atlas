@@ -431,8 +431,32 @@ The maintainer decided to publish the 20-venue editorial-board pilot, listing
 members by name: `data/editorial-boards/` (one JSON file per venue, read
 2026-12-19, plus a generated cross-board `people-index.json`), checked in CI by
 `validate_boards.py`. No email, photo, country or characterization of people is
-recorded; see `data/editorial-boards/README.md`. **The site view is not built
-yet**: no page reads this data so far.
+recorded; see `data/editorial-boards/README.md`.
+
+**Site view built 2026-12-19, indexed** (maintainer's decision A, 2026-12-19:
+show it on the site and let search engines index it). All of it is rendered at
+build time by `prerender.js` from `src/boards.tsx`: static HTML, no script, no
+runtime fetch, nothing added to the up-front JS.
+
+- **Entry pages**: every venue with a board file gets an "Editorial board"
+  section after its facts: the board page's link and read date, members grouped
+  by role class ("Name — role, institution", ORCID link where recorded), boards
+  of more than 20 inside a native `<details>` whose summary gives the count per
+  role class, "also on" links for people the index places on other boards, and
+  the removal/correction link (`/contribute/?venue=<slug>`).
+- **`/boards/` and `/zh-hant/boards/`** ("Editorial boards across journals" /
+  「跨刊編委」): what the list is, the same-person rule, what is not recorded,
+  how to get an entry corrected or removed, then everyone on two or more boards
+  (from `people-index.json`) and the journals covered with read dates and member
+  counts. Counts come from the data at build time. Linked from the footer, in
+  the sitemap and llms.txt, indexable.
+- **No structured data marks a person**: names are plain text; the page's
+  JSON-LD is a `CollectionPage` only.
+- **Gates**: the build fails if a board of a person on two or more boards cannot
+  be matched to exactly one listing, or if a board file has no entry page;
+  `check-site.mjs` checks `/boards/` in both languages lists people, every venue
+  with a board file has the section and the removal link, and no such page has a
+  schema.org `Person`; `smoke.mjs` checks `/boards/` and one entry page live.
 
 ### Decided not to do
 

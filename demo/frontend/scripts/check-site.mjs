@@ -26,6 +26,10 @@
  *   (entry pages)           the generated /journals/ pages: the same head and
  *                           frame rules, English-only hreflang, no script at all,
  *                           noindex exactly for Estimated and Skeleton entries
+ *   (editorial boards)      /boards/ in every language lists people, each venue
+ *                           with a board file has the "Editorial board" section
+ *                           on its entry page, and no page that shows board
+ *                           data marks anyone up as a schema.org Person
  */
 import { readFile, readdir } from "node:fs/promises";
 import { dirname, extname, join, relative } from "node:path";
@@ -355,7 +359,7 @@ async function checkEmailOff() {
  * text is the knowledge base's, so the email rule applies to the frame only,
  * and the verification rule inside the entry allows denials (see NEGATED).
  */
-async function checkGenerated({ PAGES, absoluteUrl }, generated) {
+async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LANG }, generated) {
   const titles = new Map(PAGES.map((p) => [p.title, p.path]));
   if (!generated.some((p) => p.path === EN_ONLY_PREFIX)) fail(EN_ONLY_PREFIX, "the entry index was not generated");
   for (const page of generated) {
@@ -367,7 +371,10 @@ async function checkGenerated({ PAGES, absoluteUrl }, generated) {
       continue;
     }
     const html = await read(file);
-    need(html.includes('<html lang="en"'), 'missing <html lang="en">');
+    // Entry pages are English only; a generated page in every language (the
+    // cross-board page) carries its own language and names all of them.
+    const lang = page.lang ?? "en";
+    need(html.includes(`<html lang="${LANG_TAG[lang]}"`), `missing <html lang="${LANG_TAG[lang]}">`);
     need((html.match(/<h1[\s>]/g) ?? []).length === 1, "needs exactly one <h1>");
     need(/<main id="main"/.test(html) && /class="skip" href="#main"/.test(html), "missing <main> or the skip link");
     need(!/<script(?![^>]*type="application\/ld\+json")[^>]*>/.test(html), "ships a script; entry pages run nothing in the browser");
@@ -377,11 +384,16 @@ async function checkGenerated({ PAGES, absoluteUrl }, generated) {
     if (titles.has(title)) fail(where, `title duplicates ${titles.get(title)}`);
     titles.set(title, where);
     const description = decode(meta(html, "name", "description") ?? "");
-    need(description.length >= 50 && description.length <= 200, `description length ${description.length} (50-200)`);
+    const [dMin, dMax] = lang === "en" ? [50, 200] : [30, 110];
+    need(description.length >= dMin && description.length <= dMax, `description length ${description.length} (${dMin}-${dMax})`);
     need(html.includes(`<link rel="canonical" href="${absoluteUrl(page.path)}"`), "canonical is not the page's own URL");
     need(/noindex/.test(meta(html, "name", "robots") ?? "") === page.noindex, `robots meta disagrees with noindex=${page.noindex}`);
     const alternates = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => `${m[1]} ${m[2]}`);
-    const wantAlt = page.noindex ? [] : [`en ${absoluteUrl(page.path)}`, `x-default ${absoluteUrl(page.path)}`];
+    const wantAlt = page.noindex
+      ? []
+      : page.langPaths
+        ? [...LANGS.map((l) => `${LANG_TAG[l]} ${absoluteUrl(page.langPaths[l])}`), `x-default ${absoluteUrl(page.langPaths[DEFAULT_LANG])}`]
+        : [`en ${absoluteUrl(page.path)}`, `x-default ${absoluteUrl(page.path)}`];
     need(JSON.stringify(alternates) === JSON.stringify(wantAlt), `hreflang ${alternates.join(", ") || "none"}; expected ${wantAlt.join(", ") || "none"}`);
     for (const [, body] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
       try {
@@ -399,7 +411,8 @@ async function checkGenerated({ PAGES, absoluteUrl }, generated) {
     // Entry text sits in elements marked entry-source-text (the facts list,
     // the entry, the provenance note); everything else is the site's own words.
     const sourceParts = [...html.matchAll(/<(article|dl|div)\b[^>]*class="[^"]*\bentry-source-text\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2]);
-    need(sourceParts.length >= (page.path === EN_ONLY_PREFIX ? 0 : 2), "entry text is not marked entry-source-text");
+    const isEntry = page.path.startsWith(EN_ONLY_PREFIX) && page.path !== EN_ONLY_PREFIX;
+    need(sourceParts.length >= (isEntry ? 2 : 0), "entry text is not marked entry-source-text");
     const article = sourceParts.join(" ");
     const frame = textOf(sourceParts.reduce((h, part) => h.replace(part, " "), html));
     need(!FORBIDDEN_CLAIMS.test(frame) && !FORBIDDEN_CLAIMS_ZH.test(frame), `the page frame claims human verification: "${frame.match(FORBIDDEN_CLAIMS)?.[0] ?? frame.match(FORBIDDEN_CLAIMS_ZH)?.[0]}"`);
@@ -415,6 +428,49 @@ async function checkGenerated({ PAGES, absoluteUrl }, generated) {
       if (!html.includes(`id="${decode(frag)}"`) && !html.includes(`id="${frag}"`)) fail(where, `link #${frag}: no such id on the page`);
     }
   }
+}
+
+// ---------- editorial boards ----------
+
+/**
+ * The board data on the site (src/boards.tsx). The cross-board page exists in
+ * every language and lists at least one person; every venue with a board file
+ * shows its board on its entry page; and no page that shows board data marks
+ * a person up in structured data (names are plain text, maintainer's decision
+ * 2026-12-19).
+ */
+async function checkBoards({ LANGS, absoluteUrl }, generated) {
+  const boardsPages = generated.filter((p) => p.langPaths && /\/boards\/$/.test(p.path));
+  if (boardsPages.length !== LANGS.length) fail("/boards/", `generated in ${boardsPages.length} language(s), needs ${LANGS.length}`);
+  const noPerson = (where, html) => {
+    for (const [, body] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      if (/"@type":\s*"Person"/.test(body)) fail(where, "structured data marks up a schema.org Person on a page that lists board members");
+    }
+  };
+  for (const page of boardsPages) {
+    const html = await read(join(DIST, page.path, "index.html"));
+    if (!(html.match(/class="board-person"/g) ?? []).length) fail(page.path, "lists no person on more than one board");
+    if (!/<table class="plain-table">[\s\S]*?<a href="\/journals\/[a-z0-9-]+\/#editorial-board">/.test(html)) fail(page.path, "the list of journals covered links no entry page");
+    noPerson(page.path, html);
+  }
+  const boardDir = join(ROOT, "..", "..", "data", "editorial-boards");
+  const venues = (await readdir(boardDir))
+    .filter((f) => f.endsWith(".json") && !["people-index.json", "aliases.json", "removals.json"].includes(f))
+    .map((f) => f.slice(0, -".json".length));
+  if (!venues.length) fail("data/editorial-boards", "no board files found");
+  for (const venue of venues) {
+    const where = `${EN_ONLY_PREFIX}${venue}/`;
+    const file = join(DIST, "journals", venue, "index.html");
+    if (!(await exists(file))) {
+      fail(where, "has a board file but no entry page");
+      continue;
+    }
+    const html = await read(file);
+    if (!html.includes('<h2 id="editorial-board">Editorial board</h2>')) fail(where, 'has a board file but no "Editorial board" section');
+    if (!html.includes(`href="/contribute/?venue=${venue}"`)) fail(where, "the board section lacks the removal and correction link");
+    noPerson(where, html);
+  }
+  if (!generated.some((p) => absoluteUrl(p.path) === absoluteUrl("/boards/"))) fail("/boards/", "not generated");
 }
 
 // ---------- crawler files ----------
@@ -601,6 +657,7 @@ const generated = JSON.parse(await read(join(ROOT, "dist-ssr", "generated-pages.
 await checkTokens();
 await checkPages(ssr);
 await checkGenerated(ssr, generated);
+await checkBoards(ssr, generated);
 await checkEmailOff();
 await checkCrawlerFiles(ssr, generated);
 const { js, jsGz, jsTotalGz, cssGz } = await checkSourceAndBundle();

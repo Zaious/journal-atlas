@@ -23,7 +23,12 @@
  *                              Pages worker picks it, see public/_worker.js)
  *   dist/journals/index.html   every knowledge-base entry, by field (English only)
  *   dist/journals/<slug>/      one page per entry, rendered from its Markdown;
- *                              no <script>: nothing on them runs in the browser
+ *                              no <script>: nothing on them runs in the browser;
+ *                              with the venue's editorial board where
+ *                              data/editorial-boards/ has one (src/boards.tsx)
+ *   dist/boards/, dist/zh-hant/boards/
+ *                              who sits on more than one of those boards, from
+ *                              people-index.json; no <script> either
  *   dist/sitemap.xml, robots.txt, llms.txt
  *   dist-ssr/generated-pages.json  the generated pages, for scripts/check-site.mjs
  *
@@ -31,7 +36,7 @@
  * into dist-ssr/. scripts/check-site.mjs then inspects what was written.
  */
 import { execFileSync } from "node:child_process";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -52,7 +57,7 @@ const emailOff = (html) =>
   html.replace(/<a href="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>/g, (link) => `<!--email_off-->${link}<!--/email_off-->`);
 const SEO_MARKER = "<!--seo-->";
 
-const { render, prepareContribute, PAGES, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage } = await import(
+const { render, prepareContribute, PAGES, LANGS, LANG_TAG, headTags, sitemapXml, robotsTxt, llmsTxt, entryPage, indexPage, entryHtml, splitEntry, renderEntryPage, renderIndexPage, boardData, boardSection, boardsPage, renderBoardsPage } = await import(
   "./dist-ssr/entry-server.js"
 );
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -185,24 +190,76 @@ const writePage = async (page, body) => {
   await writeFile(file, staticTemplate.replace(SEO_MARKER, headTags(page)).replace(EMPTY_ROOT, `<div id="root">${emailOff(body)}</div>`));
 };
 
+// ---------- editorial boards ----------
+
+const BOARD_DIR = "data/editorial-boards";
+const NOT_A_BOARD = new Set(["people-index.json", "aliases.json", "removals.json"]);
+const readJson = async (file) => JSON.parse(await readFile(join(REPO, BOARD_DIR, file), "utf8"));
+const boardFiles = await Promise.all(
+  (await readdir(join(REPO, BOARD_DIR))).filter((f) => f.endsWith(".json") && !NOT_A_BOARD.has(f)).sort().map(readJson),
+);
+// Throws, and so fails the build, if the index and the board files disagree.
+const boards = boardData(boardFiles, await readJson("people-index.json"), await readJson("aliases.json"));
+
+/** The last commit to the board data, as the cross-board page's date. */
+function boardsDate() {
+  try {
+    const out = execFileSync("git", ["log", "-1", "--format=%cs", "--", BOARD_DIR], {
+      cwd: REPO,
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+    return /^\d{4}-\d{2}-\d{2}$/.test(out) ? out : null;
+  } catch {
+    return null;
+  }
+}
+
 const entries = manifest();
 const dates = entryDates();
 const slugs = new Set(entries.map((e) => e.slug));
 const generated = [];
+let withBoard = 0;
 for (const e of entries) {
   const markdown = await readFile(join(REPO, ENTRY_DIR, e.path), "utf8");
   const page = entryPage(e, dates.get(`${ENTRY_DIR}/${e.path}`) ?? null);
   const { body, about } = splitEntry(markdown);
-  await writePage(page, renderEntryPage(page, e, entryHtml(e, body, slugs), entryHtml(e, about, slugs)));
+  const board = boardSection(boards, e.slug, slugs);
+  if (board) withBoard++;
+  await writePage(page, renderEntryPage(page, e, entryHtml(e, body, slugs), entryHtml(e, about, slugs), board));
   generated.push(page);
 }
+const missingEntry = boardFiles.filter((b) => !slugs.has(b.venue)).map((b) => b.venue);
+if (missingEntry.length) {
+  console.error(`prerender: board files with no entry page: ${missingEntry.join(", ")}`);
+  process.exit(1);
+}
+// The cross-board page in every language: static like the entry pages, but
+// with its own <html lang>.
+const boardsLastmod = boardsDate();
+for (const lang of LANGS) {
+  const page = boardsPage(lang, boardsLastmod);
+  const file = outFile(page);
+  await mkdir(dirname(file), { recursive: true });
+  await writeFile(
+    file,
+    staticTemplate
+      .replace('<html lang="en">', `<html lang="${LANG_TAG[lang]}">`)
+      .replace(SEO_MARKER, headTags(page))
+      .replace(EMPTY_ROOT, `<div id="root">${emailOff(renderBoardsPage(page, boards, slugs))}</div>`),
+  );
+  generated.push(page);
+}
+console.log(`prerender: ${withBoard} entry pages with an editorial board; the cross-board page lists ${boards.multi.length} people`);
 const newest = [...dates.values()].sort().at(-1) ?? null;
 const index = indexPage(newest);
 await writePage(index, renderIndexPage(index, entries));
 generated.unshift(index);
 await writeFile(
   join(ROOT, "dist-ssr", "generated-pages.json"),
-  JSON.stringify(generated.map(({ path, title, description, noindex, lastmod }) => ({ path, title, description, noindex: Boolean(noindex), lastmod }))),
+  JSON.stringify(
+    generated.map(({ path, lang, langPaths, title, description, noindex, lastmod }) => ({ path, lang, langPaths, title, description, noindex: Boolean(noindex), lastmod })),
+  ),
 );
 console.log(`prerender: wrote ${entries.length} entry pages and the index (${generated.filter((p) => !p.noindex).length} indexable)`);
 

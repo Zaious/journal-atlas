@@ -51,7 +51,10 @@ export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
         The repository also holds a list of who sits on which journal&apos;s
         editorial board, so that authors can see the editorial networks behind
         the venues they are choosing between. It covers a first set of
-        journals and grows in batches.
+        journals and grows in batches. The site shows it on each of those
+        journals&apos; pages and, for people on more than one board, on{" "}
+        <a href="/boards/">Editorial boards across journals</a>; search engines
+        may index both.
       </p>
       <ul>
         <li>
@@ -91,7 +94,7 @@ export const PRIVACY_CONTRIB: Record<Lang, ReactNode> = {
     </section>
     <section id="editorial-boards">
       <h2>列在編輯委員會名單上的人</h2>
-      <p>儲存庫也保存一份「誰在哪本期刊的編輯委員會」名單，讓作者在挑選投稿對象時看得到期刊背後的編輯網絡。目前先涵蓋第一批期刊，之後分批擴大。</p>
+      <p>儲存庫也保存一份「誰在哪本期刊的編輯委員會」名單，讓作者在挑選投稿對象時看得到期刊背後的編輯網絡。目前先涵蓋第一批期刊，之後分批擴大。本站在這些期刊各自的頁面上列出名單，同時在多個編委會的人另列於<a href="/zh-hant/boards/">跨刊編委</a>；兩者都可能被搜尋引擎收錄。</p>
       <ul>
         <li>記錄的內容：姓名、職稱、所屬機構，以及期刊頁面有連結時的 ORCID，並附上該頁網址與讀取日期。全部抄自期刊自己公開的編委頁面。</li>
         <li>不記錄任何人的 email、國籍、照片或描述。</li>
