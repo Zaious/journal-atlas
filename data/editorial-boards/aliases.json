@@ -1,4 +1,390 @@
 {
   "about": "Hand-reviewed same-person merges for listings the automatic rule cannot join (different spelling, nickname, initials, a move between institutions). Each alias names the listings by venue and name exactly as written in the venue file, and says what proves they are one person (a matching ORCID, or a source a reviewer checked). Uncertain pairs stay out; see UNRESOLVED.md.",
-  "aliases": []
+  "aliases": [
+    {
+      "listings": [
+        {
+          "venue": "behavioral-and-brain-sciences",
+          "name": "Paul Bloom"
+        },
+        {
+          "venue": "cognition",
+          "name": "Paul Bloom"
+        }
+      ],
+      "evidence": "University of Toronto psychology profile says he taught at Yale, where he remains Brooks and Suzanne Ragen Professor Emeritus, joined Toronto in 2021, and co-edits Behavioral and Brain Sciences: https://www.psych.utoronto.ca/node/1467"
+    },
+    {
+      "listings": [
+        {
+          "venue": "consciousness-and-cognition",
+          "name": "David Chalmers"
+        },
+        {
+          "venue": "journal-of-consciousness-studies",
+          "name": "David Chalmers"
+        },
+        {
+          "venue": "neuroscience-of-consciousness",
+          "name": "David Chalmers"
+        },
+        {
+          "venue": "philosophical-psychology",
+          "name": "David Chalmers"
+        }
+      ],
+      "evidence": "ANU School of Philosophy lists him as Distinguished Honorary Professor (https://philosophy.cass.anu.edu.au/node/107963); his CV lists both that ANU post and his NYU professorship (https://consc.net/cv/)."
+    },
+    {
+      "listings": [
+        {
+          "venue": "european-journal-of-personality",
+          "name": "William J. Chopik"
+        },
+        {
+          "venue": "journal-of-research-in-personality",
+          "name": "William Chopik"
+        }
+      ],
+      "evidence": "His CV hosted by WashU Psychological & Brain Sciences lists Michigan State University 2015-2026 and Washington University in St. Louis 2026-: https://psych.washu.edu/media/1140/download (faculty page https://psych.washu.edu/node/17370)."
+    },
+    {
+      "listings": [
+        {
+          "venue": "mind-and-language",
+          "name": "Stephen Fleming"
+        },
+        {
+          "venue": "neuroscience-of-consciousness",
+          "name": "Steve Fleming"
+        }
+      ],
+      "evidence": "Max Planck UCL Centre page lists 'Steve Fleming' and 'Stephen Fleming' as one person, Professor of Cognitive Neuroscience at UCL: https://mps-ucl-centre.mpg.de/161503/steve-fleming"
+    },
+    {
+      "listings": [
+        {
+          "venue": "european-journal-of-personality",
+          "name": "Christopher J. Hopwood"
+        },
+        {
+          "venue": "journal-of-research-in-personality",
+          "name": "Christopher Hopwood"
+        }
+      ],
+      "evidence": "CV linked from his University of Zurich profile (with ORCID 0000-0001-6645-8645) lists Michigan State University 2008-2017 and University of California, Davis 2017-2021: https://www.psychology.uzh.ch/en/areas/sob/perspsy/team/hopwood.html"
+    },
+    {
+      "listings": [
+        {
+          "venue": "acm-transactions-on-computer-human-interaction",
+          "name": "Fabio Paternò"
+        },
+        {
+          "venue": "international-journal-of-human-computer-studies",
+          "name": "Fabio Paternò"
+        }
+      ],
+      "evidence": "Both boards name the same CNR institute (ISTI 'Alessandro Faedo'), in Italian and in English; ORCID shows his employment there: https://orcid.org/0000-0001-8355-6909"
+    },
+    {
+      "listings": [
+        {
+          "venue": "european-journal-of-personality",
+          "name": "John F. Rauthmann"
+        },
+        {
+          "venue": "journal-of-research-in-personality",
+          "name": "John F. Rauthmann"
+        }
+      ],
+      "evidence": "LMU Munich profile (chair holder) lists his earlier professorship at the Universität zu Lübeck: https://www.lmu.de/psy/de/personen/kontaktseite/john-rauthmann-518f623d.html"
+    },
+    {
+      "listings": [
+        {
+          "venue": "european-journal-of-personality",
+          "name": "Christopher Soto"
+        },
+        {
+          "venue": "journal-of-research-in-personality",
+          "name": "Chris Soto"
+        }
+      ],
+      "evidence": "Both boards list Colby College; ORCID shows Christopher Soto employed at Colby College since 2009: https://orcid.org/0000-0002-2875-8919"
+    },
+    {
+      "listings": [
+        {
+          "venue": "acm-transactions-on-computer-human-interaction",
+          "name": "Nadia Bianchi-Berthouze"
+        },
+        {
+          "venue": "human-computer-interaction",
+          "name": "Nadia Berthouze"
+        }
+      ],
+      "evidence": "UCL Discovery author page lists her UCL work under both 'Berthouze, N' and 'Bianchi-Berthouze, N': https://discovery.ucl.ac.uk/view/people/NBERT19.html; ORCID (UCL): https://orcid.org/0000-0001-8921-0044"
+    },
+    {
+      "listings": [
+        {
+          "venue": "acm-transactions-on-computer-human-interaction",
+          "name": "Anirudha Joshi"
+        },
+        {
+          "venue": "international-journal-of-human-computer-studies",
+          "name": "Anirudha Joshi"
+        }
+      ],
+      "evidence": "IIT Bombay and Indian Institute of Technology Bombay are one institution; ORCID shows him employed there: https://orcid.org/0000-0002-1413-7329"
+    },
+    {
+      "listings": [
+        {
+          "venue": "acm-transactions-on-computer-human-interaction",
+          "name": "Youn-kyung Lim"
+        },
+        {
+          "venue": "human-computer-interaction",
+          "name": "Youn-kyung Lim"
+        }
+      ],
+      "evidence": "KAIST and Korea Advanced Institute of Science and Technology are one institution; ORCID shows her employed there: https://orcid.org/0000-0003-3238-9404"
+    },
+    {
+      "listings": [
+        {
+          "venue": "acta-psychologica",
+          "name": "Pia Knoeferle"
+        },
+        {
+          "venue": "cognitive-science",
+          "name": "Pia Knoeferle"
+        }
+      ],
+      "evidence": "Both boards list Humboldt University Berlin; HU research portal lists Prof. Pia Knoeferle (Psycholinguistics): https://fis.hu-berlin.de/converis/portal/detail/Person/400230272"
+    },
+    {
+      "listings": [
+        {
+          "venue": "behaviour-and-information-technology",
+          "name": "Davide Calandra"
+        },
+        {
+          "venue": "international-journal-of-human-computer-studies",
+          "name": "Davide Calandra"
+        }
+      ],
+      "evidence": "Politecnico di Torino and Polytechnic of Turin are one institution; ORCID shows him employed there: https://orcid.org/0000-0003-0449-5752"
+    },
+    {
+      "listings": [
+        {
+          "venue": "cognition",
+          "name": "Gail Heyman"
+        },
+        {
+          "venue": "cognitive-science",
+          "name": "Gail D. Heyman"
+        }
+      ],
+      "evidence": "Both boards list UC San Diego; ORCID shows Gail Heyman employed there since 1998: https://orcid.org/0000-0001-7764-3205"
+    },
+    {
+      "listings": [
+        {
+          "venue": "cognitive-science",
+          "name": "James A. Hampton"
+        },
+        {
+          "venue": "memory-and-cognition",
+          "name": "James A. Hampton"
+        }
+      ],
+      "evidence": "City, University of London is now City St George's, University of London; his profile there says he has been at City since 1977: https://www.citystgeorges.ac.uk/about/people/academics/james-hampton"
+    },
+    {
+      "listings": [
+        {
+          "venue": "consciousness-and-cognition",
+          "name": "Karl Friston"
+        },
+        {
+          "venue": "journal-of-consciousness-studies",
+          "name": "Karl Friston"
+        }
+      ],
+      "evidence": "UCL and University College London are one institution; ORCID shows him employed there: https://orcid.org/0000-0001-7984-8909"
+    },
+    {
+      "listings": [
+        {
+          "venue": "consciousness-and-cognition",
+          "name": "Christof Koch"
+        },
+        {
+          "venue": "journal-of-consciousness-studies",
+          "name": "Christof Koch"
+        }
+      ],
+      "evidence": "Allen Institute and Allen Institute for Brain Science are one institution; ORCID shows him employed there: https://orcid.org/0000-0001-6482-8067"
+    },
+    {
+      "listings": [
+        {
+          "venue": "consciousness-and-cognition",
+          "name": "Thomas Metzinger"
+        },
+        {
+          "venue": "neuroscience-of-consciousness",
+          "name": "Thomas Metzinger"
+        }
+      ],
+      "evidence": "Johannes Gutenberg University Mainz and University of Mainz are one institution; its Theoretical Philosophy page lists Prof. i. R. Dr. Thomas Metzinger: https://www.philosophie.fb05.uni-mainz.de/arbeitsbereich-theoretische-philosophie/"
+    },
+    {
+      "listings": [
+        {
+          "venue": "consciousness-and-cognition",
+          "name": "David M. Rosenthal"
+        },
+        {
+          "venue": "journal-of-consciousness-studies",
+          "name": "David Rosenthal"
+        }
+      ],
+      "evidence": "Both boards list the City University of New York (CUNY); the CUNY Graduate Center profile lists David Rosenthal, philosophy: https://www.gc.cuny.edu/people/david-rosenthal"
+    },
+    {
+      "listings": [
+        {
+          "venue": "consciousness-and-cognition",
+          "name": "Giulio Tononi"
+        },
+        {
+          "venue": "neuroscience-of-consciousness",
+          "name": "Giulio Tononi"
+        }
+      ],
+      "evidence": "Both boards list the University of Wisconsin-Madison; UW-Madison psychiatry profile: https://psychiatry.wisc.edu/staff/tononi-giulio/"
+    },
+    {
+      "listings": [
+        {
+          "venue": "european-journal-of-personality",
+          "name": "Jonathan Adler"
+        },
+        {
+          "venue": "journal-of-research-in-personality",
+          "name": "Jonathan Adler"
+        }
+      ],
+      "evidence": "Olin College of Engineering is Franklin W. Olin College of Engineering; ORCID shows him Professor of Psychology there: https://orcid.org/0000-0001-9050-2116"
+    },
+    {
+      "listings": [
+        {
+          "venue": "european-journal-of-personality",
+          "name": "Guido Alessandri"
+        },
+        {
+          "venue": "journal-of-research-in-personality",
+          "name": "Guido Alessandri"
+        }
+      ],
+      "evidence": "Both boards list Sapienza University of Rome; ORCID shows him employed there: https://orcid.org/0000-0003-4731-5248"
+    },
+    {
+      "listings": [
+        {
+          "venue": "european-journal-of-personality",
+          "name": "Eileen K. Graham"
+        },
+        {
+          "venue": "journal-of-research-in-personality",
+          "name": "Eileen Graham"
+        }
+      ],
+      "evidence": "Both boards list Northwestern University; ORCID shows Eileen Graham employed there: https://orcid.org/0000-0003-3095-4625"
+    },
+    {
+      "listings": [
+        {
+          "venue": "european-journal-of-personality",
+          "name": "Jan Wacker"
+        },
+        {
+          "venue": "journal-of-research-in-personality",
+          "name": "Jan Wacker"
+        }
+      ],
+      "evidence": "Universität Hamburg and University of Hamburg are one institution; its psychology profile lists Prof. Dr. Jan Wacker: https://www.psy.uni-hamburg.de/arbeitsbereiche/differentielle-psychologie-und-psychologische-diagnostik/personen/wacker-jan.html"
+    },
+    {
+      "listings": [
+        {
+          "venue": "human-computer-interaction",
+          "name": "Amon Rapp"
+        },
+        {
+          "venue": "international-journal-of-human-computer-studies",
+          "name": "Amon Rapp"
+        }
+      ],
+      "evidence": "University of Torino and University of Turin are one institution; ORCID shows him employed there: https://orcid.org/0000-0003-3855-9961"
+    },
+    {
+      "listings": [
+        {
+          "venue": "journal-of-consciousness-studies",
+          "name": "Valerie Gray Hardcastle"
+        },
+        {
+          "venue": "philosophical-psychology",
+          "name": "Valerie Hardcastle"
+        }
+      ],
+      "evidence": "Both boards list Northern Kentucky University; ORCID shows Valerie Hardcastle employed there: https://orcid.org/0000-0002-6653-2267"
+    },
+    {
+      "listings": [
+        {
+          "venue": "journal-of-research-in-personality",
+          "name": "Frank Mann"
+        },
+        {
+          "venue": "personality-and-individual-differences",
+          "name": "Frank D. Mann"
+        }
+      ],
+      "evidence": "ORCID (other name 'F.D. Mann') shows Frank Mann employed at Stony Brook Medicine since 2020: https://orcid.org/0000-0002-5450-0620"
+    },
+    {
+      "listings": [
+        {
+          "venue": "mind-and-language",
+          "name": "N. Block"
+        },
+        {
+          "venue": "neuroscience-of-consciousness",
+          "name": "Ned Block"
+        }
+      ],
+      "evidence": "ORCID (other name 'N. J. Block') shows Ned Block employed at New York University since 1996: https://orcid.org/0000-0003-0587-6899"
+    },
+    {
+      "listings": [
+        {
+          "venue": "philosophical-explorations",
+          "name": "Anneli Jefferson"
+        },
+        {
+          "venue": "philosophical-psychology",
+          "name": "Anneli Jefferson"
+        }
+      ],
+      "evidence": "Cardiff University and University of Cardiff are one institution; Cardiff staff profile: https://profiles.cardiff.ac.uk/staff/jeffersona1"
+    }
+  ]
 }
