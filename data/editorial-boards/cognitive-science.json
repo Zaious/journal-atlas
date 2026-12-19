@@ -1,0 +1,509 @@
+{
+  "venue": "cognitive-science",
+  "title": "Cognitive Science",
+  "board_url": "https://onlinelibrary.wiley.com/page/journal/15516709/homepage/editorialboard.html",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Rick Dale",
+      "role": "Executive Editor",
+      "role_class": "editor",
+      "affiliation": "University of California, Los Angeles"
+    },
+    {
+      "name": "Ruth Byrne",
+      "role": "Senior Editors",
+      "role_class": "editor",
+      "affiliation": "Trinity College Dublin"
+    },
+    {
+      "name": "Ping Li",
+      "role": "Senior Editors",
+      "role_class": "editor",
+      "affiliation": "The Hong Kong University of Science and Technology"
+    },
+    {
+      "name": "Aaron Bornstein",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "UC Irvine"
+    },
+    {
+      "name": "Monica Castelhano",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Queen’s University"
+    },
+    {
+      "name": "Tony Cheng",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "National Chengchi University"
+    },
+    {
+      "name": "Moreno Coco",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Sapienza Università di Roma"
+    },
+    {
+      "name": "Sidney D'Mello",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Colorado Boulder"
+    },
+    {
+      "name": "Ophelia Deroy",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Ludwig Maximilians University"
+    },
+    {
+      "name": "Michelle Ellefson",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Cambridge"
+    },
+    {
+      "name": "Tilbe Göksun",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Koç University"
+    },
+    {
+      "name": "Ramon Castillo Guevara",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Universidad de Talca"
+    },
+    {
+      "name": "James A. Hampton",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "City, University of London"
+    },
+    {
+      "name": "Jingjing Han",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Fudan University"
+    },
+    {
+      "name": "Paul Henne",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Lake Forest College"
+    },
+    {
+      "name": "Kevin Ze Hong",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Macau"
+    },
+    {
+      "name": "Sangeet Khemlani",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Naval Research Laboratory"
+    },
+    {
+      "name": "Pia Knoeferle",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Humboldt University Berlin"
+    },
+    {
+      "name": "Shiri Lev-Ari",
+      "role": "Associate Editors (also listed as Board of Reviewers)",
+      "role_class": "associate-editor",
+      "affiliation": "Royal Holloway, University of London"
+    },
+    {
+      "name": "Max M. Louwerse",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Tilburg University"
+    },
+    {
+      "name": "John Mansfield",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Zurich"
+    },
+    {
+      "name": "Nicole McNeil",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Notre Dame"
+    },
+    {
+      "name": "Maria Mercedes Piñango",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Yale University"
+    },
+    {
+      "name": "Padraic Monaghan",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Amsterdam; Lancaster University"
+    },
+    {
+      "name": "Kinga Morsanyi",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Loughborough University"
+    },
+    {
+      "name": "Pamela Perniss",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Cologne"
+    },
+    {
+      "name": "Stefania Pighin",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Trento"
+    },
+    {
+      "name": "Verónica Ramenzoni",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "National Council for Science and Technology of Argentina (CONICET) and the Pontifical Catholic University Santa María de Buenos Aires (UCA)"
+    },
+    {
+      "name": "Jeong-Ah Shin",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Dongguk University"
+    },
+    {
+      "name": "L. James Smart Jr.",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Miami University"
+    },
+    {
+      "name": "Sashank Varma",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "School of Interactive Computing"
+    },
+    {
+      "name": "Katsumi Watanabe",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Waseda University"
+    },
+    {
+      "name": "Hong Xu",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Nanyang Technological University"
+    },
+    {
+      "name": "Erik M. Altmann",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Michigan State University"
+    },
+    {
+      "name": "Mary Jean Amon",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Central Florida"
+    },
+    {
+      "name": "John R. Anderson",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Carnegie Mellon University"
+    },
+    {
+      "name": "David Badre",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Brown University"
+    },
+    {
+      "name": "Ellen G. Bard",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "The University of Edinburgh"
+    },
+    {
+      "name": "William Bechtel",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of California, San Diego"
+    },
+    {
+      "name": "Andrea Bender",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Bergen"
+    },
+    {
+      "name": "Anna M. Borghi",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Bologna"
+    },
+    {
+      "name": "Teon Brooks",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Mozilla; CIELabs"
+    },
+    {
+      "name": "Joshua W. Brown",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Indiana University"
+    },
+    {
+      "name": "Sarah Brown-Schmidt",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Vanderbilt University"
+    },
+    {
+      "name": "Evangelia Chrysikou",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Drexel University"
+    },
+    {
+      "name": "Neil Cohn",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Tilburg University"
+    },
+    {
+      "name": "Kensy Cooperrider",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "The University of Chicago"
+    },
+    {
+      "name": "Tehran Jespah Davis",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Cincinnati"
+    },
+    {
+      "name": "Simon DeDeo",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Carnegie Mellon University; The Santa Fe Institute"
+    },
+    {
+      "name": "Nia Dowell",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "UC Irvine"
+    },
+    {
+      "name": "Rachit Dubey",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Princeton University"
+    },
+    {
+      "name": "Veena D. Dwivedi",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Brock University"
+    },
+    {
+      "name": "Kenneth D. Forbus",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Michael C. Frank",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Simon C. Garrod",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Glasgow"
+    },
+    {
+      "name": "Dedre Gentner",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Edward Gibson",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Cleotilde Gonzalez",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Carnegie Mellon University"
+    },
+    {
+      "name": "Thomas Griffiths",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Princeton University"
+    },
+    {
+      "name": "Ulrike Hahn",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Birkbeck, University of London"
+    },
+    {
+      "name": "Jessica Hamrick",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "DeepMind"
+    },
+    {
+      "name": "Gail D. Heyman",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of California, San Diego"
+    },
+    {
+      "name": "Thomas T. Hills",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "The University of Warwick"
+    },
+    {
+      "name": "Irene P. Kan",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Villanova University"
+    },
+    {
+      "name": "Heng Li",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Southwest University"
+    },
+    {
+      "name": "Arthur B. Markman",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Texas at Austin"
+    },
+    {
+      "name": "Teenie Matlock",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of California, Merced"
+    },
+    {
+      "name": "Katie McCarthy",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Georgia State University"
+    },
+    {
+      "name": "Ken McRae",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Western Ontario"
+    },
+    {
+      "name": "Stephan Meylan",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of California, Berkeley"
+    },
+    {
+      "name": "Naho Orita",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Waseda University"
+    },
+    {
+      "name": "Gualtiero Piccinini",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Missouri-St. Louis"
+    },
+    {
+      "name": "Emmanuel Pothos",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "City University London"
+    },
+    {
+      "name": "Larissa K. Samuelson",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Iowa"
+    },
+    {
+      "name": "Christian D. Schunn",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "University of Pittsburgh"
+    },
+    {
+      "name": "Natalie Sebanz",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Central European University"
+    },
+    {
+      "name": "Narayanan Srinivasan",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Indian Institute of Technology Kanpur"
+    },
+    {
+      "name": "Keith Stenning",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "The University of Edinburgh"
+    },
+    {
+      "name": "Deborah Tollefsen",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "The University of Memphis"
+    },
+    {
+      "name": "Iris van Rooij",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Radboud University Nijmegen"
+    },
+    {
+      "name": "Sebastian Wallot",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Leuphana Universität"
+    },
+    {
+      "name": "Duane G. Watson",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Vanderbilt University"
+    },
+    {
+      "name": "Xiaowei Zhao",
+      "role": "Board of Reviewers",
+      "role_class": "board",
+      "affiliation": "Emmanuel College"
+    }
+  ],
+  "excluded": {
+    "duplicate_listing": 1
+  }
+}

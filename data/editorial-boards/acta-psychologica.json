@@ -1,0 +1,755 @@
+{
+  "venue": "acta-psychologica",
+  "title": "Acta Psychologica",
+  "board_url": "https://www.sciencedirect.com/journal/acta-psychologica/about/editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Muhammad Abbas",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "National University of Computer and Emerging Sciences"
+    },
+    {
+      "name": "Mohamed Alansari",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Massey University - Auckland Campus"
+    },
+    {
+      "name": "Nerelie Freeman",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Monash University"
+    },
+    {
+      "name": "Alessandro Gabbiadini",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Milano-Bicocca"
+    },
+    {
+      "name": "Matthieu Guitton",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Laval University"
+    },
+    {
+      "name": "Amanpreet Kaur",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "O P Jindal Global (Institution of Eminence Deemed To Be University)"
+    },
+    {
+      "name": "Shengjie Lin",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "The University of New Mexico"
+    },
+    {
+      "name": "Hui Jing Lu",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "The Hong Kong Polytechnic University"
+    },
+    {
+      "name": "Bruce Rawlings",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Durham University"
+    },
+    {
+      "name": "Ludovic Seifert",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Rouen Normandy"
+    },
+    {
+      "name": "Oliver Weigelt",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Groningen"
+    },
+    {
+      "name": "Robrecht van der Wel",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Rutgers University Camden"
+    },
+    {
+      "name": "Emad Al-Yahya",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Nottingham"
+    },
+    {
+      "name": "Gabriel Andrade",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Izaddin Ahmad Aziz",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Petr Bob",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Prague"
+    },
+    {
+      "name": "Silvia Elisabetta Portis Bruzzone",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Copenhagen"
+    },
+    {
+      "name": "Debora Burin",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Buenos Aires"
+    },
+    {
+      "name": "Dinesh Chhabra",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "New Delhi"
+    },
+    {
+      "name": "Tommaso Ciorli",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Michael Joseph Dino",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Orlando"
+    },
+    {
+      "name": "Leonardo Fortes",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Belo Horizonte"
+    },
+    {
+      "name": "Ambra Gentile",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Palermo"
+    },
+    {
+      "name": "Ceren Gürdere",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Çankaya"
+    },
+    {
+      "name": "Prajakta Harne",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Jaleh Hassaskhah",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Na Hu",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Shanghai"
+    },
+    {
+      "name": "He Jiang",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Guangzhou"
+    },
+    {
+      "name": "Jirka Konietzny",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Sunil Kumar",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Alvaro Lopez",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Amsterdam"
+    },
+    {
+      "name": "Chipo Malambo",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Prateeksha Maurya",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Sebastian Moder",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Mo Ng",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "London"
+    },
+    {
+      "name": "Tosin Olonisakin",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Ado Ekiti"
+    },
+    {
+      "name": "Francisco Palencia-Sánchez",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Bogotá"
+    },
+    {
+      "name": "Giada Rapelli",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Palakshi Sarmah",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Bodh Gaya"
+    },
+    {
+      "name": "Müge Özker Sertel",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Nijmegen"
+    },
+    {
+      "name": "Namrata Sharma",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Bengaluru"
+    },
+    {
+      "name": "Dimitrios Stamovlasis",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Thessaloniki"
+    },
+    {
+      "name": "Francesco Sulla",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Foggia"
+    },
+    {
+      "name": "Remigiusz Szczepanowski",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Wrocław"
+    },
+    {
+      "name": "Promise Tewogbola",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Carbondale"
+    },
+    {
+      "name": "Samet Tosun",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Zeytinburnu"
+    },
+    {
+      "name": "Emahnuel Troisi Lopez",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Naples"
+    },
+    {
+      "name": "Julie Vaiopoulou",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Thessaloniki"
+    },
+    {
+      "name": "Portia Ka Po Wong",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Yanchao Yang",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "Bin Yin",
+      "role": "Scientific Editors",
+      "role_class": "editor",
+      "affiliation": "Fuzhou"
+    },
+    {
+      "name": "Qixiang Fang",
+      "role": "Statistical Advisor",
+      "role_class": "other",
+      "affiliation": "Utrecht University"
+    },
+    {
+      "name": "Ankita Agrawal",
+      "role": "Assistant Editors",
+      "role_class": "other",
+      "affiliation": "Indian Institute of Management Kozhikode"
+    },
+    {
+      "name": "Himanshu Gupta",
+      "role": "Assistant Editors",
+      "role_class": "other",
+      "affiliation": "Punjabi University"
+    },
+    {
+      "name": "Ankita Polley",
+      "role": "Assistant Editors",
+      "role_class": "other",
+      "affiliation": "Alliance University"
+    },
+    {
+      "name": "Pratiksha Sharma",
+      "role": "Assistant Editors",
+      "role_class": "other",
+      "affiliation": "National Institute of Mental Health and Neurosciences"
+    },
+    {
+      "name": "Jot Saroop Singh",
+      "role": "Assistant Editors",
+      "role_class": "other",
+      "affiliation": "Alliance University"
+    },
+    {
+      "name": "Melissa Ng Lee Yen Abdullah",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Universiti Sains Malaysia"
+    },
+    {
+      "name": "Naveed Ahmad",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Riphah International University"
+    },
+    {
+      "name": "Suha Al-Hassan",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "The Hashemite University"
+    },
+    {
+      "name": "Mohammad Al-khresheh",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Northern Border University"
+    },
+    {
+      "name": "Venu Balasubramanian",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Seton Hall University"
+    },
+    {
+      "name": "Simone Bassanelli",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Bruno Kessler Foundation"
+    },
+    {
+      "name": "Alyson Blanchard",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Salford"
+    },
+    {
+      "name": "Kay Brauer",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Martin Luther University Halle-Wittenberg"
+    },
+    {
+      "name": "Nicola Bruno",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Parma"
+    },
+    {
+      "name": "Agata Chudzicka-Czupała",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "SWPS University"
+    },
+    {
+      "name": "Dawn DeLay",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Arizona State University"
+    },
+    {
+      "name": "Stephanie Diez",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Pennsylvania Western University Edinboro"
+    },
+    {
+      "name": "Evangelia Galanaki",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "National and Kapodistrian University of Athens"
+    },
+    {
+      "name": "Cristina-Ioana Galusca",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University Grenoble Alpes"
+    },
+    {
+      "name": "Lisa Graham-Wisener",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Queen's University Belfast School of Psychology"
+    },
+    {
+      "name": "Akhmad Habibi",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Korea University"
+    },
+    {
+      "name": "Johanna Hartung",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Bamberg"
+    },
+    {
+      "name": "Neni Hermita",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Riau University"
+    },
+    {
+      "name": "Elisabeth Hesjedal",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Department of Teacher Education and Pedagogy"
+    },
+    {
+      "name": "Jean-Remy Hochmann",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "National Centre for Scientific Research"
+    },
+    {
+      "name": "Johan Hulleman",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "The University of Manchester Division of Neuroscience"
+    },
+    {
+      "name": "Gizem Hülür",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Bonn"
+    },
+    {
+      "name": "Dzintra Iliško",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Daugavpils University"
+    },
+    {
+      "name": "Ildiko Kiraly",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Eötvös Loránd University"
+    },
+    {
+      "name": "Pia Knoeferle",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Humboldt University of Berlin"
+    },
+    {
+      "name": "Ivana Konvalinka",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Technical University of Denmark"
+    },
+    {
+      "name": "Christopher Kowalski",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Northern British Columbia"
+    },
+    {
+      "name": "Arthur F. Kramer",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Illinois Urbana-Champaign"
+    },
+    {
+      "name": "Arabella Kyprianides",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Brett Laursen",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Florida Atlantic University"
+    },
+    {
+      "name": "Deborah Levy",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Princeton University"
+    },
+    {
+      "name": "Heng Li",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Southwest University"
+    },
+    {
+      "name": "Shengji Li",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "North China University of Water Resources and Electric Power"
+    },
+    {
+      "name": "Honggang Liu",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Soochow University School of Foreign Languages"
+    },
+    {
+      "name": "Zhi Liu",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Central China Normal University"
+    },
+    {
+      "name": "Lili Ma",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Toronto Metropolitan University"
+    },
+    {
+      "name": "Takeshi Nakagawa",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "National Center for Geriatrics and Gerontology"
+    },
+    {
+      "name": "Juan Francisco Navas",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Complutense University of Madrid"
+    },
+    {
+      "name": "Bang Nguyen-Viet",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Economics Ho Chi Minh City"
+    },
+    {
+      "name": "Daryl Niedermoser",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University Psychiatric Clinics Basel"
+    },
+    {
+      "name": "Roghieh Nooripour",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Islamic Azad University Qazvin"
+    },
+    {
+      "name": "Paul Oburu",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Maseno University"
+    },
+    {
+      "name": "Jacob Lund Orquin",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Aarhus University"
+    },
+    {
+      "name": "Francesca Pacitti",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of L'Aquila"
+    },
+    {
+      "name": "Maura Pilotti",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Prince Mohammad Bin Fahd University"
+    },
+    {
+      "name": "Rachel Plouffe",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Dundee"
+    },
+    {
+      "name": "Tal-Chen Rabinowitch",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Haifa The School of Creative Arts Therapies"
+    },
+    {
+      "name": "Maminirina Fenitra Rakotoarisoa",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Technology Malaysia"
+    },
+    {
+      "name": "Rumi (Haywantee) Ramkissoon",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of South Australia"
+    },
+    {
+      "name": "Jie Ren",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Gudrun Schwarzer",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Giessen"
+    },
+    {
+      "name": "Gianluca Serafini",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Genoa"
+    },
+    {
+      "name": "Peipei Setoh",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Nanyang Technological University"
+    },
+    {
+      "name": "Rachel Severson",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Montana"
+    },
+    {
+      "name": "Daniel Shek",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "The Hong Kong Polytechnic University"
+    },
+    {
+      "name": "Nicolson Siu",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "The Hong Kong University of Science and Technology"
+    },
+    {
+      "name": "Gaye Soley",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Barcelona"
+    },
+    {
+      "name": "Jem Cloyd Tanucan",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "INTI International University & Colleges Engineering Programmes"
+    },
+    {
+      "name": "Bahar Tuncgenc",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Nottingham"
+    },
+    {
+      "name": "Tatiana Volkodav",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Kuban State University"
+    },
+    {
+      "name": "Sunu Widianto",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Padjadjaran University"
+    },
+    {
+      "name": "Dominique Wirz",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of Amsterdam"
+    },
+    {
+      "name": "Rachel Wu",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "University of California Riverside"
+    },
+    {
+      "name": "Girum Zewude",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Wollo University"
+    },
+    {
+      "name": "Denghao Zhang",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Renmin University of China"
+    },
+    {
+      "name": "Min Zhou",
+      "role": "Editorial Board Members",
+      "role_class": "board",
+      "affiliation": "Hunan University of Technology and Business"
+    },
+    {
+      "name": "Thomas Castelain",
+      "role": "Special Issue Editor",
+      "role_class": "editor",
+      "affiliation": "University of Girona"
+    }
+  ],
+  "excluded": {
+    "publisher_staff": 4
+  }
+}

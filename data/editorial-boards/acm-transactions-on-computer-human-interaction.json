@@ -1,0 +1,576 @@
+{
+  "venue": "acm-transactions-on-computer-human-interaction",
+  "title": "ACM Transactions on Computer-Human Interaction",
+  "board_url": "https://dl.acm.org/journal/tochi/editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Kasper Hornbæk",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of Copenhagen"
+    },
+    {
+      "name": "Florian Alt",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Ludwig-Maximilians-Universität München"
+    },
+    {
+      "name": "Nazanin Andalibi",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Michigan"
+    },
+    {
+      "name": "Caroline Appert",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Université Paris-Sud & CNRS"
+    },
+    {
+      "name": "Brian P. Bailey",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Illinois"
+    },
+    {
+      "name": "Madeline Balaam",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "KTH Royal Institute of Technology"
+    },
+    {
+      "name": "Simone DJ Barbosa",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Pontifical Catholic University of Rio de Janeiro"
+    },
+    {
+      "name": "Shaowen Bardzell",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Georgia Institute of Technology"
+    },
+    {
+      "name": "Michel Beaudouin-Lafon",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Université Paris-Sud"
+    },
+    {
+      "name": "Zinaida Benenson",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Erlangen-Nuremberg"
+    },
+    {
+      "name": "Steve Benford",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "The University of Nottingham"
+    },
+    {
+      "name": "Nadia Bianchi-Berthouze",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Nicola Bidwell",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "The International University of Management"
+    },
+    {
+      "name": "Stacy Branham",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of California, Irvine"
+    },
+    {
+      "name": "Barry Brown",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Stockholm University"
+    },
+    {
+      "name": "Baptiste Caramiaux",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University Paris-Saclay"
+    },
+    {
+      "name": "Matthew Chalmers",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Glasgow"
+    },
+    {
+      "name": "Mike Chen",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "National Taiwan University"
+    },
+    {
+      "name": "Sonia Chiasson",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Carleton University"
+    },
+    {
+      "name": "Eun Kyoung Choe",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Maryland"
+    },
+    {
+      "name": "Anna L. Cox",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Tawanna R. Dillahunt",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Michigan"
+    },
+    {
+      "name": "Pierre Dragicevic",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "French Institute for Research in Computer Science and Automation"
+    },
+    {
+      "name": "Sheena Erete",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Maryland"
+    },
+    {
+      "name": "Steve Feiner",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Columbia University"
+    },
+    {
+      "name": "Rebecca Fiebrink",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of the Arts London"
+    },
+    {
+      "name": "Sean Weston Follmer",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Standford University"
+    },
+    {
+      "name": "Asbjørn Følstad",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "SINTEF Digital"
+    },
+    {
+      "name": "Christopher Frauenberger",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Interdisciplinary Transformation University Linz"
+    },
+    {
+      "name": "Hans Gellersen",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Aarhus University"
+    },
+    {
+      "name": "Darren Gergle",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Elena Glassman",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Harvard University"
+    },
+    {
+      "name": "Yves Guiard",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Telecom ParisTech & CNRS"
+    },
+    {
+      "name": "Francois Guimbretiere",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Cornell University"
+    },
+    {
+      "name": "Marc Hassenzahl",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Siegen"
+    },
+    {
+      "name": "Morten Hertzum",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Roskilde University"
+    },
+    {
+      "name": "Eve Hoggan",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Aarhus University"
+    },
+    {
+      "name": "Michael Horn",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Eva Hornecker",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Bauhaus-Universität Weimar"
+    },
+    {
+      "name": "Anthony Hornof",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Oregon"
+    },
+    {
+      "name": "Takeo Igarashi",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Tokyo"
+    },
+    {
+      "name": "Pourang P. Irani",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Manitoba"
+    },
+    {
+      "name": "Katherine Isbister",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of California"
+    },
+    {
+      "name": "Robert J. K. Jacob",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Tufts University"
+    },
+    {
+      "name": "Yvonne Jansen",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "CNRS"
+    },
+    {
+      "name": "Matt Jones",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Swansea University"
+    },
+    {
+      "name": "Anirudha Joshi",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "IIT Bombay"
+    },
+    {
+      "name": "Karrie Karahalios",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Vassilis Kostakos",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Melbourne"
+    },
+    {
+      "name": "Antonio Krüger",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "German Research Center for AI & Saarland University"
+    },
+    {
+      "name": "Per Ola Kristensson",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Cambridge"
+    },
+    {
+      "name": "Airi Lampinen",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Stockholm University"
+    },
+    {
+      "name": "Uichin Lee",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Korea Advanced Institute of Science and Technology"
+    },
+    {
+      "name": "Q. Vera Liao",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Michigan"
+    },
+    {
+      "name": "Youn-kyung Lim",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "KAIST"
+    },
+    {
+      "name": "Xiaojuan Ma",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Hong Kong University of Science and Technology"
+    },
+    {
+      "name": "Wendy Mackay",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "INRIA"
+    },
+    {
+      "name": "Regan Mandryk",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Saskatchewan"
+    },
+    {
+      "name": "Sven Mayer",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "TU Dortmund University"
+    },
+    {
+      "name": "Joanna McGrenere",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of British Columbia"
+    },
+    {
+      "name": "Helena Mentis",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Maryland"
+    },
+    {
+      "name": "Roderick Murray-Smith",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Glasgow"
+    },
+    {
+      "name": "Yukiko I. Nakano",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Seikei University"
+    },
+    {
+      "name": "Carman Neustaedter",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Simon Fraser University"
+    },
+    {
+      "name": "Jeffrey Nichols",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Apple Inc."
+    },
+    {
+      "name": "Jacki O'Neill",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Microsoft Africa Research Institute (MARI)"
+    },
+    {
+      "name": "William Odom",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Simon Fraser University"
+    },
+    {
+      "name": "Antti Oulasvirta",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Aalto University"
+    },
+    {
+      "name": "Fabio Paternò",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Istituto di Scienza e Tecnologie dell'Informazione"
+    },
+    {
+      "name": "Emmanuel Pietriga",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "INRIA"
+    },
+    {
+      "name": "Anne Marie Piper",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of California, Irvine"
+    },
+    {
+      "name": "Wanda Pratt",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Washington"
+    },
+    {
+      "name": "Sara Price",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Stuart Reeves",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Nottingham"
+    },
+    {
+      "name": "Virpi Roto",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Aalto University"
+    },
+    {
+      "name": "Corina Sas",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Lancaster University"
+    },
+    {
+      "name": "Orit Shaer",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Wellesley College"
+    },
+    {
+      "name": "Erin T. Solovey",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Worcester Polytechnic Institute"
+    },
+    {
+      "name": "Jürgen Steimle",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Saarland University"
+    },
+    {
+      "name": "Kaisa Väänänen",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Tampere University"
+    },
+    {
+      "name": "Radu-Daniel Vatavu",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Suceava"
+    },
+    {
+      "name": "Eduardo Velloso",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Sydney"
+    },
+    {
+      "name": "Adriana S. Vivacqua",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Federal University of Rio de Janeiro"
+    },
+    {
+      "name": "Daniel Vogel",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Amy Voida",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Colorado Boulder"
+    },
+    {
+      "name": "Ron Wakkary",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Simon Fraser University and Eindhoven University of Technology"
+    },
+    {
+      "name": "Alexandra Weilenmann",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Gothenburg"
+    },
+    {
+      "name": "Yvette Wohn",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "New Jersy Institute of Technology"
+    },
+    {
+      "name": "Pawel W. Woźniak",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "TU Wien"
+    },
+    {
+      "name": "Naomi Yamashita",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Kyoto University"
+    },
+    {
+      "name": "Koji Yatani",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Tokyo"
+    },
+    {
+      "name": "Sanchari Das",
+      "role": "Outreach Editors",
+      "role_class": "editor",
+      "affiliation": "George Mason University"
+    },
+    {
+      "name": "Tiffany D. Do",
+      "role": "Outreach Editors",
+      "role_class": "editor",
+      "affiliation": "Drexel University"
+    },
+    {
+      "name": "Irmandy Wicaksono",
+      "role": "Outreach Editors",
+      "role_class": "editor",
+      "affiliation": "National University of Singapore"
+    }
+  ],
+  "excluded": {
+    "past_or_former": 60,
+    "publisher_staff": 1
+  }
+}

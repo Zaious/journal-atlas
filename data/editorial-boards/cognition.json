@@ -1,0 +1,621 @@
+{
+  "venue": "cognition",
+  "title": "Cognition",
+  "board_url": "https://www.sciencedirect.com/journal/cognition/about/editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Ian Dobbins",
+      "role": "Editors-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "Washington University in St Louis"
+    },
+    {
+      "name": "Ori Friedman",
+      "role": "Editors-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Katrien Segaert",
+      "role": "Editors-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of Birmingham"
+    },
+    {
+      "name": "Johan Wagemans",
+      "role": "Editors-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "KU Leuven"
+    },
+    {
+      "name": "Daniel Ansari",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "Western University"
+    },
+    {
+      "name": "Ed Awh",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "The University of Chicago"
+    },
+    {
+      "name": "Daniel Bartels",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "The University of Chicago Booth School of Business"
+    },
+    {
+      "name": "Megan Boudewyn",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of California Santa Cruz"
+    },
+    {
+      "name": "Neil Robert Bramley",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "The University of Edinburgh"
+    },
+    {
+      "name": "Andrey Chetverikov",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of Bergen"
+    },
+    {
+      "name": "Kathy Conklin",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of Nottingham"
+    },
+    {
+      "name": "Felipe De Brigard",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "Duke University"
+    },
+    {
+      "name": "Naomi Feldman",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of Maryland"
+    },
+    {
+      "name": "Heather Ferguson",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of Kent"
+    },
+    {
+      "name": "Brett Hayes",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of New South Wales"
+    },
+    {
+      "name": "Janet Hsiao",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "The Hong Kong University of Science and Technology"
+    },
+    {
+      "name": "Samuel Johnson",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Kristin Lemhöfer",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "Radboud University"
+    },
+    {
+      "name": "Matthew Longo",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "Birkbeck University of London"
+    },
+    {
+      "name": "Gary Lupyan",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of Wisconsin-Madison"
+    },
+    {
+      "name": "Andrea Martin",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "Max Planck Institute for Psycholinguistics"
+    },
+    {
+      "name": "Vishnu Murty",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of Oregon"
+    },
+    {
+      "name": "Alice O’Toole",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "The University of Texas at Dallas"
+    },
+    {
+      "name": "Anna Papafragou",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of Pennsylvania"
+    },
+    {
+      "name": "Tadeg Quillien",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "The University of Edinburgh"
+    },
+    {
+      "name": "Joshua Rottman",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "Franklin & Marshall College"
+    },
+    {
+      "name": "Manos Tsakiris",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "Royal Holloway University of London"
+    },
+    {
+      "name": "Amrisha Vaish",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of Virginia"
+    },
+    {
+      "name": "Zofia Wodniecka",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "Jagiellonian University in Kraków Institute of Psychology"
+    },
+    {
+      "name": "Sami Yousif",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "The Ohio State University"
+    },
+    {
+      "name": "Galit Yovel",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "Tel Aviv University"
+    },
+    {
+      "name": "Weiwei Zhang",
+      "role": "Action Editors",
+      "role_class": "editor",
+      "affiliation": "University of California Riverside"
+    },
+    {
+      "name": "Ian Apperly",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Birmingham"
+    },
+    {
+      "name": "Sarah Barber",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Georgia State University"
+    },
+    {
+      "name": "Andrew Bayliss",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of East Anglia"
+    },
+    {
+      "name": "Christina Becchio",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Turin"
+    },
+    {
+      "name": "Michael Beran",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Georgia State University"
+    },
+    {
+      "name": "Paul Bloom",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Elizabeth M. Brannon",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Pennsylvania"
+    },
+    {
+      "name": "Benjamin van Buren",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The New School"
+    },
+    {
+      "name": "Franklin Chang",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Kobe City University of Foreign Studies"
+    },
+    {
+      "name": "Nelson Cowan",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Missouri"
+    },
+    {
+      "name": "Audun Dahl",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Cornell University"
+    },
+    {
+      "name": "Markus Damian",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Bristol"
+    },
+    {
+      "name": "Stephanie Denison",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Leonidas Doumas",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of Edinburgh"
+    },
+    {
+      "name": "Karen Emmorey",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "San Diego State University"
+    },
+    {
+      "name": "Lisa Feigenson",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Johns Hopkins University"
+    },
+    {
+      "name": "Jacob Feldman",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Rutgers University New Brunswick"
+    },
+    {
+      "name": "Cynthia Fisher",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Illinois Urbana-Champaign"
+    },
+    {
+      "name": "Chiara Gambi",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Warwick"
+    },
+    {
+      "name": "Vincent de Gardelle",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "National Centre for Scientific Research"
+    },
+    {
+      "name": "Silvia P. Gennari",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of York"
+    },
+    {
+      "name": "Tobias Gerstenberg",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Tamar H. Gollan",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California San Diego"
+    },
+    {
+      "name": "Geoff P. Goodwin",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Pennsylvania"
+    },
+    {
+      "name": "Joshua D. Greene",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Harvard University"
+    },
+    {
+      "name": "John Hale",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Johns Hopkins University"
+    },
+    {
+      "name": "J Kiley Hamlin",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of British Columbia"
+    },
+    {
+      "name": "Adam Harris",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Gail Heyman",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California San Diego"
+    },
+    {
+      "name": "Bernhard Hommel",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Leiden University"
+    },
+    {
+      "name": "Timothy Hubbard",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Arizona State University"
+    },
+    {
+      "name": "Gethin Hughes",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Essex"
+    },
+    {
+      "name": "Frank Keil",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Yale University"
+    },
+    {
+      "name": "Melissa Kibbe",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Boston University"
+    },
+    {
+      "name": "Iring Koch",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "RWTH Aachen University Institute of Psychology"
+    },
+    {
+      "name": "Justin Landy",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Nova Southeastern University"
+    },
+    {
+      "name": "Tania Lombrozo",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Princeton University"
+    },
+    {
+      "name": "Teresa McCormack",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Queen's University Belfast"
+    },
+    {
+      "name": "Timothy McNamara",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Vanderbilt University"
+    },
+    {
+      "name": "James McQueen",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Radboud University"
+    },
+    {
+      "name": "Hugo Mercier",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Institute Jean Nicod"
+    },
+    {
+      "name": "Shota Momma",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Massachusetts Amherst"
+    },
+    {
+      "name": "Cathleen Moore",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of Iowa"
+    },
+    {
+      "name": "Lena Nadarevic",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Charlotte Fresenius University"
+    },
+    {
+      "name": "Shaun Nichols",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of Arizona"
+    },
+    {
+      "name": "Daniel Oppenheimer",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Carnegie Mellon University"
+    },
+    {
+      "name": "David Over",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Durham University"
+    },
+    {
+      "name": "Marcus Pearce",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Queen Mary University of London"
+    },
+    {
+      "name": "Gabriel Radvansky",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Notre Dame"
+    },
+    {
+      "name": "Michelle Ramey",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Arkansas"
+    },
+    {
+      "name": "Jonathan Redshaw",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of Queensland"
+    },
+    {
+      "name": "Bert Reynvoet",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "KU Leuven"
+    },
+    {
+      "name": "Matthew Rhodes",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Colorado State University"
+    },
+    {
+      "name": "Lance Rips",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Jenny Saffran",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Wisconsin-Madison"
+    },
+    {
+      "name": "Rose Scott",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Merced"
+    },
+    {
+      "name": "Alex Shaw",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of Chicago"
+    },
+    {
+      "name": "Andrew Shtulman",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Occidental College"
+    },
+    {
+      "name": "Kristin Shutts",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Wisconsin-Madison"
+    },
+    {
+      "name": "Patrick Sturt",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of Edinburgh"
+    },
+    {
+      "name": "Tamara Swaab",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Davis"
+    },
+    {
+      "name": "Guillaume Thierry",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Bangor University"
+    },
+    {
+      "name": "John Trueswell",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Pennsylvania"
+    },
+    {
+      "name": "Nicholas Turk-Browne",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Yale University"
+    },
+    {
+      "name": "Christian Unkelbach",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Cologne"
+    },
+    {
+      "name": "Nash Unsworth",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Oregon"
+    },
+    {
+      "name": "Katherine White",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Brandon Woo",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Santa Barbara"
+    },
+    {
+      "name": "Liane Young",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Boston College"
+    },
+    {
+      "name": "Claudia Sehl",
+      "role": "Social Media Editor",
+      "role_class": "other",
+      "affiliation": "University of Waterloo"
+    }
+  ],
+  "excluded": {}
+}

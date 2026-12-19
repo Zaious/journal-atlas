@@ -1,0 +1,81 @@
+{
+  "venue": "behavioral-and-brain-sciences",
+  "title": "Behavioral and Brain Sciences",
+  "board_url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/about-this-journal/editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Paul Bloom",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "Yale University"
+    },
+    {
+      "name": "Simon Baron-Cohen",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Cambridge University"
+    },
+    {
+      "name": "Marisa Carrasco",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "New York University"
+    },
+    {
+      "name": "Nick Chater",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Lila Davachi",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Columbia University"
+    },
+    {
+      "name": "Yarrow Dunham",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Yale University"
+    },
+    {
+      "name": "Shimon Edelman",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Cornell University"
+    },
+    {
+      "name": "Ori Friedman",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Cecilia Heyes",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Oxford University"
+    },
+    {
+      "name": "Laurie R. Santos",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Yale University"
+    },
+    {
+      "name": "Thalia Wheatley",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Dartmouth College"
+    },
+    {
+      "name": "Joseph Fridman",
+      "role": "Communications Editor",
+      "role_class": "other",
+      "affiliation": "Cornell University"
+    }
+  ],
+  "excluded": {}
+}

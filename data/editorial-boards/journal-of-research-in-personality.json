@@ -1,0 +1,603 @@
+{
+  "venue": "journal-of-research-in-personality",
+  "title": "Journal of Research in Personality",
+  "board_url": "https://www.sciencedirect.com/journal/journal-of-research-in-personality/about/editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Zlatan Krizan",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "Iowa State University of Science and Technology"
+    },
+    {
+      "name": "Andrew Beer",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of South Carolina Upstate"
+    },
+    {
+      "name": "Eileen Graham",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Northwestern University Feinberg School of Medicine"
+    },
+    {
+      "name": "Samantha J. Heintzelman",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Rutgers University Newark"
+    },
+    {
+      "name": "Nathan Hudson",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Southern Methodist University"
+    },
+    {
+      "name": "Deniz Ones",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Minnesota Twin Cities"
+    },
+    {
+      "name": "Beth A Visser",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Lakehead University - Orilla Campus"
+    },
+    {
+      "name": "Yanna Weisberg",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Linfield University"
+    },
+    {
+      "name": "Robert Ackerman",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Texas at Dallas"
+    },
+    {
+      "name": "Jonathan Adler",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Franklin W Olin College of Engineering"
+    },
+    {
+      "name": "Guido Alessandri",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Rome La Sapienza"
+    },
+    {
+      "name": "Juri Allik",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Tartu"
+    },
+    {
+      "name": "Michael Ashton",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Brock University"
+    },
+    {
+      "name": "Christopher Barry",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Washington State University"
+    },
+    {
+      "name": "Tim Bogg",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Wayne State University"
+    },
+    {
+      "name": "Bradley Brummel",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Tulsa"
+    },
+    {
+      "name": "Keith Campbell",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Georgia"
+    },
+    {
+      "name": "David Chester",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Virginia Commonwealth University"
+    },
+    {
+      "name": "William Chopik",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Michigan State University"
+    },
+    {
+      "name": "Andrew Christy",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "SUNY Plattsburgh Psychology Department"
+    },
+    {
+      "name": "Timothy Church",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Washington State University"
+    },
+    {
+      "name": "Brian Connelly",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Kristi Costabile",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Iowa State University of Science and Technology"
+    },
+    {
+      "name": "Dev Dalal",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University at Albany"
+    },
+    {
+      "name": "Colin DeYoung",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Minnesota Twin Cities"
+    },
+    {
+      "name": "Lisa Di Blas",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Trieste"
+    },
+    {
+      "name": "Emily Durbin",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Michigan State University"
+    },
+    {
+      "name": "Nicholas Eaton",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Stony Brook University"
+    },
+    {
+      "name": "Boris Egloff",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Johannes Gutenberg University Mainz"
+    },
+    {
+      "name": "Yuna Ferguson",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Truman State University"
+    },
+    {
+      "name": "Adam Fetterman",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Texas at El Paso"
+    },
+    {
+      "name": "William Fleeson",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Wake Forest University"
+    },
+    {
+      "name": "Joshua Foster",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of South Alabama"
+    },
+    {
+      "name": "Jeremy Frimer",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Winnipeg"
+    },
+    {
+      "name": "Mike Furr",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Wake Forest University"
+    },
+    {
+      "name": "Richard Gramzow",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Southampton"
+    },
+    {
+      "name": "Frederick Grouzet",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Victoria"
+    },
+    {
+      "name": "Brian Haas",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Georgia"
+    },
+    {
+      "name": "Peter Harms",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Alabama"
+    },
+    {
+      "name": "Monica Harris",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Kentucky"
+    },
+    {
+      "name": "Patrick Hill",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Washington University in St Louis"
+    },
+    {
+      "name": "Garrett Hisler",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Pittsburgh"
+    },
+    {
+      "name": "Christopher Hopwood",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Michigan State University"
+    },
+    {
+      "name": "Courtland Hyatt",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Emory University"
+    },
+    {
+      "name": "Chris Jackson",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of New South Wales"
+    },
+    {
+      "name": "Joshua Jackson",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Washington University in St Louis"
+    },
+    {
+      "name": "Eranda Jayawickreme",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Wake Forest University"
+    },
+    {
+      "name": "Jinhyung Kim",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Sogang University"
+    },
+    {
+      "name": "Thomas Kwapil",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Illinois Urbana-Champaign"
+    },
+    {
+      "name": "Kevin Lanning",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Florida Atlantic University Harriet L Wilkes Honors College"
+    },
+    {
+      "name": "Justin Lavner",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Georgia"
+    },
+    {
+      "name": "Kailey Lawson",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Rhodes College"
+    },
+    {
+      "name": "Kibeom Lee",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Calgary"
+    },
+    {
+      "name": "Donald R. Lynam",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Purdue University"
+    },
+    {
+      "name": "Frank Mann",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Stony Brook University"
+    },
+    {
+      "name": "Jessica Maples-Keller",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Emory University"
+    },
+    {
+      "name": "Kristin Mitte",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Friedrich Schiller University Jena"
+    },
+    {
+      "name": "Dan Mroczek",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Stephanie Mullins-Sweatt",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Oklahoma State University"
+    },
+    {
+      "name": "Laura Naumann",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Nevada State University"
+    },
+    {
+      "name": "Christopher Nave",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Penn Hillel"
+    },
+    {
+      "name": "Thomas M. Olino",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Temple University"
+    },
+    {
+      "name": "Ulrich Orth",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Bern"
+    },
+    {
+      "name": "Dan Ozer",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of California Riverside"
+    },
+    {
+      "name": "Monisha Pasupathi",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Utah"
+    },
+    {
+      "name": "Aaron L. Pincus",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The Pennsylvania State University"
+    },
+    {
+      "name": "John F. Rauthmann",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Luebeck Institute of Psychology I"
+    },
+    {
+      "name": "Whitney R. Ringwald",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Pittsburgh"
+    },
+    {
+      "name": "Grace Rivera",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Mississippi"
+    },
+    {
+      "name": "Brent W. Roberts",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Illinois Urbana-Champaign"
+    },
+    {
+      "name": "Jerome Rossier",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Lausanne"
+    },
+    {
+      "name": "Gerard Saucier",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Oregon"
+    },
+    {
+      "name": "Uli Schimmack",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Toronto Mississauga"
+    },
+    {
+      "name": "Sarah Schnitker",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Baylor University"
+    },
+    {
+      "name": "Martin Sellbom",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Otago"
+    },
+    {
+      "name": "William Shadel",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "RAND Corporation"
+    },
+    {
+      "name": "Ryne Sherman",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Texas Tech University"
+    },
+    {
+      "name": "Luke D. Smillie",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Melbourne"
+    },
+    {
+      "name": "Timothy Smith",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Utah"
+    },
+    {
+      "name": "Chris Soto",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Colby College"
+    },
+    {
+      "name": "Susan South",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Purdue University"
+    },
+    {
+      "name": "Sanjay Srivastava",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Oregon"
+    },
+    {
+      "name": "Steven Stanton",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Duke University"
+    },
+    {
+      "name": "Angelina Sutin",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Florida State University"
+    },
+    {
+      "name": "Kate Sweeny",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of California Riverside"
+    },
+    {
+      "name": "Jennifer Tackett",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Houston"
+    },
+    {
+      "name": "Antonio Terracciano",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Florida State University"
+    },
+    {
+      "name": "David D. Vachon",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "McGill University"
+    },
+    {
+      "name": "Matthew Vess",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Texas A&M University"
+    },
+    {
+      "name": "Colin E. Vize",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Purdue University"
+    },
+    {
+      "name": "Jan Wacker",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Hamburg"
+    },
+    {
+      "name": "Sarah Ward",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Illinois Urbana-Champaign Gies College of Business"
+    },
+    {
+      "name": "Ashley Watts",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Missouri"
+    },
+    {
+      "name": "Stephen West",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Arizona State University"
+    },
+    {
+      "name": "Thomas A. Widiger",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Kentucky"
+    },
+    {
+      "name": "Dustin Wood",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Alabama"
+    },
+    {
+      "name": "Aidan Wright",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Pittsburgh"
+    },
+    {
+      "name": "Vergil Zeigler-Hill",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Southern Mississippi"
+    },
+    {
+      "name": "Hong (Vivian) Zhang",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Nanjing University"
+    }
+  ],
+  "excluded": {}
+}

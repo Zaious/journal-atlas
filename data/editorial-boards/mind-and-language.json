@@ -1,0 +1,267 @@
+{
+  "venue": "mind-and-language",
+  "title": "Mind & Language",
+  "board_url": "https://onlinelibrary.wiley.com/page/journal/14680017/homepage/editorialboard.html",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Gregory Currie",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of York"
+    },
+    {
+      "name": "Sarah Beck",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University of Birmingham"
+    },
+    {
+      "name": "Richard Breheny",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Stephen Butterfill",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University of Warwick"
+    },
+    {
+      "name": "Stephen Fleming",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Samuel Guttenplan",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "Birkbeck, University of London"
+    },
+    {
+      "name": "Nat Hansen",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University of Reading"
+    },
+    {
+      "name": "Guy Longworth",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "Warwick University"
+    },
+    {
+      "name": "Matan Mazor",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University of Oxford"
+    },
+    {
+      "name": "Paul Noordhof",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University of York"
+    },
+    {
+      "name": "Louise Richardson",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University of York"
+    },
+    {
+      "name": "Natalia Waights Hickman",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University of Oxford"
+    },
+    {
+      "name": "Deirdre Wilson",
+      "role": "Editors",
+      "role_class": "editor",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Kent Bach",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "San Francisco State University"
+    },
+    {
+      "name": "Tim Bayne",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Monash University"
+    },
+    {
+      "name": "Peter Carruthers",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Maryland"
+    },
+    {
+      "name": "Max Coltheart",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Macquarie University"
+    },
+    {
+      "name": "Ernest Lepore",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Rutgers University"
+    },
+    {
+      "name": "Alan Leslie",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Rutgers University"
+    },
+    {
+      "name": "Ian Phillips",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "John Hopkins University"
+    },
+    {
+      "name": "R. Berwick",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "MIT"
+    },
+    {
+      "name": "N. Block",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "NYU"
+    },
+    {
+      "name": "T. Burge",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "UCLA"
+    },
+    {
+      "name": "N. Chomsky",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "MIT"
+    },
+    {
+      "name": "E. V. Clark",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "H. H. Clark",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "R. Cummins",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of California, Davis"
+    },
+    {
+      "name": "M. Davies",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Oxford University"
+    },
+    {
+      "name": "F. Happé",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Kings College London"
+    },
+    {
+      "name": "R. Kempson",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "King's College"
+    },
+    {
+      "name": "M. Matthen",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "C. Peacocke",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Columbia University"
+    },
+    {
+      "name": "J. Perry",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Z. Pylyshyn",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Rutgers University"
+    },
+    {
+      "name": "F. Recanati",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Institut Jean Nicod"
+    },
+    {
+      "name": "S. Schiffer",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "NYU"
+    },
+    {
+      "name": "M. Shatz",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Michigan"
+    },
+    {
+      "name": "D. Sperber",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Institut Jean Nicod"
+    },
+    {
+      "name": "R. Stalnaker",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "MIT"
+    },
+    {
+      "name": "S. P. Stich",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Rutgers University"
+    },
+    {
+      "name": "E. R. Valentine",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Royal Holloway, University of London"
+    },
+    {
+      "name": "F. de Vignemont",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Institut Jean Nicod"
+    },
+    {
+      "name": "W. Wu",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Carnegie Mellon University"
+    }
+  ],
+  "excluded": {}
+}

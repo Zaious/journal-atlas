@@ -1,0 +1,4 @@
+{
+  "about": "Hand-reviewed same-person merges for listings the automatic rule cannot join (different spelling, nickname, initials, a move between institutions). Each alias names the listings by venue and name exactly as written in the venue file, and says what proves they are one person (a matching ORCID, or a source a reviewer checked). Uncertain pairs stay out; see UNRESOLVED.md.",
+  "aliases": []
+}

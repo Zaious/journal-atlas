@@ -5,6 +5,7 @@ on:
     paths:
       - 'skills/journal-atlas/**'
       - 'research-inbox/**'
+      - 'data/editorial-boards/**'
       - 'demo/**'
       - '.github/workflows/validate.yml'
   # A pull request opened by a workflow with the built-in GITHUB_TOKEN does not
@@ -19,6 +20,7 @@ on:
     paths:
       - 'skills/journal-atlas/**'
       - 'research-inbox/**'
+      - 'data/editorial-boards/**'
       - 'demo/**'
 
 jobs:
@@ -41,6 +43,9 @@ jobs:
         run: |
           cd skills/journal-atlas
           python scripts/validate_structure.py
+
+      - name: Editorial boards (schema, no personal contact data, index current)
+        run: python skills/journal-atlas/scripts/validate_boards.py
 
       - name: Validation summary (JSON, for tooling)
         if: always()

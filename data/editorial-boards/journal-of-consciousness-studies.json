@@ -1,0 +1,204 @@
+{
+  "venue": "journal-of-consciousness-studies",
+  "title": "Journal of Consciousness Studies",
+  "board_url": "https://www.imprint.co.uk/product/jcs/",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Valerie Gray Hardcastle",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "Northern Kentucky University"
+    },
+    {
+      "name": "Graham Horswell",
+      "role": "Managing Editor (address for submissions)",
+      "role_class": "editor",
+      "affiliation": null
+    },
+    {
+      "name": "David R. Gruber",
+      "role": "Book Reviews Editor (address for books for review)",
+      "role_class": "editor",
+      "affiliation": "University of Nevada, Las Vegas"
+    },
+    {
+      "name": "Logan Trujillo",
+      "role": "Associate Editor",
+      "role_class": "associate-editor",
+      "affiliation": null
+    },
+    {
+      "name": "Patrick Lewtas",
+      "role": "Associate Editor",
+      "role_class": "associate-editor",
+      "affiliation": null
+    },
+    {
+      "name": "Bernard J. Baars",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Neurosciences Institute"
+    },
+    {
+      "name": "Robert Bishop",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Wheaton College"
+    },
+    {
+      "name": "Melanie Boly",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Wisconsin"
+    },
+    {
+      "name": "Sean Carroll",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Johns Hopkins"
+    },
+    {
+      "name": "David Chalmers",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "New York University"
+    },
+    {
+      "name": "Karl Friston",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "UCL"
+    },
+    {
+      "name": "Philip Goff",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Durham University"
+    },
+    {
+      "name": "Stuart Hameroff",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Arizona"
+    },
+    {
+      "name": "Nicholas Humphrey",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "London School of Economics"
+    },
+    {
+      "name": "Robert Kentridge",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Durham"
+    },
+    {
+      "name": "Christof Koch",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Allen Institute"
+    },
+    {
+      "name": "George Lakoff",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "UC Berkeley"
+    },
+    {
+      "name": "Philip Merikle",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Alva Noë",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "UC Berkeley"
+    },
+    {
+      "name": "Roger Penrose",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Oxford University"
+    },
+    {
+      "name": "Paavo Pylkkänen",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Universities of Helsinki & Skövde"
+    },
+    {
+      "name": "Vasudevi Reddy",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Portsmouth"
+    },
+    {
+      "name": "Geraint Rees",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Institute of Cognitive Neuroscience"
+    },
+    {
+      "name": "Eleanor Rosch",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "UC Berkeley"
+    },
+    {
+      "name": "David Rosenthal",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "CUNY"
+    },
+    {
+      "name": "Carlo Rovelli",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "AMU University"
+    },
+    {
+      "name": "Eric Schwitzgebel",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "UC Riverside"
+    },
+    {
+      "name": "Evan Thompson",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of British Columbia"
+    },
+    {
+      "name": "Max Velmans",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Goldsmiths"
+    },
+    {
+      "name": "Roger Walsh",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "UC Irvine"
+    },
+    {
+      "name": "Joshua Weisberg",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Houston"
+    },
+    {
+      "name": "Arthur Zajonc",
+      "role": "Editorial Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Amherst College"
+    }
+  ],
+  "excluded": {
+    "deceased": 2,
+    "past_or_former": 3
+  }
+}

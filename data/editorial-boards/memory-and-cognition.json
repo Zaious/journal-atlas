@@ -1,0 +1,393 @@
+{
+  "venue": "memory-and-cognition",
+  "title": "Memory & Cognition",
+  "board_url": "https://link.springer.com/journal/13421/editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Bennett L. Schwartz",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "Florida International University"
+    },
+    {
+      "name": "Sarah Barber",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Georgia State University"
+    },
+    {
+      "name": "Dana Basnight-Brown",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "United States International University Africa"
+    },
+    {
+      "name": "Jennifer Coane",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Colby College"
+    },
+    {
+      "name": "Scott Fraundorf",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Pittsburgh"
+    },
+    {
+      "name": "Sebastian Horn",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Zurich"
+    },
+    {
+      "name": "Yoonhee Jang",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Montana"
+    },
+    {
+      "name": "Steve Majerus",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Liège"
+    },
+    {
+      "name": "Zehra Peynircioğlu",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "American University"
+    },
+    {
+      "name": "Monika Undorf",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Technische Universität Darmstadt"
+    },
+    {
+      "name": "Chris Wahlheim",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of North Carolina at Greensboro"
+    },
+    {
+      "name": "Magdalena (Lena) Abel",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Regensburg"
+    },
+    {
+      "name": "Jason Arndt",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Middlebury College"
+    },
+    {
+      "name": "Heather Bailey",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Kansas State University"
+    },
+    {
+      "name": "Alexander Barnett",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Thackery Brown",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Georgia Institute of Technology"
+    },
+    {
+      "name": "John Bulevich",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Stockton University"
+    },
+    {
+      "name": "Hui Chen",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Zhejiang University"
+    },
+    {
+      "name": "Neil Cohn",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Tilburg University"
+    },
+    {
+      "name": "Scott Cole",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "York St John University"
+    },
+    {
+      "name": "Antonietta Curci",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Bari Aldo Moro"
+    },
+    {
+      "name": "Chad S. Dodson",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Virginia"
+    },
+    {
+      "name": "Ullrich Ecker",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Western Australia"
+    },
+    {
+      "name": "Emily Elliott",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Louisiana State University"
+    },
+    {
+      "name": "Simon Farrell",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Western Australia"
+    },
+    {
+      "name": "Keisuke Fukuda",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Toronto Mississauga"
+    },
+    {
+      "name": "Lisa Geraci",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Massachusetts Lowell"
+    },
+    {
+      "name": "Sami Gülgöz",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Koç University"
+    },
+    {
+      "name": "James A. Hampton",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "City St George's, University of London"
+    },
+    {
+      "name": "Celia Harris",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Macquarie University"
+    },
+    {
+      "name": "Alice F. Healy",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Colorado Boulder"
+    },
+    {
+      "name": "Douglas L. Hintzman",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Oregon"
+    },
+    {
+      "name": "William E. Hockley",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Wilfrid Laurier University"
+    },
+    {
+      "name": "Francesco Ianì",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Turin"
+    },
+    {
+      "name": "Alan Kersten",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Florida Atlantic University"
+    },
+    {
+      "name": "Nate Kornell",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Williams College"
+    },
+    {
+      "name": "Beatrice Kuhlmann",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Mannheim"
+    },
+    {
+      "name": "Karlos Luna",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Universidad Nacional de Colombia"
+    },
+    {
+      "name": "Ivan Mangiulli",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Bari Aldo Moro"
+    },
+    {
+      "name": "François Maquestiaux",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Université Bourgogne Franche-Comté"
+    },
+    {
+      "name": "Henry Markovits",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Université de Montréal"
+    },
+    {
+      "name": "Dewi Maulina",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Indonesia"
+    },
+    {
+      "name": "Dawn McBride",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Illinois State University"
+    },
+    {
+      "name": "Meredith Minear",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Wyoming"
+    },
+    {
+      "name": "Candice Morey",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Cardiff University"
+    },
+    {
+      "name": "Kristi S. Multhaup",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Davidson College"
+    },
+    {
+      "name": "Dylan Murphy",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of California, Riverside"
+    },
+    {
+      "name": "Ian Neath",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Memorial University of Newfoundland"
+    },
+    {
+      "name": "Steven C. Pan",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Bernhard Pastötter",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Technology Nuremberg"
+    },
+    {
+      "name": "Sean Polyn",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Vanderbilt University"
+    },
+    {
+      "name": "Vencislav Popov",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Zurich"
+    },
+    {
+      "name": "Zachariah Reagh",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Washington University in St. Louis"
+    },
+    {
+      "name": "Jean Saint-Aubin",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Université de Moncton"
+    },
+    {
+      "name": "Jill Shelton",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Tennessee at Chattanooga"
+    },
+    {
+      "name": "Karl Szpunar",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Toronto Metropolitan University"
+    },
+    {
+      "name": "Catherine Thevenot",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "University of Lausanne"
+    },
+    {
+      "name": "Ayanna Thomas",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Tufts University"
+    },
+    {
+      "name": "Chi-Shing Tse",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Chinese University of Hong Kong"
+    },
+    {
+      "name": "Jianqin Wang",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Fudan University"
+    },
+    {
+      "name": "Amber Witherby",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Creighton University"
+    },
+    {
+      "name": "Veronica Yan",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "The University of Texas at Austin"
+    },
+    {
+      "name": "Christina Zepeda",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Vanderbilt University’s Peabody College"
+    },
+    {
+      "name": "Chu Zhou",
+      "role": "Consulting Editors",
+      "role_class": "board",
+      "affiliation": "Fudan University"
+    }
+  ],
+  "excluded": {}
+}
