@@ -105,7 +105,14 @@ const firstOfTier = new Map();
 for (const [, path, tier] of index.text.matchAll(/<a href="(\/journals\/[a-z0-9-]+\/)">[^<]*<\/a> <span class="entry-tier">([^<]+)<\/span>/g)) {
   if (!firstOfTier.has(tier)) firstOfTier.set(tier, path);
 }
-check("/journals/ lists entries of every tier", ["Sourced", "AI-Researched", "Estimated"].every((t) => firstOfTier.has(t)), [...firstOfTier.keys()].join(", "));
+// Every tier the corpus still has must be listed. Estimated is required only
+// while the API reports any (the last ones moved to AI-Researched 2026-12-19).
+let tierCounts = null;
+try {
+  tierCounts = JSON.parse((await get(api + "/api/coverage")).text).tiers;
+} catch {}
+const wantTiers = ["Sourced", "AI-Researched", ...(tierCounts?.tier2 === 0 ? [] : ["Estimated"])];
+check("/journals/ lists entries of every tier the corpus has", wantTiers.every((t) => firstOfTier.has(t)), `want ${wantTiers.join(", ")}; got ${[...firstOfTier.keys()].join(", ")}`);
 for (const [tier, path] of firstOfTier) {
   const { r, text } = await get(base + path);
   const robots = text.match(/<meta name="robots" content="([^"]*)"/)?.[1] ?? "";
