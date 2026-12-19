@@ -17,13 +17,15 @@
 | **Venue type** | Conference |
 | **Publisher** | Association for Computing Machinery (ACM) |
 | **ISSN (Print)** | *(N/A — conference proceedings)* |
-| **ISSN (Online)** | 2573-0142 (Proceedings of the ACM on Human-Computer Interaction, where CSCW papers are published) ([source](https://dl.acm.org/journal/pacmhci), read 2026-12-18) |
-| **Series ID** | Published as PACMHCI: CSCW issues (2017+); ISSN 2573-0142 |
+| **ISSN (Online)** | *(N/A — conference; papers are published in PACM HCI, see the journal entry)* |
+| **Series ID** | Papers are published in PACM HCI (Proceedings of the ACM on Human-Computer Interaction), CSCW track ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
 | **Founded** | 1986 |
 | **URL** | https://cscw.acm.org/ |
 | **Author / Submission Guidelines** | https://cscw.acm.org/2026/submission/papers.html |
 | **Society / Association** | ACM SIGCHI |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
+
+> **Cross-reference**: the main entry for CSCW is the journal entry [PACM HCI — CSCW](../../hci/acm-pacm-cscw.md). CSCW papers are published in PACM HCI (Proceedings of the ACM on Human-Computer Interaction), CSCW track, so review, acceptance, open access, AI policy and format facts are kept there; this page keeps only the conference's own facts: deadlines and review cycle, rebuttal, dates and venue ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18).
 
 ---
 
@@ -35,10 +37,10 @@
 |--------|-------|------|
 | **Impact Factor** | *(N/A — conferences)* | |
 | **5-Year IF** | *(N/A — conferences)* | |
-| **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
+| **h-index** | *(pending)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | 30.5% (computed from 194 accepted of 637 complete submissions: 42 after round 1, 152 after round 2; CSCW 2026, May 2025 cycle) ([source](https://cscw.acm.org/2026/blog/finaldecisions.html), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(varies by year)* | |
+| **Acceptance Rate** | *(see the PACM HCI — CSCW journal entry)* | |
+| **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
 ### Review Cycle Time
@@ -46,17 +48,17 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
-| **Time to first review** | *(see Submission Cycle)* | |
+| **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | *(pending)* | |
-| **Time to publication (after acceptance)** | ~6 weeks after R&R decision (camera-ready) | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | Annual (per conference cycle) |
-| **Articles per year (approx.)** | *(varies; check proceedings)* |
-| **Special issues?** | Workshop / Doctoral Symposium / Late-Breaking Work tracks adjacent |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | *(pending)* |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -66,11 +68,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous review; two-round process (CSCW 2026 cycle): revise-and-resubmit papers are evaluated by the same senior PC member, PC member and two external reviewers ([source](https://cscw.acm.org/2026/blog/finaldecisions.html); [source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
-| **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
-| **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
-| **Typical R+R rounds** | Multi-round R&R within submission cycle (closer to journal model) |
-| **Reviewer recommendations** | *(varies; some conferences allow author-suggested reviewers)* |
+| **Type** | *(see the PACM HCI — CSCW journal entry)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -79,25 +81,25 @@
 | **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | The PACM HCI/CSCW track follows ACM's policy on authorship and the use of AI ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
-| **Source URL** | https://dl.acm.org/journal/pacmhci/tracks/cscw |
+| **Summary** | *(see the PACM HCI — CSCW journal entry)* |
+| **Source URL** | *(pending)* |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (typical) | arXiv preprints common in ML/NLP/CV |
-| Under review | Varies | Conferences typically permit; some require anonymization of preprint identity |
-| Post-acceptance (AAM) | Yes | Camera-ready posted to ACM DL / ACL Anthology / PMLR / arXiv |
-| Version of Record | Open access via proceedings | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(varies; ACM Open Access ~$700-2500 per paper)* |
-| **Read & Publish agreements** | ACM TAP agreements with universities |
+| **Model** | *(see the PACM HCI — CSCW journal entry)* |
+| **APC (if OA chosen)** | *(see the PACM HCI — CSCW journal entry)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +109,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
-| **Word limit** | No formal cap: papers shorter than 5,000 words or longer than 12,000 words get additional scrutiny (PACM HCI/CSCW track) ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
-| **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
-| **Abstract limit** | *(per conference; typically 150-300 words)* |
-| **Reference limit** | None (unlimited references) |
-| **Supplementary material** | Allowed |
-| **Figure/Table limits** | *(no formal limit, count toward page budget)* |
+| **Article types accepted** | *(pending)* |
+| **Word limit** | *(see the PACM HCI — CSCW journal entry)* |
+| **Word limit negotiability** | *(pending)* |
+| **Abstract limit** | *(pending)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -125,15 +127,15 @@
 
 | Topic | Approximate share |
 |-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| *(pending)* | |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | Empirical-dominant (most HCI conferences) |
-| **Quantitative vs. Qualitative** | Quantitative-dominant; qualitative welcomed in HCI |
-| **Cross-disciplinary openness** | High within HCI community boundaries |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -195,42 +197,40 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | Rolling: PACM HCI/CSCW accepts submissions at any time (CSCW 2027 onwards); the last fixed cycle, CSCW 2026, took new submissions on 14 May 2025 ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw); [source](https://cscw.acm.org/2026/papers.html), read 2026-12-18) |
-| **Acceptance rate (recent year)** | 30.5% (computed from 194 accepted of 637 complete submissions, CSCW 2026) ([source](https://cscw.acm.org/2026/blog/finaldecisions.html), read 2026-12-19) |
-| **Notification timeline** | ~12-16 weeks per cycle |
-| **Camera-ready deadline** | ~6 weeks after R&R decision |
+| **Acceptance rate (recent year)** | *(see the PACM HCI — CSCW journal entry)* |
+| **Notification timeline** | *(pending)* |
+| **Camera-ready deadline** | *(pending)* |
 | **Rebuttal allowed?** | *(pending)* |
-
-> **CSCW 2026 review-cycle outcomes (May 2025 cycle)**, from the conference's own blog: 637 complete submissions (stated in the [first-round decisions post](https://cscw.acm.org/2026/blog/firstrounddecisions.html) and as the grand total in Table 3 of the [final decisions post](https://cscw.acm.org/2026/blog/finaldecisions.html)); 194 accepted, 42 after round 1 and 152 after round 2 (final decisions post, Table 3), so 30.5% accepted, computed. The posts disagree on some interim counts (the revise-and-resubmit count and the round-1 conditional accepts differ between the [second-round decisions post](https://cscw.acm.org/2026/blog/secondrounddecisions.html) and the final post, and one cell of the final post's Table 3 disagrees with its Table 4), so those counts are not used. Read 2026-12-19.
 
 ### Program Committee
 
 | Aspect | Detail |
 |--------|--------|
-| **PC Structure** | Editor model: AEs (Associate Editors) + reviewers; community-elected EiCs |
-| **Track / Subcommittee structure** | Topic areas: Algorithmic Systems / Civic Technology / Crowdwork / Education / Health / Online Communities / Privacy / etc. |
-| **Reviewer count per paper** | A senior PC member, a PC member and two external reviewers (CSCW 2026, revise-and-resubmit round) ([source](https://cscw.acm.org/2026/blog/finaldecisions.html), read 2026-12-18) |
-| **Meta-review process** | AE writes recommendation; EiC makes final decision |
+| **PC Structure** | *(pending)* |
+| **Track / Subcommittee structure** | *(pending)* |
+| **Reviewer count per paper** | *(see the PACM HCI — CSCW journal entry)* |
+| **Meta-review process** | *(pending)* |
 
 ### Submission Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | *(stated in words: see Format > Word limit)* |
-| **Page limit (camera-ready)** | No strict limit |
-| **Format requirements** | ACM single-column PACMHCI template |
-| **Supplementary material** | Allowed |
-| **Code / data sharing requirement** | Encouraged |
-| **Anonymous submission** | Yes (double-blind) |
+| **Page limit (submission)** | *(see the PACM HCI — CSCW journal entry)* |
+| **Page limit (camera-ready)** | *(pending)* |
+| **Format requirements** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Code / data sharing requirement** | *(pending)* |
+| **Anonymous submission** | *(pending)* |
 
 ### Review Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Anonymous: submissions must have authors' names and affiliations removed (PACM HCI/CSCW track) ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
-| **Author response (rebuttal)** | Full R&R cycle (not 5000-character format) |
-| **Discussion phase** | Yes — reviewer + AE discussion + R&R loop |
-| **Re-submission policy** | Revise-and-Resubmit (R&R) cycle within submission window |
-| **Multiple rounds** | Multi-round R&R within submission cycle (closer to journal model) |
+| **Anonymization** | *(see the PACM HCI — CSCW journal entry)* |
+| **Author response (rebuttal)** | *(pending)* |
+| **Discussion phase** | *(pending)* |
+| **Re-submission policy** | *(pending)* |
+| **Multiple rounds** | *(pending)* |
 
 ### Conference Calendar (recent + upcoming)
 
@@ -273,3 +273,4 @@
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-19 | Turned into a cross-reference (batch 10): the journal entry PACM HCI — CSCW (hci/acm-pacm-cscw) is the main entry. This page keeps the conference's deadlines and review cycle, rebuttal, dates and venue and links to the journal entry for review, acceptance, open access, AI policy and format; the review-cycle outcomes note stays in the journal entry, and the family-level text left in other cells is set pending. | AI-assisted (maintainer-directed) |

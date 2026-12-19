@@ -27,6 +27,8 @@
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S177586587 |
 
+> **Conference**: ECSCW journal-track papers are published in this journal; the conference's cycle and venue are in the [ECSCW entry](../conferences/hci/ecscw.md).
+
 ---
 
 ## Metrics
@@ -267,3 +269,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-19 | Added a link to the new ECSCW conference entry, whose journal-track papers are published here (batch 10). | AI-assisted (maintainer-directed) |

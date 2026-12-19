@@ -24,6 +24,8 @@
 | **Society / Association** | ACM SIGCHI / SIGMOBILE |
 | **Editorial Board Location** | International (rotating editors) |
 
+> **Conference**: UbiComp/ISWC main-track papers are published as IMWUT articles; the conference's cycle, its ISWC Notes & Briefs and its venue are in the [UbiComp/ISWC entry](../conferences/hci/acm-ubicomp.md).
+
 ---
 
 ## Metrics
@@ -260,3 +262,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from ACM SIGCHI conference family conventions (CHI / CSCW / UbiComp norms applied in proceedings-journal format). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-19 | Added a link to the new UbiComp/ISWC conference entry, whose main-track papers are published here (batch 10). | AI-assisted (maintainer-directed) |
