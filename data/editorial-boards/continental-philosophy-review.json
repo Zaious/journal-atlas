@@ -1,0 +1,251 @@
+{
+  "venue": "continental-philosophy-review",
+  "title": "Continental Philosophy Review",
+  "board_url": "https://link.springer.com/journal/11007/editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Anthony J. Steinbock",
+      "role": "Editor in Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "Stony Brook University"
+    },
+    {
+      "name": "Robert C. Scharff",
+      "role": "Associate Editor",
+      "role_class": "associate-editor",
+      "affiliation": "University of New Hampshire"
+    },
+    {
+      "name": "Joseph Lemelin",
+      "role": "Book Review Editors - United States",
+      "role_class": "editor",
+      "affiliation": "Stony Brook University"
+    },
+    {
+      "name": "Claude Romano",
+      "role": "Book Review Editors - International",
+      "role_class": "editor",
+      "affiliation": "Sorbonne Université"
+    },
+    {
+      "name": "Andreea Smaranda Aldea",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "DePaul University"
+    },
+    {
+      "name": "Amy Allen",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Pennsylvania State University"
+    },
+    {
+      "name": "Ellie Anderson",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Pomona College"
+    },
+    {
+      "name": "Jeffery Bloechl",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Boston College"
+    },
+    {
+      "name": "Robert Crease",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Stony Brook University"
+    },
+    {
+      "name": "Steven Crowell",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Rice University"
+    },
+    {
+      "name": "Daniel Dahlstrom",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Boston University"
+    },
+    {
+      "name": "John Drummond",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Fordham University"
+    },
+    {
+      "name": "Lewis Gordon",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "University of Connecticut"
+    },
+    {
+      "name": "Christina M. Gschwandtner",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Fordham University"
+    },
+    {
+      "name": "Sara Heinämaa",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "University of Jyväskylä"
+    },
+    {
+      "name": "Adrian Johnston",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "University of New Mexico"
+    },
+    {
+      "name": "Sophie Loidolt",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Technische Universität Darmstadt"
+    },
+    {
+      "name": "David Morris",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Concordia University"
+    },
+    {
+      "name": "Johanna Oksala",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "University of Helsinki"
+    },
+    {
+      "name": "Delia Popa",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Villanova University"
+    },
+    {
+      "name": "Ignacio Quepons",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Universidad Veracruzana"
+    },
+    {
+      "name": "Antonio Zirion Quijano",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Universidad Nacional Autónoma de México"
+    },
+    {
+      "name": "James Risser",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Seattle University"
+    },
+    {
+      "name": "Claudia Serban",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Université Toulouse - Jean Jaurès"
+    },
+    {
+      "name": "Cynthia Willett",
+      "role": "Advisory Editorial Board",
+      "role_class": "advisory",
+      "affiliation": "Emory University"
+    },
+    {
+      "name": "Linda Alcoff",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "City University of New York"
+    },
+    {
+      "name": "John Caputo",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Syracuse University"
+    },
+    {
+      "name": "Edward S. Casey",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Stony Brook University"
+    },
+    {
+      "name": "Raphael Celis",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Lausanne"
+    },
+    {
+      "name": "Françoise Dastur",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Université Côte d'Azur"
+    },
+    {
+      "name": "Bernard Dauenhauer",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Georgia"
+    },
+    {
+      "name": "Natalie Depraz",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Université de Rouen Normandie"
+    },
+    {
+      "name": "Anibal Fornari",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Pontificia Universidad Católica Argentina"
+    },
+    {
+      "name": "Nam-In Lee",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Seoul National University"
+    },
+    {
+      "name": "William McBride",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Purdue University West Lafayette"
+    },
+    {
+      "name": "Junichi Murata",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of Tokyo"
+    },
+    {
+      "name": "Liangkang Ni",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Sun Yat-sen University"
+    },
+    {
+      "name": "Adriaan Peperzak",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Loyola University Chicago"
+    },
+    {
+      "name": "Toru Tani",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Ritsumeikan University"
+    },
+    {
+      "name": "Dan Zahavi",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Copenhagen"
+    }
+  ],
+  "excluded": {
+    "deceased": 5
+  }
+}

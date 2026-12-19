@@ -1,0 +1,363 @@
+{
+  "venue": "consciousness-and-cognition",
+  "title": "Consciousness and Cognition",
+  "board_url": "https://www.sciencedirect.com/journal/consciousness-and-cognition/about/editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Antti Revonsuo",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of Turku"
+    },
+    {
+      "name": "Timo Stein",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of Amsterdam"
+    },
+    {
+      "name": "Stephanie Goodhew",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "Australian National University"
+    },
+    {
+      "name": "Talis Bachmann",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Tartu Institute of Psychology"
+    },
+    {
+      "name": "Gregory Francis",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Purdue University"
+    },
+    {
+      "name": "Timothy Joseph Lane",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Academia Sinica"
+    },
+    {
+      "name": "Renzo Lanfranco",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Karolinska Institutet"
+    },
+    {
+      "name": "Devin Terhune",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "King's College London"
+    },
+    {
+      "name": "Jackie Andrade",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Plymouth School of Psychology"
+    },
+    {
+      "name": "John Bargh",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Yale University"
+    },
+    {
+      "name": "Arthur L. Blumenthal",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Berkeley College - New York City Campus"
+    },
+    {
+      "name": "Deborah Burke",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Pomona College"
+    },
+    {
+      "name": "Niko Busch",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Münster"
+    },
+    {
+      "name": "David Chalmers",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "New York University"
+    },
+    {
+      "name": "Richard J. Davidson",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Wisconsin-Madison"
+    },
+    {
+      "name": "Andreas Engel",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Hamburg"
+    },
+    {
+      "name": "Matthew Hugh Erdelyi",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The City University of New York"
+    },
+    {
+      "name": "Owen Flanagan",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Duke University"
+    },
+    {
+      "name": "Karl Friston",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Michael S. Gazzaniga",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Santa Barbara"
+    },
+    {
+      "name": "Bradley Gibson",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Notre Dame"
+    },
+    {
+      "name": "Anthony G. Greenwald",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Washington"
+    },
+    {
+      "name": "Stevan Harnad",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Southampton"
+    },
+    {
+      "name": "John-Dylan Haynes",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Humboldt University"
+    },
+    {
+      "name": "Guido Hesselmann",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Psychological College Berlin"
+    },
+    {
+      "name": "Steve Hillyard",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California San Diego"
+    },
+    {
+      "name": "Yi Jiang",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Chinese Academy of Sciences"
+    },
+    {
+      "name": "John F. Kihlstrom",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Berkeley"
+    },
+    {
+      "name": "Christof Koch",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Allen Institute for Brain Science"
+    },
+    {
+      "name": "Stephen M. Kosslyn",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Active Learning Sciences Inc"
+    },
+    {
+      "name": "David LaBerge",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Irvine"
+    },
+    {
+      "name": "Stephen LaBerge",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Bard College - Simon's Rock Campus"
+    },
+    {
+      "name": "Donald Mackay",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Los Angeles"
+    },
+    {
+      "name": "Alexander Maier",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Vanderbilt University"
+    },
+    {
+      "name": "Bruce Mangan",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Berkeley"
+    },
+    {
+      "name": "Anthony Marcel",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "UK Research and Innovation Medical Research Council"
+    },
+    {
+      "name": "Hazel R. Markus",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Lucia Melloni",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Max-Planck-Institute for Brain Research"
+    },
+    {
+      "name": "Thomas Metzinger",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Johannes Gutenberg University Mainz"
+    },
+    {
+      "name": "Jeffrey O. Miller",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Otago"
+    },
+    {
+      "name": "Cathleen Moore",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of Iowa"
+    },
+    {
+      "name": "W. Trammell Neill",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University at Albany"
+    },
+    {
+      "name": "John Pani",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Louisville"
+    },
+    {
+      "name": "Ernst Poeppel",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "LMU Munich"
+    },
+    {
+      "name": "William Prinzmetal",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Berkeley"
+    },
+    {
+      "name": "Arthur Reber",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The University of British Columbia"
+    },
+    {
+      "name": "Eyal Reingold",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "David M. Rosenthal",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "The City University of New York"
+    },
+    {
+      "name": "Daniel Schacter",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Harvard University"
+    },
+    {
+      "name": "Brian Scholl",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Yale University"
+    },
+    {
+      "name": "H. Steven Scholte",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Amsterdam"
+    },
+    {
+      "name": "Jonathan W. Schooler",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California Santa Barbara"
+    },
+    {
+      "name": "Tim Shallice",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Petra Stoerig",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Heinrich Heine University Düsseldorf"
+    },
+    {
+      "name": "Durk Talsma",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Ghent University"
+    },
+    {
+      "name": "Giulio Tononi",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Wisconsin-Madison"
+    },
+    {
+      "name": "Naotsugu Tsuchiya",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Monash University"
+    },
+    {
+      "name": "Rufin VanRullen",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Brain and Cognition Research Centre"
+    },
+    {
+      "name": "Charles Yingling",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Stanford University"
+    }
+  ],
+  "excluded": {}
+}

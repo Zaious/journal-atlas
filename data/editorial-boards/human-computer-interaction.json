@@ -1,0 +1,233 @@
+{
+  "venue": "human-computer-interaction",
+  "title": "Human-Computer Interaction (Journal)",
+  "board_url": "https://www.tandfonline.com/journals/hhci20/about-this-journal#editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Steve Whittaker",
+      "role": "Editor",
+      "role_class": "editor",
+      "affiliation": "University of California, Santa Cruz"
+    },
+    {
+      "name": "Scott Carter",
+      "role": "Administrative Editor",
+      "role_class": "other",
+      "affiliation": "Toyota Research Institute"
+    },
+    {
+      "name": "Nadia Berthouze",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Susanne Bødker",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Aarhus University"
+    },
+    {
+      "name": "Margot Brereton",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Queensland University of Technology"
+    },
+    {
+      "name": "John M. Carroll",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Pennsylvania State University"
+    },
+    {
+      "name": "Laura Dabbish",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Carnegie Mellon University"
+    },
+    {
+      "name": "Munmun De Choudhury",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Georgia Tech"
+    },
+    {
+      "name": "Magy Seif El-Nasr",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of California, Santa Cruz"
+    },
+    {
+      "name": "Susan Fussell",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Cornell University"
+    },
+    {
+      "name": "Darren Gergle",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Elisa Giaccardi",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "TU Delft"
+    },
+    {
+      "name": "Casper Harteveld",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Northeastern University"
+    },
+    {
+      "name": "Kasper Hornbæk",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Copenhagen"
+    },
+    {
+      "name": "Robert J. K. Jacob",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Tufts University"
+    },
+    {
+      "name": "Malte F. Jung",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Cornell University"
+    },
+    {
+      "name": "Niki Kittur",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Carnegie Mellon University"
+    },
+    {
+      "name": "Bart Knijnenburg",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Clemson University"
+    },
+    {
+      "name": "Andrew Kun",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of New Hampshire"
+    },
+    {
+      "name": "Cliff Lampe",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Michigan"
+    },
+    {
+      "name": "Min Kyung Lee",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Texas at Austin"
+    },
+    {
+      "name": "Clayton Lewis",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Colorado Boulder"
+    },
+    {
+      "name": "Youn-kyung Lim",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Korea Advanced Institute of Science and Technology"
+    },
+    {
+      "name": "Gloria Mark",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of California, Irvine"
+    },
+    {
+      "name": "Bilge Mutlu",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Wisconsin-Madison"
+    },
+    {
+      "name": "Carman Neustaedter",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Simon Fraser University"
+    },
+    {
+      "name": "Donald A. Norman",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Nielsen Norman Group"
+    },
+    {
+      "name": "Sharon Oviatt",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Incaa Designs"
+    },
+    {
+      "name": "Leysia Palen",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Colorado Boulder"
+    },
+    {
+      "name": "Amon Rapp",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Torino"
+    },
+    {
+      "name": "Yvonne Rogers",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Corina Sas",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Lancaster University"
+    },
+    {
+      "name": "Abigail Sellen",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Microsoft Research"
+    },
+    {
+      "name": "Lucy Suchman",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Lancaster University"
+    },
+    {
+      "name": "Anthony Tang",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Noam Tractinsky",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Ben-Gurion University of the Negev"
+    },
+    {
+      "name": "Shumin Zhai",
+      "role": "Board of Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Google"
+    }
+  ],
+  "excluded": {
+    "past_or_former": 1
+  }
+}

@@ -425,6 +425,15 @@ maintainer chose option A:
   listed at build time from `git log`. Each entry page links to its source file
   on GitHub and to "Suggest a change".
 
+### Editorial boards (pilot data, 2026-12-19)
+
+The maintainer decided to publish the 20-venue editorial-board pilot, listing
+members by name: `data/editorial-boards/` (one JSON file per venue, read
+2026-12-19, plus a generated cross-board `people-index.json`), checked in CI by
+`validate_boards.py`. No email, photo, country or characterization of people is
+recorded; see `data/editorial-boards/README.md`. **The site view is not built
+yet**: no page reads this data so far.
+
 ### Decided not to do
 
 - **IndexNow** (decision 12, 2026-11-23): not done. Crawlers will find the

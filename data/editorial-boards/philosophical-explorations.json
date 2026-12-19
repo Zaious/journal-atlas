@@ -1,0 +1,135 @@
+{
+  "venue": "philosophical-explorations",
+  "title": "Philosophical Explorations",
+  "board_url": "https://www.tandfonline.com/journals/rpex20/about-this-journal#editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Léon de Bruin",
+      "role": "EDITORS-IN-CHIEF",
+      "role_class": "editor-in-chief",
+      "affiliation": "Radboud University"
+    },
+    {
+      "name": "Annemarie Kalis",
+      "role": "EDITORS-IN-CHIEF",
+      "role_class": "editor-in-chief",
+      "affiliation": "Utrecht University"
+    },
+    {
+      "name": "Lieke Asma",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "Munich School of Philosophy"
+    },
+    {
+      "name": "Daphne Brandenburg",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "University of Groningen"
+    },
+    {
+      "name": "Lucy Campbell",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "University of Warwick"
+    },
+    {
+      "name": "Dorothea Debus",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "University of Erlangen"
+    },
+    {
+      "name": "Erasmus Mayr",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "University of Erlangen-Nuremberg"
+    },
+    {
+      "name": "Leonhard Menges",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "University of Salzburg"
+    },
+    {
+      "name": "Miguel Segundo-Ortin",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "University of Murcia"
+    },
+    {
+      "name": "Joshua Shepherd",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "Autonomous University of Barcelona"
+    },
+    {
+      "name": "András Szigeti",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "Linköping University"
+    },
+    {
+      "name": "Mercedes Valmisa",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "Gettysburg College"
+    },
+    {
+      "name": "Hong Yu Wong",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "University of Tübingen"
+    },
+    {
+      "name": "Chi-keung Chang",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "National Taiwan University"
+    },
+    {
+      "name": "Miguel Núñez de Prado Gordillo",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "Granada University"
+    },
+    {
+      "name": "Hannah Altehenger",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "Konstanz University"
+    },
+    {
+      "name": "Lucy Osler",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "University of Exeter"
+    },
+    {
+      "name": "Lucia Neco",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "University of Murcia"
+    },
+    {
+      "name": "Anneli Jefferson",
+      "role": "ASSOCIATE EDITORS",
+      "role_class": "associate-editor",
+      "affiliation": "Cardiff University"
+    },
+    {
+      "name": "Michiel Esseling",
+      "role": "EDITORIAL ASSISTANTS",
+      "role_class": "other",
+      "affiliation": "University of Antwerp"
+    },
+    {
+      "name": "Veronica Fantini",
+      "role": "EDITORIAL ASSISTANTS",
+      "role_class": "other",
+      "affiliation": "University of Bordeaux Montaigne"
+    }
+  ],
+  "excluded": {}
+}

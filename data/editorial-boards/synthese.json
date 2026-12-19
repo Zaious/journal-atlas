@@ -1,0 +1,183 @@
+{
+  "venue": "synthese",
+  "title": "Synthese",
+  "board_url": "https://link.springer.com/journal/11229/editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Otávio Bueno",
+      "role": "Editors-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of Miami"
+    },
+    {
+      "name": "Kristie Miller",
+      "role": "Editors-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "The University of Sydney"
+    },
+    {
+      "name": "Wiebe van der Hoek",
+      "role": "Editors-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of Liverpool"
+    },
+    {
+      "name": "Mark A. Bedau",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Portland State University; Reed College"
+    },
+    {
+      "name": "John Bickle",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Mississippi State University"
+    },
+    {
+      "name": "Giacomo Bonanno",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California, Davis"
+    },
+    {
+      "name": "Raymond Dacey",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Idaho"
+    },
+    {
+      "name": "Hans van Ditmarsch",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Laboratoire Lorrain de Recherche en Informatique et ses Applications"
+    },
+    {
+      "name": "Eli Dresner",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Tel Aviv University"
+    },
+    {
+      "name": "Brigitte Falkenburg",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "TU Dortmund University"
+    },
+    {
+      "name": "Luciano Floridi",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Oxford"
+    },
+    {
+      "name": "Sven Ove Hansson",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "KTH Royal Institute of Technology"
+    },
+    {
+      "name": "Paul Humphreys",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Virginia"
+    },
+    {
+      "name": "Jerome Lang",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Centre National de la Recherche Scientifique; Université Paris Dauphine-PSL"
+    },
+    {
+      "name": "Fenrong Liu",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Tsinghua University"
+    },
+    {
+      "name": "Elisabeth Lloyd",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Indiana University"
+    },
+    {
+      "name": "Paolo Mancosu",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of California, Berkeley"
+    },
+    {
+      "name": "Margaret Morrison",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Duncan Pritchard",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Edinburgh"
+    },
+    {
+      "name": "Robert van Rooij",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Amsterdam"
+    },
+    {
+      "name": "Gabriel Sandu",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Helsinki"
+    },
+    {
+      "name": "Gerhard Schurz",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Heinrich Heine University Düsseldorf"
+    },
+    {
+      "name": "Sonja Smets",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Amsterdam"
+    },
+    {
+      "name": "Lucia Vaina",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Boston University"
+    },
+    {
+      "name": "Achille Varzi",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Columbia University"
+    },
+    {
+      "name": "Gregory Wheeler",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Frankfurt School of Finance & Management"
+    },
+    {
+      "name": "Michael Wooldridge",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Oxford"
+    },
+    {
+      "name": "Philip Matveev",
+      "role": "Managing Editor",
+      "role_class": "editor",
+      "affiliation": "University of Miami"
+    },
+    {
+      "name": "Rasmus Petersen",
+      "role": "Managing Editor",
+      "role_class": "editor",
+      "affiliation": "The University of Sydney"
+    }
+  ],
+  "excluded": {}
+}

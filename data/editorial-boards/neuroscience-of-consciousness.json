@@ -1,0 +1,226 @@
+{
+  "venue": "neuroscience-of-consciousness",
+  "title": "Neuroscience of Consciousness",
+  "board_url": "https://academic.oup.com/nc/pages/Editorial_Board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Thomas Andrillon",
+      "role": "Co-Editor-in-Chiefs",
+      "role_class": "editor-in-chief",
+      "affiliation": "Paris Brain Institute; Monash University",
+      "orcid": "0000-0003-2794-8494"
+    },
+    {
+      "name": "Athena Demertzi",
+      "role": "Co-Editor-in-Chiefs",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of Liège",
+      "orcid": "0000-0001-8021-3759"
+    },
+    {
+      "name": "Benjamin Kozuch",
+      "role": "Deputy Editor",
+      "role_class": "editor",
+      "affiliation": "University of Alabama"
+    },
+    {
+      "name": "Zoltan Dienes",
+      "role": "Registered Reports Editor",
+      "role_class": "editor",
+      "affiliation": "University of Sussex",
+      "orcid": "0000-0001-7454-3161"
+    },
+    {
+      "name": "Jane Aspell",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Anglia Ruskin University",
+      "orcid": "0000-0002-4757-2124"
+    },
+    {
+      "name": "Anna Ciaunica",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University College London",
+      "orcid": "0000-0002-2708-8319"
+    },
+    {
+      "name": "Kobe Desender",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Faculty of Psychology",
+      "orcid": "0000-0002-5462-4260"
+    },
+    {
+      "name": "Ryota Kanai",
+      "role": "Associate Editors (also listed as Advisory Board)",
+      "role_class": "associate-editor",
+      "affiliation": "University of Sussex",
+      "orcid": "0000-0002-0186-2687"
+    },
+    {
+      "name": "Leyla Khenissi",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Lausanne University Hospital",
+      "orcid": "0000-0003-3241-6492"
+    },
+    {
+      "name": "Johannes Kleiner",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Bamberg",
+      "orcid": "0000-0002-2197-8898"
+    },
+    {
+      "name": "Antoine Lutz",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Lyon",
+      "orcid": "0000-0002-0258-3233"
+    },
+    {
+      "name": "Matthias Michel",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Massachusetts Institute of Technology",
+      "orcid": "0000-0002-5780-5702"
+    },
+    {
+      "name": "Umberto Olcese",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Amsterdam",
+      "orcid": "0000-0001-6968-2503"
+    },
+    {
+      "name": "Claudia Passos",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "New York University",
+      "orcid": "0000-0001-8263-7520"
+    },
+    {
+      "name": "Adeel Razi",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Monash University; University College London; CIFAR Azrieli Global Scholars Program",
+      "orcid": "0000-0002-0779-9439"
+    },
+    {
+      "name": "Alfredo Spagna",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "John Cabot University",
+      "orcid": "0000-0001-5170-0320"
+    },
+    {
+      "name": "Jeroen J.A. van Boxtel",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Canberra",
+      "orcid": "0000-0003-2643-0474"
+    },
+    {
+      "name": "Tim Bayne",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Monash University"
+    },
+    {
+      "name": "Ned Block",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "New York University"
+    },
+    {
+      "name": "Olivia Carter",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "The University of Melbourne"
+    },
+    {
+      "name": "David Chalmers",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "New York University"
+    },
+    {
+      "name": "Steve Fleming",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Jakob Hohwy",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Monash University"
+    },
+    {
+      "name": "Rafael Malach",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Weizmann Institute of Science"
+    },
+    {
+      "name": "Marcello Massimini",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Milan"
+    },
+    {
+      "name": "Fiona McPherson",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Glasgow"
+    },
+    {
+      "name": "Thomas Metzinger",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Mainz"
+    },
+    {
+      "name": "Lionel Naccache",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Paris Brain Institute; Sorbonne University"
+    },
+    {
+      "name": "Elisabeth Pacherie",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Institut Jean Nicoud"
+    },
+    {
+      "name": "Anil Seth",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Sussex"
+    },
+    {
+      "name": "Emmanuel Stamatakis",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Cambridge"
+    },
+    {
+      "name": "Catherine Tallon-Baudry",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "Ecole Normale Superieure"
+    },
+    {
+      "name": "Giulio Tononi",
+      "role": "Advisory Board",
+      "role_class": "advisory",
+      "affiliation": "University of Wisconsin"
+    }
+  ],
+  "excluded": {
+    "duplicate_listing": 1,
+    "past_or_former": 2
+  }
+}

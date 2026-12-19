@@ -1,0 +1,279 @@
+{
+  "venue": "philosophical-psychology",
+  "title": "Philosophical Psychology",
+  "board_url": "https://www.tandfonline.com/journals/cphp20/about-this-journal#editorial-board",
+  "read": "2026-12-19",
+  "members": [
+    {
+      "name": "Lisa Bortolotti",
+      "role": "Editor-in-Chief",
+      "role_class": "editor-in-chief",
+      "affiliation": "University of Birmingham and University of Ferrara"
+    },
+    {
+      "name": "Mary Carman",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of the Witwatersrand"
+    },
+    {
+      "name": "Eugen Fischer",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of East Anglia"
+    },
+    {
+      "name": "Kengo Miyazono",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "Hokkaido University"
+    },
+    {
+      "name": "Lucy Osler",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "University of Exeter"
+    },
+    {
+      "name": "Lauren Saling",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "RMIT University"
+    },
+    {
+      "name": "Elly Vintiadis",
+      "role": "Associate Editors",
+      "role_class": "associate-editor",
+      "affiliation": "American College of Greece"
+    },
+    {
+      "name": "Kathleen Murphy-Hollies",
+      "role": "Book Review Editor",
+      "role_class": "editor",
+      "affiliation": "University of Nottingham"
+    },
+    {
+      "name": "Jessica Sutherland",
+      "role": "Social Media Editor",
+      "role_class": "other",
+      "affiliation": "Warwick University"
+    },
+    {
+      "name": "Federico Burdman",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Universidad Alberto Hurtado"
+    },
+    {
+      "name": "Peter Carruthers",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Maryland"
+    },
+    {
+      "name": "David Chalmers",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Australian National University"
+    },
+    {
+      "name": "Anthony Chemero",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Franklin and Marshall College"
+    },
+    {
+      "name": "Laura Danón",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Universidad Nacional de Córdoba and CONICET"
+    },
+    {
+      "name": "Nevia Dolcini",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Macau"
+    },
+    {
+      "name": "Andreas Elpidorou",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Louisville"
+    },
+    {
+      "name": "Katerina Fotopoulou",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Keith Frankish",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Sheffield"
+    },
+    {
+      "name": "Marianna Ganapini",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of North Carolina"
+    },
+    {
+      "name": "Phil Gerrans",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Adelaide"
+    },
+    {
+      "name": "Marion Godman",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Aarhus University"
+    },
+    {
+      "name": "Susan Hall",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Stellenbosch University"
+    },
+    {
+      "name": "Valerie Hardcastle",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Northern Kentucky University"
+    },
+    {
+      "name": "Jules Holroyd",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Sheffield"
+    },
+    {
+      "name": "Clara Humpston",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of York"
+    },
+    {
+      "name": "Dan Hutto",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Wollongong"
+    },
+    {
+      "name": "Anneli Jefferson",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Cardiff"
+    },
+    {
+      "name": "Elisabetta Lalumera",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Bologna"
+    },
+    {
+      "name": "Neil Levy",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Oxford and Macquarie University"
+    },
+    {
+      "name": "Rani Lill Anjum",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Norwegian University of Life Sciences (NMBU)"
+    },
+    {
+      "name": "Ying - Tung Lin",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "National Yang Ming Chiao Tung University"
+    },
+    {
+      "name": "Edouard Machery",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Pittsburgh"
+    },
+    {
+      "name": "Michelle Maiese",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Emmanuel College"
+    },
+    {
+      "name": "Luca Malatesti",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Rijeka (UNIRI)"
+    },
+    {
+      "name": "Matteo Mameli",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "King's College London"
+    },
+    {
+      "name": "Joshua May",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Alabama"
+    },
+    {
+      "name": "Ryan McKay",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Royal Holloway University of London"
+    },
+    {
+      "name": "Anne Meylan",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Zurich"
+    },
+    {
+      "name": "Kristina Musholt",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Leipzig"
+    },
+    {
+      "name": "Rik Peels",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Vrije Universiteit Amsterdam"
+    },
+    {
+      "name": "Sarah Robins",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Purdue University"
+    },
+    {
+      "name": "Ema Sullivan-Bissett",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Birmingham"
+    },
+    {
+      "name": "John Sutton",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "University of Stirling"
+    },
+    {
+      "name": "Justin Sytsma",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Victoria University of Wellington"
+    },
+    {
+      "name": "Lu Teng",
+      "role": "Editorial Board",
+      "role_class": "board",
+      "affiliation": "Australian National University"
+    }
+  ],
+  "excluded": {}
+}
