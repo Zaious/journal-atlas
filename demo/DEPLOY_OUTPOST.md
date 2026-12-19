@@ -291,19 +291,19 @@ user agent.
 `curl -s https://api.journal-atlas.chroniclecore.com/api/health` →
 `contributions_pending`.
 
-**Review** with `backend/review_contributions.py` (stdlib only). On the box,
-as the service user. The user name and the unpacked app path below are
-assumptions; read the real ones with
-`systemctl show -p User -p WorkingDirectory journal-atlas-api` first.
+**Review** with `backend/review_contributions.py`. It imports `contribute.py`,
+which needs FastAPI, so run it with the service's venv Python, as the service
+user (checked on the box 2026-12-19: user `journal-atlas-api`, app at
+`/srv/journal-atlas-api`).
 
 ```sh
-cd /srv/journal-atlas-api/app/demo/backend   # the WorkingDirectory's demo/backend
-sudo -u journal-atlas-api python3 review_contributions.py --dir /srv/journal-atlas-api/data/contributions list
-sudo -u journal-atlas-api python3 review_contributions.py --dir ... list --suspect
-sudo -u journal-atlas-api python3 review_contributions.py --dir ... show c-0123456789ab
-sudo -u journal-atlas-api python3 review_contributions.py --dir ... verdict c-0123456789ab accept --note "checked against the journal's guidelines page"
-sudo -u journal-atlas-api python3 review_contributions.py --dir ... written c-0123456789ab   # after the repo commit
-sudo -u journal-atlas-api python3 review_contributions.py --dir ... purge
+cd /srv/journal-atlas-api/demo/backend
+sudo -u journal-atlas-api /srv/journal-atlas-api/venv/bin/python review_contributions.py --dir /srv/journal-atlas-api/data/contributions list
+sudo -u journal-atlas-api /srv/journal-atlas-api/venv/bin/python review_contributions.py --dir ... list --suspect
+sudo -u journal-atlas-api /srv/journal-atlas-api/venv/bin/python review_contributions.py --dir ... show c-0123456789ab
+sudo -u journal-atlas-api /srv/journal-atlas-api/venv/bin/python review_contributions.py --dir ... verdict c-0123456789ab accept --note "checked against the journal's guidelines page"
+sudo -u journal-atlas-api /srv/journal-atlas-api/venv/bin/python review_contributions.py --dir ... written c-0123456789ab   # after the repo commit
+sudo -u journal-atlas-api /srv/journal-atlas-api/venv/bin/python review_contributions.py --dir ... purge
 ```
 
 Or pull a copy to read it locally (`scp -r outpost:/srv/journal-atlas-api/data/contributions ./contrib-copy`
@@ -315,7 +315,9 @@ the box's files.
 deleted within 90 days of the verdict (`purge`); accepted ones are kept until
 written into the repository, then deleted with `written` (the public commit is
 the record). The privacy page promises this. Suspect submissions follow the
-same rule once given a verdict.
+same rule once given a verdict. `purge` runs monthly from
+`/etc/cron.d/journal-atlas-contrib-purge` (03:17 on the 1st, as the service
+user, venv Python; output appended to `data/contrib-purge.log`).
 
 ## Still pending
 
