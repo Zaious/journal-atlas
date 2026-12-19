@@ -3,8 +3,9 @@
 
 # Nature Biotechnology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -19,7 +20,7 @@
 | **ISSN (Print)** | 1087-0156 |
 | **ISSN (Online)** | 1546-1696 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://www.nature.com/nbt |
+| **URL** | https://www.nature.com/nbt |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -48,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 4 days (median, submission to first editorial decision) ([source](https://www.nature.com/nbt/journal-impact), read 2026-12-19) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -59,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 3879 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | Open for submissions: Next-Generation Digital Twins for Drug Discovery; Sensing Technologies for Crop Health and Growth (collections) ([source](https://www.nature.com/nbt/collections), read 2026-12-19) |
 
 ---
 
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(fill manually)* |
+| **Type** | Double-anonymized peer review offered: authors who choose it remain anonymous to the reviewers throughout ([source](https://www.nature.com/nbt/submission-guidelines/dapr), read 2026-12-19) |
 | **Transferable / Cascade?** | *(fill manually)* |
 | **Reviewer reports published?** | *(fill manually)* |
 | **Typical R+R rounds** | *(fill manually)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
 | **Explicit permission gate?** | *(fill manually)* |
 | **Leniency (1-5)** | *(fill manually)* |
-| **Summary** | *(fill manually)* |
-| **Source URL** | *(fill manually)* |
+| **Summary** | Publisher-wide (Springer Nature): the use of generative AI tools should be declared in the manuscript ([source](https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144), read 2026-12-19) |
+| **Source URL** | https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 |
 
 ### Preprint Policy
 
@@ -98,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $11690 |
+| **Model** | Hybrid: subscription with an open access option; non-primary content can only be published through the subscription route ([source](https://www.nature.com/nbt/content), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 12,850 / EUR 10,850 / GBP 9,390 (Springer Nature hybrid journals list 2026; APCs correct as of April 2026) ([Springer Nature open-research journals page](https://www.springernature.com/gp/open-research/journals-books/journals); [2026 hybrid journals list](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27820862/data/v3), read 2026-12-19) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,9 +110,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Articles focused on biotechnology applications and translation |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Article main text up to 3,000 words, excluding abstract, Methods, references and figure legends ([source](https://www.nature.com/nbt/content), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Article abstract up to 150 words, unreferenced ([source](https://www.nature.com/nbt/content), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -149,120 +150,84 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from publisher-disclosed practices (nature.com/nbt/submission-guidelines, peer-review policy) and community-aggregator evidence (manusights.com, scirev.org) gathered 2026-05. Submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | High — international biotechnology authorship |
-| **Non-Western epistemology openness** | N/A — biotechnology paradigm-unified |
-| **Diversity topic receptiveness** | Medium — workforce diversity and access topics published in editorials |
-| **Dominant theoretical tradition** | Translational biotechnology, genetic engineering, biomanufacturing, biopharma, computational biology applied to biotechnology |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes (very strong)
-- **If yes, what kind?** Manuscripts must demonstrate **substantial advance + wide relevance to biotechnology readership**. Editor evaluates degree of field advance, soundness of conclusions, and breadth before peer review.
-- **Consequences of ignoring it**: ~90% rejection at submission (community evidence: manusights / nature.com peer-review policy 2026-05). Most rejections driven by scope/framing fit, not weak methodology. Initial editorial decision 1–3 weeks.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | Core method — translational biotech |
-| Qualitative interviews | 0 | Outside scope |
-| Autoethnography | 0 | Outside scope |
-| Theoretical / Conceptual | 2 | Pure theory rare; method advances welcomed |
-| Mixed methods | 1 | Outside scope |
-| Meta-analysis | 2 | Uncommon as primary article |
-| Computational / Methods | 5 | Core scope |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+| Computational / Methods | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — Nature-family allows occasional first-person; broadly third-person |
-| **Expected density** | Low |
-| **Writing style notes** | Nature-family broad-significance opening; accessible to non-specialists; figures-heavy; supplementary materials extensive |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
-
-Reviewers are full-time professional editors (initial triage) + 2–3 external expert referees (often more for special advice). Transparent peer review scheme: review reports published with article. Common reviewer demands: "Advance over state of the art?", "Generalizability to wider biotech community?", "Methodological rigor for translation?".
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
 | **Dominant tradition** | Translational biotechnology, applied molecular biology, biopharma | https://www.nature.com/nbt/editorial-policies/peer-review |
-| **Reviewer competence variance** | Low — Nature Portfolio professional editorial curation |
-| **Quantitative mindset bias on qualitative work?** | N/A — venue is quantitative-experimental |
-| **Discourse community signals (editorial board)** | Nature Portfolio (Springer Nature); international biotechnology leadership |
+| **Reviewer competence variance** | *(pending)* | |
+| **Quantitative mindset bias on qualitative work?** | *(pending)* | |
+| **Discourse community signals (editorial board)** | *(pending)* | |
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Gene editing / CRISPR | Very High | Core topic |
-| Biomanufacturing | Very High | Core topic |
-| Clinical / Translational | Very High | Core topic |
-| AI / ML in biotech | Very High | Hot topic |
-| Cell therapy | Very High | Core topic |
-| Dual-use research | High — careful framing required | Standard biosecurity reporting expected |
+| Gene editing / CRISPR | *(pending)* | |
+| Biomanufacturing | *(pending)* | |
+| Clinical / Translational | *(pending)* | |
+| AI / ML in biotech | *(pending)* | |
+| Cell therapy | *(pending)* | |
+| Dual-use research | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Hard gate for human-subjects work; ethics review for clinical research |
-| **Single-author acceptance** | Uncommon — biotech research typically multi-author |
-| **Independent scholar friendliness** | Low — lab infrastructure required |
-| **Data transparency requirement** | Very High — Nature Portfolio data-sharing policies; transparent peer review reports published |
-| **OPSEC compatibility** | Medium — proprietary methods can be protected via supplementary materials embargoes |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- ~90% rejection at submission; ~75% desk-rejected before review (community evidence: manusights 2026-05)
-- Manuscripts lacking "substantial advance + wide relevance" framing
-- Pure theoretical work without translational implications
-- Failure to disclose AI use per Nature Portfolio policy
+- Generative AI use not declared in the manuscript, per Springer Nature policy (see Policies > AI Policy)
 
 ### Soft Tax
 
-High. Nature-family broad-significance framing demands substantial rewriting from subfield-specialist register. Transparent peer review means review reports are public — this affects how authors and reviewers engage. 12–20 weeks for first decision after review (community evidence 2026-05).
+*(pending)*
 
 ### Best Suited For
 
-- High-impact biotechnology advances with translational potential
-- Methods / tools with wide applicability across biotech subfields
-- Gene editing, CRISPR breakthroughs
-- Cell therapy and immunotherapy advances
-- Biomanufacturing innovations
-- AI / ML methods applied to biotechnology
-- Authors comfortable with Nature-family broad-significance demands
+*(pending)*
 
 ### Not Recommended For
 
-- Incremental subfield advances (consider Nature subfield journals or specialty venues)
-- Pure mechanism work without translation (consider Nature Cell Biology, Nature Genetics)
-- Authors prioritizing rapid OA visibility without high APC budget
-- Single-author work
-- Negative-result studies
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | [Nature Methods](../biology/nature-methods.md) | If method-focused rather than translation-focused; sister Nature Portfolio journal |
-| 2 | [PLOS Biology](./plos-biology.md) | OA broad-biology alternative; lower APC; faster decisions |
-| 3 | *([Nature Communications](../multidisciplinary/nature-communications.md) / Cell Reports — community contribution welcome for remaining)* | Broader scope fallbacks within Nature Portfolio / Cell Press |
-
-**Reverse direction** *(optional)*: If your paper was rejected from Nature or Science as "too biotech-specialized," Nature Biotechnology is often a better fit because: it specializes in biotechnology advances with deep editorial expertise; same broad-significance framing reusable; and Nature Portfolio family provides cross-journal transfer.
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -275,3 +240,4 @@ High. Nature-family broad-significance framing demands substantial rewriting fro
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from publisher (nature.com/nbt) + community aggregators (manusights, scirev) (web search 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |

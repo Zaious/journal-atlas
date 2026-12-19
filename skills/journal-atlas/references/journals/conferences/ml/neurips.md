@@ -2,8 +2,9 @@
 
 # NeurIPS (Neural Information Processing Systems)
 
-> **Last verified**: 2026-12-18
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the venue's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-venue research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Conference
 
 ---
@@ -17,7 +18,7 @@
 | **Publisher** | NeurIPS Foundation / proceedings.neurips.cc |
 | **ISSN (Print)** | *(N/A — conference proceedings)* |
 | **ISSN (Online)** | *(N/A)* |
-| **Series ID** | https://proceedings.neurips.cc/ (open proceedings) |
+| **Series ID** | ISSN (print) 1049-5258 (series); ISBN (electronic) 9798331338275 for the NeurIPS 2025 proceedings (vol. 38) — third-party (university research portal) ([source](https://research.cuhk.edu.hk/en/publications/resim-reliable-world-simulation-for-autonomous-driving/), read 2026-12-19) |
 | **Founded** | 1987 |
 | **URL** | https://neurips.cc/ |
 | **Author / Submission Guidelines** | https://neurips.cc/Conferences/2026/CallForPapers |
@@ -36,7 +37,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(community-tracked; check Google Scholar Metrics)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | 2025: 24.5% (5,290 of 21,575 papers); 2024: 25.8% (4,037 of 15,671 main-track papers); 2023: 26.1% (3,218 of 12,343 main-track papers) (official fact sheets for [2025](https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf), [2024](https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf) and [2023](https://media.neurips.cc/Conferences/NeurIPS2023/NeurIPS2023-Fact_Sheet.pdf), read 2026-12-18) | 2026-12-18 |
+| **Acceptance Rate** | 2026: 25.7% (7,899 of 30,709 valid submissions, main track; program chairs' report) ([source](https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/), read 2026-12-19); 2025: 24.5% (5,290 of 21,575 papers); 2024: 25.8% (4,037 of 15,671 main-track papers); 2023: 26.1% (3,218 of 12,343 main-track papers) (official fact sheets for [2025](https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf), [2024](https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf) and [2023](https://media.neurips.cc/Conferences/NeurIPS2023/NeurIPS2023-Fact_Sheet.pdf), read 2026-12-18) | 2026-12-19 |
 | **Desk Rejection Rate** | *(varies by year)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -44,9 +45,9 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | ~14-16 weeks (rebuttal late July, decision early September) | |
+| **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(see Submission Cycle)* | |
-| **Time to acceptance (total)** | ~14-16 weeks (rebuttal late July, decision early September) | |
+| **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | ~6 weeks after notification (camera-ready) | |
 
 ### Publication Frequency
@@ -65,7 +66,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind |
+| **Type** | Double-blind; each paper was matched to 3 reviewers, and over 95% of papers had at least three reviews in the end (NeurIPS 2026 main track) ([main track handbook](https://nips.cc/Conferences/2026/MainTrackHandbook); [program chairs' report](https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/), read 2026-12-19) |
 | **Transferable / Cascade?** | *(see Submission Cycle for ARR / R&R nuances)* |
 | **Reviewer reports published?** | *(varies by conference; ICLR's OpenReview model publishes; CHI does not)* |
 | **Typical R+R rounds** | Single decision per cycle (Datasets and Benchmarks track has R&R) |
@@ -78,8 +79,8 @@
 | **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | *(pending — claim withdrawn 2026-08-15.)* This entry previously carried a family-level template asserting that "most major conferences publish AI use disclosure policies (2023+)". That is a generalisation about conferences, not a fact about this venue, and the linked page is the venue's own call for papers or homepage rather than a source for the claim. The [entailment audit](../../../../../../docs/ENTAILMENT_AUDIT.md) found that for some venues in this group the linked page states no AI policy at all, and for others it no longer resolves. The claim was therefore withdrawn rather than re-estimated. Conference AI policies are set per year: read the call for papers for the year you are submitting to. A contributor who has done so can fill this in via `/ja-contribute`. |
-| **Source URL** | https://neurips.cc/Conferences/2026/CallForPapers |
+| **Summary** | NeurIPS 2026 main track: the use of agents or LLMs in implementing the method should be described in the experimental setup section if it is an important, original or non-standard component ([source](https://nips.cc/Conferences/2026/MainTrackHandbook), read 2026-12-19) |
+| **Source URL** | https://nips.cc/Conferences/2026/MainTrackHandbook |
 
 ### Preprint Policy
 
@@ -94,7 +95,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Conference-specific (ACM: hybrid OA option; PMLR: full OA; ACL Anthology: full OA; OpenReview: full OA) |
+| **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(varies; ACM Open Access ~$700-2500 per paper)* |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
@@ -107,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
-| **Word limit** | See Page limit below (conferences use page rather than word limits) |
+| **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
 | **Abstract limit** | *(per conference; typically 150-300 words)* |
 | **Reference limit** | None (unlimited references) |
@@ -138,72 +139,50 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — Soft Metadata below adapted from ML conference family conventions (NeurIPS / ICML / ICLR norms). Specific conference may diverge; submission practitioners are invited to upgrade individual claims to Sourced via `/ja-validate`. See [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md) for the Skeleton → Estimated → Sourced lifecycle.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the venue's own pages (calls for papers, conference sites and blogs, proceedings front matter, the ACM Digital Library) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this venue, so the Soft Metadata below is pending except where a per-venue source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-venue research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | Medium-High (international rotating chairs) |
-| **Non-Western epistemology openness** | Medium (ML community is internationally diverse but Western-anchored) |
-| **Diversity topic receptiveness** | Medium-High (diversity initiatives common in ML conference governance) |
-| **Dominant theoretical tradition** | Deep learning + statistical learning theory; benchmark-driven empirical evaluation |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes — must position technical novelty + reproducibility commitments clearly
-- **If yes, what kind?** Must clearly position the ML contribution
-- **Consequences of ignoring it**: Reviewer pushback on unclear novelty; AC meta-review will flag missing ablations or unfair baselines
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 5 | ML conference norm |
-| Qualitative interviews | 2 | ML conventions |
-| Autoethnography | 1 | ML third-wave receptiveness |
-| Theoretical / Conceptual | 3 | Accepted with empirical implications |
-| Mixed methods | 3 | ML norm |
-| Meta-analysis | 3 | Less common at conferences than journals |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 3 — 'we' standard for methodological claims |
-| **Expected density** | Standard for ML community |
-| **Writing style notes** | Technical, dense; mathematical notation comfortable; first-person plural ('we') standard; LaTeX-typeset |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Mainstream ML community. Reviewers expect technical novelty, reproducibility, ablation studies, benchmark comparisons. 3+ reviewers per paper + AC; reviewer discussion phase after rebuttal is influential. Reviewer pool ranges from theory-heavy to applications-focused depending on AC area assignment.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Deep learning + statistical learning theory; benchmark-driven empirical evaluation | ML community affiliation |
-| **Reviewer competence variance** | Medium — broad ML literacy expected but theory-vs-applications spectrum creates variance | |
-| **Quantitative mindset bias on qualitative work?** | Very High — empirical claims expected to include ablations, baselines, error bars, statistical significance | |
-| **Discourse community signals (editorial board)** | ML community leadership | https://neurips.cc/ |
+*(pending — no per-venue source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| AI fairness / bias | High | Increasingly central; FAccT-adjacent work welcome |
-| AI safety / alignment | Medium-High | Emerging area; reviewer comfort varies |
-| Privacy / federated learning | High | Standard subfield |
-| Dual-use / weaponization concerns | Medium | Reviewer scrutiny rising |
+| AI fairness / bias | *(pending)* | |
+| AI safety / alignment | *(pending)* | |
+| Privacy / federated learning | *(pending)* | |
+| Dual-use / weaponization concerns | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | Soft expectation |
-| **Single-author acceptance** | Common |
-| **Independent scholar friendliness** | Medium (conferences expect lab affiliation but accept independents with demonstrated research) |
-| **Data transparency requirement** | Medium-High |
-| **OPSEC compatibility** | Medium |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
@@ -213,11 +192,11 @@ Mainstream ML community. Reviewers expect technical novelty, reproducibility, ab
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | Annual May abstracts + late-May full submissions |
-| **Acceptance rate (recent year)** | ~25-27% (2024); historically lower (~21% in 2022) |
+| **Submission deadline pattern** | NeurIPS 2026 main track: abstract 4 May 2026; full paper 6 May 2026 (AoE) ([source](https://neurips.cc/Conferences/2026/Dates), read 2026-12-19) |
+| **Acceptance rate (recent year)** | 25.7% (7,899 of 30,709 valid submissions, NeurIPS 2026 main track) ([source](https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/), read 2026-12-19) |
 | **Notification timeline** | ~14-16 weeks (rebuttal late July, decision early September) |
 | **Camera-ready deadline** | ~6 weeks after notification |
-| **Rebuttal allowed?** | Yes, structured author response per reviewer |
+| **Rebuttal allowed?** | Yes: author + reviewer + AC discussion period 27 July – 3 August 2026 (NeurIPS 2026 main track) ([source](https://neurips.cc/Conferences/2026/Dates), read 2026-12-19) |
 
 ### Program Committee
 
@@ -225,14 +204,14 @@ Mainstream ML community. Reviewers expect technical novelty, reproducibility, ab
 |--------|--------|
 | **PC Structure** | Program Chairs + Senior Area Chairs (SACs) + Area Chairs (ACs) + reviewers; 3-tier |
 | **Track / Subcommittee structure** | Topic areas: Deep Learning / Optimization / Theory / Applications / Datasets and Benchmarks track / etc. |
-| **Reviewer count per paper** | 4-6 reviewers per paper |
+| **Reviewer count per paper** | 3 reviewers matched per paper; over 95% of papers had at least three reviews (NeurIPS 2026 main track) ([source](https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/), read 2026-12-19) |
 | **Meta-review process** | AC writes meta-review; SAC and PC chairs make final decisions; reviewer-AC discussion phase |
 
 ### Submission Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | 9 pages main + unlimited references + checklist + appendix |
+| **Page limit (submission)** | Main text limited to nine content pages, including all figures and tables (NeurIPS 2026 main track) ([source](https://nips.cc/Conferences/2026/MainTrackHandbook), read 2026-12-19) |
 | **Page limit (camera-ready)** | 10 pages main + unlimited references / appendix |
 | **Format requirements** | NeurIPS LaTeX template (single-column) |
 | **Supplementary material** | Allowed, no size limit; reviewers not required to read |
@@ -243,7 +222,7 @@ Mainstream ML community. Reviewers expect technical novelty, reproducibility, ab
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | Double-blind |
+| **Anonymization** | Double-blind: submissions must be anonymized (NeurIPS 2026 main track) ([source](https://nips.cc/Conferences/2026/MainTrackHandbook), read 2026-12-19) |
 | **Author response (rebuttal)** | Author response per reviewer comment; structured |
 | **Discussion phase** | Yes — reviewer discussion phase after rebuttal |
 | **Re-submission policy** | New submission to next NeurIPS cycle |
@@ -253,47 +232,34 @@ Mainstream ML community. Reviewers expect technical novelty, reproducibility, ab
 
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
-| 2025 | *(see CFP)* | | | |
-| 2026 | *(see CFP)* | | | |
+| 2026 | Abstract 4 May 2026; full paper 6 May 2026 ([source](https://neurips.cc/Conferences/2026/Dates), read 2026-12-19) |  | 6–12 December 2026 (Sydney) ([source](https://blog.neurips.cc/2026/07/31/neurips-newsletter-july-2026/), read 2026-12-19) | Sydney, Australia, with satellites in Atlanta, USA and Paris, France ([source](https://blog.neurips.cc/2026/07/31/neurips-newsletter-july-2026/), read 2026-12-19) |
+| 2027 |  |  | December 2027 (exact dates not announced) ([source](https://neurips.cc/Conferences/FutureMeetings), read 2026-12-19) | Europe (host city not announced) ([source](https://neurips.cc/Conferences/FutureMeetings), read 2026-12-19) |
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-venue source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Missing ablation studies on key components
-- Unclear or overclaimed novelty
-- No released code (especially for empirical claims)
-- Unfair or outdated baselines
-- Missing reproducibility checklist (NeurIPS / ICML)
+*(pending)*
 
 ### Soft Tax
 
-High. Reviewer cycles within rebuttal demand new experiments. Plan for AC-discussion-phase iteration. Code release before submission deadline strongly recommended.
+*(pending)*
 
 ### Best Suited For
 
-- Novel ML methods with strong empirical validation
-- Theoretical contributions with proof sketches
-- New benchmarks / datasets (often via Datasets and Benchmarks track for NeurIPS)
-- Applications papers demonstrating algorithmic innovation
+*(pending)*
 
 ### Not Recommended For
 
-- Application papers without algorithmic novelty
-- Empirical work without ablations or baselines
-- Position papers without empirical backing
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(community contribution welcome — Atlas does not yet have all ML conferences indexed)* | |
-| 2 | | |
-| 3 | | |
-
-**Reverse direction** *(optional)*: *(community contribution welcome)*
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -303,3 +269,4 @@ High. Reviewer cycles within rebuttal demand new experiments. Plan for AC-discus
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |

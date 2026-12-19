@@ -3,8 +3,9 @@
 
 # Immunity
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-19
 > **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -19,7 +20,7 @@
 | **ISSN (Print)** | 1074-7613 |
 | **ISSN (Online)** | 1097-4180 |
 | **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | https://www.sciencedirect.com/topics/immunology-and-microbiology/immunity |
+| **URL** | https://www.cell.com/immunity/home |
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | US |
@@ -37,7 +38,7 @@
 | **5-Year IF** | *(JCR — fill manually if available)* | |
 | **h-index** | 608 | 2026-12-15 |
 | **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **Acceptance Rate** | 13% (Elsevier journal catalog figure; the catalog states no period) ([source](https://www.elsevier.com/products/journals?page=1&query=immunity&sortBy=relevance), read 2026-12-19) | 2026-12-19 |
 | **Desk Rejection Rate** | *(fill manually if known)* | |
 | **Quartile (by field)** | *(SCImago — fill manually)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 25.32 | 2026-12-16 |
@@ -48,7 +49,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | 7 days (median, submission to first editorial decision) ([source](https://www.cell.com/immunity/home), read 2026-12-19) | |
 | **Time to first review** | *(fill manually)* | |
 | **Time to acceptance (total)** | *(fill manually)* | |
 | **Time to publication (after acceptance)** | *(fill manually)* | |
@@ -59,7 +60,7 @@
 |--------|--------|
 | **Schedule** | *(fill manually)* |
 | **Articles per year (approx.)** | 1354 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Special issues?** | No dated open call found; the latest special issue, Tissue immunity and immune adaptation (30 July 2026), is a published collection ([source](https://www.sciencedirect.com/journal/immunity), read 2026-12-19) |
 
 ---
 
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(fill manually)* |
+| **Type** | Single-anonymous as the Cell Press standard; Immunity also offers double-anonymous peer review to authors who opt in ([source](https://www.cell.com/information-for-authors/after-you-submit), read 2026-12-19) |
 | **Transferable / Cascade?** | *(fill manually)* |
 | **Reviewer reports published?** | *(fill manually)* |
 | **Typical R+R rounds** | *(fill manually)* |
@@ -82,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
 | **Explicit permission gate?** | *(fill manually)* |
 | **Leniency (1-5)** | *(fill manually)* |
-| **Summary** | *(fill manually)* |
-| **Source URL** | *(fill manually)* |
+| **Summary** | A declaration section is required for any paper in which generative AI and AI-assisted technologies were used in preparing the manuscript ([source](https://www.cell.com/immunity/information-for-authors/revise-manuscript), read 2026-12-19) |
+| **Source URL** | https://www.cell.com/immunity/information-for-authors/revise-manuscript |
 
 ### Preprint Policy
 
@@ -98,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) |
-| **APC (if OA chosen)** | $9080 |
+| **Model** | Hybrid: authors may choose to publish open access by paying an article publishing charge ([source](https://www.cell.com/immunity/home), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 10,400 (no year stated) ([source](https://www.cell.com/immunity/home), read 2026-12-19) |
 | **Read & Publish agreements** | *(fill manually)* |
 
 ---
@@ -109,9 +110,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Articles, Reviews, Perspectives, Previews (Cell Press family) |
-| **Word limit** | *(fill manually)* |
+| **Word limit** | Articles at most 7,000 words; Reports at most 4,000 words ([source](https://www.cell.com/pb-assets/journals/EM/MasterFFCs/IMMUNIFFC-1733346012920.pdf), read 2026-12-19) |
 | **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
+| **Abstract limit** | Summary: a single paragraph of 150 words or fewer ([source](https://www.cell.com/pb-assets/journals/EM/MasterFFCs/IMMUNIFFC-1733346012920.pdf), read 2026-12-19) |
 | **Reference limit** | *(fill manually)* |
 | **Supplementary material** | *(fill manually)* |
 | **Figure/Table limits** | *(fill manually)* |
@@ -149,102 +150,73 @@
 
 ## Soft Metadata
 
-> [!WARNING]
-> **Estimated (not sourced per journal; not human-verified)** — The Soft Metadata below has been adapted from family-level reference material rather than journal-specific evidence harvesting. Structural data (Identity / Metrics / Format) is evidence-backed; subjective assessments (Reviewer Pool / Framing / Hard Blockers / Voice & Style) are community-estimate framings derived from venue-family conventions. Use `/ja-validate` if you've submitted to this specific journal to upgrade individual claims with first-hand evidence. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md) for the Skeleton -> Estimated -> Sourced lifecycle.
-
-> **The core value of this entry.** OpenAlex cannot fill any of these — they require lived experience and community knowledge. See [CONTRIBUTING.md](../../../../../CONTRIBUTING.md) for guidance.
+> [!NOTE]
+> **AI-Researched (2026-12-19)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending except where a per-journal source is cited. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
-| Dimension | Assessment |
-|-----------|------------|
-| **Cross-cultural friendliness** | *(community estimate)* |
-| **Non-Western epistemology openness** | *(community estimate)* |
-| **Diversity topic receptiveness** | *(community estimate)* |
-| **Dominant theoretical tradition** | *(fill manually)* |
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
 
 ### Framing Requirements
 
-- **Mandatory framing?** Yes
-- **If yes, what kind?** Mechanistic framing — paper must answer 'how does this work?' at a mechanism level
-- **Consequences of ignoring it**: Reviewers will request additional experiments to establish mechanism if framing is descriptive-only. Multiple rounds of major revision are normal.
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | | |
-| Qualitative interviews | | |
-| Autoethnography | | |
-| Theoretical / Conceptual | | |
-| Mixed methods | | |
-| Meta-analysis | | |
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
 
 ### Voice & Style
 
-| Aspect | Detail |
-|--------|--------|
-| **First-person voice acceptance (0-5)** | 2 — third-person scientific register dominant |
-| **Expected density** | |
-| **Writing style notes** | Mechanism-focused, precise. Highly structured Results section with figure-by-figure narrative. Summary (not Abstract), Graphical Abstract required, Highlights bullets, eTOC blurb, In Brief paragraph |
+*(pending — no evidentiary basis collected)*
 
 ### Reviewer Pool Characteristics
 
-Mechanism-focused biological reviewers. Expect figure-by-figure scrutiny, demand for multiple complementary approaches (e.g. RNAi + CRISPR + rescue), in vivo validation, and quantification rather than representative images. 3+ reviewers typical, with multiple revision cycles common.
-
-| Aspect | Detail | Evidence |
-|--------|--------|----------|
-| **Dominant tradition** | Mechanism-driven cell / molecular biology with emphasis on convergent evidence | |
-| **Reviewer competence variance** | Low-medium — reviewers tend to share methodological standards (extensive validation, quantification expected) | |
-| **Quantitative mindset bias on qualitative work?** | Strong — qualitative observations are insufficient; quantification, statistics, and replication are expected. Image-based claims must be backed by quantified biological replicates | |
-| **Discourse community signals (editorial board)** | | |
+*(pending — no per-journal source)*
 
 ### Sensitive Topics
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| | | |
+|  | *(pending)* | |
 
 ### Practical Concerns
 
-| Concern | Detail |
-|---------|--------|
-| **IRB requirement strictness** | |
-| **Single-author acceptance** | |
-| **Independent scholar friendliness** | |
-| **Data transparency requirement** | |
-| **OPSEC compatibility** | |
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
 
 ## Strategic Notes
 
+> Family-level estimates were removed on 2026-12-19. What remains cites a per-journal source; everything else is pending until a public source or someone with submission experience fills it in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
 ### Hard Blockers
 
-- Single-method evidence for a mechanism claim (RNAi-only without CRISPR/rescue)
-- Descriptive observations without mechanistic insight
-- Missing in vivo validation for cell biology claims
-- Representative images without quantification across biological replicates
+*(pending)*
 
 ### Soft Tax
 
-Very high — Cell Press revisions routinely request major new experiments. Budget months, not weeks. Plan for multiple complementary approaches before initial submission
+*(pending)*
 
 ### Best Suited For
 
-Mechanism-rich biology papers with multiple complementary approaches already in hand; developmental, immunological, molecular, or neural mechanism studies with in vivo validation
+*(pending)*
 
 ### Not Recommended For
 
-Descriptive studies; bioinformatics-only work without wet-lab validation; single-method mechanism claims; clinical correlation studies without mechanism
+*(pending)*
 
 ### Rejection Fallback Chain
 
-| Rank | Journal | Why this fallback works |
-|------|---------|------------------------|
-| 1 | *(fill manually)* | *(fill manually)* |
-| 2 | | |
-| 3 | | |
+*(pending — no fallback-chain research performed)*
 
 ---
 
@@ -257,3 +229,4 @@ Descriptive studies; bioinformatics-only work without wet-lab validation; single
 | 2026-05-16 | Soft Metadata adapted at family level (Reviewer Pool / Framing / Voice / Hard Blockers / Best & Not Recommended For) — data adapted from ScienceClaw venue-templates reviewer_expectations.md + cell_press_style.md (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
