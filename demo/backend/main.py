@@ -635,7 +635,7 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         f"Parsed attributes: {json.dumps(asdict(paper))}\n\n"
         "Below are excerpts from the top pre-ranked candidates' curated entries "
         "(policy digest + Subject Density + Soft Metadata + Strategic Notes), in "
-        "score order. Read them and write a real recommendation — not a "
+        "rank order. Read them and write a real recommendation — not a "
         "restatement of the scores:\n\n"
         + "\n\n".join(sections) + "\n\n---\n\n"
         "Write: (1) your top pick with specific reasoning drawn from that journal's "

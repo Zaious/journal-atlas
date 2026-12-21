@@ -1162,10 +1162,18 @@ def language_exclusion(paper: "Paper", journal: dict[str, Any]) -> Optional[tupl
     return None
 
 
-def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, float]:
-    """Sort key for passing venues: score, except that multilingual_venues
-    "last" moves venues taking English and other languages behind the rest."""
+def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, float]:
+    """Sort key for passing venues: score, with two exceptions.
+
+    multilingual_venues "last" moves venues taking English and other languages
+    behind the rest. And a venue whose topic table matches at least one of the
+    paper's topics comes before every venue without a match: compute_score()
+    lets the latter reach 50 on its other dimensions, and a weak match can end
+    below that (docs/status/TOPIC_SHARE_2026-12.md). Venues with no topic table
+    stay among those without a match, by score. Scores are not changed.
+    """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
+            not js.dimension_scores.get("topic_density"),
             -js.score)
 
 
@@ -1422,19 +1430,20 @@ def score_strategic(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
 
     # A stated blocker or exclusion naming this paper's methodology or topic
     # is a strong negative — these are the entry author saying, in their own
-    # words, who should not submit.
+    # words, who should not submit. The stronger of the two counts.
     signals = ([paper.methodology] if paper.methodology else []) + list(paper.topics)
     signals = [s for s in signals if s]
     if signals:
-        for key, hit_score, miss_score in (
-            ("hard_blockers", 0.0, 85.0),
-            ("not_recommended_for", 15.0, 80.0),
-            ("best_suited_for", 100.0, 55.0),
-        ):
-            text = journal.get(key)
-            if text is None:
-                continue
-            parts.append(hit_score if _mentions_any(text, signals) else miss_score)
+        # A restriction that does not name this paper says nothing about it, so
+        # it adds nothing. Until 2026-12-22 it added 85 (blockers) or 80 (not
+        # recommended for), and a venue scored higher for stating one.
+        if _mentions_any(journal.get("hard_blockers"), signals):
+            parts.append(0.0)
+        elif _mentions_any(journal.get("not_recommended_for"), signals):
+            parts.append(15.0)
+        best = journal.get("best_suited_for")
+        if best is not None:
+            parts.append(100.0 if _mentions_any(best, signals) else 55.0)
 
     if not parts:
         return None

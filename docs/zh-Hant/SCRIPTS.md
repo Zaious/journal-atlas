@@ -9,7 +9,7 @@
 | Script | 用途 | 典型用法 |
 |--------|------|---------|
 | `query_journals.py` | 結構化布林過濾（publisher / OA model / h-index / quartile / AI policy / embargo / methodology） | `--field psychology --quartile Q1 --no-ai-permission-gate` |
-| `fit_score.py` | 加權軟性適配評分 + 硬性條件淘汰。主題占該刊文章的十分之一，或達到 500 篇，就得滿分；文章數少的表格，分數會接近中間值（[設定方式](../status/TOPIC_SHARE_2026-12.md)） | `--topics "embodied cognition" --methodology theoretical --word-count 12000` |
+| `fit_score.py` | 加權軟性適配評分 + 硬性條件淘汰。主題占該刊文章的十分之一，或達到 500 篇，就得滿分；文章數少的表格，分數會接近中間值。至少有一個主題相符的刊物排在前面（[設定方式](../status/TOPIC_SHARE_2026-12.md)） | `--topics "embodied cognition" --methodology theoretical --word-count 12000` |
 | `similar_journals.py` | 8 維度加權相似度 | `--target phenomenology-and-the-cognitive-sciences --top-n 5` |
 | `related_papers.py` | OpenAlex Works API 在指定期刊內搜尋 | `--journal pcs --keywords "embodied cognition,self-state"` |
 | `import_openalex.py` | 從 OpenAlex 生成符合 v1.3 schema 的 entry | `--issn 1568-7759 --field psychology --dry-run` |

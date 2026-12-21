@@ -450,6 +450,30 @@ def test_missing_denominator_falls_back_to_the_table_sum_or_neutral():
     assert fit_score.topic_match_score(0, 0) == fit_score.NAME_ONLY_TOPIC_MATCH
 
 
+def test_a_venue_with_a_topic_match_ranks_before_any_venue_without_one():
+    """A weak match can score under 50 while a venue that matches nothing
+    reaches 50 on its other dimensions."""
+    paper = fit_score.Paper(topics=["Older adults", "Voice", "Homes"], methodology="qualitative")
+    strong = {"methodology_scores": {"qualitative": 5}, "first_person_acceptance": 5}
+    weak = {"methodology_scores": {"qualitative": 2}, "first_person_acceptance": 1}
+    venues = {
+        "match": {"topics": [("Older adults", 9), ("Bioethics", 991)], **weak},
+        "no match": {"topics": [("Bioethics", 1000)], **strong},
+        "no table": strong,
+    }
+    results = {}
+    for name, journal in venues.items():
+        js = fit_score.JournalScore(path=Path(name), name=name)
+        js.score, js.dimension_scores = fit_score.compute_score(paper, journal, fit_score.DEFAULT_WEIGHTS)
+        results[name] = js
+    assert results["match"].score < results["no match"].score == results["no table"].score == 50.0
+    order = sorted(results.values(), key=lambda js: fit_score.ranking_key(paper, js))
+    assert order[0].name == "match"
+    # No table and no match stay ordered by score alone; neither is favoured.
+    keys = [fit_score.ranking_key(paper, results[n]) for n in ("no match", "no table")]
+    assert keys[0] == keys[1]
+
+
 # ---------- check_hard_constraints ----------
 
 
@@ -711,8 +735,33 @@ def test_strategic_uses_hard_blockers_not_just_review_speed():
     Strategic Notes went unused by every dimension."""
     paper = fit_score.Paper(methodology="autoethnography", timeline_priority="normal")
     blocked = {"hard_blockers": "Autoethnography is not accepted under any framing."}
-    clear = {"hard_blockers": "Requires pre-registration for confirmatory work."}
-    assert fit_score.score_strategic(paper, blocked) < fit_score.score_strategic(paper, clear)
+    assert fit_score.score_strategic(paper, blocked) == 0.0
+
+
+def test_a_restriction_that_does_not_apply_changes_nothing():
+    """Until 2026-12-22 it added 85 or 80, so a venue whose topics did not match
+    scored 50 with blockers on record and 37.5 without."""
+    paper = fit_score.Paper(topics=["Older adults"], methodology="qualitative")
+    plain = {"topics": [("Bioethics", 100)]}
+    applies_not = {"hard_blockers": "No case reports are accepted by this venue.",
+                   "not_recommended_for": "Laboratory studies without human participants."}
+    bare, _ = fit_score.compute_score(paper, plain, fit_score.DEFAULT_WEIGHTS)
+    for key, text in applies_not.items():
+        assert fit_score.compute_score(paper, {**plain, key: text},
+                                       fit_score.DEFAULT_WEIGHTS)[0] == bare == 37.5
+
+
+def test_a_restriction_that_applies_never_raises_a_score():
+    paper = fit_score.Paper(topics=["Older adults"], methodology="qualitative")
+    table = {"topics": [("Older adults", 100)]}
+    blocker = {"hard_blockers": "No qualitative work is accepted."}
+    advice = {"not_recommended_for": "Purely qualitative interview studies."}
+
+    def total(extra):
+        return fit_score.compute_score(paper, {**table, **extra}, fit_score.DEFAULT_WEIGHTS)[0]
+
+    assert total(blocker) < total(advice) < total({})
+    assert total({**blocker, **advice}) == total(blocker)
 
 
 def test_strategic_is_unknown_when_nothing_speaks():

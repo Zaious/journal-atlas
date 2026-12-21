@@ -1,4 +1,4 @@
-# Scoring fix: topic share instead of topic count (2026-12-22)
+# Scoring fixes: topic share, listing order, restrictions (2026-12-22)
 
 ## What was wrong
 
@@ -7,7 +7,12 @@ whatever the venue's size. 85% of all topic rows had full marks, minor topics of
 large journals included, while 16 small venues whose largest topic has under 50
 articles could never reach them.
 
-## The rule
+Two more faults came up on the way. A venue matching none of the paper's topics
+could rank above one with a weak match. And a venue scored higher for stating a
+restriction: any text under Hard Blockers that did not name the paper added 85
+to the strategic score, and Not Recommended For 80 (201 venues have such text).
+
+## The rules
 
 **A topic gets full marks when it makes up a tenth of the venue's articles, or
 reaches 500 articles; less in proportion; and the fewer articles the table
@@ -22,52 +27,91 @@ covers, the closer the score stays to a neutral 50.**
   58, 250 of 500 scores 95, a table of six topics with one article each 55.
 - A name without any number still scores 50; a topic that is not listed 0.
 
-## How the numbers were set
+Two rules without a number:
 
-On a development sample of published papers from OpenAlex (105 venues, and
-1,196 papers drawn by venue output; seed 20261222):
+- **A venue whose topic table matches at least one of the paper's topics is
+  listed before every venue without a match.** Scores are not changed. Venues
+  with no topic table stay among those without a match, ordered by score.
+- **A restriction that does not name the paper adds nothing.** If both kinds
+  name it, the harsher one counts.
 
-- **A tenth.** 3% to 10% did equally well within the noise; 15% was worse than
-  the old rule on papers drawn by output. The largest of the equal ones was
-  taken because it separates topics best.
-- **50 articles.** Any value from 10 to 100 did equally well. 50 was chosen by
-  judgement: it was the old rule's "enough".
-- **500 articles.** Added after a first test showed that share alone scored
-  1,283 *NeuroImage* articles on memory at 34. 500 was the best of 500, 1,000
-  and 2,000 on the development sample. Because a test had been seen by then, the
-  final rule was judged on a new sample.
+## How each number was set, and what was judgement
+
+Development sample: published papers from OpenAlex, 105 venues and 1,196 papers
+drawn by venue output (seed 20261222).
+
+- **A tenth: partly judgement.** 3% to 10% did equally well within the noise;
+  15% was worse than the old rule on papers drawn by output. The largest of the
+  equal ones was taken because it separates topics best.
+- **50 articles: judgement.** Any value from 10 to 100 did equally well. It was
+  the old rule's "enough".
+- **500 articles: from the development sample,** best of 500, 1,000 and 2,000.
+  Added because share alone scored 1,283 *NeuroImage* articles on memory at 34.
+- **Matches first: no number.** Halving the score of venues without a match was
+  tried too. It filled 45% of the top-ten places with venues that have no topic
+  table (17% before), so missing data was rewarded.
+- **Tiny counts: nothing added.** Holding matches under 5, 10 or 20 articles at
+  neutral, or raising them gradually, did not help. Under 5 changed nothing;
+  under 20 moved the small venues' typical rank from 7 to 13.
 
 ## Does the venue that published a paper rank higher?
 
-New sample: 120 venues not used before (up to 3 papers each, every venue
-weighing the same) and 991 papers drawn by venue output. Papers whose topics the
-venue's own table does not list (28% and 66%) cannot be helped by any topic rule
-and are left out of the table; with them the changes are smaller.
+Third sample, new papers (seed 20261228): 125 venues with up to 3 papers each,
+every venue weighing the same; 988 papers drawn by venue output; and 11 of the
+16 small venues. Development venues were left out of the first group. Typical
+rank is the geometric mean. "Matched" papers have at least one topic in their
+venue's table; no topic rule can help the others.
 
-| Sample | Papers | Typical rank (geometric mean) | In top 10 | Better / same / worse |
-|---|---|---|---|---|
-| By venue | 253 | 6.6 to 6.4 (not significant) | 64.5% to 64.9% | 119 / 49 / 85 |
-| By output | 336 | 5.2 to 4.6 | 71.1% to 75.6% | 171 / 124 / 41 |
-| 12 of the 16 small venues, 25 papers each | 223 | median 66 to 6 | 31% to 61% | 209 / 12 / 2 |
+| Sample | Papers | Old rule | Share | Share + order | Share + restrictions | All three |
+|---|---|---|---|---|---|---|
+| By venue, matched | 257 | 6.4 | 5.0 | 4.9 | 4.8 | **4.7** |
+| By venue, all | 360 | 17.5 | 14.7 | 14.5 | 14.6 | **14.3** |
+| By output, matched | 354 | 4.9 | 4.3 | 4.2 | 3.8 | **3.8** |
+| By output, all | 988 | 67 | 64 | 64 | 66 | **65** |
+| Small venues, matched | 238 | 40 | 6.9 | 6.6 | 6.8 | **6.5** |
+| Small venues, all | 339 | 72 | 21 | 20 | 19 | **18** |
 
-The other four small venues have no paper whose topics their tables list. In the
-first test sample (not counted, see above) the by-venue gain was larger: 6.7 to
-5.9 on 408 papers.
+With a method given, as the site always has one:
 
-So the gain is large for small venues, modest for papers in general, and not
-shown for venues of ordinary size. Venues with 1,000 to 3,000 works did slightly
-worse in the by-venue sample (7.2 to 7.9, not significant).
+| Sample, matched papers | Method | Old rule | Share | Share + order | Share + restrictions | All three |
+|---|---|---|---|---|---|---|
+| By venue | quantitative | 7.4 | 5.6 | 4.9 | 5.6 | **4.7** |
+| By venue | qualitative | 7.4 | 6.4 | 5.7 | 6.4 | **5.6** |
+| By output | quantitative | 5.4 | 4.9 | 4.5 | 4.5 | **4.1** |
+| By output | qualitative | 6.1 | 5.5 | 4.5 | 5.0 | **4.2** |
+
+All three together beat the old rule on matched papers in every row, beyond
+chance. Against share alone, the listing order helps beyond chance only when a
+method is given. The restriction fix helps beyond chance on papers drawn by
+output, not by venue; it is a correction and would stay either way.
+
+An earlier second sample showed no significant gain by venue for share alone
+(6.6 to 6.4), so the size of that gain is uncertain. Papers whose topics their
+venue does not list are not helped: by output, all papers together show no
+significant change with all three rules.
+
+Weak matches below a venue without one, in the 180 constructed papers: 346 of
+5,016 under the old rule, 949 with share alone, 0 now.
 
 The papers' topics come from the same classifier as the tables, and some of the
 papers are in the counts; both hold for the old rule too. Venue rank says where
 a paper appeared, not where it should have been sent.
 
-## What got worse
+## What got worse, or stays open
 
-A venue that matches weakly (one topic of three, a small share of a mid-sized
-venue) now more often falls below venues that match nothing: 949 of 5,016
-matches in 180 constructed papers, 346 before. Venues without any match can
-reach 50 on the other dimensions (see the ceiling in
-[SCORING_2026-11.md](SCORING_2026-11.md)), and a weak match can end below that.
-They hold 140 of 1,800 top-ten places, 122 before. The remedy belongs in
-`compute_score()`, not in the topic score, and is open.
+- **Venues with no topic table fill more of the leftover places.** About half
+  the test papers match fewer than ten venues. The rest of the top ten used to
+  be mostly venues known not to match; those now score lower without the
+  undeserved 85 and 80, and the 37 venues without a table (mostly HCI and
+  machine-learning conferences) come up at 50: 40% of all top-ten places with
+  no method given, 15% before; 35% against 16% for quantitative, unchanged for
+  qualitative. The number of leftover places is the same. Showing fewer than ten
+  venues in that case would be more honest than filling them.
+- **Without a method, venues with 3,000 to 10,000 works** reach the top ten less
+  often than with share alone in the by-venue sample (79% against 83%; 78%
+  under the old rule).
+- **A small venue can still come first on few articles.** EurAmerica ranks first
+  for EU policy with international relations on 18 articles of 67, as the only
+  venue matching both topics; third when the method is qualitative.
+- **A listed venue can score below an unlisted one.** The order puts matches
+  first, so a match at 45 may stand above a venue without one at 50.
