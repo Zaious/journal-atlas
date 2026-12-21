@@ -24,6 +24,8 @@
 | **URL** | http://www.degruyter.com/view/j/agph |
 | **Author / Submission Guidelines** | https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English, German ([source](https://www.degruyterbrill.com/publication/journal_key/AGPH/downloadAsset/AGPH_AGPh_Instructions_for_Authors.pdf), read 2026-12-22) |
+| **English Share of Research Articles** | 56 of 57 (98%), 2024–2025, counted from the journal's own contents pages; vols 106–107, 'Articles' section; 1 in French, none in German ([source](https://www.degruyterbrill.com/journal/key/agph/107/1/html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -250,3 +252,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

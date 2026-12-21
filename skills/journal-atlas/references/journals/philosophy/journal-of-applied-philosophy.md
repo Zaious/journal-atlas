@@ -24,6 +24,7 @@
 | **URL** | https://onlinelibrary.wiley.com/journal/14685930 (live page returns HTTP 403 to automated fetch) |
 | **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html (read via Wayback snapshot 2024-09-26 because the live page returned HTTP 402/403; policies may have changed since). The earlier URL in this field, a Wiley generative-AI PDF, is publisher-wide |
 | **Society / Association** | Society for Applied Philosophy (https://www.appliedphil.org/journal-of-applied-philosophy/, snapshot 2026-05-20; membership is open to anyone interested, per the same page) |
+| **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html), read 2026-12-22) |
 | **Editorial Board Location** | Co-editors Avery Kolers (University of Tennessee, Knoxville) and Tina Rulli (University of California, Davis) per the Society page (snapshot 2026-05-20); Wiley's board page (snapshot 2024-09-26) lists them at Louisville and a University of California campus, so affiliations moved between the two dates. Board mix by country: see Reviewer Pool Characteristics |
 
 ---
@@ -328,3 +329,4 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 | 2026-11-23 | Verifier corrections: scope wording corrected to "all areas of applied philosophy"; Good Practice Scheme name recorded as spelled on each archived page | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

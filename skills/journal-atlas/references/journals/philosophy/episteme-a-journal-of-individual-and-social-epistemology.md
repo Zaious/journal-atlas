@@ -24,6 +24,7 @@
 | **URL** | https://www.cambridge.org/core/journals/episteme |
 | **Author / Submission Guidelines** | https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -259,3 +260,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 2 submissions: Paper 06 under review since 2026-03-12; Paper 14 reviewer rejected 2026-04-16; Paper 24 not included, index-only) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: Paper 24 exclusion reason corrected — not 'index-only' (index-only rows are counted elsewhere), but its title extends Paper 06's, so it is probably the same manuscript | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

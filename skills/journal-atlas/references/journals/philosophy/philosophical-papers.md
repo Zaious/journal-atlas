@@ -24,6 +24,7 @@
 | **URL** | https://www.tandfonline.com/toc/rppa20/current |
 | **Author / Submission Guidelines** | https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/tandf-ai-guidelines |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -250,3 +251,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit (third-party), open access model, APC, time to first decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

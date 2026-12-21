@@ -24,6 +24,7 @@
 | **URL** | http://philosophy.wisc.edu/jhp/ |
 | **Author / Submission Guidelines** | https://jhp.wisc.edu/instructions-english.html |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English, French, German ([source](https://jhp.wisc.edu/instructions-english.html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -246,3 +247,4 @@ Endoxa部落格(2018年非正式調查)給予JHP整體編輯體驗評分4.71/5(�
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 4/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

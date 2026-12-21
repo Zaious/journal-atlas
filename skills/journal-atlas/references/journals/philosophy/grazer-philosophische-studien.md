@@ -24,6 +24,8 @@
 | **URL** | http://www.rodopi.nl/senj.asp?SerieId=gps |
 | **Author / Submission Guidelines** | https://brill.com/page/509467 |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English, German ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/GPS.pdf), read 2026-12-22) |
+| **English Share of Research Articles** | 45 of 48 (94%), 2024–2025, counted from the journal's own contents pages; vols 101–102; 3 in German ([source](https://brill.com/view/journals/gps/gps-overview.xml), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -243,3 +245,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

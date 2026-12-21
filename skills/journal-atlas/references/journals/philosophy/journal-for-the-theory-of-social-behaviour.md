@@ -24,6 +24,7 @@
 | **URL** | https://onlinelibrary.wiley.com/journal/14685914 |
 | **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/forauthors.html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -247,3 +248,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
