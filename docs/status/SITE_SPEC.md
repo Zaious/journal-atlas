@@ -458,6 +458,27 @@ runtime fetch, nothing added to the up-front JS.
   with a board file has the section and the removal link, and no such page has a
   schema.org `Person`; `smoke.mjs` checks `/boards/` and one entry page live.
 
+### Submission languages (maintainer's decision, 2026-12-21)
+
+Venues are grouped by the language of the full manuscripts they accept: English
+only (僅收英文稿), English and other languages (收英文及其他語言), non-English
+only (僅收非英文稿); an entry nobody has checked is "not verified" (未查證). The
+groups are neutral, not a ranking, and the site does not call a venue regional
+or local.
+
+- **One stored fact**: the Identity row `Submission Languages`. The group is
+  derived by `fit_score.language_class()`; no entry stores it. An English
+  abstract requirement does not count as accepting English.
+- **Recommendations** assume an English manuscript unless the author says
+  otherwise. Venues that take none of the author's languages are left out and
+  counted on the results page ("8 more accept only Chinese"). A venue that is
+  not verified is never left out.
+- **Venues taking English and other languages** are kept in score order. An
+  author can ask to have them last or left out; it is never assumed, and there
+  is no control for it on the page.
+- **Labels** appear on `/journals/` and in the results only for the second and
+  third group, in the style of the tier label, with the languages.
+
 ### Decided not to do
 
 - **IndexNow** (decision 12, 2026-11-23): not done. Crawlers will find the

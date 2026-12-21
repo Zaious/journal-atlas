@@ -23,6 +23,18 @@
 | **Author / Submission Guidelines** | |
 | **Society / Association** | *(if any)* |
 | **Editorial Board Location** | *(country, institution)* |
+| **Submission Languages** | *(optional; languages full manuscripts are accepted in, e.g. "Chinese (Traditional), English ([source](URL), read YYYY-MM-DD)")* |
+| **Regional Indexes** | *(optional; national or regional lists that include the venue, e.g. TSSCI, THCI, with source)* |
+| **Stated Regional Focus** | *(optional; only when the venue itself states one, with source)* |
+
+> **Submission Languages** lists the languages in which the venue accepts
+> **full manuscripts**, as comma-separated English names. A journal that takes
+> Chinese manuscripts and asks for an English abstract accepts Chinese, not
+> English. Put any remark inside the source parenthesis. Leave the row out, or
+> write `*(pending)*`, when nobody has checked. Do not write a class such as
+> "non-English": `fit_score.language_class()` derives it from this row.
+> The lists named under Regional Indexes are explained in the
+> [glossary](references/glossary.md#national-and-regional-lists).
 
 ---
 

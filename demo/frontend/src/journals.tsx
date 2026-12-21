@@ -31,6 +31,7 @@ import { Layout } from "./components/Layout";
 import { LangContext } from "./i18n";
 import { ISSUES_URL, JOURNALS_PATH, SITE, type PageMeta } from "./site";
 import { slugify } from "./slug";
+import { languageLabel, type LanguageClass } from "./language";
 
 /** One item of site_manifest.py's output. */
 export interface ManifestEntry {
@@ -48,6 +49,9 @@ export interface ManifestEntry {
   fields: number;
   /** The venue's own submission facts, plain text, in display order. */
   facts: { label: string; value: string }[];
+  /** Derived from submission_languages by fit_score.language_class. */
+  language_class: LanguageClass;
+  submission_languages: string[] | null;
   /** Whether search engines may index the page. */
   indexable: boolean;
 }
@@ -354,11 +358,22 @@ export function renderIndexPage(page: PageMeta, entries: ManifestEntry[]): strin
               {entries
                 .filter((e) => e.folder === f)
                 .sort((a, b) => a.name.localeCompare(b.name))
-                .map((e) => (
-                  <li key={e.slug}>
-                    <a href={entryPath(e.slug)}>{e.name}</a> <span className="entry-tier">{e.tier}</span>
-                  </li>
-                ))}
+                .map((e) => {
+                  const language = languageLabel(e.language_class, "en");
+                  return (
+                    <li key={e.slug}>
+                      <a href={entryPath(e.slug)}>{e.name}</a> <span className="entry-tier">{e.tier}</span>
+                      {language && (
+                        <>
+                          {" "}
+                          <span className="entry-tier entry-language">
+                            {language} ({e.submission_languages?.join(", ")})
+                          </span>
+                        </>
+                      )}
+                    </li>
+                  );
+                })}
             </ul>
           </section>
         ))}

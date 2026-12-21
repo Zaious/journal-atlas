@@ -104,7 +104,8 @@ def fetch_or_cache(issn: str) -> dict:
 
 
 def _norm_name(s: str) -> str:
-    return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
+    # \W, not [^a-z0-9]: that emptied every Chinese title, so any two matched.
+    return re.sub(r"[\W_]+", " ", (s or "").lower()).strip()
 
 
 def find_live_sibling(name: str, own_issn_l: str | None) -> dict | None:

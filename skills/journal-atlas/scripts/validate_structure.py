@@ -46,6 +46,9 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Optional
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fit_score  # noqa: E402 - the one reader of Submission Languages
+
 
 # ---------- Required structure (must match TEMPLATE.md v1.3) ----------
 
@@ -262,6 +265,9 @@ def validate_file(path: Path, expected_schema: Optional[str]) -> FileResult:
                 "Changelog must contain at least one entry row (beyond the header)"
             )
 
+    # 5b. Submission Languages (optional; absent or pending = not verified)
+    check_submission_languages(content, result)
+
     # 6. Filename naming convention (lowercase kebab-case)
     filename = path.stem
     if not re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", filename):
@@ -271,6 +277,27 @@ def validate_file(path: Path, expected_schema: Optional[str]) -> FileResult:
         )
 
     return result
+
+
+def check_submission_languages(content: str, result: FileResult) -> None:
+    """The row may be missing or pending. If it says something, every reader
+    must be able to tell which languages it names."""
+    rows = re.findall(r"^\|[\s*]*submission languages?[\s*]*\|", content, re.MULTILINE | re.IGNORECASE)
+    cell = fit_score.submission_languages_cell(content)
+    if len(rows) > 1 or (rows and cell is None):
+        result.errors.append(
+            "'Submission Languages' must be one row, '| **Submission Languages** | ... |', in the Identity table")
+        return
+    if cell is None:
+        return
+    try:
+        fit_score.parse_submission_languages(cell)
+    except ValueError as exc:
+        result.errors.append(
+            f"Submission Languages: {exc}. Write the languages in which full manuscripts are accepted as "
+            "comma-separated English names, e.g. 'Chinese (Traditional), English ([source](URL), read "
+            "YYYY-MM-DD)'; other remarks go inside the source parenthesis. An English abstract does not "
+            "count as English.")
 
 
 def _check_h3_under_h2(
@@ -405,6 +432,11 @@ def render_json(results: list[FileResult]) -> str:
 
 
 def main() -> int:
+    if (sys.stdout.encoding or "").lower() != "utf-8":  # an error may quote a non-Latin cell
+        try:
+            sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, OSError):
+            pass
     parser = argparse.ArgumentParser(
         description="Validate journal entries against TEMPLATE schema.",
         formatter_class=argparse.RawDescriptionHelpFormatter,

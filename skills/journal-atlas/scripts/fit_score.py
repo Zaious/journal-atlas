@@ -39,8 +39,14 @@ Paper JSON schema:
       "opsec_concerns": false,
       "preprint_intent": true,
       "timeline_priority": "fast" | "normal" | "flexible",
-      "fields": ["psychology", "hci"]
+      "fields": ["psychology", "hci"],
+      "manuscript_languages": ["English"],
+      "multilingual_venues": "include" | "last" | "exclude"
     }
+
+    manuscript_languages: every language the author would submit in; English
+    when absent. multilingual_venues: what to do with venues that take English
+    and other languages; "include" when absent.
 
 Author: Cardinal (架構師), Journal Atlas project
 License: MIT
@@ -56,6 +62,13 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Optional
+
+# Titles may be in any script; a cp950 or cp1252 console cannot print them all.
+if __name__ == "__main__" and (sys.stdout.encoding or "").lower() != "utf-8":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, OSError):
+        pass
 
 
 # ---------- Default scoring weights ----------
@@ -109,9 +122,22 @@ class Paper:
     preprint_intent: bool = False
     timeline_priority: str = "normal"  # fast / normal / flexible
     fields: list[str] = field(default_factory=list)
+    # Languages the author would submit the manuscript in.
+    manuscript_languages: list[str] = field(default_factory=lambda: ["English"])
+    # What to do with venues that take English and other languages. Only the
+    # user's own statement may change it from "include".
+    multilingual_venues: str = "include"  # include / last / exclude
 
     @classmethod
     def from_dict(cls, data: dict) -> "Paper":
+        languages = data.get("manuscript_languages") or []
+        if isinstance(languages, str):
+            languages = languages.split(",")
+        languages = [name.strip() for name in languages if isinstance(name, str) and name.strip()]
+        multilingual = data.get("multilingual_venues") or "include"
+        if multilingual not in MULTILINGUAL_CHOICES:
+            raise ValueError(f"multilingual_venues must be one of {', '.join(MULTILINGUAL_CHOICES)}, "
+                             f"not {multilingual!r}")
         return cls(
             topics=data.get("topics", []),
             methodology=data.get("methodology"),
@@ -126,6 +152,8 @@ class Paper:
             preprint_intent=data.get("preprint_intent", False),
             timeline_priority=data.get("timeline_priority", "normal"),
             fields=data.get("fields", []),
+            manuscript_languages=languages or ["English"],
+            multilingual_venues=multilingual,
         )
 
 
@@ -143,6 +171,22 @@ class JournalScore:
     oa_model: Optional[str] = None
     apc_subscription_usd: Optional[int] = None
     apc_oa_usd: Optional[int] = None
+    # Languages the venue accepts manuscripts in; None = not verified.
+    submission_languages: Optional[list[str]] = None
+    # Why it was left out for language ("language" / "preference"), else None.
+    language_exclusion: Optional[str] = None
+
+    @property
+    def language_class(self) -> str:
+        return language_class(self.submission_languages)
+
+    def set_language(self, paper: Paper, journal: dict[str, Any]) -> None:
+        """Record the venue's languages, and a note when nobody checked them."""
+        self.submission_languages = journal.get("submission_languages")
+        excluded = language_exclusion(paper, journal)
+        self.language_exclusion = excluded[0] if excluded else None
+        if not self.submission_languages:
+            self.warnings.append(LANGUAGE_UNVERIFIED_NOTE)
 
     def cost_note(self) -> str:
         """Short human-readable cost annotation."""
@@ -173,6 +217,8 @@ class JournalScore:
             "apc_subscription_usd": self.apc_subscription_usd,
             "apc_oa_usd": self.apc_oa_usd,
             "cost_note": self.cost_note(),
+            "language_class": self.language_class,
+            "submission_languages": self.submission_languages,
         }
 
 
@@ -216,6 +262,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "hard_blockers": _extract_strategic_text(content, "Hard Blockers"),
         "not_recommended_for": _extract_strategic_text(content, "Not Recommended For"),
         "best_suited_for": _extract_strategic_text(content, "Best Suited For"),
+        "submission_languages": submission_languages(content),
     }
 
 
@@ -837,11 +884,231 @@ def detect_disputes(content: str) -> list[str]:
     return [m.group(1).strip() for m in DISPUTED_PATTERN.finditer(content)]
 
 
+# ---------- Submission language ----------
+#
+# The entry stores one fact, Identity > Submission Languages: the languages in
+# which the venue accepts full manuscripts. The class is derived here and never
+# written into an entry, so the two cannot disagree. The classes are neutral
+# groups by accepted language, not a ranking (maintainer, 2026-12-21).
+
+LANG_ENGLISH_ONLY = "english-only"
+LANG_ENGLISH_AND_OTHER = "english-and-other"
+LANG_NON_ENGLISH = "non-english"
+LANG_UNVERIFIED = "unverified"
+LANGUAGE_CLASSES = (LANG_ENGLISH_ONLY, LANG_ENGLISH_AND_OTHER, LANG_NON_ENGLISH, LANG_UNVERIFIED)
+LANGUAGE_CLASS_LABELS = {
+    LANG_ENGLISH_ONLY: "English only",
+    LANG_ENGLISH_AND_OTHER: "English and other languages",
+    LANG_NON_ENGLISH: "Non-English only",
+    LANG_UNVERIFIED: "Not verified",
+}
+LANGUAGE_UNVERIFIED_NOTE = "submission language not verified"
+
+MULTILINGUAL_CHOICES = ("include", "last", "exclude")
+
+# English name -> ISO 639 code. A closed list, so that a typo or a sentence in
+# the cell fails validation instead of silently becoming a language nobody
+# writes in. Add a name here when a venue needs it.
+LANGUAGE_CODES = {
+    "Afrikaans": "af", "Albanian": "sq", "Amharic": "am", "Arabic": "ar", "Armenian": "hy",
+    "Azerbaijani": "az", "Basque": "eu", "Belarusian": "be", "Bengali": "bn", "Bosnian": "bs",
+    "Bulgarian": "bg", "Burmese": "my", "Catalan": "ca", "Chinese": "zh", "Croatian": "hr",
+    "Czech": "cs", "Danish": "da", "Dutch": "nl", "English": "en", "Estonian": "et",
+    "Filipino": "fil", "Finnish": "fi", "French": "fr", "Galician": "gl", "Georgian": "ka",
+    "German": "de", "Greek": "el", "Hebrew": "he", "Hindi": "hi", "Hungarian": "hu",
+    "Icelandic": "is", "Indonesian": "id", "Irish": "ga", "Italian": "it", "Japanese": "ja",
+    "Kazakh": "kk", "Khmer": "km", "Korean": "ko", "Lao": "lo", "Latin": "la", "Latvian": "lv",
+    "Lithuanian": "lt", "Macedonian": "mk", "Malay": "ms", "Maltese": "mt", "Mongolian": "mn",
+    "Nepali": "ne", "Norwegian": "no", "Persian": "fa", "Polish": "pl", "Portuguese": "pt",
+    "Romanian": "ro", "Russian": "ru", "Serbian": "sr", "Sinhala": "si", "Slovak": "sk",
+    "Slovenian": "sl", "Spanish": "es", "Swahili": "sw", "Swedish": "sv", "Tamil": "ta",
+    "Thai": "th", "Turkish": "tr", "Ukrainian": "uk", "Urdu": "ur", "Uzbek": "uz",
+    "Vietnamese": "vi", "Welsh": "cy",
+}
+_LANGUAGE_BY_KEY = {name.casefold(): name for name in LANGUAGE_CODES}
+_LANGUAGE_BY_KEY.update({code: name for name, code in LANGUAGE_CODES.items()})
+# Other names a person (or the demo's extraction model) may use for their own
+# manuscript. Not accepted in entries, which use the English name above.
+_LANGUAGE_BY_KEY.update({
+    "mandarin": "Chinese", "中文": "Chinese", "華文": "Chinese",
+    "繁體中文": "Chinese", "簡體中文": "Chinese", "简体中文": "Chinese", "英文": "English",
+    "日文": "Japanese", "日本語": "Japanese", "한국어": "Korean", "farsi": "Persian",
+})
+# "Chinese (Traditional)", "Portuguese (Brazilian)": a variety, capitalised.
+# "English (abstract only)" does not fit, on purpose.
+_LANGUAGE_ITEM = re.compile(r"^([A-Z][a-z]+)(?: \(([A-Z][\w'-]*(?: [A-Z][\w'-]*)*)\))?$")
+_NOT_A_VARIETY = re.compile(r"abstract|summar|title|keyword|only", re.IGNORECASE)
+_LANGUAGE_ROW = re.compile(r"^\|\s*\*\*Submission Languages\*\*\s*\|([^|\n]*)", re.MULTILINE)
+_LANGUAGE_NO_VALUE = re.compile(
+    r"^[\W_]*(?:$|pending\b|blank\b|unknown\b|tbd\b|n/a\b|fill manually\b|none stated\b|"
+    r"not (?:verified|stated|found|available|recorded|checked|given|specified|reported)\b)",
+    re.IGNORECASE)
+
+
+def _drop_source_notes(cell: str) -> str:
+    """The cell without its "([source](URL), read YYYY-MM-DD)" groups. Only a
+    parenthesis that holds a link or a read date is dropped; what stands before
+    and after it is kept, so nothing the entry states is lost."""
+    text = re.sub(r"\[([^\]]*)\]\((?:[^()\s]|\([^()\s]*\))*\)", "\x00\\1\x00", cell)
+    text = re.sub(r"https?://[^\s()]+", "\x00", text)
+    out, i = "", 0
+    while i < len(text):
+        if text[i] != "(":
+            out += text[i]
+            i += 1
+            continue
+        depth, j = 0, i
+        while j < len(text):
+            depth += (text[j] == "(") - (text[j] == ")")
+            j += 1
+            if depth == 0:
+                break
+        group = text[i:j]
+        if "\x00" not in group and not re.search(r"\bread \d{4}", group):
+            out += group
+        i = j
+    return re.sub(r"\s+", " ", out.replace("\x00", "")).strip()
+
+
+def parse_submission_languages(cell: str) -> Optional[list[str]]:
+    """Languages named in a Submission Languages cell, in order; None when the
+    cell records no value. Raises ValueError when it says something that is not
+    a comma-separated list of languages (validate_structure.py reports it)."""
+    if re.fullmatch(r"\s*\*\(.*\)\*\s*", cell):  # the template's own placeholder
+        return None
+    value = _drop_source_notes(cell)
+    if _LANGUAGE_NO_VALUE.match(value):
+        return None
+    languages: list[str] = []
+    for item in (part.strip() for part in value.split(",")):
+        m = _LANGUAGE_ITEM.match(item)
+        if not m or m.group(1) not in LANGUAGE_CODES or _NOT_A_VARIETY.search(m.group(2) or ""):
+            raise ValueError(f"cannot read {item!r} as a language")
+        if item not in languages:
+            languages.append(item)
+    return languages
+
+
+def submission_languages_cell(content: str) -> Optional[str]:
+    """The raw Submission Languages cell from the Identity table, or None."""
+    m = _LANGUAGE_ROW.search(extract_h2_block(content, "Identity"))
+    return m.group(1).strip() if m else None
+
+
+def submission_languages(content: str) -> Optional[list[str]]:
+    """Languages an entry says the venue accepts full manuscripts in, or None
+    when that is not verified. An unreadable cell is None too: the validator
+    rejects it, and until it is fixed it must not eliminate anything."""
+    cell = submission_languages_cell(content)
+    if cell is None:
+        return None
+    try:
+        return parse_submission_languages(cell)
+    except ValueError:
+        return None
+
+
+def base_language(name: str) -> str:
+    """"Chinese (Traditional)", "Traditional Chinese", "zh-TW" -> "Chinese".
+    Varieties are matched together: an author can convert between them. An
+    unknown name comes back trimmed, and matches only itself."""
+    text = re.sub(r"\s*[(（].*$", "", name).strip()
+    key = text.casefold()
+    if key in _LANGUAGE_BY_KEY:
+        return _LANGUAGE_BY_KEY[key]
+    code = re.match(r"^([a-z]{2,3})[-_]\w+", key)
+    if code and code.group(1) in _LANGUAGE_BY_KEY:
+        return _LANGUAGE_BY_KEY[code.group(1)]
+    last = key.split()[-1] if key else ""
+    return _LANGUAGE_BY_KEY.get(last, text) if len(last) > 2 else text
+
+
+def language_code(name: str) -> Optional[str]:
+    """BCP 47 code of a language as an entry writes it, for localised names."""
+    script = {"Chinese (Traditional)": "zh-Hant", "Chinese (Simplified)": "zh-Hans"}
+    return script.get(name) or LANGUAGE_CODES.get(base_language(name))
+
+
+def language_class(languages: Optional[list[str]]) -> str:
+    """The class of a venue, derived from its Submission Languages."""
+    if not languages:
+        return LANG_UNVERIFIED
+    bases = {base_language(name) for name in languages}
+    if bases == {"English"}:
+        return LANG_ENGLISH_ONLY
+    return LANG_ENGLISH_AND_OTHER if "English" in bases else LANG_NON_ENGLISH
+
+
+def describe_languages(languages: Optional[list[str]]) -> str:
+    """"English and other languages: English, French" / "Not verified"."""
+    label = LANGUAGE_CLASS_LABELS[language_class(languages)]
+    return f"{label}: {', '.join(languages)}" if languages else label
+
+
+def language_exclusion(paper: "Paper", journal: dict[str, Any]) -> Optional[tuple[str, str]]:
+    """(kind, reason) when the venue is left out for language, else None.
+
+    kind is "language" (it accepts none of the paper's languages) or
+    "preference" (the user asked to leave out venues that take English and
+    other languages). A venue whose languages are not verified is never left
+    out.
+    """
+    languages = journal.get("submission_languages")
+    if not languages:
+        return None
+    if not ({base_language(name) for name in languages}
+            & {base_language(name) for name in paper.manuscript_languages}):
+        return "language", (f"accepts manuscripts only in {', '.join(languages)}; "
+                            f"paper can be in {', '.join(paper.manuscript_languages)}")
+    if paper.multilingual_venues == "exclude" and language_class(languages) == LANG_ENGLISH_AND_OTHER:
+        return "preference", (f"accepts English and other languages ({', '.join(languages)}); "
+                              "user asked to leave such venues out")
+    return None
+
+
+def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, float]:
+    """Sort key for passing venues: score, except that multilingual_venues
+    "last" moves venues taking English and other languages behind the rest."""
+    return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
+            -js.score)
+
+
+def language_left_out(results: list["JournalScore"]) -> dict[str, Any]:
+    """How many venues were left out for language, so they never vanish
+    silently: {"count", "groups": [{"kind", "languages", "count"}], "note"}."""
+    groups: dict[tuple[str, tuple[str, ...]], int] = {}
+    for r in results:
+        if not r.language_exclusion:
+            continue
+        bases: tuple[str, ...] = ()
+        if r.language_exclusion == "language":
+            bases = tuple(sorted({base_language(name) for name in r.submission_languages or []}))
+        key = (r.language_exclusion, bases)
+        groups[key] = groups.get(key, 0) + 1
+    ordered = sorted(groups.items(), key=lambda kv: (kv[0][0], -kv[1], kv[0][1]))
+    parts = []
+    for (kind, bases), n in ordered:
+        verb = "accepts" if n == 1 else "accept"
+        parts.append(f"{n} more {verb} only {' or '.join(bases)}" if kind == "language" else
+                     f"{n} more {verb} English and other languages, left out as you asked")
+    return {
+        "count": sum(groups.values()),
+        "groups": [{"kind": kind, "languages": list(bases), "count": n} for (kind, bases), n in ordered],
+        "note": "; ".join(parts) or None,
+    }
+
+
 # ---------- Hard constraint checks ----------
 
 
 def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[str]:
     """Return elimination reason if hard constraint fails, else None."""
+    # First, so that every venue in another language is counted as such by
+    # language_left_out(), whatever else it would have failed on.
+    excluded = language_exclusion(paper, journal)
+    if excluded:
+        return excluded[1]
+
     if paper.word_count and journal.get("word_limit"):
         if paper.word_count > journal["word_limit"]:
             return (
@@ -952,11 +1219,17 @@ def score_voice(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
     return None if fp_score is None else (fp_score / 5.0) * 100
 
 
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uac00-\ud7af]")
+
+
 def _mentions_any(text: Optional[str], needles: list[str]) -> bool:
     if not text or not needles:
         return False
     lowered = text.lower()
-    return any(n.lower() in lowered for n in needles if len(n) > 3)
+    # Short needles match by accident in alphabetic text ("AI", "art"), but two
+    # Chinese, Japanese or Korean characters are already a whole word.
+    return any(n.lower() in lowered for n in needles
+               if len(n) > 3 or (len(n) > 1 and CJK.search(n)))
 
 
 def score_strategic(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
@@ -1216,6 +1489,15 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--fields", type=str, help="Comma-separated field directories to search")
     parser.add_argument(
+        "--manuscript-languages", type=str,
+        help="Comma-separated languages the author would submit in (default: English)",
+    )
+    parser.add_argument(
+        "--multilingual-venues", choices=MULTILINGUAL_CHOICES,
+        help=("Venues that take English and other languages: include (default), list them last, "
+              "or exclude them. Set only when the user asks for it."),
+    )
+    parser.add_argument(
         "--journals-root", type=Path, default=Path("references/journals")
     )
     parser.add_argument("--json", action="store_true", help="Emit JSON output")
@@ -1229,8 +1511,15 @@ def parse_args() -> argparse.Namespace:
 def build_paper(args: argparse.Namespace) -> Paper:
     if args.paper_json:
         data = json.loads(args.paper_json.read_text(encoding="utf-8"))
+        if args.manuscript_languages:
+            data["manuscript_languages"] = args.manuscript_languages
+        if args.multilingual_venues:
+            data["multilingual_venues"] = args.multilingual_venues
         return Paper.from_dict(data)
     return Paper(
+        manuscript_languages=[name.strip() for name in (args.manuscript_languages or "").split(",")
+                              if name.strip()] or ["English"],
+        multilingual_venues=args.multilingual_venues or "include",
         topics=[t.strip() for t in (args.topics or "").split(",") if t.strip()],
         methodology=args.methodology,
         word_count=args.word_count,
@@ -1271,6 +1560,7 @@ def main() -> int:
             apc_subscription_usd=journal_data.get("apc_usd_subscription"),
             apc_oa_usd=journal_data.get("apc_usd_oa"),
         )
+        js.set_language(paper, journal_data)
 
         elim = check_hard_constraints(paper, journal_data)
         if elim:
@@ -1286,9 +1576,10 @@ def main() -> int:
 
     # Sort: passing first by score desc, then eliminated
     passing = sorted(
-        (r for r in results if not r.eliminated), key=lambda r: -r.score
+        (r for r in results if not r.eliminated), key=lambda r: ranking_key(paper, r)
     )
     eliminated = [r for r in results if r.eliminated]
+    left_out = language_left_out(results)
 
     if args.json:
         print(json.dumps({
@@ -1297,6 +1588,7 @@ def main() -> int:
             "passing": [r.as_dict() for r in passing[:args.top_n]],
             "eliminated": [r.as_dict() for r in eliminated],
             "all_passing_count": len(passing),
+            "left_out_for_language": left_out,
         }, indent=2))
     else:
         oa_note = " [OA REQUIRED]" if paper.oa_required else ""
@@ -1307,11 +1599,14 @@ def main() -> int:
         for i, r in enumerate(passing[:args.top_n], 1):
             print(f"\n{i}. {r.name}  ({r.score:.1f}/100)")
             print(f"     Cost: {r.cost_note()}")
+            print(f"     Submission languages: {describe_languages(r.submission_languages)}")
             for dim, score in r.dimension_scores.items():
                 shown = "no data" if score is None else f"{score:.1f}"
                 print(f"     {dim:30s} {shown:>8s}")
             coverage = score_coverage(r.dimension_scores, DEFAULT_WEIGHTS)
             print(f"     {'evidence coverage':30s} {coverage * 100:7.0f}%")
+        if left_out["count"]:
+            print(f"\nLeft out for language: {left_out['note']}.")
         if eliminated:
             print(f"\n=== Eliminated ({len(eliminated)}) ===")
             for r in eliminated:
