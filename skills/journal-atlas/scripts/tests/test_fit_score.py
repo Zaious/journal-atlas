@@ -993,3 +993,9 @@ def test_a_sample_size_is_not_a_duration():
 
 def test_a_blank_review_time_is_unknown():
     assert _rt("Blank. No source states it.") is None
+
+
+def test_a_discouraged_length_is_not_a_limit():
+    cell = ('"The average submission is approximately 9,000 words (including references), '
+            'and submissions larger than 10,000 words are discouraged."')
+    assert fit_score._extract_word_limit(f"| **Word limit** | {cell} |\n") is None

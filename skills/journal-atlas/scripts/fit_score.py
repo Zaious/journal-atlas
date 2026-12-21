@@ -436,6 +436,10 @@ def _extract_word_limit(content: str) -> Optional[int]:
             r"not (?:stated|specified|given|found)|unknown|counted in pages)", cell, re.IGNORECASE):
         return None
 
+    # Discouraged is not refused, so it must not eliminate.
+    if re.search(r"\bwords?\b[^.;]{0,20}\bdiscouraged\b", cell, re.IGNORECASE):
+        return None
+
     def about_the_manuscript(m: re.Match) -> bool:
         """Not the length of an abstract, a title or the keywords."""
         before = re.split("[;；。]", cell[:m.start()])[-1][-40:]
