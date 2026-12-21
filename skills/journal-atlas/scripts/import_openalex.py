@@ -28,6 +28,7 @@ from __future__ import annotations
 import argparse
 import re
 import sys
+import unicodedata
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
@@ -175,6 +176,7 @@ def render_markdown(meta: JournalMetadata) -> str:
 | **Author Guidelines** | *(fill manually)* |
 | **Society / Association** | *(fill manually if applicable)* |
 | **Editorial Board Location** | {meta.country_code or '*(country only — verify)*'} |
+| **Submission Languages** | *(fill manually: languages full manuscripts are accepted in)* |
 | **OpenAlex ID** | {meta.openalex_id} |
 
 ---
@@ -404,7 +406,9 @@ def normalize_filename(display_name: str) -> str:
         "The Journal of Personality" -> "journal-of-personality"
         "Phenomenology and the Cognitive Sciences" -> "phenomenology-and-the-cognitive-sciences"
     """
-    name = display_name.strip()
+    # "Política" -> "politica": keep the letter, drop the accent
+    name = unicodedata.normalize("NFKD", display_name.strip())
+    name = "".join(c for c in name if not unicodedata.combining(c))
 
     # Drop leading articles
     name = re.sub(r"^(The|A|An)\s+", "", name, flags=re.IGNORECASE)
@@ -428,6 +432,12 @@ def normalize_filename(display_name: str) -> str:
     name = re.sub(r"-+", "-", name).strip("-")
 
     return name
+
+
+def needs_english_title(display_name: str) -> bool:
+    """True when the title has letters a file name (ASCII) cannot carry, e.g. a
+    Chinese title: normalize_filename() would drop them, leaving "" or a stub."""
+    return any(c.isalpha() and "LATIN" not in unicodedata.name(c, "") for c in display_name)
 
 
 # ---------- CLI ----------
@@ -464,6 +474,10 @@ def main() -> int:
         help="Base output directory (default: references/journals)",
     )
     parser.add_argument(
+        "--english-title",
+        help="The journal's official English title, for the file name when its title is not in Latin script",
+    )
+    parser.add_argument(
         "--dry-run",
         action="store_true",
         help="Print to stdout instead of writing a file",
@@ -488,7 +502,14 @@ def main() -> int:
         print(markdown)
         return 0
 
-    filename = normalize_filename(meta.display_name) + ".md"
+    if not args.english_title and needs_english_title(meta.display_name):
+        print(
+            f"ERROR: no ASCII file name can be made from {meta.display_name!r}. "
+            "Pass the journal's official English title with --english-title.",
+            file=sys.stderr,
+        )
+        return 1
+    filename = normalize_filename(args.english_title or meta.display_name) + ".md"
     out_path = args.out_dir / args.field / filename
 
     if out_path.exists():

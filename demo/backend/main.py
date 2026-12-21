@@ -181,6 +181,8 @@ PAPER_SCHEMA = {
         "irb": {"type": ["boolean", "null"], "description": "true if ethics approval was obtained, false ONLY if the text explicitly says there is none, null when the text is silent or the question does not arise (e.g. a purely theoretical paper). false eliminates every journal with a hard IRB requirement, so do not infer it from silence."},
         "preprint_intent": {"type": "boolean"},
         "timeline_priority": {"type": "string", "enum": ["fast", "normal", "flexible"]},
+        "manuscript_languages": {"type": ["array", "null"], "items": {"type": "string"}, "description": "English names of the languages the author will submit the manuscript in, ONLY when the text says so (e.g. \"the paper is in Chinese\", \"I can write in English or French\"); list every one it names. null when the text does not state it. The language the description itself is written in is NOT a statement: do not infer it from that."},
+        "multilingual_venues": {"type": ["string", "null"], "description": "What the author wants done with journals that accept English AND other languages, ONLY when the text says so: \"exclude\" if it rules them out, \"last\" if it wants them after the rest, \"include\" if it says they are fine. null when the text is silent."},
         "venue_type": {"type": ["string", "null"], "description": "Which venue types the author will submit to, but ONLY when the text says so: \"journals\" if it rules conferences out (e.g. \"journals only\"), \"conferences\" if it rules journals out, \"either\" if it says both are fine. null when the text is silent. null leaves the constraint unapplied and the interface asks once; do not infer a preference from the subject matter."},
         "fields": {"type": "array", "items": {"type": "string"}, "description": "Which curated directories to search. Journals: psychology, hci, philosophy, education, ai-society (AI and technology studies, philosophy and sociology of technology), economics, management (organization studies and management), library-science (library and information science, digital libraries, scientometrics), communication (communication and media studies), sociology, anthropology, political-science, linguistics, game-studies (video-game and games research), cognitive-science, biology, medical, physics, multidisciplinary, qualitative-methods. Conferences (include these whenever conference proceedings are a plausible venue, which for HCI/ML/NLP work they usually are): conferences/hci, conferences/ml, conferences/nlp, conferences/data-mining. Prefer listing several over guessing one, and leave empty to search everything — a directory you omit is never seen by the user."},
     },
@@ -230,13 +232,26 @@ def normalise_venue_type(raw) -> str | None:
     return VENUE_TYPE_SYNONYMS.get(raw.strip().lower())
 
 
+def normalise_language_fields(data: dict) -> dict:
+    """The extracted attributes with unreadable language answers dropped. As
+    with venue_type, an unreadable answer is an unstated one: English
+    manuscripts, and venues taking other languages too are kept."""
+    languages = data.get("manuscript_languages")
+    if not isinstance(languages, (list, str)) or languages in ("null", "none", "None"):
+        languages = None
+    choice = data.get("multilingual_venues")
+    choice = choice.strip().lower() if isinstance(choice, str) else None
+    return {**data, "manuscript_languages": languages,
+            "multilingual_venues": choice if choice in fit_score.MULTILINGUAL_CHOICES else None}
+
+
 async def extract_paper(provider, freeform_text: str) -> tuple[fit_score.Paper, str | None]:
     """The Paper the scorer takes, plus the one stated constraint it has no
     field for. venue_type decides which venues may be recommended at all, so
     it eliminates like a hard constraint, but fit_score.Paper is the skill's
     schema and the demo does not get to widen it."""
     data = await provider.extract(_build_extraction_prompt(freeform_text), PAPER_SCHEMA)
-    return fit_score.Paper.from_dict(data), normalise_venue_type(data.get("venue_type"))
+    return fit_score.Paper.from_dict(normalise_language_fields(data)), normalise_venue_type(data.get("venue_type"))
 
 
 def unstated_constraints(paper: fit_score.Paper, venue_type: str | None = None) -> list[str]:
@@ -335,8 +350,9 @@ def _venue_type_of(path: Path) -> str | None:
     return (identity_fields(path.read_text(encoding="utf-8")).get("Venue type") or "").lower() or None
 
 
-def _score_against(paper: fit_score.Paper,
-                   venue_type: str | None = None) -> list[fit_score.JournalScore]:
+def _score_all(paper: fit_score.Paper,
+               venue_type: str | None = None) -> list[fit_score.JournalScore]:
+    """Every entry scored, eliminated ones included (in no particular order)."""
     excluded = VENUE_TYPE_EXCLUDES.get(venue_type or "", set())
     results = []
     for path in fit_score.collect_journals(paper, JOURNALS_ROOT):
@@ -350,22 +366,46 @@ def _score_against(paper: fit_score.Paper,
             apc_subscription_usd=journal_data.get("apc_usd_subscription"),
             apc_oa_usd=journal_data.get("apc_usd_oa"),
         )
+        js.set_language(paper, journal_data)
         elim = fit_score.check_hard_constraints(paper, journal_data)
-        if not elim and excluded and (_venue_type_of(path) or "") in excluded:
-            elim = "venue type: you asked for %s" % venue_type
+        if excluded and (_venue_type_of(path) or "") in excluded:
+            elim = elim or "venue type: you asked for %s" % venue_type
+            # Not wanted in any language, so not one of the venues the reader
+            # is told were left out for language.
+            js.language_exclusion = None
         if elim:
             js.eliminated, js.elimination_reason = True, elim
         else:
             js.score, js.dimension_scores = fit_score.compute_score(
                 paper, journal_data, fit_score.DEFAULT_WEIGHTS)
-            js.warnings = [f"evidence_coverage={fit_score.score_coverage(js.dimension_scores, fit_score.DEFAULT_WEIGHTS):.2f}"]
+            js.warnings += [f"evidence_coverage={fit_score.score_coverage(js.dimension_scores, fit_score.DEFAULT_WEIGHTS):.2f}"]
         results.append(js)
-    return sorted((r for r in results if not r.eliminated), key=lambda r: -r.score)
+    return results
+
+
+def _score_against(paper: fit_score.Paper,
+                   venue_type: str | None = None) -> list[fit_score.JournalScore]:
+    """The venues that pass, best first."""
+    return _passing(paper, _score_all(paper, venue_type))
+
+
+def _passing(paper: fit_score.Paper,
+             results: list[fit_score.JournalScore]) -> list[fit_score.JournalScore]:
+    return sorted((r for r in results if not r.eliminated),
+                  key=lambda r: fit_score.ranking_key(paper, r))
 
 
 def screen_candidates(paper: fit_score.Paper,
                       venue_type: str | None = None) -> list[fit_score.JournalScore]:
-    """Rank the corpus, widening past the extracted field guess if that guess
+    return screen(paper, venue_type)[0]
+
+
+def screen(paper: fit_score.Paper,
+           venue_type: str | None = None) -> tuple[list[fit_score.JournalScore], dict]:
+    """The top candidates, and what was left out for language
+    (fit_score.language_left_out, with a language code beside each name).
+
+    Ranks the corpus, widening past the extracted field guess if that guess
     starved the result set.
 
     The extraction stage picks which field directories to search, and it
@@ -394,7 +434,18 @@ def screen_candidates(paper: fit_score.Paper,
     # The scorer already ranks irrelevant fields down; an omitted directory is
     # invisible and cannot be ranked at all.
     from dataclasses import replace
-    return _score_against(replace(paper, fields=[]), venue_type)[:TOP_N_SCREEN]
+    paper = replace(paper, fields=[])
+    results = _score_all(paper, venue_type)
+    left_out = fit_score.language_left_out(results)
+    for group in left_out["groups"]:
+        group["languages"] = language_items(group["languages"])
+    return _passing(paper, results)[:TOP_N_SCREEN], left_out
+
+
+def language_items(languages: list[str] | None) -> list[dict]:
+    """Each language's name and BCP 47 code; the front end shows the name in
+    the reader's language from the code."""
+    return [{"name": name, "code": fit_score.language_code(name)} for name in languages or []]
 
 
 # ---------- Stage 3: synthesis (Sonnet, streamed) ----------
@@ -460,6 +511,8 @@ def build_evidence_card(path: Path) -> dict:
         "publisher": ident.get("Publisher"),
         "issn": issn,
         "url": ident.get("URL"),
+        "language_class": fit_score.language_class(journal_data.get("submission_languages")),
+        "submission_languages": language_items(journal_data.get("submission_languages")),
     }
 
 
@@ -469,6 +522,9 @@ def _format_policy_digest(journal_data: dict) -> str:
     noise) — built from fields fit_score.parse_journal_file() already extracts
     for scoring, not reparsed by hand."""
     parts = []
+    if journal_data.get("submission_languages"):
+        parts.append("Submission languages: "
+                     + fit_score.describe_languages(journal_data["submission_languages"]))
     oa_model = journal_data.get("oa_model")
     if oa_model:
         apc_bits = []
@@ -639,7 +695,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
 
     yield event("stage", {"stage": "screening", "status": "start"})
     try:
-        candidates = screen_candidates(paper, venue_type)
+        candidates, left_out = screen(paper, venue_type)
     except Exception as exc:
         state["outcome"] = "error"
         yield event("error", {"message": f"screening failed: {exc}"})
@@ -652,7 +708,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
          "tied_with": _screen_ties.get(c.name, 1) - 1,
          **build_evidence_card(c.path)}
         for c in candidates
-    ]})
+    ], "left_out_for_language": left_out})
 
     if not candidates:
         state["outcome"] = "no_candidates"

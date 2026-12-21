@@ -13,6 +13,7 @@ import { EvidenceVisual, UnknownVisual } from "../components/HomeVisuals";
 import { HumanEvidence } from "../components/HumanEvidence";
 import { VersionLine } from "../components/VersionLine";
 import { useLang } from "../i18n";
+import { languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
 import { HOME, fieldLabel, type HomeText, type StageName, type StageStatus } from "../locales/home";
 
 interface ParsedPaper {
@@ -45,6 +46,9 @@ interface Candidate {
   // Non-zero means the order between them came out of nothing, and saying so
   // is cheaper than letting the reader infer a ranking that is not there.
   tied_with?: number;
+  // Absent from a server older than 2026-12-21.
+  language_class?: LanguageClass;
+  submission_languages?: LanguageItem[];
 }
 
 /** Hostname only, so a long publisher URL does not wrap the card. */
@@ -252,6 +256,7 @@ export default function Home() {
   const [parsedPaper, setParsedPaper] = useState<ParsedPaper | null>(null);
   const [unstated, setUnstated] = useState<string[]>([]);
   const [candidates, setCandidates] = useState<Candidate[] | null>(null);
+  const [leftOut, setLeftOut] = useState<LeftOut | null>(null);
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
   const [synthesisText, setSynthesisText] = useState("");
   const [error, setError] = useState<string | null>(null);
@@ -290,7 +295,10 @@ export default function Home() {
           setParsedPaper(data.paper);
           setUnstated(data.unstated ?? []);
         }
-        if (stage === "screening") setCandidates(data.candidates);
+        if (stage === "screening") {
+          setCandidates(data.candidates);
+          setLeftOut(data.left_out_for_language ?? null);
+        }
       }
     } else if (name === "clarify") {
       setClarifyQuestion(data.question);
@@ -550,6 +558,7 @@ export default function Home() {
       {candidates && (
         <div className="panel">
           <h2>{m.candidatesHeading(candidates.length)}</h2>
+          {leftOut && leftOut.count > 0 && <p className="no-evidence">{leftOutLine(leftOut, lang)}</p>}
           <ul className="candidate-list">
             {candidates.map((c) => {
               const isOpen = expanded.has(c.name);
@@ -567,6 +576,12 @@ export default function Home() {
                         <span className="tier-badge tier-disputed">{m.disputedTag}</span>
                       )}
                       {c.name}
+                      {c.language_class && languageLabel(c.language_class, lang) && (
+                        <span className="entry-tier">
+                          {" "}
+                          {languageLabel(c.language_class, lang)} ({languageNames(c.submission_languages ?? [], lang)})
+                        </span>
+                      )}
                     </span>
                     <span className="score">
                       {c.score.toFixed(1)}/100

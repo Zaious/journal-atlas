@@ -1711,6 +1711,10 @@ html:lang(zh-Hant) .faq h2 {
   font-size: 0.8rem;
 }
 
+.entry-language::before {
+  content: "· ";
+}
+
 .field-list {
   columns: 2 14rem;
 }

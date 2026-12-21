@@ -44,6 +44,7 @@ Extract or ask for these attributes:
 | **Data transparency** | Full / Limited |
 | **Preprint intent** | Yes, PsyArXiv pre-submission |
 | **Timeline priority** | Fast review preferred |
+| **Manuscript language(s)** | English (default); list every language the user would submit in |
 
 > **Why "OA required" matters separately from "APC budget"**: Hybrid journals
 > offer **two submission paths** — Subscription (free for authors, but readers
@@ -54,6 +55,15 @@ Extract or ask for these attributes:
 > Always ask both questions when budget is tight.
 
 If the user hasn't provided enough, ask. Don't guess.
+
+**Manuscript language.** Assume an English manuscript. If the user writes to you
+in another language, or mentions a venue that publishes in one, ask whether they
+would also submit in that language; do not assume it. Pass every language they
+name to `fit_score.py` (`--manuscript-languages "English,Chinese"`). Always
+repeat its "Left out for language" count, e.g. "8 more accept only Chinese", and
+show the class and languages of any venue that takes English and other languages.
+Only when the user says they rank such venues last or skip them, add
+`--multilingual-venues last` or `exclude`; do not assume it.
 
 ### Step 2: Narrow the Candidate Set
 
@@ -79,6 +89,8 @@ Once you have a narrowed candidate set, scan their **Subject Density** and
 
 Eliminate journals that fail any hard constraint:
 
+- Venue accepts manuscripts in none of the user's languages (never eliminate one
+  whose submission languages are not verified; say that they are not)
 - Word limit too low for the paper
 - **APC exceeds budget** — apply this carefully:
   - Subscription-only journal → effective cost = $0
@@ -184,6 +196,8 @@ When the user asks a **structured deterministic question** (not a "fit my paper 
 | "Zero-embargo journals in qualitative methods" | `--field qualitative-methods --zero-embargo` |
 | "Journals that accept autoethnography (≥3/5)" | `--methodology autoethnography --min-methodology-score 3` |
 | "Sage journals with word limit ≥ 10,000" | `--publisher Sage --min-word-limit 10000` |
+| "Journals that take manuscripts in Chinese" | `--submission-language Chinese` |
+| "Journals that accept only English" | `--language-class english-only` (unchecked venues are `unverified`) |
 | "Show me HCI journals sorted by impact" | `--field hci --sort-by h_index` |
 
 ### Action

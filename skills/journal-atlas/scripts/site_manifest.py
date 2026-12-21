@@ -19,6 +19,8 @@ Each item:
     last_verified the "Last verified" date at the top of the entry, or null
     fields        how many rows carry a real value (see substantive_fields)
     facts         this venue's own submission facts, for the top of its page
+    language_class  english-only | english-and-other | non-english | unverified
+    submission_languages  languages full manuscripts are accepted in, or null
     indexable     whether search engines may index the page (see MIN_FIELDS)
 
 Usage: python scripts/site_manifest.py > manifest.json
@@ -178,6 +180,8 @@ def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
         elif h3 == "first-hand reports" and (v := _bullet_value(line)) and not NO_VALUE.match(v) and "pending" not in v.lower()[:20]:
             first_hand += 1
     facts = []
+    if languages := fit_score.submission_languages(text):
+        facts.append({"label": "Submission languages", "value": ", ".join(languages)})
     seen_names: set[str] = set()
     for section, label, name in KEY_FACTS:
         value = found.get((section, label))
@@ -215,6 +219,7 @@ def main() -> int:
         tier = fit_score.detect_tier(text).split(" ")[0]
         fields = substantive_fields(text, template)
         facts = key_facts(text, template)
+        languages = fit_score.submission_languages(text)
         items.append({
             "slug": slug,
             "path": rel,
@@ -228,6 +233,8 @@ def main() -> int:
             "last_verified": verified.group(1) if verified else None,
             "fields": fields,
             "facts": facts,
+            "language_class": fit_score.language_class(languages),
+            "submission_languages": languages,
             "indexable": tier in INDEXABLE_TIERS and fields >= MIN_FIELDS and len(facts) >= MIN_FACTS,
         })
     json.dump(items, sys.stdout)  # ASCII, so no console encoding can break it

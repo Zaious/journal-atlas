@@ -51,6 +51,9 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Optional
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fit_score  # noqa: E402 - the one reader of Submission Languages
+
 # UTF-8 stdout on Windows
 if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
     try:
@@ -79,6 +82,7 @@ class JournalProfile:
     has_zero_embargo: Optional[bool] = None
     topics: set[str] = field(default_factory=set)
     methodology_scores: dict[str, int] = field(default_factory=dict)
+    submission_languages: Optional[list[str]] = None  # None = not verified
 
 
 @dataclass
@@ -89,6 +93,7 @@ class SimilarityScore:
     total: float = 0.0
     breakdown: dict[str, float] = field(default_factory=dict)
     shared_topics: list[str] = field(default_factory=list)
+    submission_languages: Optional[list[str]] = None
 
     def as_dict(self) -> dict:
         return {
@@ -97,6 +102,8 @@ class SimilarityScore:
             "total_score": round(self.total, 3),
             "breakdown": {k: round(v, 3) for k, v in self.breakdown.items()},
             "shared_topics": self.shared_topics,
+            "language_class": fit_score.language_class(self.submission_languages),
+            "submission_languages": self.submission_languages,
         }
 
 
@@ -107,6 +114,7 @@ def parse_profile(path: Path) -> JournalProfile:
     content = path.read_text(encoding="utf-8")
     profile = JournalProfile(path=path, slug=path.stem, name=_h1(content) or path.stem, field=path.parent.name)
 
+    profile.submission_languages = fit_score.submission_languages(content)
     profile.publisher = _table_value(content, "Publisher")
     profile.h_index = _to_int(_table_value(content, "h-index"))
     profile.word_limit = _to_int(_table_value(content, "Word limit"))
@@ -262,6 +270,7 @@ def compute_similarity(target: JournalProfile, candidate: JournalProfile) -> Sim
         candidate=candidate.slug,
         candidate_path=candidate.path,
         shared_topics=sorted(target.topics & candidate.topics),
+        submission_languages=candidate.submission_languages,
     )
 
     score.breakdown["topic_jaccard"] = topic_jaccard(target.topics, candidate.topics)
@@ -285,6 +294,16 @@ def compute_similarity(target: JournalProfile, candidate: JournalProfile) -> Sim
 
     score.total = sum(score.breakdown[k] * WEIGHTS[k] for k in score.breakdown)
     return score
+
+
+def in_reach(target: JournalProfile, candidate: JournalProfile) -> bool:
+    """False for a venue that takes no English and shares no language with the
+    target: someone asking what resembles an English journal did not ask for
+    venues they cannot write for. main() reports how many were left out."""
+    if fit_score.language_class(candidate.submission_languages) != fit_score.LANG_NON_ENGLISH:
+        return True
+    own = {fit_score.base_language(name) for name in target.submission_languages or ["English"]}
+    return any(fit_score.base_language(name) in own for name in candidate.submission_languages)
 
 
 # ---------- File discovery ----------
@@ -345,6 +364,9 @@ def render_human(target: JournalProfile, scores: list[SimilarityScore], top_n: i
         cname = _h1(s.candidate_path.read_text(encoding="utf-8")) or s.candidate
         lines.append(f"{i}. {cname}  ({s.candidate})")
         lines.append(f"   Total similarity: {s.total:.3f}")
+        if fit_score.language_class(s.submission_languages) in (
+                fit_score.LANG_ENGLISH_AND_OTHER, fit_score.LANG_NON_ENGLISH):
+            lines.append(f"   {fit_score.describe_languages(s.submission_languages)}")
         # Show top 3 contributing breakdown items
         breakdown_sorted = sorted(s.breakdown.items(), key=lambda kv: -kv[1] * WEIGHTS[kv[0]])
         for k, v in breakdown_sorted[:4]:
@@ -408,6 +430,11 @@ def main() -> int:
     candidates = [p for p in profiles if p.slug != target.slug]
     if args.field:
         candidates = [p for p in candidates if p.field == args.field]
+    left_out = [p for p in candidates if not in_reach(target, p)]
+    if left_out:
+        candidates = [p for p in candidates if in_reach(target, p)]
+        print(f"Left out for language: {len(left_out)} that accept no manuscripts in English.",
+              file=sys.stderr)
     if not candidates:
         print(f"No comparison candidates available.", file=sys.stderr)
         return 1

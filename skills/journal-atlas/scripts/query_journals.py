@@ -33,6 +33,10 @@ Usage:
     # Combine filters: psychology hybrid journals with no AI gate
     python scripts/query_journals.py --field psychology --oa-model hybrid --no-ai-permission-gate
 
+    # Venues that accept manuscripts in Chinese; venues that take only English
+    python scripts/query_journals.py --submission-language Chinese
+    python scripts/query_journals.py --language-class english-only
+
     # JSON output for tooling
     python scripts/query_journals.py --field psychology --min-h-index 50 --format json
 
@@ -53,6 +57,7 @@ import io
 import json
 import re
 import sys
+import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Optional
@@ -93,7 +98,12 @@ class JournalRecord:
     has_zero_embargo: Optional[bool] = None
     methodology_scores: dict[str, int] = field(default_factory=dict)
     last_verified: Optional[str] = None
+    submission_languages: Optional[list[str]] = None  # None = not verified
     extra: dict[str, Any] = field(default_factory=dict)
+
+    @property
+    def language_class(self) -> str:
+        return fit_score.language_class(self.submission_languages)
 
     def as_dict(self) -> dict:
         return {
@@ -113,6 +123,8 @@ class JournalRecord:
             "review_time_months": self.review_time_months,
             "has_zero_embargo": self.has_zero_embargo,
             "last_verified": self.last_verified,
+            "language_class": self.language_class,
+            "submission_languages": self.submission_languages,
         }
 
 
@@ -132,6 +144,7 @@ def parse_journal_file(path: Path) -> JournalRecord:
 
     # Identity
     rec.publisher = _extract_table_value(content, "Publisher")
+    rec.submission_languages = fit_score.submission_languages(content)
     rec.issn_print = _extract_table_value(content, r"ISSN \(Print\)")
 
     # Metrics — try several field labels
@@ -318,6 +331,14 @@ def matches(rec: JournalRecord, args: argparse.Namespace) -> bool:
         if not rec.publisher or args.publisher.lower() not in rec.publisher.lower():
             return False
 
+    if args.language_class and rec.language_class != args.language_class:
+        return False
+
+    if args.submission_language:  # not verified = unknown, so excluded
+        if args.submission_language not in {
+                fit_score.base_language(name) for name in rec.submission_languages or []}:
+            return False
+
     if args.oa_model and rec.oa_model != args.oa_model:
         return False
 
@@ -385,6 +406,27 @@ def matches(rec: JournalRecord, args: argparse.Namespace) -> bool:
 
 
 DEFAULT_COLUMNS = ["name", "field", "publisher", "h_index", "oa_model", "apc_usd", "word_limit"]
+LANGUAGE_COLUMNS = ["language_class", "submission_languages"]
+
+
+def default_columns(records: list[JournalRecord], args: argparse.Namespace) -> list[str]:
+    """The default columns, plus the language ones when a listed venue takes
+    other languages than English (or the query is about language), so such a
+    venue is never listed without saying so."""
+    labelled = {fit_score.LANG_ENGLISH_AND_OTHER, fit_score.LANG_NON_ENGLISH}
+    if args.language_class or args.submission_language or any(
+            r.language_class in labelled for r in records):
+        return DEFAULT_COLUMNS + LANGUAGE_COLUMNS
+    return DEFAULT_COLUMNS
+
+
+def _width(text: str) -> int:
+    """Terminal columns: a CJK character takes two."""
+    return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in text)
+
+
+def _pad(text: str, width: int) -> str:
+    return text + " " * (width - _width(text))
 
 
 def render_table(records: list[JournalRecord], columns: list[str]) -> str:
@@ -395,14 +437,14 @@ def render_table(records: list[JournalRecord], columns: list[str]) -> str:
     # Compute column widths
     headers = columns
     rows = [[_fmt_cell(getattr(r, c, None)) for c in columns] for r in records]
-    widths = [max(len(headers[i]), *(len(row[i]) for row in rows)) for i in range(len(headers))]
+    widths = [max(_width(headers[i]), *(_width(row[i]) for row in rows)) for i in range(len(headers))]
 
     lines = []
     sep = "  ".join("-" * w for w in widths)
-    lines.append("  ".join(h.ljust(w) for h, w in zip(headers, widths)))
+    lines.append("  ".join(_pad(h, w) for h, w in zip(headers, widths)))
     lines.append(sep)
     for row in rows:
-        lines.append("  ".join(cell.ljust(w) for cell, w in zip(row, widths)))
+        lines.append("  ".join(_pad(cell, w) for cell, w in zip(row, widths)))
     return "\n".join(lines)
 
 
@@ -413,6 +455,8 @@ def _fmt_cell(v: Any) -> str:
         return "yes" if v else "no"
     if isinstance(v, float):
         return f"{v:.2f}"
+    if isinstance(v, list):
+        return ", ".join(v)
     return str(v)
 
 
@@ -453,6 +497,13 @@ def collect_files(journals_root: Path) -> list[Path]:
 # ---------- CLI ----------
 
 
+def _language_arg(value: str) -> str:
+    name = fit_score.base_language(value)
+    if name not in fit_score.LANGUAGE_CODES:
+        raise argparse.ArgumentTypeError(f"unknown language {value!r}; use its English name, e.g. Chinese")
+    return name
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Deterministic filter queries over the journal knowledge base.",
@@ -468,6 +519,16 @@ def parse_args() -> argparse.Namespace:
         type=str,
         choices=["subscription", "hybrid", "full_oa", "unknown"],
         help="Open Access model",
+    )
+
+    # Submission language
+    parser.add_argument(
+        "--language-class", choices=fit_score.LANGUAGE_CLASSES,
+        help="By accepted manuscript language (unverified = nobody has checked)",
+    )
+    parser.add_argument(
+        "--submission-language", type=_language_arg,
+        help="Only venues that accept manuscripts in this language, e.g. Chinese",
     )
 
     # AI policy
@@ -525,8 +586,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--columns",
         type=str,
-        default=",".join(DEFAULT_COLUMNS),
-        help=f"Output columns CSV (default: {','.join(DEFAULT_COLUMNS)})",
+        help=(f"Output columns CSV (default: {','.join(DEFAULT_COLUMNS)}; plus "
+              f"{','.join(LANGUAGE_COLUMNS)} when a match takes other languages than English)"),
     )
     parser.add_argument(
         "--sort-by",
@@ -562,7 +623,8 @@ def main() -> int:
             return (v is None, v if v is not None else "")
         filtered.sort(key=sort_key, reverse=args.sort_by in {"h_index", "impact_factor", "two_yr_citedness"})
 
-    columns = [c.strip() for c in args.columns.split(",") if c.strip()]
+    columns = ([c.strip() for c in args.columns.split(",") if c.strip()] if args.columns
+               else default_columns(filtered, args))
 
     if args.format == "json":
         print(render_json(filtered))

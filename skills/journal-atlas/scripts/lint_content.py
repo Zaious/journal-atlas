@@ -106,7 +106,10 @@ def is_contentless(evidence_cell: str) -> bool:
     """
     if not is_uncited(evidence_cell):
         return False
-    return len(re.findall(r"[A-Za-z0-9'-]+", evidence_cell)) <= CONTENTLESS_WORD_LIMIT
+    # Chinese, Japanese and Korean evidence has no spaces to count words by; two
+    # characters are taken as one word.
+    words = len(re.findall(r"[A-Za-z0-9'-]+", evidence_cell)) + len(fit_score.CJK.findall(evidence_cell)) // 2
+    return words <= CONTENTLESS_WORD_LIMIT
 
 
 def check_uncited_high_scores(content: str) -> list[str]:

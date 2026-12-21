@@ -433,6 +433,9 @@ def main():
         domains = [d for d in e.get("domains", []) if d != "bonus"]
         domain_dir = pick_domain_dir(domains) if domains else "psychology"
         slug = slugify(e["name"])
+        if not slug:  # a title with no Latin letters; every such entry would be ".md"
+            print(f"SKIPPED {e['name']!r}: no ASCII file name; use the official English title", file=sys.stderr)
+            continue
         rel = os.path.join("references", "journals", domain_dir, f"{slug}.md")
         abspath = os.path.join(SKILL_ROOT, rel)
 
