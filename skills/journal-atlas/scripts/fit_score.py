@@ -954,7 +954,7 @@ LANGUAGE_CLASSES = (LANG_ENGLISH_ONLY, LANG_ENGLISH_AND_OTHER, LANG_NON_ENGLISH,
 LANGUAGE_CLASS_LABELS = {
     LANG_ENGLISH_ONLY: "English only",
     LANG_ENGLISH_AND_OTHER: "English and other languages",
-    LANG_NON_ENGLISH: "Non-English only",
+    LANG_NON_ENGLISH: "Non-English",
     LANG_UNVERIFIED: "Not verified",
 }
 LANGUAGE_UNVERIFIED_NOTE = "submission language not verified"
@@ -1126,7 +1126,7 @@ def language_exclusion(paper: "Paper", journal: dict[str, Any]) -> Optional[tupl
         return None
     if not ({base_language(name) for name in languages}
             & {base_language(name) for name in paper.manuscript_languages}):
-        return "language", (f"accepts manuscripts only in {', '.join(languages)}; "
+        return "language", (f"takes manuscripts in {', '.join(languages)}; "
                             f"paper can be in {', '.join(paper.manuscript_languages)}")
     if paper.multilingual_venues == "exclude" and language_class(languages) == LANG_ENGLISH_AND_OTHER:
         return "preference", (f"accepts English and other languages ({', '.join(languages)}); "
@@ -1156,9 +1156,11 @@ def language_left_out(results: list["JournalScore"]) -> dict[str, Any]:
     ordered = sorted(groups.items(), key=lambda kv: (kv[0][0], -kv[1], kv[0][1]))
     parts = []
     for (kind, bases), n in ordered:
-        verb = "accepts" if n == 1 else "accept"
-        parts.append(f"{n} more {verb} only {' or '.join(bases)}" if kind == "language" else
-                     f"{n} more {verb} English and other languages, left out as you asked")
+        s = "s" if n == 1 else ""
+        # Not "accept only": some venues name one language and say nothing of others.
+        parts.append(f"{n} more take{s} manuscripts in {' or '.join(bases)}, with no mention of "
+                     "the language you would submit in" if kind == "language" else
+                     f"{n} more accept{s} English and other languages, left out as you asked")
     return {
         "count": sum(groups.values()),
         "groups": [{"kind": kind, "languages": list(bases), "count": n} for (kind, bases), n in ordered],

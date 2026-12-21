@@ -462,7 +462,8 @@ runtime fetch, nothing added to the up-front JS.
 
 Venues are grouped by the language of the full manuscripts they accept: English
 only (僅收英文稿), English and other languages (收英文及其他語言), non-English
-only (僅收非英文稿); an entry nobody has checked is "not verified" (未查證). The
+(收非英文稿; the label does not say "only", because some of these venues do not
+say whether they take English); an entry nobody has checked is "not verified" (未查證). The
 groups are neutral, not a ranking, and the site does not call a venue regional
 or local.
 
@@ -471,7 +472,8 @@ or local.
   abstract requirement does not count as accepting English.
 - **Recommendations** assume an English manuscript unless the author says
   otherwise. Venues that take none of the author's languages are left out and
-  counted on the results page ("8 more accept only Chinese"). A venue that is
+  counted on the results page ("3 more take manuscripts in Chinese, with no
+  mention of the language you would submit in"). A venue that is
   not verified is never left out.
 - **Venues taking English and other languages** are kept in score order. An
   author can ask to have them last or left out; it is never assumed, and there

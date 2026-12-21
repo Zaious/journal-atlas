@@ -60,7 +60,7 @@ If the user hasn't provided enough, ask. Don't guess.
 in another language, or mentions a venue that publishes in one, ask whether they
 would also submit in that language; do not assume it. Pass every language they
 name to `fit_score.py` (`--manuscript-languages "English,Chinese"`). Always
-repeat its "Left out for language" count, e.g. "8 more accept only Chinese", and
+repeat its "Left out for language" count (these venues name other languages; some do not say whether they take English), and
 show the class and languages of any venue that takes English and other languages.
 Only when the user says they rank such venues last or skip them, add
 `--multilingual-venues last` or `exclude`; do not assume it.
