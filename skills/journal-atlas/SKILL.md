@@ -115,7 +115,7 @@ For remaining candidates, assess fit across these dimensions. Each maps to a spe
 
 | Dimension | What to assess | Where to look in the journal file |
 |-----------|---------------|----------------------------------|
-| 1. **Topic density** | Does this journal publish papers on these keywords? | `Subject Density > Top Topics` (count + recency) |
+| 1. **Topic density** | Does this journal publish papers on these keywords? | `Subject Density > Top Topics` (share of the venue's articles, count, recency; `fit_score.py` gives full marks at a tenth of the articles or at 500 articles) |
 | 2. **Methodological alignment** | Does the journal welcome this methodology? | `Soft Metadata > Methodological Preferences` (receptiveness scores 0-5) |
 | 3. **Reviewer pool match** | Will reviewers understand the theoretical framework? | `Soft Metadata > Reviewer Pool Characteristics` (dominant tradition, quantitative mindset bias) |
 | 4. **Sensitive topic tolerance** | Has the journal published similar content before? | `Soft Metadata > Sensitive Topics` (with evidence: e.g. "3 articles 2015-2025") |

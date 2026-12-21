@@ -39,6 +39,7 @@ def collect_topics() -> list[str]:
         # Topics named without a count are real topic names too; the extractor
         # should be able to align a description to them.
         names.update(fit_score._extract_topic_names(content))
+        names.update(topic for topic, _n, _m in fit_score._extract_topic_shares(content))
     return sorted(names)
 
 

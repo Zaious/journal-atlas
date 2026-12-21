@@ -92,11 +92,15 @@ DEFAULT_WEIGHTS: dict[str, float] = {
 # middle of the pack, neither promoted nor buried.
 SHRINKAGE_PRIOR = 50.0
 
-# A topic named in an entry's Top Topics table without an article count (the
-# name came from a source that stores names only). A match says the paper's
-# topic is one of the venue's main topics but not how many articles it has, so
-# it scores the middle of the scale; a counted match can reach 100. See
-# score_topic_density().
+# How a matched topic is scored; see topic_match_score(). How the three numbers
+# were chosen and tested: docs/status/TOPIC_SHARE_2026-12.md.
+TOPIC_FULL_SHARE = 0.10    # this share of the venue's articles gives full marks
+TOPIC_FULL_COUNT = 500     # so does this many articles, whatever the share
+TOPIC_PRIOR_ARTICLES = 50  # with this many articles, evidence and neutral weigh equally
+
+# What a matched topic scores when nothing says how many articles it has: the
+# name came from a source that stores names only. Small tables are pulled
+# towards the same value.
 NAME_ONLY_TOPIC_MATCH = 50.0
 
 
@@ -264,6 +268,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "has_ai_permission_gate": _detect_ai_permission_gate(content),
         "irb_strictness": _extract_irb_strictness(content),
         "topics": _extract_top_topics(content),
+        "topic_shares": _extract_topic_shares(content),
         "topic_names": _extract_topic_names(content),
         "methodology_scores": _extract_methodology_scores(content),
         "sensitive_topics": _extract_sensitive_topics(content),
@@ -657,9 +662,32 @@ _NAME_ONLY_COUNT = re.compile(r"^(n/?a\b|not stated\b)", re.I)
 _NOT_A_TOPIC = re.compile(r"^(\*|\(|not (tabulated|available)\b|topic\b)", re.I)
 
 
+# "15 of 47": the topic is on 15 of the 47 articles that were read.
+_N_OF_M = re.compile(r"([\d,]+)\s+of\s+([\d,]+)\b", re.I)
+
+
+def _extract_topic_shares(content: str) -> list[tuple[str, int, int]]:
+    """(topic, articles, articles read) from Top Topics rows with an "N of M"
+    cell in any column after the topic."""
+    shares: list[tuple[str, int, int]] = []
+    for line in (_extract_subsection(content, "Top Topics") or "").splitlines():
+        if not line.lstrip().startswith("|"):
+            continue
+        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        if _NOT_A_TOPIC.match(cells[0]):
+            continue
+        found = next(filter(None, map(_N_OF_M.match, cells[1:])), None)
+        if found:
+            count, total = (int(g.replace(",", "")) for g in found.groups())
+            if 0 < count <= total:
+                shares.append((cells[0], count, total))
+    return shares
+
+
 def _extract_topic_names(content: str) -> list[str]:
     """Topic names from Subject Density > Top Topics whose count is blank by
-    design ('n/a (name only)', 'not stated').
+    design ('n/a (name only)', 'not stated'). Such a row may still state its
+    size as "N of M" in another column; score_topic_density() then uses that.
 
     Added 2026-11-25. Entries written while OpenAlex was out of quota list the
     venue's topics by name with no count. _extract_top_topics() needs a count,
@@ -1134,10 +1162,18 @@ def language_exclusion(paper: "Paper", journal: dict[str, Any]) -> Optional[tupl
     return None
 
 
-def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, float]:
-    """Sort key for passing venues: score, except that multilingual_venues
-    "last" moves venues taking English and other languages behind the rest."""
+def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, float]:
+    """Sort key for passing venues: score, with two exceptions.
+
+    multilingual_venues "last" moves venues taking English and other languages
+    behind the rest. And a venue whose topic table matches at least one of the
+    paper's topics comes before every venue without a match: compute_score()
+    lets the latter reach 50 on its other dimensions, and a weak match can end
+    below that (docs/status/TOPIC_SHARE_2026-12.md). Venues with no topic table
+    stay among those without a match, by score. Scores are not changed.
+    """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
+            not js.dimension_scores.get("topic_density"),
             -js.score)
 
 
@@ -1253,37 +1289,65 @@ def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[st
 # ---------- Scoring ----------
 
 
+def topic_match_score(count: float, total: float) -> float:
+    """0-100 for a matched topic on `count` of the venue's `total` articles.
+
+    Full marks when the topic makes up a tenth of the articles, or reaches 500
+    articles whatever the share; less in proportion. The fewer articles the
+    table covers, the closer the share result stays to the neutral 50, so 5 of
+    10 scores 58 and 250 of 500 scores 95.
+    """
+    if total <= 0:
+        return NAME_ONLY_TOPIC_MATCH
+    by_share = 100.0 * min(1.0, count / total / TOPIC_FULL_SHARE)
+    by_share = ((total * by_share + TOPIC_PRIOR_ARTICLES * NAME_ONLY_TOPIC_MATCH)
+                / (total + TOPIC_PRIOR_ARTICLES))
+    return max(by_share, 100.0 * min(1.0, count / TOPIC_FULL_COUNT))
+
+
 def score_topic_density(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
     """0-100 topic overlap, or None when there is nothing to compare.
 
-    None rather than a neutral 50: an entry with no topic table would
-    otherwise score higher on this dimension (50) than an entry whose real
-    counts happen to be a weak match (33.3), which rewards missing data.
-    compute_score() redistributes the weight of a None dimension over the
-    ones that do have evidence, so absence neither helps nor hurts.
+    The mean over the paper's topics of topic_match_score() for the best
+    matching row of the venue's Top Topics table; a topic with no match is 0.
+    Until 2026-12-22 a match scored count x 2: 85% of all rows had full marks,
+    and a venue whose largest topic has under 50 articles could never get them.
+
+    `total` is M where a row says "N of M", and the sum of the table's counts
+    otherwise. The sum is used rather than the entry's Total Works because
+    works cover all years while many tables cover five, and because every
+    counted table has one. It leaves out topics below the table's cut, so the
+    shares of a very broad venue are overstated. A name without any number
+    scores the neutral 50.
+
+    None, not a neutral 50, when there is no topic table: a neutral would rank
+    an entry with no table above one whose real counts are a weak match, which
+    rewards missing data. compute_score() handles a None dimension.
     """
     counted = journal.get("topics") or []
+    shares = journal.get("topic_shares") or []
     named = journal.get("topic_names") or []
-    if not paper.topics or not (counted or named):
+    if not paper.topics or not (counted or shares or named):
         return None
+
+    # A row that states "N of M" is scored by that alone.
+    stated = {topic for topic, _, _ in shares}
+    listed = sum(count for _, count in counted)
+    rows = [(topic, topic_match_score(count, total)) for topic, count, total in shares]
+    rows += [(topic, topic_match_score(count, listed)) for topic, count in counted
+             if topic not in stated]
+    rows += [(topic, NAME_ONLY_TOPIC_MATCH) for topic in named if topic not in stated]
 
     def overlaps(a: str, b: str) -> bool:
         a, b = a.lower(), b.lower()
         return a in b or b in a
 
-    total = 0.0
-    for paper_topic in paper.topics:
-        best = 0.0
-        for journal_topic, count in counted:
-            if overlaps(paper_topic, journal_topic):
-                best = max(best, min(100.0, count * 2.0))  # 50 articles → 100
-        # A topic named without a count: relevant, size unknown. A topic that
-        # matches none of the venue's listed topics scores 0 either way; that
-        # is evidence the venue's main topics do not include it.
-        if any(overlaps(paper_topic, name) for name in named):
-            best = max(best, NAME_ONLY_TOPIC_MATCH)
-        total += best
-    return total / len(paper.topics)
+    # A paper topic that matches none of the listed topics scores 0; that is
+    # evidence the venue's main topics do not include it.
+    return sum(
+        max((score for topic, score in rows if overlaps(paper_topic, topic)), default=0.0)
+        for paper_topic in paper.topics
+    ) / len(paper.topics)
 
 
 def score_methodology(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
@@ -1366,19 +1430,20 @@ def score_strategic(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
 
     # A stated blocker or exclusion naming this paper's methodology or topic
     # is a strong negative — these are the entry author saying, in their own
-    # words, who should not submit.
+    # words, who should not submit. The stronger of the two counts.
     signals = ([paper.methodology] if paper.methodology else []) + list(paper.topics)
     signals = [s for s in signals if s]
     if signals:
-        for key, hit_score, miss_score in (
-            ("hard_blockers", 0.0, 85.0),
-            ("not_recommended_for", 15.0, 80.0),
-            ("best_suited_for", 100.0, 55.0),
-        ):
-            text = journal.get(key)
-            if text is None:
-                continue
-            parts.append(hit_score if _mentions_any(text, signals) else miss_score)
+        # A restriction that does not name this paper says nothing about it, so
+        # it adds nothing. Until 2026-12-22 it added 85 (blockers) or 80 (not
+        # recommended for), and a venue scored higher for stating one.
+        if _mentions_any(journal.get("hard_blockers"), signals):
+            parts.append(0.0)
+        elif _mentions_any(journal.get("not_recommended_for"), signals):
+            parts.append(15.0)
+        best = journal.get("best_suited_for")
+        if best is not None:
+            parts.append(100.0 if _mentions_any(best, signals) else 55.0)
 
     if not parts:
         return None

@@ -373,7 +373,7 @@ def test_topic_density_substring_match_scores_above_neutral():
     paper = fit_score.Paper(topics=["Embodied Cognition and Movement"])
     journal = {"topics": [("Embodied Cognition and Movement", 30)]}
     score = fit_score.score_topic_density(paper, journal)
-    assert score == 60.0  # min(100, 30 * 2)
+    assert score == 68.75  # (30 * 100 + 50 * 50) / (30 + 50)
 
 
 def test_topic_density_no_overlap_scores_zero_not_neutral():
@@ -383,6 +383,95 @@ def test_topic_density_no_overlap_scores_zero_not_neutral():
     paper = fit_score.Paper(topics=["Embodied Cognition and Movement"])
     journal = {"topics": [("Unrelated Topic Entirely", 999)]}
     assert fit_score.score_topic_density(paper, journal) == 0.0
+
+
+# Topic share (2026-12-22, docs/status/TOPIC_SHARE_2026-12.md).
+
+
+def _topic(name, count, *others):
+    """Score of a paper on `name`, which has `count` articles in the table."""
+    rows = [(name, count)] + [(f"Other {i}", n) for i, n in enumerate(others)]
+    return fit_score.score_topic_density(fit_score.Paper(topics=[name]), {"topics": rows})
+
+
+def test_half_of_a_small_sample_scores_below_half_of_a_large_one():
+    small, middle, large = (fit_score.topic_match_score(n, 2 * n) for n in (5, 50, 250))
+    assert 50.0 < small < 60.0 < middle < large < 100.0
+
+
+def test_large_venue_gets_full_marks_for_volume_but_not_for_a_minor_topic():
+    assert _topic("Major", 1283, 36624) == 100.0        # 3.4%, but over 500 articles
+    assert _topic("Sizeable", 400, 19600) == 80.0       # 2%, but 400 of the 500
+    assert _topic("Minor", 60, 5940) < 20.0             # count x 2 gave 100
+
+
+def test_small_venue_is_scored_by_share_not_size():
+    assert _topic("Main topic", 33, 53) > 80.0          # count x 2 gave 66
+    assert _topic("Main topic", 33, 53) > _topic("Minor", 60, 5940)
+
+
+def test_incomplete_table_stays_near_neutral():
+    """Theoretical Medicine and Bioethics lists six topics with one article each."""
+    assert 50.0 <= _topic("Bioethics", 1, 1, 1, 1, 1, 1) < 56.0
+
+
+N_OF_M_ENTRY = """# Journal
+
+### Top Topics (last 5 years)
+
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Chinese history and philosophy | n/a (name only) | 15 of 47 |
+| Philosophy of Religion | n/a (name only) | 1 of 47 |
+| Logic, Reasoning, and Knowledge | n/a (name only) | |
+| Aesthetics | 3 of 47 |
+| *(pending)* | | 2 of 47 |
+"""
+
+
+def test_n_of_m_rows_are_scored_by_the_same_rule(tmp_path):
+    entry = tmp_path / "entry.md"
+    entry.write_text(N_OF_M_ENTRY, encoding="utf-8")
+    journal = fit_score.parse_journal_file(entry)
+    assert journal["topic_shares"] == [("Chinese history and philosophy", 15, 47),
+                                       ("Philosophy of Religion", 1, 47), ("Aesthetics", 3, 47)]
+
+    def score(topic):
+        return fit_score.score_topic_density(fit_score.Paper(topics=[topic]), journal)
+
+    assert score("Chinese history and philosophy") == fit_score.topic_match_score(15, 47)
+    # The stated share is used even when it is worth less than a bare name.
+    assert score("Philosophy of Religion") == fit_score.topic_match_score(1, 47) < 50.0
+    assert score("Logic, Reasoning, and Knowledge") == fit_score.NAME_ONLY_TOPIC_MATCH
+
+
+def test_missing_denominator_falls_back_to_the_table_sum_or_neutral():
+    assert _topic("Main topic", 20, 280) == fit_score.topic_match_score(20, 300)
+    assert fit_score.topic_match_score(0, 0) == fit_score.NAME_ONLY_TOPIC_MATCH
+
+
+def test_a_venue_with_a_topic_match_ranks_before_any_venue_without_one():
+    """A weak match can score under 50 while a venue that matches nothing
+    reaches 50 on its other dimensions."""
+    paper = fit_score.Paper(topics=["Older adults", "Voice", "Homes"], methodology="qualitative")
+    strong = {"methodology_scores": {"qualitative": 5}, "first_person_acceptance": 5}
+    weak = {"methodology_scores": {"qualitative": 2}, "first_person_acceptance": 1}
+    venues = {
+        "match": {"topics": [("Older adults", 9), ("Bioethics", 991)], **weak},
+        "no match": {"topics": [("Bioethics", 1000)], **strong},
+        "no table": strong,
+    }
+    results = {}
+    for name, journal in venues.items():
+        js = fit_score.JournalScore(path=Path(name), name=name)
+        js.score, js.dimension_scores = fit_score.compute_score(paper, journal, fit_score.DEFAULT_WEIGHTS)
+        results[name] = js
+    assert results["match"].score < results["no match"].score == results["no table"].score == 50.0
+    order = sorted(results.values(), key=lambda js: fit_score.ranking_key(paper, js))
+    assert order[0].name == "match"
+    # No table and no match stay ordered by score alone; neither is favoured.
+    keys = [fit_score.ranking_key(paper, results[n]) for n in ("no match", "no table")]
+    assert keys[0] == keys[1]
 
 
 # ---------- check_hard_constraints ----------
@@ -537,7 +626,7 @@ def test_unknown_dimensions_are_dropped_not_averaged_in():
     whatever else is missing — the missing parts must not silently pull them
     apart."""
     paper = fit_score.Paper(topics=["Embodied Cognition"], methodology=None)
-    journal = {"topics": [("Embodied Cognition", 50)]}
+    journal = {"topics": [("Embodied Cognition", 500)]}
     total, dims = fit_score.compute_score(paper, journal, fit_score.DEFAULT_WEIGHTS)
     assert dims["topic_density"] == 100.0
     assert dims["methodology_fit"] is None
@@ -646,8 +735,33 @@ def test_strategic_uses_hard_blockers_not_just_review_speed():
     Strategic Notes went unused by every dimension."""
     paper = fit_score.Paper(methodology="autoethnography", timeline_priority="normal")
     blocked = {"hard_blockers": "Autoethnography is not accepted under any framing."}
-    clear = {"hard_blockers": "Requires pre-registration for confirmatory work."}
-    assert fit_score.score_strategic(paper, blocked) < fit_score.score_strategic(paper, clear)
+    assert fit_score.score_strategic(paper, blocked) == 0.0
+
+
+def test_a_restriction_that_does_not_apply_changes_nothing():
+    """Until 2026-12-22 it added 85 or 80, so a venue whose topics did not match
+    scored 50 with blockers on record and 37.5 without."""
+    paper = fit_score.Paper(topics=["Older adults"], methodology="qualitative")
+    plain = {"topics": [("Bioethics", 100)]}
+    applies_not = {"hard_blockers": "No case reports are accepted by this venue.",
+                   "not_recommended_for": "Laboratory studies without human participants."}
+    bare, _ = fit_score.compute_score(paper, plain, fit_score.DEFAULT_WEIGHTS)
+    for key, text in applies_not.items():
+        assert fit_score.compute_score(paper, {**plain, key: text},
+                                       fit_score.DEFAULT_WEIGHTS)[0] == bare == 37.5
+
+
+def test_a_restriction_that_applies_never_raises_a_score():
+    paper = fit_score.Paper(topics=["Older adults"], methodology="qualitative")
+    table = {"topics": [("Older adults", 100)]}
+    blocker = {"hard_blockers": "No qualitative work is accepted."}
+    advice = {"not_recommended_for": "Purely qualitative interview studies."}
+
+    def total(extra):
+        return fit_score.compute_score(paper, {**table, **extra}, fit_score.DEFAULT_WEIGHTS)[0]
+
+    assert total(blocker) < total(advice) < total({})
+    assert total({**blocker, **advice}) == total(blocker)
 
 
 def test_strategic_is_unknown_when_nothing_speaks():
@@ -781,8 +895,8 @@ def test_zero_relevance_never_scores_above_neutral():
 
 def test_relevance_ceiling_rises_with_relevance_and_never_raises_a_score():
     paper = fit_score.Paper(topics=["teacher feedback"])
-    for count, ceiling in ((50, 100.0), (8, 58.0)):
-        journal = {"topics": [("Teacher feedback", count)]}
+    for count, ceiling in ((500, 100.0), (8, 58.0)):  # 8 of 1,000: relevance under 16
+        journal = {"topics": [("Teacher feedback", count), ("Other", 1000 - count)]}
         total, dims = fit_score.compute_score(paper, journal, fit_score.DEFAULT_WEIGHTS)
         assert total <= ceiling
     # Fully relevant venue: the ceiling is 100, so the score is whatever the
@@ -790,7 +904,7 @@ def test_relevance_ceiling_rises_with_relevance_and_never_raises_a_score():
     dims = {k: 60.0 for k in fit_score.DEFAULT_WEIGHTS}
     dims["topic_density"] = 100.0
     observed = sum(dims[k] * w for k, w in fit_score.DEFAULT_WEIGHTS.items())
-    full = {"topics": [("Teacher feedback", 50)]}
+    full = {"topics": [("Teacher feedback", 500)]}
     total, _ = fit_score.compute_score(paper, full, fit_score.DEFAULT_WEIGHTS)
     assert total <= 100.0 and observed > 0
 

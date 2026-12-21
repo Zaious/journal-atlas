@@ -500,7 +500,10 @@ def build_evidence_card(path: Path) -> dict:
         journal_data = fit_score.parse_journal_file(path)
     except Exception:
         journal_data = {}
-    top_topics = sorted(journal_data.get("topics") or [], key=lambda t: -t[1])[:3]
+    # A row that says "15 of 47" states an article count too: the 15.
+    rows = journal_data.get("topics") or [
+        (name, n) for name, n, _ in journal_data.get("topic_shares") or []]
+    top_topics = sorted(rows, key=lambda t: -t[1])[:3]
     ident = identity_fields(content)
     # Print ISSN first when both exist: it is the one a reader is most likely
     # to have seen on a call for papers. Absent for conferences, correctly.
@@ -632,7 +635,7 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         f"Parsed attributes: {json.dumps(asdict(paper))}\n\n"
         "Below are excerpts from the top pre-ranked candidates' curated entries "
         "(policy digest + Subject Density + Soft Metadata + Strategic Notes), in "
-        "score order. Read them and write a real recommendation — not a "
+        "rank order. Read them and write a real recommendation — not a "
         "restatement of the scores:\n\n"
         + "\n\n".join(sections) + "\n\n---\n\n"
         "Write: (1) your top pick with specific reasoning drawn from that journal's "
