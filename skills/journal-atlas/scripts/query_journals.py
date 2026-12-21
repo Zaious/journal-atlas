@@ -162,11 +162,8 @@ def parse_journal_file(path: Path) -> JournalRecord:
     rec.quartile = _normalize_quartile(quart) if quart else None
 
     # Format
-    word_limit = _extract_table_value(content, "Word limit")
     rec.character_limit = fit_score.extract_character_limit(content)
-    # Where a limit is given in Chinese characters, the first number of the
-    # cell is usually that one, so take the figure labelled as words.
-    rec.word_limit = fit_score._extract_word_limit(content) if rec.character_limit else _to_int(word_limit)
+    rec.word_limit = fit_score._extract_word_limit(content)
 
     # Open Access / APC
     oa_section = _extract_subsection(content, "Open Access") or content

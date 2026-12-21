@@ -382,126 +382,95 @@ def describe_length_limit(journal: dict[str, Any]) -> Optional[str]:
     return "; ".join(parts) or None
 
 
+# A figure with a unit that is not words, also as the lower end of a range
+# ("20,000-30,000 characters", "8 to 12 pages").
+_OTHER_UNIT = re.compile(
+    r"\s*(?:(?:[-–—]|to\b)\s*[\d,]+\s*)?(?:(?:double|single)[- ]spaced\s+|(?:printed|journal|manuscript|A4)\s+)*"
+    r"(?:pages?|pp\.?|figures?|tables?|references|Chinese\s+characters?|char(?:acter)?s?|signs?)\b", re.IGNORECASE)
+_NO_LENGTH_LIMIT = re.compile(
+    r"no (?:strict|explicit|formal|hard)\b|not specified|unlimited|"
+    r"no (?:word|page|length)(?: or (?:word|page))? (?:count )?limits?", re.IGNORECASE)
+_LIMIT_IN_PAGES = re.compile(
+    r"(?:stated|counted|given) (?:as|in) pages|pages, not words|one limit, in pages", re.IGNORECASE)
+_NOT_THE_MANUSCRIPT = re.compile(r"abstract|summary|title|keyword|highlight", re.IGNORECASE)
+_SHORT_FORM = re.compile(r"\W*(?:commentar(?:y|ies)|brief (?:communication|report)s?|book reviews?|"
+                         r"editorials?)\b", re.IGNORECASE)
+
+
 def _extract_word_limit(content: str) -> Optional[int]:
     """Word limit in words, or None when the entry doesn't state one.
 
+    The only reader of the Word limit row: query_journals.py,
+    similar_journals.py and lint_content.py call it too. Until 2026-12-22 the
+    first two took the first number in the cell, which could be a page count
+    (MIS Quarterly, 55) or the year in "read 2026-12-22".
+
     Returning None matters more than returning a number. A word limit is a
-    HARD constraint — check_hard_constraints() eliminates the journal outright
-    — and an elimination is invisible to the user, who never sees the venue in
-    order to overrule it. So a wrong number is far worse than no number, and
-    anything ambiguous resolves to None.
-
-    Three ways the naive "first number after the label" reading goes wrong,
-    all measured in this corpus (2026-07-27, 13 of 399 entries):
-
-      "8 pages (full paper) + 2 pages references"   -> 8
-      "No strict limit; recommended <=30 pages"     -> 30
-      "...sampling of 2023-2025 publications..."    -> 2023
-
-    Eleven entries carried page limits read as word limits, which eliminated
-    every realistic manuscript from those venues (ACM TACCESS rejected
-    anything over "30 words"). Pages are not converted to words: the ratio
-    depends on format and template, so any conversion factor would be
-    invented, and this project does not invent numbers.
+    HARD constraint: check_hard_constraints() eliminates the journal outright,
+    and an elimination is invisible to the user, who never sees the venue in
+    order to overrule it. So anything ambiguous resolves to None. Pages are
+    not converted to words: the ratio depends on format and template, so any
+    factor would be invented.
     """
     # Anchor on the bolded label at the start of a table row, which is
-    # TEMPLATE's convention (397/399 entries use "**Word limit**"; a few use
-    # "**Word limit (Standard papers)**"). A loose search for the phrase
-    # anywhere matches prose in other rows — one entry's Desk Rejection Rate
-    # cell mentions "exceeding ~8,000-word limit", and the loose form picked
-    # up that row's date column instead. Explicitly not "negotiability",
-    # which is a separate row whose value is words like "Soft".
+    # TEMPLATE's convention (a few entries use "**Word limit (Standard
+    # papers)**"). A loose search for the phrase anywhere matches prose in
+    # other rows. Explicitly not "negotiability", a separate row.
     row = _WORD_LIMIT_ROW.search(content)
     if not row:
         return None
-    cell = row.group(1).strip()
+    # Source notes and dates first: their digits (a year, a number in a file
+    # name) are not limits.
+    cell = _drop_source_notes(row.group(1))
+    cell = re.sub(r"\b(?:19|20)\d\d-\d\d(?:-\d\d)?\b", "", cell)
+    # What the cell itself marks as replaced: 'The earlier "8,000-10,000,
+    # estimated" is replaced', "An older checklist copy gives 12,000".
+    cell = re.sub(r"\b(?:an older|the earlier|older, kept as older)\b[^.]*", "", cell, flags=re.IGNORECASE).strip()
 
-    # An explicit "there is no limit" beats any number that follows it.
-    if re.search(r"no (?:strict|explicit|formal|hard)\b|not specified|unlimited|"
-                 r"no (?:word|page|length)(?: or (?:word|page))? (?:count )?limits?|"
-                 r"(?:stated|counted|given) (?:as|in) pages|pages, not words",
-                 cell, re.IGNORECASE):
-        return None
     # A cell that opens by recording a blank, an absence or a page-based limit
     # states no word limit, whatever figures its explanation goes on to quote
-    # (2026-12-13: "None prescribed: ... typically between 15 and 30 printed
-    # journal pages" was read as 30 words and eliminated Synthese for every
-    # manuscript; "Blank. ... its only length figure being the 250-word
-    # abstract" was read as 250).
-    if re.match(r"\W*(?:blank|none\b|no\b|n/a|not (?:stated|specified|given|found)|"
-                r"unknown|counted in pages)", cell, re.IGNORECASE):
+    # ("Blank. ... its only length figure being the 250-word abstract"). "No
+    # more than 8,000 words" is a limit.
+    if _LIMIT_IN_PAGES.search(cell) or re.match(
+            r"\W*(?:blank|none\b|no\b(?! (?:more|longer) than)|n/a|"
+            r"not (?:stated|specified|given|found)|unknown|counted in pages)", cell, re.IGNORECASE):
         return None
 
-    # Take the HIGHEST word figure the cell states, not the first or lowest.
-    # This row feeds a hard constraint that eliminates, so it should read as
-    # the journal's own ceiling. Theory & Psychology says "5,000-8,000
-    # standard; up to 10,000 permitted"; reading 5,000 threw out papers the
-    # journal explicitly accepts, and that elimination was invisible to the
-    # user. Where a range is a soft expectation rather than a cap, the
-    # workflow's read-the-file step surfaces the nuance — the constraint's
-    # only job is to avoid excluding a viable venue.
-    #
-    # "Highest number" alone is not enough: Cell states "~50,000 characters
-    # with spaces (~7,500 words)", where the largest figure is a character
-    # count. So when any figure is labelled as words, only those count.
-    # A word figure that belongs to the abstract, title or keywords is not the
-    # manuscript's limit ("structured abstract of 200 words").
-    def _about_the_manuscript(m: re.Match) -> bool:
-        before = cell[max(0, m.start() - 40):m.start()].lower()
-        after = cell[m.end():m.end() + 15].lower()
-        return not re.search(r"abstract|summary|title|keyword|highlight", before + " " + after)
+    def about_the_manuscript(m: re.Match) -> bool:
+        """Not the length of an abstract, a title or the keywords."""
+        before = re.split("[;；。]", cell[:m.start()])[-1][-40:]
+        return not _NOT_THE_MANUSCRIPT.search(before + " " + cell[m.end():m.end() + 15])
 
-    worded = [m.group(1) for m in
-              re.finditer(r"([\d,]+)\s*(?:\([^)]{0,15}\)\s*)?(?:\+|-|–|\s|)?\s*words?\b",
-                          cell, re.IGNORECASE)
-              if _about_the_manuscript(m)]
-    if worded:
-        candidates = worded
-    elif _CHARACTER_FIGURE.search(cell):
-        # A limit in Chinese characters: extract_character_limit() reads it. An
-        # unlabelled number beside it ("15,000-30,000字") is not a word count.
-        return None
-    else:
-        candidates = []
-        for m in re.finditer(r"([\d,]+)", cell):
-            # A figure carrying a page/figure/character unit is not a word count.
-            if re.match(r"\s*(?:pages?|pp\.?|figures?|tables?|char(?:acter)?s?)\b",
-                        cell[m.end():], re.IGNORECASE):
-                continue
-            candidates.append(m.group(1))
-        if not candidates:
-            return None
-
-    def _as_int(text: str) -> Optional[int]:
-        try:
-            return int(text.replace(",", ""))
-        except ValueError:
-            return None
-
-    values = [v for v in (_as_int(x) for x in candidates) if v is not None]
-    if not values:
-        return None
-    candidate = str(max(values))
-
-    try:
-        value = int(candidate.replace(",", ""))
-    except ValueError:
+    worded = [m for m in
+              re.finditer(r"([\d,]*\d)\s*(?:\([^)]{0,15}\)\s*)?(?:\+|-|–|\s|)?\s*words?\b", cell, re.IGNORECASE)
+              if about_the_manuscript(m)]
+    # "No limit" beats the figures that follow it. After the figure it is about
+    # something else ("... No limit is stated for Book Reviews").
+    no_limit = _NO_LENGTH_LIMIT.search(cell)
+    if no_limit and not (worded and worded[0].start() < no_limit.start()):
         return None
 
-    # A four-digit year in a date range ("2023-2025") is not a word limit.
-    # Real limits in this range exist (2,000 words), so only reject when the
-    # number reads as a year in context.
-    if 1900 <= value <= 2100 and re.search(
-        rf"{re.escape(candidate)}\s*[-–—]\s*(?:19|20)\d{{2}}", cell
-    ):
-        return None
-    # Below this no figure in the corpus is a full article's word limit: the
-    # small values read on 2026-12-13 were page counts (30, 40, 50), sample
-    # sizes (2), "10k" read as 10, or abstract lengths. Unknown is safe here,
-    # a wrong number eliminates silently.
-    if value < MIN_PLAUSIBLE_WORD_LIMIT:
-        return None
-    return value
+    # When any figure is labelled as words, unlabelled ones count only if they
+    # continue the list with a thousands comma ("Reports 4,000 words; research
+    # articles 7,000"). Beside a figure in Chinese characters none does, and a
+    # cell with only such figures is for extract_character_limit().
+    unlabelled = [] if _CHARACTER_FIGURE.search(cell) else [
+        m for m in re.finditer(r"(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)(?!,?\d)", cell)
+        if ("," in m.group(1) if worded else not re.fullmatch(r"(?:19|20)\d\d", m.group(1)))
+        and not _OTHER_UNIT.match(cell, m.end()) and about_the_manuscript(m)]
+
+    # A figure stated only for a commentary, a brief report or a book review
+    # says nothing about an article.
+    figures = [m for m in worded + unlabelled
+               if not _SHORT_FORM.match(re.split(r"[;.]\s", cell[:m.start()])[-1])]
+
+    # The HIGHEST figure, not the first: the row feeds a constraint that
+    # eliminates, so it reads as the journal's own ceiling. Theory & Psychology
+    # says "5,000-8,000 standard; up to 10,000 permitted"; reading 5,000 threw
+    # out papers the journal explicitly accepts.
+    value = max((int(m.group(1).replace(",", "")) for m in figures), default=0)
+    # Below this no figure in the corpus is a full article's word limit.
+    return value if value >= MIN_PLAUSIBLE_WORD_LIMIT else None
 
 
 # The smallest number read as a manuscript word limit. Anything lower is
