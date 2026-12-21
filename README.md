@@ -23,12 +23,12 @@ Word limits that are actually enforced, fees an author cannot pay, an ethics app
 
 *A worked example of generative information access, with the model kept out of the ranking:* AI gathers the evidence into the corpus; plain code applies the hard constraints, scores what survives and reports how much evidence each score rests on; AI then explains the survivors — and compares venues on request. [Paper](https://doi.org/10.1145/3805696.3846515) · [live demonstration](https://journal-atlas.chroniclecore.com)
 
-> **Status (2026-11): Pre-release.** <!--n:total-->537<!--/n--> entries — <!--n:journals-->507<!--/n--> journals across <!--n:journal_fields-->20<!--/n--> field
+> **Status (2026-11): Pre-release.** <!--n:total-->547<!--/n--> entries — <!--n:journals-->517<!--/n--> journals across <!--n:journal_fields-->20<!--/n--> field
 > directories (including `philosophy/`, `education/` and `ai-society/`) + <!--n:conferences-->30<!--/n--> conferences across 4 sub-domains
 > (HCI / ML / NLP / Data Mining). Quality breakdown: **114 Sourced** (AI-researched, each claim cites a source) ·
 > **149 Estimated** (family-level estimate, not sourced per journal) · **230 AI-Researched** (per-journal AI research
 > with cited `signal_quality`, v2 coverage-first pivot) · **0 Skeleton**. None of the
-> tiers means a person verified the entry; **first-hand reports: <!--n:first_hand-->12<!--/n--> of <!--n:total-->537<!--/n-->** (see [Tier System](#tier-system)). The JCDL 2026
+> tiers means a person verified the entry; **first-hand reports: <!--n:first_hand-->12<!--/n--> of <!--n:total-->547<!--/n-->** (see [Tier System](#tier-system)). The JCDL 2026
 > paper describes the 399-entry state at tag `jcdl2026`.
 >
 > Until 2026-11-24 these were called Tier 1 and Tier 2; the JCDL 2026 paper (tag `jcdl2026`) uses the old names. The names do not mean a person verified anything.
@@ -209,7 +209,7 @@ read a recommendation.
 
 ### What is actually in the corpus
 
-<!--n:total-->537<!--/n--> entries. Every number in the table below is counted from the
+<!--n:total-->547<!--/n--> entries. Every number in the table below is counted from the
 corpus by `sync_counts.py` and checked in CI, so it is current (the 399-entry
 table of 2026-07-30 that the JCDL 2026 paper describes is the state at tag
 `jcdl2026`). A row's Entries can exceed Sourced + Estimated + AI-Researched:
@@ -220,23 +220,23 @@ cited per-claim research, not a person's verification; see
 | Field | Entries | Sourced | Estimated | AI-Researched | First-hand reports |
 |---|---:|---:|---:|---:|---:|
 | Psychology | <!--n:entries_psychology-->160<!--/n--> | <!--n:sourced_psychology-->8<!--/n--> | <!--n:estimated_psychology-->0<!--/n--> | <!--n:ai_psychology-->152<!--/n--> | <!--n:first_hand_psychology-->0<!--/n--> |
-| Philosophy | <!--n:entries_philosophy-->120<!--/n--> | <!--n:sourced_philosophy-->23<!--/n--> | <!--n:estimated_philosophy-->0<!--/n--> | **<!--n:ai_philosophy-->96<!--/n-->** | <!--n:first_hand_philosophy-->2<!--/n--> |
+| Philosophy | <!--n:entries_philosophy-->122<!--/n--> | <!--n:sourced_philosophy-->23<!--/n--> | <!--n:estimated_philosophy-->0<!--/n--> | **<!--n:ai_philosophy-->98<!--/n-->** | <!--n:first_hand_philosophy-->2<!--/n--> |
 | HCI (journals) | <!--n:entries_hci-->63<!--/n--> | <!--n:sourced_hci-->5<!--/n--> | <!--n:estimated_hci-->0<!--/n--> | <!--n:ai_hci-->58<!--/n--> | <!--n:first_hand_hci-->1<!--/n--> |
 | Cognitive science | <!--n:entries_cognitive_science-->18<!--/n--> | <!--n:sourced_cognitive_science-->0<!--/n--> | <!--n:estimated_cognitive_science-->0<!--/n--> | <!--n:ai_cognitive_science-->18<!--/n--> | <!--n:first_hand_cognitive_science-->0<!--/n--> |
 | Biology | <!--n:entries_biology-->15<!--/n--> | <!--n:sourced_biology-->0<!--/n--> | <!--n:estimated_biology-->0<!--/n--> | <!--n:ai_biology-->15<!--/n--> | <!--n:first_hand_biology-->0<!--/n--> |
-| Education *(new 2026-11)* | <!--n:entries_education-->24<!--/n--> | <!--n:sourced_education-->23<!--/n--> | <!--n:estimated_education-->0<!--/n--> | <!--n:ai_education-->0<!--/n--> | <!--n:first_hand_education-->0<!--/n--> |
+| Education *(new 2026-11)* | <!--n:entries_education-->28<!--/n--> | <!--n:sourced_education-->23<!--/n--> | <!--n:estimated_education-->0<!--/n--> | <!--n:ai_education-->4<!--/n--> | <!--n:first_hand_education-->0<!--/n--> |
 | Economics *(new 2026-11)* | <!--n:entries_economics-->6<!--/n--> | <!--n:sourced_economics-->6<!--/n--> | <!--n:estimated_economics-->0<!--/n--> | <!--n:ai_economics-->0<!--/n--> | <!--n:first_hand_economics-->0<!--/n--> |
 | Organization and management *(new 2026-11)* | <!--n:entries_management-->6<!--/n--> | <!--n:sourced_management-->6<!--/n--> | <!--n:estimated_management-->0<!--/n--> | <!--n:ai_management-->0<!--/n--> | <!--n:first_hand_management-->0<!--/n--> |
 | AI and society *(new 2026-11)* | <!--n:entries_ai_society-->17<!--/n--> | <!--n:sourced_ai_society-->11<!--/n--> | <!--n:estimated_ai_society-->0<!--/n--> | <!--n:ai_ai_society-->5<!--/n--> | <!--n:first_hand_ai_society-->8<!--/n--> |
 | Library and information science *(new 2026-11)* | <!--n:entries_library_science-->30<!--/n--> | <!--n:sourced_library_science-->4<!--/n--> | <!--n:estimated_library_science-->0<!--/n--> | <!--n:ai_library_science-->25<!--/n--> | <!--n:first_hand_library_science-->0<!--/n--> |
-| Communication *(new 2026-11)* | <!--n:entries_communication-->4<!--/n--> | <!--n:sourced_communication-->4<!--/n--> | <!--n:estimated_communication-->0<!--/n--> | <!--n:ai_communication-->0<!--/n--> | <!--n:first_hand_communication-->0<!--/n--> |
+| Communication *(new 2026-11)* | <!--n:entries_communication-->7<!--/n--> | <!--n:sourced_communication-->4<!--/n--> | <!--n:estimated_communication-->0<!--/n--> | <!--n:ai_communication-->3<!--/n--> | <!--n:first_hand_communication-->0<!--/n--> |
 | Sociology *(new 2026-11)* | <!--n:entries_sociology-->4<!--/n--> | <!--n:sourced_sociology-->4<!--/n--> | <!--n:estimated_sociology-->0<!--/n--> | <!--n:ai_sociology-->0<!--/n--> | <!--n:first_hand_sociology-->0<!--/n--> |
 | Anthropology *(new 2026-11)* | <!--n:entries_anthropology-->4<!--/n--> | <!--n:sourced_anthropology-->4<!--/n--> | <!--n:estimated_anthropology-->0<!--/n--> | <!--n:ai_anthropology-->0<!--/n--> | <!--n:first_hand_anthropology-->0<!--/n--> |
 | Political science *(new 2026-11)* | <!--n:entries_political_science-->5<!--/n--> | <!--n:sourced_political_science-->5<!--/n--> | <!--n:estimated_political_science-->0<!--/n--> | <!--n:ai_political_science-->0<!--/n--> | <!--n:first_hand_political_science-->1<!--/n--> |
 | Linguistics *(new 2026-11)* | <!--n:entries_linguistics-->4<!--/n--> | <!--n:sourced_linguistics-->4<!--/n--> | <!--n:estimated_linguistics-->0<!--/n--> | <!--n:ai_linguistics-->0<!--/n--> | <!--n:first_hand_linguistics-->0<!--/n--> |
 | Game studies *(new 2026-11)* | <!--n:entries_game_studies-->6<!--/n--> | <!--n:sourced_game_studies-->3<!--/n--> | <!--n:estimated_game_studies-->0<!--/n--> | <!--n:ai_game_studies-->3<!--/n--> | <!--n:first_hand_game_studies-->0<!--/n--> |
 | HCI (conferences) | <!--n:entries_conferences_hci-->20<!--/n--> | <!--n:sourced_conferences_hci-->0<!--/n--> | <!--n:estimated_conferences_hci-->0<!--/n--> | <!--n:ai_conferences_hci-->20<!--/n--> | <!--n:first_hand_conferences_hci-->0<!--/n--> |
-| Multidisciplinary (*Nature*, *Science*, PNAS, PLOS ONE…) | <!--n:entries_multidisciplinary-->8<!--/n--> | <!--n:sourced_multidisciplinary-->0<!--/n--> | <!--n:estimated_multidisciplinary-->0<!--/n--> | <!--n:ai_multidisciplinary-->8<!--/n--> | <!--n:first_hand_multidisciplinary-->0<!--/n--> |
+| Multidisciplinary (*Nature*, *Science*, PNAS, PLOS ONE…) | <!--n:entries_multidisciplinary-->9<!--/n--> | <!--n:sourced_multidisciplinary-->0<!--/n--> | <!--n:estimated_multidisciplinary-->0<!--/n--> | <!--n:ai_multidisciplinary-->9<!--/n--> | <!--n:first_hand_multidisciplinary-->0<!--/n--> |
 | ML conferences (NeurIPS, ICML, ICLR, AAAI, CVPR) | <!--n:entries_conferences_ml-->5<!--/n--> | <!--n:sourced_conferences_ml-->0<!--/n--> | <!--n:estimated_conferences_ml-->0<!--/n--> | <!--n:ai_conferences_ml-->5<!--/n--> | <!--n:first_hand_conferences_ml-->0<!--/n--> |
 | Medical (*NEJM*, *Lancet*, *JAMA*, *BMJ*, *Annals*) | <!--n:entries_medical-->5<!--/n--> | <!--n:sourced_medical-->0<!--/n--> | <!--n:estimated_medical-->0<!--/n--> | <!--n:ai_medical-->5<!--/n--> | <!--n:first_hand_medical-->0<!--/n--> |
 | Qualitative methods | <!--n:entries_qualitative_methods-->5<!--/n--> | <!--n:sourced_qualitative_methods-->4<!--/n--> | <!--n:estimated_qualitative_methods-->0<!--/n--> | <!--n:ai_qualitative_methods-->1<!--/n--> | <!--n:first_hand_qualitative_methods-->0<!--/n--> |
@@ -244,10 +244,10 @@ cited per-claim research, not a person's verification; see
 | Physics | <!--n:entries_physics-->3<!--/n--> | <!--n:sourced_physics-->0<!--/n--> | <!--n:estimated_physics-->0<!--/n--> | <!--n:ai_physics-->3<!--/n--> | <!--n:first_hand_physics-->0<!--/n--> |
 | Data-mining conferences (KDD, WWW) | <!--n:entries_conferences_data_mining-->2<!--/n--> | <!--n:sourced_conferences_data_mining-->0<!--/n--> | <!--n:estimated_conferences_data_mining-->0<!--/n--> | <!--n:ai_conferences_data_mining-->2<!--/n--> | <!--n:first_hand_conferences_data_mining-->0<!--/n--> |
 
-**First-hand reports: <!--n:first_hand-->12<!--/n--> of <!--n:total-->537<!--/n--> entries**, <!--n:first_hand_public_log-->12<!--/n--> of them with a report quoted from an author's own public submission log. The last column counts entries carrying a first-hand account of a submission or review: a line under `### First-hand reports`, marked `via: contributor` when the reporter wrote it here or `via: public log <URL>` when it is quoted from a log the author keeps in public, or one of the older markers `personal experience YYYY`, `contributed by @handle`, `confirmed by personal experience`. Nobody here has checked either kind; `python skills/journal-atlas/scripts/coverage_by_tier.py` prints the same count per tier.
+**First-hand reports: <!--n:first_hand-->12<!--/n--> of <!--n:total-->547<!--/n--> entries**, <!--n:first_hand_public_log-->12<!--/n--> of them with a report quoted from an author's own public submission log. The last column counts entries carrying a first-hand account of a submission or review: a line under `### First-hand reports`, marked `via: contributor` when the reporter wrote it here or `via: public log <URL>` when it is quoted from a log the author keeps in public, or one of the older markers `personal experience YYYY`, `contributed by @handle`, `confirmed by personal experience`. Nobody here has checked either kind; `python skills/journal-atlas/scripts/coverage_by_tier.py` prints the same count per tier.
 
 Four adjacent fields — psychology, philosophy, HCI, cognitive science — are
-**<!--n:core_pct-->71<!--/n-->% of the corpus (<!--n:core-->381<!--/n--> of <!--n:total-->537<!--/n-->)**. Everything else is a thin, deliberately
+**<!--n:core_pct-->70<!--/n-->% of the corpus (<!--n:core-->383<!--/n--> of <!--n:total-->547<!--/n-->)**. Everything else is a thin, deliberately
 chosen sample of the venues an author in those fields might reach toward: the
 five general-science megajournals, the five general-medicine journals, the major
 ML/NLP conferences. They are landmarks, not coverage.
@@ -277,9 +277,9 @@ Skeleton ──[Soft Metadata written from family-level norms]──► Estimate
                                                               (no banner)
 ```
 
-Current distribution: **<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->0<!--/n--> Estimated · <!--n:ai-->419<!--/n--> AI-Researched · <!--n:skeleton-->4<!--/n--> Skeleton = <!--n:total-->537<!--/n--> total** (<!--n:journals-->507<!--/n--> journals + <!--n:conferences-->30<!--/n--> conferences). On 2026-11-23 and 2026-11-24, 103 entries moved to Sourced after meeting the gate in `scripts/tier1_gate.py` (at least 6 of 7 Soft Metadata subsections with two or more cited lines each) and an independent spot-check of their claim–source pairs; the check found no pair contradicted by its source, but a handful of pairs were only partly supported, and those were corrected.
+Current distribution: **<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->0<!--/n--> Estimated · <!--n:ai-->429<!--/n--> AI-Researched · <!--n:skeleton-->4<!--/n--> Skeleton = <!--n:total-->547<!--/n--> total** (<!--n:journals-->517<!--/n--> journals + <!--n:conferences-->30<!--/n--> conferences). On 2026-11-23 and 2026-11-24, 103 entries moved to Sourced after meeting the gate in `scripts/tier1_gate.py` (at least 6 of 7 Soft Metadata subsections with two or more cited lines each) and an independent spot-check of their claim–source pairs; the check found no pair contradicted by its source, but a handful of pairs were only partly supported, and those were corrected.
 
-**What the tier names do not mean.** No tier requires a first-hand human report: **<!--n:first_hand-->12<!--/n--> of <!--n:total-->537<!--/n--> entries** carry a first-hand account of a submission or review (a `### First-hand reports` line, or `personal experience YYYY`, `contributed by @handle`); <!--n:first_hand_public_log-->12<!--/n--> of them quote an author's own public submission log rather than a contributor. Every entry was written by the maintainer working with an AI model; there are no outside contributors yet.
+**What the tier names do not mean.** No tier requires a first-hand human report: **<!--n:first_hand-->12<!--/n--> of <!--n:total-->547<!--/n--> entries** carry a first-hand account of a submission or review (a `### First-hand reports` line, or `personal experience YYYY`, `contributed by @handle`); <!--n:first_hand_public_log-->12<!--/n--> of them quote an author's own public submission log rather than a contributor. Every entry was written by the maintainer working with an AI model; there are no outside contributors yet.
 
 - **Sourced** is deeper per-journal research that the maintainer directed and an AI carried out: claims cite article counts and source URLs. It is the default state of an entry with no warning banner. Promotion does not require anyone who has submitted to or reviewed for the journal, and it does not mean anyone did. (Formerly "Tier 1 (evidence-backed)".)
 - **Estimated** is a family-level estimate: Soft Metadata adapted from norms shared by a group of similar journals, with no per-journal sources. It is not human-verified either. (Formerly "Tier 2 (community estimate)"; "community" named the knowledge it was adapted from, not people who reviewed the entry.)

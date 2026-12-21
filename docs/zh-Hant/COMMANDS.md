@@ -17,7 +17,7 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 - 走拒稿後備鏈條（Rejection Fallback Chain）
 - 推薦時附證據引用 + 分層可信度標記
 
-**Entry-count-aware 設計**：從現在 <!--n:total-->537<!--/n--> entries 繼續擴張：
+**Entry-count-aware 設計**：從現在 <!--n:total-->547<!--/n--> entries 繼續擴張：
 - ≤20 entries：直接全讀
 - 21–50：`scripts/fit_score.py` 預排
 - 50+：強制預排，AI 只讀 top 10–15
