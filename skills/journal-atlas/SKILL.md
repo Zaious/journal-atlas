@@ -60,7 +60,7 @@ If the user hasn't provided enough, ask. Don't guess.
 in another language, or mentions a venue that publishes in one, ask whether they
 would also submit in that language; do not assume it. Pass every language they
 name to `fit_score.py` (`--manuscript-languages "English,Chinese"`). Always
-repeat its "Left out for language" count, e.g. "8 more accept only Chinese", and
+repeat its "Left out for language" count (these venues name other languages; some do not say whether they take English), and
 show the class and languages of any venue that takes English and other languages.
 Only when the user says they rank such venues last or skip them, add
 `--multilingual-venues last` or `exclude`; do not assume it.
@@ -91,7 +91,9 @@ Eliminate journals that fail any hard constraint:
 
 - Venue accepts manuscripts in none of the user's languages (never eliminate one
   whose submission languages are not verified; say that they are not)
-- Word limit too low for the paper
+- Word limit too low for the paper. A limit in Chinese characters (字) is not a
+  word limit: never compare it with an English word count or convert it. It
+  applies to a Chinese manuscript, whose length goes in `--character-count`
 - **APC exceeds budget** — apply this carefully:
   - Subscription-only journal → effective cost = $0
   - **Hybrid journal + user accepts paywall** → effective cost = $0 (subscription path); only eliminate if user explicitly required OA

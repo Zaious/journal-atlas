@@ -182,6 +182,8 @@ def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
     facts = []
     if languages := fit_score.submission_languages(text):
         facts.append({"label": "Submission languages", "value": ", ".join(languages)})
+    if share := fit_score.english_share(text):
+        facts.append({"label": "Articles in English", "value": share})
     seen_names: set[str] = set()
     for section, label, name in KEY_FACTS:
         value = found.get((section, label))

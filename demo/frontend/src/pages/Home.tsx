@@ -13,7 +13,7 @@ import { EvidenceVisual, UnknownVisual } from "../components/HomeVisuals";
 import { HumanEvidence } from "../components/HumanEvidence";
 import { VersionLine } from "../components/VersionLine";
 import { useLang } from "../i18n";
-import { languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
+import { englishShareNote, languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
 import { HOME, fieldLabel, type HomeText, type StageName, type StageStatus } from "../locales/home";
 
 interface ParsedPaper {
@@ -49,6 +49,7 @@ interface Candidate {
   // Absent from a server older than 2026-12-21.
   language_class?: LanguageClass;
   submission_languages?: LanguageItem[];
+  english_share?: string | null;
 }
 
 /** Hostname only, so a long publisher URL does not wrap the card. */
@@ -580,6 +581,7 @@ export default function Home() {
                         <span className="entry-tier">
                           {" "}
                           {languageLabel(c.language_class, lang)} ({languageNames(c.submission_languages ?? [], lang)})
+                          {c.english_share && englishShareNote(c.english_share, lang)}
                         </span>
                       )}
                     </span>

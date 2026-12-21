@@ -24,6 +24,7 @@
 | **Society / Association** | *(if any)* |
 | **Editorial Board Location** | *(country, institution)* |
 | **Submission Languages** | *(optional; languages full manuscripts are accepted in, e.g. "Chinese (Traditional), English ([source](URL), read YYYY-MM-DD)")* |
+| **English Share of Research Articles** | *(optional; e.g. "20 of 47 (43%), 2021–2025, counted from the journal's own contents pages ([source](URL), read YYYY-MM-DD)")* |
 | **Regional Indexes** | *(optional; national or regional lists that include the venue, e.g. TSSCI, THCI, with source)* |
 | **Stated Regional Focus** | *(optional; only when the venue itself states one, with source)* |
 
@@ -33,6 +34,13 @@
 > English. Put any remark inside the source parenthesis. Leave the row out, or
 > write `*(pending)*`, when nobody has checked. Do not write a class such as
 > "non-English": `fit_score.language_class()` derives it from this row.
+> **English Share of Research Articles** tells a reader how often a venue that
+> takes several languages publishes in English. Count research articles from
+> the journal's own contents pages, and take each one's language from its full
+> text; give the count, the years and the source. Do not use OpenAlex's
+> `language` field: tested on 10 journals (2026-12-21), 23 of the 25 works it
+> labelled English were Chinese, and four of the journals were absent. The row
+> is information only and is never scored.
 > The lists named under Regional Indexes are explained in the
 > [glossary](references/glossary.md#national-and-regional-lists).
 
@@ -117,7 +125,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | e.g. Research, Theoretical, Methodological, Commentary, Review |
-| **Word limit** | *(per article type if different)* |
+| **Word limit** | *(per article type if different; keep the unit: a limit in Chinese characters is "20,000 characters (字)", never "words")* |
 | **Word limit negotiability** | Hard limit / Soft (extensions possible) / Flexible (case-by-case) |
 | **Abstract limit** | words |
 | **Reference limit** | *(if any)* |

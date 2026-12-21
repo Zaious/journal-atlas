@@ -109,6 +109,9 @@ class Paper:
     topics: list[str] = field(default_factory=list)
     methodology: Optional[str] = None
     word_count: Optional[int] = None
+    # Length of a Chinese manuscript in characters (字). Never converted to
+    # words or compared with a limit in words.
+    character_count: Optional[int] = None
     apc_budget: Optional[int] = None
     oa_required: bool = False  # True = author needs immediate OA (no paywall acceptable)
     ai_usage: bool = False
@@ -142,6 +145,7 @@ class Paper:
             topics=data.get("topics", []),
             methodology=data.get("methodology"),
             word_count=data.get("word_count"),
+            character_count=data.get("character_count"),
             apc_budget=data.get("apc_budget"),
             oa_required=data.get("oa_required", False),
             ai_usage=data.get("ai_usage", False),
@@ -188,6 +192,12 @@ class JournalScore:
         if not self.submission_languages:
             self.warnings.append(LANGUAGE_UNVERIFIED_NOTE)
 
+    def set_length(self, paper: Paper, journal: dict[str, Any]) -> None:
+        """Record a note when a length limit could not be compared."""
+        note = check_length(paper, journal)[1]
+        if note:
+            self.warnings.append(note)
+
     def cost_note(self) -> str:
         """Short human-readable cost annotation."""
         if self.oa_model == "hybrid":
@@ -196,7 +206,7 @@ class JournalScore:
         if self.oa_model == "subscription":
             return "$0 (subscription only — paywalled)"
         if self.oa_model == "full_oa":
-            oa = f"${self.apc_oa_usd:,}" if self.apc_oa_usd else "?"
+            oa = f"${self.apc_oa_usd:,}" if self.apc_oa_usd is not None else "?"
             return f"{oa} (full OA)"
         return "unknown"
 
@@ -246,6 +256,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
     return {
         "name": name,
         "word_limit": _extract_word_limit(content),
+        "character_limit": extract_character_limit(content),
         "apc_usd_oa": listed_apc,  # Cost if OA path is chosen
         "apc_usd_subscription": 0 if has_subscription_path else None,  # $0 if available
         "oa_model": oa_model,  # "subscription" / "hybrid" / "full_oa" / "unknown"
@@ -328,6 +339,44 @@ def _extract_h1(content: str) -> Optional[str]:
     return match.group(1).strip() if match else None
 
 
+_WORD_LIMIT_ROW = re.compile(
+    r"^\|\s*\*\*Word limit(?! negotiability)[^*]*\*\*\s*\|([^|]*)\|", re.IGNORECASE | re.MULTILINE)
+# "20,000字", "15,000-30,000 characters (字)", "20,000 Chinese characters". The
+# plain word "characters" does not match: in this corpus it counts the letters
+# and spaces of a text in Latin script ("60,000 characters, spaces excluded").
+_CHARACTER_FIGURE = re.compile(
+    r"([\d,]*\d)\s*(萬)?\s*(?:characters?\s*[(（]\s*字\s*[)）]|Chinese\s+characters?\b|[(（]?字)",
+    re.IGNORECASE)
+
+
+def extract_character_limit(content: str) -> Optional[int]:
+    """Length limit counted in Chinese characters (字), or None. The highest
+    figure in the Word limit row, for the reason _extract_word_limit() gives."""
+    row = _WORD_LIMIT_ROW.search(content)
+    if not row or re.search(r"no (?:strict|explicit|formal|hard)\b|unlimited", row.group(1), re.IGNORECASE):
+        return None
+    cell = row.group(1)
+    values = [int(m.group(1).replace(",", "")) * (10_000 if m.group(2) else 1)
+              for m in _CHARACTER_FIGURE.finditer(cell)
+              if not re.search(r"abstract|summary|title|keyword|摘要|提要",
+                               re.split("[;；。]", cell[:m.start()])[-1][-40:], re.IGNORECASE)]
+    value = max(values, default=0)
+    return value if value >= MIN_PLAUSIBLE_WORD_LIMIT else None
+
+
+def format_characters(n: int) -> str:
+    return f"{n:,} characters (字)"
+
+
+def describe_length_limit(journal: dict[str, Any]) -> Optional[str]:
+    """"10,000 words" / "20,000 characters (字) in Chinese; 7,500 words"."""
+    words, characters = journal.get("word_limit"), journal.get("character_limit")
+    parts = [f"{format_characters(characters)} in Chinese"] if characters else []
+    if words:
+        parts.append(f"{words:,} words")
+    return "; ".join(parts) or None
+
+
 def _extract_word_limit(content: str) -> Optional[int]:
     """Word limit in words, or None when the entry doesn't state one.
 
@@ -357,10 +406,7 @@ def _extract_word_limit(content: str) -> Optional[int]:
     # cell mentions "exceeding ~8,000-word limit", and the loose form picked
     # up that row's date column instead. Explicitly not "negotiability",
     # which is a separate row whose value is words like "Soft".
-    row = re.search(
-        r"^\|\s*\*\*Word limit(?! negotiability)[^*]*\*\*\s*\|([^|]*)\|",
-        content, re.IGNORECASE | re.MULTILINE,
-    )
+    row = _WORD_LIMIT_ROW.search(content)
     if not row:
         return None
     cell = row.group(1).strip()
@@ -406,6 +452,10 @@ def _extract_word_limit(content: str) -> Optional[int]:
               if _about_the_manuscript(m)]
     if worded:
         candidates = worded
+    elif _CHARACTER_FIGURE.search(cell):
+        # A limit in Chinese characters: extract_character_limit() reads it. An
+        # unlabelled number beside it ("15,000-30,000字") is not a word count.
+        return None
     else:
         candidates = []
         for m in re.finditer(r"([\d,]+)", cell):
@@ -454,6 +504,11 @@ def _extract_word_limit(content: str) -> Optional[int]:
 MIN_PLAUSIBLE_WORD_LIMIT = 1500
 
 
+# "$90" and "US$90", but not "NT$2,000" or "HK$500": the figure is compared with
+# a budget in US dollars.
+USD_AMOUNT = r"(?:(?<![A-Za-z])|(?<=US))\$\s*([\d,]+)"
+
+
 def _extract_listed_apc(content: str) -> Optional[int]:
     """Find the listed OA APC (the price an author pays if they choose OA).
 
@@ -462,7 +517,7 @@ def _extract_listed_apc(content: str) -> Optional[int]:
     """
     oa_section = _extract_subsection(content, "Open Access")
     text = oa_section or content
-    pattern = re.search(r"APC.*?\$\s*([\d,]+)", text, re.IGNORECASE)
+    pattern = re.search(r"APC.*?" + USD_AMOUNT, text, re.IGNORECASE)
     if not pattern:
         return None
     try:
@@ -899,7 +954,7 @@ LANGUAGE_CLASSES = (LANG_ENGLISH_ONLY, LANG_ENGLISH_AND_OTHER, LANG_NON_ENGLISH,
 LANGUAGE_CLASS_LABELS = {
     LANG_ENGLISH_ONLY: "English only",
     LANG_ENGLISH_AND_OTHER: "English and other languages",
-    LANG_NON_ENGLISH: "Non-English only",
+    LANG_NON_ENGLISH: "Non-English",
     LANG_UNVERIFIED: "Not verified",
 }
 LANGUAGE_UNVERIFIED_NOTE = "submission language not verified"
@@ -1008,6 +1063,19 @@ def submission_languages(content: str) -> Optional[list[str]]:
         return None
 
 
+def english_share(content: str) -> Optional[str]:
+    """The optional English Share of Research Articles row without its source
+    note ("20 of 47 (43%), 2021–2025, counted from ..."), or None; also None for
+    a venue that takes only English. Information for the reader, never scored."""
+    if language_class(submission_languages(content)) == LANG_ENGLISH_ONLY:
+        return None
+    m = re.search(r"^\|\s*\*\*English Share of Research Articles\*\*\s*\|([^|\n]*)",
+                  extract_h2_block(content, "Identity"), re.MULTILINE)
+    if not m or re.fullmatch(r"\s*\*?\(.*\)\*?\s*", m.group(1)):
+        return None
+    return _drop_source_notes(m.group(1)) or None
+
+
 def base_language(name: str) -> str:
     """"Chinese (Traditional)", "Traditional Chinese", "zh-TW" -> "Chinese".
     Varieties are matched together: an author can convert between them. An
@@ -1058,7 +1126,7 @@ def language_exclusion(paper: "Paper", journal: dict[str, Any]) -> Optional[tupl
         return None
     if not ({base_language(name) for name in languages}
             & {base_language(name) for name in paper.manuscript_languages}):
-        return "language", (f"accepts manuscripts only in {', '.join(languages)}; "
+        return "language", (f"takes manuscripts in {', '.join(languages)}; "
                             f"paper can be in {', '.join(paper.manuscript_languages)}")
     if paper.multilingual_venues == "exclude" and language_class(languages) == LANG_ENGLISH_AND_OTHER:
         return "preference", (f"accepts English and other languages ({', '.join(languages)}); "
@@ -1088,9 +1156,11 @@ def language_left_out(results: list["JournalScore"]) -> dict[str, Any]:
     ordered = sorted(groups.items(), key=lambda kv: (kv[0][0], -kv[1], kv[0][1]))
     parts = []
     for (kind, bases), n in ordered:
-        verb = "accepts" if n == 1 else "accept"
-        parts.append(f"{n} more {verb} only {' or '.join(bases)}" if kind == "language" else
-                     f"{n} more {verb} English and other languages, left out as you asked")
+        s = "s" if n == 1 else ""
+        # Not "accept only": some venues name one language and say nothing of others.
+        parts.append(f"{n} more take{s} manuscripts in {' or '.join(bases)}, with no mention of "
+                     "the language you would submit in" if kind == "language" else
+                     f"{n} more accept{s} English and other languages, left out as you asked")
     return {
         "count": sum(groups.values()),
         "groups": [{"kind": kind, "languages": list(bases), "count": n} for (kind, bases), n in ordered],
@@ -1101,6 +1171,51 @@ def language_left_out(results: list["JournalScore"]) -> dict[str, Any]:
 # ---------- Hard constraint checks ----------
 
 
+def check_length(paper: Paper, journal: dict[str, Any]) -> tuple[Optional[str], Optional[str]]:
+    """(elimination reason, note), each None when there is nothing to say.
+
+    Words are compared with a limit in words and Chinese characters with a
+    limit in characters, never one with the other: any conversion factor would
+    be invented. A paper's length is in characters when `character_count` gives
+    it, or when Chinese is its only manuscript language, because `word_count`
+    is then a count of 字. A limit that cannot be compared eliminates nothing;
+    the note says so.
+    """
+    languages = {base_language(name) for name in paper.manuscript_languages}
+    chinese_only = languages == {"Chinese"}
+    words = None if chinese_only else paper.word_count
+    characters = paper.character_count or (paper.word_count if chinese_only else None)
+    if "Chinese" not in languages:
+        characters = None
+    word_limit, character_limit = journal.get("word_limit"), journal.get("character_limit")
+
+    over_words = over_characters = None
+    if words and word_limit and words > word_limit:
+        over_words = f"word_limit too low ({word_limit:,} < paper {words:,})"
+    if characters and character_limit and characters > character_limit:
+        over_characters = (f"length limit too low ({format_characters(character_limit)} < "
+                           f"paper {characters:,})")
+
+    if over_words or over_characters:
+        # Ruled out only when the paper is too long in every language it could
+        # be submitted in there.
+        accepted = {base_language(name) for name in journal.get("submission_languages") or languages}
+        usable = languages & accepted
+        if over_words and character_limit and "Chinese" in usable and not over_characters:
+            return None, (f"over the limit in words ({word_limit:,}); the limit for a manuscript in "
+                          f"Chinese is {format_characters(character_limit)}")
+        if over_characters and usable - {"Chinese"} and not over_words:
+            return None, f"over the limit for a manuscript in Chinese ({format_characters(character_limit)})"
+        return over_words or over_characters, None
+
+    if words and character_limit and not word_limit and not characters:
+        return None, (f"length limit is {format_characters(character_limit)} for manuscripts in Chinese; "
+                      "not compared with a count in words")
+    if characters and word_limit and not character_limit:
+        return None, f"length limit is {word_limit:,} words; not compared with a count in characters"
+    return None, None
+
+
 def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[str]:
     """Return elimination reason if hard constraint fails, else None."""
     # First, so that every venue in another language is counted as such by
@@ -1109,12 +1224,9 @@ def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[st
     if excluded:
         return excluded[1]
 
-    if paper.word_count and journal.get("word_limit"):
-        if paper.word_count > journal["word_limit"]:
-            return (
-                f"word_limit too low ({journal['word_limit']:,} < "
-                f"paper {paper.word_count:,})"
-            )
+    too_long = check_length(paper, journal)[0]
+    if too_long:
+        return too_long
 
     if paper.apc_budget is not None:
         eff_apc = effective_apc(journal, paper.oa_required)
@@ -1478,6 +1590,8 @@ def parse_args() -> argparse.Namespace:
 
     parser.add_argument("--methodology", type=str, help="e.g. theoretical, autoethnography")
     parser.add_argument("--word-count", type=int)
+    parser.add_argument("--character-count", type=int,
+                        help="Length of a Chinese manuscript in characters (字)")
     parser.add_argument("--apc-budget", type=int)
     parser.add_argument(
         "--require-oa",
@@ -1523,6 +1637,7 @@ def build_paper(args: argparse.Namespace) -> Paper:
         topics=[t.strip() for t in (args.topics or "").split(",") if t.strip()],
         methodology=args.methodology,
         word_count=args.word_count,
+        character_count=args.character_count,
         apc_budget=args.apc_budget,
         oa_required=args.require_oa,
         fields=[f.strip() for f in (args.fields or "").split(",") if f.strip()],
@@ -1546,6 +1661,7 @@ def main() -> int:
         return 1
 
     results: list[JournalScore] = []
+    limits: dict[Path, Optional[str]] = {}
     for path in candidate_paths:
         try:
             journal_data = parse_journal_file(path)
@@ -1561,6 +1677,8 @@ def main() -> int:
             apc_oa_usd=journal_data.get("apc_usd_oa"),
         )
         js.set_language(paper, journal_data)
+        js.set_length(paper, journal_data)
+        limits[path] = describe_length_limit(journal_data)
 
         elim = check_hard_constraints(paper, journal_data)
         if elim:
@@ -1600,6 +1718,11 @@ def main() -> int:
             print(f"\n{i}. {r.name}  ({r.score:.1f}/100)")
             print(f"     Cost: {r.cost_note()}")
             print(f"     Submission languages: {describe_languages(r.submission_languages)}")
+            if limits[r.path]:
+                print(f"     Length limit: {limits[r.path]}")
+            for note in r.warnings:
+                if note != LANGUAGE_UNVERIFIED_NOTE:  # the language line says it
+                    print(f"     Note: {note}")
             for dim, score in r.dimension_scores.items():
                 shown = "no data" if score is None else f"{score:.1f}"
                 print(f"     {dim:30s} {shown:>8s}")

@@ -5,7 +5,7 @@ derived from it: the class, validation, the query filters, the scorer's
 language rules and left-out count, the site manifest; and that a venue with a
 Chinese title gets through the same tools.
 
-No real entry has the row yet (2026-12-21), so these use fixture entries only.
+Fixture entries only, so that no test depends on what a real entry says today.
 """
 from __future__ import annotations
 
@@ -237,9 +237,9 @@ def test_english_is_the_default_and_the_count_is_reported(monkeypatch, capsys, c
     assert names(out["eliminated"]) == [CHINESE_TITLE]
     assert out["left_out_for_language"] == {
         "count": 1, "groups": [{"kind": "language", "languages": ["Chinese"], "count": 1}],
-        "note": "1 more accepts only Chinese"}
+        "note": "1 more takes manuscripts in Chinese, with no mention of the language you would submit in"}
     text = run_fit(monkeypatch, capsys, corpus, as_json=False)
-    assert "Left out for language: 1 more accepts only Chinese." in text
+    assert "Left out for language: 1 more takes manuscripts in Chinese, with no mention of the language you would submit in." in text
     assert "Submission languages: English and other languages: English, French" in text
 
 
@@ -247,7 +247,7 @@ def test_a_chinese_only_paper_leaves_out_venues_without_chinese(monkeypatch, cap
     out = run_fit(monkeypatch, capsys, corpus, "--manuscript-languages", "Chinese")
     assert names(out["passing"]) == [CHINESE_TITLE, "Unverified Test"]
     assert out["left_out_for_language"]["note"] == (
-        "1 more accepts only English; 1 more accepts only English or French")
+        "1 more takes manuscripts in English, with no mention of the language you would submit in; 1 more takes manuscripts in English or French, with no mention of the language you would submit in")
 
 
 def test_listing_both_languages_reaches_every_venue(monkeypatch, capsys, corpus):
@@ -271,7 +271,7 @@ def test_a_venue_failing_two_constraints_still_counts_for_language():
     paper = fit_score.Paper(word_count=99_999)
     reason = fit_score.check_hard_constraints(
         paper, {"submission_languages": ["Chinese"], "word_limit": 5000})
-    assert "only in Chinese" in reason
+    assert "takes manuscripts in Chinese" in reason
 
 
 @pytest.mark.parametrize("choice,passing,left_out", [
@@ -288,7 +288,7 @@ def test_multilingual_venues(monkeypatch, capsys, corpus, choice, passing, left_
     assert all(r["score"] == scores[r["name"]] for r in out["passing"])
     if choice == "exclude":
         assert out["left_out_for_language"]["note"] == (
-            "1 more accepts only Chinese; 1 more accepts English and other languages, left out as you asked")
+            "1 more takes manuscripts in Chinese, with no mention of the language you would submit in; 1 more accepts English and other languages, left out as you asked")
 
 
 def test_paper_json_fields():

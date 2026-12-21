@@ -23,13 +23,13 @@ const CLASS_NAMES: Record<Lang, Record<LanguageClass, string>> = {
   en: {
     "english-only": "English only",
     "english-and-other": "English and other languages",
-    "non-english": "Non-English only",
+    "non-english": "Non-English",
     unverified: "Not verified",
   },
   "zh-Hant": {
     "english-only": "僅收英文稿",
     "english-and-other": "收英文及其他語言",
-    "non-english": "僅收非英文稿",
+    "non-english": "收非英文稿",
     unverified: "未查證",
   },
 };
@@ -45,6 +45,14 @@ export function languageNames(items: LanguageItem[], lang: Lang, joiner = lang =
   return items.map((i) => (i.code && names.of(i.code)) || i.name).join(joiner);
 }
 
+/** "; 20 of 47 (43%) research articles in English, 2021–2025", from the
+ * entry's English Share row: the count and the years are its first two clauses. */
+export function englishShareNote(share: string, lang: Lang): string {
+  const [count, years] = share.split(", ");
+  if (lang === "en") return `; ${count} research articles in English${years ? `, ${years}` : ""}`;
+  return `；研究論文中英文稿 ${count.replace(" of ", "/")}${years ? `，${years}` : ""}`;
+}
+
 /** What screening left out for language, in one line. */
 export function leftOutLine(leftOut: LeftOut, lang: Lang): string {
   const parts = leftOut.groups.map(({ kind, languages, count }) => {
@@ -53,8 +61,8 @@ export function leftOutLine(leftOut: LeftOut, lang: Lang): string {
         ? `${count} more ${count === 1 ? "accepts" : "accept"} English and other languages, left out as you asked`
         : `另有 ${count} 個收英文及其他語言，已依你的要求排除`;
     return lang === "en"
-      ? `${count} more ${count === 1 ? "accepts" : "accept"} only ${languageNames(languages, lang, " or ")}`
-      : `另有 ${count} 個只收${languageNames(languages, lang, "或")}稿件`;
+      ? `${count} more ${count === 1 ? "takes" : "take"} manuscripts in ${languageNames(languages, lang, " or ")}, with no mention of the language you would submit in`
+      : `另有 ${count} 個收${languageNames(languages, lang, "或")}稿件，沒有提到收你要投稿的語言`;
   });
   const hint = leftOut.groups.some((g) => g.kind === "language");
   return lang === "en"
