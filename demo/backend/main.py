@@ -246,12 +246,26 @@ def normalise_language_fields(data: dict) -> dict:
             "multilingual_venues": choice if choice in fit_score.MULTILINGUAL_CHOICES else None}
 
 
+def unquote(value):
+    """The extracted value without quotation marks around its strings. The
+    field descriptions quote their choices, and the model often copies the
+    marks: it answered '"exclude"' where 'exclude' was meant, which every
+    comparison then rejected as unreadable (2026-12-22)."""
+    if isinstance(value, dict):
+        return {k: unquote(v) for k, v in value.items()}
+    if isinstance(value, list):
+        return [unquote(v) for v in value]
+    if isinstance(value, str):
+        return value.strip().strip("\"'\u201c\u201d").strip()
+    return value
+
+
 async def extract_paper(provider, freeform_text: str) -> tuple[fit_score.Paper, str | None]:
     """The Paper the scorer takes, plus the one stated constraint it has no
     field for. venue_type decides which venues may be recommended at all, so
     it eliminates like a hard constraint, but fit_score.Paper is the skill's
     schema and the demo does not get to widen it."""
-    data = await provider.extract(_build_extraction_prompt(freeform_text), PAPER_SCHEMA)
+    data = unquote(await provider.extract(_build_extraction_prompt(freeform_text), PAPER_SCHEMA))
     return fit_score.Paper.from_dict(normalise_language_fields(data)), normalise_venue_type(data.get("venue_type"))
 
 
