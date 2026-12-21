@@ -24,6 +24,7 @@
 | **URL** | https://www.tandfonline.com/journals/sinq20 |
 | **Author / Submission Guidelines** | The Instructions for authors are linked from https://www.tandfonline.com/journals/sinq20/about-this-journal; the live instruction page (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=sinq20) returned HTTP 403 on 2026-11-23, but an archived copy exists and was read raw: Wayback snapshot 2025-06-30 (https://web.archive.org/web/20250630172041/https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=sinq20), whose own text carries the date "Updated 9th of June 2023". The Format rules below come from that snapshot and may have changed since. The about page (snapshot 2026-10-17) says submission is through ScholarOne at http://mc.manuscriptcentral.com/inquiry; the 2025-06-30 instructions snapshot says the journal uses Taylor & Francis' Submission Portal, so which route is current is unverified |
 | **Society / Association** | None stated as owner. The about page carries a 2013 discounted-subscription notice for members of the British Philosophical Association, which is not an ownership statement |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=sinq20), read 2026-12-22) |
 | **Editorial Board Location** | Editor-in-Chief Herman Cappelen, an Executive Editor, 22 associate editors and 16 editorial board members listed on the about page (snapshot 2026-10-17); by first-listed affiliation the associate editors sit in 6 Hong Kong, 1 mainland China, 4 UK, 2 Sweden, 2 Canada, 2 USA and one each in Germany, Portugal, Netherlands, Norway and Singapore (own count) |
 
 ---
@@ -312,3 +313,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-11-23 | Verifier corrections: removed the false statement that no archived copy of the instructions exists (Wayback snapshot 20250630172041 read); Format, AI/preprint wording and Practical Concerns filled strictly from that snapshot, with its date | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

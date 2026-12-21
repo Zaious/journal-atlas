@@ -24,6 +24,7 @@
 | **URL** | https://www.springer.com/journal/11225 |
 | **Author / Submission Guidelines** | https://www.springer.com/de/editorial-policies/artificial-intelligence--ai-/25428500 |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://link.springer.com/journal/11225/submission-guidelines), read 2026-12-18) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -257,3 +258,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

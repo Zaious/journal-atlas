@@ -24,6 +24,7 @@
 | **URL** | http://www.aap.org.au/AJP |
 | **Author / Submission Guidelines** | https://aap.org.au/submissions |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://aap.org.au/submissions), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -249,3 +250,4 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

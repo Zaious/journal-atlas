@@ -24,6 +24,8 @@
 | **URL** | http://www.uclouvain.be/34348.html |
 | **Author / Submission Guidelines** | https://www.uclouvain.be/en/research-institutes/isp/vous-etes-auteur-e-et-souhaitez-nous-soumettre-un-article |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | French, English ([source](https://uclouvain.be/en/research-institutes/isp/vous-etes-auteur-e-et-souhaitez-nous-soumettre-un-article), read 2026-12-18) |
+| **English Share of Research Articles** | 1 of 16 (6%), 2024–2025, counted from the journal's own contents pages; vol. 121 nos 1–3, all that is online of that volume; the English one is in the 'Chroniques' section ([source](https://poj.peeters-leuven.be/content.php?url=issue&journal_code=RPL&issue=1&vol=121), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -248,3 +250,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract limit, open access model, APC (publisher-wide), evaluation time), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

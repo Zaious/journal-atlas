@@ -24,6 +24,7 @@
 | **URL** | https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association |
 | **Author Guidelines** | https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions (preparing materials: .../information/author-instructions/preparing-your-materials), retrieved 2026-11-23 |
 | **Society / Association** | American Philosophical Association (APA): the journal "is published by Cambridge University Press on behalf of its managers and owners, the American Philosophical Association" (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/about-this-journal). APA membership is not required to submit or publish (author instructions) |
+| **Submission Languages** | English ([source](https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Editorial Board Location** | OpenAlex source country code: GB (https://openalex.org/S4210234344). The editor-in-chief is listed at the University of Connecticut, USA (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/about-this-journal/editorial-board), retrieved 2026-11-23 |
 | **OpenAlex ID** | https://openalex.org/S4210234344 |
 
@@ -346,3 +347,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

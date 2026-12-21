@@ -24,6 +24,8 @@
 | **URL** | *(pending)* |
 | **Author / Submission Guidelines** | https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence ; https://brill.com/page/509467 |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English, French, German, Italian ([source](https://brill.com/view/journals/phro/phro-overview.xml), read 2026-12-22) |
+| **English Share of Research Articles** | 29 of 29 (100%), 2024–2025, counted from the journal's own contents pages; vols 69–70, book notes left out ([source](https://brill.com/view/journals/phro/phro-overview.xml), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -247,3 +249,4 @@ No first-hand narrative source found. Only available data point: Endoxa.blog 201
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

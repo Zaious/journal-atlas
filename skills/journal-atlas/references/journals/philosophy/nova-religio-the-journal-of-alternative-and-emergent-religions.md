@@ -24,6 +24,7 @@
 | **URL** | http://www.ucpressjournals.com/journal.asp?j=nr |
 | **Author / Submission Guidelines** | https://dhjhkxawhe8q4.cloudfront.net/penn-university-press/wp-content/uploads/sites/2/2026/03/17180726/NovaReligioStyleSheet-4March-bez.doc |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.pennpress.org/journals/journal/nova-religio/), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -245,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

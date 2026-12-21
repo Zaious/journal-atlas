@@ -24,6 +24,8 @@
 | **URL** | http://library.nlx.com/Journals/fst.htm |
 | **Author / Submission Guidelines** | https://brill.com/page/509467 |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | German, English, French ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/FIS.pdf), read 2026-12-22) |
+| **English Share of Research Articles** | 22 of 44 (50%), 2024–2025, counted from the journal's own contents pages; vols 53–54; 20 German, 2 French; varies by issue: 54/2 (2025) is all English ([source](https://brill.com/view/journals/fis/fis-overview.xml), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -248,3 +250,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

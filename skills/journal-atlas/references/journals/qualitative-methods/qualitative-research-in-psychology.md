@@ -20,6 +20,7 @@
 | **URL** | https://www.tandfonline.com/journals/uqrp20 |
 | **Author Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uqrp20 (read via Wayback snapshot 2023-06-27, page marked "Updated 17th March 2023"). The older PDF https://files.taylorandfrancis.com/uqrpauth.pdf is still online but describes submission by e-mail and predates the current portal, so it is treated as outdated. |
 | **Society / Association** | The about page lists members of the Qualitative Methods in Psychology section (QMIP) of the British Psychological Society as eligible for a special subscription rate (Wayback 2025-01-04 URL above). It does not say QMIP owns or edits the journal. |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uqrp20), read 2026-12-22) |
 | **Editorial Board Location** | Wayback snapshot of the about page, 2025-01-04 (live page not read): 49 people listed, counted by me from the listed affiliations: 3 editors (David Giles, Brendan Gough, Antonia Lyons), 1 reviews editor and 45 board members. By country: UK 22, USA 7, New Zealand 7, Australia 4, Denmark 2, one each Mexico, Netherlands, Spain, South Africa, Colombia, Canada, Switzerland. Source: https://web.archive.org/web/20250104103517/https://www.tandfonline.com/journals/uqrp20/about-this-journal . Current composition not verified. |
 
 ---
@@ -341,3 +342,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-05-13 | Schema upgraded v1.0 → v1.2 (Metrics + Policies + Format + Strategic Notes new H3s). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

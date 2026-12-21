@@ -24,6 +24,7 @@
 | **URL** | *(pending)* |
 | **Author / Submission Guidelines** | https://dialnet.unirioja.es/servlet/revista?codigo=6281 |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English, Italian, German, French, Portuguese, Spanish ([source](https://www.pdcnet.org/augustinus/Submission-Guidelines), read 2026-12-18) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -248,3 +249,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

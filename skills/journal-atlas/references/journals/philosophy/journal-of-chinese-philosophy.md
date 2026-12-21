@@ -24,6 +24,7 @@
 | **URL** | https://brill.com/view/journals/jcph/jcph-overview.xml (live page read 2026-11-23, HTTP 200; the facts dated 2026-10-17 in this entry come from the Wayback copy, which the live page was compared with) |
 | **Author Guidelines** | https://brill.com/fileasset/downloads_products/Author_Instructions/JCPH.pdf (live, HTTP 200, 8 pages, "Last revised on 26 June 2023"; retrieved 2026-11-23) |
 | **Society / Association** | None stated on the publisher page read; the "Journal Society" cell of the ISSN transfer record (https://journaltransfer.issn.org/TID/1770, read 2026-11-23) is blank, so it names no society either. The editorial office is given as a Honolulu address on the journal's own call-for-papers text (Wayback copy 2026-10-17, same URL as above) |
+| **Submission Languages** | English ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/JCPH.pdf), read 2026-12-22) |
 | **Editorial Board Location** | OpenAlex source country code GB (https://openalex.org/S203071428). From the journal's own board page (copy 2026-10-17): founding editor-in-chief Chung-ying Cheng, University of Hawaii at Manoa, shown with dates 1935-2024; two associate editors (Pennsylvania State University, USA; Renmin University of China); managing editor Linyu Gu (Honolulu). The page still lists the late editor-in-chief in that role (the live page of 2026-11-23 also still shows him as editor-in-chief in its header and as the addressee of submissions, while its biographical note is now in the past tense, "was a philosopher-scholar"; the 2026-10-17 copy had "is"), and the instructions PDF (2023) names him as the person to whom submissions go, so current editorial leadership is not established by anything read |
 | **OpenAlex ID** | https://openalex.org/S203071428 |
 
@@ -349,3 +350,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; a wrongly 'unreadable' page and three misstatements found outside the sample were corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |

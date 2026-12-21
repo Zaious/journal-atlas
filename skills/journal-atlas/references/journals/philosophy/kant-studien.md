@@ -24,6 +24,8 @@
 | **URL** | http://www.kant.uni-mainz.de/e_studies.html |
 | **Author / Submission Guidelines** | https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | German, English, French ([source](https://www.degruyter.com/publication/journal_key/KANT/downloadAsset/KANT_Hinweise%20f%C3%BCr%20Autoren_2023.pdf), read 2026-12-18; German is preferred; English and French manuscripts are not accepted from native German speakers, with possible exceptions for those working abroad) |
+| **English Share of Research Articles** | 14 of 24 (58%), 2024–2025, counted from the journal's own contents pages; vols 115–116, section 'Abhandlungen'; with 'Berichte und Diskussionen' (introductions left out) 23 of 51 (45%) ([source](https://www.degruyterbrill.com/journal/key/kant/116/1/html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -249,3 +251,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract, open access model, APC, review duration, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
