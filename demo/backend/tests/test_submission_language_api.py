@@ -166,3 +166,20 @@ def test_multilingual_preference_passes_through(corpus, monkeypatch, choice, las
     data = screening_event(monkeypatch, FakeProvider(multilingual_venues=choice))
     assert data["candidates"][-1]["name"] == last
     assert data["left_out_for_language"]["count"] == count
+
+
+def test_quotation_marks_copied_by_the_model_are_dropped():
+    class Quoting:
+        async def extract(self, prompt, schema):
+            return {"topics": ['"Kantian Philosophy"', "Hume's philosophy"], "methodology": '"theoretical"',
+                    "multilingual_venues": '"exclude"', "venue_type": '"journals"',
+                    "manuscript_languages": ['"English"'], "sensitive_content": [], "fields": ['"philosophy"'],
+                    "word_count": 8000}
+
+    paper, venue_type = asyncio.run(main.extract_paper(Quoting(), "text"))
+    assert paper.multilingual_venues == "exclude"
+    assert venue_type == "journals"
+    assert paper.manuscript_languages == ["English"]
+    assert paper.topics == ["Kantian Philosophy", "Hume's philosophy"]
+    assert paper.methodology == "theoretical"
+    assert paper.word_count == 8000
