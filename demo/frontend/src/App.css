@@ -404,6 +404,15 @@ button.secondary:hover:not(:disabled) {
   color: var(--accent-text);
 }
 
+.panel > h3 {
+  margin: 1.1rem 0 0.3rem;
+  font-size: 0.92rem;
+}
+
+.panel p.topic-none {
+  margin-bottom: 0.6rem;
+}
+
 .panel p {
   margin: 0;
   font-size: 0.92rem;
@@ -538,6 +547,20 @@ button.secondary:hover:not(:disabled) {
   border: 1px solid var(--danger-line);
   font-size: 0.85rem;
   color: var(--danger-fg);
+}
+
+/* Why a venue without a topic match is listed, on its own line. */
+.topic-reason {
+  display: block;
+}
+
+/* On a phone the score takes its own line; beside the name it covered it. */
+@media (max-width: 640px) {
+  .candidate-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+  }
 }
 
 .score {

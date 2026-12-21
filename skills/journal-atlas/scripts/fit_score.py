@@ -1131,6 +1131,27 @@ def language_exclusion(paper: "Paper", journal: dict[str, Any]) -> Optional[tupl
     return None
 
 
+TOPIC_MATCH, TOPIC_NONE, TOPIC_NO_DATA = "match", "none", "no-data"
+TOPIC_BASIS_NOTES = {
+    TOPIC_MATCH: "matches the paper",
+    TOPIC_NONE: "none; the entry's listed topics do not match, so it is listed on other criteria",
+    TOPIC_NO_DATA: "unknown; the entry has no topic data, so it is listed on other criteria",
+}
+
+
+def topic_basis(paper: "Paper", js: "JournalScore") -> Optional[str]:
+    """Whether the venue is listed for its topics: "match", "none" (its topic
+    table matches none of the paper's topics) or "no-data" (no topic table).
+    None when the paper names no topics or the venue was not scored. Read off
+    score_topic_density()'s result, so it cannot disagree with the score."""
+    if not paper.topics or "topic_density" not in js.dimension_scores:
+        return None
+    density = js.dimension_scores["topic_density"]
+    if density is None:
+        return TOPIC_NO_DATA
+    return TOPIC_MATCH if density > 0 else TOPIC_NONE
+
+
 def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, float]:
     """Sort key for passing venues: score, with two exceptions.
 
@@ -1142,7 +1163,7 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, float]:
     stay among those without a match, by score. Scores are not changed.
     """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
-            not js.dimension_scores.get("topic_density"),
+            topic_basis(paper, js) != TOPIC_MATCH,
             -js.score)
 
 
@@ -1737,7 +1758,8 @@ def main() -> int:
         print(json.dumps({
             "paper": paper.__dict__,
             "weights": DEFAULT_WEIGHTS,
-            "passing": [r.as_dict() for r in passing[:args.top_n]],
+            "passing": [{**r.as_dict(), "topic_basis": topic_basis(paper, r)}
+                        for r in passing[:args.top_n]],
             "eliminated": [r.as_dict() for r in eliminated],
             "all_passing_count": len(passing),
             "left_out_for_language": left_out,
@@ -1750,6 +1772,8 @@ def main() -> int:
         )
         for i, r in enumerate(passing[:args.top_n], 1):
             print(f"\n{i}. {r.name}  ({r.score:.1f}/100)")
+            if topic_basis(paper, r):
+                print(f"     Topic match: {TOPIC_BASIS_NOTES[topic_basis(paper, r)]}")
             print(f"     Cost: {r.cost_note()}")
             print(f"     Submission languages: {describe_languages(r.submission_languages)}")
             if limits[r.path]:

@@ -151,6 +151,11 @@ export interface HomeText {
   clarifyAnswer: string;
   clarifySkip: string;
   candidatesHeading: (n: number) => string;
+  topicMatchHeading: string;
+  noTopicMatchHeading: string;
+  nothingMatchesHeading: string;
+  nothingMatchesNote: string;
+  topicReason: { none: string; "no-data": string };
   disputedTag: string;
   evidencePct: (pct: number) => string;
   evidencePctTitle: string;
@@ -465,6 +470,12 @@ export const HOME: Record<Lang, HomeText> = {
     clarifyAnswer: "Answer and search",
     clarifySkip: "Skip — search anyway",
     candidatesHeading: (n) => `Top ${n} candidates after screening`,
+    topicMatchHeading: "Topic match",
+    noTopicMatchHeading: "No topic match found: listed on other criteria",
+    nothingMatchesHeading: "None of these venues matches your topics",
+    nothingMatchesNote:
+      "They are listed on other criteria only and may not suit your paper. Add topics to your description, or put them in other words, and search again.",
+    topicReason: { none: "Listed topics do not match", "no-data": "No topic data" },
     disputedTag: "Disputed",
     evidencePct: (pct) => `${pct}% evidence`,
     evidencePctTitle: "Share of the scoring dimensions that had actual data behind them",
@@ -751,6 +762,11 @@ export const HOME: Record<Lang, HomeText> = {
     clarifyAnswer: "回答並搜尋",
     clarifySkip: "略過——直接搜尋",
     candidatesHeading: (n) => `篩選後的前 ${n} 名候選`,
+    topicMatchHeading: "主題相符",
+    noTopicMatchHeading: "主題對不上或沒有主題資料，依其他條件列出",
+    nothingMatchesHeading: "以下沒有一個對得上你的主題",
+    nothingMatchesNote: "它們只依其他條件列出，未必適合你的論文。請在描述中補上主題，或換個說法，再搜尋一次。",
+    topicReason: { none: "所列主題對不上", "no-data": "沒有主題資料" },
     disputedTag: "有爭議（Disputed）",
     evidencePct: (pct) => `證據 ${pct}%`,
     evidencePctTitle: "評分維度中有實際資料支撐的比例",

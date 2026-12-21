@@ -115,6 +115,23 @@ def test_default_leaves_out_and_counts_and_labels(corpus, monkeypatch):
     assert "English and other languages: English, French" in provider.prompt
 
 
+def test_each_candidate_says_whether_its_topics_match(corpus, monkeypatch):
+    folder = main.JOURNALS_ROOT / "education"
+    other = ENTRY % ("Logic Test", "Journal", "", 40)
+    (folder / "logic.md").write_text(other.replace("Embodied Cognition", "Logic"), encoding="utf-8")
+    (folder / "bare.md").write_text(other.split("## Subject")[0].replace("Logic Test", "Bare Test"), encoding="utf-8")
+    provider = FakeProvider()
+    data = screening_event(monkeypatch, provider)
+    basis = {c["name"]: c["topic_basis"] for c in data["candidates"]}
+    assert (basis.pop("Logic Test"), basis.pop("Bare Test")) == ("none", "no-data")
+    assert set(basis.values()) == {"match"}
+    for name, note in [("Logic Test", "topic match: none"), ("Bare Test", "topic match: unknown"),
+                       ("English Test", "topic match: matches")]:
+        header = next(line for line in provider.prompt.splitlines() if line.startswith(f"=== {name} "))
+        assert note in header
+    assert "never call it a topical fit" in provider.prompt
+
+
 def test_a_character_limit_keeps_its_unit_and_rules_nothing_out(corpus, monkeypatch):
     path = main.JOURNALS_ROOT / "education" / "both.md"
     path.write_text(path.read_text(encoding="utf-8") + "\n## Format\n\n| Aspect | Detail |\n|---|---|\n"
