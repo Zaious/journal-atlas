@@ -13,6 +13,10 @@
 Paste an abstract, get a cited recommendation. No account, no install. Runs the
 same knowledge base and the same scoring code as the skill below.
 
+<img src="docs/media/readme-hero.png" width="720" alt="A two-sentence description of a paper, and under it three ranked journals, each with a fit score and the share of that score that had data behind it.">
+
+*A real screening run on an example paper (corpus `jcdl2026-59-gcd10978`, 2026-11-25). The bar shows how much of the score had actual data behind it.*
+
 **An open knowledge base of what decides whether a submission survives — the part no journal index records — and the agent skill that reads it.**
 
 Word limits that are actually enforced, fees an author cannot pay, an ethics approval nobody mentions, how a reviewer pool treats your method: the **soft metadata** of academic journals. Topic-matching recommenders cannot see it, and a language model fills the gap with fluent guesses. Here an AI does the first pass under one rule — a fact with a source URL, or a blank with a recorded reason — each entry carries a tier saying how far its evidence has been checked, and people who have submitted or reviewed can confirm, correct or add what only they know (`/ja-validate`). It ships as an agent skill for Claude Code, Claude Desktop and ChatGPT.
