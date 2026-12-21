@@ -117,7 +117,10 @@ def parse_profile(path: Path) -> JournalProfile:
     profile.submission_languages = fit_score.submission_languages(content)
     profile.publisher = _table_value(content, "Publisher")
     profile.h_index = _to_int(_table_value(content, "h-index"))
-    profile.word_limit = _to_int(_table_value(content, "Word limit"))
+    if fit_score.extract_character_limit(content):  # a limit in 字 is not comparable with words
+        profile.word_limit = fit_score._extract_word_limit(content)
+    else:
+        profile.word_limit = _to_int(_table_value(content, "Word limit"))
 
     # OA model
     oa_section = _subsection(content, "Open Access") or content

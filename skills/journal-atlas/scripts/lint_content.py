@@ -359,6 +359,9 @@ def check_no_value_cell_not_read(content: str) -> list[str]:
         value = fit_score._extract_word_limit(content)
         if value is not None:
             report("Word limit", row.group(1), "fit_score.py", f"{value} words")
+        value = fit_score.extract_character_limit(content)
+        if value is not None:
+            report("Word limit", row.group(1), "fit_score.py", fit_score.format_characters(value))
 
     oa = fit_score._extract_subsection(content, "Open Access") or content
     apc = re.search(r"\|\s*\*?\*?APC\*?\*?\s*\|\s*([^|]+?)\s*\|", oa, re.IGNORECASE)
@@ -368,7 +371,7 @@ def check_no_value_cell_not_read(content: str) -> list[str]:
             report("APC", apc.group(1), "query_journals.py", f"${value}")
         # fit_score.py reads the first "APC ... $<n>" on any line of the
         # section; it reads this cell when the first such line is this row.
-        first = re.search(r"APC.*?\$\s*([\d,]+)", oa, re.IGNORECASE)
+        first = re.search(r"APC.*?" + fit_score.USD_AMOUNT, oa, re.IGNORECASE)
         if first and apc.start() <= first.start() < apc.end():
             report("APC", apc.group(1), "fit_score.py", f"${first.group(1)}")
     return problems

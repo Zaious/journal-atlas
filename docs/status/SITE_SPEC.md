@@ -478,6 +478,10 @@ or local.
   is no control for it on the page.
 - **Labels** appear on `/journals/` and in the results only for the second and
   third group, in the style of the tier label, with the languages.
+- **Share of articles in English**: where an entry records it, the entry page
+  and the results show it beside the languages. It never scores.
+- **Length limits keep their unit**: a limit in Chinese characters is shown as
+  "20,000 characters (字)" and never compared with a count in words.
 
 ### Decided not to do
 

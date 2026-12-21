@@ -173,7 +173,8 @@ PAPER_SCHEMA = {
     "properties": {
         "topics": {"type": "array", "items": {"type": "string"}, "description": "3-6 topic strings; prefer exact matches from the provided vocabulary, verbatim"},
         "methodology": {"type": ["string", "null"], "description": "e.g. quantitative experimental, autoethnography, theoretical"},
-        "word_count": {"type": ["integer", "null"]},
+        "word_count": {"type": ["integer", "null"], "description": "Length in words. For a Chinese manuscript whose length is given in characters (字), use character_count instead."},
+        "character_count": {"type": ["integer", "null"], "description": "Length in Chinese characters (字), ONLY when the text gives the length of a Chinese manuscript that way (\"2萬字\" is 20000). Never convert between words and characters. null otherwise."},
         "apc_budget": {"type": ["integer", "null"], "description": "USD the author can pay in publication fees. Use null when the text does not say — null means 'not stated' and leaves the constraint unapplied, whereas 0 means 'explicitly cannot pay anything' and eliminates every journal with a fee."},
         "oa_required": {"type": "boolean", "description": "true only if the author explicitly needs immediate open access"},
         "ai_usage": {"type": "boolean", "description": "true if the text mentions AI-assisted writing"},
@@ -270,7 +271,7 @@ def unstated_constraints(paper: fit_score.Paper, venue_type: str | None = None) 
     if paper.irb is None:
         unstated.append("No ethics/IRB status given, so no journal was ruled out on it. "
                         "Say if your study involves human participants without approval.")
-    if paper.word_count is None:
+    if paper.word_count is None and paper.character_count is None:
         unstated.append("No word count given, so no journal was ruled out on length.")
     if venue_type is None:
         unstated.append("No venue type given, so both journals and conferences were "
@@ -293,7 +294,7 @@ def clarifying_question(paper: fit_score.Paper, venue_type: str | None = None) -
         asks.append("**Publication fees** \u2014 can you pay an APC, and roughly up to how much? "
                     "(Many journals have a free subscription route, so \u201cno budget\u201d "
                     "rarely means no options.)")
-    if paper.word_count is None:
+    if paper.word_count is None and paper.character_count is None:
         asks.append("**Length** \u2014 roughly how many words?")
     # Only worth asking when the work could plausibly involve human subjects.
     # A theoretical paper has no IRB question, and asking anyway makes the
@@ -367,6 +368,7 @@ def _score_all(paper: fit_score.Paper,
             apc_oa_usd=journal_data.get("apc_usd_oa"),
         )
         js.set_language(paper, journal_data)
+        js.set_length(paper, journal_data)
         elim = fit_score.check_hard_constraints(paper, journal_data)
         if excluded and (_venue_type_of(path) or "") in excluded:
             elim = elim or "venue type: you asked for %s" % venue_type
@@ -513,6 +515,7 @@ def build_evidence_card(path: Path) -> dict:
         "url": ident.get("URL"),
         "language_class": fit_score.language_class(journal_data.get("submission_languages")),
         "submission_languages": language_items(journal_data.get("submission_languages")),
+        "english_share": fit_score.english_share(content),
     }
 
 
@@ -533,7 +536,10 @@ def _format_policy_digest(journal_data: dict) -> str:
         if journal_data.get("apc_usd_oa") is not None:
             apc_bits.append(f"${journal_data['apc_usd_oa']} OA path")
         parts.append(f"OA model: {oa_model}" + (f" ({', '.join(apc_bits)})" if apc_bits else ""))
-    if journal_data.get("word_limit"):
+    if journal_data.get("character_limit"):
+        parts.append(f"Length limit: {fit_score.describe_length_limit(journal_data)} "
+                     "(characters are not words; do not convert or compare them)")
+    elif journal_data.get("word_limit"):
         parts.append(f"Word limit: {journal_data['word_limit']}")
     if journal_data.get("review_time_months") is not None:
         parts.append(f"Review time: ~{journal_data['review_time_months']} months")

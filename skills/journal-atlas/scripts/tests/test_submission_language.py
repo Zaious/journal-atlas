@@ -5,7 +5,7 @@ derived from it: the class, validation, the query filters, the scorer's
 language rules and left-out count, the site manifest; and that a venue with a
 Chinese title gets through the same tools.
 
-No real entry has the row yet (2026-12-21), so these use fixture entries only.
+Fixture entries only, so that no test depends on what a real entry says today.
 """
 from __future__ import annotations
 

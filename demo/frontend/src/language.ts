@@ -45,6 +45,14 @@ export function languageNames(items: LanguageItem[], lang: Lang, joiner = lang =
   return items.map((i) => (i.code && names.of(i.code)) || i.name).join(joiner);
 }
 
+/** "; 20 of 47 (43%) research articles in English, 2021–2025", from the
+ * entry's English Share row: the count and the years are its first two clauses. */
+export function englishShareNote(share: string, lang: Lang): string {
+  const [count, years] = share.split(", ");
+  if (lang === "en") return `; ${count} research articles in English${years ? `, ${years}` : ""}`;
+  return `；研究論文中英文稿 ${count.replace(" of ", "/")}${years ? `，${years}` : ""}`;
+}
+
 /** What screening left out for language, in one line. */
 export function leftOutLine(leftOut: LeftOut, lang: Lang): string {
   const parts = leftOut.groups.map(({ kind, languages, count }) => {

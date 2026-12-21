@@ -94,6 +94,7 @@ class JournalRecord:
     has_subscription_path: bool = False
     has_ai_permission_gate: Optional[bool] = None  # None = unknown
     word_limit: Optional[int] = None
+    character_limit: Optional[int] = None  # in Chinese characters (字), never words
     review_time_months: Optional[float] = None
     has_zero_embargo: Optional[bool] = None
     methodology_scores: dict[str, int] = field(default_factory=dict)
@@ -120,6 +121,7 @@ class JournalRecord:
             "has_subscription_path": self.has_subscription_path,
             "has_ai_permission_gate": self.has_ai_permission_gate,
             "word_limit": self.word_limit,
+            "character_limit": self.character_limit,
             "review_time_months": self.review_time_months,
             "has_zero_embargo": self.has_zero_embargo,
             "last_verified": self.last_verified,
@@ -161,7 +163,10 @@ def parse_journal_file(path: Path) -> JournalRecord:
 
     # Format
     word_limit = _extract_table_value(content, "Word limit")
-    rec.word_limit = _to_int(word_limit)
+    rec.character_limit = fit_score.extract_character_limit(content)
+    # Where a limit is given in Chinese characters, the first number of the
+    # cell is usually that one, so take the figure labelled as words.
+    rec.word_limit = fit_score._extract_word_limit(content) if rec.character_limit else _to_int(word_limit)
 
     # Open Access / APC
     oa_section = _extract_subsection(content, "Open Access") or content
@@ -285,7 +290,7 @@ def _parse_review_time_cell(cell: str) -> Optional[float]:
 def _parse_apc(s: Optional[str]) -> Optional[int]:
     if not s:
         return None
-    m = re.search(r"\$\s*([\d,]+)", s)
+    m = re.search(fit_score.USD_AMOUNT, s)
     if not m:
         return None
     try:
@@ -373,6 +378,10 @@ def matches(rec: JournalRecord, args: argparse.Namespace) -> bool:
         if rec.word_limit is None or rec.word_limit < args.min_word_limit:
             return False
 
+    if args.min_character_limit is not None:
+        if rec.character_limit is None or rec.character_limit < args.min_character_limit:
+            return False
+
     if args.max_apc is not None:
         if rec.apc_usd is None or rec.apc_usd > args.max_apc:
             return False
@@ -413,11 +422,14 @@ def default_columns(records: list[JournalRecord], args: argparse.Namespace) -> l
     """The default columns, plus the language ones when a listed venue takes
     other languages than English (or the query is about language), so such a
     venue is never listed without saying so."""
+    columns = list(DEFAULT_COLUMNS)
+    if any(r.character_limit for r in records):
+        columns.append("character_limit")
     labelled = {fit_score.LANG_ENGLISH_AND_OTHER, fit_score.LANG_NON_ENGLISH}
     if args.language_class or args.submission_language or any(
             r.language_class in labelled for r in records):
-        return DEFAULT_COLUMNS + LANGUAGE_COLUMNS
-    return DEFAULT_COLUMNS
+        return columns + LANGUAGE_COLUMNS
+    return columns
 
 
 def _width(text: str) -> int:
@@ -436,7 +448,7 @@ def render_table(records: list[JournalRecord], columns: list[str]) -> str:
 
     # Compute column widths
     headers = columns
-    rows = [[_fmt_cell(getattr(r, c, None)) for c in columns] for r in records]
+    rows = [[_fmt_field(r, c) for c in columns] for r in records]
     widths = [max(_width(headers[i]), *(_width(row[i]) for row in rows)) for i in range(len(headers))]
 
     lines = []
@@ -446,6 +458,13 @@ def render_table(records: list[JournalRecord], columns: list[str]) -> str:
     for row in rows:
         lines.append("  ".join(_pad(cell, w) for cell, w in zip(row, widths)))
     return "\n".join(lines)
+
+
+def _fmt_field(rec: JournalRecord, column: str) -> str:
+    value = getattr(rec, column, None)
+    if column == "character_limit" and value is not None:
+        return fit_score.format_characters(value)
+    return _fmt_cell(value)
 
 
 def _fmt_cell(v: Any) -> str:
@@ -465,7 +484,7 @@ def render_csv(records: list[JournalRecord], columns: list[str]) -> str:
     writer = csv.writer(out)
     writer.writerow(columns)
     for r in records:
-        writer.writerow([_fmt_cell(getattr(r, c, None)) for c in columns])
+        writer.writerow([_fmt_field(r, c) for c in columns])
     return out.getvalue()
 
 
@@ -478,7 +497,7 @@ def render_markdown(records: list[JournalRecord], columns: list[str]) -> str:
         return "*(no matches)*"
     header = "| " + " | ".join(columns) + " |"
     sep = "|" + "|".join("---" for _ in columns) + "|"
-    rows = ["| " + " | ".join(_fmt_cell(getattr(r, c, None)) for c in columns) + " |" for r in records]
+    rows = ["| " + " | ".join(_fmt_field(r, c) for c in columns) + " |" for r in records]
     return "\n".join([header, sep] + rows)
 
 
@@ -554,6 +573,8 @@ def parse_args() -> argparse.Namespace:
 
     # Format
     parser.add_argument("--min-word-limit", type=int, help="Min word ceiling")
+    parser.add_argument("--min-character-limit", type=int,
+                        help="Min ceiling in Chinese characters (字), for venues that state one")
 
     # OA / APC
     parser.add_argument("--max-apc", type=int, help="Max OA APC (USD)")
