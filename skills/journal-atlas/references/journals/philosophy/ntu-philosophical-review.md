@@ -119,13 +119,18 @@
 
 ## Subject Density
 
-> OpenAlex holds this journal only up to 2013, so its topics are left pending.
+> OpenAlex holds this journal only up to 2013.
+>
+> Topics were assigned by an AI from the titles and abstracts on the journal's contents pages and article files, 47 research articles of 2021–2025; this is not OpenAlex data ([source](https://ntuphr.cloud.ntu.edu.tw/web/issue/issue.jsp?lang=tw), read 2026-12-22). Only topics on at least 10% of the articles are listed, with their article counts in the last column; `n/a (name only)` marks counts that are not comparable with the OpenAlex counts in other entries. 12 of the 13 Kant articles and 9 of the 14 ethics articles are in one special issue (no. 70, 2025).
 
 ### Top Topics (last 5 years)
 
-| Topic | Article Count |
-|-------|--------------|
-| *(pending)* | |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Chinese history and philosophy | n/a (name only) | 15 of 47 |
+| Philosophical Ethics and Theory | n/a (name only) | 14 of 47 |
+| Kantian Philosophy and Modern Interpretations | n/a (name only) | 13 of 47 |
+| Phenomenology and Existential Philosophy | n/a (name only) | 5 of 47 |
 
 ### Orientation
 
@@ -214,3 +219,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |

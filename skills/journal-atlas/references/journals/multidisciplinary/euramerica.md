@@ -120,13 +120,16 @@
 
 ## Subject Density
 
-> OpenAlex has a record for this journal but no works in it, so its topics are left pending.
+> OpenAlex has a record for this journal but no works in it.
+>
+> Topics were assigned by an AI from the titles and abstracts on the journal's contents pages and article files, 67 research articles of 2021–2025; this is not OpenAlex data ([source](https://euramerica.ea.sinica.edu.tw/volumesissues/archives), read 2026-12-22). Only topics on at least 10% of the articles are listed, with their article counts in the last column; `n/a (name only)` marks counts that are not comparable with the OpenAlex counts in other entries.
 
 ### Top Topics (last 5 years)
 
-| Topic | Article Count |
-|-------|--------------|
-| *(pending)* | |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| European Union Policy and Governance | n/a (name only) | 11 of 67 |
+| International Relations and Foreign Policy | n/a (name only) | 7 of 67 |
 
 ### Orientation
 
@@ -215,3 +218,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |
