@@ -118,13 +118,18 @@
 
 ## Subject Density
 
-> OpenAlex has no record of this journal, so its topics are left pending.
+> OpenAlex has no record of this journal.
+>
+> Topics were assigned by an AI from the titles and abstracts on the journal's contents pages and article files, 66 research articles of 2021–2025; this is not OpenAlex data ([source](http://contemporary.cere.ntnu.edu.tw/issue_list), read 2026-12-22). Only topics on at least 10% of the articles are listed, with their article counts in the last column; `n/a (name only)` marks counts that are not comparable with the OpenAlex counts in other entries.
 
 ### Top Topics (last 5 years)
 
-| Topic | Article Count |
-|-------|--------------|
-| *(pending)* | |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Teacher Education and Leadership Studies | n/a (name only) | 9 of 66 |
+| Early Childhood Education and Development | n/a (name only) | 8 of 66 |
+| Educational Theory and Curriculum Studies | n/a (name only) | 8 of 66 |
+| Higher Education Governance and Development | n/a (name only) | 7 of 66 |
 
 ### Orientation
 
@@ -213,3 +218,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |

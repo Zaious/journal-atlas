@@ -1,0 +1,228 @@
+<!-- schema: v1.3 -->
+
+# Ecological Psychology
+
+> **Last verified**: 2026-12-22
+> **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Auto-populated from**: OpenAlex Sources API (CC0)
+
+---
+
+## Identity
+
+| Field | Value |
+|-------|-------|
+| **Abbreviation** | *(pending)* |
+| **Venue type** | Journal |
+| **Publisher** | Taylor & Francis (Routledge) ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-22) |
+| **ISSN (Print)** | 1040-7413 ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=heco20), read 2026-12-22) |
+| **ISSN (Online)** | 1532-6969 ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=heco20), read 2026-12-22) |
+| **Founded** | *(pending)* |
+| **URL** | https://www.tandfonline.com/journals/heco20 |
+| **Author Guidelines** | https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions |
+| **Society / Association** | International Society for Ecological Psychology (official journal) ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=heco20), read 2026-12-22) |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions), read 2026-12-22) |
+| **Stated scope** | Problems of whole animal-environment systems, rather than animals or their environments in isolation from each other ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions), read 2026-12-22) |
+| **OpenAlex ID** | https://openalex.org/S182132525 |
+
+---
+
+## Metrics
+
+> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2026-12-22.
+
+| Metric | Value | Date |
+|--------|-------|------|
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
+| **h-index** | 87 | 2026-12-22 |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | 20% (previous calendar year) ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=heco20), read 2026-12-22) | 2026-12-22 |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.92 | 2026-12-22 |
+| **i10-index** | 396 | 2026-12-22 |
+| **Total Works** | 689 | 2026-12-22 |
+
+### Review Cycle Time
+
+| Stage | Typical Time | Notes |
+|-------|-------------|-------|
+| **Time to first decision** | 70 days, median, submission to first decision (last six months) ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=heco20), read 2026-12-22) | |
+| **Time to first review** | 71 days, median, submission to first decision after review ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=heco20), read 2026-12-22) | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | 21 days, median, acceptance to online publication ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=heco20), read 2026-12-22) | |
+
+### Publication Frequency
+
+| Aspect | Detail |
+|--------|--------|
+| **Schedule** | 4 issues a year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=heco20), read 2026-12-22) |
+| **Articles per year (approx.)** | *(pending)* |
+| **Special issues?** | No open call found on the journal's special-issues page; the publisher's list of calls cannot be searched by journal, so not fully verified ([source](https://www.tandfonline.com/journals/heco20/special-issues), read 2026-12-22) |
+
+---
+
+## Policies
+
+### Peer Review
+
+| Aspect | Detail |
+|--------|--------|
+| **Type** | Single-anonymous; two independent reviewers after an editorial screen ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions), read 2026-12-22) |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
+
+### AI Policy
+
+| Aspect | Detail |
+|--------|--------|
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
+| **Summary** | Journal guidelines: a statement on whether and how generative AI was used is asked for, also when none was used. Publisher-wide (Taylor & Francis): generative AI tools must not be listed as an author ([source 1](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions |
+
+### Preprint Policy
+
+| Stage | Allowed? | Notes |
+|-------|----------|-------|
+| Pre-submission | Yes | Preprints are allowed; anonymity in review cannot then be guaranteed ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions), read 2026-12-22) |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | After an embargo | 12 months for a repository, none for a personal website (from the publisher's cost finder) ([source](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-22) |
+| Version of Record | *(pending)* | |
+
+### Open Access
+
+| Aspect | Detail |
+|--------|--------|
+| **Model** | Hybrid: subscription, with an open access option under CC BY-NC-ND or CC BY ([source 1](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=heco20); [source 2](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/), read 2026-12-22) |
+| **APC (if OA chosen)** | US$4,137 plus tax for the open access option (article type "Research Article", payer in the United States; from the publisher's public cost finder, run for this journal: the page shows it only after the form is filled in); no charge on the subscription route ([source 1](https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/open-access-cost-finder/); [source 2](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None, and no page charges ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions), read 2026-12-22) |
+
+---
+
+## Format
+
+| Aspect | Detail |
+|--------|--------|
+| **Article types accepted** | Original articles ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions), read 2026-12-22) |
+| **Word limit** | No word limit; authors must state the word count ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions), read 2026-12-22) |
+| **Word limit negotiability** | *(pending)* |
+| **Abstract limit** | 200 words, unstructured ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions), read 2026-12-22) |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
+
+---
+
+## Subject Density
+
+> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:1040-7413), retrieved 2026-12-22).
+
+### Top Topics (last 5 years)
+
+| Topic | Article Count |
+|-------|--------------|
+| Embodied and Extended Cognition | 385 |
+| Motor Control and Adaptation | 170 |
+| Visual perception and processing mechanisms | 161 |
+| Action Observation and Synchronization | 114 |
+| Academic and Historical Perspectives in Psychology | 77 |
+| Tactile and Sensory Interactions | 73 |
+| Philosophy and Theoretical Science | 61 |
+| Child and Animal Learning Development | 51 |
+| Philosophy of Biology and Scientific Explanation | 42 |
+| Categorization, perception, and language | 34 |
+
+### Orientation
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
+
+---
+
+## Soft Metadata
+
+> [!NOTE]
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+### Epistemological & Political Leanings
+
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
+
+### Framing Requirements
+
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
+
+### Methodological Preferences
+
+| Method | Receptiveness (0-5) | Evidence |
+|--------|---------------------|----------|
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+
+### Voice & Style
+
+*(pending — no evidentiary basis collected)*
+
+### Reviewer Pool Characteristics
+
+*(pending — no per-journal source)*
+
+### Sensitive Topics
+
+| Topic Category | Receptiveness | Evidence |
+|----------------|---------------|----------|
+|  | *(pending)* | |
+
+### Practical Concerns
+
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+
+---
+
+## Strategic Notes
+
+> No per-journal source for these notes yet. They stay pending until a public source or someone with submission experience fills them in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
+### Hard Blockers
+
+*(pending)*
+
+### Soft Tax
+
+*(pending)*
+
+### Best Suited For
+
+*(pending)*
+
+### Not Recommended For
+
+*(pending)*
+
+### Rejection Fallback Chain
+
+*(pending — no fallback-chain research performed)*
+
+---
+
+## Changelog
+
+| Date | Change | By |
+|------|--------|----|
+| 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
