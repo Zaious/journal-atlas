@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import {
   API_BASE,
@@ -50,6 +50,25 @@ interface Candidate {
   language_class?: LanguageClass;
   submission_languages?: LanguageItem[];
   english_share?: string | null;
+  // Whether the venue is listed for its topics. Null when the description
+  // named none; absent from a server older than 2026-12-22.
+  topic_basis?: "match" | "none" | "no-data" | null;
+}
+
+/** Why a venue has no topic match, or null when it has one or nothing says. */
+const unmatched = (c: Candidate) => (c.topic_basis === "none" || c.topic_basis === "no-data" ? c.topic_basis : null);
+
+/** The list in the order given, cut where matching and non-matching venues
+ * meet. Matches come first, except when the author asked for multilingual
+ * venues last: then there can be more than two runs. */
+function topicRuns(candidates: Candidate[]): Candidate[][] {
+  const runs: Candidate[][] = [];
+  for (const c of candidates) {
+    const run = runs.at(-1);
+    if (run && !unmatched(run[0]) === !unmatched(c)) run.push(c);
+    else runs.push([c]);
+  }
+  return runs;
 }
 
 /** Hostname only, so a long publisher URL does not wrap the card. */
@@ -423,6 +442,7 @@ export default function Home() {
   }
 
   const followupsLeft = MAX_FOLLOWUPS - followups.length;
+  const nothingMatches = !!candidates?.length && candidates.every(unmatched);
   const activeStage = STAGE_ORDER.find((s) => stages[s] === "active");
 
   return (
@@ -558,94 +578,110 @@ export default function Home() {
 
       {candidates && (
         <div className="panel">
-          <h2>{m.candidatesHeading(candidates.length)}</h2>
+          <h2>{nothingMatches ? m.nothingMatchesHeading : m.candidatesHeading(candidates.length)}</h2>
+          {nothingMatches && <p className="topic-none">{m.nothingMatchesNote}</p>}
           {leftOut && leftOut.count > 0 && <p className="no-evidence">{leftOutLine(leftOut, lang)}</p>}
-          <ul className="candidate-list">
-            {candidates.map((c) => {
-              const isOpen = expanded.has(c.name);
-              return (
-                <li key={c.name} className="candidate-card">
-                  <button
-                    type="button"
-                    className="candidate-header"
-                    onClick={() => toggleExpanded(c.name)}
-                    aria-expanded={isOpen}
-                  >
-                    <span className="candidate-name">
-                      <span className={`tier-badge ${tierClass(c.tier)}`}>{c.tier}</span>
-                      {c.disputes?.length > 0 && (
-                        <span className="tier-badge tier-disputed">{m.disputedTag}</span>
-                      )}
-                      {c.name}
-                      {c.language_class && languageLabel(c.language_class, lang) && (
-                        <span className="entry-tier">
-                          {" "}
-                          {languageLabel(c.language_class, lang)} ({languageNames(c.submission_languages ?? [], lang)})
-                          {c.english_share && englishShareNote(c.english_share, lang)}
-                        </span>
-                      )}
-                    </span>
-                    <span className="score">
-                      {c.score.toFixed(1)}/100
-                      {c.coverage !== undefined && (
-                        <span className="coverage" title={m.evidencePctTitle}>
-                          {" "}· {m.evidencePct(Math.round(c.coverage * 100))}
-                        </span>
-                      )}
-                      {!!c.tied_with && c.tied_with > 0 && (
-                        <span
-                          className="coverage tied"
-                          title={m.tiedTitle(c.tied_with)}
-                        >
-                          {" "}· {m.tiedWith(c.tied_with)}
-                        </span>
-                      )}
-                    </span>
-                  </button>
-                  {isOpen && (
-                    <div className="candidate-evidence">
-                      {c.disputes?.length > 0 && (
-                        <ul className="dispute-list">
-                          {c.disputes.map((d) => (
-                            <li key={d}>
-                              {m.disputedClaim} {d}
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                      {(c.publisher || c.issn || c.url) && (
-                        <p className="candidate-identity">
-                          {c.publisher}
-                          {c.publisher && c.issn ? " · " : ""}
-                          {c.issn ? `ISSN ${c.issn}` : ""}
-                          {(c.publisher || c.issn) && c.url ? " · " : ""}
-                          {c.url && (
-                            <a href={c.url} target="_blank" rel="noopener noreferrer">
-                              {linkLabel(c.url)}
-                            </a>
+          {topicRuns(candidates).map((run, i) => (
+            <Fragment key={run[0].name}>
+              {!nothingMatches && (i > 0 || unmatched(run[0])) && (
+                <h3>{unmatched(run[0]) ? m.noTopicMatchHeading : m.topicMatchHeading}</h3>
+              )}
+              <ul className="candidate-list">
+                {run.map((c) => {
+                  const isOpen = expanded.has(c.name);
+                  const reason = unmatched(c);
+                  return (
+                    <li key={c.name} className="candidate-card">
+                      <button
+                        type="button"
+                        className="candidate-header"
+                        onClick={() => toggleExpanded(c.name)}
+                        aria-expanded={isOpen}
+                      >
+                        <span className="candidate-name">
+                          <span className={`tier-badge ${tierClass(c.tier)}`}>{c.tier}</span>
+                          {c.disputes?.length > 0 && (
+                            <span className="tier-badge tier-disputed">{m.disputedTag}</span>
                           )}
-                        </p>
+                          {reason ? (
+                            <span>
+                              {c.name}
+                              <span className="entry-tier topic-reason">{m.topicReason[reason]}</span>
+                            </span>
+                          ) : (
+                            c.name
+                          )}
+                          {c.language_class && languageLabel(c.language_class, lang) && (
+                            <span className="entry-tier">
+                              {" "}
+                              {languageLabel(c.language_class, lang)} ({languageNames(c.submission_languages ?? [], lang)})
+                              {c.english_share && englishShareNote(c.english_share, lang)}
+                            </span>
+                          )}
+                        </span>
+                        <span className="score">
+                          {c.score.toFixed(1)}/100
+                          {c.coverage !== undefined && (
+                            <span className="coverage" title={m.evidencePctTitle}>
+                              {" "}· {m.evidencePct(Math.round(c.coverage * 100))}
+                            </span>
+                          )}
+                          {!!c.tied_with && c.tied_with > 0 && (
+                            <span
+                              className="coverage tied"
+                              title={m.tiedTitle(c.tied_with)}
+                            >
+                              {" "}· {m.tiedWith(c.tied_with)}
+                            </span>
+                          )}
+                        </span>
+                      </button>
+                      {isOpen && (
+                        <div className="candidate-evidence">
+                          {c.disputes?.length > 0 && (
+                            <ul className="dispute-list">
+                              {c.disputes.map((d) => (
+                                <li key={d}>
+                                  {m.disputedClaim} {d}
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                          {(c.publisher || c.issn || c.url) && (
+                            <p className="candidate-identity">
+                              {c.publisher}
+                              {c.publisher && c.issn ? " · " : ""}
+                              {c.issn ? `ISSN ${c.issn}` : ""}
+                              {(c.publisher || c.issn) && c.url ? " · " : ""}
+                              {c.url && (
+                                <a href={c.url} target="_blank" rel="noopener noreferrer">
+                                  {linkLabel(c.url)}
+                                </a>
+                              )}
+                            </p>
+                          )}
+                          {c.top_topics.length > 0 ? (
+                            <ul className="topic-evidence-list">
+                              {c.top_topics.map((t) => (
+                                <li key={t.name}>
+                                  {t.name}
+                                  <span className="topic-count">{m.articles(t.count)}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          ) : (
+                            <p className="no-evidence">
+                              {m.noTopicData}
+                            </p>
+                          )}
+                        </div>
                       )}
-                      {c.top_topics.length > 0 ? (
-                        <ul className="topic-evidence-list">
-                          {c.top_topics.map((t) => (
-                            <li key={t.name}>
-                              {t.name}
-                              <span className="topic-count">{m.articles(t.count)}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      ) : (
-                        <p className="no-evidence">
-                          {m.noTopicData}
-                        </p>
-                      )}
-                    </div>
-                  )}
-                </li>
-              );
-            })}
-          </ul>
+                    </li>
+                  );
+                })}
+              </ul>
+            </Fragment>
+          ))}
         </div>
       )}
 

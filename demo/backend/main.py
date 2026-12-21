@@ -622,6 +622,9 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         if tied.get(c.name, 1) > 1:
             header += (f" | TIED with {tied[c.name] - 1} other candidate(s) on an "
                        f"identical evidence profile — their order here is arbitrary")
+        basis = fit_score.topic_basis(paper, c)
+        if basis:
+            header += f" | topic match: {fit_score.TOPIC_BASIS_NOTES[basis]}"
         if disputes:
             header += f" | DISPUTED: {'; '.join(disputes)}"
         sections.append(header + f") ===\n{excerpt}")
@@ -642,7 +645,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         "actual reviewer-culture/framing/sensitive-topics content, (2) 1-2 runners-up "
         "and why they rank below the top pick — but where a candidate is marked TIED, "
         "say it is tied and on what rather than inventing a reason to separate "
-        "them, (3) tier/uncertainty flags per the "
+        "them, and where its topic match is none or unknown, never call it a topical fit "
+        "and say it is listed on other criteria, (3) tier/uncertainty flags per the "
         "rules above for any candidate that isn't Sourced, (4) one rejection-fallback "
         "suggestion if the top pick doesn't work out. Keep it under 400 words."
     )
@@ -715,6 +719,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
         {"name": c.name, "score": round(c.score, 1),
          "coverage": fit_score.score_coverage(c.dimension_scores, fit_score.DEFAULT_WEIGHTS),
          "tied_with": _screen_ties.get(c.name, 1) - 1,
+         "topic_basis": fit_score.topic_basis(paper, c),
          **build_evidence_card(c.path)}
         for c in candidates
     ], "left_out_for_language": left_out})

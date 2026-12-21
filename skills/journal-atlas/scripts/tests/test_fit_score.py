@@ -15,6 +15,7 @@ fast, deterministic, and each one isolates a single parsing edge case.
 """
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -472,6 +473,27 @@ def test_a_venue_with_a_topic_match_ranks_before_any_venue_without_one():
     # No table and no match stay ordered by score alone; neither is favoured.
     keys = [fit_score.ranking_key(paper, results[n]) for n in ("no match", "no table")]
     assert keys[0] == keys[1]
+    # The basis a reader is shown comes from the same result as the order.
+    assert {n: fit_score.topic_basis(paper, js) for n, js in results.items()} == {
+        "match": "match", "no match": "none", "no table": "no-data"}
+    # A paper that names no topics says nothing about the venue.
+    assert fit_score.topic_basis(fit_score.Paper(), results["no table"]) is None
+
+
+def test_the_cli_states_the_topic_basis(tmp_path, monkeypatch, capsys):
+    table = "## Subject Density@@### Top Topics@@| Topic | Article Count |@|---|---|@| Bioethics | %d |@"
+    for slug, body in {"a": table % 40, "b": table.replace("Bioethics", "Logic") % 40, "c": ""}.items():
+        (tmp_path / f"{slug}.md").write_text(f"# {slug}@@{body}".replace("@", chr(10)), encoding="utf-8")
+    argv = ["fit_score.py", "--topics", "bioethics", "--journals-root", str(tmp_path)]
+    monkeypatch.setattr(sys, "argv", argv)
+    assert fit_score.main() == 0
+    out = capsys.readouterr().out
+    for note in fit_score.TOPIC_BASIS_NOTES.values():
+        assert out.count(f"Topic match: {note}") == 1
+    monkeypatch.setattr(sys, "argv", argv + ["--json"])
+    fit_score.main()
+    assert {r["name"]: r["topic_basis"] for r in json.loads(capsys.readouterr().out)["passing"]} == {
+        "a": "match", "b": "none", "c": "no-data"}
 
 
 # ---------- check_hard_constraints ----------
@@ -971,3 +993,9 @@ def test_a_sample_size_is_not_a_duration():
 
 def test_a_blank_review_time_is_unknown():
     assert _rt("Blank. No source states it.") is None
+
+
+def test_a_discouraged_length_is_not_a_limit():
+    cell = ('"The average submission is approximately 9,000 words (including references), '
+            'and submissions larger than 10,000 words are discouraged."')
+    assert fit_score._extract_word_limit(f"| **Word limit** | {cell} |\n") is None

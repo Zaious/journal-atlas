@@ -106,7 +106,9 @@ a paper appeared, not where it should have been sent.
   machine-learning conferences) come up at 50: 40% of all top-ten places with
   no method given, 15% before; 35% against 16% for quantitative, unchanged for
   qualitative. The number of leftover places is the same. Showing fewer than ten
-  venues in that case would be more honest than filling them.
+  venues in that case would be more honest than filling them. Since the same
+  day the results keep all ten but list these under their own heading, each
+  with the reason: no topic data, or listed topics that do not match.
 - **Without a method, venues with 3,000 to 10,000 works** reach the top ten less
   often than with share alone in the by-venue sample (79% against 83%; 78%
   under the old rule).

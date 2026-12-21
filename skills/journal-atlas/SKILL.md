@@ -122,6 +122,8 @@ For remaining candidates, assess fit across these dimensions. Each maps to a spe
 | 5. **Voice compatibility** | Does the journal accept the author's writing style? | `Soft Metadata > Voice & Style` (first-person acceptance score, density expectations) |
 | 6. **Strategic factors** | Preprint policy, embargo, prestige, review speed | `Policies > Preprint / Peer Review / Review Cycle Time` and `Metrics` |
 
+`fit_score.py` prints a `Topic match` line per venue (`topic_basis` in `--json`: `match`, `none`, `no-data`); never present a `none` or `no-data` venue as a topical fit, say it is listed on other criteria.
+
 *(For automated scoring, `scripts/fit-score.py` is planned. When available, it computes a numerical fit score across all candidate journals using the dimensions above with default weights. Until then, reason about these dimensions narratively and give your weighting visible to the user.)*
 
 #### Cross-dimension verification rule (mandatory for multi-criteria queries)

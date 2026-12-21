@@ -158,6 +158,48 @@ def test_cli_shows_the_unit_and_the_note(corpus):
     assert out.count("length limit too low (20,000 characters (字)") == 2
 
 
+READ = "([source](https://example.org/2024/guide_072014.pdf), read 2026-12-22)"
+
+
+@pytest.mark.parametrize("cell, words", [
+    # Pages, years and digits of a source are not words.
+    (f"Stated in pages, not words: Research Article 55 {READ}", None),
+    (f"No page or word count limit {READ}", None),
+    (f"Section papers 20,000 characters, plenary papers 35,000 characters {READ}", None),
+    (f"15,000-30,000 characters, spaces included {READ}", None),
+    (f"Reviews typically 1,500-2,000 words {READ}", 2_000),
+    ("Live instructions (read 2026-11-24): no more than 7000 words", 7_000),
+    # A plain limit is not lost to a "no" that is about something else.
+    ("No more than 8,000 words, excluding references", 8_000),
+    ("Research Article: no more than 7000 words. No limit is stated for Book Reviews", 7_000),
+    ("Regular Articles: no length limit; Letters: 4,500 words", None),
+    # The unit is written once and the list goes on.
+    (f"Reports 4,000 words; research articles 7,000; previews 1,000 {READ}", 7_000),
+    ("Articles 3,000 words, up to 40 pages, 1,200 references", 3_000),
+    # A length for a commentary says nothing about an article.
+    ("Commentary: 4,000 words maximum. Brief Communication: no limit stated", None),
+    ("Commentary: 4,000 words; Research Article: 9,000 words", 9_000),
+    # What the cell marks as replaced.
+    ('8,000 words. The earlier "~8,000-10,000, estimated" is replaced.', 8_000),
+    ("Papers to 10,000 words. An older checklist copy gives 12,000 words", 10_000),
+])
+def test_one_reader_of_the_word_limit(tmp_path, cell, words):
+    folder = tmp_path / "education"
+    folder.mkdir()
+    path = folder / "one.md"
+    path.write_text(entry(cell), encoding="utf-8")
+    assert fit_score.parse_journal_file(path)["word_limit"] == words
+    assert query_journals.parse_journal_file(path).word_limit == words
+    assert similar_journals.parse_profile(path).word_limit == words
+
+
+def test_no_entry_has_a_year_or_an_absurd_figure_as_its_limit():
+    root = SCRIPTS.parent / "references" / "journals"
+    for path in root.rglob("*.md"):
+        limit = fit_score._extract_word_limit(path.read_text(encoding="utf-8"))
+        assert limit is None or (limit <= 50_000 and (limit == 2_000 or not 1_990 <= limit <= 2_035)), path
+
+
 def test_similarity_does_not_use_characters_as_words(corpus):
     assert similar_journals.parse_profile(corpus / "education" / "characters-only.md").word_limit is None
     assert similar_journals.parse_profile(corpus / "education" / "both.md").word_limit == 7_500
