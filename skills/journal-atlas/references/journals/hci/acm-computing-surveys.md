@@ -1,0 +1,228 @@
+<!-- schema: v1.3 -->
+
+# ACM Computing Surveys
+
+> **Last verified**: 2026-12-22
+> **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Auto-populated from**: OpenAlex Sources API (CC0)
+
+---
+
+## Identity
+
+| Field | Value |
+|-------|-------|
+| **Abbreviation** | CSUR ([source](https://dl.acm.org/journal/csur), read 2026-12-22) |
+| **Venue type** | Journal |
+| **Publisher** | Association for Computing Machinery (ACM) ([source](https://dl.acm.org/journal/csur), read 2026-12-22) |
+| **ISSN (Print)** | 0360-0300 — third-party (OpenAlex) ([source](https://api.openalex.org/sources/issn:0360-0300), read 2026-12-22) |
+| **ISSN (Online)** | 1557-7341 ([source](https://dl.acm.org/journal/csur), read 2026-12-22) |
+| **Founded** | *(pending)* |
+| **URL** | https://dl.acm.org/journal/csur |
+| **Author Guidelines** | https://dl.acm.org/journal/csur/author-guidelines |
+| **Society / Association** | Association for Computing Machinery (ACM) ([source](https://dl.acm.org/journal/csur), read 2026-12-22) |
+| **OpenAlex ID** | https://openalex.org/S157921468 |
+
+---
+
+## Metrics
+
+> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2026-12-22.
+
+| Metric | Value | Date |
+|--------|-------|------|
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
+| **h-index** | 413 | 2026-12-22 |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | Not found on the venue's own pages ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) | 2026-12-22 |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 59.28 | 2026-12-22 |
+| **i10-index** | 3062 | 2026-12-22 |
+| **Total Works** | 3830 | 2026-12-22 |
+
+### Review Cycle Time
+
+| Stage | Typical Time | Notes |
+|-------|-------------|-------|
+| **Time to first decision** | Not found on the venue's own pages ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
+
+### Publication Frequency
+
+| Aspect | Detail |
+|--------|--------|
+| **Schedule** | 9 times a year according to the charter, which is undated and old; confirm before relying on it ([source](https://dl.acm.org/journal/csur/editorial-charter), read 2026-12-22) |
+| **Articles per year (approx.)** | *(pending)* |
+| **Special issues?** | No open call: the calls page says "To come" ([source](https://dl.acm.org/journal/csur/calls-for-papers), read 2026-12-22) |
+
+---
+
+## Policies
+
+### Peer Review
+
+| Aspect | Detail |
+|--------|--------|
+| **Type** | Peer-reviewed; referee reports are anonymous, and whether authors are anonymous to reviewers is not stated ([source](https://dl.acm.org/journal/csur/reviewers), read 2026-12-22) |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
+| **Resubmission after rejection** | Not before 12 months have passed from the rejection date ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
+
+### AI Policy
+
+| Aspect | Detail |
+|--------|--------|
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
+| **Summary** | The journal page announces the ACM Policy on Authorship and sets no rule of its own. Publisher-wide (ACM Policy on Authorship): AI tools cannot be authors; AI help with writing no longer needs disclosure; AI used in the research itself must be described in the methods section ([source 1](https://dl.acm.org/journal/csur); [source 2](https://www.acm.org/publications/policies/new-acm-policy-on-authorship); [source 3](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-22) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
+
+### Preprint Policy
+
+| Stage | Allowed? | Notes |
+|-------|----------|-------|
+| Pre-submission | Yes | Publisher-wide (ACM): posting a preprint on arXiv or a similar venue does not count as prior publication ([source](https://www.acm.org/publications/policies/new-acm-policy-on-authorship), read 2026-12-22) |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* |  |
+| Version of Record | *(pending)* | |
+
+### Open Access
+
+| Aspect | Detail |
+|--------|--------|
+| **Model** | Full OA: all ACM journals are 100% open access; CC BY or CC BY-NC-ND, and authors keep their rights ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
+| **APC (if OA chosen)** | Not verified: an APC applies, with waivers and discounts, but the journal's Open Access page with the 2027 amount came back empty ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | Not found on the venue's own pages ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
+
+---
+
+## Format
+
+| Aspect | Detail |
+|--------|--------|
+| **Article types accepted** | Long Survey Paper; Short Survey (a perspective by a leader in the field); Tutorial Paper ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
+| **Word limit** | Stated in pages, not words: Long Survey 35 pages and Short Survey 15 pages, references included, in the Surveys style ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
+| **Word limit negotiability** | Manuscripts of excessive length may be rejected without review; justified extra material can go in an electronic supplement ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
+| **Abstract limit** | At most 100 words ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
+
+---
+
+## Subject Density
+
+> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:0360-0300), retrieved 2026-12-22).
+
+### Top Topics (last 5 years)
+
+| Topic | Article Count |
+|-------|--------------|
+| Logic, programming, and type systems | 347 |
+| Parallel Computing and Optimization Techniques | 267 |
+| Distributed systems and fault tolerance | 236 |
+| Advanced Database Systems and Queries | 232 |
+| Topic Modeling | 205 |
+| Security and Verification in Computing | 203 |
+| Software Engineering Techniques and Practices | 202 |
+| Cloud Computing and Resource Management | 187 |
+| Software Engineering Research | 178 |
+| Advanced Software Engineering Methodologies | 166 |
+
+### Orientation
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
+
+---
+
+## Soft Metadata
+
+> [!NOTE]
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+### Epistemological & Political Leanings
+
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
+
+### Framing Requirements
+
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
+
+### Methodological Preferences
+
+| Method | Receptiveness (0-5) | Evidence |
+|--------|---------------------|----------|
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+
+### Voice & Style
+
+*(pending — no evidentiary basis collected)*
+
+### Reviewer Pool Characteristics
+
+*(pending — no per-journal source)*
+
+### Sensitive Topics
+
+| Topic Category | Receptiveness | Evidence |
+|----------------|---------------|----------|
+|  | *(pending)* | |
+
+### Practical Concerns
+
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+
+---
+
+## Strategic Notes
+
+> Hard blockers are rules the journal itself states; nothing here comes from submission experience. The other notes stay pending until a public source or someone with submission experience fills them in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
+### Hard Blockers
+
+- Rejected here within the last 12 months: such papers are not eligible for resubmission ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22)
+- Papers primarily devoted to presenting new technical results are not accepted ([source](https://dl.acm.org/journal/csur/reviewers), read 2026-12-22)
+
+### Soft Tax
+
+*(pending)*
+
+### Best Suited For
+
+*(pending)*
+
+### Not Recommended For
+
+*(pending)*
+
+### Rejection Fallback Chain
+
+*(pending — no fallback-chain research performed)*
+
+---
+
+## Changelog
+
+| Date | Change | By |
+|------|--------|----|
+| 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |

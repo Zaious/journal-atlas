@@ -1,0 +1,230 @@
+<!-- schema: v1.3 -->
+
+# MIS Quarterly
+
+> **Last verified**: 2026-12-22
+> **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Auto-populated from**: OpenAlex Sources API (CC0)
+
+---
+
+## Identity
+
+| Field | Value |
+|-------|-------|
+| **Abbreviation** | MISQ ([source](https://misq.umn.edu/pages/faqs), read 2026-12-22) |
+| **Venue type** | Journal |
+| **Publisher** | Regents of the University of Minnesota ([source](https://misq.umn.edu/pages/publication_policies), read 2026-12-22) |
+| **ISSN (Print)** | 0276-7783 (the print edition ended in 2019) ([source 1](https://misq.umn.edu/misq); [source 2](https://misq.umn.edu/pages/faqs), read 2026-12-22) |
+| **ISSN (Online)** | 2162-9730 ([source](https://misq.umn.edu/misq), read 2026-12-22) |
+| **Founded** | *(pending)* |
+| **URL** | https://misq.umn.edu/ |
+| **Author Guidelines** | https://misq.umn.edu/pages/submission_guidelines |
+| **Society / Association** | *(pending)* |
+| **OpenAlex ID** | https://openalex.org/S57293258 |
+
+---
+
+## Metrics
+
+> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2026-12-22.
+
+| Metric | Value | Date |
+|--------|-------|------|
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
+| **h-index** | 409 | 2026-12-22 |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | Not found on the venue's own pages ([source](https://misq.umn.edu/pages/review_process), read 2026-12-22) | 2026-12-22 |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.63 | 2026-12-22 |
+| **i10-index** | 1856 | 2026-12-22 |
+| **Total Works** | 2424 | 2026-12-22 |
+
+### Review Cycle Time
+
+| Stage | Typical Time | Notes |
+|-------|-------------|-------|
+| **Time to first decision** | About 3–5 months to the initial decision ([source](https://misq.umn.edu/pages/review_process), read 2026-12-22) | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
+
+### Publication Frequency
+
+| Aspect | Detail |
+|--------|--------|
+| **Schedule** | Quarterly: March, June, September, December ([source](https://misq.umn.edu/pages/publication_policies), read 2026-12-22) |
+| **Articles per year (approx.)** | *(pending)* |
+| **Special issues?** | One open call: Indigenous Theory Development (extended abstract required by 1 February 2027; first full submission by 1 July 2027) ([source](https://misq.umn.edu/pages/call_for_papers_indigenous_theory_development), read 2026-12-22) |
+
+---
+
+## Policies
+
+### Peer Review
+
+| Aspect | Detail |
+|--------|--------|
+| **Type** | Double-anonymous; 0–3 external reviewers ([source 1](https://misq.umn.edu/pages/publication_policies); [source 2](https://misq.umn.edu/pages/review_process), read 2026-12-22) |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
+| **Pre-submission inquiry** | No formal pre-submission feedback ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
+| **Resubmission after rejection** | No reject-and-resubmit decision; a senior editor may, in rare cases, allow a substantially different version as a new submission ([source](https://misq.umn.edu/pages/publication_policies), read 2026-12-22) |
+
+### AI Policy
+
+| Aspect | Detail |
+|--------|--------|
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
+| **Summary** | Not verified in full: the guidelines, policies, review-process and FAQ pages carry no author rule on AI, but the Research Transparency template that authors must upload could not be opened (403), so whether it asks about AI is unknown. This is not a finding that the journal has no AI rule ([source 1](https://misq.umn.edu/pages/publication_policies); [source 2](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
+| **Source URL** | https://misq.umn.edu/pages/publication_policies |
+
+### Preprint Policy
+
+| Stage | Allowed? | Notes |
+|-------|----------|-------|
+| Pre-submission | Not stated | No rule on posting before submission was found ([source](https://misq.umn.edu/pages/publication_policies), read 2026-12-22) |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | No | On acceptance, authors must remove every version from personal and institutional websites and may not distribute the article online in any format ([source](https://misq.umn.edu/pages/publication_policies), read 2026-12-22) |
+| Version of Record | After 5 years | The typeset copy may go on personal websites or institutional repositories five years after publication ([source](https://misq.umn.edu/pages/publication_policies), read 2026-12-22) |
+
+### Open Access
+
+| Aspect | Detail |
+|--------|--------|
+| **Model** | Hybrid: subscription, with optional open access under a Creative Commons licence ([source](https://misq.umn.edu/pages/faqs), read 2026-12-22) |
+| **APC (if OA chosen)** | US$5,000 for the open access option ([source](https://misq.umn.edu/pages/faqs), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://misq.umn.edu/pages/publication_policies), read 2026-12-22) |
+
+---
+
+## Format
+
+| Aspect | Detail |
+|--------|--------|
+| **Article types accepted** | Research Article; Research Note; Methods Article; Research Commentary (invited by the editor-in-chief); Theory and Review; Issues and Opinions ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
+| **Word limit** | Stated in pages, not words, all content counted (references and appendices too): Research Article 55; Research Note 30; Methods Article 55; Research Commentary 30; Theory and Review 55 (theory development) or 65 (synthesis); Issues and Opinions 30 ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
+| **Word limit negotiability** | Hard limit: anything over the category length is returned to the authors ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
+| **Abstract limit** | Not found on the venue's own pages; the guidelines place the abstract on page 1 and give no length ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
+
+---
+
+## Subject Density
+
+> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:0276-7783), retrieved 2026-12-22).
+
+### Top Topics (last 5 years)
+
+| Topic | Article Count |
+|-------|--------------|
+| Information Systems Theories and Implementation | 694 |
+| Information Technology Governance and Strategy | 519 |
+| Technology Adoption and User Behaviour | 314 |
+| Information Systems Education and Curriculum Development | 241 |
+| Digital Platforms and Economics | 193 |
+| Software Engineering Techniques and Practices | 152 |
+| Decision Support System Applications | 141 |
+| Digital Marketing and Social Media | 125 |
+| Outsourcing and Supply Chain Management | 107 |
+| Knowledge Management and Sharing | 105 |
+
+### Orientation
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
+
+---
+
+## Soft Metadata
+
+> [!NOTE]
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+### Epistemological & Political Leanings
+
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
+
+### Framing Requirements
+
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
+
+### Methodological Preferences
+
+| Method | Receptiveness (0-5) | Evidence |
+|--------|---------------------|----------|
+| Quantitative experimental | *(pending)* | |
+| Qualitative interviews | *(pending)* | |
+| Autoethnography | *(pending)* | |
+| Theoretical / Conceptual | *(pending)* | |
+| Mixed methods | *(pending)* | |
+| Meta-analysis | *(pending)* | |
+
+### Voice & Style
+
+*(pending — no evidentiary basis collected)*
+
+### Reviewer Pool Characteristics
+
+*(pending — no per-journal source)*
+
+### Sensitive Topics
+
+| Topic Category | Receptiveness | Evidence |
+|----------------|---------------|----------|
+|  | *(pending)* | |
+
+### Practical Concerns
+
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+
+---
+
+## Strategic Notes
+
+> Hard blockers are rules the journal itself states; nothing here comes from submission experience. The other notes stay pending until a public source or someone with submission experience fills them in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
+### Hard Blockers
+
+- Previously rejected here: a rejected paper can come back only when a senior editor's decision letter says so, as a substantially different new submission ([source](https://misq.umn.edu/pages/publication_policies), read 2026-12-22)
+- Over-length manuscripts, first submissions and revisions alike, are returned to the authors (Format > Word limit) ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22)
+- Authors who cannot take posted versions down: on acceptance, every version must be removed from personal and institutional websites (Preprint Policy) ([source](https://misq.umn.edu/pages/publication_policies), read 2026-12-22)
+
+### Soft Tax
+
+*(pending)*
+
+### Best Suited For
+
+*(pending)*
+
+### Not Recommended For
+
+*(pending)*
+
+### Rejection Fallback Chain
+
+*(pending — no fallback-chain research performed)*
+
+---
+
+## Changelog
+
+| Date | Change | By |
+|------|--------|----|
+| 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |

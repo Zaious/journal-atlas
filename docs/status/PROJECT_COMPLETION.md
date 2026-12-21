@@ -31,7 +31,7 @@ only where it is irreplaceable — the subjective layer.
 
 ## 1. Coverage
 
-**Now**: <!--n:total-->547<!--/n--> entries across <!--n:journal_fields-->20<!--/n--> journal field directories plus conferences. Three
+**Now**: <!--n:total-->566<!--/n--> entries across <!--n:journal_fields-->20<!--/n--> journal field directories plus conferences. Three
 demand-ranked target lists (psychology, philosophy, HCI) at 100%.
 
 **Finished**:

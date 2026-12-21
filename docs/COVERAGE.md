@@ -47,7 +47,7 @@ Measured 2026-11-25 with `python skills/journal-atlas/scripts/coverage_by_tier.p
   do not mean* in the [README's Tier System](../README.md#tier-system).
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 75% (45–100).** Their claims cite sources; where no source was found
   the field stays blank, so a Sourced entry can be less covered than an Estimated one.
-- **<!--n:ai-->429<!--/n--> AI-Researched entries: 40% (40–90).** These are missing the same four
+- **<!--n:ai-->448<!--/n--> AI-Researched entries: 40% (40–90).** These are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See
@@ -62,7 +62,7 @@ evidence that it publishes on your topic (its topics are unknown, or none of
 them is yours) stays at or below 50, so it can never outrank one that is shown
 to be relevant ([how and why](status/SCORING_2026-11.md)).
 
-**Philosophy is the sharpest case: <!--n:philosophy-->122<!--/n--> entries, none human-verified.** It is the
-second-largest field in the corpus and, with <!--n:philosophy_ai-->98<!--/n--> AI-Researched entries still, the
+**Philosophy is the sharpest case: <!--n:philosophy-->123<!--/n--> entries, none human-verified.** It is the
+second-largest field in the corpus and, with <!--n:philosophy_ai-->99<!--/n--> AI-Researched entries still, the
 least substantiated. Treat those
 recommendations as leads to check, not as findings.

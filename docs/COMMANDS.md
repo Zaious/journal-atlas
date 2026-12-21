@@ -17,7 +17,7 @@ Use when you have a paper and need decisions: recommendations, comparisons, reje
 - Walk Rejection Fallback Chains
 - Present recommendations with cited evidence and Tier-aware confidence flags
 
-**Entry-count-aware design** scales from current <!--n:total-->547<!--/n--> entries and beyond:
+**Entry-count-aware design** scales from current <!--n:total-->566<!--/n--> entries and beyond:
 - ≤20 entries: direct read
 - 21–50: `scripts/fit_score.py` pre-ranking
 - 50+: mandatory pre-ranking; AI reads top 10–15
