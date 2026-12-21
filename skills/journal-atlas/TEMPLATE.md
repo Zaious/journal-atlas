@@ -136,7 +136,7 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Include retrieval date.
+> Based on OpenAlex topic analysis. Include retrieval date. If the articles were counted another way, write `n/a (name only)` in the count column and "15 of 47" (articles with the topic, of articles read) in a third column.
 
 ### Top Topics (last 5 years)
 

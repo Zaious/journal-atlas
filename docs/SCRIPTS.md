@@ -10,7 +10,7 @@ Everything in the main table is standard-library only. The `spine/` pipeline scr
 | Script | Purpose | Typical use |
 |--------|---------|-------------|
 | `query_journals.py` | Structured boolean filter (publisher, OA model, h-index, quartile, AI policy, embargo, methodology, submission language, word limit or limit in Chinese characters) | `--field psychology --quartile Q1 --no-ai-permission-gate` |
-| `fit_score.py` | Weighted soft-fit scoring + hard constraint elimination | `--topics "embodied cognition" --methodology theoretical --word-count 12000` |
+| `fit_score.py` | Weighted soft-fit scoring + hard constraint elimination. A topic gets full marks at a tenth of the venue's articles or at 500 articles; small tables stay near neutral ([how it was set](status/TOPIC_SHARE_2026-12.md)) | `--topics "embodied cognition" --methodology theoretical --word-count 12000` |
 | `similar_journals.py` | 8-dimension weighted similarity to a target | `--target phenomenology-and-the-cognitive-sciences --top-n 5` |
 | `related_papers.py` | OpenAlex Works API search within a target journal | `--journal pcs --keywords "embodied cognition,self-state"` |
 | `import_openalex.py` | Generate a v1.3-conformant entry from OpenAlex | `--issn 1568-7759 --field psychology --dry-run` |
