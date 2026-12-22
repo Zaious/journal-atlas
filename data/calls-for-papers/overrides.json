@@ -183,31 +183,139 @@
       "url": "https://philevents.org/event/show/101922",
       "kind": "book",
       "why": "The call's own address is a book series page of the publisher."
+    },
+    {
+      "url": "https://philevents.org/event/show/152173",
+      "host_page": "https://phil.bilkent.edu.tr/index.php/event/analytic-approaches-to-the-history-of-philosophy-conference/",
+      "read": "2026-12-23",
+      "why": "The philosophy department's event page lists the conference under this title for 5-6 June 2027 at the university."
+    },
+    {
+      "url": "https://philevents.org/event/show/152113",
+      "host_page": "https://warwick.ac.uk/fac/soc/philosophy/research/researchcentres/wma/",
+      "read": "2026-12-23",
+      "why": "The research centre's calendar lists the MindGrad conference for 20-21 February 2027."
+    },
+    {
+      "url": "https://philevents.org/event/show/154333",
+      "host_page": "https://cile.hbku.edu.qa/public-outreach/announcements/call-papers-research-seminar-economic-cosmologies-and-ethics-islamic",
+      "read": "2026-12-23",
+      "why": "The centre's announcement is a call for papers for a research seminar under this title, held 14-16 September 2027 in Doha."
+    },
+    {
+      "url": "https://philevents.org/event/show/156917",
+      "host_page": "https://ladie.univ-cotedazur.fr/international-conference-citizenship-dilemma-organised-as-part-of-the-demig-research-project",
+      "read": "2026-12-23",
+      "why": "A university research lab page announces the international conference under this title for 15-16 April 2027 on a Nice campus."
+    },
+    {
+      "url": "https://philevents.org/event/show/139894",
+      "host_page": "https://ipp.ht.tu-dortmund.de/veranstaltungsdetail/2nd-dortmund-disputes-on-economic-justice-2-1-60970/",
+      "read": "2026-12-23",
+      "why": "The philosophy institute's event page announces the 2nd edition under this title for 25-26 June 2026 at TU Dortmund."
+    },
+    {
+      "url": "https://philevents.org/event/show/156561",
+      "host_page": "https://www.uni-saarland.de/fachrichtung/philosophie/veranstaltungen/tagungen-und-workshops/wow-workshop-on-welfare/wow-2027-seventh-international-workshop-on-welfare-and-ethics.html",
+      "read": "2026-12-23",
+      "why": "The department page announces WoW 2027 under this title with a 15 March 2027 deadline, but gives 2-3 July 2027, not June."
+    },
+    {
+      "url": "https://philevents.org/event/show/153901",
+      "host_page": "https://www.bristol.ac.uk/arts-law-social-sciences/events/2027/phildimensions-of-radical-embodiment-conference.html",
+      "read": "2026-12-23",
+      "why": "The faculty events page announces the 4th instalment of this conference series at Bristol for 26-27 July 2027."
+    },
+    {
+      "url": "https://philevents.org/event/show/156105",
+      "host_page": "https://backend.univie.ac.at/index.php?id=227850&L=0",
+      "read": "2026-12-23",
+      "why": "A university page carries the call for papers for this conference and camp under the same theme, conference on 10-12 July 2027."
+    },
+    {
+      "url": "https://philevents.org/event/show/152145",
+      "host_page": "https://philreligion.nd.edu/research-initiatives/notre-dame-summer-seminars-in-philosophy-of-religion/apply-summer-seminar-2027/",
+      "read": "2026-12-23",
+      "why": "The centre's application page for the 2027 summer seminar gives 28 June to 9 July 2027 and a 15 January 2027 deadline."
+    },
+    {
+      "url": "https://philevents.org/event/show/156809",
+      "host_page": "https://filosofie.unibuc.ro/conferinta-internationala-classifying-the-mind-ontological-epistemological-and-methodological-issues-in-the-sciences-of-the-mind-8-11-aprilie-2027/",
+      "read": "2026-12-23",
+      "why": "The Faculty of Philosophy news page announces the conference under this title for 8-11 April 2027 in hybrid format."
+    },
+    {
+      "url": "https://philevents.org/event/show/151245",
+      "host_page": "https://philosophy.colostate.edu/events/graduate-student-conference-in-philosophy-understudied-and-underrepresented-philosophies/",
+      "read": "2026-12-23",
+      "why": "The department's event page lists the graduate student conference under this title for 3 April 2027 on campus."
+    },
+    {
+      "url": "https://philevents.org/event/show/157209",
+      "host_page": "https://warwick.ac.uk/fac/soc/philosophy/news/seminars/?start=22042027&view=agenda",
+      "read": "2026-12-23",
+      "why": "The department calendar lists the society's annual conference on time in the history of philosophy for 22-24 April 2027 on campus."
+    },
+    {
+      "url": "https://philevents.org/event/show/154349",
+      "host_page": "https://www.bu.edu/philo/events/department-of-philosophy-events-calendar/?date=20270409",
+      "read": "2026-12-23",
+      "why": "The philosophy department's events calendar lists the symposium under this title on 16 and 17 April 2027."
+    },
+    {
+      "url": "https://philevents.org/event/show/157069",
+      "host_page": "https://www.helsinki.fi/en/conferences/18th-biennial-inem-conference",
+      "read": "2026-12-23",
+      "why": "The university's conference site presents the 18th biennial conference of the network with its call for papers and a January 2027 deadline."
+    },
+    {
+      "url": "https://philevents.org/event/show/156849",
+      "host_page": "https://philosophy.rutgers.edu/philosophyevents/event-details/1887-rutgersmetaphysicalmayhem",
+      "read": "2026-12-23",
+      "why": "The department's event page lists Rutgers Metaphysical Mayhem as a conference starting 24 May 2027 in its seminar room."
     }
   ],
   "same_call": [
     {
-      "urls": ["https://philevents.org/event/show/145382", "https://philevents.org/event/show/145582"],
+      "urls": [
+        "https://philevents.org/event/show/145382",
+        "https://philevents.org/event/show/145582"
+      ],
       "why": "The second row shows an address where its title should be, and that address is the first row's call page; the deadline is the same."
     },
     {
-      "urls": ["https://philevents.org/event/show/152893", "https://philevents.org/event/show/153089"],
+      "urls": [
+        "https://philevents.org/event/show/152893",
+        "https://philevents.org/event/show/153089"
+      ],
       "why": "Same title and deadline; the second row adds the journal and the number of the issue."
     },
     {
-      "urls": ["https://philevents.org/event/show/156345", "https://philevents.org/event/show/157689"],
+      "urls": [
+        "https://philevents.org/event/show/156345",
+        "https://philevents.org/event/show/157689"
+      ],
       "why": "Same journal and deadline; the second row adds the theme of the issue."
     },
     {
-      "urls": ["https://philevents.org/event/show/157645", "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=71759"],
+      "urls": [
+        "https://philevents.org/event/show/157645",
+        "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=71759"
+      ],
       "why": "Same conference on two sites: same address for the call's own page, same deadline and same dates; one title adds '(ONLINE)'."
     },
     {
-      "urls": ["https://philevents.org/event/show/157461", "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204842"],
+      "urls": [
+        "https://philevents.org/event/show/157461",
+        "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204842"
+      ],
       "why": "Same call on two sites: same deadline and the same journal's address; one title puts the journal's name in front."
     },
     {
-      "urls": ["https://philevents.org/event/show/157385", "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204843"],
+      "urls": [
+        "https://philevents.org/event/show/157385",
+        "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204843"
+      ],
       "why": "Same call on two sites: same deadline, and the address given is the journal's; one title puts the journal's name in front."
     }
   ]

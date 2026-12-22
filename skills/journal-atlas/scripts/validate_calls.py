@@ -69,10 +69,11 @@ SIGNALS = {
     "norwegian-register": ({"source", "level"}, ("level", {"0", "1", "2", "X"})),
     "cas": ({"source", "zone"}, ("zone", {"1", "2", "3", "4"})),
     "address": ({"source", "kind", "host", "society"}, ("kind", set(verify.ADDRESS_KINDS))),
-    "ror": ({"source", "basis", "id", "name", "domain", "listed_as", "as_of"}, ("basis", set(verify.INSTITUTION_BASES))),
+    "ror": ({"source", "basis", "id", "name", "domain", "listed_as", "page", "read", "as_of"},
+            ("basis", set(verify.INSTITUTION_BASES))),
 }
 # what a 'ror' signal was matched on, for each basis
-ROR_MATCHED_ON = {"address": "domain", "listed-host": "listed_as"}
+ROR_MATCHED_ON = {"address": "domain", "host-page": "domain", "listed-host": "listed_as"}
 VENUE_ISSN = {"name": True, "issn": True, "why": True}
 SOURCE = {"site": True, "role": True, "url": True, "listing": True, "deadline": True, "first_seen": True,
           "read": True, "venue_name": False}
@@ -81,7 +82,8 @@ PREVIOUS = {"deadline": True, "replaced": True}
 CANDIDATE_CALL = {"call": True, "title": True, "deadline": True, "urls": True}
 SITE = {"site": True, "role": True, "home": True, "read": True, "status": True, "reason": False,
         "listings": False, "lists": False}
-OVERRIDE = {"url": True, "why": True, "venue": False, "venue_name": False, "kind": False, "remove": False}
+OVERRIDE = {"url": True, "why": True, "venue": False, "venue_name": False, "kind": False, "remove": False,
+            "host_page": False, "read": False}
 
 
 # An e-mail address, or a handle ("@name" at the start of a word). An "@" that
@@ -218,6 +220,11 @@ def _ror(signal: dict, at: str, errors: list[str]) -> None:
     for field in ("name", "listed_as"):
         _name(signal.get(field), f"{at}.{field}", errors)
     _date(signal.get("as_of"), f"{at}.as_of", errors, optional=True)
+    if signal.get("basis") == "host-page":
+        _url(signal.get("page"), f"{at}.page", errors)
+        _date(signal.get("read"), f"{at}.read", errors)
+    elif "page" in signal or "read" in signal:
+        errors.append(f"{at}: only a 'ror' signal on the basis 'host-page' gives a page and the date it was read")
 
 
 def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], list[str]]:
@@ -403,6 +410,9 @@ def validate_overrides(data, slugs: set[str]) -> list[str]:
         _name(item.get("venue_name"), f"{where}.venue_name", errors)
         if "remove" in item and item["remove"] is not True:
             errors.append(f"{where}: remove is true or absent")
+        if "host_page" in item or "read" in item:
+            _url(item.get("host_page"), f"{where}.host_page", errors)
+            _date(item.get("read"), f"{where}.read", errors)
     for n, group in enumerate(data.get("same_call") or []):
         where = f"$.same_call[{n}]"
         if _fields(group, {"urls": True, "why": True}, where, errors):
