@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA: published by IJCAI, which keeps the copyright ([source](https://2027.ijcai.org/ijcai-2027-submission-process/), read 2026-12-22) |
-| **APC (if OA chosen)** | No publication charge is stated. A submission fee of USD 100 applies to every submission, except when none of its authors appears on another IJCAI 2027 submission ([source](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/), read 2026-12-22) |
+| **APC (if OA chosen)** | *Not stated.* A submission fee of USD 100 applies to every submission, except when none of its authors appears on another IJCAI 2027 submission ([source](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -197,7 +197,7 @@
 | **Author registration duty** | *(pending)* |
 | **Attendance rule** | In person, in Kyoto or at the satellite in Hengqin, both as a talk and as a poster; papers not presented in person are left out of the proceedings unless an exception is approved ([source](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/), read 2026-12-22) |
 | **Submission limit per author** | 8 submissions per author, main and special tracks together ([source](https://2027.ijcai.org/ijcai-2027-submission-process/), read 2026-12-22) |
-| **Reviewing duty for authors** | Each main track submission must designate one qualified author as reciprocal reviewer (at least five full papers at the listed AI venues, or already on the committee); an exemption applies only when no author qualifies. Papers whose reviewer does not deliver are desk rejected. Special tracks are exempt ([source 1](https://2027.ijcai.org/ijcai-2027-submission-process/); [source 2](https://2027.ijcai.org/reciprocal-review-policy/), read 2026-12-22) |
+| **Reviewing duty for authors** | Each main track submission must designate one qualified author as reciprocal reviewer (at least five full papers at the listed AI venues, or already on the committee); one author can be designated for at most two submissions; an exemption applies when no author qualifies, and by the overview on the policy page also when all qualified authors have reached that limit. Papers whose reviewer does not deliver are desk rejected. Special tracks are exempt ([source 1](https://2027.ijcai.org/ijcai-2027-submission-process/); [source 2](https://2027.ijcai.org/reciprocal-review-policy/), read 2026-12-22) |
 | **IRB requirement strictness** | Informed consent and responsible use of datasets are part of the ethics policy ([source](https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/), read 2026-12-22) |
 | **Single-author acceptance** | *(pending)* |
 | **Independent scholar friendliness** | *(pending)* |

@@ -161,7 +161,7 @@
 
 - **Mandatory framing?** Yes: the work must connect to learning analytics and to learners or learning processes ([source](https://www.solaresearch.org/events/lak/lak27/general-call/), read 2026-12-22)
 - **If yes, what kind?** Situate the paper in earlier learning analytics work and in learning theory; a paper that never mentions learning analytics is highly likely to be out of scope ([source](https://www.solaresearch.org/events/lak/lak27/general-call/), read 2026-12-22)
-- **Consequences of ignoring it**: Listed as out of scope ([source](https://www.solaresearch.org/events/lak/lak27/general-call/), read 2026-12-22)
+- **Consequences of ignoring it**: Listed as likely to be out of scope ([source](https://www.solaresearch.org/events/lak/lak27/general-call/), read 2026-12-22)
 
 ### Methodological Preferences
 
@@ -262,7 +262,7 @@
 
 ### Hard Blockers
 
-- Studies mainly about AI system performance or benchmarks, with no link to learning processes ([source](https://www.solaresearch.org/events/lak/lak27/general-call/), read 2026-12-22)
+- Likely out of scope: studies mainly about AI system performance or benchmarks, with no link to learning processes ([source](https://www.solaresearch.org/events/lak/lak27/general-call/), read 2026-12-22)
 
 ### Soft Tax
 

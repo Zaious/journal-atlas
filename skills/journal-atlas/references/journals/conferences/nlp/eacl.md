@@ -39,7 +39,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(pending)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | EACL 2027: main 22%, Findings 41%, over the 2,932 submissions that named EACL as preferred venue; of the 1,752 committed papers that reached a decision, 397 were accepted to the main conference and 721 to Findings ([source](https://2027.eacl.org/news/acceptance-rates/), read 2026-12-22) | 2026-12-22 |
+| **Acceptance Rate** | EACL 2027: 397 main and 721 Findings papers. Over the 1,761 papers committed to EACL: main 22%, Findings 41%; over the 2,932 submissions that named EACL as preferred venue: main 13%, Findings 25% ([source](https://2027.eacl.org/news/acceptance-rates/), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | 410 of the 4,136 submissions of the August 2026 ARR cycle were desk rejected and 289 withdrawn ([source](https://2027.eacl.org/news/acceptance-rates/), read 2026-12-22) | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -81,7 +81,7 @@
 | **Has journal-specific AI policy?** | Yes: ACL and ARR rules, and a paper integrity policy of the conference ([source 1](https://2027.eacl.org/calls/papers/); [source 2](https://aclrollingreview.org/cfp), read 2026-12-22) |
 | **Explicit permission gate?** | No permission needed; disclosure is, in the Responsible NLP checklist and the acknowledgements ([source](https://aclrollingreview.org/cfp), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | AI writing assistance is permitted; the conference acts against entirely AI-generated papers and hallucinated citations, by desk rejection and exclusion of the authors from EACL 2027 and 2028. Under ARR, use of generative AI for writing or coding and its scope must be disclosed; help with grammar, spelling and predictive typing need not be. AI cannot be an author ([source 1](https://2027.eacl.org/calls/papers/); [source 2](https://aclrollingreview.org/cfp), read 2026-12-22) |
+| **Summary** | AI writing assistance is permitted; the conference acts against entirely AI-generated papers and hallucinated citations, which may be desk rejected and may cost the authors the right to commit papers to EACL 2027 and 2028. Under ARR, use of generative AI for writing or coding and its scope must be disclosed; help with grammar, spelling and predictive typing need not be. AI cannot be an author ([source 1](https://2027.eacl.org/calls/papers/); [source 2](https://aclrollingreview.org/cfp), read 2026-12-22) |
 | **Source URL** | https://2027.eacl.org/calls/papers/ |
 
 ### Preprint Policy
@@ -194,10 +194,10 @@
 |---------|--------|
 | **Archival status** | Archival: papers must be presented to appear in the proceedings ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |
 | **Dual submission** | Not allowed during ARR review; after the meta-review the paper is free to go elsewhere ([source](https://aclrollingreview.org/cfp), read 2026-12-22) |
-| **Author registration duty** | An author must register and pay a paper presentation fee for each paper by 11 January 2027 (AoE); one registration covers up to six papers ([source](https://2027.eacl.org/registration/), read 2026-12-22) |
+| **Author registration duty** | An author must register the paper and pay a paper presentation fee by 11 January 2027 (AoE), or the paper leaves the programme and the proceedings: USD 200 for one or two papers, USD 100 for each further one (virtual: USD 100 and USD 50); one registration covers up to six papers. Findings papers that are not presented are exempt and stay in the proceedings ([source](https://2027.eacl.org/registration/), read 2026-12-22) |
 | **Attendance rule** | In person or virtual ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |
-| **Submission limit per author** | *(pending)* |
-| **Reviewing duty for authors** | All authors must sign up to review or serve as chairs; highly irresponsible reviewers may be barred from the next cycle ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |
+| **Submission limit per author** | From October 2026, in ARR: 20 submissions per author, of which at most 5 as first or joint first author ([source](https://aclrollingreview.org/cfp), read 2026-12-22) |
+| **Reviewing duty for authors** | EACL 2027 (August 2026 ARR cycle): all authors had to sign up to review or serve as chairs; highly irresponsible reviewers may be barred from the next cycle. From October 2026 ARR guarantees review only to submissions that bring a qualified service contributor, who can serve for at most two submissions ([source 1](https://2027.eacl.org/calls/papers/); [source 2](https://aclrollingreview.org/cfp), read 2026-12-22) |
 | **IRB requirement strictness** | *(pending)* |
 | **Single-author acceptance** | *(pending)* |
 | **Independent scholar friendliness** | *(pending)* |
@@ -213,7 +213,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | EACL 2027: ARR submission by 3 August 2026, commitment by 11 October 2026 (23:59 AoE) ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |
-| **Acceptance rate (recent year)** | EACL 2027: main 22%, Findings 41%, over the 2,932 submissions that named EACL as preferred venue; of the 1,752 committed papers that reached a decision, 397 were accepted to the main conference and 721 to Findings ([source](https://2027.eacl.org/news/acceptance-rates/), read 2026-12-22) |
+| **Acceptance rate (recent year)** | EACL 2027: 397 main and 721 Findings papers. Over the 1,761 papers committed to EACL: main 22%, Findings 41%; over the 2,932 submissions that named EACL as preferred venue: main 13%, Findings 25% ([source](https://2027.eacl.org/news/acceptance-rates/), read 2026-12-22) |
 | **Notification timeline** | About 14 weeks from the ARR deadline: 3 August to 12 November 2026 ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |
 | **Camera-ready deadline** | 26 November 2026, two weeks after notification ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |
 | **Rebuttal allowed?** | Yes: author response 14 to 19 September, then discussion 20 to 24 September 2026 ([source](https://2027.eacl.org/calls/papers/), read 2026-12-22) |

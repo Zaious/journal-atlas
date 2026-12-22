@@ -71,7 +71,7 @@
 | **Type** | Double-blind for full and poster papers; single-blind for demo and dataset papers ([source](https://www.icwsm.org/2027/submit/), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
-| **Typical R+R rounds** | One revise-and-resubmit option for full papers, in the next round; none for other types. Only a minority of papers are accepted without it ([source](https://www.icwsm.org/2027/submit/), read 2026-12-22) |
+| **Typical R+R rounds** | One revise-and-resubmit option for full papers, in the next round; none for other types. Only a minority of papers are accepted without it, and a paper that gets it in the January 2027 round cannot be presented at ICWSM 2027, only at ICWSM 2028 ([source](https://www.icwsm.org/2027/submit/), read 2026-12-22) |
 | **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
@@ -246,7 +246,7 @@
 | **Author response (rebuttal)** | No rebuttal described; a revised paper comes with a response statement ([source](https://www.icwsm.org/2027/submit/), read 2026-12-22) |
 | **Discussion phase** | *(pending)* |
 | **Re-submission policy** | Rejected full papers may be submitted again only 6 months after the decision; papers rejected earlier at any venue need a summary of changes and the original reviews ([source](https://www.icwsm.org/2027/submit/), read 2026-12-22) |
-| **Multiple rounds** | One revise-and-resubmit option for full papers, in the next round; none for other types. Only a minority of papers are accepted without it ([source](https://www.icwsm.org/2027/submit/), read 2026-12-22) |
+| **Multiple rounds** | One revise-and-resubmit option for full papers, in the next round; none for other types. Only a minority of papers are accepted without it, and a paper that gets it in the January 2027 round cannot be presented at ICWSM 2027, only at ICWSM 2028 ([source](https://www.icwsm.org/2027/submit/), read 2026-12-22) |
 
 ### Conference Calendar (recent + upcoming)
 

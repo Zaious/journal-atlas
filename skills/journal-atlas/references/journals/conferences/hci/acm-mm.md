@@ -78,7 +78,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No rule for authors on the pages read ([source 1](https://2026.acmmm.org/site/cfp-guidelines.html); [source 2](https://2026.acmmm.org/site/author-instructions.html), read 2026-12-22) |
+| **Has journal-specific AI policy?** | No rule for authors on the pages read (MM 2026) ([source 1](https://2026.acmmm.org/site/cfp-guidelines.html); [source 2](https://2026.acmmm.org/site/author-instructions.html), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | The 2026 pages refer to the ACM policies in general and give no rule on AI help for authors. A prompt in the paper meant to condition automatic AI reviews leads to desk rejection ([source](https://2026.acmmm.org/site/cfp-guidelines.html), read 2026-12-22). Publisher-wide (ACM Policy on Authorship, changed by June 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; change [reported on 9 June 2026](https://recommender-systems.com/news/2026/06/09/acm-new-ai-policy-discussed/); acm.org did not open to our reader) |
@@ -97,9 +97,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA (ACM) ([source](https://2026.acmmm.org/), read 2026-12-22) |
-| **APC (if OA chosen)** | An article processing charge applies unless an ACM Open institution or a waiver covers it; it is separate from the registration fee, and no amount is given on the pages read ([source 1](https://2026.acmmm.org/); [source 2](https://2026.acmmm.org/site/registration.html), read 2026-12-22) |
-| **Read & Publish agreements** | ACM Open institutions pay no charge ([source](https://2026.acmmm.org/), read 2026-12-22) |
+| **Model** | Full OA (ACM) (MM 2026) ([source](https://2026.acmmm.org/), read 2026-12-22) |
+| **APC (if OA chosen)** | An article processing charge applies unless an ACM Open institution or a waiver covers it; it is separate from the registration fee, and no amount is given on the pages read (MM 2026) ([source 1](https://2026.acmmm.org/); [source 2](https://2026.acmmm.org/site/registration.html), read 2026-12-22) |
+| **Read & Publish agreements** | ACM Open institutions pay no charge (MM 2026) ([source](https://2026.acmmm.org/), read 2026-12-22) |
 
 ---
 
@@ -192,9 +192,9 @@
 
 | Concern | Detail |
 |---------|--------|
-| **Archival status** | Archival ([source 1](https://2026.acmmm.org/); [source 2](https://2026.acmmm.org/site/cfp-guidelines.html), read 2026-12-22) |
+| **Archival status** | Archival (MM 2026) ([source 1](https://2026.acmmm.org/); [source 2](https://2026.acmmm.org/site/cfp-guidelines.html), read 2026-12-22) |
 | **Dual submission** | Not allowed, also between tracks (MM 2026) ([source](https://2026.acmmm.org/site/cfp-guidelines.html), read 2026-12-22) |
-| **Author registration duty** | Each paper needs its own full, non-student author registration, for one paper only: USD 850 for ACM members until 31 August 2026 (MM 2026) ([source](https://2026.acmmm.org/site/registration.html), read 2026-12-22) |
+| **Author registration duty** | Each paper needs its own full, non-student author registration, for one paper only: USD 850 for ACM members and USD 950 for others until 31 August 2026 (MM 2026) ([source](https://2026.acmmm.org/site/registration.html), read 2026-12-22) |
 | **Attendance rule** | An in-person program (MM 2026) ([source](https://2026.acmmm.org/), read 2026-12-22) |
 | **Submission limit per author** | 10 papers per author, over the technical, brave new ideas and dataset tracks (MM 2026) ([source](https://2026.acmmm.org/site/cfp-guidelines.html), read 2026-12-22) |
 | **Reviewing duty for authors** | By submitting, authors volunteer to review, up to 4 papers each; refusing or poor reviews may get their papers desk rejected (MM 2026) ([source](https://2026.acmmm.org/site/cfp-guidelines.html), read 2026-12-22) |
@@ -212,7 +212,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | MM 2026: abstract 25 March, paper 1 April, supplement 8 April 2026 (23:59 AoE) @f. No call for papers of MM 2027 was found |
+| **Submission deadline pattern** | MM 2026: abstract 25 March, paper 1 April, supplement 8 April 2026 (23:59 AoE) ([source](https://2026.acmmm.org/site/cfp-guidelines.html), read 2026-12-22). No call for papers of MM 2027 was found |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 14 weeks: 1 April to 7 July 2026 ([source](https://2026.acmmm.org/site/cfp-guidelines.html), read 2026-12-22) |
 | **Camera-ready deadline** | *(pending)* |

@@ -79,7 +79,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Yes, following IEEE (ISMAR 2026) ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
-| **Explicit permission gate?** | No permission needed; disclosure is ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
+| **Explicit permission gate?** | No permission needed; disclosure is (ISMAR 2026) ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Rule for 2026, following IEEE: use of AI-generated content (text, figures, images, code) must be disclosed in the acknowledgments, with the AI system, the sections that use such content and a brief explanation of the level of use ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
 | **Source URL** | https://www.ieeeismar.net/2026/call-for-papers/ |
@@ -212,7 +212,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | ISMAR 2026: abstract 9 March, paper 16 March 2026 (23:59 AoE) @f. For ISMAR 2027 the deadline was still to be announced ([source](https://www.ieeeismar.net/2027/), read 2026-12-22) |
+| **Submission deadline pattern** | ISMAR 2026: abstract 9 March, paper 16 March 2026 (23:59 AoE) ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22). For ISMAR 2027 the deadline was still to be announced ([source](https://www.ieeeismar.net/2027/), read 2026-12-22) |
 | **Acceptance rate (recent year)** | ISMAR 2025: 763 submissions; 60 accepted as journal papers and 157 as conference papers (28% together, computed from these counts) ([source](https://ismar.net/posts/ismar2025/), read 2026-12-22) |
 | **Notification timeline** | About 14 weeks: 16 March to 22 June 2026 ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |
 | **Camera-ready deadline** | 21 July 2026, about 4 weeks after notification ([source](https://www.ieeeismar.net/2026/call-for-papers/), read 2026-12-22) |

@@ -78,10 +78,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No rule in the call; it mentions an AI statement as a section outside the page limit ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-22) |
+| **Has journal-specific AI policy?** | Announced, not out yet: the LLM policy section of the call says "Coming soon"; the call also mentions an AI statement as a section outside the page limit ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The call for 2027 gives no rule on AI use. It lists an "AI statement" among the special sections that do not count toward the page limit ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-22) |
+| **Summary** | The call for 2027 has an LLM policy section that says only "Coming soon"; check it again before you submit. It lists an "AI statement" among the special sections that do not count toward the page limit ([source](https://learningtheory.org/colt2027/cfp.html), read 2026-12-22) |
 | **Source URL** | https://learningtheory.org/colt2027/cfp.html |
 
 ### Preprint Policy

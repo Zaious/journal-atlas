@@ -97,7 +97,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Full OA: freely available on the USENIX and SOUPS websites ([source](https://www.usenix.org/conference/soups2027/call-for-papers), read 2026-12-22) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -192,7 +192,7 @@
 
 | Concern | Detail |
 |---------|--------|
-| **Archival status** | *(pending)* |
+| **Archival status** | Archival: published by USENIX; authors keep the copyright ([source](https://www.usenix.org/conference/soups2027/call-for-papers), read 2026-12-22) |
 | **Dual submission** | Not allowed; overlap with other work must be explained to the chairs ([source](https://www.usenix.org/conference/soups2027/call-for-papers), read 2026-12-22) |
 | **Author registration duty** | At least one author must register at full price (not the student rate) for each paper and present it ([source](https://www.usenix.org/conference/soups2027/call-for-papers), read 2026-12-22) |
 | **Attendance rule** | At least one author registers to attend and present ([source](https://www.usenix.org/conference/soups2027/call-for-papers), read 2026-12-22) |

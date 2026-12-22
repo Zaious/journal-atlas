@@ -97,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Full OA (ACM) ([source](https://2027.sigcse-ts.acm.org), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (subsidised rates for 2027 conferences); none when the authors' institution is in ACM Open ([source](https://2027.sigcse-ts.acm.org), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -197,7 +197,7 @@
 | **Author registration duty** | At least one contributor must register, attend and present; presenters register by 1 February 2027 ([source 1](https://2027.sigcse-ts.acm.org/info/policies); [source 2](https://2027.sigcse-ts.acm.org/attending/Registration), read 2026-12-22) |
 | **Attendance rule** | In person; a limited number of online presentations by special permission, at the same registration rate ([source](https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-Papers-1), read 2026-12-22) |
 | **Submission limit per author** | *(pending)* |
-| **Reviewing duty for authors** | *(pending)* |
+| **Reviewing duty for authors** | Anyone who is co-author of three or more submissions must volunteer to review; undergraduates are exempt ([source](https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-Papers-1), read 2026-12-22) |
 | **IRB requirement strictness** | The ACM policy on research involving human participants applies ([source](https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-Papers-1), read 2026-12-22) |
 | **Single-author acceptance** | *(pending)* |
 | **Independent scholar friendliness** | *(pending)* |
@@ -216,7 +216,7 @@
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 10 weeks: 3 July to 14 September 2026 (tentative) ([source](https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-Papers-1), read 2026-12-22) |
 | **Camera-ready deadline** | *(pending)* |
-| **Rebuttal allowed?** | *(pending)* |
+| **Rebuttal allowed?** | No; all decisions are final ([source](https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-Papers-1), read 2026-12-22) |
 
 ### Program Committee
 

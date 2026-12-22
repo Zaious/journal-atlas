@@ -216,7 +216,7 @@
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 16 weeks: 9 February to 2 June 2027 ([source](https://interspeech2027.org), read 2026-12-22) |
 | **Camera-ready deadline** | 9 June 2027, one week after notification ([source](https://interspeech2027.org), read 2026-12-22) |
-| **Rebuttal allowed?** | *(pending)* |
+| **Rebuttal allowed?** | Yes: 13 to 20 April 2027 ([source](https://interspeech2027.org/calls/call_for_papers/), read 2026-12-22) |
 
 ### Program Committee
 

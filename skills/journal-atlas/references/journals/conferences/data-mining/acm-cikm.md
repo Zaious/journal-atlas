@@ -79,7 +79,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Yes: the conference requires its own disclosure section (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
-| **Explicit permission gate?** | No permission needed; disclosure is ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
+| **Explicit permission gate?** | No permission needed; disclosure is (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Conference rule for 2026: every submission must have a "GenAI Usage Disclosure" section right before the references, with full disclosure of all use of generative AI tools in all stages of the research, code and data included, and the writing; it does not count toward the page limit. This is stricter than the present ACM policy, which also applies ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22). Publisher-wide (ACM Policy on Authorship, changed by June 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; change [reported on 9 June 2026](https://recommender-systems.com/news/2026/06/09/acm-new-ai-policy-discussed/); acm.org did not open to our reader) |
 | **Source URL** | https://cikm2026.diag.uniroma1.it/policies-and-information/ |
@@ -89,7 +89,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes, with conditions | A non-anonymous version may be posted at any time, but the PC chairs must be told in the submission form, and its title and abstract must be sufficiently distinct from the submission; failing either can mean desk rejection (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
-| Under review | Yes, with conditions | Same rule ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
+| Under review | Yes, with conditions | Same rule (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
 | Post-acceptance (AAM) | *(pending)* |  |
 | Version of Record | *(pending)* |  |
 
@@ -97,9 +97,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA (ACM) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
-| **APC (if OA chosen)** | An article processing charge applies unless an ACM Open institution or a waiver covers it; the amounts were not readable on the page ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
-| **Read & Publish agreements** | ACM Open institutions pay no charge ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
+| **Model** | Full OA (ACM) (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 250 for ACM/SIG members, USD 350 for non-members (subsidised rates for 2026 conferences, CIKM 2026); none when an ACM Open institution or a waiver covers it ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
+| **Read & Publish agreements** | ACM Open institutions pay no charge (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
 
 ---
 
@@ -109,11 +109,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Full, short, applied research, resource and demonstration papers ([source](https://cikm2026.diag.uniroma1.it/important-dates/), read 2026-12-22) |
+| **Article types accepted** | Full, short, applied research, resource and demonstration papers (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/important-dates/), read 2026-12-22) |
 | **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
-| **Word limit negotiability** | Hard: overlength papers are rejected without review ([source](https://cikm2026.diag.uniroma1.it/full-research-papers/), read 2026-12-22) |
+| **Word limit negotiability** | Hard: overlength papers are rejected without review (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/full-research-papers/), read 2026-12-22) |
 | **Abstract limit** | *(pending)* |
-| **Reference limit** | 2 pages for references only ([source](https://cikm2026.diag.uniroma1.it/full-research-papers/), read 2026-12-22) |
+| **Reference limit** | 2 pages for references only (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/full-research-papers/), read 2026-12-22) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 
@@ -192,8 +192,8 @@
 
 | Concern | Detail |
 |---------|--------|
-| **Archival status** | Archival: proceedings in the ACM Digital Library, up to two weeks before the conference ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
-| **Dual submission** | Not allowed, also between CIKM tracks ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
+| **Archival status** | Archival: proceedings in the ACM Digital Library, up to two weeks before the conference (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
+| **Dual submission** | Not allowed, also between CIKM tracks (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
 | **Author registration duty** | At least one author of each accepted paper must register by the author registration deadline (23 August 2026 for CIKM 2026); several papers may share one registration ([source 1](https://cikm2026.diag.uniroma1.it/policies-and-information/); [source 2](https://cikm2026.diag.uniroma1.it/important-dates/), read 2026-12-22) |
 | **Attendance rule** | In person, no videos or remote presentations; in exceptional circumstances a proxy may present; papers without a presenter risk removal from the proceedings (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/policies-and-information/), read 2026-12-22) |
 | **Submission limit per author** | *(pending)* |
@@ -212,7 +212,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | CIKM 2026: full papers abstract 16 May, paper 23 May 2026; short papers abstract 30 May, paper 6 June 2026 (23:59 AoE) @d. CIKM 2027: not announced ([source](https://cikm2027.org/), read 2026-12-22) |
+| **Submission deadline pattern** | CIKM 2026: full papers abstract 16 May, paper 23 May 2026; short papers abstract 30 May, paper 6 June 2026 (23:59 AoE) ([source](https://cikm2026.diag.uniroma1.it/important-dates/), read 2026-12-22). CIKM 2027: not announced ([source](https://cikm2027.org/), read 2026-12-22) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | About 11 weeks: 23 May to 7 August 2026 ([source](https://cikm2026.diag.uniroma1.it/important-dates/), read 2026-12-22) |
 | **Camera-ready deadline** | 23 August 2026, about 2 weeks after notification ([source](https://cikm2026.diag.uniroma1.it/important-dates/), read 2026-12-22) |
@@ -235,8 +235,8 @@
 | **Page limit (camera-ready)** | *(pending)* |
 | **Format requirements** | ACM two-column template; submission through EasyChair (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/full-research-papers/), read 2026-12-22) |
 | **Supplementary material** | *(pending)* |
-| **Code / data sharing requirement** | Strongly encouraged: data and code available to reviewers ([source](https://cikm2026.diag.uniroma1.it/full-research-papers/), read 2026-12-22) |
-| **Anonymous submission** | Yes ([source](https://cikm2026.diag.uniroma1.it/full-research-papers/), read 2026-12-22) |
+| **Code / data sharing requirement** | Strongly encouraged: data and code available to reviewers (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/full-research-papers/), read 2026-12-22) |
+| **Anonymous submission** | Yes (CIKM 2026) ([source](https://cikm2026.diag.uniroma1.it/full-research-papers/), read 2026-12-22) |
 
 ### Review Format
 

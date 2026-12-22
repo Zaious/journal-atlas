@@ -70,7 +70,7 @@
 |--------|--------|
 | **Type** | Double-blind (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
-| **Reviewer reports published?** | No: reviews and author responses are never made public ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
+| **Reviewer reports published?** | No: reviews and author responses are never made public (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
@@ -79,7 +79,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Yes (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
-| **Explicit permission gate?** | None stated ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
+| **Explicit permission gate?** | None stated (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Rule for 2026: authors may use any tools they find productive in preparing a paper, but are responsible for its entire content. Papers with citations of material that does not exist or with obvious factual errors are rejected when found; prompt injection may lead to desk rejection and further sanctions ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
 | **Source URL** | https://eccv.ecva.net/Conferences/2026/SubmissionPolicies |
@@ -212,7 +212,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | ECCV 2026: registration 26 February, paper 5 March 2026 (23:00 CET) @f. The next edition is due in 2028; no dates were found |
+| **Submission deadline pattern** | ECCV 2026: registration 26 February, paper 5 March 2026 (23:00 CET) ([source](https://eccv.ecva.net/Conferences/2026/CallForPapers), read 2026-12-22). The next edition is due in 2028; no dates were found |
 | **Acceptance rate (recent year)** | ECCV 2026: 2,883 of 10,473 submissions, about 27.5%, as reported by a research program, not by ECCV itself ([source](https://wasp-sweden.org/wasp-researchers-contribute-to-eccv-2026/), read 2026-12-22) |
 | **Notification timeline** | About 15 weeks: 5 March to 17 June 2026 ([source](https://eccv.ecva.net/Conferences/2026/Dates), read 2026-12-22) |
 | **Camera-ready deadline** | 30 June 2026, about 2 weeks after the decision ([source](https://eccv.ecva.net/Conferences/2026/Dates), read 2026-12-22) |
@@ -222,7 +222,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **PC Structure** | Program chairs, senior area chairs, area chairs and reviewers ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
+| **PC Structure** | Program chairs, senior area chairs, area chairs and reviewers (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
 | **Track / Subcommittee structure** | *(pending)* |
 | **Reviewer count per paper** | *(pending)* |
 | **Meta-review process** | *(pending)* |

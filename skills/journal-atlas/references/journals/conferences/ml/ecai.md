@@ -212,7 +212,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | ECAI 2027: abstract 26 April 2027, paper 30 April 2027 ([source](https://ecai2027.org), read 2026-12-22) |
+| **Submission deadline pattern** | ECAI 2027: abstract 26 April 2027, paper 30 April 2027 (23:59 AoE) ([source 1](https://ecai2027.org); [source 2](https://ecai2027.org/calls/main-track.html), read 2026-12-22) |
 | **Acceptance rate (recent year)** | *(pending)* |
 | **Notification timeline** | Phase 1 on 11 June 2027; final decision 16 July 2027, about 11 weeks after the deadline ([source](https://ecai2027.org), read 2026-12-22) |
 | **Camera-ready deadline** | *(pending)* |
@@ -252,7 +252,7 @@
 
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
-| 2027 | Abstract 26 April, paper 30 April 2027 ([source](https://ecai2027.org), read 2026-12-22) | Phase 1: 11 June; final: 16 July 2027 ([source](https://ecai2027.org), read 2026-12-22) | 2–7 October 2027 ([source](https://ecai2027.org), read 2026-12-22) | Athens, Greece ([source](https://ecai2027.org), read 2026-12-22) |
+| 2027 | Abstract 26 April, paper 30 April 2027 (23:59 AoE) ([source](https://ecai2027.org), read 2026-12-22) | Phase 1: 11 June; final: 16 July 2027 ([source](https://ecai2027.org), read 2026-12-22) | 2–7 October 2027 ([source](https://ecai2027.org), read 2026-12-22) | Athens, Greece ([source](https://ecai2027.org), read 2026-12-22) |
 
 ---
 

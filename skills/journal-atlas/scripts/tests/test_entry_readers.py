@@ -403,3 +403,10 @@ def test_a_minimum_is_not_a_limit(cell, limit):
 def test_two_more_wordings_of_a_ban(summary):
     entry = "### AI Policy" + chr(10) * 2 + f"| **Summary** | {summary} |" + chr(10)
     assert fit_score._extract_ai_text_rule(entry) == "banned"
+
+
+def test_no_template_marker_is_left_where_a_link_belongs():
+    """"@d" and "@f" stood for source links in the generator of the conference entries."""
+    left = [p.stem for p in FILES
+            if re.search(r"(?:^|[ (|])@[a-z](?:[ ,;.)|]|$)", p.read_text(encoding="utf-8"), re.M)]
+    assert left == []

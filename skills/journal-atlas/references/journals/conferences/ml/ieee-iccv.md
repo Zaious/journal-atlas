@@ -79,7 +79,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Yes for 2025; the 2027 guide was not out ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
-| **Explicit permission gate?** | None stated ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
+| **Explicit permission gate?** | None stated (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Rule for 2025: authors may use any tools they find productive in preparing a paper, but are responsible for any misrepresentation, factual inaccuracy or plagiarism in it. Papers that cite material that does not exist are rejected when found ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
 | **Source URL** | https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines |
@@ -89,7 +89,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes | arXiv preprints and technical reports are not counted as publications (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
-| Under review | Yes | Same rule ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
+| Under review | Yes | Same rule (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
 | Post-acceptance (AAM) | *(pending)* |  |
 | Version of Record | *(pending)* |  |
 
