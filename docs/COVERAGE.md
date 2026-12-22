@@ -10,7 +10,7 @@ science, sociology and anthropology. Library and information science now has
 <!--n:entries_library_science-->35<!--/n--> journals. Other fields grew a lot in December 2026, and still have gaps
 that matter when you read a recommendation:
 
-- **Organization and management: <!--n:entries_management-->48<!--/n-->.** Organization studies and information systems
+- **Organization and management: <!--n:entries_management-->49<!--/n-->.** Organization studies and information systems
   first; a few leading journals each in marketing, accounting, strategy, finance and tourism, and little below them.
 - **Communication: <!--n:entries_communication-->25<!--/n-->.** Good first answers, few alternatives after a rejection.
 - **Economics: <!--n:entries_economics-->34<!--/n-->.** General and field journals at the top of the ranking, with five in finance; few mid-tier ones.
@@ -55,7 +55,7 @@ Measured 2026-12-22 with `python skills/journal-atlas/scripts/coverage_by_tier.p
 
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 60% (40–75).** Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->748<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->749<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See
