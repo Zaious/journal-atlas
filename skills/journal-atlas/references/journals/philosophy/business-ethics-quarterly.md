@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [20/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [20/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 首輪審稿約4.4個月(17.4週)；總處理時間(含接受)平均7.4個月；平均1.5輪審稿、2.5份審稿報告。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 7.4 months in total. Detail: First review round about 4.4 months (17.4 weeks); total handling time (including acceptance) averages 7.4 months; average 1.5 review rounds and 2.5 review reports. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Cambridge University Press 出版社層級（非 BEQ 期刊專屬）的 AI 研究倫理政策：AI/LLM 不得列為作者（無問責能力），作者須揭露並說明 AI 使用方式（如同揭露其他工具/方法），且不得違反原創性/抄襲政策。政策發布於 2023-03-14，適用於 Cambridge 旗下所有期刊出版品。BEQ 期刊本身的 Author Instructions 頁面（cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions）與 Publishing Ethics 頁面均未找到 BEQ 專屬的 AI 加註規則，故判定為出版社通則、非期刊客製，signal_quality 因此偏低（2）。leniency 定為 3（有條件開放：可用但需揭露、不可掛名作者），gate=conditional。 |
+| **Summary** | This is Cambridge University Press's publisher-level (not BEQ journal-specific) AI research ethics policy: AI/LLMs may not be listed as authors (no capacity for accountability), authors must disclose and explain how AI was used (as with disclosing other tools/methods), and must not breach originality/plagiarism policy. The policy was published on 2023-03-14 and applies to all Cambridge journal publications. Neither BEQ's own Author Instructions page (cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions) nor its Publishing Ethics page contains any BEQ-specific additional AI rule, so it is judged a general publisher rule, not journal-customised, and signal_quality is therefore on the low side (2). Leniency is set at 3 (conditionally open: usable but disclosure required, no authorship), gate=conditional. |
 | **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許：作者可將 preprint 存放於個人網站、機構典藏庫或 preprint archive，不視為重複發表；須遵守 Cambridge University Press 的 Preprint Policy 並維護正式版本(version of record)的識別。
+> AI-research note (not broken down per-stage): Allowed: authors may deposit preprints on a personal website, institutional repository or preprint archive, which is not treated as duplicate publication; they must follow Cambridge University Press's Preprint Policy and keep the version of record identified.
 > Source: https://www.cambridge.org/core/journals/business-ethics-quarterly/information/publishing-ethics
 
 | Stage | Allowed? | Notes |
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S9702615,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 155.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics in Business and Education | 898 |
-| Legal case studies and regulations | 342 |
-| Diverse Scientific and Economic Studies | 276 |
-| Management and Organizational Studies | 251 |
-| Psychology of Moral and Emotional Judgment | 234 |
-| Corporate Social Responsibility Reporting | 184 |
-| Legal principles and applications | 171 |
-| Economic Theory and Institutions | 143 |
-| Legal Cases and Commentary | 140 |
-| Political Philosophy and Ethics | 138 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics in Business and Education | 37 | 37 of 155 |
+| Corporate Social Responsibility Reporting | 11 | 11 of 155 |
+| Corporate Social Responsibility and Sustainability | 5 | 5 of 155 |
+| Feminist Epistemology and Gender Studies | 4 | 4 of 155 |
+| Job Satisfaction and Organizational Behavior | 3 | 3 of 155 |
+| Political Philosophy and Ethics | 3 | 3 of 155 |
+| Ethics and Social Impacts of AI | 3 | 3 of 155 |
+| Global trade, sustainability, and social impact | 3 | 3 of 155 |
+| Art, Politics, and Modernism | 3 | 3 of 155 |
+| Digital Economy and Work Transformation | 3 | 3 of 155 |
 
 ### Orientation
 
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(Vol. 36 Issue 1, 2025-2026)刊出文章涵蓋：規範哲學/概念分析(MacIntyre式意義工作理論、政治理論與企業政治化、角色道德三模型)、質性個案研究(Natura化妝品供應鏈關係)、實證混合方法(領導同理心：臉部表情軟體+感知問卷)。期刊明確聲明不接受純教學導向研究(pedagogical research)或文獻回顧型文章(review articles that summarize a body of literature)。
+**Current positioning (what the journal accepts now):** Recently (Vol. 36 Issue 1, 2025-2026) published articles cover: normative philosophy/conceptual analysis (a MacIntyrean theory of meaningful work, political theory and corporate politicisation, three models of role morality), qualitative case study (supply chain relationships of Natura cosmetics), empirical mixed methods (leadership empathy: facial expression software + perception questionnaire). The journal explicitly states that it does not accept purely teaching-oriented research (pedagogical research) or literature review articles (review articles that summarize a body of literature).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 規範/哲學論證 (normative philosophical argument), 概念分析 (conceptual analysis), 質性個案研究 (qualitative case study), 實證質性/混合方法 (empirical qualitative/mixed methods)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** normative philosophical argument, conceptual analysis, qualitative case study, empirical qualitative/mixed methods
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確定位於「business ethics」的倫理/規範性探討，即使採實證方法也需連結規範性意涵；當期(2026)徵稿主題為Normativity in Business Ethics and Beyond，特別歡迎：規範性本質與正當性的哲學觀點、規範-實證二分辯論、學門史考察、非主流地理/哲學傳統觀點、對『商業案例』(business case for ethics)的批判觀點。
+- **Framing requirement noted by AI research:** Submissions must be clearly positioned as ethical/normative inquiry in "business ethics"; even with empirical methods they need to connect to normative implications; the theme of the current (2026) call is Normativity in Business Ethics and Beyond, with particular welcome for: philosophical perspectives on the nature and justification of normativity, debate on the normative-empirical dichotomy, examination of the discipline's history, perspectives from non-mainstream geographical/philosophical traditions, and critical perspectives on the "business case for ethics".
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -180,7 +180,7 @@
 
 ### Reviewer Pool Characteristics
 
-SciRev單筆近期評論反映負面經驗：其中一位審稿人的報告被投稿者形容為『撰寫極差、對該領域顯示零專業能力』，並推測『可能是研究生』；SciRev整體『審稿報告品質』評分僅1.5/5.0，『審稿意見難度』評為5.0/5.0(極困難)，『整體處理滿意度』2.0/5.0。惟此僅為SciRev上單一則(或極少數)自填評論，非統計顯著樣本，不宜視為期刊普遍文化定論。
+A single recent SciRev review reflects a negative experience: one reviewer's report was described by the submitter as very poorly written and showing zero expertise in the field, and the submitter speculated they were possibly a graduate student; SciRev's overall "review report quality" score is only 1.5/5.0, "difficulty of review comments" is rated 5.0/5.0 (extremely difficult), and "overall handling satisfaction" 2.0/5.0. However, this is only a single (or very few) self-reported review on SciRev, not a statistically significant sample, and should not be treated as a conclusion about the journal's general culture.
 
 ### Sensitive Topics
 
@@ -246,3 +246,4 @@ SciRev單筆近期評論反映負面經驗：其中一位審稿人的報告被�
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

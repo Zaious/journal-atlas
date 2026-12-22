@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Wiley |
 | **ISSN (Print)** | 0007-0998 |
 | **ISSN (Online)** | 2044-8279 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)2044-8279 |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S96095673 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 207 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 11% (journal page; no year stated on the page) ([source](https://bpspsychub.onlinelibrary.wiley.com/journal/20448279), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.93 | 2026-12-16 |
 | **i10-index** | 2326 | 2026-12-15 |
 | **Total Works** | 4343 | 2026-12-15 |
@@ -51,17 +51,17 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 4 days (median, submission to first decision; no year stated on the page) ([source](https://bpspsychub.onlinelibrary.wiley.com/journal/20448279), read 2026-12-18) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 923 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 89 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or open access under a Creative Commons licence ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/forauthors.html), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,760 / GBP 2,520 / EUR 3,140 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Papers describing quantitative research (including reviews with quantitative analyses) no more than 5,000 words, excluding abstract, references, tables and figures ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/forauthors.html), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Structured, not more than 250 words ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/forauthors.html), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S96095673,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 407.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Parental Involvement in Education | 599 |
-| Early Childhood Education and Development | 590 |
-| Education, Achievement, and Giftedness | 550 |
-| Educational and Psychological Assessments | 545 |
-| Reading and Literacy Development | 399 |
-| Teacher Education and Leadership Studies | 230 |
-| Cognitive and developmental aspects of mathematical skills | 220 |
-| Motivation and Self-Concept in Sports | 213 |
-| Innovative Teaching and Learning Methods | 198 |
-| Child and Adolescent Psychosocial and Emotional Development | 183 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Achievement, and Giftedness | 94 | 94 of 407 |
+| Early Childhood Education and Development | 23 | 23 of 407 |
+| Cognitive and developmental aspects of mathematical skills | 23 | 23 of 407 |
+| Educational Environments and Student Outcomes | 14 | 14 of 407 |
+| Reading and Literacy Development | 12 | 12 of 407 |
+| Visual and Cognitive Learning Processes | 12 | 12 of 407 |
+| Parental Involvement in Education | 12 | 12 of 407 |
+| Bullying, Victimization, and Aggression | 11 | 11 of 407 |
+| Innovative Teaching and Learning Methods | 10 | 10 of 407 |
+| Motivation and Self-Concept in Sports | 10 | 10 of 407 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -267,3 +267,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

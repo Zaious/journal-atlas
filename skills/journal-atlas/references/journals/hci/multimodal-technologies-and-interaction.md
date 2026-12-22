@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Multidisciplinary Digital Publishing Institute |
 | **ISSN (Print)** | None stated; the journal gives a single ISSN, 2414-4088 ([source](https://www.mdpi.com/journal/mti/about), read 2026-12-18) |
 | **ISSN (Online)** | 2414-4088 ([source](https://www.mdpi.com/journal/mti/about), read 2026-12-18) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.mdpi.com/journal/mti |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | CH |
 | **OpenAlex ID** | https://openalex.org/S4210226272 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 70 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.99 | 2026-12-15 |
 | **i10-index** | 529 | 2026-12-16 |
 | **Total Works** | 965 | 2026-12-16 |
@@ -51,17 +51,17 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | About 22.8 days (median, submission to first decision, papers published in the first half of 2026) ([source](https://www.mdpi.com/journal/MTI), read 2026-12-18) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 175 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 110 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Fully open access (CC BY) ([source](https://www.mdpi.com/journal/mti/about), read 2026-12-18) |
 | **APC (if OA chosen)** | CHF 1,800 ([source](https://www.mdpi.com/journal/mti/special_issues/Speech_Based_Interaction), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No restriction on the maximum length of papers ([source](https://www.mdpi.com/journal/mti/about), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | About 200 words maximum ([source](https://www.mdpi.com/journal/mti/instructions), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210226272,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 544.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Virtual Reality Applications and Impacts | 193 |
-| Augmented Reality Applications | 105 |
-| Tactile and Sensory Interactions | 83 |
-| Innovative Human-Technology Interaction | 71 |
-| Educational Games and Gamification | 70 |
-| Human-Automation Interaction and Safety | 67 |
-| Social Robot Interaction and HRI | 62 |
-| Interactive and Immersive Displays | 60 |
-| AI in Service Interactions | 48 |
-| Gaze Tracking and Assistive Technology | 40 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Virtual Reality Applications and Impacts | 55 | 55 of 544 |
+| Social Robot Interaction and HRI | 44 | 44 of 544 |
+| Augmented Reality Applications | 41 | 41 of 544 |
+| Educational Games and Gamification | 38 | 38 of 544 |
+| Human-Automation Interaction and Safety | 26 | 26 of 544 |
+| Innovative Human-Technology Interaction | 22 | 22 of 544 |
+| Interactive and Immersive Displays | 21 | 21 of 544 |
+| Tactile and Sensory Interactions | 19 | 19 of 544 |
+| Emotion and Mood Recognition | 12 | 12 of 544 |
+| Usability and User Interface Design | 11 | 11 of 544 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -268,3 +268,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

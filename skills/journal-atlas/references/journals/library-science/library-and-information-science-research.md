@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/publish/guide-for-authors), read 2026-12-19) |
 | **ISSN (Print)** | 0740-8188 ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/about/insights), read 2026-12-19) |
 | **ISSN (Online)** | 1873-1848 ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/about/insights), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/library-and-information-science-research |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/library-and-information-science-research/publish/guide-for-authors |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S186163925 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 117 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.82 | 2026-12-19 |
 | **i10-index** | 893 | 2026-12-19 |
 | **Total Works** | 2121 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 9 days, submission to first decision (no period stated; median or mean not stated) ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/about/insights), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 424 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 38 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | One open call: Exploring Information-as-Potentiality: Methods, Approaches, Implications (deadline 1 March 2027) ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/about/call-for-papers), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized; typically a minimum of two reviewers ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/publish/guide-for-authors), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Generative AI use must be declared on submission (a statement before the reference list); AI tools may support authors under human oversight but cannot be authors; follows Elsevier's generative AI policies (publisher-wide) ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/publish/guide-for-authors), read 2026-12-19) |
 | **Source URL** | https://www.sciencedirect.com/journal/library-and-information-science-research/publish/guide-for-authors |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: gold open access (APC) or subscription (no publication fee); not a fully open access journal ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/about/insights), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 3,550 excluding taxes for the open access option (no year stated); no fee on the subscription route ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/about/insights), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Regular full-length manuscripts 5,000–6,000 words; research agenda papers 3,000–6,000 words ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/publish/guide-for-authors), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/library-and-information-science-research/publish/guide-for-authors), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S186163925,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 164.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Services and Librarianship | 942 |
-| Library Science and Information Literacy | 890 |
-| Library Science and Administration | 522 |
-| Information Science, Archives and Information Policy | 382 |
-| Web and Library Services | 379 |
-| scientometrics and bibliometrics research | 166 |
-| Library Collection Development and Digital Resources | 166 |
-| Information Retrieval and Search Behavior | 152 |
-| Health Literacy and Information Accessibility | 63 |
-| Library Science and Information Systems | 60 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Library Science and Administration | 32 | 32 of 164 |
+| Library Science and Information Literacy | 24 | 24 of 164 |
+| Health Literacy and Information Accessibility | 12 | 12 of 164 |
+| Library Services and Librarianship | 12 | 12 of 164 |
+| Research Data Management Practices | 6 | 6 of 164 |
+| scientometrics and bibliometrics research | 5 | 5 of 164 |
+| Information Retrieval and Search Behavior | 5 | 5 of 164 |
+| Misinformation and Its Impacts | 4 | 4 of 164 |
+| Library Collection Development and Digital Resources | 4 | 4 of 164 |
+| Web and Library Services | 4 | 4 of 164 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

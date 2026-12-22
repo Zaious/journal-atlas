@@ -129,24 +129,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S30594836,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 164.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts from the source record (https://api.openalex.org/sources/S30594836), not article counts: a work can carry several topics, and the first row (266) is not a count of articles. The scaffold labels them "last 5 years", but 1206 works are on the record in all, so the period is not verified.
-
-| Topic | Article Count |
-|-------|--------------|
-| Media and Digital Communication | 266 |
-| Social Media and Politics | 191 |
-| Digital Communication and Language | 172 |
-| Impact of Technology on Adolescents | 134 |
-| News Media Framing and Political Communication | 104 |
-| Digital Marketing and Social Media | 70 |
-| Knowledge Management and Sharing | 64 |
-| Misinformation and Its Impacts | 57 |
-| Technology Adoption and User Behaviour | 56 |
-| Online and Blended Learning | 55 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Impact of Technology on Adolescents | 25 | 25 of 164 |
+| Social Media and Politics | 11 | 11 of 164 |
+| Misinformation and Its Impacts | 10 | 10 of 164 |
+| Hate Speech and Cyberbullying Detection | 9 | 9 of 164 |
+| Media and Digital Communication | 8 | 8 of 164 |
+| Privacy, Security, and Data Protection | 6 | 6 of 164 |
+| News Media Framing and Political Communication | 4 | 4 of 164 |
+| Social Robot Interaction and HRI | 4 | 4 of 164 |
+| Ethics and Social Impacts of AI | 4 | 4 of 164 |
+| Information Systems Theories and Implementation | 4 | 4 of 164 |
 
 ### Orientation
 
@@ -350,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; the partial wording was corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author guidelines, about page APC waiver, editorial board 112 entries, AI policy, embargo list; future APC still behind a form) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

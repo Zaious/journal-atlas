@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the journal's pages; SciRev lists n/a (https://scirev.org/journal/philosophy-psychiatry-and-psychology/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Not published; SciRev lists n/a for immediate rejections (same URL, 0 reviews) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [126/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [126/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -125,22 +125,22 @@ Source for this section: Hopkins Press Author Guidelines, Wayback snapshot 2026-
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13. These are OpenAlex topic-assignment counts (a work can carry several topics) for the whole source record, not counts of distinct articles and not limited to the last five years.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S1025762778,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 295.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mental Health and Psychiatry | 787 |
-| Psychotherapy Techniques and Applications | 301 |
-| Diverse Scientific and Economic Studies | 147 |
-| Human auditory perception and evaluation | 144 |
-| Psychosomatic Disorders and Their Treatments | 93 |
-| Legal case studies and regulations | 93 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 86 |
-| Ethics in medical practice | 81 |
-| Historical Psychiatry and Medical Practices | 81 |
-| Empathy and Medical Education | 78 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Mental Health and Psychiatry | 142 | 142 of 295 |
+| Eating Disorders and Behaviors | 9 | 9 of 295 |
+| Epistemology, Ethics, and Metaphysics | 8 | 8 of 295 |
+| Religion, Spirituality, and Psychology | 7 | 7 of 295 |
+| Psychotherapy Techniques and Applications | 6 | 6 of 295 |
+| Philosophical Ethics and Theory | 6 | 6 of 295 |
+| Embodied and Extended Cognition | 6 | 6 of 295 |
+| Academic and Historical Perspectives in Psychology | 6 | 6 of 295 |
+| Psychedelics and Drug Studies | 6 | 6 of 295 |
+| Philosophy of Biology and Scientific Explanation | 5 | 5 of 295 |
 
 ### Orientation
 
@@ -320,3 +320,4 @@ Counts of records mentioning each topic in titles/abstracts among the 139 with a
 | 2026-11-23 | Verifier corrections: special-issue themes re-cited to the Project MUSE page (muse.jhu.edu/journal/164); referee-suggestion rule restated as referees' affiliations differing from the authors' | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

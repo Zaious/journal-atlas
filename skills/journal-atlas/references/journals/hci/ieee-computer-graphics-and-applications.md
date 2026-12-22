@@ -39,9 +39,9 @@
 | **h-index** | 177 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.00 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | LetPub 社群評分列該刊錄取率主觀評價為「容易」(易，非官方數據，聚合自讀者自評，非個別可查證案例) | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | LetPub community ratings list the subjective assessment of this journal's acceptance rate as "容易" (easy; not official data, aggregated from readers' self-ratings, not individually verifiable cases) | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [479/758] (计算机科学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [479/758] (Computer Science); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 3個月以上 (">12週",多個中文投稿社群一致回報;LetPub 與學術之家皆列 average review speed > 12 weeks) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | More than 3 months (">12週" (>12 weeks), consistently reported by several Chinese submission communities; LetPub and 学术之家 both list average review speed > 12 weeks) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-blind (依中文投稿社群回報,非官方頁面明文聲明) |
+| **Type** | single-blind (based on reports from Chinese submission communities, not an express statement on an official page) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 IEEE 全機構(非期刊專屬)政策，CG&A 未見獨立 AI 政策頁。IEEE 規定:AI 生成內容(文字/圖/程式碼)須於 acknowledgments 揭露,須註明所用 AI 系統與使用範圍/程度;AI 不得列為作者;純文法/編輯用途的 AI 使用建議但非強制揭露。審稿人被禁止將稿件上傳至 LLM 或用 AI 撰寫審稿意見(來源: IEEE Author Center Journals, https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/)。leniency=3:允許但要求揭露,非全面禁止亦非完全自由。 |
+| **Summary** | This is an IEEE institution-wide (not journal-specific) policy; no separate AI policy page was seen for CG&A. IEEE rules: AI-generated content (text/figures/code) must be disclosed in the acknowledgments, stating the AI system used and the scope/extent of use; AI may not be listed as an author; disclosure of AI use purely for grammar/editing is recommended but not mandatory. Reviewers are prohibited from uploading manuscripts to LLMs or using AI to write review comments (source: IEEE Author Center Journals, https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/). leniency=3: allowed but disclosure required, neither a total ban nor completely free. |
 | **Source URL** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許 - 依 IEEE 全機構政策,作者可將 preprint 保留於 arXiv.org、TechRxiv.org 或 PSPB 核可之非營利 preprint 伺服器;接受後須加註 IEEE 版權聲明,正式出版後須置換為完整引用/DOI 或連結
+> AI-research note (not broken down per-stage): Allowed; under the IEEE institution-wide policy, authors may keep a preprint on arXiv.org, TechRxiv.org or a PSPB-approved not-for-profit preprint server; after acceptance an IEEE copyright notice must be added, and after formal publication it must be replaced with the full citation/DOI or a link
 > Source: https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/post-publication-policies/
 
 | Stage | Allowed? | Notes |
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S105380075,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 707.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Computer Graphics and Visualization Techniques | 886 |
-| Diverse Scientific and Economic Studies | 701 |
-| Data Visualization and Analytics | 642 |
-| Human auditory perception and evaluation | 623 |
-| Augmented Reality Applications | 425 |
-| 3D Shape Modeling and Analysis | 398 |
-| Educational Robotics and Engineering | 374 |
-| Advanced Numerical Analysis Techniques | 353 |
-| Computational Geometry and Mesh Generation | 345 |
-| Advanced Vision and Imaging | 265 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Data Visualization and Analytics | 150 | 150 of 707 |
+| Computer Graphics and Visualization Techniques | 97 | 97 of 707 |
+| Virtual Reality Applications and Impacts | 25 | 25 of 707 |
+| 3D Shape Modeling and Analysis | 18 | 18 of 707 |
+| Art, Technology, and Culture | 18 | 18 of 707 |
+| Augmented Reality Applications | 16 | 16 of 707 |
+| Generative Adversarial Networks and Image Synthesis | 9 | 9 of 707 |
+| Privacy, Security, and Data Protection | 7 | 7 of 707 |
+| Explainable Artificial Intelligence (XAI) | 7 | 7 of 707 |
+| History of Computing Technologies | 7 | 7 of 707 |
 
 ### Orientation
 
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025年出刊主題涵蓋:即時影片風格化(diffusion-based)、AI生成資料集、沉浸式語音驅動3D環境、AI繪畫與人類繪畫之視覺比較框架、倫理批判性文章;2025年2月刊有「Generative AI for Computer Graphics」專題,顯示期刊近期積極納入生成式AI相關主題稿件。
+**Current positioning (what the journal accepts now):** Topics published in 2025 include: real-time video stylisation (diffusion-based), AI-generated datasets, immersive voice-driven 3D environments, a visual comparison framework for AI painting and human painting, and ethical critique articles; the February 2025 issue had a "Generative AI for Computer Graphics" special issue, showing that the journal has recently been actively taking in manuscripts on generative AI topics.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** generative AI / diffusion models for graphics, data visualization, XR / VR / AR systems, HCI / user interfaces, rendering & real-time stylization, haptics, novel hardware architectures, AI ethics / critique pieces (跨學科評論性文章)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** generative AI / diffusion models for graphics, data visualization, XR / VR / AR systems, HCI / user interfaces, rendering & real-time stylization, haptics, novel hardware architectures, AI ethics / critique pieces (interdisciplinary commentary articles)
 
 ---
 
@@ -266,3 +266,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

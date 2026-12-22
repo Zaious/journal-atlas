@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | BMJ |
 | **ISSN (Print)** | 0959-8138 |
 | **ISSN (Online)** | 1756-1833 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.bmj.com/ |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S192814187 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 486 | 2026-12-15 (OpenAlex, ISSN 1756-1833) |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 7% of the 7,000–8,000 articles received each year; 4% of the about 4,000 research articles ([source](http://www.bmj.com/about-bmj/publishing-model), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.35 | 2026-12-16 (OpenAlex, ISSN 1756-1833) |
 | **i10-index** | 10409 | 2026-12-16 (OpenAlex, ISSN 1756-1833) |
 | **Total Works** | 67096 | 2026-12-16 (OpenAlex, ISSN 1756-1833) |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 58 days (median, research papers sent for external review, 2019 figure) ([source](http://www.bmj.com/about-bmj/publishing-model), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 61728 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 3,169 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call found ([source](https://www.bmj.com/about-bmj/resources-authors/article-types), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Fully open peer review for research and analysis papers: reviewers sign their reports and declare competing interests ([source](http://www.bmj.com/about-bmj/publishing-model), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | AI use must be clearly described; AI technologies are not accepted as authors; authors are responsible for AI-produced content ([source](https://www.bmj.com/content/ai-use), read 2026-12-19) |
 | **Source URL** | https://www.bmj.com/content/ai-use |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | All research papers are published open access ([source](http://www.bmj.com/about-bmj/publishing-model), read 2026-12-19) |
 | **APC (if OA chosen)** | £6,260 / €7,490 / $8,330 open access fee for authors submitting from 1 June 2026, payable on acceptance ([source](https://www.bmj.com/about-bmj/resources-authors/forms-policies-and-checklists/copyright-open-access-and-permission-reuse), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Research, Analysis, Editorials, Education, Practice Pointers |
 | **Word limit** | No fixed word count limits for research articles ([source](https://www.bmj.com/about-bmj/resources-authors/article-types), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 250–300 words; up to 400 words for a CONSORT- or PRISMA-style abstract ([source](https://www.bmj.com/about-bmj/resources-authors/article-types), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4393917726,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 4,786.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Diverse Scientific and Economic Studies | 13943 |
-| Human auditory perception and evaluation | 12746 |
-| Healthcare Systems and Challenges | 10137 |
-| Healthcare Policy and Management | 9467 |
-| Medical History and Innovations | 9452 |
-| Health Services Management and Policy | 8372 |
-| History of Medical Practice | 8147 |
-| Primary Care and Health Outcomes | 8058 |
-| Medical Malpractice and Liability Issues | 7140 |
-| Earthquake and Disaster Impact Studies | 7030 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Healthcare Systems and Challenges | 246 | 246 of 4786 |
+| Health Services Management and Policy | 187 | 187 of 4786 |
+| SARS-CoV-2 and COVID-19 Research | 113 | 113 of 4786 |
+| Vaccine Coverage and Hesitancy | 86 | 86 of 4786 |
+| Innovations in Medical Education | 73 | 73 of 4786 |
+| Climate Change and Health Impacts | 69 | 69 of 4786 |
+| COVID-19 Clinical Research Studies | 64 | 64 of 4786 |
+| Diversity and Career in Medicine | 61 | 61 of 4786 |
+| Meta-analysis and systematic reviews | 60 | 60 of 4786 |
+| COVID-19 epidemiological studies | 58 | 58 of 4786 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -231,3 +231,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

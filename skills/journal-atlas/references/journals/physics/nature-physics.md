@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope statement. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S156274416,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,266.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Quantum and electron transport phenomena | 821 |
-| Physics of Superconductivity and Magnetism | 694 |
-| Topological Materials and Phenomena | 676 |
-| Quantum Information and Cryptography | 653 |
-| Cold Atom Physics and Bose-Einstein Condensates | 651 |
-| Advanced Condensed Matter Physics | 505 |
-| Graphene research and applications | 409 |
-| Quantum many-body systems | 374 |
-| Mechanical and Optical Resonators | 356 |
-| Quantum Mechanics and Applications | 352 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Topological Materials and Phenomena | 93 | 93 of 1266 |
+| Cold Atom Physics and Bose-Einstein Condensates | 80 | 80 of 1266 |
+| Physics of Superconductivity and Magnetism | 76 | 76 of 1266 |
+| Quantum Information and Cryptography | 62 | 62 of 1266 |
+| Quantum Computing Algorithms and Architecture | 60 | 60 of 1266 |
+| Cellular Mechanics and Interactions | 48 | 48 of 1266 |
+| Quantum and electron transport phenomena | 47 | 47 of 1266 |
+| Advanced Condensed Matter Physics | 45 | 45 of 1266 |
+| Quantum many-body systems | 36 | 36 of 1266 |
+| Mechanical and Optical Resonators | 33 | 33 of 1266 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

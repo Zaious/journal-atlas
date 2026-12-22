@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | American Psychological Association |
 | **ISSN (Print)** | 0022-3514 |
 | **ISSN (Online)** | 1939-1315 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.apa.org/pubs/journals/psp |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S29984966 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 836 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Rejection rate 86.0% (journal page; no year stated); 89% rejection rate in 2023 excluding out-of-scope submissions, 89% including them (APA 2023 journal operations report) ([journal](https://web.archive.org/web/20260712085244/https://www.apa.org/pubs/journals/psp/about), archived copy of 12 July 2026; [APA 2023 report](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.42 | 2026-12-15 |
 | **i10-index** | 10134 | 2026-12-16 |
 | **Total Works** | 12101 | 2026-12-16 |
@@ -52,16 +52,16 @@
 |-------|-------------|-------|
 | **Time to first decision** | 31 days (average; no year stated) ([source](https://web.archive.org/web/20260712085244/https://www.apa.org/pubs/journals/psp/about), archived copy of 12 July 2026) | |
 | **Time to first review** | ~16–25 weeks (~4–6 months), per SciRev | SciRev (n=4, 2014–2017): 16.1 / 21.1 / 25.3 weeks; small, dated sample — no official figure published by journal (source: https://scirev.org/reviews/journal-of-personality-and-social-psychology/) |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 3504 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 217 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: publisher-wide (APA), APC open access is offered for all APA subscription-based journals ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA-wide: the APC for all APA subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +107,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No formal word limit on submissions ([source](https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit), archived copy of 16 September 2026) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 250 words, on a separate page ([source](https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit), archived copy of 16 September 2026) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -121,7 +121,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -140,9 +142,9 @@
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -275,3 +277,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |

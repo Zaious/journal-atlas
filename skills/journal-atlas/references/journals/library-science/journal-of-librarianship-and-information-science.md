@@ -19,10 +19,10 @@
 | **Publisher** | SAGE Publications ([source](https://journals.sagepub.com/author-instructions/LIS), read 2026-12-19) |
 | **ISSN (Print)** | 0961-0006 (ISSN Portal record, Medium: Print) ([source](https://portal.issn.org/resource/ISSN/0961-0006), read 2026-12-19) |
 | **ISSN (Online)** | 1741-6477 ([source](https://journals.sagepub.com/author-instructions/LIS), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://journals.sagepub.com/home/lis |
 | **Author Guidelines** | https://journals.sagepub.com/author-instructions/LIS |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S115019648 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 77 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 14.1% (period not stated) ([source](https://journals.sagepub.com/description/LIS), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.79 | 2026-12-19 |
 | **i10-index** | 870 | 2026-12-19 |
 | **Total Works** | 2852 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 9 days (median, "First decision"; period not stated) ([source](https://journals.sagepub.com/description/LIS), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 570 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 89 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call shown on the journal homepage ([source](https://journals.sagepub.com/home/lis), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized; two independent reviews are required for a Revise or Accept decision (not for editorials and book reviews) ([source](https://journals.sagepub.com/author-instructions/LIS), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (Sage): AI cannot be an author; material AI use must be disclosed on the title page and in the manuscript ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-19) |
 | **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Subscription (hybrid): no fees to submit or publish; optional open access for a fee via Sage Choice or via Open Access agreements ([source](https://journals.sagepub.com/author-instructions/LIS), read 2026-12-19) |
 | **APC (if OA chosen)** | No fee for subscription publication; the Sage Choice open access fee is set per title in Sage's price list (the title-level amount is pending) ([source](https://www.sagepub.com/journals/information-for-authors/publishing-options/hybrid-open-access-sage-choice), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Normally 4,000–10,000 words ([source](https://journals.sagepub.com/author-instructions/LIS), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Unstructured abstract of up to 300 words ([source](https://journals.sagepub.com/author-instructions/LIS), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S115019648,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 418.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Services and Librarianship | 1881 |
-| Library Science and Information Literacy | 1165 |
-| Library Science and Administration | 995 |
-| Information Science, Archives and Information Policy | 963 |
-| Web and Library Services | 492 |
-| Library Collection Development and Digital Resources | 284 |
-| Library Science and Information Systems | 207 |
-| Libraries, Manuscripts, and Books | 172 |
-| scientometrics and bibliometrics research | 163 |
-| Digital and Traditional Archives Management | 160 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Library Science and Information Literacy | 83 | 83 of 418 |
+| Library Science and Administration | 81 | 81 of 418 |
+| Library Services and Librarianship | 42 | 42 of 418 |
+| scientometrics and bibliometrics research | 34 | 34 of 418 |
+| Web and Library Services | 20 | 20 of 418 |
+| Digital and Traditional Archives Management | 13 | 13 of 418 |
+| Health Literacy and Information Accessibility | 11 | 11 of 418 |
+| Research Data Management Practices | 11 | 11 of 418 |
+| Publishing and Scholarly Communication | 10 | 10 of 418 |
+| Information Retrieval and Search Behavior | 9 | 9 of 418 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

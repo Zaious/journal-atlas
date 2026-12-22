@@ -124,22 +124,15 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210171306,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 118.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Nietzsche, Schopenhauer, and Hegel | 1038 |
-| German Literature and Culture Studies | 579 |
-| Philosophy and Historical Thought | 331 |
-| Hume's philosophy and hair distribution | 223 |
-| Education, Literature, Philosophy Research | 139 |
-| Philosophical Ethics and Theory | 138 |
-| Philosophy, Ethics, and Existentialism | 132 |
-| Art, Aesthetics, and Perception | 101 |
-| Diverse Scientific and Economic Studies | 64 |
-| Historical, Literary, and Cultural Studies | 62 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Nietzsche, Schopenhauer, and Hegel | 96 | 96 of 118 |
+| Classical Philosophy and Thought | 2 | 2 of 118 |
+| Academic Writing and Publishing | 2 | 2 of 118 |
 
 ### Orientation
 
@@ -149,9 +142,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 依 2024–2025 年 Vol. 54 Issue 1 實際目錄（degruyterbrill.com 期刊頁）：內容涵蓋 Nietzsche 文本的哲學論證（Abhandlungen）、文獻學/校勘（Philologica，如 Ecce homo 手稿問題）、史料考證（Abhandlung zur Quellenforschung，如追溯 Nietzsche 對柏拉圖 Politeia 的影射）、思想脈絡雜考（Miszellen，如 Nietzsche 與 Schopenhauer 圈的音樂家考證）、比較哲學（如 Foucault vs. Nietzsche、Celsus vs. Nietzsche 的基督教批判比較）、以及大篇幅書評（Rezensionen，常見 50+ 頁的評論式書評）。官方 aims & scope 聲明歡迎 analytic 與 continental 兩種哲學進路、政治理論、文學研究、思想史；發表語言為英語、德語、法語。未查到近期專刊徵稿（CFP）。
+**Current positioning (what the journal accepts now):** According to the actual table of contents of 2024–2025 Vol. 54 Issue 1 (degruyterbrill.com journal page): the content covers philosophical argument on Nietzsche's texts (Abhandlungen), philology/textual criticism (Philologica, e.g. the Ecce homo manuscript problem), source research (Abhandlung zur Quellenforschung, e.g. tracing Nietzsche's allusions to Plato's Politeia), miscellanies on intellectual context (Miszellen, e.g. research on musicians in the circle of Nietzsche and Schopenhauer), comparative philosophy (e.g. Foucault vs. Nietzsche, and a comparison of Celsus vs. Nietzsche on their critiques of Christianity), and long book reviews (Rezensionen, often 50+ page review essays). The official aims & scope states that both analytic and continental philosophical approaches, political theory, literary studies and intellectual history are welcome; publication languages are English, German and French. No recent special issue call for papers (CFP) was found.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 文本校勘/文獻學考證 (Philologie/Quellenforschung), 歷史脈絡化的哲學論證 (historical-critical commentary), 比較哲學 (與其他思想家如 Foucault、Schopenhauer、Celsus 之比較), analytic 與 continental 兩種哲學方法論, 思想史/接受史考證, 書評體裁的長篇評論
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** textual criticism/philological source research (Philologie/Quellenforschung), historically contextualised philosophical argument (historical-critical commentary), comparative philosophy (comparison with other thinkers such as Foucault, Schopenhauer, Celsus), both analytic and continental philosophical methodologies, intellectual history/reception history research, long commentary in book review form
 
 ---
 
@@ -167,7 +160,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須緊扣 Nietzsche 文本/思想本身（作者中心的文獻學-哲學研究），純粹泛論式或僅將 Nietzsche 作背景引用的跨學科文章較難命中；書評與 Miszellen 欄目顯示期刊也接受非傳統論文形式的考證短文。
+- **Framing requirement noted by AI research:** Submissions must stick closely to Nietzsche's texts/thought themselves (author-centred philological-philosophical research); purely general discussions or interdisciplinary articles that cite Nietzsche only as background are less likely to fit; the book review and Miszellen columns show that the journal also accepts short scholarly pieces outside the conventional paper form.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -246,3 +239,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, review duration, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

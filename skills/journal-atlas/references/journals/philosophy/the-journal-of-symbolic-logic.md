@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [231/815] (数学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [231/815] (Mathematics); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -88,7 +88,7 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): Yes — Cambridge/CUP 出版社通用preprint政策：允許作者在任何時間、任何線上典藏庫（含arXiv）、任何授權條款下分享投稿前版本，不視為重複發表，無禁運期(embargo)。此為CUP全站政策頁面，非JSL專屬頁面，但JSL author-instructions頁面連結至此政策架構，可合理推定適用。
+> AI-research note (not broken down per-stage): Yes — Cambridge/CUP publisher-wide preprint policy: authors may share the pre-submission version at any time, in any online repository (including arXiv), under any licence; it is not treated as duplicate publication and there is no waiting period. This is CUP's site-wide policy page, not a JSL-specific page, but the JSL author-instructions page links to this policy framework, so it can reasonably be presumed to apply.
 > Source: https://www.cambridge.org/core/open-research/preprint-policy
 
 | Stage | Allowed? | Notes |
@@ -124,22 +124,20 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S177675236,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 495.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Computability, Logic, AI Algorithms | 3330 |
-| Advanced Algebra and Logic | 3276 |
-| Advanced Topology and Set Theory | 2965 |
-| Logic, Reasoning, and Knowledge | 2895 |
-| History and Theory of Mathematics | 1595 |
-| Logic, programming, and type systems | 1537 |
-| semigroups and automata theory | 1127 |
-| Philosophy and Theoretical Science | 1040 |
-| Diverse Scientific and Economic Studies | 965 |
-| Mathematical and Theoretical Analysis | 959 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Advanced Topology and Set Theory | 321 | 321 of 495 |
+| Computability, Logic, AI Algorithms | 66 | 66 of 495 |
+| Advanced Algebra and Logic | 38 | 38 of 495 |
+| Logic, Reasoning, and Knowledge | 12 | 12 of 495 |
+| Logic, programming, and type systems | 5 | 5 of 495 |
+| Homotopy and Cohomology in Algebraic Topology | 4 | 4 of 495 |
+| Mathematical and Theoretical Analysis | 3 | 3 of 495 |
+| Advanced Operator Algebra Research | 2 | 2 of 495 |
 
 ### Orientation
 
@@ -149,9 +147,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 純數理邏輯理論研究（非應用/非跨領域包裝），聚焦集合論、模型論、可計算性理論、證明論。要求「高創新性」且非既有工作的微小變體。
+**Current positioning (what the journal accepts now):** Pure theoretical research in mathematical logic (not applied/cross-field packaging), focusing on set theory, model theory, computability theory and proof theory. It requires high novelty and not minor variants of existing work.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 集合論 (set theory / forcing / ordinal definability), 模型論 (model theory / abstract elementary classes / NIP), 可計算性理論 (computability / algorithmic randomness / enumeration degrees), 無窮值邏輯與緊緻性 (infinite-valued logics / compactness cardinals), 布林代數與序關係結構 (Boolean algebras / betweenness relations), 組合數學中的分割性質 (partition properties in combinatorics)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** set theory (set theory / forcing / ordinal definability), model theory (model theory / abstract elementary classes / NIP), computability theory (computability / algorithmic randomness / enumeration degrees), infinite-valued logics and compactness (infinite-valued logics / compactness cardinals), Boolean algebras and order-relation structures (Boolean algebras / betweenness relations), partition properties in combinatorics
 
 ---
 
@@ -167,7 +165,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 論文須展現對廣泛邏輯學界讀者的吸引力，而非僅是漸進式(incremental)成果；ASL/JSL編委會集體決定接受與否（非單一editor）。
+- **Framing requirement noted by AI research:** Papers must show appeal to a broad readership of logicians, not merely incremental results; the ASL/JSL editorial board decides acceptance collectively (not a single editor).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -249,3 +247,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, review time (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

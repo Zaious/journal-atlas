@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Wiley |
 | **ISSN (Print)** | 0046-2772 |
 | **ISSN (Online)** | 1099-0992 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1099-0992 |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S10288104 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 225 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 12% (journal page; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/10990992), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.80 | 2026-12-15 |
 | **i10-index** | 2555 | 2026-12-15 |
 | **Total Works** | 3679 | 2026-12-15 |
@@ -53,15 +53,15 @@
 | **Time to first decision** | 3 days (median, submission to first decision; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/10990992), read 2026-12-18) | |
 | **Time to first review** | ~3.7 months (SciRev-reported average duration of first review round) | Self-reported via SciRev, n=5 reviews only — low-confidence sample size |
 | **Time to acceptance (total)** | ~3.7 months (SciRev-reported total handling time for accepted manuscripts) | Self-reported via SciRev, n=5 reviews only — low-confidence sample size |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 812 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 102 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or open access under a Creative Commons licence ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 4,040 / GBP 2,680 / EUR 3,360 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +107,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Research Article 3,000–10,000 words excluding abstract, references, tables and figures; Outlook Article 3,000 words excluding references ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | No more than 150 words ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -121,7 +121,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -140,9 +142,9 @@
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -265,3 +267,4 @@
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + EASP European social-psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |

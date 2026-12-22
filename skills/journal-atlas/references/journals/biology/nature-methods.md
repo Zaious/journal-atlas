@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Nature Portfolio |
 | **ISSN (Print)** | 1548-7091 |
 | **ISSN (Online)** | 1548-7105 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.nature.com/nmeth/ |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S127827428 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 537 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 19.84 | 2026-12-15 |
 | **i10-index** | 4360 | 2026-12-16 |
 | **Total Works** | 8564 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 10 days (median, submission to first editorial decision) ([source](https://www.nature.com/nmeth/journal-impact), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1671 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 394 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No collection marked open for submissions; latest collection: Method of the Year 2026: Genome-scale cell perturbation ([source](https://www.nature.com/nmeth/collections), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized peer review offered: authors who choose it remain anonymous to the reviewers throughout ([source](https://www.nature.com/nmeth/submission-guidelines/dapr), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (Springer Nature): the use of generative AI tools should be declared in the manuscript ([source](https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144), read 2026-12-19) |
 | **Source URL** | https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription with an open access option; non-primary articles can only be published through the subscription route ([source](https://www.nature.com/nmeth/content), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 12,850 / EUR 10,850 / GBP 9,390 (Springer Nature hybrid journals list 2026; APCs correct as of April 2026) ([Springer Nature open-research journals page](https://www.springernature.com/gp/open-research/journals-books/journals); [2026 hybrid journals list](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27820862/data/v3), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles emphasizing methodological innovation and validation |
 | **Word limit** | Article main text 3,000 words (up to 5,000 with editorial discretion), excluding abstract, Methods, references and figure legends ([source](https://www.nature.com/nmeth/content), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Article abstract up to 150 words, unreferenced ([source](https://www.nature.com/nmeth/content), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S127827428,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,621.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Advanced Fluorescence Microscopy Techniques | 1028 |
-| Cell Image Analysis Techniques | 926 |
-| Single-cell and spatial transcriptomics | 860 |
-| RNA and protein synthesis mechanisms | 774 |
-| CRISPR and Genetic Engineering | 744 |
-| Genomics and Phylogenetic Studies | 515 |
-| Advanced Proteomics Techniques and Applications | 486 |
-| Advanced Electron Microscopy Techniques and Applications | 481 |
-| Advanced biosensing and bioanalysis techniques | 449 |
-| RNA modifications and cancer | 431 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Single-cell and spatial transcriptomics | 251 | 251 of 1621 |
+| Advanced Fluorescence Microscopy Techniques | 185 | 185 of 1621 |
+| Cell Image Analysis Techniques | 139 | 139 of 1621 |
+| Genomics and Phylogenetic Studies | 76 | 76 of 1621 |
+| Advanced Electron Microscopy Techniques and Applications | 76 | 76 of 1621 |
+| Advanced Proteomics Techniques and Applications | 63 | 63 of 1621 |
+| Protein Structure and Dynamics | 54 | 54 of 1621 |
+| CRISPR and Genetic Engineering | 54 | 54 of 1621 |
+| Genomics and Chromatin Dynamics | 49 | 49 of 1621 |
+| RNA and protein synthesis mechanisms | 26 | 26 of 1621 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -237,3 +237,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

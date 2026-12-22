@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 33% — third-party (CountryOfPapers; basis unstated) ([source](https://countryofpapers.com/journal/theoretical-medicine-and-bioethics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [335/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [335/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 採用 Springer Nature 集團通用 AI 政策,非期刊自訂特規。事實:(1) LLM 不得列為作者,因無法承擔究責 (期刊投稿指引明文)。(2) 若使用 LLM 產生內容,須在方法章節(或適當替代處)明確記載 (期刊投稿指引明文)。(3) 「AI 輔助校對」(改善可讀性/文法/拼字)不需申報,此為集團通用豁免規則,非本刊特有。(4) 不允許在正式出版品中收錄生成式 AI 圖片 (SN 集團政策明文:'SN does not allow the inclusion of generative AI images in our publications')。整體屬中等偏嚴:允許輔助性使用但要求揭露且禁圖像。 |
+| **Summary** | Adopts the Springer Nature group's general AI policy, not a journal-specific rule. Facts: (1) LLMs may not be listed as authors because they cannot bear accountability (stated in the journal's submission guidelines). (2) If an LLM is used to generate content, this must be clearly recorded in the Methods section (or a suitable alternative place) (stated in the journal's submission guidelines). (3) "AI-assisted copy editing" (improving readability/grammar/spelling) does not need to be declared; this is a group-wide exemption, not unique to this journal. (4) Generative AI images are not allowed in formal publications (stated SN group policy: 'SN does not allow the inclusion of generative AI images in our publications'). Overall moderately strict: assistive use is allowed but disclosure is required and images are banned. |
 | **Source URL** | https://link.springer.com/journal/11017/submission-guidelines; https://www.springernature.com/gp/policies/editorial-policies |
 
 ### Preprint Policy
@@ -124,18 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210179293,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 150.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Conflict of Laws and Jurisdiction | 1 |
-| Education and Islamic Studies | 1 |
-| Geological Studies and Exploration | 1 |
-| Comparative and International Law Studies | 1 |
-| Linguistic, Cultural, and Literary Studies | 1 |
-| Criminal Law and Evidence | 1 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and bioethics in healthcare | 50 | 50 of 150 |
+| Organ Donation and Transplantation | 15 | 15 of 150 |
+| Medicine, History, and Philosophy | 9 | 9 of 150 |
+| Neuroethics, Human Enhancement, Biomedical Innovations | 6 | 6 of 150 |
+| Ethics in Clinical Research | 4 | 4 of 150 |
+| Disability Rights and Representation | 4 | 4 of 150 |
+| Clinical Reasoning and Diagnostic Skills | 4 | 4 of 150 |
+| Animal Law and Welfare | 4 | 4 of 150 |
+| Philosophical Ethics and Theory | 3 | 3 of 150 |
+| Artificial Intelligence in Healthcare and Education | 3 | 3 of 150 |
 
 ### Orientation
 
@@ -145,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 依近年專刊主題推斷:2025 年專刊主題為「Bioethics and Language」(Vol 46 Issue 1, 2025年2月);2024 年專刊為「Facing a pandemic outbreak: issues of global health, ethics, and technology」(Vol 45 Issue 3, 2024年6月);2023 年為「Controversial Arguments in Bioethics」(Vol 44 Issue 2)。長期核心範圍(官方 aims & scope)聚焦醫學哲學理論分析:臨床判斷推理、健康/疾病概念、醫學語言與知識形成理論、醫學假說與理論之結構分析,以及以倫理理論為核心(而非機構/政策分析)的臨床與研究倫理。
+**Current positioning (what the journal accepts now):** Inferred from recent special issue themes: the 2025 special issue theme was "Bioethics and Language" (Vol 46 Issue 1, February 2025); the 2024 special issue was "Facing a pandemic outbreak: issues of global health, ethics, and technology" (Vol 45 Issue 3, June 2024); 2023 had "Controversial Arguments in Bioethics" (Vol 44 Issue 2). The long-term core scope (official aims & scope) focuses on theoretical analysis in the philosophy of medicine: clinical judgment and reasoning, concepts of health/disease, theories of medical language and knowledge formation, structural analysis of medical hypotheses and theories, and clinical and research ethics centred on ethical theory (rather than institutional/policy analysis).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 概念/理論分析 (conceptual analysis), 哲學論證 (philosophical argumentation), 倫理理論探討 (ethical theory), 醫學語言與知識論分析 (philosophy of medical language/epistemology)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** conceptual/theoretical analysis (conceptual analysis), philosophical argumentation, discussion of ethical theory, analysis of medical language and epistemology (philosophy of medical language/epistemology)
 
 ---
 
@@ -163,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 官方 aims & scope 明確要求「theoretical」與「philosophical」取向,並特別聲明倫理討論著重 underlying ethical theory 而非 institutional or governmental policy analysis——即偏理論分析,弱政策應用型投稿。
+- **Framing requirement noted by AI research:** The official aims & scope explicitly require a "theoretical" and "philosophical" approach, and specifically state that discussion of ethics focuses on underlying ethical theory rather than institutional or governmental policy analysis; that is, it leans to theoretical analysis and is weak on policy-application submissions.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -248,3 +252,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC, time to first decision, acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

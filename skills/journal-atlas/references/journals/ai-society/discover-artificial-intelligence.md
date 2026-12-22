@@ -118,11 +118,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Include retrieval date.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210220416,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 690.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-*(pending — no OpenAlex topic analysis was run for this entry 2026-12-16; the aims page lists ML/deep learning, NLP, computer vision, robotics, knowledge reasoning, autonomous/multi-agent systems, and AI applications in industry, healthcare, transport, agriculture, education, economics and the social sciences)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Artificial Intelligence in Education | 30 | 30 of 690 |
+| Ethics and Social Impacts of AI | 28 | 28 of 690 |
+| Smart Agriculture and AI | 19 | 19 of 690 |
+| Educational Technology and Pedagogy | 19 | 19 of 690 |
+| Artificial Intelligence in Healthcare | 16 | 16 of 690 |
+| Artificial Intelligence in Healthcare and Education | 16 | 16 of 690 |
+| Generative Adversarial Networks and Image Synthesis | 15 | 15 of 690 |
+| Explainable Artificial Intelligence (XAI) | 14 | 14 of 690 |
+| Recommender Systems and Techniques | 13 | 13 of 690 |
+| Digitalization, Law, and Regulation | 13 | 13 of 690 |
 
 ### Orientation
 
@@ -207,15 +218,7 @@ Single-anonymous review with at least two reviewers; technical checks, then an i
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 3/4 (several statements, or one long interview)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -235,14 +238,6 @@ raise the experiential score.
 50 open collections in total on the calls page, 2026-12-16; the 10 above are the most relevant to AI philosophy / HCI / governance. The full list is at the source URL.
 
 ### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
 
 - year: 2026 | role: author | outcome: 1 published; 2 rejected with peer review; 2 withdrawn by editor, no reviewers; 1 under revision; 5 under review/submitted | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html | public: yes | submissions: 11 | verified: no | also: https://frankgahl.com/research_portfolio/index.html
 
@@ -309,3 +304,4 @@ raise the experiential score.
 |------|--------|----|
 | 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times via JournalCompass (second-hand/Crossref-derived, labelled as such); first-hand report via public log (Frank C. Gahl, 11 submissions). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: outcome field corrected (Paper 33 is 'Under Revision', not under review — 1 under revision; 5 under review/submitted, total still 11); Single-author acceptance and Independent scholar friendliness left unrated (one case only, facts kept); Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

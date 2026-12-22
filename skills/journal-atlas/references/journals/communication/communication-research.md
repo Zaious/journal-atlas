@@ -129,24 +129,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S28604305,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 227.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts from the source record (https://api.openalex.org/sources/S28604305, retrieved 2026-11-23), not article counts: a work can carry several topics, and the first row (709) is not a count of articles. The scaffold labelled the table "last 5 years", but the period is not verified (the record holds 2096 works in all).
-
-| Topic | Article Count |
-|-------|--------------|
-| News Media Framing and Political Communication | 709 |
-| Media Influence and Health | 430 |
-| Media Influence and Politics | 306 |
-| Media and Digital Communication | 197 |
-| Social and Intergroup Psychology | 196 |
-| Attachment and Relationship Dynamics | 188 |
-| Electoral Systems and Political Participation | 147 |
-| Journalism and Media Studies | 145 |
-| Social Media and Politics | 144 |
-| Interpersonal and Organizational Communication | 125 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Media Influence and Health | 22 | 22 of 227 |
+| News Media Framing and Political Communication | 19 | 19 of 227 |
+| Social Media and Politics | 15 | 15 of 227 |
+| Misinformation and Its Impacts | 14 | 14 of 227 |
+| Attachment and Relationship Dynamics | 13 | 13 of 227 |
+| Communication and COVID-19 Impact | 8 | 8 of 227 |
+| Impact of Technology on Adolescents | 6 | 6 of 227 |
+| Privacy, Security, and Data Protection | 6 | 6 of 227 |
+| Social and Intergroup Psychology | 5 | 5 of 227 |
+| Gender Politics and Representation | 5 | 5 of 227 |
 
 ### Orientation
 
@@ -348,3 +346,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author guidelines (45-page limit confirmed, 12,800-word wording gone), editorial board 166 entries; Sage Choice APC still unprinted) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

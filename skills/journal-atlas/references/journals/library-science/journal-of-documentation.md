@@ -127,24 +127,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S10082577,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 471.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the first row (1580) exceeds the 555 records the journal has in the window.
-
-| Topic | Article Count |
-|-------|--------------|
-| Library Science and Information | 1580 |
-| Information Science and Libraries | 1004 |
-| Library Science and Information Literacy | 757 |
-| Information Retrieval and Search Behavior | 564 |
-| Library Science and Information Systems | 510 |
-| scientometrics and bibliometrics research | 421 |
-| Library Science and Administration | 416 |
-| Digital and Traditional Archives Management | 393 |
-| Web and Library Services | 165 |
-| Publishing and Scholarly Communication | 147 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Library Science and Administration | 55 | 55 of 471 |
+| Digital and Traditional Archives Management | 43 | 43 of 471 |
+| Library Science and Information Literacy | 40 | 40 of 471 |
+| Information Science, Archives and Information Policy | 37 | 37 of 471 |
+| scientometrics and bibliometrics research | 30 | 30 of 471 |
+| Library Science and Information Systems | 28 | 28 of 471 |
+| Library Services and Librarianship | 19 | 19 of 471 |
+| Research Data Management Practices | 16 | 16 of 471 |
+| Health Literacy and Information Accessibility | 15 | 15 of 471 |
+| Information Retrieval and Search Behavior | 13 | 13 of 471 |
 
 ### Orientation
 
@@ -375,3 +373,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

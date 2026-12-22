@@ -43,7 +43,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [125/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [125/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -126,22 +126,14 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210194496,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 173.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Kantian Philosophy and Modern Interpretations | 1131 |
-| Philosophical Ethics and Theory | 753 |
-| German Literature and Culture Studies | 751 |
-| Nietzsche, Schopenhauer, and Hegel | 603 |
-| Philosophy and Historical Thought | 570 |
-| Psychoanalysis and Social Critique | 426 |
-| Philosophy, Science, and History | 412 |
-| German Social Sciences and History | 256 |
-| Public Administration and Political Analysis | 234 |
-| Diverse Scientific and Economic Studies | 224 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Kantian Philosophy and Modern Interpretations | 130 | 130 of 173 |
+| Libraries, Manuscripts, and Books | 3 | 3 of 173 |
 
 ### Orientation
 
@@ -151,9 +143,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 純康德文獻學／義理研究：康德哲學的詮釋、文本編輯史問題，以及先驗哲學（transcendental philosophy）的系統性辯論；亦收康德先驅思想家研究與康德哲學後世影響研究。無實證/量化方法傾向。
+**Current positioning (what the journal accepts now):** Pure Kant philology/doctrinal research: interpretation of Kant's philosophy, questions of textual and editorial history, and systematic debates in transcendental philosophy; it also takes research on Kant's forerunners and on the later influence of Kant's philosophy. No leaning towards empirical/quantitative methods.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 文本詮釋 (textual/interpretive), 哲學史/思想史研究 (history of philosophy), 版本編輯考據 (editorial/textual-critical scholarship), 系統性哲學論證 (systematic philosophical argumentation)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** textual/interpretive, history of philosophy/intellectual history, editorial/textual-critical scholarship, systematic philosophical argumentation
 
 ---
 
@@ -169,7 +161,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須以康德文本、康德哲學傳統或先驗哲學系統性論證為核心框架；語言限英文或德文。
+- **Framing requirement noted by AI research:** Submissions must have Kant's texts, the Kantian philosophical tradition or systematic argument in transcendental philosophy as their core framework; language limited to English or German.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -252,3 +244,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract, open access model, APC, review duration, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

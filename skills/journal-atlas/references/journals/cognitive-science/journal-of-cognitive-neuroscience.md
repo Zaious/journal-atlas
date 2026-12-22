@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | The MIT Press |
 | **ISSN (Print)** | 0898-929X |
 | **ISSN (Online)** | 1530-8898 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://direct.mit.edu/jocn |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S123144817 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 330 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.98 | 2026-12-15 |
 | **i10-index** | 4048 | 2026-12-16 |
 | **Total Works** | 5054 | 2026-12-15 |
@@ -50,17 +50,17 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1035 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 146 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call stated on the journal's pages ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 
 ---
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription, with optional open access at a fee separate from the APC ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 1,500 assessed for every accepted manuscript, regardless of length or content (separate from the open access fee) ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No page limit; empirical papers: Introduction under 651 words, Discussion under 1,501 words; Reviews typically 5,000–12,000 words; Perspectives typically under 5,000 words ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Fewer than 251 words ([source](https://direct.mit.edu/jocn/pages/submission-guidelines), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S123144817,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 717.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural and Behavioral Psychology Studies | 1890 |
-| Neural dynamics and brain function | 1351 |
-| Visual perception and processing mechanisms | 1046 |
-| Memory and Neural Mechanisms | 790 |
-| Neurobiology of Language and Bilingualism | 774 |
-| Face Recognition and Perception | 575 |
-| EEG and Brain-Computer Interfaces | 572 |
-| Functional Brain Connectivity Studies | 529 |
-| Reading and Literacy Development | 457 |
-| Multisensory perception and integration | 451 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Neural and Behavioral Psychology Studies | 132 | 132 of 717 |
+| Visual perception and processing mechanisms | 101 | 101 of 717 |
+| Neurobiology of Language and Bilingualism | 59 | 59 of 717 |
+| Memory Processes and Influences | 59 | 59 of 717 |
+| Neural dynamics and brain function | 48 | 48 of 717 |
+| Neuroscience and Music Perception | 29 | 29 of 717 |
+| Functional Brain Connectivity Studies | 26 | 26 of 717 |
+| Memory and Neural Mechanisms | 23 | 23 of 717 |
+| Face Recognition and Perception | 19 | 19 of 717 |
+| Multisensory perception and integration | 18 | 18 of 717 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -158,7 +158,7 @@
 | **Cross-cultural friendliness** | *(pending)* |
 | **Non-Western epistemology openness** | *(pending)* |
 | **Diversity topic receptiveness** | *(pending)* |
-| **Dominant theoretical tradition** | Cognitive neuroscience — cross-disciplinary scope: neuroscience, neuropsychology, cognitive psychology, neurobiology, linguistics, computer science, philosophy. Neural/behavioral (1,890 articles), neural dynamics (1,351), visual perception (1,046), memory/neural (790), language/bilingualism (774), EEG/BCI (572) per OpenAlex |
+| **Dominant theoretical tradition** | Cognitive neuroscience — cross-disciplinary scope: neuroscience, neuropsychology, cognitive psychology, neurobiology, linguistics, computer science, philosophy. Neural/behavioral (1,890), neural dynamics (1,351), visual perception (1,046), memory/neural (790), language/bilingualism (774), EEG/BCI (572) per OpenAlex (topic counts over all years, not recent articles) |
 
 ### Framing Requirements
 
@@ -277,3 +277,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

@@ -123,7 +123,9 @@
 
 > Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:1363-4607), retrieved 2026-12-22).
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -225,3 +227,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |

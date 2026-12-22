@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | American Physical Society |
 | **ISSN (Print)** | 0031-9007 |
 | **ISSN (Online)** | 1079-7114 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://journals.aps.org/prl |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S24807848 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 1086 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 11.86 | 2026-12-15 |
 | **i10-index** | 125645 | 2026-12-16 |
 | **Total Works** | 145400 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | No figure: APS makes no commitment on the timeframe of review ([source](https://journals.aps.org/authors/editorial-policies-peer-review), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 29121 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 2,469 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call found on the homepage or author pages ([source](https://journals.aps.org/prl), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized (all APS journals) ([source](https://journals.aps.org/prl/authors), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | An AI program cannot be held accountable and cannot be listed as an author; substantive uses of AI must be disclosed in the paper ([source](https://journals.aps.org/prl/authors), read 2026-12-19) |
 | **Source URL** | https://journals.aps.org/prl/authors |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: authors can pay an APC for immediate open access under CC BY 4.0 ([source](https://journals.aps.org/prl/about), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 4,140 (2026 APC, hybrid open access option) ([source](https://journals.aps.org/authors/apcs), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Letters (short, high-impact physics) |
 | **Word limit** | Letters: 3,750 words, about four journal pages for the core of the paper ([source](https://journals.aps.org/prl/authors), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | About 5% of the article and under 500 words (APS style basics) ([source](https://journals.aps.org/authors/style-basics), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S24807848,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 12,119.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Physics of Superconductivity and Magnetism | 16351 |
-| Quantum and electron transport phenomena | 14635 |
-| Particle physics theoretical and experimental studies | 12662 |
-| Cold Atom Physics and Bose-Einstein Condensates | 11733 |
-| Quantum Chromodynamics and Particle Interactions | 11061 |
-| Theoretical and Computational Physics | 10353 |
-| Quantum, superfluid, helium dynamics | 9602 |
-| Advanced Chemical Physics Studies | 9337 |
-| Quantum Information and Cryptography | 8698 |
-| Atomic and Molecular Physics | 6947 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Topological Materials and Phenomena | 737 | 737 of 12119 |
+| Quantum Information and Cryptography | 706 | 706 of 12119 |
+| Quantum many-body systems | 637 | 637 of 12119 |
+| Cold Atom Physics and Bose-Einstein Condensates | 473 | 473 of 12119 |
+| Particle physics theoretical and experimental studies | 413 | 413 of 12119 |
+| Black Holes and Theoretical Physics | 347 | 347 of 12119 |
+| Quantum Computing Algorithms and Architecture | 319 | 319 of 12119 |
+| Physics of Superconductivity and Magnetism | 317 | 317 of 12119 |
+| Quantum and electron transport phenomena | 308 | 308 of 12119 |
+| Magnetic properties of thin films | 307 | 307 of 12119 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -160,7 +160,7 @@
 | **Cross-cultural friendliness** | *(pending)* |
 | **Non-Western epistemology openness** | *(pending)* |
 | **Diversity topic receptiveness** | *(pending)* |
-| **Dominant theoretical tradition** | Mainstream physics — superconductivity/magnetism (16,351 articles), quantum transport (14,635), particle physics (12,662), cold-atom/BEC (11,733), QCD (11,061), quantum information (8,698) per OpenAlex |
+| **Dominant theoretical tradition** | Mainstream physics — superconductivity/magnetism (16,351), quantum transport (14,635), particle physics (12,662), cold-atom/BEC (11,733), QCD (11,061), quantum information (8,698) per OpenAlex (topic counts over all years, not recent articles) |
 
 ### Framing Requirements
 
@@ -250,3 +250,4 @@ PRL has a reputation for thorough review from expert referees — third-party (c
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

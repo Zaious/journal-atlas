@@ -127,24 +127,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis, retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S151705444,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 556.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts from the scaffold, not article counts: a work can carry several topics, so the first row (1089) is a count of assignments across the source's works; OpenAlex lists 855 works for 2021-2026, and the scaffold's own window was not re-derived.
-
-| Topic | Article Count |
-|-------|--------------|
-| Management and Organizational Studies | 1089 |
-| Innovation and Knowledge Management | 606 |
-| Management Theory and Practice | 551 |
-| Corporate Finance and Governance | 304 |
-| International Business and FDI | 293 |
-| Job Satisfaction and Organizational Behavior | 284 |
-| Entrepreneurship Studies and Influences | 236 |
-| Global and Cross-Cultural Management | 174 |
-| Management and Organizational Practices | 171 |
-| Leadership and Management in Organizations | 166 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Management and Organizational Studies | 110 | 110 of 556 |
+| Corporate Finance and Governance | 29 | 29 of 556 |
+| International Business and FDI | 28 | 28 of 556 |
+| Entrepreneurship Studies and Influences | 27 | 27 of 556 |
+| Corporate Social Responsibility Reporting | 23 | 23 of 556 |
+| Gender Diversity and Inequality | 22 | 22 of 556 |
+| Innovation and Knowledge Management | 19 | 19 of 556 |
+| Job Satisfaction and Organizational Behavior | 19 | 19 of 556 |
+| Team Dynamics and Performance | 15 | 15 of 556 |
+| Political Influence and Corporate Strategies | 15 | 15 of 556 |
 
 ### Orientation
 
@@ -424,3 +422,4 @@ Africa* :: \bafrica\w*
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; a misattributed citation corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

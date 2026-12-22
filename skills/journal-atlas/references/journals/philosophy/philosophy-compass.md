@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 61% (2025, journal-stated) ([source](https://compass.onlinelibrary.wiley.com/journal/17479991/journal-metrics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [13/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [13/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -88,7 +88,7 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 遵循 Wiley 通用政策(未找到 Philosophy Compass 專屬頁面,forauthors.html 回傳 402 無法讀取):作者可隨時將投稿版(preprint)自存於非營利 preprint 伺服器,不需在投稿前撤下;接受版(accepted version)人文社科類期刊通常有 24 個月的 embargo 才能自存。此為 Wiley 全站通用規則之推論套用,非 Philosophy Compass 專屬確認。
+> AI-research note (not broken down per-stage): Follows Wiley's general policy (no page specific to Philosophy Compass was found; forauthors.html returned 402 and could not be read): authors may self-archive the submitted version (preprint) on a non-profit preprint server at any time and need not take it down before submission; for the accepted version, humanities and social science journals usually have a 24-month embargo before self-archiving. This is an inferred application of Wiley's site-wide general rules, not confirmed as specific to Philosophy Compass.
 > Source: https://authors.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html
 
 | Stage | Allowed? | Notes |
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S34011028,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 306.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 343 |
-| Epistemology, Ethics, and Metaphysics | 300 |
-| Philosophy and History of Science | 203 |
-| Philosophical Ethics and Theory | 174 |
-| Diverse Scientific and Economic Studies | 153 |
-| Human auditory perception and evaluation | 153 |
-| Educational Robotics and Engineering | 153 |
-| Psychology of Moral and Emotional Judgment | 149 |
-| Political Philosophy and Ethics | 148 |
-| Free Will and Agency | 146 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 42 | 42 of 306 |
+| Philosophy and Theoretical Science | 29 | 29 of 306 |
+| Philosophical Ethics and Theory | 27 | 27 of 306 |
+| Political Philosophy and Ethics | 26 | 26 of 306 |
+| Philosophy of Biology and Scientific Explanation | 18 | 18 of 306 |
+| Chinese history and philosophy | 13 | 13 of 306 |
+| Ethics, Aesthetics, and Art | 10 | 10 of 306 |
+| Seventeenth-Century Political and Philosophical Thought | 7 | 7 of 306 |
+| Study and Philosophy of Religion | 7 | 7 of 306 |
+| Decision-Making and Behavioral Economics | 6 | 6 of 306 |
 
 ### Orientation
 
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Philosophy Compass 是純綜述/現況調查型(state-of-the-field survey)期刊,不收原創實證研究,持續以每月連續出版(continuous publication)方式運作,橫跨十二個哲學分支(美學、歐陸哲學、知識論、倫理學、哲學史、邏輯與語言、形上學、心與認知科學、自然主義哲學、科學哲學、宗教哲學、法律與政治哲學)。2025年(Vol 20)持續出版,近期文章主題例如'Performativity in Science'、'Evolution of Phenomenal Consciousness'、'Philosophy of the City' 顯示仍維持跨領域現況綜述定位,未查到任何 2025-2026 特刊徵稿(CFP)。
+**Current positioning (what the journal accepts now):** Philosophy Compass is a journal purely of reviews/state-of-the-field surveys; it does not take original empirical research, keeps operating on monthly continuous publication, and spans twelve branches of philosophy (aesthetics, continental philosophy, epistemology, ethics, history of philosophy, logic and language, metaphysics, mind and cognitive science, naturalistic philosophy, philosophy of science, philosophy of religion, legal and political philosophy). It continued publishing in 2025 (Vol 20), and recent article topics such as 'Performativity in Science', 'Evolution of Phenomenal Consciousness' and 'Philosophy of the City' show it keeps its position as cross-field state-of-the-art review; no 2025-2026 special issue call for papers (CFP) was found.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 文獻/論辭綜述 (philosophical survey/review), 跨十二分支的現況調查文章 (state-of-the-field)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** literature/debate review (philosophical survey/review), state-of-the-field articles across the twelve branches
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 文章須為 review/survey article,綜整某主題目前的哲學論辭進展,而非原創研究論文或實證研究。
+- **Framing requirement noted by AI research:** Articles must be review/survey articles that synthesise the current progress of philosophical debate on a topic, not original research papers or empirical research.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -247,3 +247,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

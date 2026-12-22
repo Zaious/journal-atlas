@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Wiley |
 | **ISSN (Print)** | 0888-4080 |
 | **ISSN (Online)** | 1099-0720 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/10990720 |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S91386000 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 178 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 18% (journal page; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/10990720), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.58 | 2026-12-15 |
 | **i10-index** | 2218 | 2026-12-15 |
 | **Total Works** | 3747 | 2026-12-15 |
@@ -53,15 +53,15 @@
 | **Time to first decision** | 7 days (median, submission to first decision; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/10990720), read 2026-12-18) | |
 | **Time to first review** | ~2.7 months (~11.7 weeks) | AI-research: based on 1 SciRev self-reported case (n=1); not representative of journal norm |
 | **Time to acceptance (total)** | ~7.6 months (incl. 2 review rounds) | AI-research: based on 1 SciRev self-reported case (n=1); not representative of journal norm |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 812 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 128 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: optional open access ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/FundedAccess.html), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 if open access is chosen (journal page); the Wiley APC list updated 12 October 2026 gives USD 3,040 / GBP 2,020 / EUR 2,520 ([journal](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/FundedAccess.html); [Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Full-length articles normally not more than 8,500 words of main text, excluding references, abstract, tables and figures ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/forauthors.html), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Up to 150 words for all articles ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/forauthors.html), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S91386000,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 598.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Memory Processes and Influences | 1283 |
-| Deception detection and forensic psychology | 765 |
-| Visual and Cognitive Learning Processes | 375 |
-| Identity, Memory, and Therapy | 357 |
-| Face Recognition and Perception | 249 |
-| Child and Animal Learning Development | 231 |
-| Misinformation and Its Impacts | 218 |
-| Innovative Teaching and Learning Methods | 174 |
-| Educational Strategies and Epistemologies | 173 |
-| Neural and Behavioral Psychology Studies | 171 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Memory Processes and Influences | 133 | 133 of 598 |
+| Deception detection and forensic psychology | 85 | 85 of 598 |
+| Misinformation and Its Impacts | 55 | 55 of 598 |
+| Visual and Cognitive Learning Processes | 49 | 49 of 598 |
+| Face Recognition and Perception | 24 | 24 of 598 |
+| Identity, Memory, and Therapy | 22 | 22 of 598 |
+| Decision-Making and Behavioral Economics | 20 | 20 of 598 |
+| Jury Decision Making Processes | 13 | 13 of 598 |
+| Cognitive Abilities and Testing | 8 | 8 of 598 |
+| Paranormal Experiences and Beliefs | 8 | 8 of 598 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -264,3 +264,4 @@
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + SARMAC applied cognitive psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

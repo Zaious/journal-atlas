@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | American Psychological Association |
 | **ISSN (Print)** | 0278-7393 |
 | **ISSN (Online)** | 1939-1285 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.apa.org/pubs/journals/xlm |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S18666220 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 313 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Rejection rate 73.8% (no year stated); acceptance rate not stated ([source](https://www.apa.org/pubs/journals/xlm/about), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.31 | 2026-12-15 |
 | **i10-index** | 4117 | 2026-12-16 |
 | **Total Works** | 5557 | 2026-12-16 |
@@ -51,16 +51,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 46 days (average time to first decision; no year stated) ([source](https://www.apa.org/pubs/journals/xlm/about), read 2026-12-18) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1464 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 171 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Open call: Conflict adaptation across single-task and multi-tasking paradigms (deadline for initial submission 1 October 2027) ([source](https://www.apa.org/pubs/journals/xlm/conflict-adaptation.html), read 2026-12-19) |
 
 ---
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: APC open access is offered for all APA subscription-based journals (publisher-wide) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,500 (publisher-wide APA APC for subscription-based journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No fixed word limit stated for research articles; theoretical notes at most 25 pages of text; commentaries at most half the length of the target article ([source](https://www.apa.org/pubs/journals/xlm/submit), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words ([source](https://www.apa.org/pubs/journals/xlm/submit), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S18666220,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 558.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Memory Processes and Influences | 1764 |
-| Reading and Literacy Development | 1039 |
-| Neural and Behavioral Psychology Studies | 1020 |
-| Neurobiology of Language and Bilingualism | 1020 |
-| Child and Animal Learning Development | 1006 |
-| Visual and Cognitive Learning Processes | 549 |
-| Intelligent Tutoring Systems and Adaptive Learning | 450 |
-| Decision-Making and Behavioral Economics | 433 |
-| Deception detection and forensic psychology | 420 |
-| Language, Metaphor, and Cognition | 389 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Memory Processes and Influences | 143 | 143 of 558 |
+| Neurobiology of Language and Bilingualism | 75 | 75 of 558 |
+| Reading and Literacy Development | 64 | 64 of 558 |
+| Neural and Behavioral Psychology Studies | 53 | 53 of 558 |
+| Categorization, perception, and language | 27 | 27 of 558 |
+| Decision-Making and Behavioral Economics | 23 | 23 of 558 |
+| Cognitive and developmental aspects of mathematical skills | 22 | 22 of 558 |
+| Visual perception and processing mechanisms | 18 | 18 of 558 |
+| Phonetics and Phonology Research | 17 | 17 of 558 |
+| Cognitive Abilities and Testing | 15 | 15 of 558 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -269,3 +269,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

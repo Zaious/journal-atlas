@@ -131,24 +131,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis, retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S89596126,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 158.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts as scaffolded, not article counts: a work can carry several topics, and the first row (421) is more than twice the journal's 181 records in the 2021-01-01 to 2026-11-23 window, so the scaffold's "last 5 years" window cannot be trusted. Use the rank order only.
-
-| Topic | Article Count |
-|-------|--------------|
-| Chinese history and philosophy | 421 |
-| Indian and Buddhist Studies | 284 |
-| Study and Philosophy of Religion | 212 |
-| Philosophical Ethics and Theory | 196 |
-| Classical Philosophy and Thought | 142 |
-| Philosophy and Historical Thought | 92 |
-| Epistemology, Ethics, and Metaphysics | 80 |
-| Philosophy and Theoretical Science | 77 |
-| Political Philosophy and Ethics | 55 |
-| Phenomenology and Existential Philosophy | 45 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Chinese history and philosophy | 89 | 89 of 158 |
+| Indian and Buddhist Studies | 27 | 27 of 158 |
+| Philosophical Ethics and Theory | 7 | 7 of 158 |
+| Medieval and Classical Philosophy | 5 | 5 of 158 |
+| Epistemology, Ethics, and Metaphysics | 4 | 4 of 158 |
+| Islamic Thought and Society Studies | 4 | 4 of 158 |
+| Phenomenology and Existential Philosophy | 3 | 3 of 158 |
+| Translation Studies and Practices | 2 | 2 of 158 |
+| Philosophy, History, and Historiography | 2 | 2 of 158 |
+| Psychoanalysis, Philosophy, and Politics | 2 | 2 of 158 |
 
 ### Orientation
 
@@ -350,3 +348,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; one misattributed survey comment corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (10,000-word typical ceiling unchanged, 150-word abstract, double blind, generative-AI declaration) and about page (CiteScore 0.9 as labelled, acceptance-to-publication 14 days, no acceptance rate printed); older archived figures (7 days) kept as older; board re-read from a block dated Updated 28-10-2026 (25 = 1 + 3 + 21; UK 7, US 6, was 9 and 7); 'unreadable' statements replaced; Clarivate figures and an editor e-mail on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

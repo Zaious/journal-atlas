@@ -37,7 +37,7 @@
 | **h-index** | 158 | 2026-12-15 |
 | **CiteScore** | *(see Scopus)* | |
 | **Acceptance Rate** | 14.6% (previous calendar year) ([source](https://journals.sagepub.com/metrics/asm), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | ~15% (SciRev 樣本 n=4,信心度低) | 2026-07-13 |
+| **Desk Rejection Rate** | ~15% (SciRev sample n=4, low confidence) | 2026-07-13 |
 | **Quartile (by field)** | *(see SCImago)* | |
 
 ### Review Cycle Time
@@ -45,8 +45,8 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 7 days (median, submission to first decision, previous 12 months) ([source](https://journals.sagepub.com/metrics/asm), read 2026-12-18) | |
-| **Time to first review** | ~3.2 months (~14 weeks) (SciRev 樣本 n=4,信心度低) | |
-| **Time to acceptance (total)** | ~8.3 months (~36 weeks) (SciRev 樣本 n=4,信心度低) | |
+| **Time to first review** | ~3.2 months (~14 weeks) (SciRev sample n=4, low confidence) | |
+| **Time to acceptance (total)** | ~8.3 months (~36 weeks) (SciRev sample n=4, low confidence) | |
 | **Time to publication (after acceptance)** | *(typical: 2-6 weeks)* | |
 
 ### Publication Frequency
@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S155907396,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 571.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 476 |
-| Personality Disorders and Psychopathology | 425 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 279 |
-| Mental Health Research Topics | 265 |
-| Personality Traits and Psychology | 245 |
-| Psychopathy, Forensic Psychiatry, Sexual Offending | 223 |
-| Psychological Testing and Assessment | 173 |
-| Traumatic Brain Injury Research | 161 |
-| Cognitive Abilities and Testing | 156 |
-| Behavioral Health and Interventions | 122 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychometric Methodologies and Testing | 153 | 153 of 571 |
+| Mental Health Research Topics | 31 | 31 of 571 |
+| Psychopathy, Forensic Psychiatry, Sexual Offending | 28 | 28 of 571 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 28 | 28 of 571 |
+| Personality Traits and Psychology | 26 | 26 of 571 |
+| Personality Disorders and Psychopathology | 25 | 25 of 571 |
+| Child and Adolescent Psychosocial and Emotional Development | 23 | 23 of 571 |
+| Psychological Testing and Assessment | 23 | 23 of 571 |
+| Dementia and Cognitive Impairment Research | 15 | 15 of 571 |
+| Attention Deficit Hyperactivity Disorder | 15 | 15 of 571 |
 
 ### Orientation
 
@@ -261,3 +261,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

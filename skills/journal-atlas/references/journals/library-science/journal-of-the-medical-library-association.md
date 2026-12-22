@@ -19,7 +19,7 @@
 | **Publisher** | Pitt Open Library Publishing (University of Pittsburgh), for the Medical Library Association ([source](https://jmla.mlanet.org/ojs/jmla/about), read 2026-12-19) |
 | **ISSN (Print)** | 1536-5050 — third-party (DOAJ); print copies ended with Vol. 111 No. 1 (January 2023) ([DOAJ](https://doaj.org/toc/1558-9439); [About](https://jmla.mlanet.org/ojs/jmla/about), read 2026-12-19) |
 | **ISSN (Online)** | 1558-9439 ([source](https://jmla.mlanet.org/ojs/jmla/about), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://jmla.mlanet.org/ojs/jmla |
 | **Author Guidelines** | https://jmla.mlanet.org/ojs/jmla/about/submissions |
 | **Society / Association** | Medical Library Association ([source](https://jmla.mlanet.org/ojs/jmla/about), read 2026-12-19) |
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 85 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.20 | 2026-12-19 |
 | **i10-index** | 692 | 2026-12-19 |
 | **Total Works** | 1871 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Aims to complete review and give feedback within six weeks of submission (undated; the About page says 6–8 weeks) ([submissions page](https://jmla.mlanet.org/ojs/jmla/about/submissions); [About](https://jmla.mlanet.org/ojs/jmla/about), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 374 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 73 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call: the announcements page shows none (latest item 2022), and the annual Virtual Projects call shows no deadline ([source](https://jmla.mlanet.org/ojs/jmla/announcement), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymous; the editor typically assigns three reviewers ([source](https://jmla.mlanet.org/ojs/jmla/about/submissions), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Content created by generative AI is discouraged unless part of the research design or methods; any use must be disclosed and described; AI cannot be an author ([source](https://jmla.mlanet.org/ojs/jmla/AIsubmissionpolicy), read 2026-12-19) |
 | **Source URL** | https://jmla.mlanet.org/ojs/jmla/AIsubmissionpolicy |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Platinum open access (free to read, free to publish), CC BY ([source](https://jmla.mlanet.org/ojs/jmla/about), read 2026-12-19) |
 | **APC (if OA chosen)** | No APC and no submission fee ([source](https://jmla.mlanet.org/ojs/jmla/about), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Original Investigations: no more than 5,000 words (Introduction, Methods, Results, Discussion) ([source](https://jmla.mlanet.org/ojs/jmla/about/submissions), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Up to 250 words, structured (Original Investigations) ([source](https://jmla.mlanet.org/ojs/jmla/about/submissions), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S146304353,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 304.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Services and Librarianship | 923 |
-| Library Science and Information Literacy | 613 |
-| Web and Library Services | 437 |
-| Health Sciences Research and Education | 280 |
-| scientometrics and bibliometrics research | 256 |
-| Library Science and Administration | 242 |
-| Health Literacy and Information Accessibility | 211 |
-| Library Collection Development and Digital Resources | 187 |
-| Meta-analysis and systematic reviews | 180 |
-| Publishing and Scholarly Communication | 122 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Meta-analysis and systematic reviews | 45 | 45 of 304 |
+| Library Services and Librarianship | 40 | 40 of 304 |
+| Library Science and Information Literacy | 35 | 35 of 304 |
+| scientometrics and bibliometrics research | 19 | 19 of 304 |
+| Health Sciences Research and Education | 16 | 16 of 304 |
+| Library Science and Administration | 16 | 16 of 304 |
+| Health Literacy and Information Accessibility | 14 | 14 of 304 |
+| Research Data Management Practices | 11 | 11 of 304 |
+| Web and Library Services | 11 | 11 of 304 |
+| Library Collection Development and Digital Resources | 10 | 10 of 304 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

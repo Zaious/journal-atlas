@@ -91,7 +91,7 @@
 |-------|----------|-------|
 | Pre-submission | Not stated | Nothing already published and no parallel submission; preprints are not mentioned (guidelines PDF of 7 December 2025, linked from the journal page) ([source](https://sites.google.com/view/tase2022/%E6%9C%9F%E5%88%8A%E8%88%87%E5%87%BA%E7%89%88%E5%93%81/%E8%87%BA%E7%81%A3%E6%95%99%E8%82%B2%E7%A4%BE%E6%9C%83%E5%AD%B8%E7%A0%94%E7%A9%B6%E6%9C%9F%E5%88%8A), read 2026-12-21) |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | Embargo: __ months |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
 | Version of Record | *(pending)* | |
 
 ### Open Access
@@ -122,7 +122,7 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-12-21. OpenAlex holds 29 of the 32 research articles of 2021–2025, so the counts understate the journal's output; they cover every year it holds.
 
-### Top Topics (last 5 years)
+### Top Topics (all years OpenAlex holds)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -224,3 +224,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |

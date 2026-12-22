@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | A secondary source (1985-vintage, only found via a search-engine summary, not independently fetched/verified) claims ~95% of submissions were rejected at initial editorial screening before reaching external review; average number of reviewers per surveyed paper is 1.4 per the APA Journal Surveys Project. The October 2024 editorial change (new EIC Jason Brennan et al.) reportedly involved reconsidering some previously-rejected manuscripts under the new team's editorial vision, per Daily Nous -- a one-time transitional policy, not standing practice. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | Overall acceptance rate 8.38% per APA Journal Surveys Project (167 surveys) -- i.e. ~91-92% overall rejection, not broken out by desk-reject vs. post-review rejection. A 2024 Crooked Timber blog-comment (commenter 'Harry', not journal staff, not verifiable as first-hand) separately claimed >95% rejection, said to be consistent with peer top philosophy journals (Mind, Nous, Ethics, J. Phil, Phil of Science). | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [2/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [2/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -124,22 +124,19 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S15279844,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 93.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Political Philosophy and Ethics | 277 |
-| Human auditory perception and evaluation | 190 |
-| Legal case studies and regulations | 123 |
-| Legal Cases and Commentary | 115 |
-| Free Will and Agency | 94 |
-| Philosophical Ethics and Theory | 93 |
-| Diverse Scientific and Economic Studies | 90 |
-| War, Ethics, and Justification | 74 |
-| Educational Robotics and Engineering | 60 |
-| Epistemology, Ethics, and Metaphysics | 50 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Political Philosophy and Ethics | 24 | 24 of 93 |
+| Philosophical Ethics and Theory | 21 | 21 of 93 |
+| Political Theory and Democracy | 6 | 6 of 93 |
+| Ethics and Social Impacts of AI | 3 | 3 of 93 |
+| War, Ethics, and Justification | 3 | 3 of 93 |
+| Epistemology, Ethics, and Metaphysics | 2 | 2 of 93 |
+| Ethics and bioethics in healthcare | 2 | 2 of 93 |
 
 ### Orientation
 
@@ -245,3 +242,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

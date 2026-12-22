@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S91767247,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 3,186.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Bioinformatics and Genomic Networks | 1273 |
-| Gene expression and cancer classification | 929 |
-| Genomics and Phylogenetic Studies | 867 |
-| Machine Learning in Bioinformatics | 810 |
-| Computational Drug Discovery Methods | 805 |
-| Single-cell and spatial transcriptomics | 763 |
-| RNA and protein synthesis mechanisms | 621 |
-| Protein Structure and Dynamics | 428 |
-| RNA modifications and cancer | 406 |
-| Cancer-related molecular mechanisms research | 404 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Computational Drug Discovery Methods | 432 | 432 of 3186 |
+| Single-cell and spatial transcriptomics | 422 | 422 of 3186 |
+| Bioinformatics and Genomic Networks | 260 | 260 of 3186 |
+| Machine Learning in Bioinformatics | 254 | 254 of 3186 |
+| Genomics and Phylogenetic Studies | 161 | 161 of 3186 |
+| Genomics and Chromatin Dynamics | 106 | 106 of 3186 |
+| Protein Structure and Dynamics | 105 | 105 of 3186 |
+| Gene expression and cancer classification | 90 | 90 of 3186 |
+| vaccines and immunoinformatics approaches | 84 | 84 of 3186 |
+| Genetic Associations and Epidemiology | 73 | 73 of 3186 |
 
 ### Orientation
 
@@ -225,3 +225,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from biology / OA molecular-biology family conventions (PLOS / Cell Press OA / OUP Bioinformatics norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -130,24 +130,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis, retrieved 2026-11-23 when the scaffold was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S183798913,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 383.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts as given by the scaffold, not article counts: a work can carry several topics, and the largest value (1382) is of the order of the journal's all-years total of 3064 works rather than of the 471 records of the last five years, so the counts probably span all years. They could not be recomputed for the window because the OpenAlex daily budget ran out (HTTP 429). Read them as a ranking of themes, not as counts.
-
-| Topic | Article Count |
-|-------|--------------|
-| EFL/ESL Teaching and Learning | 1382 |
-| Second Language Acquisition and Learning | 749 |
-| Multilingual Education and Policy | 517 |
-| Discourse Analysis in Language Studies | 460 |
-| Linguistics and Language Analysis | 402 |
-| Language, Discourse, Communication Strategies | 368 |
-| Linguistic and Sociocultural Studies | 363 |
-| Second Language Learning and Teaching | 264 |
-| Linguistic research and analysis | 166 |
-| Linguistics and Discourse Analysis | 161 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| EFL/ESL Teaching and Learning | 95 | 95 of 383 |
+| Multilingual Education and Policy | 69 | 69 of 383 |
+| Discourse Analysis in Language Studies | 39 | 39 of 383 |
+| Second Language Acquisition and Learning | 33 | 33 of 383 |
+| Language, Discourse, Communication Strategies | 30 | 30 of 383 |
+| Second Language Learning and Teaching | 9 | 9 of 383 |
+| Linguistic and Sociocultural Studies | 7 | 7 of 383 |
+| Linguistic Variation and Morphology | 6 | 6 of 383 |
+| Linguistics and Language Analysis | 6 | 6 of 383 |
+| Translation Studies and Practices | 5 | 5 of 383 |
 
 ### Orientation
 
@@ -358,3 +356,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported before its pages were re-read in a real browser (the browser-read facts were not separately re-checked); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

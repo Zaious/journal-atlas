@@ -127,24 +127,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis, retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S28882882,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 348.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the first row (2758) exceeds the 582 works the source has in 2021-2026.
-
-| Topic | Article Count |
-|-------|--------------|
-| Management and Organizational Studies | 2758 |
-| Management Theory and Practice | 926 |
-| Organizational Management and Change | 407 |
-| Innovation and Knowledge Management | 382 |
-| Global and Cross-Cultural Management | 241 |
-| Information Systems Theories and Implementation | 218 |
-| Employment, Labor, and Gender Studies | 193 |
-| Contemporary Sociological Theory and Practice | 185 |
-| Leadership and Management in Organizations | 170 |
-| Public Policy and Administration Research | 155 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Management and Organizational Studies | 148 | 148 of 348 |
+| Posthumanist Ethics and Activism | 14 | 14 of 348 |
+| Entrepreneurship Studies and Influences | 11 | 11 of 348 |
+| Information Systems Theories and Implementation | 7 | 7 of 348 |
+| Gender Diversity and Inequality | 7 | 7 of 348 |
+| Innovation and Knowledge Management | 6 | 6 of 348 |
+| Smart Cities and Technologies | 6 | 6 of 348 |
+| Corporate Social Responsibility Reporting | 5 | 5 of 348 |
+| Ethics in Business and Education | 5 | 5 of 348 |
+| Digital Economy and Work Transformation | 4 | 4 of 348 |
 
 ### Orientation
 
@@ -403,3 +401,4 @@ Africa* :: \bafrica\w*
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; template text read as policy was found outside the sample and removed; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

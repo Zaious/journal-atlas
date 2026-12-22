@@ -42,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 3% (journal page) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [282/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [282/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -89,7 +89,7 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（出版社層級通用政策，非期刊專屬確認）。T&F 政策：作者可自由分享 Author's Original Manuscript（即 preprint），且即使文章已上傳至 repository 或非同行評審平台（如 figshare、academia.edu）仍可投稿。Accepted Manuscript 可在出版後隨時放上個人網站；Green OA 通常有 embargo 期。
+> AI-research note (not broken down per-stage): Allowed (general publisher-level policy, not confirmed as journal-specific). T&F policy: authors may freely share the Author's Original Manuscript (i.e. preprint), and may still submit even if the article has been uploaded to a repository or a non-peer-reviewed platform (e.g. figshare, academia.edu). The Accepted Manuscript may be posted on a personal website at any time after publication; Green OA usually has an embargo period.
 > Source: https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/oa-green-gold/
 
 | Stage | Allowed? | Notes |
@@ -125,22 +125,21 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210209058,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 52.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 203 |
-| Epistemology, Ethics, and Metaphysics | 175 |
-| Philosophical Ethics and Theory | 120 |
-| Political Philosophy and Ethics | 103 |
-| Free Will and Agency | 85 |
-| Philosophy and History of Science | 83 |
-| Diverse Scientific and Economic Studies | 74 |
-| Classical Philosophy and Thought | 68 |
-| Theology and Philosophy of Evil | 61 |
-| Legal case studies and regulations | 52 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 7 | 7 of 52 |
+| Free Will and Agency | 4 | 4 of 52 |
+| African cultural and philosophical studies | 4 | 4 of 52 |
+| Political Philosophy and Ethics | 3 | 3 of 52 |
+| Epistemology, Ethics, and Metaphysics | 3 | 3 of 52 |
+| Wittgensteinian philosophy and applications | 3 | 3 of 52 |
+| Political Theory and Democracy | 3 | 3 of 52 |
+| Logic and Philosophy of Science | 3 | 3 of 52 |
+| Philosophy and Theoretical Science | 2 | 2 of 52 |
 
 ### Orientation
 
@@ -252,3 +251,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit (third-party), open access model, APC, time to first decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

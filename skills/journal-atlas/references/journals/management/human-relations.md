@@ -127,24 +127,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis, retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S61446109,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 313.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts from the scaffold, not article counts: a work can carry several topics, so the first row (1064) is a count of assignments across the source's works; OpenAlex lists 385 works for 2021-2026, and the scaffold's own window was not re-derived.
-
-| Topic | Article Count |
-|-------|--------------|
-| Job Satisfaction and Organizational Behavior | 1064 |
-| Management and Organizational Studies | 1035 |
-| Management Theory and Practice | 563 |
-| Social and Intergroup Psychology | 515 |
-| Team Dynamics and Performance | 457 |
-| Social Power and Status Dynamics | 349 |
-| Employee Performance and Management | 334 |
-| Leadership and Management in Organizations | 248 |
-| Employment, Labor, and Gender Studies | 248 |
-| Work-Family Balance Challenges | 239 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 43 | 43 of 313 |
+| Management and Organizational Studies | 34 | 34 of 313 |
+| Work-Family Balance Challenges | 16 | 16 of 313 |
+| Gender Diversity and Inequality | 15 | 15 of 313 |
+| Corporate Social Responsibility and Sustainability | 15 | 15 of 313 |
+| Team Dynamics and Performance | 8 | 8 of 313 |
+| Employment, Labor, and Gender Studies | 8 | 8 of 313 |
+| Entrepreneurship Studies and Influences | 7 | 7 of 313 |
+| Digital Economy and Work Transformation | 7 | 7 of 313 |
+| Ethics in Business and Education | 5 | 5 of 313 |
 
 ### Orientation
 
@@ -424,3 +422,4 @@ Africa* :: \bafrica\w*
 | 2026-11-23 | Correction after independent check: the journal site is readable live (HTTP 200), not 403; acceptance rate updated to the live 2025 figure (3% of 1,587; 2023 figure kept as older); AI policy, submission-limit and governance facts updated from the live pages; first-person counts stated as abstract-only; fourth permitted use (book authored or edited by you) itemised | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported, then 4 supported and 1 partial of 5 pairs from the corrected content; wrongly 'unreadable' pages found outside the sample were read and used; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier BV |
 | **ISSN (Print)** | 0272-7358 |
 | **ISSN (Online)** | 1873-7811 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.journals.elsevier.com/clinical-psychology-review |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S4632444 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 385 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 19% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/clinical-psychology-review), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.55 | 2026-12-16 |
 | **i10-index** | 2363 | 2026-12-15 |
 | **Total Works** | 3154 | 2026-12-15 |
@@ -53,15 +53,15 @@
 | **Time to first decision** | 11 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/clinical-psychology-review), read 2026-12-18) | |
 | **Time to first review** | ~2.4 months (10.3 weeks) | Per SciRev (n=3 reviews) — small sample, treat as indicative only |
 | **Time to acceptance (total)** | ~3.8 months | Per SciRev (n=3 reviews), avg. ~2.0 review rounds; small sample, treat as indicative only |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 626 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 87 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/clinical-psychology-review), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 5,360 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/clinical-psychology-review), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Ordinarily not more than 50 pages including references and tables; exceptions with the prior approval of the Editor in Chief (limit stated in pages) ([source](https://www.sciencedirect.com/journal/clinical-psychology-review/publish/guide-for-authors), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/clinical-psychology-review/publish/guide-for-authors), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4632444,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 387.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 679 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 484 |
-| Mental Health Research Topics | 326 |
-| Psychotherapy Techniques and Applications | 258 |
-| Child Abuse and Trauma | 202 |
-| Human auditory perception and evaluation | 201 |
-| Diverse Scientific and Economic Studies | 200 |
-| Educational Robotics and Engineering | 192 |
-| Personality Disorders and Psychopathology | 182 |
-| Posttraumatic Stress Disorder Research | 179 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 36 | 36 of 387 |
+| Posttraumatic Stress Disorder Research | 25 | 25 of 387 |
+| Psychotherapy Techniques and Applications | 21 | 21 of 387 |
+| Suicide and Self-Harm Studies | 17 | 17 of 387 |
+| Autism Spectrum Disorder Research | 16 | 16 of 387 |
+| Mindfulness and Compassion Interventions | 15 | 15 of 387 |
+| Eating Disorders and Behaviors | 14 | 14 of 387 |
+| Schizophrenia research and treatment | 12 | 12 of 387 |
+| Mental Health Treatment and Access | 12 | 12 of 387 |
+| Psychopathy, Forensic Psychiatry, Sexual Offending | 11 | 11 of 387 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -158,7 +158,7 @@
 | **Cross-cultural friendliness** | *(pending)* |
 | **Non-Western epistemology openness** | *(pending)* |
 | **Diversity topic receptiveness** | *(pending)* |
-| **Dominant theoretical tradition** | Clinical psychology meta-analysis / systematic review — child/adolescent (679 articles), anxiety/depression (484), mental health (326), psychotherapy techniques (258), child abuse/trauma (202), PTSD (179) per OpenAlex |
+| **Dominant theoretical tradition** | Clinical psychology meta-analysis / systematic review — child/adolescent (679), anxiety/depression (484), mental health (326), psychotherapy techniques (258), child abuse/trauma (202), PTSD (179) per OpenAlex (topic counts over all years, not recent articles) |
 
 ### Framing Requirements
 
@@ -275,3 +275,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

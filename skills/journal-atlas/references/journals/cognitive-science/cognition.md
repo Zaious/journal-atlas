@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier BV |
 | **ISSN (Print)** | 0010-0277 |
 | **ISSN (Online)** | 1873-7838 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/cognition |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S88198767 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 390 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.38 | 2026-12-15 |
 | **i10-index** | 4863 | 2026-12-16 |
 | **Total Works** | 6679 | 2026-12-15 |
@@ -51,16 +51,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 7 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/cognition/about/insights), read 2026-12-18) | |
-| **Time to first review** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | ~5.5 months average total handling time for accepted manuscripts | SciRev self-selected sample, n=19 reviews (AI-research signal quality 3/5) — https://scirev.org/journal/cognition/ |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1306 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 282 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call listed: the call-for-papers page redirects to the journal's About page, which lists none ([source](https://www.sciencedirect.com/journal/cognition/about/call-for-papers), read 2026-12-19) |
 
 ---
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription (no publication fee) or open access with an APC ([source](https://www.sciencedirect.com/journal/cognition/about/insights), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 3,750 (excluding taxes) ([source](https://www.sciencedirect.com/journal/cognition/about/insights), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No word limit for full articles; Short Communications at most 4,000 words; Discussions typically at most 2,500 words ([source](https://www.sciencedirect.com/journal/cognition/publish/guide-for-authors), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/cognition/publish/guide-for-authors), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S88198767,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,335.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Animal Learning Development | 1362 |
-| Reading and Literacy Development | 852 |
-| Neurobiology of Language and Bilingualism | 817 |
-| Neural and Behavioral Psychology Studies | 774 |
-| Language Development and Disorders | 755 |
-| Visual perception and processing mechanisms | 555 |
-| Psychology of Moral and Emotional Judgment | 533 |
-| Cognitive and developmental aspects of mathematical skills | 506 |
-| Action Observation and Synchronization | 496 |
-| Multisensory perception and integration | 479 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Visual perception and processing mechanisms | 101 | 101 of 1335 |
+| Memory Processes and Influences | 95 | 95 of 1335 |
+| Decision-Making and Behavioral Economics | 90 | 90 of 1335 |
+| Child and Animal Learning Development | 89 | 89 of 1335 |
+| Neurobiology of Language and Bilingualism | 80 | 80 of 1335 |
+| Psychology of Moral and Emotional Judgment | 68 | 68 of 1335 |
+| Face Recognition and Perception | 61 | 61 of 1335 |
+| Language Development and Disorders | 60 | 60 of 1335 |
+| Categorization, perception, and language | 60 | 60 of 1335 |
+| Neural and Behavioral Psychology Studies | 49 | 49 of 1335 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -158,7 +158,7 @@
 | **Cross-cultural friendliness** | *(pending)* |
 | **Non-Western epistemology openness** | *(pending)* |
 | **Diversity topic receptiveness** | *(pending)* |
-| **Dominant theoretical tradition** | Experimental cognitive psychology — child/animal learning (1,362), reading/literacy (852), bilingualism/language (817), visual perception (555), moral judgment (533), math cognition (506), multisensory integration (479) per OpenAlex |
+| **Dominant theoretical tradition** | Experimental cognitive psychology — child/animal learning (1,362), reading/literacy (852), bilingualism/language (817), visual perception (555), moral judgment (533), math cognition (506), multisensory integration (479) per OpenAlex (topic counts over all years, not recent articles) |
 
 ### Framing Requirements
 
@@ -278,3 +278,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Oxford University Press |
 | **ISSN (Print)** | 0887-6177 |
 | **ISSN (Online)** | 1873-5843 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://academic.oup.com/acn |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S13265631 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 163 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.71 | 2026-12-15 |
 | **i10-index** | 1979 | 2026-12-16 |
 | **Total Works** | 10609 | 2026-12-16 |
@@ -51,16 +51,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 29 days (median, submission to first decision, 2025) ([source](https://academic.oup.com/acn/pages/about), read 2026-12-18) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 2664 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 452 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call found; the homepage features a Brain Health Research collection ([source](https://academic.oup.com/acn), read 2026-12-18) |
 
 ---
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: optional open access for a charge ([source](https://academic.oup.com/acn/pages/why-publish), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 4,823 — third-party (OpenAlex); the journal's pages give no amount and point to OUP's APC tool ([source](https://academic.oup.com/acn/pages/author-guidelines); [source](https://api.openalex.org/sources/issn:0887-6177), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No fixed limit for original articles; Brief Reports at most 2,500 words (not including abstract, tables, figures, or references) ([source](https://academic.oup.com/acn/pages/author-guidelines), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Structured abstract of at most 250 words (Brief Reports: 150 words) ([source](https://academic.oup.com/acn/pages/author-guidelines), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S13265631,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,348.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Traumatic Brain Injury Research | 2908 |
-| Dementia and Cognitive Impairment Research | 1591 |
-| Attention Deficit Hyperactivity Disorder | 881 |
-| Neurobiology of Language and Bilingualism | 631 |
-| Cognitive Functions and Memory | 583 |
-| Traumatic Brain Injury and Neurovascular Disturbances | 539 |
-| Educational and Psychological Assessments | 519 |
-| Neural and Behavioral Psychology Studies | 420 |
-| Cognitive Abilities and Testing | 397 |
-| Spatial Neglect and Hemispheric Dysfunction | 379 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Dementia and Cognitive Impairment Research | 288 | 288 of 1348 |
+| Traumatic Brain Injury Research | 244 | 244 of 1348 |
+| Psychological Testing and Assessment | 56 | 56 of 1348 |
+| Neuropsychological Assessment of Executive Functions | 52 | 52 of 1348 |
+| Multiple Sclerosis Research Studies | 38 | 38 of 1348 |
+| Attention Deficit Hyperactivity Disorder | 36 | 36 of 1348 |
+| Neurobiology of Language and Bilingualism | 30 | 30 of 1348 |
+| Long-Term Effects of COVID-19 | 29 | 29 of 1348 |
+| Cognitive Abilities and Testing | 25 | 25 of 1348 |
+| Parkinson's Disease Mechanisms and Treatments | 23 | 23 of 1348 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -270,3 +270,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Institute of Electrical and Electronics Engineers |
 | **ISSN (Print)** | None: online-only journal ([source](https://ieeeaccess.ieee.org/), read 2026-12-18) |
 | **ISSN (Online)** | 2169-3536 ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6287639), read 2026-12-18) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://ieeeaccess.ieee.org/ |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S2485537415 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 442 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 20% (average acceptance rate) ([source](https://ieeeaccess.ieee.org/about/), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 8.58 | 2026-12-15 |
 | **i10-index** | 63802 | 2026-12-16 |
 | **Total Works** | 115353 | 2026-12-16 |
@@ -50,17 +50,17 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | About 4 weeks (average, submission to accept or reject decision) — third-party (Manusights report of the journal's figure); the journal's own page gives submission to publication of 4 to 6 weeks ([Manusights](https://manusights.com/blog/ieee-access-acceptance-rate); [journal](https://ieeeaccess.ieee.org/about/), read 2026-12-18) | |
-| **Time to first review** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | ~2-3 months (average) | SciRev community data: avg ~2.8 months for accepted manuscripts (avg 2.8 review reports, 1.7 review rounds). Source: https://scirev.org/journal/ieee-access/ (AI-research research pass 2026-07-13) |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 21639 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 11,885 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -71,10 +71,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single and/or double anonymous, by a minimum of two independent reviewers ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6287639), read 2026-12-18) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Gold fully open access (100% open access) ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6287639), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 2,160 ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6287639), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Research Articles, Reviews, Comments, Replications |
 | **Word limit** | No page or word limit stated on the journal's Preparing Your Article page; keeping the article under 20 pages is recommended — third-party (LetX) ([journal](https://ieeeaccess.ieee.org/authors/preparing-your-article/); [LetX](http://letx.app/learn/ieee-access-latex-template/), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | One paragraph of 150–250 words — third-party (LetX) ([source](http://letx.app/learn/ieee-access-latex-template/), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2485537415,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 58,683.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Advanced MIMO Systems Optimization | 3518 |
-| Microgrid Control and Optimization | 3308 |
-| IoT and Edge/Fog Computing | 3265 |
-| Advanced Neural Network Applications | 3017 |
-| Network Security and Intrusion Detection | 2863 |
-| Energy Harvesting in Wireless Networks | 2747 |
-| Anomaly Detection Techniques and Applications | 2717 |
-| Antenna Design and Analysis | 2695 |
-| Smart Grid Energy Management | 2170 |
-| Blockchain Technology Applications and Security | 2129 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Advanced Neural Network Applications | 1715 | 1715 of 58683 |
+| Blockchain Technology Applications and Security | 838 | 838 of 58683 |
+| Network Security and Intrusion Detection | 788 | 788 of 58683 |
+| Antenna Design and Analysis | 710 | 710 of 58683 |
+| Microgrid Control and Optimization | 604 | 604 of 58683 |
+| IoT and Edge/Fog Computing | 575 | 575 of 58683 |
+| Smart Agriculture and AI | 573 | 573 of 58683 |
+| Advanced DC-DC Converters | 568 | 568 of 58683 |
+| Electric Motor Design and Analysis | 535 | 535 of 58683 |
+| Machine Fault Diagnosis Techniques | 528 | 528 of 58683 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -275,3 +275,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

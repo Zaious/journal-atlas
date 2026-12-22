@@ -93,7 +93,7 @@
 |-------|----------|-------|
 | Pre-submission | Not stated | Not submitted or published in full anywhere, conference proceedings included; Turnitin similarity must be 15% or less; preprints are not mentioned ([source](https://jntnu.ntnu.edu.tw/jres/Graphic.aspx?loc=tw&ItemId=5), read 2026-12-21) |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | Embargo: __ months |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
 | Version of Record | *(pending)* | |
 
 ### Open Access
@@ -124,7 +124,7 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-12-21. OpenAlex holds 52 of the 170 research articles of 2021–2025, none from 2023–2024, so the counts understate the journal's output; they cover every year it holds.
 
-### Top Topics (last 5 years)
+### Top Topics (all years OpenAlex holds)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -226,3 +226,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table labelled with its real period. | @Zaious (AI-assisted) |

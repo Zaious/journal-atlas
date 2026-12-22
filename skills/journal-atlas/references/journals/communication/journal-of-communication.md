@@ -130,24 +130,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S107737141,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 231.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts from the source record (https://api.openalex.org/sources/S107737141), not article counts: a work can carry several topics, and the first row (1670) exceeds the 286 works the journal has in 2021-2026, so the figures cannot be five-year counts. They probably span the full archive of 4787 works; the period is not verified.
-
-| Topic | Article Count |
-|-------|--------------|
-| News Media Framing and Political Communication | 1670 |
-| Interpersonal and Organizational Communication | 560 |
-| Journalism and Media Studies | 505 |
-| Media and Digital Communication | 485 |
-| Media Influence and Politics | 474 |
-| Media Influence and Health | 400 |
-| Mediatization and Communication for Social Change | 339 |
-| Rhetoric and Communication Studies | 277 |
-| Social Media and Politics | 199 |
-| Social and Intergroup Psychology | 174 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 30 | 30 of 231 |
+| Misinformation and Its Impacts | 21 | 21 of 231 |
+| Media Influence and Health | 18 | 18 of 231 |
+| Social Media and Politics | 11 | 11 of 231 |
+| Academic Publishing and Open Access | 8 | 8 of 231 |
+| Attachment and Relationship Dynamics | 7 | 7 of 231 |
+| Media Influence and Politics | 5 | 5 of 231 |
+| Media and Digital Communication | 5 | 5 of 231 |
+| scientometrics and bibliometrics research | 4 | 4 of 231 |
+| Impact of Technology on Adolescents | 4 | 4 of 231 |
 
 ### Orientation
 
@@ -346,3 +344,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author guidelines: 8000-word limit, AI Use Declaration, IRB statement, submission cap; board; AI policy; 12-month embargo; APC still behind a form) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Nature Portfolio |
 | **ISSN (Print)** | None: online-only monthly journal ([source](https://www.nature.com/nathumbehav/journal-information), read 2026-12-19) |
 | **ISSN (Online)** | 2397-3374 ([source](https://www.nature.com/nathumbehav/journal-information), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.nature.com/nathumbehav/ |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S2764866340 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 208 | 2026-12-16 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 18.42 | 2026-12-16 |
 | **i10-index** | 1511 | 2026-12-15 |
 | **Total Works** | 2607 | 2026-12-15 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 6 days (median, submission to first editorial decision, 2025) ([source](https://www.nature.com/nathumbehav/journal-impact), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 490 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 270 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Open for submissions: Social Group Dynamics (deadline 18 February 2027); Basic Psychological Needs and Well-Being (27 February 2027); Computational approaches to Psychiatric Disorders (26 May 2027) ([social group dynamics call](https://www.nature.com/collections/hcgafgbeej); [psychological needs call](https://www.nature.com/collections/diihddgjcg); [psychiatric disorders call](https://www.nature.com/collections/bihaajhbdc), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Reviewers anonymous: identities of reviewers are not released; manuscripts are typically sent to two or three reviewers (Nature Portfolio-wide policy) ([source](https://www.nature.com/nature-portfolio/editorial-policies/peer-review), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Nature Portfolio-wide policy: AI is treated as a supporting technology; scholarly judgement, accountability and responsibility always remain human ([source](https://www.nature.com/nature-portfolio/editorial-policies/ai), read 2026-12-19) |
 | **Source URL** | https://www.nature.com/nature-portfolio/editorial-policies/ai |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: since January 2021 authors of primary research articles choose the traditional publishing route or open access ([source](https://www.nature.com/nathumbehav/journal-information), read 2026-12-19) |
 | **APC (if OA chosen)** | £9,390 / $12,850 / €10,850 for gold open access (no year stated) ([source](https://www.nature.com/nathumbehav/submission-guidelines/publishing-options), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles, Letters, Reviews, Perspectives (multidisciplinary behavioural science) |
 | **Word limit** | Articles: main text up to 5,000 words, excluding abstract, Methods, references and figure legends ([source](https://www.nature.com/nathumbehav/content), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Articles: up to 150 words, unreferenced ([source](https://www.nature.com/nathumbehav/content), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2764866340,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,159.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural dynamics and brain function | 140 |
-| Neural and Behavioral Psychology Studies | 127 |
-| Psychology of Moral and Emotional Judgment | 115 |
-| Evolutionary Game Theory and Cooperation | 113 |
-| Misinformation and Its Impacts | 111 |
-| Experimental Behavioral Economics Studies | 84 |
-| Mental Health Research Topics | 84 |
-| Genetic Associations and Epidemiology | 80 |
-| Behavioral Health and Interventions | 79 |
-| Functional Brain Connectivity Studies | 78 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Genetic Associations and Epidemiology | 54 | 54 of 1159 |
+| Misinformation and Its Impacts | 41 | 41 of 1159 |
+| Decision-Making and Behavioral Economics | 35 | 35 of 1159 |
+| Visual perception and processing mechanisms | 27 | 27 of 1159 |
+| Ethics and Social Impacts of AI | 24 | 24 of 1159 |
+| Vaccine Coverage and Hesitancy | 23 | 23 of 1159 |
+| Experimental Behavioral Economics Studies | 22 | 22 of 1159 |
+| Neural and Behavioral Psychology Studies | 19 | 19 of 1159 |
+| Functional Brain Connectivity Studies | 19 | 19 of 1159 |
+| Social and Intergroup Psychology | 19 | 19 of 1159 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -230,3 +230,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

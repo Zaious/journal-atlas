@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | American Medical Association |
 | **ISSN (Print)** | 0098-7484 |
 | **ISSN (Online)** | 1538-3598 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://jamanetwork.com/journals/jama |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S172573765 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 1042 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 10% of the more than 12,700 annual submissions; 4% of the more than 5,700 research manuscripts ([source](https://jamanetwork.com/journals/jama/pages/about-jama), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 10.29 | 2026-12-15 |
 | **i10-index** | 49457 | 2026-12-16 |
 | **Total Works** | 324690 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Median 2 days without external peer review; 24 days with review ([source](https://jamanetwork.com/journals/jama/pages/about-jama), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 53769 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 1,786 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call found ([source](https://jamanetwork.com/journals/jama), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized: reviewer identities are kept confidential unless reviewers reveal their names; author identities are known to reviewers ([source](https://jamanetwork.com/journals/jama/pages/instructions-for-authors), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Use of AI, LLMs, chatbots or similar technologies to assist with content creation, revision and formatting must be reported in the Acknowledgment section; authors are responsible for the accuracy of all content ([source](https://jamanetwork.com/journals/jama/fullarticle/2852772), read 2026-12-19) |
 | **Source URL** | https://jamanetwork.com/journals/jama/fullarticle/2852772 |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Subscription; all published research articles are deposited in PubMed Central for authors ([source](https://jamanetwork.com/journals/jama/pages/about-jama), read 2026-12-19) |
 | **APC (if OA chosen)** | None stated for JAMA: the network states an open access option only for its specialty journals ([source](https://jamanetwork.com/pages/access-at-jama-network), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Original Investigations, Reviews, Brief Reports, Special Communications |
 | **Word limit** | Original Investigation: 3,000 words, at most 5 tables and/or figures ([source](https://jamanetwork.com/journals/jama/pages/instructions-for-authors), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Reports of original data: at most 350 words, with set headings ([source](https://jamanetwork.com/journals/jama/pages/instructions-for-authors), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S172573765,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 7,460.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Healthcare Policy and Management | 16953 |
-| History of Medical Practice | 14122 |
-| Pharmaceutical industry and healthcare | 9734 |
-| Primary Care and Health Outcomes | 7183 |
-| Medicine and Dermatology Studies History | 6763 |
-| Human auditory perception and evaluation | 5947 |
-| Health Systems, Economic Evaluations, Quality of Life | 5868 |
-| Medical Malpractice and Liability Issues | 5801 |
-| Diversity and Career in Medicine | 5404 |
-| Empathy and Medical Education | 5261 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Healthcare Policy and Management | 234 | 234 of 7460 |
+| SARS-CoV-2 and COVID-19 Research | 232 | 232 of 7460 |
+| Empathy and Medical Education | 204 | 204 of 7460 |
+| Reproductive Health and Contraception | 112 | 112 of 7460 |
+| Pharmaceutical Economics and Policy | 105 | 105 of 7460 |
+| Opioid Use Disorder Treatment | 103 | 103 of 7460 |
+| Artificial Intelligence in Healthcare and Education | 102 | 102 of 7460 |
+| COVID-19 Clinical Research Studies | 86 | 86 of 7460 |
+| Smoking Behavior and Cessation | 84 | 84 of 7460 |
+| Palliative Care and End-of-Life Issues | 79 | 79 of 7460 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -230,3 +230,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

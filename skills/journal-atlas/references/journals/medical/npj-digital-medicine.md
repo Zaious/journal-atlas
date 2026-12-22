@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:2398-6352), retrieved 2026-12-22).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210195431,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,732.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Artificial Intelligence in Healthcare and Education | 1242 |
-| Machine Learning in Healthcare | 697 |
-| Artificial Intelligence in Healthcare | 540 |
-| Mobile Health and mHealth Applications | 374 |
-| Digital Mental Health Interventions | 269 |
-| AI in cancer detection | 262 |
-| Radiomics and Machine Learning in Medical Imaging | 235 |
-| Electronic Health Records Systems | 214 |
-| Ethics and Social Impacts of AI | 182 |
-| Telemedicine and Telehealth Implementation | 162 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Artificial Intelligence in Healthcare and Education | 271 | 271 of 1732 |
+| Machine Learning in Healthcare | 134 | 134 of 1732 |
+| Mobile Health and mHealth Applications | 84 | 84 of 1732 |
+| AI in cancer detection | 55 | 55 of 1732 |
+| Retinal Imaging and Analysis | 45 | 45 of 1732 |
+| Telemedicine and Telehealth Implementation | 40 | 40 of 1732 |
+| Digital Mental Health Interventions | 40 | 40 of 1732 |
+| Non-Invasive Vital Sign Monitoring | 35 | 35 of 1732 |
+| Electronic Health Records Systems | 32 | 32 of 1732 |
+| Privacy-Preserving Technologies in Data | 29 | 29 of 1732 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

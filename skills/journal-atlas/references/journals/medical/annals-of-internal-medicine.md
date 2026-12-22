@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | American College of Physicians |
 | **ISSN (Print)** | 0003-4819 |
 | **ISSN (Online)** | 1539-3704 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.acpjournals.org/journal/aim |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S119722071 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 629 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | In recent years, 8% of all unsolicited submissions and under 5% of original research articles were accepted ([source](https://www.acpjournals.org/journal/aim/authors3?doi=10.7326%2Faim&publicationCode=aim&), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.88 | 2026-12-15 |
 | **i10-index** | 21481 | 2026-12-16 |
 | **Total Works** | 62751 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Manuscripts rejected without external review: authors notified within 1 to 2 weeks of receipt; no overall median stated ([source](https://www.acpjournals.org/journal/aim/authors3?doi=10.7326%2Faim&publicationCode=aim&), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 12625 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 659 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call found ([source](http://www.annals.org/), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Reviewer identities are not disclosed to authors without the reviewer's explicit permission; about 45% of submitted papers go to external peer review, usually to at least 2 reviewers ([source](https://www.acpjournals.org/journal/aim/authors3?doi=10.7326%2Faim&publicationCode=aim&), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | At submission, authors must attest whether they used AI-assisted technologies in producing the submitted work ([source](https://www.acpjournals.org/pb-assets/pdf/AnnalsAuthorInfo-1796765281907.pdf), read 2026-12-19) |
 | **Source URL** | https://www.acpjournals.org/pb-assets/pdf/AnnalsAuthorInfo-1796765281907.pdf |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Subscription-based; no article-level open-access option supported by article processing charges ([source](https://www.acpjournals.org/pb-assets/pdf/AnnalsAuthorInfo-1796765281907.pdf), read 2026-12-19) |
 | **APC (if OA chosen)** | None: Annals does not charge author submission or publication fees ([source](https://www.acpjournals.org/journal/aim/authors3?doi=10.7326%2Faim&publicationCode=aim&), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Original Research, Reviews, Brief Communications, Position Papers |
 | **Word limit** | Original Research: text at most 3,500 words, excluding abstract and references ([source](https://www.acpjournals.org/pb-assets/pdf/AnnalsAuthorInfo-1796765281907.pdf), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Original Research: at most 275 words, structured ([source](https://www.acpjournals.org/pb-assets/pdf/AnnalsAuthorInfo-1796765281907.pdf), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S119722071,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 2,432.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Healthcare Policy and Management | 1495 |
-| Primary Care and Health Outcomes | 1389 |
-| Health Systems, Economic Evaluations, Quality of Life | 1176 |
-| Venous Thromboembolism Diagnosis and Management | 1098 |
-| Atrial Fibrillation Management and Outcomes | 914 |
-| Empathy and Medical Education | 895 |
-| Innovations in Medical Education | 893 |
-| Cardiac Imaging and Diagnostics | 862 |
-| Diet and metabolism studies | 846 |
-| Healthcare cost, quality, practices | 834 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| COVID-19 Clinical Research Studies | 109 | 109 of 2432 |
+| Comics and Graphic Narratives | 96 | 96 of 2432 |
+| Empathy and Medical Education | 84 | 84 of 2432 |
+| Diabetes Treatment and Management | 67 | 67 of 2432 |
+| Atrial Fibrillation Management and Outcomes | 60 | 60 of 2432 |
+| SARS-CoV-2 and COVID-19 Research | 54 | 54 of 2432 |
+| Venous Thromboembolism Diagnosis and Management | 44 | 44 of 2432 |
+| Colorectal Cancer Screening and Detection | 39 | 39 of 2432 |
+| Chronic Kidney Disease and Diabetes | 36 | 36 of 2432 |
+| Healthcare Policy and Management | 33 | 33 of 2432 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -230,3 +230,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

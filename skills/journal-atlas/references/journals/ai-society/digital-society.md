@@ -14,14 +14,14 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Publisher** | Springer Science+Business Media |
 | **ISSN (Print)** | 2731-4650 |
 | **ISSN (Online)** | 2731-4669 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** |  |
 | **Author Guidelines** | https://link.springer.com/journal/44206/submission-guidelines |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S4210180585 |
 
@@ -33,13 +33,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 35 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.91 | 2026-12-16 |
 | **i10-index** | 115 | 2026-12-15 |
 | **Total Works** | 297 | 2026-12-15 |
@@ -48,18 +48,18 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 59 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 47 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -70,9 +70,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | "We strive to secure two peer reviewers for every submission"; where that is not possible, authors receive comments from the editors (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | Commentaries, Brief Communications and Review Papers should be discussed with the Editor in Chief before submission (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
 
 ### AI Policy
@@ -81,7 +81,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | No journal-specific wording found beyond the Springer text on the guidelines page (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
 | **Explicit permission gate?** | No gate found |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Guidelines page carries the Springer wording: large language models do not satisfy authorship criteria; LLM use should be documented in the Methods section, or in a suitable alternative part if there is none; "AI assisted copy editing" does not need to be declared (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15). The publisher page sorts uses by risk: extensive writing support is permitted with human oversight and disclosure; using an LLM to generate core research reasoning without disclosure is not permitted (https://link.springer.com/brands/springer/journal-policies, read 2026-12-15) |
 | **Source URL** | https://link.springer.com/journal/44206/submission-guidelines ; https://link.springer.com/brands/springer/journal-policies |
 
@@ -90,9 +90,9 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes. Publisher policy: posting a preprint is not considered prior publication; authors disclose the preprint, its DOI and licence at submission (https://link.springer.com/brands/springer/journal-policies, read 2026-12-15) |  |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -100,7 +100,7 @@
 |--------|--------|
 | **Model** | Hybrid (subscription with OA option) |
 | **APC (if OA chosen)** | GBP 2390 / USD 3290 / EUR 2690. Hybrid: the subscription route carries no APC (https://link.springer.com/journal/44206/how-to-publish-with-us, read 2026-12-15) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -110,40 +110,40 @@
 |--------|--------|
 | **Article types accepted** | Read on 2026-12-15: Brief Communication ("a concise perspective on a topic within the remit of DiSo", stating a point of view and pointing to the way forward); Commentary (only on papers published in the journal); Review Papers (https://link.springer.com/journal/44206/submission-guidelines). Other types not recorded here |
 | **Word limit** | Commentary: 4,000 words maximum, excluding references. Brief Communication: no limit stated (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
-| **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
+| **Abstract limit** | *(pending)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-15.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210180585,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 218.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics and Social Impacts of AI | 146 |
-| Digitalization, Law, and Regulation | 92 |
-| Privacy, Security, and Data Protection | 19 |
-| E-Government and Public Services | 18 |
-| Cybernetics and Technology in Society | 18 |
-| Artificial Intelligence in Law | 15 |
-| Artificial Intelligence in Healthcare and Education | 14 |
-| COVID-19 Digital Contact Tracing | 14 |
-| Diverse Legal and Medical Studies | 14 |
-| Ethics in Business and Education | 12 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 56 | 56 of 218 |
+| Digitalization, Law, and Regulation | 30 | 30 of 218 |
+| Privacy, Security, and Data Protection | 9 | 9 of 218 |
+| Artificial Intelligence in Healthcare and Education | 6 | 6 of 218 |
+| E-Government and Public Services | 5 | 5 of 218 |
+| Social Media and Politics | 4 | 4 of 218 |
+| Cybersecurity and Cyber Warfare Studies | 4 | 4 of 218 |
+| COVID-19 Digital Contact Tracing | 4 | 4 of 218 |
+| Virtual Reality Applications and Impacts | 3 | 3 of 218 |
+| Innovative Human-Technology Interaction | 3 | 3 of 218 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -161,13 +161,13 @@
 | **Cross-cultural friendliness** | *(community estimate)* |
 | **Non-Western epistemology openness** | *(community estimate)* |
 | **Diversity topic receptiveness** | *(community estimate)* |
-| **Dominant theoretical tradition** | *(fill manually)* |
+| **Dominant theoretical tradition** | *(pending)* |
 
 ### Framing Requirements
 
-- **Mandatory framing?** *(fill manually)*
-- **If yes, what kind?** *(fill manually)*
-- **Consequences of ignoring it**: *(fill manually)*
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
@@ -190,7 +190,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(fill manually — see CONTRIBUTING.md for Birmingham 2020 framework guidance)*
+*(pending)*
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
@@ -221,25 +221,25 @@
 
 ### Hard Blockers
 
-*(fill manually)*
+*(pending)*
 
 ### Soft Tax
 
-*(fill manually)*
+*(pending)*
 
 ### Best Suited For
 
-*(fill manually)*
+*(pending)*
 
 ### Not Recommended For
 
-*(fill manually)*
+*(pending)*
 
 ### Rejection Fallback Chain
 
 | Rank | Journal | Why this fallback works |
 |------|---------|------------------------|
-| 1 | *(fill manually)* | *(fill manually)* |
+| 1 | *(pending)* | *(pending)* |
 | 2 | | |
 | 3 | | |
 
@@ -252,3 +252,4 @@
 | 2026-12-15 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-15 | Filled peer review, AI policy, preprint, APC, article types and word limits from the journal's Springer pages (read 2026-12-15). Remaining rows untouched | AI-assisted (maintainer-directed) |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

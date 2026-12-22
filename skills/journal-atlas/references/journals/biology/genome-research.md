@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S43092948,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 894.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Genomics and Phylogenetic Studies | 1424 |
-| RNA and protein synthesis mechanisms | 1225 |
-| Genomics and Chromatin Dynamics | 1223 |
-| Chromosomal and Genetic Variations | 1125 |
-| RNA Research and Splicing | 831 |
-| RNA modifications and cancer | 623 |
-| CRISPR and Genetic Engineering | 546 |
-| Epigenetics and DNA Methylation | 488 |
-| Genomic variations and chromosomal abnormalities | 414 |
-| Molecular Biology Techniques and Applications | 389 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Genomics and Chromatin Dynamics | 140 | 140 of 894 |
+| Genomics and Phylogenetic Studies | 124 | 124 of 894 |
+| Chromosomal and Genetic Variations | 83 | 83 of 894 |
+| Single-cell and spatial transcriptomics | 82 | 82 of 894 |
+| RNA Research and Splicing | 37 | 37 of 894 |
+| Epigenetics and DNA Methylation | 30 | 30 of 894 |
+| Genomic variations and chromosomal abnormalities | 23 | 23 of 894 |
+| Genetic Associations and Epidemiology | 21 | 21 of 894 |
+| Genomics and Rare Diseases | 21 | 21 of 894 |
+| Genetic and Clinical Aspects of Sex Determination and Chromosomal Abnormalities | 19 | 19 of 894 |
 
 ### Orientation
 
@@ -225,3 +225,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from biology / OA molecular-biology family conventions (PLOS / Cell Press OA / OUP Bioinformatics norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

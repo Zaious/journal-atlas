@@ -43,7 +43,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | De Gruyter Brill's general (non-journal-specific) author information states aspiration to inform authors of peer-review decisions within 3 months of submission, and to publish accepted articles online within 6 weeks of acceptance; this is a publisher-wide aspirational target found via web search, not a confirmed AGPh-specific first-hand data point, so it is not entered as a hard number. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [115/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [115/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S33792061,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 157.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 649 |
-| German Literature and Culture Studies | 456 |
-| Philosophy, Science, and History | 313 |
-| Nietzsche, Schopenhauer, and Hegel | 287 |
-| Diverse Scientific and Economic Studies | 252 |
-| Philosophy and Historical Thought | 244 |
-| Historical, Religious, and Philosophical Studies | 217 |
-| Historical Philosophy and Science | 207 |
-| Kantian Philosophy and Modern Interpretations | 206 |
-| Classical Antiquity Studies | 189 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Classical Philosophy and Thought | 53 | 53 of 157 |
+| Kantian Philosophy and Modern Interpretations | 27 | 27 of 157 |
+| Seventeenth-Century Political and Philosophical Thought | 20 | 20 of 157 |
+| Medieval and Classical Philosophy | 5 | 5 of 157 |
+| Medieval Philosophy and Theology | 5 | 5 of 157 |
+| Nietzsche, Schopenhauer, and Hegel | 4 | 4 of 157 |
+| Logic and Philosophy of Science | 3 | 3 of 157 |
+| Philosophy and Historical Thought | 3 | 3 of 157 |
+| Philosophical Ethics and Theory | 2 | 2 of 157 |
+| Epistemology, Ethics, and Metaphysics | 2 | 2 of 157 |
 
 ### Orientation
 
@@ -253,3 +253,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -129,24 +129,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4387287529,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 211.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics. The journal began in 2023, so "last 5 years" covers its whole life (387 records through 2026-11-23). Counts are as given by the import script's source query on 2026-11-23.
-
-| Topic | Article Count |
-|-------|--------------|
-| Social Robot Interaction and HRI | 199 |
-| AI in Service Interactions | 114 |
-| Ethics and Social Impacts of AI | 101 |
-| Artificial Intelligence in Education | 44 |
-| Human-Automation Interaction and Safety | 42 |
-| Artificial Intelligence in Healthcare and Education | 32 |
-| Innovative Human-Technology Interaction | 30 |
-| Technology Adoption and User Behaviour | 28 |
-| Digital Mental Health Interventions | 25 |
-| Speech and dialogue systems | 25 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Robot Interaction and HRI | 70 | 70 of 211 |
+| Ethics and Social Impacts of AI | 23 | 23 of 211 |
+| Human-Automation Interaction and Safety | 10 | 10 of 211 |
+| Digital Mental Health Interventions | 10 | 10 of 211 |
+| Artificial Intelligence in Education | 10 | 10 of 211 |
+| AI in Service Interactions | 8 | 8 of 211 |
+| Technology Adoption and User Behaviour | 7 | 7 of 211 |
+| Artificial Intelligence in Healthcare and Education | 6 | 6 of 211 |
+| Digital Marketing and Social Media | 4 | 4 of 211 |
+| Digital literacy in education | 4 | 4 of 211 |
 
 ### Orientation
 
@@ -379,3 +377,4 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 342 artic
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 contradicted of 6 sampled pairs (a false 'unreadable' claim, corrected), then 5 of 5 pairs from the corrected content; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

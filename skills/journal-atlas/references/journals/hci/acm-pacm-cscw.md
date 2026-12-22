@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope statement. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210183893,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 2,840.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Human-Technology Interaction | 661 |
-| Social Media and Politics | 400 |
-| Impact of Technology on Adolescents | 304 |
-| Virtual Reality Applications and Impacts | 282 |
-| Mobile Crowdsensing and Crowdsourcing | 257 |
-| Interactive and Immersive Displays | 256 |
-| Hate Speech and Cyberbullying Detection | 242 |
-| Ethics and Social Impacts of AI | 233 |
-| Privacy, Security, and Data Protection | 229 |
-| Digital Games and Media | 222 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 242 | 242 of 2840 |
+| Ethics and Social Impacts of AI | 156 | 156 of 2840 |
+| Interactive and Immersive Displays | 124 | 124 of 2840 |
+| Misinformation and Its Impacts | 112 | 112 of 2840 |
+| Privacy, Security, and Data Protection | 110 | 110 of 2840 |
+| Digital Games and Media | 98 | 98 of 2840 |
+| Virtual Reality Applications and Impacts | 93 | 93 of 2840 |
+| Social Robot Interaction and HRI | 83 | 83 of 2840 |
+| Usability and User Interface Design | 71 | 71 of 2840 |
+| Hate Speech and Cyberbullying Detection | 69 | 69 of 2840 |
 
 ### Orientation
 
@@ -270,3 +270,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-19 | Acceptance rate re-cited to the CSCW 2026 final-decisions blog post (was a third-party page); added the CSCW 2026 review-cycle outcomes note under Metrics (batch 7, shared with conferences/hci/acm-cscw). | AI-assisted (maintainer-directed) |
 | 2026-12-19 | Main entry for CSCW: the conference entry (conferences/hci/acm-cscw) is now a cross-reference to this one; added links to it and to the new MobileHCI entry (batch 10). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

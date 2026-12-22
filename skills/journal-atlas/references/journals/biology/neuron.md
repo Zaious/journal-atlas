@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Cell Press |
 | **ISSN (Print)** | 0896-6273 |
 | **ISSN (Online)** | 1097-4199 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/neuron |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S45757444 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 744 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 13% (Elsevier journal catalog figure; the catalog states no period) ([source](https://www.elsevier.com/products/journals?page=1&query=neuron&sortBy=relevance), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 15.85 | 2026-12-15 |
 | **i10-index** | 11890 | 2026-12-15 |
 | **Total Works** | 14482 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 4 days (median, submission to first editorial decision) ([source](https://www.cell.com/neuron/home), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 2880 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 370 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call found; the latest collection is Artificial intelligence (9 December 2026) ([source](https://www.sciencedirect.com/journal/neuron), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymous (Cell Press standard across all journals) ([source](https://www.cell.com/information-for-authors/after-you-submit), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Generative AI use in the writing process must be disclosed in a statement at the end of the manuscript ([source](https://cell.com/pb-assets/journals/EM/MasterFFCs/NEURONFFC-1781892814327.pdf), read 2026-12-19) |
 | **Source URL** | https://cell.com/pb-assets/journals/EM/MasterFFCs/NEURONFFC-1781892814327.pdf |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: authors may choose to publish open access by paying an article publishing charge ([source](https://www.cell.com/neuron/home), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 10,400 (no year stated) ([source](https://www.cell.com/neuron/home), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles, Reviews, Perspectives, Previews (Cell Press family) |
 | **Word limit** | Articles at most 7,000 words; Reports at most 4,000 words ([source](https://cell.com/pb-assets/journals/EM/MasterFFCs/NEURONFFC-1781892814327.pdf), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Summary: a single paragraph of 150 words or fewer ([source](https://cell.com/pb-assets/journals/EM/MasterFFCs/NEURONFFC-1781892814327.pdf), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S45757444,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,766.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neuroscience and Neuropharmacology Research | 4185 |
-| Neural dynamics and brain function | 3010 |
-| Memory and Neural Mechanisms | 1397 |
-| Neurobiology and Insect Physiology Research | 1360 |
-| Ion channel regulation and function | 1289 |
-| Photoreceptor and optogenetics research | 1261 |
-| Neurogenesis and neuroplasticity mechanisms | 1200 |
-| Retinal Development and Disorders | 867 |
-| Axon Guidance and Neuronal Signaling | 831 |
-| Visual perception and processing mechanisms | 784 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Memory and Neural Mechanisms | 193 | 193 of 1766 |
+| Neuroscience and Neuropharmacology Research | 131 | 131 of 1766 |
+| Neural dynamics and brain function | 119 | 119 of 1766 |
+| Alzheimer's disease research and treatments | 78 | 78 of 1766 |
+| Visual perception and processing mechanisms | 71 | 71 of 1766 |
+| Neurotransmitter Receptor Influence on Behavior | 57 | 57 of 1766 |
+| Pain Mechanisms and Treatments | 54 | 54 of 1766 |
+| Neural and Behavioral Psychology Studies | 49 | 49 of 1766 |
+| Neurogenesis and neuroplasticity mechanisms | 49 | 49 of 1766 |
+| Neuroinflammation and Neurodegeneration Mechanisms | 49 | 49 of 1766 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -230,3 +230,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

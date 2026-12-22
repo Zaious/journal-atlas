@@ -127,24 +127,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210197613,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 481.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, and the first row (575) is close to the 637 records of the window.
-
-| Topic | Article Count |
-|-------|--------------|
-| scientometrics and bibliometrics research | 575 |
-| Information Retrieval and Search Behavior | 365 |
-| Web visibility and informetrics | 307 |
-| Library Science and Information | 227 |
-| Library Science and Information Literacy | 180 |
-| Information Science and Libraries | 175 |
-| Psychology Research and Bibliometrics | 172 |
-| Academic Publishing and Open Access | 124 |
-| Recommender Systems and Techniques | 121 |
-| Publishing and Scholarly Communication | 98 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| scientometrics and bibliometrics research | 95 | 95 of 481 |
+| Information Retrieval and Search Behavior | 38 | 38 of 481 |
+| Research Data Management Practices | 24 | 24 of 481 |
+| Library Science and Information Literacy | 21 | 21 of 481 |
+| Misinformation and Its Impacts | 19 | 19 of 481 |
+| Digital Humanities and Scholarship | 14 | 14 of 481 |
+| Health Literacy and Information Accessibility | 13 | 13 of 481 |
+| Digital and Traditional Archives Management | 12 | 12 of 481 |
+| Information Science, Archives and Information Policy | 12 | 12 of 481 |
+| Ethics and Social Impacts of AI | 9 | 9 of 481 |
 
 ### Orientation
 
@@ -192,7 +190,7 @@
 | Theoretical / Conceptual | 3 | theory or conceptual wording 126 (28.6%); the regex is broad, since "theory" also appears in applied papers. The guidelines require research articles to be "grounded in theory" (same page) |
 | Mixed methods | 1 | "mixed methods" 3 (0.7%) |
 | Meta-analysis / systematic review | 2 | systematic, scoping or meta-analytic review wording 12 (2.7%). The guidelines send literature reviews to the sister publication ARIST and return review manuscripts to the sender (same page) |
-| Bibliometric / scientometric (added row) | 3 | 32 (7.3%); OpenAlex's top topic for the journal is scientometrics (575 topic assignments, see Subject Density) |
+| Bibliometric / scientometric (added row) | 3 | 32 (7.3%); OpenAlex's top topic for the journal is scientometrics (575 topic assignments over all years) |
 | Machine learning / language-model methods (added row) | 3 | 45 (10.2%) |
 | Case study (added row) | 3 | 30 (6.8%) |
 | Content analysis, thematic analysis or grounded theory (added row) | 3 | 29 (6.6%) |
@@ -380,3 +378,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

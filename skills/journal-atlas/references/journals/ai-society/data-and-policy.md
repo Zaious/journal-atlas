@@ -124,22 +124,22 @@ Invited Data & Policy Reports are reviewed by a reviewer not connected to the jo
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210198237,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 275.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics and Social Impacts of AI | 109 |
-| E-Government and Public Services | 90 |
-| Digitalization, Law, and Regulation | 83 |
-| Smart Cities and Technologies | 45 |
-| Research Data Management Practices | 32 |
-| Privacy, Security, and Data Protection | 30 |
-| COVID-19 Digital Contact Tracing | 25 |
-| Human Mobility and Location-Based Analysis | 23 |
-| Public Policy and Administration Research | 21 |
-| Migration, Refugees, and Integration | 16 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 34 | 34 of 275 |
+| E-Government and Public Services | 29 | 29 of 275 |
+| Digitalization, Law, and Regulation | 20 | 20 of 275 |
+| Smart Cities and Technologies | 13 | 13 of 275 |
+| Human Mobility and Location-Based Analysis | 13 | 13 of 275 |
+| Research Data Management Practices | 12 | 12 of 275 |
+| COVID-19 Digital Contact Tracing | 9 | 9 of 275 |
+| Computational and Text Analysis Methods | 6 | 6 of 275 |
+| Misinformation and Its Impacts | 5 | 5 of 275 |
+| Peacebuilding and International Security | 5 | 5 of 275 |
 
 ### Orientation
 
@@ -224,15 +224,7 @@ Single-blind review (author instructions, read 2026-12-17).
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 2/4 (one dated statement)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -300,3 +292,4 @@ raise the experiential score.
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-17 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 0/5). OpenAlex metrics and topics; identity, policies, format and editorial statements from the journal's and Cambridge University Press's own pages read 2026-12-17 (facts collected by Muse (Meta), entry written from them). Blanks recorded in AI-Research Notes. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

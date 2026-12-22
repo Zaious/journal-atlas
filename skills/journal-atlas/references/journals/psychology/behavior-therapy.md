@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [65/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [65/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S56240272,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 429.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 1242 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 918 |
-| Behavioral and Psychological Studies | 823 |
-| Mental Health Research Topics | 432 |
-| Human auditory perception and evaluation | 350 |
-| Diverse Scientific and Economic Studies | 346 |
-| Autism Spectrum Disorder Research | 344 |
-| Psychotherapy Techniques and Applications | 314 |
-| Eating Disorders and Behaviors | 310 |
-| Obsessive-Compulsive Spectrum Disorders | 274 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 60 | 60 of 429 |
+| Obsessive-Compulsive Spectrum Disorders | 45 | 45 of 429 |
+| Suicide and Self-Harm Studies | 34 | 34 of 429 |
+| Eating Disorders and Behaviors | 33 | 33 of 429 |
+| Posttraumatic Stress Disorder Research | 27 | 27 of 429 |
+| Child and Adolescent Psychosocial and Emotional Development | 22 | 22 of 429 |
+| Digital Mental Health Interventions | 22 | 22 of 429 |
+| Psychotherapy Techniques and Applications | 21 | 21 of 429 |
+| Mindfulness and Compassion Interventions | 19 | 19 of 429 |
+| Sleep and related disorders | 17 | 17 of 429 |
 
 ### Orientation
 
@@ -261,3 +261,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
