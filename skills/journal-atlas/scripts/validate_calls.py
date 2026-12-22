@@ -14,6 +14,9 @@ against a closed schema and refuses what the dataset does not record:
   - a record is "entry-call" exactly when it names an entry, and that entry
     exists under skills/journal-atlas/references/journals/;
   - every record has a source; no address belongs to two records; ids are unique;
+  - every record has a verification status: "entry" exactly when it is linked
+    to an entry, "evidence" with the signals found (known sources and levels
+    only, nothing added to them), or "unverified" with the reason;
   - status is what the deadline gives on the file's own "as_of" date.
 
 Reported as warnings, never as failures, because they come about without
@@ -34,7 +37,7 @@ from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
-from cfp import match, model  # noqa: E402
+from cfp import match, model, verify  # noqa: E402
 from cfp.sources import SOURCES  # noqa: E402
 
 REPO = SCRIPTS.parents[2]
@@ -54,7 +57,19 @@ FORBIDDEN = {"email", "e-mail", "mail", "contact", "contacts", "person", "people
 CALL = {"id": True, "title": True, "kind": True, "class": True, "venue": True, "venue_rule": False,
         "venue_name": True, "organizer": True, "series": True, "deadline": True, "previous_deadlines": False,
         "extended": True, "status": True, "topics": True, "event": False, "official_url": True,
-        "sources": True, "note": False}
+        "verification": True, "sources": True, "note": False}
+VERIFICATION = {"status": True, "reason": False, "matched_by": False, "issn_l": False, "name": False,
+                "publisher": False, "signals": False, "as_of": False}
+# source: (the fields a signal of that source has, the values its level may take)
+SIGNALS = {
+    "openalex": ({"source", "type"}, None),
+    "doaj": ({"source"}, None),
+    "jufo": ({"source", "level"}, ("level", {"0", "1", "2", "3"})),
+    "norwegian-register": ({"source", "level"}, ("level", {"0", "1", "2", "X"})),
+    "cas": ({"source", "zone"}, ("zone", {"1", "2", "3", "4"})),
+    "address": ({"source", "kind", "host", "society"}, ("kind", set(verify.ADDRESS_KINDS))),
+}
+VENUE_ISSN = {"name": True, "issn": True, "why": True}
 SOURCE = {"site": True, "role": True, "url": True, "listing": True, "deadline": True, "first_seen": True,
           "read": True, "venue_name": False}
 EVENT = {"start": False, "end": False, "city": False, "country": False, "mode": False}
@@ -128,6 +143,55 @@ def entry_slugs(journals: Path) -> set[str]:
     return {p.stem for p in journals.rglob("*.md") if p.name != "README.md"}
 
 
+def _verification(value, where, errors, linked: bool | None) -> None:
+    """`linked`: whether the record belongs to an entry (None for a candidate, which never does)."""
+    if not _fields(value, VERIFICATION, where, errors):
+        return
+    status = value.get("status")
+    if status not in verify.STATUSES:
+        errors.append(f"{where}: status '{status}' is not one of {list(verify.STATUSES)}")
+        return
+    if linked is not None and (status == "entry") != linked:
+        errors.append(f"{where}: status is 'entry' exactly when the call belongs to an entry")
+    if status == "entry":
+        if set(value) != {"status"}:
+            errors.append(f"{where}: an 'entry' status carries nothing else; the entry holds the facts")
+        return
+    if status == "unverified":
+        if set(value) != {"status", "reason"} or not isinstance(value.get("reason"), str) or not 0 < len(value["reason"]) <= MAX_NOTE:
+            errors.append(f"{where}: 'unverified' says why in one line (reason) and carries no signal")
+        return
+    signals = value.get("signals")
+    if not isinstance(signals, list) or not signals or "reason" in value:
+        errors.append(f"{where}: 'evidence' lists what was found (signals) and gives no reason")
+        return
+    from_spine = False
+    for k, signal in enumerate(signals):
+        at = f"{where}.signals[{k}]"
+        source = signal.get("source") if isinstance(signal, dict) else None
+        if source not in SIGNALS:
+            errors.append(f"{at}: source '{source}' is not one of {sorted(SIGNALS)}")
+            continue
+        allowed, graded = SIGNALS[source]
+        if not set(signal) <= allowed:
+            errors.append(f"{at}: a '{source}' signal has only {sorted(allowed)}")
+        if graded and signal.get(graded[0]) not in graded[1]:
+            errors.append(f"{at}: {graded[0]} '{signal.get(graded[0])}' is not one of {sorted(graded[1])}")
+        if source == "address" and not isinstance(signal.get("host"), str):
+            errors.append(f"{at}: an address signal names the host")
+        from_spine = from_spine or source != "address"
+    if from_spine:
+        if value.get("matched_by") not in verify.MATCHED_BY:
+            errors.append(f"{where}: matched_by '{value.get('matched_by')}' is not one of {list(verify.MATCHED_BY)}")
+        if not isinstance(value.get("issn_l"), str) or not re.fullmatch(r"\d{4}-\d{3}[\dX]", value["issn_l"]):
+            errors.append(f"{where}: a venue found in the spine gives its ISSN-L")
+        _date(value.get("as_of"), f"{where}.as_of", errors, optional=True)
+    elif set(value) != {"status", "signals"}:
+        errors.append(f"{where}: evidence from the address alone carries the signals and nothing else")
+    for field in ("name", "publisher"):
+        _name(value.get(field), f"{where}.{field}", errors)
+
+
 def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], list[str]]:
     errors: list[str] = []
     warnings: list[str] = []
@@ -181,6 +245,7 @@ def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], li
             errors.append(f"{where}: venue_rule '{call['venue_rule']}' is not one of {sorted(VENUE_RULES)}")
         if venue and "venue_rule" not in call:
             errors.append(f"{where}: a linked call says by which rule (venue_rule)")
+        _verification(call.get("verification"), f"{where}.verification", errors, linked=bool(venue))
 
         deadline = _date(call.get("deadline"), f"{where}.deadline", errors, optional=True)
         if as_of and call.get("status") in model.STATUSES and call["status"] != model.status_of({"deadline": call.get("deadline") if deadline else None}, as_of):
@@ -240,7 +305,7 @@ def validate_candidates(data, slugs: set[str], call_ids: set[str]) -> tuple[list
     _walk(data, "$", errors)
     if not _fields(data, {"generated": True, "note": True, "journals": True, "conference_series": True}, "$", errors):
         return errors, warnings
-    for section, spec in (("journals", {"name": True, "found_by": True, "calls": True}),
+    for section, spec in (("journals", {"name": True, "found_by": True, "calls": True, "verification": False}),
                           ("conference_series", {"name": True, "calls": True})):
         for n, item in enumerate(data.get(section) or []):
             where = f"$.{section}[{n}]"
@@ -254,6 +319,10 @@ def validate_candidates(data, slugs: set[str], call_ids: set[str]) -> tuple[list
                     errors.append(f"{where}.calls[{k}]: '{ref.get('call')}' is not a call in calls.json")
             if not item.get("calls"):
                 errors.append(f"{where}: a candidate names the calls it was read from")
+            if "verification" in item:
+                _verification(item["verification"], f"{where}.verification", errors, linked=None)
+                if isinstance(item["verification"], dict) and item["verification"].get("status") == "entry":
+                    errors.append(f"{where}: a candidate has no entry, so its status is not 'entry'")
     return errors, warnings
 
 
@@ -281,8 +350,17 @@ def validate_sites(data) -> list[str]:
 def validate_overrides(data, slugs: set[str]) -> list[str]:
     errors: list[str] = []
     _walk(data, "$", errors)
-    if not _fields(data, {"calls": False, "same_call": False}, "$", errors):
+    if not _fields(data, {"calls": False, "same_call": False, "venues": False}, "$", errors):
         return errors
+    for n, item in enumerate(data.get("venues") or []):
+        where = f"$.venues[{n}]"
+        if not _fields(item, VENUE_ISSN, where, errors):
+            continue
+        _name(item.get("name"), f"{where}.name", errors)
+        if not verify.issn_key(item.get("issn") if isinstance(item.get("issn"), str) else None):
+            errors.append(f"{where}: issn must be an ISSN (1234-5678)")
+        if not isinstance(item.get("why"), str) or not item["why"].strip() or len(item["why"]) > 300:
+            errors.append(f"{where}: why must say, in at most 300 characters, where the ISSN was read")
     for n, item in enumerate(data.get("calls") or []):
         where = f"$.calls[{n}]"
         if not _fields(item, OVERRIDE, where, errors):
@@ -358,6 +436,7 @@ def validate(data_dir: Path = DATA, journals: Path = JOURNALS, today: dt.date | 
         linked = sum(1 for c in records if c["class"] == "entry-call")
         lines.append(f"{len(records)} calls ({linked} linked to an entry, {len(records) - linked} standalone), "
                      f"{sum(1 for c in records if c['status'] == 'open')} open on {calls['as_of']}")
+        lines.append("verification: " + ", ".join(f"{k} {v}" for k, v in verify.counts(records).items()))
     return failures, lines
 
 
