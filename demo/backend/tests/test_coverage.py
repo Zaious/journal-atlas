@@ -19,8 +19,8 @@ HOME_LOCALE = Path(__file__).resolve().parents[2] / "frontend" / "src" / "locale
 def test_absent_fields_in_the_agreed_order():
     body = main.compute_coverage()
     assert body["absent"] == [
-        "Chemistry, mathematics and the earth sciences", "Law", "Marketing and consumer research",
-        "Nursing science", "Engineering beyond three robotics venues"]
+        "Chemistry, mathematics and the earth sciences", "Law beyond one law-and-technology journal",
+        "Engineering beyond robotics and industrial engineering"]
     assert body["absent_checked"] == "2026-12-22"
 
 
@@ -32,6 +32,17 @@ def test_no_absent_field_has_a_folder_with_entries():
             parts = set((folder + " " + label).lower().replace("/", " ").replace("-", " ").split())
             hits = [w for w in words if any(p.startswith(w) for p in parts)]
             assert not hits, f"{name!r} is listed as absent, but {folder}/ has entries"
+
+
+def test_no_absent_field_has_a_journal_named_after_it():
+    """Marketing and nursing were still listed after their journals had been added:
+    the folders were management/ and medical/, so the test above passed."""
+    slugs = [e.path.stem for e in main.the_corpus().entries]
+    for name, words in main.ABSENT.items():
+        if " beyond " in name:
+            continue
+        hits = [s for s in slugs if any(p.startswith(w) for p in s.split("-") for w in words)]
+        assert not hits, f"{name!r} is listed as absent, but there are {hits}"
 
 
 def test_every_folder_has_a_label():

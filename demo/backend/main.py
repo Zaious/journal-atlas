@@ -1012,15 +1012,13 @@ FIELD_LABELS = {
 # — so it is recorded by hand and dated. The home page prints each with "0
 # entries": three of the first four had been given a directory and entries and
 # were still listed (audit of 2026-12-22). A field listed here must have no
-# directory, and every name needs its Chinese wording in the front end
+# directory and, unless its name says "beyond", no journal named after it, and every name needs its Chinese wording in the front end
 # (ABSENT_ZH in locales/home.tsx); tests/test_coverage.py checks both.
 ABSENT = {
     # the name shown: words that would be in the directory's name if it had one
-    "Chemistry, mathematics and the earth sciences": ("chemistry", "math", "earth", "geoscience", "geology"),
-    "Law": ("law", "legal"),
-    "Marketing and consumer research": ("marketing", "consumer"),
-    "Nursing science": ("nursing",),
-    "Engineering beyond three robotics venues": ("engineering",),
+    "Chemistry, mathematics and the earth sciences": ("chemistry", "mathematics", "earth", "geoscience", "geology"),
+    "Law beyond one law-and-technology journal": ("law", "legal"),
+    "Engineering beyond robotics and industrial engineering": ("engineering",),
 }
 ABSENT_CHECKED = "2026-12-22"
 

@@ -44,10 +44,8 @@ const FIELD_ZH: Record<string, string> = {
 
 const ABSENT_ZH: Record<string, string> = {
   "Chemistry, mathematics and the earth sciences": "化學、數學與地球科學",
-  Law: "法學",
-  "Marketing and consumer research": "行銷與消費者研究",
-  "Nursing science": "護理學",
-  "Engineering beyond three robotics venues": "三個機器人場地以外的工程領域",
+  "Law beyond one law-and-technology journal": "法學（只有一本法律與科技期刊）",
+  "Engineering beyond robotics and industrial engineering": "機器人與工業工程以外的工程領域",
 };
 
 const CORE_LABEL_ZH: Record<string, string> = {
