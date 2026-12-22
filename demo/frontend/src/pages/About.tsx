@@ -117,7 +117,7 @@ export default function About() {
           product, not a service that can be switched off.{" "}
           {coverage ? `${coverage.total} Markdown files` : "Markdown files"} in a Git
           repository under a share-alike licence cannot be taken away from you when
-          one maintainer burns out — which is exactly how OJM ended.
+          a maintainer stops. A hosted service can: OJM went offline in 2022.
         </p>
         <p>
           That is also why the ask is co-maintainers rather than users. A corpus
