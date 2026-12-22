@@ -32,7 +32,7 @@ this folder). When the venue behind a standalone call gets an entry later,
 | `calls.json` | The calls, one record each. Written by `skills/journal-atlas/scripts/collect_calls.py`; never edited by hand. `as_of` is the date of the run that wrote it. |
 | `venue-candidates.json` | Journals and conference series that calls name and that have no entry, each with the calls and addresses it was read from, and for a journal what the ISSN spine holds under that name (`verification`). A list for the editors of the entries; nothing creates an entry from it. |
 | `sources.json` | One row per site: when it was last read, whether it let itself be read, how many calls its lists said they had and how many were read. |
-| `overrides.json` | Corrections by a reviewer, each with its reason (`why`): a link to an entry that the rules missed or got wrong (`venue`), a journal's name (`venue_name`), a kind, a call taken out on request (`remove`), two addresses that are one call (`same_call`), the ISSN of a journal whose name alone does not single it out (`venues`). The only file here that is edited by hand. |
+| `overrides.json` | Corrections by a reviewer, each with its reason (`why`): a link to an entry that the rules missed or got wrong (`venue`), a journal's name (`venue_name`), a kind, a call taken out on request (`remove`), two addresses that are one call (`same_call`), the ISSN of a journal whose name alone does not single it out (`venues`), a page of the host institution that announces the call (`host_page`, with the date it was `read`). The only file here that is edited by hand. |
 
 ## What a record holds
 
@@ -200,6 +200,24 @@ This is the weakest of the checks, and the signal says which it is. It repeats
 what the listing says. Whoever posts a call types the host in, and no page of
 the institution was read to confirm it.
 
+**A page of the host that a reviewer found** settles that. A reviewer searches
+the institution's own site for the event and, where a page there announces it
+(the same event, the same edition), gives the page's address and the date it
+was read in `overrides.json` (`host_page`, `read`, and in `why` what the page
+shows):
+
+| `source` | What the signal says |
+|---|---|
+| `ror`, `basis: "host-page"` | The `page` a reviewer gave is on a host of one institution of the institution list (`domain`). The signal carries the page and the date it was `read` |
+
+A page counts when it names this event, for this edition. A page for another
+year, a page about the series, a news item that only mentions the event, a page
+that could not be read (refused, or empty) and an address that carries a
+person's name do not count, and the record keeps its `listed-host` signal. Not
+finding a page says nothing against an event: many departments do not post
+their conferences. This check is done by hand and is not part of a run; the
+figures below say when it was last done.
+
 ```json
 "verification": {
   "status": "evidence",
@@ -260,8 +278,12 @@ On 2026-12-22, with the spine built on 2026-07-13 and the ROR dump of
 - Of the 222, 17 name a journal found in the spine (13 by name, 4 by name and
   address). 52 rest on the address of the call's own page: 48 on an
   institution's host, 4 on the ending of the domain alone; 10 of the 52 name a
-  journal the spine does not hold or does not single out. 153 rest on the
-  listed host and nothing else.
+  journal the spine does not hold or does not single out. 15 rest on a page of
+  the host that a reviewer found, and 138 on the listed host and nothing else.
+  The host's site was searched by hand for all 153 of these on 2026-12-23: a
+  page was accepted for 15 and set aside for 4 (one refused reading, one came
+  back empty, one was a news item, one address carried a person's name);
+  nothing was found for 134, on 3 of which the site refused reading.
 - Of the 137, 34 name a journal (30 names the spine does not hold, 2 one-word
   names, 2 names shared by two journals) and 103 name none. Of those 103, 80
   have an address that showed nothing (a site of the event's own, a society, a
@@ -281,7 +303,8 @@ page:
   match on the name only, apart from the journals found by ISSN or by name and
   address;
 - a record whose only signals are `ror` signals on the basis `listed-host` is
-  labelled as "host as named on the listing".
+  labelled as "host as named on the listing". A record with a `host-page`
+  signal is not: a page of the institution was read.
 
 The website does not show calls yet; this is the rule for when it does.
 
@@ -291,7 +314,8 @@ built locally: the spine is about 250 MB
 list is about 5 MB, written by `build_institutions.py` in the same folder from
 a ROR dump that was downloaded by hand. A run of `collect_calls.py` on a machine
 that has them (`--spine`, `--institutions`; by default both are looked for in
-`skills/journal-atlas/scripts/spine/`) checks every record again. A run without
+`skills/journal-atlas/scripts/spine/`) checks every record again, the pages in
+`overrides.json` included. A run without
 one of them keeps what that list gave on an earlier run, for as long as the
 record still names the same journal, address and host, and claims nothing new:
 a new journal call gets the reason "the spine was not available", and a new
