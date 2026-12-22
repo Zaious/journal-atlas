@@ -168,7 +168,7 @@ def test_commands_are_where_claude_code_looks():
 
 def test_the_absent_journal_of_the_evals_is_still_absent():
     titles = [p.read_text(encoding="utf-8")[:300].lower() for p in (SKILL / "references" / "journals").rglob("*.md")]
-    assert titles and not any("# journal of consumer research\n" in t for t in titles)
+    assert titles and not any("# journal of retailing\n" in t for t in titles)
 
 
 def test_the_report_line_of_the_interview_passes_the_lint():
