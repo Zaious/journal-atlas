@@ -488,6 +488,8 @@ def describe_length_limit(journal: dict[str, Any]) -> Optional[str]:
 _OTHER_UNIT = re.compile(
     r"\s*(?:(?:[-–—]|to\b)\s*[\d,]+\s*)?(?:(?:double|single)[- ]spaced\s+|(?:printed|journal|manuscript|A4)\s+)*"
     r"(?:pages?|pp\.?|figures?|tables?|references|Chinese\s+characters?|char(?:acter)?s?|signs?)\b", re.IGNORECASE)
+_LIMIT_OF_PAGES = re.compile(
+    r"\d\s+(?:(?:double|single)[- ]spaced\s+|(?:manuscript|journal|printed)\s+)*pages\b", re.IGNORECASE)
 _NO_LENGTH_LIMIT = re.compile(
     r"no (?:strict|explicit|formal|hard)\b|not specified|unlimited|"
     r"no (?:word|page|length)(?: or (?:word|page))? (?:count )?limits?", re.IGNORECASE)
@@ -557,6 +559,13 @@ def _extract_word_limit(content: str) -> Optional[int]:
     # something else ("... No limit is stated for Book Reviews").
     no_limit = _NO_LENGTH_LIMIT.search(cell)
     if no_limit and not (worded and worded[0].start() < no_limit.start()):
+        return None
+
+    # "Research Articles at most 50 double-spaced pages; Research Reports less
+    # than 4,000 words": the main article type, named first, is limited in
+    # pages, and the words are another type's.
+    first = re.split(r"[;.]\s", cell)[0]
+    if worded and _LIMIT_OF_PAGES.search(first) and worded[0].start() > len(first):
         return None
 
     # When any figure is labelled as words, unlabelled ones count only if they
@@ -888,6 +897,8 @@ _NOT_ABOUT_THE_AUTHORS_TEXT = re.compile(
 # The venue does not take text that an AI tool wrote, whether disclosed or not.
 _AI_TEXT_BANNED = re.compile(
     r"may not be used to (?:create, )?(?:draft|write|generate)[^.;]{0,30}\bany part|"
+    r"AI may not (?:write or draft major intellectual parts|"
+    r"generate (?:substantive content|submission content|theories, arguments))|"
     r"writing with (?:LLMs|large language models|generative AI)[^.;]{0,50}\bnot allowed|"
     r"using (?:generative )?AI to (?:author|write) (?:articles|original text) is not permitted|"
     r"prohibited:[^.]{0,120}\b(?:producing written text|write main text)|"
@@ -907,6 +918,8 @@ _AI_TEXT_LIMITED = re.compile(
     r"(?:without|not) (?:rigorous|proper) revision|without rigorous|unrevised AI|raw AI output|"
     r"may not be used to draft papers[^.;]{0,80}from a prompt|substantial portions of (?:the )?text|substitutive AI writing|write entire manuscripts|writing a first draft|"
     r"generating (?:primary manuscript text|manuscript sections)|AI-generated text[^.;]{0,60}not allowed unless|"
+    r"substantially written by generative AI|text is mostly made by AI|"
+    r"text, figures or images made by AI tools cannot be used without|"
     r"text produced by AI[^.;]{0,120}unless|to write the literature review|"
     r"writing (?:the )?results or (?:discussion|interpretations)|"
     r"\b(?:only|solely) (?:to|for) (?:improv\w+|correct\w+|polish\w*) (?:the |their )?(?:language|readability|English)", re.IGNORECASE)

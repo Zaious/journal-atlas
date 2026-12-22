@@ -382,12 +382,17 @@ def test_similar_journals_share_a_topic(corpus, target):
 @pytest.mark.parametrize("cell,limit", [
     ("At least 5,000 words; no maximum found", None),
     ("Research articles: limit given in pages, 50 double-spaced; Methods Articles 3,000-4,000 words", None),
+    ("Research Articles at most 50 double-spaced pages; Research Reports less than 4,000 words", None),
+    ("Regular: 40 double-spaced pages. Frontiers: 6,000 words, stringently enforced", None),
+    ("About 30 pages (8,000 words); Short Communications at most 15 pages", 8000),
     ("At most 9,000 words; most articles run to at least 5,000 words", 9000)])
 def test_a_minimum_is_not_a_limit(cell, limit):
     assert fit_score._extract_word_limit(f"| **Word limit** | {cell} |") == limit
 
 
 @pytest.mark.parametrize("summary", [
+    "AI may not write or draft major intellectual parts of the manuscript, such as arguments",
+    "Shared policy: AI may not generate substantive content, which includes arguments",
     "using generative AI to author articles is not permitted.",
     "Using AI to write original text is not permitted; editing is allowed if disclosed"])
 def test_two_more_wordings_of_a_ban(summary):

@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | Yes: the journal follows the guidelines of the Academy of International Business and adds rules of its own ([source](https://link.springer.com/journal/41267/submission-guidelines), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal rule: AI may help with bounded tasks such as language polishing, translation of text the authors wrote, or drafting code the authors then validate. It may not generate theories, arguments, findings, citations or conclusions, and should not be used for idea generation. Every submission needs an AI use disclosure; proofreading needs a brief statement, other uses a substantive description of what, when and how the output was checked. Made-up references or incomplete disclosure are grounds for rejection ([source](https://link.springer.com/journal/41267/submission-guidelines), read 2026-12-22) |
+| **Summary** | Journal rule: AI may help with bounded tasks such as language polishing, translation of text the authors wrote, or drafting code the authors then validate. AI may not generate theories, arguments, findings, citations or conclusions, and should not be used for idea generation. Every submission needs an AI use disclosure; proofreading needs a brief statement, other uses a substantive description of what, when and how the output was checked. Made-up references or incomplete disclosure are grounds for rejection ([source](https://link.springer.com/journal/41267/submission-guidelines), read 2026-12-22) |
 | **Source URL** | https://link.springer.com/journal/41267/submission-guidelines |
 
 ### Preprint Policy
