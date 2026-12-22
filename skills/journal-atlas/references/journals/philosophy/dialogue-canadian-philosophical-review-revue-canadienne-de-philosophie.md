@@ -8,6 +8,7 @@
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Publication status:** Paused — new English submissions, until the manuscripts already received are processed (no date given); French submissions are open, and invited revisions are still accepted ([source](https://www.cambridge.org/core/journals/dialogue-canadian-philosophical-review-revue-canadienne-de-philosophie), read 2026-12-22).
 
 ---
 
@@ -151,7 +152,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** As of the 2026-07-13 check, the journal's own submission page states it has TEMPORARILY STOPPED ACCEPTING NEW ENGLISH SUBMISSIONS (backlog clearance) and is actively encouraging French submissions instead; authors already invited to revise a manuscript may still submit revisions via the 'Manuscripts with Decisions' portal. This is a critical, time-sensitive positioning fact for AI-research.
+**Current positioning (what the journal accepts now):** The journal publishes in English and French. Its home page says that it has temporarily stopped accepting new English submissions until the manuscripts already received are processed, and that French submissions are encouraged (read 2026-12-22; the notice was already there on 2026-07-13); authors already invited to revise a manuscript may still submit revisions via the 'Manuscripts with Decisions' portal.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic philosophy (traditional focus, per general reputation), philosophy engaging with Canadian political/social/cultural themes (per Vol. 65 Iss. 1 special issue 'Envisioning Canada': national identity, patriotism, Indigenous politics, language policy, philosophy of religion/pluralism, aesthetics/philosophy of music), critical notices and book symposia responding to recent monographs, bilingual/French-language philosophy papers (currently prioritized due to submission backlog)
 
@@ -249,4 +250,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, time to first decision, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. Publication status added: new English submissions are paused, French ones are open; the submission languages are unchanged. | @Zaious (AI-assisted) |
