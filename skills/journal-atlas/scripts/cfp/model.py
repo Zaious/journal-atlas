@@ -360,7 +360,7 @@ class Dataset:
 
 FIELD_ORDER = ("id", "title", "kind", "class", "venue", "venue_rule", "venue_name", "organizer", "series",
                "deadline", "previous_deadlines", "extended", "status", "topics", "event", "official_url",
-               "sources", "note")
+               "verification", "sources", "note")
 
 
 def ordered(record: dict) -> dict:

@@ -35,26 +35,43 @@ Everything else follows from it:
 
 - Do not fill a field from what you remember about a venue. If you did not
   read it on a page you can link, it is a blank.
-- A blank is a correct result. Write why it is blank (`page not found`,
-  `the guidelines do not say`, `SciRev returned 0 reviews`).
+- A blank is a correct result. A field nobody has researched yet stays
+  `*(pending)*`, as in the template. A field you researched and could not fill
+  says what you checked (`page not found`, `the guidelines do not say`,
+  `no reviews on the review-sharing site`).
 - Store the fact in your own words with its link and the date you read it. Do
   not paste policy text, announcements, forum posts or abstracts.
 - A subjective claim (reviewer culture, how a venue treats a sensitive topic)
   needs a source like any other. Describe; do not judge.
 - If a site refuses automated reading (HTTP 401, 403 or 429, a challenge page,
   a captcha), stop for that site. Use another public source or leave the blank.
-  Do not switch tools to get past the refusal.
-- No Impact Factor figures and no third-party email addresses in an entry. The
-  content check rejects both.
+  Do not switch to a headless browser, an archived copy or any other tool to
+  get past the refusal. A data API that answers 429 because a daily allowance
+  is used up is a different case: wait for the reset it states, and send no
+  further requests until then.
+- No Impact Factor figure, JCR quartile or JCR rank in an entry, and no
+  third-party email address. The template keeps its Impact Factor rows for a
+  link to the publisher's page; the content check rejects a number there.
 - A first-hand report records what a person says happened to their own
   submission or review, with their consent. Never write one from inference.
-- The tier in an entry's banner says how far the evidence was checked. No tier
-  means a person verified the entry. Do not raise a tier without doing what
-  the [tier system](README.md#tier-system) asks for it.
-- Scripts send no email address and no personal name in any request.
+- The tier in an entry's banner says how far the evidence was checked. None of
+  the tiers means that a person verified the entry. The
+  [tier system](README.md#tier-system) lists the tiers and what each asks for;
+  do not raise one without doing that.
+- Scripts send no email address and no personal name in any request. Getting
+  an API key is something the person does; a script only ever sends the key.
 
-The full method for researching a venue is
+Words used above and in the entries (soft metadata, tier, banner, first-hand
+report, signal quality) are explained in the README's
+[tier system](README.md#tier-system), in
+[TEMPLATE.md](skills/journal-atlas/TEMPLATE.md) and in the
+[glossary](skills/journal-atlas/references/glossary.md).
+
+The method used to research the first batches is
 [docs/workorders/WO2_SOFT_METADATA_BATCH.md](docs/workorders/WO2_SOFT_METADATA_BATCH.md).
+It is a record of that work as well as a method: it names sources that need
+an account, and it allowed a headless browser as a fallback for one
+publisher. Where it differs from this file, follow this file.
 
 ## Where things are
 
@@ -81,12 +98,30 @@ python scripts/import_openalex.py --issn <ISSN> --field <field>
 python scripts/validate_structure.py references/journals/<field>/<file>.md
 ```
 
+`<field>` is one of the folder names under `references/journals/`;
+`import_openalex.py --help` lists them, and takes `--name` when you have no
+ISSN. The importer reads OpenAlex and fills identity, metrics and topics. If
+OpenAlex answers 429, the keyless daily allowance for your network address is
+used up: wait for the reset, or have the person set `OPENALEX_API_KEY`. You can
+also copy `TEMPLATE.md` by hand and research the rest first, but an entry
+without the importer's topic table has no topic evidence and is listed apart
+from the ranked results, so run the importer before you call the entry done.
+
 Then research the policy, format and soft-metadata sections from the venue's
-own pages, following the rule above. File names are lowercase kebab-case, full
-title, no leading article ([CONTRIBUTING.md](CONTRIBUTING.md#adding-a-new-journal)).
-When the entries are done, rebuild the two word lists made from them:
-`python scripts/build_topic_words.py` and
-`python ../../demo/backend/build_method_vocabulary.py`.
+own pages, following the rule above. For the header, the tier banner, the
+`Maintainer` line and the Changelog row, copy the shape of a recent entry in
+the same field and put your own handle in. File names are lowercase
+kebab-case, full title, no leading article
+([CONTRIBUTING.md](CONTRIBUTING.md#adding-a-new-journal)).
+
+When the entries are done, three things must be regenerated, or the checks
+below fail:
+
+```bash
+python scripts/build_topic_words.py                      # reads OpenAlex, so it needs the network
+python ../../demo/backend/build_method_vocabulary.py
+python scripts/sync_counts.py                            # rewrites the marked counts in the documents
+```
 
 **Update a venue.** Edit the file, add a Changelog row, and change
 `Last verified` only if you read the official pages again.
@@ -113,7 +148,8 @@ in your copy and run your own corpus.
 
 ## Before you open a pull request
 
-Run what CI runs, from the repository's root:
+Run what CI runs, from the repository's root. The commands are written for a
+POSIX shell; on Windows use Git Bash.
 
 ```bash
 (cd skills/journal-atlas && python scripts/validate_structure.py)
@@ -138,8 +174,8 @@ not cause, say so; do not loosen the check to get past it.
 The entries, the skill and the scripts work from a clone with Python 3.10 or
 later. The importers need `pip install -r skills/journal-atlas/scripts/requirements.txt`,
 and the tests need `requirements-dev.txt` from the same folder.
-OpenAlex works without a key, and `OPENALEX_API_KEY` raises the daily
-allowance.
+OpenAlex works without a key until the daily allowance for a network address
+is used up; `OPENALEX_API_KEY` gives a larger one.
 
 The web demonstration needs your own model API key and your own hosting; the
 steps are in [demo/DEPLOY.md](demo/DEPLOY.md). Keys live in `demo/backend/.env`,

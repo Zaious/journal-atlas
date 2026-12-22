@@ -537,8 +537,11 @@ def _run(tmp_path, journals, monkeypatch, sites, *args, today="2026-12-22"):
     monkeypatch.setattr(collect_calls, "SOURCES", sites)
     monkeypatch.setattr(validate_calls, "SOURCES", sites)
     data = tmp_path / "calls"
+    # no spine and no society registry unless the test names them: a built spine on this machine changes nothing here
+    where = [] if "--spine" in args else ["--spine", str(tmp_path / "no-spine.db")]
+    where += [] if "--societies" in args else ["--societies", str(tmp_path / "no-societies")]
     code = collect_calls.main(["--dir", str(data), "--journals", str(journals), "--cache-dir", str(tmp_path / "cache"),
-                               "--today", today, *args])
+                               "--today", today, *where, *args])
     assert code == 0
     load = lambda name: json.loads((data / name).read_text(encoding="utf-8"))  # noqa: E731
     return data, load
