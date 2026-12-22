@@ -17,7 +17,7 @@
 
 *用一篇範例論文實際跑出來的篩選結果（語料版本 `jcdl2026-59-gcd10978`，2026-11-25）。長條表示這個分數有多少比例有實際資料可依據。*
 
-**一個開放的知識庫，收錄那些決定投稿能否撐過審查、卻沒有任何期刊索引會記錄的資訊——以及讀取這些資訊的 agent skill。**
+**一個開放的知識庫，收錄那些決定投稿能否撐過審查、卻沒有任何期刊索引會記錄的資訊；讀取它的 agent skill 跨出版社推薦投稿去處，並說明每個分數有多少資料可依據。它不由任何出版社經營，任何人都可以分叉（fork）一份帶走。**
 
 實際被嚴格執行的字數上限、作者付不起的費用、沒人提起的倫理審查要求、審稿人群怎麼看待你的方法：這些就是學術期刊的**軟性元資料（soft metadata）**。以主題比對為主的推薦工具看不到它，語言模型則會用流暢的猜測填補空缺。在這裡，AI 依一條規則完成第一輪蒐集——有來源 URL 的事實，或附上原因的空白——每個 entry 帶有一個 Tier，標示它的證據被查核到什麼程度；投過稿或審過稿的人，可以確認、修正或補上只有他們才知道的事（`/journal-atlas:ja-validate`）。它以三種形式提供：Claude Code 的 plugin、claude.ai 的 skill，以及給 ChatGPT 用的一組檔案。
 
@@ -154,6 +154,8 @@ ChatGPT 會讀條目，但不會執行評分程式，所以它給的順序是模
 在 GitHub 上瀏覽 [`skills/journal-atlas/references/journals/`](skills/journal-atlas/references/journals/)。每個期刊就是一份可讀的 Markdown 頁。不需要 AI。
 
 編輯委員會（試行，20 種期刊與會議）：依各刊自己的頁面列出誰在哪個編委會，並附跨刊索引，見 [`data/editorial-boards/`](data/editorial-boards/)。
+
+徵稿（第一版，哲學）：開放中的特刊、研討會場次、工作坊與獎項，只記事實與來源網址，與條目分開存放，見 [`data/calls-for-papers/`](data/calls-for-papers/)。
 
 不熟 SSCI、JCR 分區、APC、鑽石開放取用這些名詞？請看[名詞解釋](skills/journal-atlas/references/glossary.zh-Hant.md)。
 
@@ -397,6 +399,8 @@ Journal Atlas 跟以下工具搭配良好 —— 每個工具回答不同問題�
 
 Journal Atlas 立基於 20 年期刊推薦器的傳統，從 JANE（2007）到 B!SON；特別感謝 Mark E. Eaton 的 [Open Journal Matcher](https://github.com/MarkEEaton/open-journal-matcher)，它在 2022 年下線時邀請後人接手。
 這些系統、本專案欠 OJM 的，以及 Journal Atlas 加進譜系的三件事，見 [docs/zh-Hant/LINEAGE.md](docs/zh-Hant/LINEAGE.md)。
+
+用圖書館的話來說，這份工作分成兩半：技術服務建立館藏（採訪、編目、權威控制），讀者服務依館藏回答一個人的問題。Journal Atlas 也是這樣組織的，兩項工作都由 AI 在維護者的指示下擔任：依「有出處，或寫明原因的空白」這條規則撰寫條目，再依條目回答投稿人。它的營運獨立於任何出版社。逐項對照見 [docs/zh-Hant/LINEAGE.md](docs/zh-Hant/LINEAGE.md#用圖書館的話來說)。
 
 我們跟 B!SON 互補，不競爭。用 B!SON 發現候選 OA 期刊，再讀 Journal Atlas 該期刊頁面，了解投稿*實際上*會碰到什麼。完整資料來源與參考資料見 [INSPIRATION.md](INSPIRATION.md)。
 

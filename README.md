@@ -17,7 +17,7 @@ same knowledge base and the same scoring code as the skill below.
 
 *A real screening run on an example paper (corpus `jcdl2026-59-gcd10978`, 2026-11-25). The bar shows how much of the score had actual data behind it.*
 
-**An open knowledge base of what decides whether a submission survives — the part no journal index records — and the agent skill that reads it.**
+**An open knowledge base of what decides whether a submission survives — the part no journal index records — with an agent skill that recommends venues from it across publishers and reports how much evidence each score rests on. No publisher runs it, and anyone can fork it.**
 
 Word limits that are actually enforced, fees an author cannot pay, an ethics approval nobody mentions, how a reviewer pool treats your method: the **soft metadata** of academic journals. Topic-matching recommenders cannot see it, and a language model fills the gap with fluent guesses. Here an AI does the first pass under one rule — a fact with a source URL, or a blank with a recorded reason — each entry carries a tier saying how far its evidence has been checked, and people who have submitted or reviewed can confirm, correct or add what only they know (`/journal-atlas:ja-validate`). It ships as a plugin for Claude Code, a skill for claude.ai and a set of files for ChatGPT.
 
@@ -160,6 +160,8 @@ ChatGPT reads the entries but does not run the scoring script, so its order is t
 Browse [`skills/journal-atlas/references/journals/`](skills/journal-atlas/references/journals/) on GitHub. Every journal is a readable Markdown page. No AI required.
 
 Editorial boards (pilot, 20 venues): who sits on which board, as each venue's own page lists it, with a cross-board index, in [`data/editorial-boards/`](data/editorial-boards/).
+
+Calls for papers (first version, philosophy): open special issues, conference rounds, workshops and prizes as facts with their source address, kept apart from the entries, in [`data/calls-for-papers/`](data/calls-for-papers/).
 
 New to terms like SSCI, JCR quartiles, APC or diamond open access? See the [glossary](skills/journal-atlas/references/glossary.md).
 
@@ -415,6 +417,8 @@ A typical workflow combines several:
 
 Journal Atlas stands on a 20-year tradition of journal recommenders, from JANE (2007) to B!SON, and owes a particular debt to Mark E. Eaton's [Open Journal Matcher](https://github.com/MarkEEaton/open-journal-matcher), taken offline in 2022 with an invitation for someone to pick up where it left off.
 The systems, what this project owes OJM, and what it adds: [docs/LINEAGE.md](docs/LINEAGE.md).
+
+In library terms the work splits in two: technical services build the collection (acquire, catalogue, keep authority), and reader services answer a person's question from it. Journal Atlas is organised the same way, and an AI does both jobs under the maintainer's direction: it writes entries under the source-or-blank rule, and it answers an author from them. It is run independently of any publisher. The correspondences are listed in [docs/LINEAGE.md](docs/LINEAGE.md#in-library-terms).
 
 We are complementary to B!SON, not competing. Use B!SON to discover candidate OA journals, then read their Journal Atlas pages to understand what submission *actually* involves. See [INSPIRATION.md](INSPIRATION.md) for the full data sources and reference materials.
 

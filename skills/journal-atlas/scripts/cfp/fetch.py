@@ -1,0 +1,164 @@
+"""The reader every parser uses.
+
+It asks robots.txt first, waits between requests, keeps what it read in a
+cache outside the repository, and stops when a site refuses automated reading.
+A refusal (HTTP 401, 403, 429, a challenge page, a captcha) is final for that
+site in this run: there is no retry with another client, no headless browser
+and no archived copy. The site is recorded as not readable and the run goes on
+to the next one.
+
+Standard library only. The User-Agent names the scripts and nothing else: no
+e-mail address and no person's name.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import urllib.robotparser
+from pathlib import Path
+from typing import Callable
+
+USER_AGENT = "journal-atlas-scripts"
+DEFAULT_DELAY = 5.0  # seconds between two requests
+MIN_DELAY = 3.0      # --delay cannot go below this
+DEFAULT_CACHE = Path.home() / ".cache" / "journal-atlas" / "calls"
+
+REFUSAL_STATUS = {401, 403, 407, 429, 451}
+# A challenge page says so in its title, or carries the challenge script.
+CHALLENGE_TITLES = ("just a moment", "attention required", "access denied", "captcha", "robot check",
+                    "are you a robot", "pardon our interruption", "security check", "verify you are human")
+CHALLENGE_SCRIPTS = ("cf-chl-", "/cdn-cgi/challenge-platform/", "captcha-delivery.com", "_incapsula_resource")
+
+
+class Refused(Exception):
+    """The site does not let this reader in. Never worked around."""
+
+    def __init__(self, url: str, reason: str, status: int | None = None):
+        super().__init__(f"{url}: {reason}")
+        self.url, self.reason, self.status = url, reason, status
+
+
+class FetchError(Exception):
+    """The page could not be read for another reason (not found, server error, network)."""
+
+
+def http_get(url: str) -> tuple[int, str]:
+    """(status, text). Sends nothing but the User-Agent and Accept headers."""
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,*/*;q=0.5"})
+    try:
+        with urllib.request.urlopen(request, timeout=60) as r:
+            return r.status, r.read().decode(r.headers.get_content_charset() or "utf-8", "replace")
+    except urllib.error.HTTPError as exc:
+        return exc.code, exc.read().decode("utf-8", "replace")
+    except OSError as exc:  # URLError, timeouts
+        raise FetchError(f"{url}: {exc}") from None
+
+
+def looks_like_challenge(text: str) -> bool:
+    """A page that is a challenge and not the page asked for."""
+    head = text[:20000].lower()
+    title = re.search(r"<title[^>]*>(.*?)</title>", head, re.S)
+    if title and any(mark in title.group(1) for mark in CHALLENGE_TITLES):
+        return True
+    return any(mark in head for mark in CHALLENGE_SCRIPTS)
+
+
+class Fetcher:
+    def __init__(self, cache_dir: Path | None = DEFAULT_CACHE, delay: float = DEFAULT_DELAY, offline: bool = False,
+                 transport: Callable[[str], tuple[int, str]] = http_get,
+                 sleep: Callable[[float], None] = time.sleep, clock: Callable[[], float] = time.monotonic,
+                 now: Callable[[], dt.datetime] = lambda: dt.datetime.now(dt.timezone.utc)):
+        self.cache_dir = cache_dir
+        self.delay = max(delay, MIN_DELAY)
+        self.offline = offline
+        self.transport, self.sleep, self.clock, self.now = transport, sleep, clock, now
+        self.requests = 0      # network requests made
+        self.from_cache = 0    # pages served from the cache
+        self._last: float | None = None
+        self._robots: dict[str, urllib.robotparser.RobotFileParser] = {}
+
+    # ---------- cache ----------
+
+    def _cache_file(self, url: str) -> Path | None:
+        if self.cache_dir is None:
+            return None
+        return self.cache_dir / (hashlib.sha256(url.encode()).hexdigest()[:32] + ".json")
+
+    def _cached(self, url: str, max_age_days: float | None) -> str | None:
+        path = self._cache_file(url)
+        if path is None or not path.is_file():
+            return None
+        try:
+            saved = json.loads(path.read_text(encoding="utf-8"))
+            age = self.now() - dt.datetime.fromisoformat(saved["fetched"])
+        except (ValueError, KeyError):
+            return None
+        if self.offline or max_age_days is None or age <= dt.timedelta(days=max_age_days):
+            return saved["text"]
+        return None
+
+    def _store(self, url: str, text: str) -> None:
+        path = self._cache_file(url)
+        if path is None:
+            return
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"url": url, "fetched": self.now().isoformat(), "text": text}), encoding="utf-8")
+
+    # ---------- network ----------
+
+    def _request(self, url: str) -> tuple[int, str]:
+        if self.offline:
+            raise FetchError(f"{url}: not in the cache, and --offline was given")
+        if self._last is not None:
+            wait = self.delay - (self.clock() - self._last)
+            if wait > 0:
+                self.sleep(wait)
+        try:
+            return self.transport(url)
+        finally:
+            self._last = self.clock()
+            self.requests += 1
+
+    def _allowed(self, url: str) -> bool:
+        parts = urllib.parse.urlsplit(url)
+        host = f"{parts.scheme}://{parts.netloc}"
+        if host not in self._robots:
+            robots_url = host + "/robots.txt"
+            rules = urllib.robotparser.RobotFileParser()
+            text = self._cached(robots_url, 1.0)
+            if text is None:
+                status, body = self._request(robots_url)
+                if status in REFUSAL_STATUS or (status == 200 and looks_like_challenge(body)):
+                    raise Refused(robots_url, f"robots.txt answered HTTP {status}", status)
+                if status >= 500:
+                    raise FetchError(f"{robots_url}: HTTP {status}")
+                text = body if status == 200 else ""  # no robots.txt: nothing is disallowed
+                self._store(robots_url, text)
+            rules.parse(text.splitlines())
+            self._robots[host] = rules
+        return self._robots[host].can_fetch(USER_AGENT, url)
+
+    def get(self, url: str, max_age_days: float | None = 1.0) -> str:
+        """The page's text. `max_age_days` is how old a cached copy may be;
+        None takes any cached copy, 0 always asks the site."""
+        text = self._cached(url, max_age_days)
+        if text is not None:
+            self.from_cache += 1
+            return text
+        if not self._allowed(url):
+            raise Refused(url, "disallowed by robots.txt")
+        status, body = self._request(url)
+        if status in REFUSAL_STATUS:
+            raise Refused(url, f"HTTP {status}", status)
+        if looks_like_challenge(body):
+            raise Refused(url, f"challenge page (HTTP {status})", status)
+        if status != 200:
+            raise FetchError(f"{url}: HTTP {status}")
+        self._store(url, body)
+        return body

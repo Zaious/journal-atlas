@@ -23,7 +23,29 @@ This project owes particular intellectual debt to **Mark E. Eaton's Open Journal
 
 **Journal Atlas is one response to that invitation.**
 
-Eaton's companion paper [*On the ethics of working with library technology*](https://academicworks.cuny.edu/kb_pubs/261) introduced the concept of **"pervious technology"** — tools that users can reach into, tinker with, and adapt. Journal Atlas extends this idea: where OJM was pervious at the code layer, Journal Atlas is pervious at the data layer. The knowledge itself is the product, not a service that can be turned off when one maintainer burns out.
+Eaton's companion paper [*On the ethics of working with library technology*](https://academicworks.cuny.edu/kb_pubs/261) introduced the concept of **"pervious technology"** — tools that users can reach into, tinker with, and adapt. Journal Atlas extends this idea: where OJM was pervious at the code layer, Journal Atlas is pervious at the data layer. The knowledge itself is the product, not a hosted service that ends when its maintainer stops.
+
+## In Library Terms
+
+Open Journal Matcher was built by a librarian, and library practice has names
+for the two halves of this project. Technical services build the collection:
+acquire, catalogue, keep authority. Reader services answer a person's question
+from it. Journal Atlas is organised the same way, and an AI does both jobs
+under the maintainer's direction.
+
+| Library practice | In Journal Atlas |
+|---|---|
+| Reference interview | The skill asks about the paper before it recommends anything ([SKILL.md](../skills/journal-atlas/SKILL.md), step 1) |
+| Catalogue record, with its source | One entry per venue; every fact carries a source link, and every entry a tier saying how far its evidence was checked |
+| "Not known" in a record | A blank with a recorded reason, never a guess |
+| Authority control | In part: an ISSN-keyed spine joins the same journal across sources ([spine/](../skills/journal-atlas/scripts/spine/)) |
+| Correcting a record | The [dispute process](GOVERNANCE.md) and its `Disputed` marker |
+
+This describes how the work is divided. It does not claim a librarian's
+judgment: no tier means that a person verified an entry, and the README says so
+where it explains the [tiers](../README.md#tier-system). The project is run
+independently of any publisher, and anyone may fork the entries and the code
+under their licences.
 
 ## What Journal Atlas Adds
 
