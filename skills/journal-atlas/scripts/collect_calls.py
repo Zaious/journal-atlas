@@ -206,6 +206,7 @@ def summary(records: list[dict], stats: dict, sites: list[dict], cands: dict, fe
     rests = Counter(verify.rests_on(r.get("verification") or {}) for r in records)
     lines.append("verification: " + ", ".join(f"{k} {v}" for k, v in verify.counts(records).items()) +
                  f" (the evidence rests on: the spine {rests['spine']}, the call's own address {rests['address']}, "
+                 f"a page of the host that a reviewer found {rests['host-page']}, "
                  f"the host its listing names and nothing else {rests['listing']})")
     venue_kind = [r for r in records if r["kind"] in VENUE_KINDS]
     lines.append(f"not found: deadline {sum(1 for r in records if not r['deadline'])}/{len(records)}; "
@@ -254,8 +255,15 @@ def main(argv: list[str] | None = None) -> int:
     link(records, entries, overrides)
     spine = verify.Spine.open(args.spine)
     institutions = verify.Institutions.open(args.institutions)
+    pages = {o["url"]: {"page": o["host_page"], "read": o.get("read")} for o in overrides.get("calls", []) if o.get("host_page")}
+    host_pages = {r["id"]: pages[s["url"]] for r in records for s in r["sources"] if s["url"] in pages}
     verify.verify(records, spine, verify.load_societies(args.societies),
-                  {model.name_key(v["name"]): v["issn"] for v in overrides.get("venues", [])}, institutions)
+                  {model.name_key(v["name"]): v["issn"] for v in overrides.get("venues", [])}, institutions, host_pages)
+    if institutions:
+        for record in records:
+            if record["id"] in host_pages and not any(
+                    s.get("basis") == "host-page" for s in record["verification"].get("signals", [])):
+                print(f"host page not on a host of the institution list, no signal: {record['id']} {host_pages[record['id']]['page']}")
     cands = candidates(records, entries)
 
     for line in summary(records, dataset.stats, sites, cands, fetcher):

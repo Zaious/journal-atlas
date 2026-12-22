@@ -380,7 +380,7 @@ def test_the_institution_list_through_the_command(tmp_path, journals, monkeypatc
     where = [*_spine_path(spine), "--institutions", str(institutions.path)]
     data, load = _run(tmp_path, journals, monkeypatch, sites, *where)
     printed = capsys.readouterr().out
-    assert "the spine 2, the call's own address 2, the host its listing names and nothing else 1" in printed
+    assert "the spine 2, the call's own address 2, a page of the host that a reviewer found 0, the host its listing names and nothing else 1" in printed
     assert "institution list: " in printed and "ROR release 2026-12-14" in printed
     calls = {c["id"]: c["verification"] for c in load("calls.json")["calls"]}
     assert [s["basis"] for s in calls["philevents-301"]["signals"]] == ["address"]
@@ -396,6 +396,54 @@ def test_the_institution_list_through_the_command(tmp_path, journals, monkeypatc
     _run(tmp_path, journals, monkeypatch, sites, "--no-read")
     assert "institution signals are kept as they were" in capsys.readouterr().out
     assert (data / "calls.json").read_text(encoding="utf-8") == before
+
+
+def test_a_page_of_the_host_that_a_reviewer_found(tmp_path, journals, monkeypatch, institutions, capsys):  # noqa: F811
+    rows = [L(url=HOME + "/event/show/302", title="CFP: Colloquium on Hesitation", deadline=dt.date(2027, 3, 2),
+              organizer="Department of Doubt, Riverton College"),
+            L(url=HOME + "/event/show/303", title="CFP: Symposium on Second Thoughts", deadline=dt.date(2027, 3, 3),
+              organizer="University of Somewhere")]
+    sites = {"philevents": _fake_site(rows=rows)}
+    where = ["--institutions", str(institutions.path)]
+    data, load = _run(tmp_path, journals, monkeypatch, sites, *where)
+    assert {verify.rests_on(c["verification"]) for c in load("calls.json")["calls"]} == {"listing"}
+
+    (data / "overrides.json").write_text(json.dumps({"calls": [
+        {"url": HOME + "/event/show/302", "host_page": "https://riverton.pages.example/events/hesitation", "read": "2026-12-23",
+         "why": "The college's events page lists the colloquium under this title for March 2027."},
+        {"url": HOME + "/event/show/303", "host_page": "https://a-workshop.example.com/second-thoughts", "read": "2026-12-23",
+         "why": "A page that names the symposium, on a site that is not the university's."}]}), encoding="utf-8")
+    capsys.readouterr()
+    _run(tmp_path, journals, monkeypatch, sites, "--no-read", *where)
+    printed = capsys.readouterr().out
+    assert "a page of the host that a reviewer found 1," in printed
+    assert "host page not on a host of the institution list, no signal: philevents-303" in printed
+    calls = {c["id"]: c["verification"] for c in load("calls.json")["calls"]}
+    assert calls["philevents-302"]["signals"][0] == {
+        "source": "ror", "basis": "host-page", "id": "0cccccc33", "name": "Riverton College", "domain": "riverton.pages.example",
+        "page": "https://riverton.pages.example/events/hesitation", "read": "2026-12-23", "as_of": "2026-12-14"}
+    assert verify.rests_on(calls["philevents-302"]) == "host-page" and verify.rests_on(calls["philevents-303"]) == "listing"
+    assert validate_calls.validate(data, journals, TODAY)[0] == 0
+
+    # without the list the signal stays for as long as the reviewer gives that page
+    before = (data / "calls.json").read_text(encoding="utf-8")
+    _run(tmp_path, journals, monkeypatch, sites, "--no-read")
+    assert (data / "calls.json").read_text(encoding="utf-8") == before
+    (data / "overrides.json").write_text(json.dumps({"calls": []}), encoding="utf-8")
+    _run(tmp_path, journals, monkeypatch, sites, "--no-read")
+    assert verify.rests_on({c["id"]: c["verification"] for c in load("calls.json")["calls"]}["philevents-302"]) == "listing"
+
+
+@pytest.mark.parametrize("item, message", [
+    ({"host_page": "https://riverton.pages.example/e", "why": "The page lists it."}, "read"),
+    ({"host_page": "not an address", "read": "2026-12-23", "why": "The page lists it."}, "host_page"),
+    ({"read": "2026-12-23", "why": "The page lists it."}, "host_page"),
+])
+def test_validator_refuses_a_host_page_without_its_address_or_date(tmp_path, journals, monkeypatch, item, message):  # noqa: F811
+    data, _ = _run(tmp_path, journals, monkeypatch, {"philevents": _fake_site(rows=ROWS)})
+    (data / "overrides.json").write_text(json.dumps({"calls": [{"url": HOME + "/event/show/201", **item}]}), encoding="utf-8")
+    failures, lines = validate_calls.validate(data, journals, TODAY)
+    assert failures >= 1 and any(message in line for line in lines), lines
 
 
 def test_a_reviewer_s_issn_settles_a_shared_name(tmp_path, journals, monkeypatch, spine):  # noqa: F811
@@ -451,6 +499,8 @@ def _break(data, change):
     (lambda c: c["philevents-201x"]["verification"]["signals"][0].pop("listed_as"), "gives 'listed_as' and not 'domain'"),
     (lambda c: c["philevents-201x"]["verification"]["signals"][0].update(domain="riverton.pages.example"), "gives 'listed_as' and not 'domain'"),
     (lambda c: c["philevents-201x"]["verification"]["signals"][0].update(standing="reputable"), "a 'ror' signal has only"),
+    (lambda c: c["philevents-201x"]["verification"]["signals"][0].update(page="https://riverton.pages.example/e"), "only a 'ror' signal on the basis 'host-page'"),
+    (lambda c: c["philevents-201x"]["verification"]["signals"][0].update(basis="host-page", domain="riverton.pages.example"), "gives 'domain' and not 'listed_as'"),
     (lambda c: c["philevents-201x"]["verification"].update(spine="it looked fine"), "one of the reasons a journal is not found"),
     (lambda c: c["philevents-201x"]["verification"].update(name="Riverton College"), "carries the signals and, for a journal"),
 ])

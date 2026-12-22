@@ -27,6 +27,9 @@ The checks, and nothing beyond them:
   * For a call whose listing names a host, whether that name holds the full
     name of one institution of that list. This is what the listing says and
     not what the venue's own page shows; the signal says so (`listed-host`).
+  * Where a reviewer found a page of an institution that announces the call
+    and gave its address in overrides.json (`host_page`), whether that page is
+    on a host of an institution of the list (`host-page`).
 
 A journal is found in the spine by an ISSN a reviewer gave in overrides.json,
 by its full name when the call's own address is on the same site as the
@@ -59,7 +62,7 @@ STATUSES = ("entry", "evidence", "unverified")
 MATCHED_BY = ("issn", "name-and-address", "name")
 SPINE_SOURCES = ("openalex", "doaj", "jufo", "norwegian-register", "cas")
 ADDRESS_KINDS = ("academic-domain", "society-domain")
-INSTITUTION_BASES = ("address", "listed-host")
+INSTITUTION_BASES = ("address", "host-page", "listed-host")
 
 NOT_IN_SPINE = "no journal of this name in the spine"
 SHARED_NAME = "several journals in the spine bear this name"
@@ -281,12 +284,17 @@ class Institutions:
         return None
 
 
-def institution_signals(record: dict, institutions: Institutions | None, before: dict | None = None) -> list[dict]:
-    """What the institution list holds for the call's address and for the host its listing names.
+def institution_signals(record: dict, institutions: Institutions | None, before: dict | None = None,
+                        host_page: dict | None = None) -> list[dict]:
+    """What the institution list holds for the call's address, for a page of the
+    host that a reviewer found (`host_page`: its address and the date it was
+    read), and for the host the listing names.
 
     Without the list, the signals of an earlier run are kept where the address
-    is still on the same host and the listing still names the same host."""
+    is still on the same host, the reviewer still gives the same page and the
+    listing still names the same host."""
     address, listed = record.get("official_url"), record.get("organizer")
+    page = (host_page or {}).get("page")
     if institutions is None:
         host = host_of(address) or ""
         named = {model.name_key(span) for span in spans(listed)} if listed else set()
@@ -297,14 +305,19 @@ def institution_signals(record: dict, institutions: Institutions | None, before:
             domain = signal.get("domain")
             if signal.get("basis") == "address" and domain and (host == domain or host.endswith("." + domain)):
                 kept.append(signal)
+            elif signal.get("basis") == "host-page" and page and signal.get("page") == page:
+                kept.append(signal)
             elif signal.get("basis") == "listed-host" and model.name_key(signal.get("listed_as")) in named:
                 kept.append(signal)
         return kept
     out = []
     for basis, found, field in (("address", institutions.by_address(address), "domain"),
+                                ("host-page", institutions.by_address(page), "domain"),
                                 ("listed-host", institutions.by_listing(listed), "listed_as")):
         if found:
             signal = {"source": "ror", "basis": basis, "id": found[0]["id"], "name": found[0]["name"], field: found[1]}
+            if basis == "host-page":
+                signal.update(page=page, read=host_page.get("read"))
             if institutions.released:
                 signal["as_of"] = institutions.released
             out.append(signal)
@@ -340,13 +353,16 @@ def spine_part(verification: dict | None) -> dict | None:
 
 def rests_on(verification: dict) -> str | None:
     """What an 'evidence' status rests on: "spine", "address" (the call's own
-    page) or "listing" (only what the listing says of the host)."""
+    page), "host-page" (a page of the host institution that a reviewer found)
+    or "listing" (only what the listing says of the host)."""
     if verification.get("status") != "evidence":
         return None
     if verification.get("issn_l"):
         return "spine"
-    own_page = any(s.get("source") == "address" or s.get("basis") == "address" for s in verification.get("signals", []))
-    return "address" if own_page else "listing"
+    signals = verification.get("signals", [])
+    if any(s.get("source") == "address" or s.get("basis") == "address" for s in signals):
+        return "address"
+    return "host-page" if any(s.get("basis") == "host-page" for s in signals) else "listing"
 
 
 def names_a_journal(record: dict) -> bool:
@@ -379,9 +395,11 @@ def _series(record: dict, before: dict, spine: Spine | None) -> dict:
 
 
 def verify(records: list[dict], spine: Spine | None, societies: dict[str, str], issns: dict[str, str] | None = None,
-           institutions: Institutions | None = None) -> None:
+           institutions: Institutions | None = None, host_pages: dict[str, dict] | None = None) -> None:
     """Set `verification` on every record. `issns` maps the key of a journal's
-    name (model.name_key) to the ISSN a reviewer gave for it."""
+    name (model.name_key) to the ISSN a reviewer gave for it; `host_pages` maps
+    the id of a record to the page of its host that a reviewer found."""
+    host_pages = host_pages or {}
     issns = issns or {}
     all_checked = spine is not None and institutions is not None
     for record in records:
@@ -390,7 +408,8 @@ def verify(records: list[dict], spine: Spine | None, societies: dict[str, str], 
             record["verification"] = {"status": "entry"}
             continue
         # what the call's own address and its listing show, whatever the call is for
-        extra = address_signals(record.get("official_url"), societies) + institution_signals(record, institutions, before)
+        extra = address_signals(record.get("official_url"), societies) + institution_signals(
+            record, institutions, before, host_pages.get(record.get("id")))
         if names_a_journal(record):
             found = _journal(record, before, spine, issns)
             if found["status"] == "evidence":

@@ -756,6 +756,16 @@
         "signals": [
           {
             "source": "ror",
+            "basis": "host-page",
+            "id": "03k1gpj17",
+            "name": "Colorado State University",
+            "domain": "colostate.edu",
+            "page": "https://philosophy.colostate.edu/events/graduate-student-conference-in-philosophy-understudied-and-underrepresented-philosophies/",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
             "basis": "listed-host",
             "id": "03k1gpj17",
             "name": "Colorado State University",
@@ -1092,6 +1102,16 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "03eyq4y97",
+            "name": "Hamad bin Khalifa University",
+            "domain": "hbku.edu.qa",
+            "page": "https://cile.hbku.edu.qa/public-outreach/announcements/call-papers-research-seminar-economic-cosmologies-and-ethics-islamic",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",
@@ -1433,6 +1453,16 @@
         "signals": [
           {
             "source": "ror",
+            "basis": "host-page",
+            "id": "01a77tt86",
+            "name": "University of Warwick",
+            "domain": "warwick.ac.uk",
+            "page": "https://warwick.ac.uk/fac/soc/philosophy/news/seminars/?start=22042027&view=agenda",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
             "basis": "listed-host",
             "id": "01a77tt86",
             "name": "University of Warwick",
@@ -1694,6 +1724,16 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "02vh8a032",
+            "name": "Bilkent University",
+            "domain": "bilkent.edu.tr",
+            "page": "https://phil.bilkent.edu.tr/index.php/event/analytic-approaches-to-the-history-of-philosophy-conference/",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",
@@ -2376,6 +2416,16 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "05qwgg493",
+            "name": "Boston University",
+            "domain": "bu.edu",
+            "page": "https://www.bu.edu/philo/events/department-of-philosophy-events-calendar/?date=20270409",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",
@@ -3975,6 +4025,16 @@
         "signals": [
           {
             "source": "ror",
+            "basis": "host-page",
+            "id": "0524sp257",
+            "name": "University of Bristol",
+            "domain": "bristol.ac.uk",
+            "page": "https://www.bristol.ac.uk/arts-law-social-sciences/events/2027/phildimensions-of-radical-embodiment-conference.html",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
             "basis": "listed-host",
             "id": "0524sp257",
             "name": "University of Bristol",
@@ -4131,6 +4191,16 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "040af2s02",
+            "name": "University of Helsinki",
+            "domain": "helsinki.fi",
+            "page": "https://www.helsinki.fi/en/conferences/18th-biennial-inem-conference",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",
@@ -4499,6 +4569,16 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "00mkhxb43",
+            "name": "University of Notre Dame",
+            "domain": "nd.edu",
+            "page": "https://philreligion.nd.edu/research-initiatives/notre-dame-summer-seminars-in-philosophy-of-religion/apply-summer-seminar-2027/",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",
@@ -5646,6 +5726,16 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "019tgvf94",
+            "name": "Université Côte d'Azur",
+            "domain": "univ-cotedazur.fr",
+            "page": "https://ladie.univ-cotedazur.fr/international-conference-citizenship-dilemma-organised-as-part-of-the-demig-research-project",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",
@@ -6835,6 +6925,16 @@
         "signals": [
           {
             "source": "ror",
+            "basis": "host-page",
+            "id": "02x2v6p15",
+            "name": "University of Bucharest",
+            "domain": "unibuc.ro",
+            "page": "https://filosofie.unibuc.ro/conferinta-internationala-classifying-the-mind-ontological-epistemological-and-methodological-issues-in-the-sciences-of-the-mind-8-11-aprilie-2027/",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
             "basis": "listed-host",
             "id": "02x2v6p15",
             "name": "University of Bucharest",
@@ -6881,6 +6981,16 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "05vt9qd57",
+            "name": "Rutgers, The State University of New Jersey",
+            "domain": "rutgers.edu",
+            "page": "https://philosophy.rutgers.edu/philosophyevents/event-details/1887-rutgersmetaphysicalmayhem",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",
@@ -8065,6 +8175,16 @@
         "signals": [
           {
             "source": "ror",
+            "basis": "host-page",
+            "id": "01a77tt86",
+            "name": "University of Warwick",
+            "domain": "warwick.ac.uk",
+            "page": "https://warwick.ac.uk/fac/soc/philosophy/research/researchcentres/wma/",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
             "basis": "listed-host",
             "id": "01a77tt86",
             "name": "University of Warwick",
@@ -8674,6 +8794,16 @@
         "signals": [
           {
             "source": "ror",
+            "basis": "host-page",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "domain": "univie.ac.at",
+            "page": "https://backend.univie.ac.at/index.php?id=227850&L=0",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
             "basis": "listed-host",
             "id": "03prydq77",
             "name": "University of Vienna",
@@ -9194,6 +9324,16 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "01k97gp34",
+            "name": "TU Dortmund University",
+            "domain": "tu-dortmund.de",
+            "page": "https://ipp.ht.tu-dortmund.de/veranstaltungsdetail/2nd-dortmund-disputes-on-economic-justice-2-1-60970/",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",
@@ -13697,6 +13837,16 @@
       "verification": {
         "status": "evidence",
         "signals": [
+          {
+            "source": "ror",
+            "basis": "host-page",
+            "id": "01jdpyv68",
+            "name": "Saarland University",
+            "domain": "uni-saarland.de",
+            "page": "https://www.uni-saarland.de/fachrichtung/philosophie/veranstaltungen/tagungen-und-workshops/wow-workshop-on-welfare/wow-2027-seventh-international-workshop-on-welfare-and-ethics.html",
+            "read": "2026-12-23",
+            "as_of": "2026-12-14"
+          },
           {
             "source": "ror",
             "basis": "listed-host",
