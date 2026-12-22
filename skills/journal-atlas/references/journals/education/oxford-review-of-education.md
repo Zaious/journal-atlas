@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | Partly. The live instructions page (read in a real browser 2026-11-24) asks every submission to include a "Declaration of generative AI use": a statement disclosing whether and how generative AI was used in the research and manuscript preparation (https://www.tandfonline.com/action/authorSubmission?journalCode=core20&page=instructions). The 2022-08-09 copy predates this. The publisher-wide Taylor & Francis policy applies; that policy itself warns that some journals may restrict AI use beyond language improvement and tells authors to check the journal's instructions |
 | **Explicit permission gate?** | No gate found. Use is allowed with a mandatory disclosure statement |
 | **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
-| **Summary** | Publisher policy: AI tools cannot be listed as authors. Authors must acknowledge any generative AI use in a specific statement giving the tool name and version, how it was used and why. Text or code generation without rigorous revision, synthetic data standing in for missing data, and AI creation or manipulation of research outputs or images are not permitted. Retrieved 2026-11-23 |
+| **Summary** | Publisher policy: AI tools cannot be listed as authors. Authors must acknowledge any generative AI use in a specific statement giving the tool name and version, how it was used and why. Text or code generation without rigorous revision, synthetic data standing in for missing data, and AI creation or manipulation of research outputs or images are not permitted. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -280,7 +280,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists with 1 review (https://scirev.org/journal/oxford-review-of-education/).
 - LetPub: journal page exists, 0 reviews (https://www.letpub.com/journal-selector/journal/12180).
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Oxford Review of Education 投稿 审稿周期 经验 小木虫 OR 知乎" returned no muchong or zhihu thread; one Chinese journal-listing site (iikx.com) returned with empty review-speed fields.
+- Muchong (小木虫) and Zhihu (知乎): web search "Oxford Review of Education submission review time experience Muchong OR Zhihu" (partly in Chinese) returned no muchong or zhihu thread; one Chinese journal-listing site (iikx.com) returned with empty review-speed fields.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "submission experience desk reject reddit" returned no Reddit thread; a Duotrope result was a paywalled submission log and was not read.
 
@@ -297,6 +297,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **AI use**: undisclosed generative AI use, unrevised AI-generated text, or AI-manipulated research outputs breach the publisher policy (AI Policy, https://taylorandfrancis.com/our-policies/ai-policy/).
 - **Language**: manuscripts in English only (2022-08-09 instructions copy; this sentence was not located in the live page text read on 2026-11-24).
 - No other hard blocker is supported by a fact read; ethics-approval rules are not stated in the passages of the live instructions read (Practical Concerns).
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -340,3 +341,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (6,000 to 8,000-word typical range, 100-200-word abstract, 4 to 6 keywords, double blind, generative-AI declaration, no submission or page charges) and about page (acceptance 18%, first decision 41 days, 90 days to first post-review decision, CiteScore 5.9 as labelled); the figures that had only a search summary are now read on the page and the older 12%, 14-day and 154-day figures kept as older; board recounted to 30 (3 + 1 + 1 + 9 + 6 + 10, was 23); 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

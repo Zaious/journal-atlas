@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20 |
 
 ### Preprint Policy
@@ -212,23 +212,23 @@
 **Sources cited across this entry:**
 - https://scirev.org/journal/ergonomics/ (0 reviews, no data)
 - https://taylorandfrancis.com/our-policies/ai-policy/
-- https://think.taylorandfrancis.com/special_issues/62460/ (標題確認存在，內容403無法讀取)
+- https://think.taylorandfrancis.com/special_issues/62460/ (title confirmed to exist, content unreadable with 403)
 - https://www.letpub.com.cn/index.php?journalid=2595&page=journalapp&view=detail
 - https://www.tandfonline.com/journals/terg20/about-this-journal
 - https://www.tandfonline.com/toc/terg20/current
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type (single-blind vs double-anonymous)**: Ergonomics 期刊頁面（403 無法直接抓取）與搜尋摘要僅提及「anonymous refereeing」，未明確區分 single-blind 或 double-anonymous 制度
-- **ai_policy 是否為 Ergonomics 期刊專屬（vs 通用 T&F 政策）**: taylorandfrancis.com/our-policies/ai-policy/ 為集團層級頁面，回傳 403 無法直接抓取確認條文，也未找到 Ergonomics 期刊獨立頁面覆寫或加註該政策
-- **experiential.desk_reject_pct**: SciRev 該期刊頁面 0 reviews，LetPub 未提供具體退稿率數字，中國論壇（小木虫）搜尋結果僅命中 Applied Ergonomics（Elsevier，不同期刊）與 International Journal of Industrial Ergonomics 的討論串，未找到 Ergonomics (T&F, ISSN 0014-0139) 本刊的具體退稿率討論
-- **experiential.reviewer_culture**: 未找到針對本刊審稿人文化/風格的具體第一手論壇貼文（小木虫搜尋結果均命中鄰近但不同刊物 Applied Ergonomics / International Journal of Industrial Ergonomics；Reddit r/AskAcademia 搜尋未命中任何相關討論串；知乎搜尋亦未命中本刊專屬討論）
-- **positioning.accepts_now 特刊細節**: think.taylorandfrancis.com 特刊頁面回傳 403，僅能由搜尋結果標題確認「Evolution of Human Factors and Ergonomics in AI-Driven New Scenarios」特刊存在，無法確認徵稿範圍、截稿日與方法偏好細節
+- **peer_review.type (single-blind vs double-anonymous)**: The Ergonomics journal page (403, could not be fetched directly) and search summaries mention only 'anonymous refereeing', without clearly distinguishing a single-blind or double-anonymous system
+- **whether ai_policy is specific to the journal Ergonomics (vs general T&F policy)**: taylorandfrancis.com/our-policies/ai-policy/ is a group-level page that returned 403, so the terms could not be fetched directly to confirm, and no separate Ergonomics journal page overriding or annotating the policy was found
+- **experiential.desk_reject_pct**: The journal's SciRev page has 0 reviews, LetPub provides no specific rejection rate figure, and Chinese forum (小木虫 (Muchong)) search results matched only threads on Applied Ergonomics (Elsevier, a different journal) and International Journal of Industrial Ergonomics; no specific discussion of the rejection rate of Ergonomics (T&F, ISSN 0014-0139) itself was found
+- **experiential.reviewer_culture**: No specific first-hand forum post on this journal's reviewer culture/style was found (小木虫 (Muchong) search results all matched the neighboring but different journals Applied Ergonomics / International Journal of Industrial Ergonomics; the Reddit r/AskAcademia search matched no relevant thread; the 知乎 (Zhihu) search also matched no discussion dedicated to this journal)
+- **positioning.accepts_now special issue details**: The think.taylorandfrancis.com special issue page returned 403; only the search result title confirms that the special issue "Evolution of Human Factors and Ergonomics in AI-Driven New Scenarios" exists, and the scope of the call, deadline and method preference details could not be confirmed
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com：搜尋 'Ergonomics 期刊 投稿/審稿' 僅命中鄰近期刊 Applied Ergonomics（Elsevier）與 International Journal of Industrial Ergonomics 討論串，未找到本刊 (T&F, ISSN 0014-0139) 專屬第一手投稿討論
-- LetPub letpub.com.cn：命中本刊專屬頁面 (journalid=2595)，取得 62 筆中國作者評價匯總（審稿週期 4-8 週、接受度較易、各項評分），為本次研究最強的跨語言信號來源
-- 知乎 zhihu.com：搜尋未命中本刊 (Ergonomics, T&F) 專屬討論，僅命中通用審稿人經驗問答（非本刊專屬）
-- Reddit r/AskAcademia：搜尋未命中任何關於本刊審稿時間/退稿率的討論串，0 results
+- 小木虫 (Muchong) muchong.com: the search 'Ergonomics journal submission/review' matched only threads on the neighboring journals Applied Ergonomics (Elsevier) and International Journal of Industrial Ergonomics; no first-hand submission discussion dedicated to this journal (T&F, ISSN 0014-0139) was found
+- LetPub letpub.com.cn: matched the journal's own page (journalid=2595), obtaining a compilation of 62 ratings by Chinese authors (review time 4-8 weeks, acceptance relatively easy, various scores), the strongest cross-language signal source in this research
+- 知乎 (Zhihu) zhihu.com: the search matched no discussion dedicated to this journal (Ergonomics, T&F), only general Q&A on reviewer experience (not specific to this journal)
+- Reddit r/AskAcademia: the search matched no thread on this journal's review time/rejection rate, 0 results
 
 ---
 
@@ -238,7 +238,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -268,3 +268,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit filled; submission fee added; submission language added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

@@ -270,7 +270,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev: 1 review (immediate rejection, 22 days); all other fields n/a.
 - LetPub (https://www.letpub.com/journal-selector/journal/11576): "2 Review(s)", no values shown for review time or competitiveness. Peeref lists a 3.8 main score without a stated n and no review time.
-- 小木虫 (muchong): search "BJET 投稿经验 审稿周期 小木虫" returned 0 BJET-specific threads.
+- Muchong (小木虫): search "BJET submission experience review time Muchong" (partly in Chinese) returned 0 BJET-specific threads.
 - 知乎: search returned 0 first-hand BJET posts. A CSDN aggregator page claims a 3 to 5 month review and an 11% acceptance rate with no source; recorded as secondary and unverified, not used.
 - fabiaoji: search returned 0 BJET pages.
 - Reddit: search for BJET desk-reject and reviewer experiences returned 0 relevant threads.

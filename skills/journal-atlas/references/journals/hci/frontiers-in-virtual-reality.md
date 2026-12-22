@@ -210,20 +210,20 @@
 **Sources cited across this entry:**
 - https://www.frontiersin.org/guidelines/policies-and-publication-ethics
 - https://www.frontiersin.org/journals/virtual-reality/about (aims & scope, 六個 specialty section)
-- https://www.frontiersin.org/journals/virtual-reality/about — 出版社聲稱平均13週（約3個月）投稿到刊出，但這是官方宣傳數字非第一手審稿人經驗，未採用填入 review_time_months
-- https://www.frontiersin.org/journals/virtual-reality/volumes (近期刊出文章標題掃描)
+- https://www.frontiersin.org/journals/virtual-reality/about — the publisher claims an average of 13 weeks (about 3 months) from submission to publication, but this is an official promotional figure, not first-hand reviewer experience, and was not used to fill review_time_months
+- https://www.frontiersin.org/journals/virtual-reality/volumes (scan of recently published article titles)
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 查無此期刊條目（scirev.org 對 frontiers-in-virtual-reality 回傳404，站內搜尋亦無結果，等同0 reviews）；小木虫/知乎/Reddit AskAcademia 搜尋皆未找到針對本刊（而非 Frontiers 集團泛稱）的第一手審稿週期討論。僅有出版社自稱『平均13週』的宣傳數字，不採用為第一手事實。
-- **experiential.desk_reject_pct**: 無任何公開來源（SciRev/小木虫/知乎/Reddit）提供此刊退稿率的第一手數據。
-- **experiential.acceptance_note**: 未查得作者對本刊接受流程的第一手評論；小木虫討論多為 Frontiers 集團泛稱（如 Frontiers in Energy Research 等其他刊）而非本刊專屬。
-- **experiential.reviewer_culture**: 無具體來源支持審稿人文化/傾向的主觀描述，依規則不可捏造，故留空。知乎有一篇泛論 Frontiers 集團『水刊』疑慮的文章，但未針對本刊具體審稿人行為給出可驗證事實，且屬對整個出版社品牌的評價而非本刊獨有經驗，未採用。
-- **positioning.framing_required**: 未找到期刊或編輯明確要求特定投稿框架（如必須連結 SDG9）的強制規定；aims & scope 提及『particular emphasis on SDG 9』但未見明文規定為強制框架要求，故留空避免過度推論。
+- **experiential.review_time_months**: no SciRev entry for this journal was found (scirev.org returned 404 for frontiers-in-virtual-reality, and on-site search also had no results, equivalent to 0 reviews); searches of Muchong/Zhihu/Reddit AskAcademia found no first-hand discussion of review time for this journal (as opposed to generic talk of the Frontiers group). There is only the publisher's self-claimed promotional figure of 'average 13 weeks', not adopted as first-hand fact.
+- **experiential.desk_reject_pct**: no public source (SciRev/Muchong/Zhihu/Reddit) provides first-hand data on this journal's rejection rate.
+- **experiential.acceptance_note**: no first-hand author comment on this journal's acceptance process was found; Muchong discussions mostly speak generically of the Frontiers group (such as other journals like Frontiers in Energy Research) rather than this journal specifically.
+- **experiential.reviewer_culture**: no specific source supports a subjective description of reviewer culture/leanings; under this atlas's sourcing rule it must not be fabricated, so it is left blank. Zhihu has one article broadly discussing 'low-bar journal' concerns about the Frontiers group, but it gives no verifiable fact about specific reviewer behavior at this journal, and it is an assessment of the whole publisher brand rather than experience unique to this journal, so it was not used.
+- **positioning.framing_required**: no mandatory rule was found by which the journal or editors explicitly require a particular submission framing (such as a required link to SDG9); aims & scope mentions 'particular emphasis on SDG 9', but no written rule making it a mandatory framing requirement was seen, so it is left blank to avoid over-inference.
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org): 查無 Frontiers in Virtual Reality 條目（404／站內搜尋無結果）— 0 reviews
-- 小木虫 muchong.com: 搜尋『Frontiers in Virtual Reality 審稿/投稿』僅返回 Frontiers 集團其他期刊（Energy Research, Earth Science）的討論串，未見本刊專屬討論串 — 視為0 results for this journal specifically
-- 知乎 zhihu.com: 找到一篇泛論 Frontiers 集團投稿『避坑指南』(zhuanlan.zhihu.com/p/415115348)，內容針對整個 Frontiers 品牌而非本刊，且為主觀評論非可驗證事實，未採用為本刊專屬 fact
+- SciRev (scirev.org): no Frontiers in Virtual Reality entry found (404/on-site search no results) — 0 reviews
+- Muchong (小木虫) muchong.com: the search 'Frontiers in Virtual Reality review/submission' (partly in Chinese) returned only threads on other Frontiers group journals (Energy Research, Earth Science), with no thread specific to this journal — treated as 0 results for this journal specifically
+- Zhihu (知乎) zhihu.com: found one general 'pitfall-avoidance guide' to submitting to the Frontiers group (zhuanlan.zhihu.com/p/415115348); its content is about the whole Frontiers brand rather than this journal, and is subjective commentary rather than verifiable fact, so it was not adopted as a journal-specific fact
 - Reddit r/AskAcademia: 搜尋『Frontiers in Virtual Reality reddit AskAcademia review time desk reject』無結果 — 0 results
 
 ---

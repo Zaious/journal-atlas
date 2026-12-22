@@ -80,7 +80,7 @@
 | **Has journal-specific AI policy?** | Follows Taylor & Francis publisher AI policy |
 | **Explicit permission gate?** | No pre-use approval required — conditional/disclosure-based: AI permitted for idea generation, language polishing, literature search/coding support if disclosed (tool name, version, purpose); prohibited for generating/manipulating research data, images, or figures; AI cannot be listed as author |
 | **Leniency (1-5)** | 4 (broad disclosure-based allowance for non-data/non-authorship uses, offset by firm categorical prohibitions — not a strict case-by-case permission gate, but not unconditional either) |
-| **Summary** | Publisher-wide (Taylor & Francis): generative AI tools must not be listed as an author; authors must clearly acknowledge within the article any use of generative AI tools ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
+| **Summary** | Publisher-wide (Taylor & Francis): generative AI tools must not be listed as an author; authors must clearly acknowledge within the article any use of generative AI tools ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -224,7 +224,7 @@
 - **preprint.allowed**: Sherpa/Romeo lookup (v2.sherpa.ac.uk) returned HTTP 403; no alternate first-hand source for hhci20's preprint/self-archiving policy was found in the time available.
 - **experiential.review_time_months**: SciRev shows 0 submitted reviews for this journal (confirmed absence, not a search failure). The only numeric figure found ('>12 weeks') comes from a Chinese SCI-directory aggregator site (fabiao.com) that does not show individual first-hand submitter posts, so it does not meet the bar for a genuine experiential data point and was left out of the numeric field.
 - **experiential.desk_reject_pct**: No source (SciRev, muchong, zhihu, Reddit) had any figure; SciRev page explicitly shows 'n/a' for this metric with zero submitted reviews.
-- **experiential.reviewer_culture**: No first-hand forum thread (小木蟲/知乎/Reddit r/AskAcademia) discussing actual reviewer behavior for this journal was found — searches for 小木蟲, 知乎, and Reddit all returned only SCI-directory listing pages or unrelated results, not discussion threads.
+- **experiential.reviewer_culture**: No first-hand forum thread (Muchong 小木蟲/Zhihu 知乎/Reddit r/AskAcademia) discussing actual reviewer behavior for this journal was found — searches for Muchong, Zhihu, and Reddit all returned only SCI-directory listing pages or unrelated results, not discussion threads.
 - **ai_policy (journal-specific override)**: Could not confirm whether HHCI has published its own AI-use statement distinct from the T&F group-wide policy; the journal's about-page/author-instructions could not be fetched (403), so the group-wide policy is reported as the best available proxy, with signal_quality downgraded to 2 to reflect this gap.
 
 **Cross-language checks performed:**
@@ -242,6 +242,7 @@
 ### Hard Blockers
 
 - Failure to disclose AI use per T&F publisher policy (see Policies > AI Policy)
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -273,3 +274,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

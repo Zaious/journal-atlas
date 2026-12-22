@@ -120,24 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S187348256,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 731.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Social and Intergroup Psychology | 2613 |
-| Cultural Differences and Values | 1431 |
-| Behavioral Health and Interventions | 908 |
-| Psychology of Moral and Emotional Judgment | 788 |
-| Evolutionary Psychology and Human Behavior | 584 |
-| Attachment and Relationship Dynamics | 534 |
-| Death Anxiety and Social Exclusion | 364 |
-| Decision-Making and Behavioral Economics | 356 |
-| Emotions and Moral Behavior | 328 |
-| Psychology of Social Influence | 320 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 213 | 213 of 731 |
+| Attachment and Relationship Dynamics | 49 | 49 of 731 |
+| Psychology of Moral and Emotional Judgment | 46 | 46 of 731 |
+| Personality Traits and Psychology | 34 | 34 of 731 |
+| Decision-Making and Behavioral Economics | 27 | 27 of 731 |
+| Cultural Differences and Values | 25 | 25 of 731 |
+| Psychological Well-being and Life Satisfaction | 22 | 22 of 731 |
+| Evolutionary Psychology and Human Behavior | 17 | 17 of 731 |
+| Death Anxiety and Social Exclusion | 17 | 17 of 731 |
+| Misinformation and Its Impacts | 13 | 13 of 731 |
 
 ### Orientation
 
@@ -213,11 +211,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 遵循 Sage 集團通用 AI 政策(非期刊專屬頁面):AI 分「assistive」(潤稿/文法,不需揭露)與「generative」(生成內容/文獻回顧/程式碼/資料視覺化等,投稿時必須揭露)。禁止:AI 生成不實內容、捏造數據或引用、以 AI 取代真實訪談、將 AI 圖像充作原始研究、未揭露使用、審稿人/編輯以 AI 撰寫決議信或審稿意見。AI 聊天工具不得列為作者。屬 Sage 全站政策,PSPB 投稿頁未見期刊專屬加嚴或放寬條款。
+**AI-research finding (policy):** Follows Sage's group-wide AI policy (not a journal-specific page): AI is divided into "assistive" (manuscript polishing/grammar, no disclosure needed) and "generative" (generating content/literature reviews/code/data visualization, etc., which must be disclosed at submission). Prohibited: AI-generated false content, fabricated data or citations, replacing real interviews with AI, passing off AI images as original research, undisclosed use, and reviewers/editors using AI to write decision letters or review comments. AI chat tools must not be listed as authors. This is a Sage site-wide policy; no stricter or looser journal-specific clause was found on the PSPB submission page.
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
-**AI-research finding (experiential):** *(not researched)* SciRev(僅 5 筆評論)：審稿意見難度評分 5.0/5.0(極困難)，審稿報告品質 3.3/5.0，整體投稿流程評分 3.0/5.0；最新一筆評論摘要為「流程尚可(3分/good process)但結果為拒稿」。樣本量過小，不足以形成可靠的審稿人文化描述。
+**AI-research finding (experiential):** *(not researched)* SciRev (only 5 reviews): review comment difficulty score 5.0/5.0 (extremely difficult), review report quality 3.3/5.0, overall submission process score 3.0/5.0; the summary of the latest review is "process was fine (3/good process) but the outcome was rejection". The sample is too small to form a reliable description of reviewer culture.
 
 **Sources cited in this pass:**
 - https://journals.sagepub.com/home/PSP
@@ -226,18 +224,18 @@
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
 
 **Fields no evidence was found for:**
-- **positioning.accepts_now**: 未找到 2024-2026 具體近期文章標題清單或當前 special issue CFP 專屬於 PSPB(僅找到姊妹刊 Personality and Social Psychology Review 及其他期刊的 CFP)，故不推斷「現在實際接受什麼」，留白避免捏造。
-- **positioning.framing_required**: 沒有找到 PSPB 專屬的投稿框架/敘事要求說明，僅有通用 aims & scope，不足以推斷具體 framing 要求。
-- **experiential.acceptance_note**: SciRev 僅 5 筆評論且多為拒稿結果，未見任何『接受』個案的具體敘述可供摘要，無法給出誠實的 acceptance_note。
-- **peer_review 期刊專屬頁全文**: WebFetch 對 journals.sagepub.com/author-instructions/psp 多次僅回傳導覽頁而非期刊專屬政策全文，雙盲審與 preprint 事實是透過 WebSearch 摘要間接取得，未能直接核對原始頁面全文，信賴度打折。
-- **cross_language: 小木虫 muchong.com 一手帖**: 搜尋僅命中期刊資訊聚合站(学术之家/万维书刊网/letpub)之二手轉述數據，letpub 詳細頁因 IP 限流無法讀取，未取得小木虫論壇原始投稿人一手發文連結。
-- **cross_language: zhihu 一手經驗**: 搜尋命中一篇 zhihu 專欄文章網址但未展開讀取內容驗證是否含一手投稿經驗，故未採信具體數字，留白。
-- **cross_language: Reddit r/AskAcademia**: WebSearch 未回傳任何 PSPB 專屬的 Reddit 討論串，0 results。
+- **positioning.accepts_now**: no list of specific recent article titles from 2024-2026 or current special issue CFP specific to PSPB was found (only CFPs from the sister journal Personality and Social Psychology Review and other journals), so what is 'actually accepted now' is not inferred, and it is left blank to avoid fabrication.
+- **positioning.framing_required**: no description of submission framing/narrative requirements specific to PSPB was found; there is only a generic aims & scope, not enough to infer specific framing requirements.
+- **experiential.acceptance_note**: SciRev has only 5 reviews, mostly rejection outcomes, and no specific account of any 'acceptance' case was seen that could be summarized, so no honest acceptance_note can be given.
+- **peer_review journal-specific page full text**: direct page read of journals.sagepub.com/author-instructions/psp repeatedly returned only a navigation page rather than the full journal-specific policy; the double-blind review and preprint facts were obtained indirectly through a web search summary and could not be checked directly against the full text of the original page, so confidence is discounted.
+- **cross_language: first-hand posts on 小木虫 (Muchong) muchong.com**: the search matched only second-hand data relayed by journal information aggregators (学术之家/万维书刊网/letpub), the letpub detail page could not be read because of IP rate limiting, and no link to an original first-hand post by a submitter on the Muchong forum was obtained.
+- **cross_language: zhihu first-hand experience**: the search matched one zhihu column article URL, but its content was not opened and read to verify whether it contains first-hand submission experience, so no specific figures were accepted and it is left blank.
+- **cross_language: Reddit r/AskAcademia**: web search returned no Reddit thread dedicated to PSPB, 0 results.
 
 **Cross-language checks performed:**
-- 小木虫/中文期刊聚合站 (学术之家, 万维书刊网, fabiao.com.cn): 命中二手期刊資訊頁，聲稱審稿週期 5-13 個月/發表週期 6-16 個月，但無具體投稿人一手發文可溯源，可信度低
-- fabiaoji (letpub.com.cn): 目標頁被 IP 限流阻擋，0 可用內容取得
-- 知乎 zhihu: 搜尋命中 1 篇專欄文章網址(zhuanlan.zhihu.com/p/638755839)但未展開驗證含一手審稿經驗，未採信具體數字
+- 小木虫 (Muchong)/Chinese journal aggregators (学术之家, 万维书刊网, fabiao.com.cn): matched second-hand journal information pages claiming review time of 5-13 months/publication time of 6-16 months, but with no first-hand post by a specific submitter to trace to, low credibility
+- fabiaoji (letpub.com.cn): the target page was blocked by IP rate limiting, 0 usable content obtained
+- 知乎 (Zhihu) zhihu: the search matched 1 column article URL (zhuanlan.zhihu.com/p/638755839), but it was not opened to verify whether it contains first-hand review experience, and no specific figures were accepted
 - Reddit r/AskAcademia: 0 results，未找到任何討論串
 
 ---
@@ -281,6 +279,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule sourced; submission fee added. | @Zaious (AI-assisted) |

@@ -80,7 +80,7 @@
 | **Has journal-specific AI policy?** | No journal-specific paragraph in the instructions snapshot of 2023-06-27 (the page predates T&F's current policy, so later changes are unseen). Publisher policy: https://taylorandfrancis.com/our-policies/ai-policy/ (read via Wayback snapshot 2026-11-20: https://web.archive.org/web/20261120051400/https://taylorandfrancis.com/our-policies/ai-policy/ ). It notes that some journals may restrict AI use beyond language improvement and tells authors to check the journal's instructions. |
 | **Explicit permission gate?** | No editor pre-approval gate for articles; disclosure-based. Authors must include a statement naming the tool and version, how it was used and why; the policy bars generative AI in creating or manipulating research outputs and bars text or code generation "without rigorous revision" (Wayback 2026-11-20 URL above). |
 | **Leniency (1-5)** | 4 (my judgment from the rule above: use is allowed with disclosure and human oversight) |
-| **Summary** | AI tools cannot be listed as authors; editors and peer reviewers must not upload unpublished manuscripts to generative AI tools and reviewers should not use it to analyse or summarise submissions (Wayback 2026-11-20 URL above). The journal is also advertising a call for papers on "Interrogating Artificial Intelligence in Qualitative Research" (about page, Wayback 2025-01-04). |
+| **Summary** | AI tools cannot be listed as authors; editors and peer reviewers must not upload unpublished manuscripts to generative AI tools and reviewers should not use it to analyse or summarise submissions (Wayback 2026-11-20 URL above). The journal is also advertising a call for papers on "Interrogating Artificial Intelligence in Qualitative Research" (about page, Wayback 2025-01-04). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ (read via the Wayback URL above) |
 
 ### Preprint Policy
@@ -238,34 +238,34 @@ Counts are title-only keyword matches over 192 Crossref journal-article records,
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 適用出版社 Taylor & Francis 全社 AI 政策(非期刊專屬)。作者可於研究流程中使用生成式 AI/AI 輔助工具,但須有人為監督(human oversight)並透明揭露/聲明使用情形;AI 不得列為作者;同儕審查者不得用生成式 AI 分析或摘要投稿稿件,亦不得將未發表稿件上傳至 AI 工具。因此屬「有條件開放、需揭露」而非全禁或全開。
+**AI-research finding (policy):** The publisher Taylor & Francis's publisher-wide AI policy applies (not journal-specific). Authors may use generative AI/AI-assisted tools in the research process, but there must be human oversight and the use must be transparently disclosed/declared; AI must not be listed as an author; peer reviewers must not use generative AI to analyze or summarize submitted manuscripts, nor upload unpublished manuscripts to AI tools. It is therefore "conditionally open, disclosure required", neither a total ban nor fully open.
 
-**AI-research finding (positioning — what the journal accepts now):** 各心理學領域的質性研究,偏好推進方法論的創新與開創性工作;接受方法/分析技術本身的論文(方法論、教學與訓練)。小樣本可被接受,前提是資料充分、發現豐富且有正當理由。目前設有特刊「Interrogating Artificial Intelligence in Qualitative Research」,徵求關於 AI 對質性研究之本體論、認識論與方法論衝擊的稿件。
+**AI-research finding (positioning — what the journal accepts now):** Qualitative research in all areas of psychology, preferring innovative and pioneering work that advances methodology; it accepts papers on the methods/analytic techniques themselves (methodology, teaching and training). Small samples can be accepted, provided the data are sufficient, the findings rich and there is a sound justification. It currently has a special issue "Interrogating Artificial Intelligence in Qualitative Research", soliciting manuscripts on AI's ontological, epistemological and methodological impact on qualitative research.
 
 **AI-research finding (experiential):** *(not researched)* 
 
 **Sources cited in this pass:**
-- SciRev (English): https://scirev.org/journal/qualitative-research-in-psychology/ — 頁面存在但 0 篇評論,無審稿時間/拒稿率/文化資料
+- SciRev (English): https://scirev.org/journal/qualitative-research-in-psychology/ — the page exists but has 0 reviews, with no review time/rejection rate/culture data
 - https://taylorandfrancis.com/our-policies/ai-policy/
 - publisher-scope: https://www.tandfonline.com/journals/uqrp20/about-this-journal
 - recent-topics-search: IPA theme-naming / thematic-analysis vs IPA methodological debates (2025)
 - special-issue-CFP: "Interrogating artificial intelligence in qualitative research" (Taylor & Francis call page, gone on 2026-12-22)
 
 **Fields no evidence was found for:**
-- **experiential.review_time_months**: SciRev 0 reviews;小木虫/知乎/fabiaoji/Reddit 皆 0 討論串;無 first-hand 公開來源
-- **experiential.desk_reject_pct**: 無任何 first-hand 或官方拒稿率來源;第三方聚合站未列 acceptance rate
-- **experiential.acceptance_note**: 無投稿者經驗貼文可佐證
-- **experiential.reviewer_culture**: 無具體來源;拒絕在無來源下杜撰審查文化敘述
-- **preprint.allowed**: 未取得期刊專屬或已驗證之 preprint 政策來源(tandfonline 頁面 403 無法擷取);不以 T&F 通則臆測填入
-- **special_issue_deadline**: 特刊 CFP 頁面 403 無法擷取,搜尋摘要未含截稿日期
+- **experiential.review_time_months**: SciRev 0 reviews; 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit all 0 threads; no first-hand public source
+- **experiential.desk_reject_pct**: no first-hand or official rejection rate source; third-party aggregators list no acceptance rate
+- **experiential.acceptance_note**: no submitter experience post to corroborate
+- **experiential.reviewer_culture**: no specific source; inventing a narrative about review culture without a source is declined
+- **preprint.allowed**: no journal-specific or verified preprint policy source was obtained (the tandfonline page returned 403 and could not be retrieved); it is not filled in by guessing from the T&F general rule
+- **special_issue_deadline**: the special issue CFP page returned 403 and could not be retrieved, and the search summary contains no deadline date
 
 **Cross-language checks performed:**
-- SciRev (English): 期刊頁存在但 0 篇 review,無任何 first-hand 審稿數據
-- 小木虫 muchong.com (Chinese): 0 results — 搜尋僅回傳質性研究方法的學術文章,無此期刊投稿/審稿討論串
-- 知乎 zhihu (Chinese): 0 results — 無此期刊投稿經驗貼文
-- fabiaoji / 发表ji (Chinese): 0 results — 無此期刊條目或討論
+- SciRev (English): the journal page exists but has 0 reviews, with no first-hand review data at all
+- 小木虫 muchong.com (Chinese): 0 results — the search returned only academic articles on qualitative research methods, with no submission/review thread for this journal
+- 知乎 zhihu (Chinese): 0 results — no submission experience post for this journal
+- fabiaoji / 发表ji (Chinese): 0 results — no entry or discussion for this journal
 - Reddit r/AskAcademia (English): 0 results — 無相關投稿經驗討論
-- 第三方聚合站 (Editage/Researcher.Life/Resurchify): 有指標數據 (CiteScore 4.7, SNIP 1.64, IF (figure not copied), Q1/Q2) 但無 first-hand 審稿經驗;所列『3-4 週審稿』為通用樣板文字非期刊專屬,故不採計
+- Third-party aggregators (Editage/Researcher.Life/Resurchify): have metrics data (CiteScore 4.7, SNIP 1.64, IF (figure not copied), Q1/Q2) but no first-hand review experience; the listed '3-4 week review' is generic boilerplate text rather than journal-specific, so it is not counted
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 
@@ -293,6 +293,7 @@ Each line names the recorded fact it rests on.
 - An AI tool listed as an author, or generative AI used in creating or manipulating research outputs: barred by T&F's policy (Policies > AI Policy).
 - Generative-AI use without the required disclosure statement naming tool, version, how and why (Policies > AI Policy).
 - A manuscript outside qualitative work in psychology: the stated scope is a forum for qualitative researchers in all areas of psychology (Framing Requirements). That a quantitative-only paper would be refused is my inference from that scope sentence.
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -346,3 +347,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

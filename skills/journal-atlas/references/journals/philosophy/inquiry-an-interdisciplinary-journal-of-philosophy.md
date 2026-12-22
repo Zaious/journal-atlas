@@ -260,7 +260,7 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 
 **Cross-language and forum checks performed (2026-11-23):**
 - SciRev: page exists, 0 reviews. The earlier pass said no page existed; that was wrong and is corrected.
-- 小木虫 / 知乎 / fabiaoji: one Chinese-language search ("Inquiry Arne Naess 哲学期刊 投稿 审稿 周期 经验 ... 小木虫", 2026-11-23) returned journal-information pages (apps.lib.whu.edu.cn, iikx.com) and the T&F page, 0 first-hand posts; an earlier pass also recorded 0 first-hand results on 小木虫 and 知乎. The name "Inquiry" collides with unrelated journals.
+- 小木虫 (Muchong) / 知乎 (Zhihu) / fabiaoji: one Chinese-language search ("Inquiry Arne Naess philosophy journal submission review cycle experience ... Muchong" (Chinese search terms, translated), 2026-11-23) returned journal-information pages (apps.lib.whu.edu.cn, iikx.com) and the T&F page, 0 first-hand posts; an earlier pass also recorded 0 first-hand results on 小木虫 (Muchong) and 知乎 (Zhihu). The name "Inquiry" collides with unrelated journals.
 - Reddit / philosophy forums: one English search for the instructions page returned only the T&F pages and other journals named Inquiry; no first-hand reports about this journal were found in the results.
 - APA Journal Survey Project: 83 initial verdicts; 12 of the 50 entries listed on the page are dated 2025 or 2026.
 

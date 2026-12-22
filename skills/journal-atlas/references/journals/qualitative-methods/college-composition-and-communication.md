@@ -118,24 +118,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S89474686,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 182.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Discourse Analysis in Language Studies | 1155 |
-| EFL/ESL Teaching and Learning | 872 |
-| Literacy, Media, and Education | 453 |
-| Education and Critical Thinking Development | 414 |
-| Reflective Practices in Education | 402 |
-| Writing and Handwriting Education | 376 |
-| Rhetoric and Communication Studies | 369 |
-| Second Language Learning and Teaching | 330 |
-| Innovative Teaching Methodologies in Social Sciences | 321 |
-| Diverse Scientific and Economic Studies | 317 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Rhetoric and Communication Studies | 32 | 32 of 182 |
+| Literacy, Media, and Education | 9 | 9 of 182 |
+| Critical Race Theory in Education | 7 | 7 of 182 |
+| Linguistics and Education Research | 6 | 6 of 182 |
+| Multilingual Education and Policy | 5 | 5 of 182 |
+| Discourse Analysis in Language Studies | 5 | 5 of 182 |
+| Disability Rights and Representation | 5 | 5 of 182 |
+| Higher Education Research Studies | 4 | 4 of 182 |
+| Student Assessment and Feedback | 4 | 4 of 182 |
+| Writing and Handwriting Education | 4 | 4 of 182 |
 
 ### Orientation
 
@@ -197,11 +195,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 期刊專屬政策(CCC Generative AI Policy,2025年10月採行)。作者可使用GenAI工具「支援」而非「取代」學術勞動,須附不超過200字的揭露聲明,列出使用的工具、支援的任務、人類作者比例,並確認對原創性與倫理負全責。揭露本身不構成拒稿理由。審稿人則被明確禁止將手稿任何部分輸入GenAI平台做摘要或評估;僅能在不外洩手稿內容的前提下用AI輔助撰寫自己的審稿意見。整體屬「有條件開放、需揭露」的中度寬容政策,非全面禁止但管制嚴格,故評3/5。
+**AI-research finding (policy):** A journal-specific policy (CCC Generative AI Policy, adopted October 2025). Authors may use GenAI tools to "support" rather than "replace" scholarly labor, and must attach a disclosure statement of no more than 200 words listing the tools used, the tasks supported and the proportion of human authorship, and confirming full responsibility for originality and ethics. Disclosure itself is not grounds for rejection. Reviewers are explicitly prohibited from entering any part of a manuscript into GenAI platforms for summary or evaluation; they may only use AI to help write their own review comments without leaking manuscript content. Overall it is a moderately lenient "conditionally open, disclosure required" policy, not a total ban but strictly controlled, hence rated 3/5.
 
-**AI-research finding (positioning — what the journal accepts now):** CCC為修辭與寫作研究(composition/rhetoric studies)旗艦期刊,聚焦高等教育中寫作的教學與實務。近期(2025)刊出多篇GenAI相關研究專題(Symposium: On Generative AI),包含AI生成文本的句法複雜度分析、AI寫作中隱形人力勞動批判、AI修辭氣候(rhetorical climates of AI)等議題,顯示期刊目前積極歡迎AI/寫作交叉主題的投稿。
+**AI-research finding (positioning — what the journal accepts now):** CCC is the flagship journal of rhetoric and writing studies (composition/rhetoric studies), focusing on the teaching and practice of writing in higher education. Recently (2025) it published several GenAI-related research features (Symposium: On Generative AI), including topics such as analysis of the syntactic complexity of AI-generated text, critique of invisible human labor in AI writing, and rhetorical climates of AI, showing that the journal currently actively welcomes submissions on the intersection of AI and writing.
 
-**AI-research finding (experiential):** 目前無稿件積壓(no backlog),獲接受的稿件通常在接下來兩期內刊出。 
+**AI-research finding (experiential):** There is currently no manuscript backlog (no backlog), and accepted manuscripts are usually published within the next two issues.
 
 **Sources cited in this pass:**
 - https://cccc.ncte.org/cccc/ccc-generative-ai-policy/
@@ -211,15 +209,15 @@
 - https://publicationsncte.org/content/journals/10.58680/ccc202577139
 
 **Fields no evidence was found for:**
-- **preprint.allowed**: NCTE/CCCC官網及Write for CCC投稿頁均未提及preprint/SSRN政策,查無公開文件
-- **experiential.reviewer_culture**: SciRev無此期刊條目(0 reviews/無頁面);Reddit r/AskAcademia、知乎、小木虫、fabiaoji搜尋均無討論結果,查無可歸因來源的評審文化描述
+- **preprint.allowed**: neither the NCTE/CCCC official websites nor the Write for CCC submission page mentions a preprint/SSRN policy; no public document was found
+- **experiential.reviewer_culture**: SciRev has no entry for this journal (0 reviews/no page); searches of Reddit r/AskAcademia, 知乎 (Zhihu), 小木虫 (Muchong) and fabiaoji had no discussion results, and no description of reviewing culture from an attributable source was found
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 0 results — 查無該期刊相關討論(非中文學界常見投稿目標,屬美國修辭寫作學研究小眾期刊)
-- 知乎 zhihu: 0 results — 無相關投稿經驗或討論串
-- fabiaoji: 未檢索到獨立可用結果(搜尋未返回fabiaoji站內內容)
-- Reddit r/AskAcademia: 0 results — 未找到針對此期刊的討論串
-- SciRev: 該期刊無獨立頁面/無評論(0 reviews),非通訊/社科類SciRev收錄範圍典型對象
+- 小木虫 (Muchong) muchong.com: 0 results — no discussion related to this journal was found (not a common submission target in Chinese-language academia; a niche journal of American rhetoric and writing studies)
+- 知乎 (Zhihu) zhihu: 0 results — no related submission experience or thread
+- fabiaoji: no separate usable result was retrieved (the search returned no content from within the fabiaoji site)
+- Reddit r/AskAcademia: 0 results — no thread about this journal was found
+- SciRev: the journal has no separate page/no reviews (0 reviews); it is not a typical object of SciRev coverage for communication/social science journals
 
 ---
 
@@ -260,5 +258,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from rhetoric and composition / writing-studies family conventions (NCTE / 4Cs / CCCC norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publication status added: future after the December 2026 issue is uncertain. | @Zaious (AI-assisted) |

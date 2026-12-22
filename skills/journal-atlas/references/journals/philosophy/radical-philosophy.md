@@ -198,20 +198,20 @@
 - https://www.radicalphilosophy.com/submissions (投稿類型與字數規定)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5**: 官網投稿頁與 About 頁均無 AI 使用政策文字,亦非隸屬大型出版社(獨立編輯集體出版),搜尋不到期刊專屬或集團政策頁
-- **ai_policy.gate**: 同上,無公開政策可查證,拒絕捏造
-- **experiential.review_time_months**: SciRev 查無 Radical Philosophy 條目;Duotrope 有列出該刊但頁面回傳 403 無法擷取數據;muchong/知乎/reddit 搜尋均未出現任何投稿者分享的審稿時間
-- **experiential.desk_reject_pct**: 無任何一手來源(SciRev/論壇/社群)提及退稿率數字
-- **experiential.acceptance_note**: 無投稿者經驗分享可考,唯一可查證的是官方描述的編輯集體審稿機制,非投稿者第一手觀察
-- **experiential.reviewer_culture**: 查無具體、可追溯來源的評論者文化描述(政治傾向等主觀評論一律不可無來源臆測)
-- **positioning.accepts_now**: 官網未刊登任何 2024-2026 徵稿啟事(CFP)/專題徵稿,僅能從最新一期(Winter 2026, issue 220)實際刊出內容反推選題傾向
+- **ai_policy.leniency_1_5**: Neither the official submission page nor the About page has any AI use policy text, the journal does not belong to a large publisher (it is published by an independent editorial collective), and no journal-specific or group policy page was found
+- **ai_policy.gate**: As above, there is no public policy to verify, and fabrication is refused
+- **experiential.review_time_months**: SciRev has no Radical Philosophy entry; Duotrope lists the journal, but the page returned 403 and the data could not be extracted; muchong/知乎 (Zhihu)/reddit searches showed no review time shared by any submitter
+- **experiential.desk_reject_pct**: No first-hand source (SciRev/forums/community) mentions a rejection rate figure
+- **experiential.acceptance_note**: There is no submitter experience sharing to consult; the only checkable item is the officially described editorial collective review mechanism, which is not first-hand observation by submitters
+- **experiential.reviewer_culture**: No description of reviewer culture from a specific, traceable source was found (subjective comments such as political leaning must never be speculated without a source)
+- **positioning.accepts_now**: The official site has posted no 2024-2026 call for papers (CFP) / themed call; topical leanings can only be inferred backwards from what was actually published in the latest issue (Winter 2026, issue 220)
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「Radical Philosophy 投稿」查無相關討論串(0 results,期刊性質偏英美人文左翼哲學,非小木虫典型理工/社科投稿社群覆蓋範圍)
-- 知乎 zhihu — 搜尋「Radical Philosophy 期刊 投稿」查無知乎討論串,僅回傳期刊資料庫條目(萬維書刊網/學術之家等索引頁,非經驗分享)
-- Reddit r/AskAcademia 及一般 reddit 搜尋「Radical Philosophy journal submission experience」查無相關討論串
+- 小木虫 (Muchong, muchong.com) — the search "Radical Philosophy submission" (Chinese search terms, translated) found no related thread (0 results; the journal leans toward Anglo-American humanities left-wing philosophy, outside the coverage of Muchong's typical science-engineering / social science submission community)
+- 知乎 (Zhihu) — the search "Radical Philosophy journal submission" (Chinese search terms, translated) found no Zhihu thread, returning only journal database entries (index pages such as 萬維書刊網 (Wanwei)/學術之家, not experience sharing)
+- Reddit r/AskAcademia and a general reddit search for "Radical Philosophy journal submission experience" found no related thread
 - SciRev — 站內查無 Radical Philosophy 條目(0 reviews)
-- Duotrope — 有列出該刊條目(duotrope.com/magazine/radical-philosophy-21751)但頁面回傳 HTTP 403,無法擷取其標示之回覆時間/接受率數據,故未採用
+- Duotrope — has an entry for the journal (duotrope.com/magazine/radical-philosophy-21751), but the page returned HTTP 403 and its stated response time/acceptance rate data could not be extracted, so it was not used
 
 ---
 

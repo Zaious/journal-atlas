@@ -216,16 +216,16 @@ Only SciRev aggregate ratings are available as support (not narrative): review r
 - scope+guidelines: https://www.psychologicalscience.org/publications/psychological_science/ps-submissions
 
 **Fields deliberately left blank, and why:**
-- **desk_reject_pct / acceptance rate**: SciRev 標示接受率 n/a（編輯未提供官方數字）；academic-accelerator DNS 無法解析；無第一手公開來源，故留空，不臆造。
-- **reviewer_culture (敘事)**: 無跨語系論壇第一手敘事。小木虫命中的是同名不同刊之中文《心理科学》（ECNU/中國心理學會），非本刊 ISSN 0956-7976；知乎/Reddit 針對本刊無具體投稿討論。僅保留 SciRev 聚合評分，不編造敘事。
-- **special_issue CFP**: 未找到 2024-2026 進行中的特刊徵稿；positioning 以 aims&scope + 近期文章推斷，未虛列特刊。
+- **desk_reject_pct / acceptance rate**: SciRev marks the acceptance rate n/a (the editors provided no official figure); the academic-accelerator DNS could not be resolved; there is no first-hand public source, so it is left blank and not invented.
+- **reviewer_culture (narrative)**: no first-hand narrative on cross-language forums. What matched on 小木虫 (Muchong) is the similarly named but different Chinese journal '心理科学' (ECNU/Chinese Psychological Society), not this journal with ISSN 0956-7976; Zhihu/Reddit have no specific submission discussion of this journal. Only the SciRev aggregate scores are retained, and no narrative is invented.
+- **special_issue CFP**: no ongoing 2024-2026 special issue call was found; positioning is inferred from aims&scope + recent articles, with no special issue listed without basis.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com：搜到的『心理科学』為同名不同刊（華東師大/中國心理學會主辦之中文核心刊，非 APS 本刊 ISSN 0956-7976）——命中=名稱碰撞，對本刊 0 有效結果。
-- 知乎 zhihu：無針對 APS/SAGE Psychological Science 之具體投稿/審稿週期第一手討論，僅一般心理學期刊列表，0 有效第一手結果。
-- fabiaoji/發表吧：搜尋結果未出現本刊第一手投稿經驗，0 有效結果。
-- Reddit r/AskAcademia（英文）：搜尋未回傳針對本刊之具體 desk-reject/審稿時程貼文，多為官方指引轉述，0 第一手貼文。
-- SciRev（英文，聚合）：有效，n=12 筆量化數據（首輪 2.2 月、總 6.4 月、desk 11 天、報告品質 4.0/5）。
+- 小木虫 (Muchong) muchong.com: the '心理科学' found is a similarly named but different publication (a Chinese core journal sponsored by East China Normal University/Chinese Psychological Society, not this APS journal with ISSN 0956-7976) — match = name collision, 0 valid results for this journal.
+- 知乎 (Zhihu) zhihu: no specific first-hand discussion of submission/review time for APS/SAGE Psychological Science, only general psychology journal lists, 0 valid first-hand results.
+- fabiaoji/发表吧: no first-hand submission experience for this journal appeared in the search results, 0 valid results.
+- Reddit r/AskAcademia (English): the search returned no specific desk-reject/review timeline post about this journal, mostly relays of official guidance, 0 first-hand posts.
+- SciRev (English, aggregate): valid, n=12 quantitative data entries (first round 2.2 months, total 6.4 months, desk 11 days, report quality 4.0/5).
 
 ---
 

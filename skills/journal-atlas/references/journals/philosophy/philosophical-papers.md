@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22). Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
+| **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22). Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -194,27 +194,27 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://scirev.org/journal/philosophical-papers/ (0 則評論已提交；所有量化欄位皆為 'n/a'；編輯尚未在平台上填寫 aims/scope)
+- https://scirev.org/journal/philosophical-papers/ (0 reviews submitted; all quantitative fields are 'n/a'; the editors have not yet filled in aims/scope on the platform)
 - https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/tandf-ai-guidelines
-- https://www.tandfonline.com/journals/rppa20 (僅 WebSearch 摘要可得，直接 WebFetch 回傳 403；顯示期刊涵蓋 general/analytic philosophy, epistemology, relativism, public reason, decolonization of knowledge, global democracy, world government)
-- https://www.tandfonline.com/toc/rppa20/current (僅 WebSearch 摘要可得，直接 WebFetch 回傳 403；顯示目前期為 Vol 53 No 1，2025年9月起有文章上線)
+- https://www.tandfonline.com/journals/rppa20 (available only as a web search summary, direct direct page read returned 403; shows the journal covers general/analytic philosophy, epistemology, relativism, public reason, decolonization of knowledge, global democracy, world government)
+- https://www.tandfonline.com/toc/rppa20/current (available only as a web search summary, direct direct page read returned 403; shows the current issue is Vol 53 No 1, with articles online from September 2025)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: WebSearch 摘要顯示投稿經『初步編輯篩選 + 通常兩位審稿人審稿』，但無法確認是 single-blind 或 double-anonymous；tandfonline.com/journals/rppa20/about-this-journal 與 action/journalInformation 頁面對 WebFetch 皆回傳 403 Forbidden，無法讀取原始頁面確認。
-- **ai_policy (期刊專屬版本)**: 找不到 Philosophical Papers 專屬 AI 政策頁，僅有 Taylor & Francis 出版社層級通用政策（且經第三方 Enago 摘要轉述，因原始頁 403 無法直讀），不確定本期刊是否有額外/更嚴格規定。
-- **positioning.accepts_now / methods_welcome / framing_required**: 無法直接讀取 tandfonline.com 的 aims-and-scope 頁或近期目錄的文章標題（所有 tandfonline.com URL 對 WebFetch 均回傳 403 Forbidden）；僅有間接 WebSearch 摘要確認期刊涵蓋 general/analytic philosophy、epistemology、relativism、public reason、decolonization of knowledge、global democracy、world government，證據太薄弱，不足以可靠列出 methods_welcome 或 framing 建議，避免捏造。
-- **positioning 近期 special-issue CFP**: 未找到 Philosophical Papers 近期（2024-2026）的 special issue 徵稿啟事；搜尋結果只出現其他哲學期刊（Philosophy, Philosophical Quarterly, Philosophical Studies）的 CFP，與本刊無關。
-- **experiential.review_time_months**: SciRev 頁面存在但 0 則評論提交，所有指標顯示 'n/a'；Reddit r/AskAcademia 搜尋 0 筆相關結果；小木虫 muchong.com 搜尋無期刊專屬討論；知乎搜尋僅得中文核心期刊（《哲学研究》《哲学进展》）的通用投稿建議，與本刊無關；fabiaoji/fabiao.com.cn 找到一篇本 ISSN 專屬頁面，但內容評估為高度模板化 SEO 文章（選題、文獻回顧、寫作要求等通用建議），且不同片段對 impact factor 的數字互相矛盾，無具體審稿時長數據，判定不可信。
-- **experiential.desk_reject_pct**: 同上，SciRev 顯示 'n/a'，未找到任何跨語言論壇的具體討論。
-- **experiential.acceptance_note**: 在所有查核來源（SciRev、Reddit、小木虫、知乎、fabiaoji）中均未找到第一手投稿者經驗分享。
-- **experiential.reviewer_culture**: 未找到具體、可歸因來源描述審稿人文化或傾向；依規則寧可留空，不得捏造敘事。
+- **peer_review.type**: The web search summary shows that submissions go through 'initial editorial screening + usually review by two reviewers', but whether it is single-blind or double-anonymous could not be confirmed; both the tandfonline.com/journals/rppa20/about-this-journal and action/journalInformation pages returned 403 Forbidden to a direct page read, and the original pages could not be read to confirm.
+- **ai_policy (journal-specific version)**: No Philosophical Papers-specific AI policy page was found, only Taylor & Francis's publisher-level generic policy (and relayed through a third-party Enago summary, since the original page returned 403 and could not be read directly); it is uncertain whether the journal has additional/stricter rules.
+- **positioning.accepts_now / methods_welcome / framing_required**: The aims-and-scope page on tandfonline.com and the article titles in recent tables of contents could not be read directly (all tandfonline.com URLs returned 403 Forbidden to a direct page read); only indirect web search summaries confirm that the journal covers general/analytic philosophy, epistemology, relativism, public reason, decolonization of knowledge, global democracy, world government, which is too thin as evidence to list methods_welcome or framing advice reliably, to avoid fabrication.
+- **positioning recent special-issue CFP**: No recent (2024-2026) special issue call from Philosophical Papers was found; the search results showed only CFPs from other philosophy journals (Philosophy, Philosophical Quarterly, Philosophical Studies), unrelated to this journal.
+- **experiential.review_time_months**: The SciRev page exists but has 0 reviews submitted, and all indicators show 'n/a'; a Reddit r/AskAcademia search gave 0 relevant results; a 小木虫 (Muchong, muchong.com) search found no journal-specific discussion; a 知乎 (Zhihu) search yielded only general submission advice for Chinese core journals ("Philosophical Research", "Advances in Philosophy"), unrelated to this journal; on fabiaoji/fabiao.com.cn one page dedicated to this ISSN was found, but its content was assessed as a heavily templated SEO article (general advice on topic choice, literature review, writing requirements, etc.), with different fragments giving contradictory impact factor figures and no specific review duration data, so it is judged untrustworthy.
+- **experiential.desk_reject_pct**: As above, SciRev shows 'n/a', and no specific discussion on any cross-language forum was found.
+- **experiential.acceptance_note**: No first-hand submitter experience sharing was found in any of the sources checked (SciRev, Reddit, 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji).
+- **experiential.reviewer_culture**: No specific, attributable source describing reviewer culture or leanings was found; under this atlas's sourcing rule it is preferable to leave it blank, and no narrative may be fabricated.
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org/journal/philosophical-papers/) — 0 則評論提交；所有量化欄位（首輪審稿時長、總處理時間、立即拒絕決定時間、接受率、平均審稿報告數）皆為 'n/a'；平台註明編輯尚未填寫期刊 aims/scope 資訊
-- 小木虫 muchong.com — WebSearch 查詢『"Philosophical Papers" 期刊 投稿 審稿 小木虫』回傳 0 筆與本刊相關結果（僅出現英文/中文其他哲學期刊投稿指南，未涉及 muchong.com 實際內容）
-- fabiaoji/fabiao.com.cn — 找到一篇專屬本 ISSN 的頁面 (fabiao.com.cn/sci/05568641/48.html)；評估為高度模板化 SEO 投稿建議文（選題、文獻回顧、寫作要求等），impact factor 數字自相矛盾，無具體審稿時長/接受率/退稿率數據，判定對 experiential 事實不可信
-- 知乎 zhihu.com — WebSearch 查詢『期刊名 + 知乎 + 投稿』僅回傳中文核心期刊（《哲学研究》《哲学进展》）通用討論與期刊列表整理文，未見任何針對本刊（T&F Philosophical Papers）的第一手貼文
-- Reddit r/AskAcademia — WebSearch 查詢『期刊名 + reddit + AskAcademia + review time/acceptance』回傳 0 筆結果
+- SciRev (scirev.org/journal/philosophical-papers/) — 0 reviews submitted; all quantitative fields (first review round duration, total handling time, immediate rejection decision time, acceptance rate, average number of review reports) are 'n/a'; the platform notes that the editors have not yet filled in the journal's aims/scope information
+- 小木虫 (Muchong, muchong.com) — the web search query '"Philosophical Papers" journal submission review Muchong' (Chinese search terms, translated) returned 0 results related to this journal (only English/Chinese submission guides for other philosophy journals appeared, with no actual muchong.com content)
+- fabiaoji/fabiao.com.cn — found one page dedicated to this ISSN (fabiao.com.cn/sci/05568641/48.html); assessed as a heavily templated SEO submission advice article (topic choice, literature review, writing requirements, etc.), with self-contradictory impact factor figures and no specific review duration/acceptance rate/rejection rate data, judged not credible for experiential facts
+- 知乎 (Zhihu, zhihu.com) — the web search query 'journal name + Zhihu + submission' (Chinese search terms, translated) returned only general discussion of Chinese core journals ("Philosophical Research", "Advances in Philosophy") and journal list compilations, with no first-hand post about this journal (T&F Philosophical Papers)
+- Reddit r/AskAcademia — the web search query 'journal name + reddit + AskAcademia + review time/acceptance' returned 0 results
 
 ---
 
@@ -224,7 +224,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -255,3 +255,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Review type now cited from the journal or publisher page; abstract limit now cited from the journal's own page; recorded that there is no submission fee; the journal's request for an AI statement added. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

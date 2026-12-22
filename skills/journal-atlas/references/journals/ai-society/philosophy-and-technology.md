@@ -295,7 +295,7 @@
 - SciRev: page exists at https://scirev.org/journal/philosophy-and-technology/; 0 reviews displayed as read 2026-12-16 (the earlier guessed address /journal/philosophy-technology/ returned 404).
 - APA Journal Survey: listed, n=6, avg response 3.4 months, overall acceptance 66.67% (survey respondents, n=6 — see caveat in Review Cycle Time); the earlier note that the list "appears to include only journals with at least 10 survey rows" was incorrect and is struck. Source: https://apasurvey.philx.org/journals/3132 (accessed 2026-12-16).
 - LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/23630; 0 Review(s) shown; no Average Peer Review or Competitiveness value displayed; comments show "No more data".
-- 小木虫 (muchong) and 知乎: a search for the journal name with 投稿, 审稿周期, 经验 returned 0 posts about this journal.
+- Muchong (小木虫) and Zhihu (知乎): a search for the journal name with submission, review time, experience (Chinese terms) returned 0 posts about this journal.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: one search for submission, review and desk-reject experience at this journal or Ethics and Information Technology returned 0 relevant threads.
 

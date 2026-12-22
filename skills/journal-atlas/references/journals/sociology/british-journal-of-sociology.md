@@ -128,24 +128,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23. The counts below are OpenAlex topic-assignment counts of unknown window; several exceed the 465 articles OpenAlex holds for 2021-2026 and a work can carry several topics, so they cannot be article counts. They are listed as received from the scaffold and are not used for any claim.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S173252385,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 379.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Topic-assignment count |
-|-------|--------------|
-| Contemporary Sociological Theory and Practice | 1407 |
-| Cultural Capital and Social Class | 606 |
-| Intergenerational and Educational Inequality Studies | 463 |
-| German Social Sciences and History | 430 |
-| Weber, Simmel, Sociological Theory | 343 |
-| Political Economy and Marxism | 328 |
-| Employment, Labor, and Gender Studies | 304 |
-| Crime, Deviance, and Social Control | 284 |
-| Criminal Justice and Penology | 273 |
-| Social Policy and Reform Studies | 269 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Intergenerational and Educational Inequality Studies | 28 | 28 of 379 |
+| Cultural Capital and Social Class | 26 | 26 of 379 |
+| Migration, Refugees, and Integration | 23 | 23 of 379 |
+| Contemporary Sociological Theory and Practice | 13 | 13 of 379 |
+| Elite Sociology and Global Capitalism | 13 | 13 of 379 |
+| Social Policy and Reform Studies | 12 | 12 of 379 |
+| Decolonial Thought and Epistemologies | 12 | 12 of 379 |
+| Family Dynamics and Relationships | 8 | 8 of 379 |
+| Management and Organizational Studies | 7 | 7 of 379 |
+| Social Capital and Networks | 7 | 7 of 379 |
 
 ### Orientation
 
@@ -283,7 +281,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists at /journal/british-journal-of-sociology/, 2 reviews, no timing figures except a 39-day immediate-rejection decision time (retrieved 2026-11-23). The slug /the-british-journal-of-sociology/ returns 404.
 - LetPub: not obtained (see above).
-- 小木虫 (muchong) and 知乎 (zhihu): web search "British Journal of Sociology 投稿 经验 审稿周期 小木虫 知乎" returned no muchong or zhihu thread about this journal (0 first-hand reports); an aggregator page was about a different journal.
+- 小木虫 (muchong) and 知乎 (zhihu): web search "British Journal of Sociology submission experience review cycle Muchong Zhihu" (in Chinese) returned no muchong or zhihu thread about this journal (0 first-hand reports); an aggregator page was about a different journal.
 - fabiaoji: not checked directly.
 - Reddit: web search "reddit British Journal of Sociology submission experience desk reject review time BJS" returned no Reddit thread (0 results); results were SciRev pages for other journals and a Mumsnet thread about a different journal.
 
@@ -413,5 +411,5 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years); passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; time to first decision and acceptance rate updated to the 2025 figures. | @Zaious (AI-assisted) |

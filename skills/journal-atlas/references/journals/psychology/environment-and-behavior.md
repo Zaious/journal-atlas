@@ -116,24 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S136896044,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 119.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Urban Green Space and Health | 506 |
-| Pro-Environmental Behavior and Attitudes | 501 |
-| Place Attachment and Urban Studies | 271 |
-| Urban Transport and Accessibility | 181 |
-| Climate Change Communication and Perception | 172 |
-| Environmental Sustainability in Business | 154 |
-| Behavioral Health and Interventions | 150 |
-| Spatial Cognition and Navigation | 141 |
-| Noise Effects and Management | 131 |
-| Educational Environments and Student Outcomes | 114 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Pro-Environmental Behavior and Attitudes | 32 | 32 of 119 |
+| Urban Green Space and Health | 22 | 22 of 119 |
+| Climate Change Communication and Perception | 8 | 8 of 119 |
+| Facilities and Workplace Management | 5 | 5 of 119 |
+| Urban Transport and Accessibility | 4 | 4 of 119 |
+| Place Attachment and Urban Studies | 4 | 4 of 119 |
+| Crime Patterns and Interventions | 3 | 3 of 119 |
+| Disaster Management and Resilience | 3 | 3 of 119 |
+| Decision-Making and Behavioral Economics | 2 | 2 of 119 |
+| Innovative Human-Technology Interaction | 2 | 2 of 119 |
 
 ### Orientation
 
@@ -196,31 +194,31 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 SAGE 出版社統一的 AI 政策，非 Environment and Behavior 期刊專屬頁面（未找到該刊獨立 AI 政策頁）。政策區分 assistive AI（語言/文法潤飾，免揭露）與 generative AI（產生內容如文字/圖像/參考文獻，須揭露且僅限特定用途如文獻回顧輔助、翻譯、程式碼生成、資料視覺化、參考文獻整理）。明文禁止：生成錯誤內容、以連續提示生成資料或投稿、以 GenAI 取代受訪者進行訪談、將 AI 生成圖像當作原創研究圖像、捏造引用文獻。審稿人若使用 ChatGPT 等 GenAI 生成審稿報告將不再被邀請審稿；編輯不得用 GenAI 生成決議信或未發表研究摘要。未揭露或不當使用可能依 COPE 準則導致退稿或調查。
+**AI-research finding (policy):** This is SAGE's uniform publisher AI policy, not a page specific to the journal Environment and Behavior (no separate AI policy page for the journal was found). The policy distinguishes assistive AI (language/grammar polishing, no disclosure) from generative AI (producing content such as text/images/references, requiring disclosure and limited to specific uses such as literature review assistance, translation, code generation, data visualization, reference organization). Explicitly prohibited: generating erroneous content, generating data or submissions with serial prompting, using GenAI in place of respondents for interviews, presenting AI-generated images as original research images, fabricating citations. Reviewers who use GenAI such as ChatGPT to generate review reports will no longer be invited to review; editors may not use GenAI to generate decision letters or summaries of unpublished research. Undisclosed or improper use may lead to rejection or investigation under COPE guidelines.
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
-**AI-research finding (experiential):** SciRev 頁面僅顯示一項數據：立即退稿（desk reject）決定時間約 3 天；審稿輪數、送審後拒絕率、平均審稿時長等欄位皆為 n/a（評論數不足，SciRev 尚未累積足夠使用者提交的評論）。 
+**AI-research finding (experiential):** The SciRev page shows only one data point: immediate rejection (desk reject) decision time about 3 days; fields such as number of review rounds, rejection rate after review and average review duration are all n/a (not enough reviews; SciRev has not yet accumulated enough user-submitted reviews).
 
 **Sources cited in this pass:**
 - https://journals.sagepub.com/home/eab (aims & scope, via search snippet)
 - https://scirev.org/journal/environment-and-behavior/
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
-- https://zhuanlan.zhihu.com/p/678524195 (中科院分區2023: 環境研究/心理學 2區)
+- https://zhuanlan.zhihu.com/p/678524195 (Chinese Academy of Sciences quartile 2023: environmental studies/psychology quartile 2)
 
 **Fields no evidence was found for:**
-- **ai_policy (期刊專屬)**: 找不到 Environment and Behavior 或其編輯部獨立公布的 AI 政策頁；僅有 SAGE 集團通用政策，且該政策聲明各期刊可有專屬細則，但未查獲 EAB 專屬版本
-- **preprint.allowed (期刊專屬)**: EAB 的 author-instructions 頁面因為是 JS 渲染，WebFetch 無法取得完整內文以確認該刊對投稿前已張貼 preprint 稿件的具體立場；只有 SAGE 通用政策可引
-- **experiential.review_time_months**: SciRev 該刊頁面審稿時長欄位為 n/a（樣本數不足）；未在小木虫/知乎/Reddit r/AskAcademia 查到針對此刊審稿時長的第一手討論串
-- **experiential.desk_reject_pct**: SciRev 只給出立即退稿決定時間（約3天），未給出立即退稿比例數字；也無其他來源提供百分比
-- **experiential.reviewer_culture**: 跨語言檢索（小木虫、知乎、Reddit r/AskAcademia）均未找到針對本刊審稿人風格/文化的具體第一手討論，僅查到該刊在中科院分區表中的排名資訊，非審稿文化描述，故不編造
-- **positioning.accepts_now / framing_required**: 無法取得該刊近期(2024-2026)實際文章標題列表（SAGE TOC 頁面為 JS 渲染，WebFetch 只回傳導覽外殼），也未查到近期 CFP 專屬於本刊（搜到的 AI in environmental governance CFP 頁面實際上也是 SAGE 平台首頁殼，無法確認是否為本刊或哪個刊物的 CFP），故未做仅scope層級以上的推論
+- **ai_policy (journal-specific)**: No AI policy page published separately by Environment and Behavior or its editorial office could be found; there is only the SAGE group's general policy, which states that individual journals may have specific rules, but no EAB-specific version was found
+- **preprint.allowed (journal-specific)**: Because EAB's author-instructions page is JS-rendered, direct page read could not obtain the full text to confirm the journal's specific stance on manuscripts already posted as preprints before submission; only SAGE's general policy can be cited
+- **experiential.review_time_months**: The review duration field on the journal's SciRev page is n/a (insufficient sample); no first-hand thread on this journal's review duration was found on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia
+- **experiential.desk_reject_pct**: SciRev gives only the immediate rejection decision time (about 3 days), not an immediate rejection proportion; no other source provides a percentage either
+- **experiential.reviewer_culture**: Cross-language searches (小木虫 (Muchong), 知乎 (Zhihu), Reddit r/AskAcademia) found no specific first-hand discussion of this journal's reviewer style/culture; only the journal's ranking in Chinese Academy of Sciences quartile tables was found, which is not a description of review culture, so nothing is made up
+- **positioning.accepts_now / framing_required**: A list of the journal's actual recent (2024-2026) article titles could not be obtained (the SAGE TOC page is JS-rendered and direct page read returns only the navigation shell), and no recent CFP specific to the journal was found (the AI in environmental governance CFP page found was in fact also the SAGE platform home page shell, so whether it is a CFP of this journal or of which journal could not be confirmed), so no inference beyond scope level was made
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 搜尋 "Environment and Behavior" 期刊 無專屬討論串命中，僅泛用環境科學投稿頁面
-- 知乎 zhihu.com — 命中的是中科院期刊分區彙整文章（分區資訊: 2023年環境研究1-4區, 心理學2區），非審稿經驗討論，0 條第一手審稿經驗分享
-- Reddit r/AskAcademia — site:reddit.com 搜尋 0 results，未查到任何討論串
-- fabiaoji — 未執行到獨立可用搜尋結果（一般查詢未返回該站點內容，視為 0 results）
+- 小木虫 (Muchong) muchong.com — the search for the journal "Environment and Behavior" matched no dedicated thread, only generic environmental science submission pages
+- 知乎 (Zhihu) zhihu.com — what matched were Chinese Academy of Sciences journal quartile compilation articles (quartile information: 2023 environmental studies quartile 1-4, psychology quartile 2), not review experience discussion, 0 first-hand review experiences shared
+- Reddit r/AskAcademia — site:reddit.com search 0 results, no thread found
+- fabiaoji — no separately usable search result obtained (general queries returned no content from the site, treated as 0 results)
 
 ---
 
@@ -261,5 +259,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170. | @Zaious (AI-assisted) |

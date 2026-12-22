@@ -202,11 +202,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 APA 全出版社通用政策，非本刊專屬頁面。允許使用生成式 AI 協助撰稿，但要求依用途在對應章節揭露並引註（文獻回顧→前言、翻譯潤色→作者註、程式碼/資料分析→方法、圖表製作→結果）；AI 不得列為作者；作者需自行查核 AI 產出內容與引文正確性；純文字潤色（文法/拼寫/語調）不需揭露。JEP:LMC 期刊頁面僅連結至此通用政策，未見期刊專屬加註條款。
+**AI-research finding (policy):** This is APA's policy across all its publications, not a page specific to the journal. Using generative AI to assist writing is allowed, but it must be disclosed and cited in the section corresponding to the use (literature review→introduction, translation polishing→author note, code/data analysis→method, figure production→results); AI must not be listed as an author; authors must check the correctness of AI output and citations themselves; pure text polishing (grammar/spelling/tone) needs no disclosure. The JEP:LMC journal page only links to this general policy; no journal-specific added clause was seen.
 
-**AI-research finding (positioning — what the journal accepts now):** 以人類認知（學習、記憶、語言、高階認知）之原創實驗與理論研究為主，強調方法嚴謹性、分析嚴密性、可重複性/可複現性；採用 TOP (Transparency and Openness Promotion) Guidelines。
+**AI-research finding (positioning — what the journal accepts now):** Mainly original experimental and theoretical research on human cognition (learning, memory, language, higher cognition), stressing methodological rigor, analytic tightness, and replicability/reproducibility; adopts the TOP (Transparency and Openness Promotion) Guidelines.
 
-**AI-research finding (experiential):** LetPub 頁面標示整體「接受難度：容易」，但未附具體百分比或樣本數，可信度低，未採信為正式數據。2013 年舊部落格資料顯示拒稿率 78%（含大修再議者），來源為 mindingthebrain.blogspot.com，非期刊自報且已過時，僅供背景參考不採信為現況。 
+**AI-research finding (experiential):** The LetPub page labels the overall 'acceptance difficulty: easy', but gives no specific percentage or sample size; credibility is low and it was not taken as formal data. Old blog data from 2013 shows a rejection rate of 78% (including those invited to resubmit after major revision), from mindingthebrain.blogspot.com, not self-reported by the journal and outdated, for background reference only and not taken as the current situation.
 
 **Sources cited in this pass:**
 - http://mindingthebrain.blogspot.com/2016/02/acceptance-and-rejection-rates.html
@@ -217,18 +217,18 @@
 - https://www.apa.org/pubs/journals/xlm
 
 **Fields no evidence was found for:**
-- **experiential.review_time_months**: SciRev 平台該刊頁面僅 1 筆評論、且無完整審稿週期資料（唯一數字為立即拒稿 3 天，非代表性首輪/總審稿時長）。LetPub 頁面提供兩組互相矛盾且未經交叉驗證的數字（'4-8週' 定性標籤 vs 頁面摘要提及 '6-9.5個月' 投稿至接受觀察），量級差異過大且無法確認是否指同一階段，故不採信任一數字，留白。
-- **experiential.desk_reject_pct**: SciRev 僅 1 筆評論不足以統計；LetPub 僅給定性標籤「容易」，無具體百分比或樣本數，未達可信門檻。
-- **experiential.reviewer_culture**: 遍尋小木虫(muchong.com)、知乎(zhihu.com)、fabiaoji/sfabiao、Reddit r/AskAcademia，均未命中任何針對本刊審稿人態度/文化的一手討論帖，僅命中期刊基本資料轉載頁，故留白。
-- **ai_policy (journal-specific nuance)**: 僅查得 APA 出版社層級通用生成式 AI 政策頁，JEP:LMC 期刊自身頁面未見任何加註或例外條款，故 ai_policy 標記為出版社層級政策而非期刊一手來源，signal_quality 因此僅 2。
-- **positioning special-issue CFP**: 未查得 2024-2026 任何本刊當前開放中的專刊徵稿；僅見一則舊主題 'Conflict adaptation across single-task and multi-tasking paradigms'，無法確認其徵稿狀態是否仍開放，故未列入 accepts_now 佐證。
+- **experiential.review_time_months**: the SciRev platform page for this journal has only 1 review, with no full review cycle data (the only figure is 3 days to immediate rejection, not representative of first-round/total review duration). The LetPub page gives two sets of mutually contradictory and not cross-validated figures (the '4-8 weeks' qualitative label vs the '6-9.5 months' submission-to-acceptance observation mentioned in the page summary); the difference in magnitude is too large and it cannot be confirmed whether they refer to the same stage, so neither figure is adopted and it is left blank.
+- **experiential.desk_reject_pct**: SciRev has only 1 review, not enough for statistics; LetPub gives only the qualitative label 'easy', with no specific percentage or sample size, below the credibility threshold.
+- **experiential.reviewer_culture**: a thorough search of Muchong (小木虫) (muchong.com), Zhihu (知乎) (zhihu.com), fabiaoji/sfabiao and Reddit r/AskAcademia matched no first-hand discussion thread about this journal's reviewer attitude/culture, only reposted basic journal data pages, so it is left blank.
+- **ai_policy (journal-specific nuance)**: only APA's publisher-level general generative AI policy page was found; no added or exception clause was seen on the JEP:LMC journal's own page, so ai_policy is marked as a publisher-level policy rather than a first-hand journal source, and signal_quality is therefore only 2.
+- **positioning special-issue CFP**: no currently open 2024-2026 special issue call for this journal was found; only one old theme, 'Conflict adaptation across single-task and multi-tasking paradigms', was seen, and it cannot be confirmed whether its call is still open, so it was not listed as support for accepts_now.
 
 **Cross-language checks performed:**
-- SciRev (scirev.org) — 1 則評論，僅含立即拒稿 3 天紀錄，無完整審稿週期/接受率/審稿人評語數據
-- 小木虫 muchong.com — 搜尋「JEP LMC 投稿 审稿」「学习记忆与认知 期刊」均為 0 筆本刊專屬結果，僅命中其他無關期刊討論串
-- 知乎 zhihu.com — 命中 1 篇期刊介紹文（zhuanlan.zhihu.com/p/579505707），僅為期刊基本資料轉載，非投稿經驗一手貼文
-- fabiaoji/sfabiao.com — 命中期刊資料頁，含「預計審稿時間：偏慢,4-8週」定性標籤，但無具體評論來源
-- letpub.com.cn — 命中專屬頁面（journalid=4521），含「審稿周期4-8週」「接受難度：容易」標籤，頁面聲明僅5則使用者分享且未提供可查證逐字引用
+- SciRev (scirev.org) — 1 review, containing only a record of immediate rejection in 3 days, with no full review cycle/acceptance rate/reviewer comment data
+- Muchong (小木虫) muchong.com — the searches 'JEP LMC submission review' and 'learning memory and cognition journal' (in Chinese) both had 0 results specific to this journal, matching only other unrelated journal threads
+- Zhihu (知乎) zhihu.com — matched 1 journal introduction article (zhuanlan.zhihu.com/p/579505707), only a repost of basic journal data, not a first-hand submission experience post
+- fabiaoji/sfabiao.com — found the journal data page, containing the qualitative label 'expected review time: on the slow side, 4-8 weeks', but with no specific review source
+- letpub.com.cn — found the dedicated page (journalid=4521), with the labels 'review time 4-8 weeks' and 'acceptance difficulty: easy'; the page states there are only 5 user accounts and provides no verifiable verbatim quotation
 - Reddit r/AskAcademia — 搜尋「reddit AskAcademia JEP LMC review time reject」0 筆本刊專屬結果
 
 ---

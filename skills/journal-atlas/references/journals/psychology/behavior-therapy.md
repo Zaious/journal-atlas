@@ -221,8 +221,8 @@
 - **ai_policy.gate / leniency**: Could not locate a Behavior-Therapy-specific AI policy page distinct from Elsevier's boilerplate publisher policy; leniency score is inferred from the generic Elsevier disclosure-based framework, not a journal-specific statement, hence signal_quality kept low (2)
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — searched '小木虫 Behavior Therapy 投稿 审稿'; no thread specific to this journal found, only generic forum/section pages (0 usable results)
-- 知乎 zhihu — searched '"Behavior Therapy" journal 知乎 审稿 投稿经验'; no Zhihu post found; only Chinese SCI-metrics aggregator pages (LetPub, MedSci, Datalearner) surfaced, themselves largely non-specific (0 first-hand zhihu results)
+- 小木虫 (Muchong) muchong.com — searched 'Muchong Behavior Therapy submission review'; no thread specific to this journal found, only generic forum/section pages (0 usable results)
+- 知乎 (Zhihu) zhihu — searched '"Behavior Therapy" journal Zhihu review submission experience'; no Zhihu post found; only Chinese SCI-metrics aggregator pages (LetPub, MedSci, Datalearner) surfaced, themselves largely non-specific (0 first-hand zhihu results)
 - LetPub (letpub.com.cn) — fetched journal detail page; review-cycle and acceptance-ratio sections present in template but no populated numeric data retrieved from page content (marketing boilerplate only, no journal-specific figures usable)
 - Datalearner/lmlearning.cn — page returned HTTP 410 Gone, no data retrievable
 - Reddit r/AskAcademia — searched 'reddit AskAcademia "Behavior Therapy" journal review desk reject'; no relevant thread found (0 results)

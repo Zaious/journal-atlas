@@ -216,17 +216,17 @@ Only a single personal experience on 知乎 and a single SciRev review are avail
 - https://www.zhihu.com/question/456925072
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev 該期刊頁面桌拒率標記為 n/a;LetPub、爱发表等中文比價站頁面均未提供具體桌拒或接受率數字;查無其他一手來源。
-- **cross_language: 小木虫 muchong.com**: WebSearch 對「Robotics and AI 小木虫 frontiers 投稿」無小木虫論壇原始討論串命中,僅回傳期刊資料庫頁面(ivysci、scimago、letpub 等),故列為 0 手一手論壇結果。
-- **cross_language: Reddit r/AskAcademia**: site:reddit.com 搜尋「Frontiers in Robotics」AI 回傳 0 筆結果;另一般搜尋亦僅命中 ResearchGate 問答串(非 Reddit),故本刊在 Reddit 上查無專門討論。
-- **preprint.allowed (投稿前政策細節)**: 官方作者指引頁僅明確規範「引用 preprint 的格式要求」,未見本刊/Frontiers 逐條說明『作者投稿前可否先掛 preprint』的獨立條款頁面,此欄位之 allowed 值為合理推論而非逐字條文,標記較低信心。
+- **experiential.desk_reject_pct**: the desk rejection rate on the SciRev page for this journal is marked n/a; LetPub, Aifabiao (爱发表) and other Chinese comparison site pages give no specific desk rejection or acceptance rate figure; no other first-hand source found.
+- **cross_language: Muchong (小木虫) muchong.com**: web search for 'Robotics and AI Muchong frontiers submission' matched no original Muchong forum thread and returned only journal database pages (ivysci, scimago, letpub, etc.), so it is listed as 0 first-hand forum results.
+- **cross_language: Reddit r/AskAcademia**: the site:reddit.com search for 'Frontiers in Robotics' AI returned 0 results; a further general search also matched only a ResearchGate Q&A thread (not Reddit), so no dedicated discussion of this journal was found on Reddit.
+- **preprint.allowed (details of pre-submission policy)**: the official author guidelines page only explicitly regulates 'format requirements for citing preprints'; no separate clause page was seen in which the journal/Frontiers spells out 'whether authors may post a preprint before submission', so the allowed value in this field is a reasonable inference rather than verbatim text, marked with lower confidence.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 知乎 (zhihu.com): 命中 1 篇相關問答(https://www.zhihu.com/question/456925072),含一則具體個人審稿經驗描述(嚴格但建設性、雙輪審稿、無不愉快互動)
-- 小木虫 (muchong.com): 0 筆一手討論串命中,僅回傳期刊資料庫聚合頁
-- LetPub / 爱发表 / gwyoo (中文期刊比價站): 命中,提供「審稿速度 14 週」之社群共識數字與 APC 費用資訊,但未提供桌拒率或詳細審稿人文化描述
+- Zhihu (知乎) (zhihu.com): matched 1 related Q&A (https://www.zhihu.com/question/456925072), containing one specific personal account of review experience (strict but constructive, two review rounds, no unpleasant interaction)
+- Muchong (小木虫) (muchong.com): 0 first-hand threads matched, only journal database aggregator pages returned
+- LetPub / Aifabiao (爱发表) / gwyoo (Chinese journal comparison sites): matched, providing a community consensus figure of 'review speed 14 weeks' and APC fee information, but no desk rejection rate or detailed description of reviewer culture
 - Reddit r/AskAcademia: 0 筆結果(site:reddit.com 搜尋無命中)
-- SciRev: 命中,但僅 1 筆使用者評論(樣本量極小,不代表整體)
+- SciRev: matched, but only 1 user review (extremely small sample, not representative)
 
 ---
 

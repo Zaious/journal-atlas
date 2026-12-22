@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S201005279,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 900.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Child and Animal Learning Development | 2275 |
-| Reading and Literacy Development | 1213 |
-| Cognitive and developmental aspects of mathematical skills | 1136 |
-| Language Development and Disorders | 632 |
-| Behavioral and Psychological Studies | 594 |
-| Memory Processes and Influences | 515 |
-| Early Childhood Education and Development | 411 |
-| Child and Adolescent Psychosocial and Emotional Development | 367 |
-| Human auditory perception and evaluation | 366 |
-| Diverse Scientific and Economic Studies | 362 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Animal Learning Development | 237 | 237 of 900 |
+| Cognitive and developmental aspects of mathematical skills | 135 | 135 of 900 |
+| Language Development and Disorders | 70 | 70 of 900 |
+| Reading and Literacy Development | 64 | 64 of 900 |
+| Child and Adolescent Psychosocial and Emotional Development | 30 | 30 of 900 |
+| Face Recognition and Perception | 24 | 24 of 900 |
+| Psychology of Moral and Emotional Judgment | 21 | 21 of 900 |
+| Memory Processes and Influences | 20 | 20 of 900 |
+| Cognitive Abilities and Testing | 20 | 20 of 900 |
+| Social and Intergroup Psychology | 16 | 16 of 900 |
 
 ### Orientation
 
@@ -202,11 +200,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Elsevier 出版社通用政策(非本刊專屬頁面,查無 JECP 專屬 AI 政策頁)。允許 GenAI 輔助潤飾語言/可讀性,禁止用於產生科學洞見、分析資料、下結論;文末須加揭露聲明。圖像/artwork 禁止使用生成式 AI(除非 AI 本身是研究方法的一部分且需在方法段落揭露模型名稱、版本、廠商)。未見 JECP 期刊層級的加嚴或放寬條款,故判定為 gate=conditional(需揭露)、leniency=2(允許潤飾但嚴格限制核心研究工作使用)。
+**AI-research finding (policy):** This is Elsevier's publisher-wide policy (not a page specific to this journal; no JECP-specific AI policy page was found). GenAI is allowed to assist with polishing language/readability, and may not be used to produce scientific insights, analyze data or draw conclusions; a disclosure statement must be added at the end of the article. Generative AI is prohibited for images/artwork (unless the AI is itself part of the research method and the model name, version and vendor are disclosed in the methods section). No tightened or loosened terms at JECP journal level were seen, so it is judged gate=conditional (disclosure required) and leniency=2 (polishing allowed but use in core research work strictly limited).
 
-**AI-research finding (positioning — what the journal accepts now):** 以嬰幼兒、兒童、青少年之認知/社會情緒/生理發展實證研究為主軸,近期(2025-2026)已發表主題包含:價值導向記憶的發展差異(青少年 vs 成人、測試與回饋效果)、同儕受害與攻擊行為的認知因子(青少年橫斷網絡分析)、影片式第二語言學習中家長介入對兒童英語表達的影響、家長數學焦慮對兒童早期數感發展的負向影響。目前有一個進行中的 Special Issue: 'Children's Cognitive Offloading'(客座編輯 Kristy Louise Armitage、Jonathan J. Redshaw),徵求探討兒童認知外包(cognitive offloading)發展、機制與意涵之研究,方法不限但需嚴謹實證取向。
+**AI-research finding (positioning — what the journal accepts now):** Centered on empirical research on cognitive/socioemotional/physical development of infants, children and adolescents; topics published recently (2025-2026) include: developmental differences in value-directed memory (adolescents vs adults, testing and feedback effects), cognitive factors in peer victimization and aggressive behavior (cross-sectional network analysis of adolescents), effects of parental involvement in video-based second language learning on children's English expression, and the negative effect of parental math anxiety on the development of early number sense in children. There is currently an ongoing Special Issue: 'Children's Cognitive Offloading' (guest editors Kristy Louise Armitage, Jonathan J. Redshaw), soliciting research on the development, mechanisms and implications of children's cognitive offloading, with no restriction on method but requiring a rigorous empirical approach.
 
-**AI-research finding (experiential):** SciRev 稿件品質評分 4.0/5.0,整體投稿處理評分 4.0/5.0;唯一一筆最新個別經驗結果為 rejection(拒稿)。接受率/立即拒稿率欄位 SciRev 標示為 'n/a'(無資料)。LetPub(中國學者經驗分享平台)頁面存在但『平均審稿速度』與『平均錄用比例』欄位下的『網友分享經驗』區塊目前為空,無使用者留言資料。 
+**AI-research finding (experiential):** SciRev manuscript quality score 4.0/5.0, overall submission handling score 4.0/5.0; the only latest individual experience outcome is rejection (rejected). The acceptance rate/immediate rejection rate fields are marked 'n/a' (no data) on SciRev. The LetPub (Chinese scholars' experience sharing platform) page exists but the 'user-shared experience' blocks under the 'average review speed' and 'average acceptance proportion' fields are currently empty, with no user comments.
 
 **Sources cited in this pass:**
 - https://research.com/journal/journal-of-experimental-child-psychology
@@ -217,18 +215,18 @@
 - https://www.sciencedirect.com/journal/journal-of-experimental-child-psychology/about/call-for-papers (fetch blocked 403; special issue topic confirmed via WebSearch snippet only)
 
 **Fields no evidence was found for:**
-- **ai_policy (journal-specific)**: 查無 JECP 期刊獨立的 AI 政策頁,只找到 Elsevier 出版社通用政策;無法確認本刊是否有加嚴/放寬的期刊層級規定
-- **experiential.desk_reject_pct**: SciRev 該欄位顯示 'n/a';LetPub 對應區塊無使用者留言;WebSearch 找到的『29% acceptance rate, 2-day review speed』數字來自非一手、可信度存疑的 SCI 中介網站(scizj/iikx 類站台),語意矛盾(2 天審稿週期不合理),予以捨棄不採用,故留空
-- **experiential.reviewer_culture**: 未找到小木虫、知乎、Reddit r/AskAcademia 上任何針對本刊的第一手審稿文化討論串;WebSearch 對 '小木虫 期刊' 查詢僅回傳期刊介紹類網站,無實際論壇貼文內容
-- **positioning special-issue detail**: 官方 call-for-papers 頁面 (sciencedirect.com/.../about/call-for-papers) 回傳 403,細節僅能透過 WebSearch 摘要片段取得,未經原始頁面驗證
+- **ai_policy (journal-specific)**: No separate AI policy page of the journal JECP was found, only Elsevier's publisher-wide policy; whether the journal has tightened/loosened journal-level rules could not be confirmed
+- **experiential.desk_reject_pct**: This SciRev field shows 'n/a'; the corresponding LetPub block has no user comments; the '29% acceptance rate, 2-day review speed' figures found by web search come from non-first-hand SCI intermediary sites of doubtful credibility (scizj/iikx type sites) and are semantically contradictory (a 2-day review cycle is implausible), so they were discarded and not used, and it is left blank
+- **experiential.reviewer_culture**: No first-hand thread on review culture at this journal was found on 小木虫 (Muchong), 知乎 (Zhihu) or Reddit r/AskAcademia; the web search query 'Muchong journal' returned only journal introduction sites, with no actual forum post content
+- **positioning special-issue detail**: The official call-for-papers page (sciencedirect.com/.../about/call-for-papers) returned 403; details could only be obtained from web search summary snippets, unverified against the original page
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 未直接存取論壇(僅透過 WebSearch 間接查詢 '小木虫 期刊'),0 條與本刊審稿文化/經驗相關的第一手討論串被找到,僅回傳一般期刊介紹站台
-- fabiaoji — 未搜尋到針對本刊之結果(搜尋中未出現 fabiaoji 相關連結)
-- 知乎 zhihu — 未搜尋到針對本刊之結果(搜尋中未出現 zhihu 相關連結)
-- Reddit r/AskAcademia — 未搜尋到針對本刊之結果(搜尋中未出現 reddit 相關連結)
-- LetPub (中文學術社群平台,補充查核) — 頁面存在但審稿速度/錄用比例之『網友分享經驗』欄位皆為空,0 筆使用者留言
-- 科研通 ablesci.com — 有期刊介紹頁但無審稿時間/錄用率/審稿文化相關數據
+- 小木虫 (Muchong) muchong.com — the forum was not accessed directly (only queried indirectly through web search 'Muchong journal'); 0 first-hand threads on review culture/experience at this journal were found, only general journal introduction sites returned
+- fabiaoji — no results on this journal found (no fabiaoji-related link appeared in the search)
+- 知乎 (Zhihu) zhihu — no results on this journal found (no zhihu-related link appeared in the search)
+- Reddit r/AskAcademia — no results on this journal found (no reddit-related link appeared in the search)
+- LetPub (Chinese academic community platform, supplementary check) — the page exists but the 'user-shared experience' fields for review speed/acceptance proportion are both empty, 0 user comments
+- 科研通 ablesci.com — has a journal introduction page but no data on review time/acceptance rate/review culture
 
 ---
 
@@ -269,6 +267,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,210 to USD 3,410; open access model sourced; preprint rule sourced. | @Zaious (AI-assisted) |

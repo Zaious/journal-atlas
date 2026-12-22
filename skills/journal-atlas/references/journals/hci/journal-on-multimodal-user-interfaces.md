@@ -216,17 +216,17 @@
 - https://scirev.org/journal/journal-on-multimodal-user-interfaces/
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 本刊專屬 submission guidelines 頁 (link.springer.com/journal/12193/submission-guidelines) 被導向需登入的 idp.springer.com cookie 授權頁，WebFetch 無法讀取內文；搜尋亦未找到任何第三方引用本刊明確標示 single-blind/double-blind 的具體陳述，故留空，不用 Springer CS 期刊常態猜測。
-- **experiential.desk_reject_pct**: SciRev 本刊頁面 0 筆評論，'% immediately rejected last year' 顯示 n/a；LetPub 頁面也未提供具體退稿率數字，僅有籠統的『容易』標籤。
-- **experiential.reviewer_culture**: 未找到小木虫(muchong)、知乎、Reddit r/AskAcademia 上任何針對本刊的具體審稿人風格/文化討論；搜尋皆返回期刊基本資訊頁或無關結果，無第一手審稿經驗敘述可引用。
-- **ai_policy (journal-specific)**: 找不到本刊獨立於 Springer 集團政策之外的 AI 使用細則頁；本欄位事實引用的是 Springer 出版社通用政策，非本刊定制版本，已在 summary 中註明。
+- **peer_review.type**: The journal's own submission guidelines page (link.springer.com/journal/12193/submission-guidelines) was redirected to the idp.springer.com cookie authorization page, which requires login, and direct page read could not read the content; searches also found no third-party statement explicitly labelling this journal single-blind/double-blind, so it is left blank rather than guessed from the usual practice of Springer CS journals.
+- **experiential.desk_reject_pct**: The SciRev page for this journal has 0 reviews, and '% immediately rejected last year' shows n/a; the LetPub page also gives no specific desk rejection figure, only a vague 'easy' label.
+- **experiential.reviewer_culture**: No specific discussion of reviewer style/culture for this journal was found on 小木虫 (Muchong), 知乎 (Zhihu), or Reddit r/AskAcademia; all searches returned basic journal information pages or irrelevant results, with no first-hand account of review experience to cite.
+- **ai_policy (journal-specific)**: No page of AI use rules for this journal, separate from the Springer group policy, could be found; the facts in this field cite Springer's publisher-wide policy, not a version tailored to this journal, as noted in the summary.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內搜尋未返回任何本刊相關討論串 (0 results via WebSearch)
-- 知乎 zhihu — 未找到任何針對本刊的問答或專欄討論 (0 results via WebSearch)
-- LetPub (中文投稿經驗聚合站) — 有結果：提供審稿速度區間、錄取難度『容易』評分、影響因子/分區資訊 (http://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=8896)
-- fabiaoji / sfabiao.com — 搜尋結果中出現期刊主頁連結 (https://www.sfabiao.com/sci/17837677/) 但未能進一步 fetch 取得具體投稿經驗內文，僅列為搜尋命中未深挖
-- Reddit r/AskAcademia — 未找到任何提及本刊的討論串 (0 results via WebSearch)
+- 小木虫 (Muchong, muchong.com) — the on-site search returned no thread related to this journal (0 results via web search)
+- 知乎 (Zhihu) — no Q&A or column discussion specific to this journal was found (0 results via web search)
+- LetPub (Chinese submission experience aggregator) — results found: gives a review speed range, an acceptance difficulty rating of 'easy', and impact factor / ranking-tier information (http://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=8896)
+- fabiaoji / sfabiao.com — a link to the journal's page appeared in the search results (https://www.sfabiao.com/sci/17837677/), but no further fetch obtained specific submission experience content; listed only as a search hit that was not explored further
+- Reddit r/AskAcademia — no thread mentioning this journal was found (0 results via web search)
 
 ---
 

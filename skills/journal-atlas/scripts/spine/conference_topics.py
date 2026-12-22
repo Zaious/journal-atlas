@@ -21,7 +21,7 @@ is what fit_score.py scores best.
     python conference_topics.py acm-chi --json     # per-edition counts too
 
 Without a key OpenAlex gives an IP address about 1,000 such requests a day; all
-conferences together need about 170. When that is used up, or for many runs, the
+conferences together need about 450. When that is used up, or for many runs, the
 quarterly snapshot answers the same filters without the API (needs duckdb;
 reads about 6 GB from OpenAlex's public bucket once, in about an hour):
 
@@ -30,7 +30,8 @@ reads about 6 GB from OpenAlex's public bucket once, in about an hour):
 
 Check the counts: the snapshot of 2026-10-14 files the papers of ICML, ICLR and
 NeurIPS 2021 under arXiv, so those three need the API. In December 2026 they were
-matched to the official proceedings lists by title instead.
+matched to the official proceedings lists by title instead. The entries in BY_TITLE
+have no filter that names their papers and were always counted that way.
 
 Add an edition by adding its filter; check the count it prints against the
 number of accepted papers before writing it.
@@ -60,6 +61,7 @@ UNKNOWN = "unknown"  # OpenAlex's key for papers without a primary topic
 PACMHCI = "primary_location.source.id:S4210183893"
 IMWUT = "primary_location.source.id:S4210219751"
 TVCG = "primary_location.source.id:S84775595"
+TOG = "primary_location.source.id:S185367456"
 AAAI = "primary_location.source.id:S4210191458"
 
 
@@ -84,6 +86,38 @@ def _acl(**volumes: str) -> dict[str, list[str]]:
     return {year.strip("y"): [f"doi_starts_with:10.18653/v1/{year.strip('y')}.{v}." for v in vols.split()]
             for year, vols in volumes.items()}
 
+
+def _springer(**volumes: str) -> dict[str, list[str]]:
+    """{y2024: "031-72624-8 ..."} -> one filter per volume, by the end of its ISBN."""
+    return {year.strip("y"): [f"doi_starts_with:10.1007/978-3-{v}" for v in vols.split()]
+            for year, vols in volumes.items()}
+
+
+def _faia(first: int, last: int) -> list[str]:
+    """ECAI papers have running numbers inside a book series, with no prefix of
+    their own; OpenAlex takes up to 100 values in one filter."""
+    numbers = [f"10.3233/faia{n}" for n in range(first, last + 1)]
+    return ["doi:" + "|".join(numbers[i:i + 100]) for i in range(0, len(numbers), 100)]
+
+
+# ECCV: the main volumes, not the workshop volumes. ISBN 978-3-031-
+_ECCV = {
+    "2022": "19769-7 19772-7 19775-8 19778-9 19781-9 19784-0 19787-1 19790-1 19797-0 "
+            "19800-7 19803-8 19806-9 19809-0 19812-0 19815-1 19818-2 19821-2 19824-3 "
+            "19827-4 19830-4 19833-5 19836-6 19839-7 19842-7 20044-1 20047-2 20050-2 "
+            "20053-3 20056-4 20059-5 20062-5 20065-6 20068-7 20071-7 20074-8 20077-9 "
+            "20080-9 20083-0 20086-1",
+    "2024": "72624-8 72627-9 72630-9 72633-0 72640-8 72643-9 72646-0 72649-1 72652-1 "
+            "72655-2 72658-3 72661-3 72664-4 72667-5 72670-5 72673-6 72684-2 72691-0 "
+            "72698-9 72751-1 72754-2 72761-0 72764-1 72775-7 72784-9 72848-8 72855-6 "
+            "72890-7 72897-6 72904-1 72907-2 72913-3 72920-1 72933-1 72940-9 72943-0 "
+            "72946-1 72949-2 72952-2 72967-6 72970-6 72973-7 72980-5 72983-6 72986-7 "
+            "72989-8 72992-8 72995-9 72998-0 73001-6 73004-7 73007-8 73010-8 73013-9 "
+            "73016-0 73021-4 73024-5 73027-6 73030-6 73033-7 73036-8 73039-9 73113-6 "
+            "73116-7 73195-2 73202-7 73209-6 73220-1 73223-2 73226-3 73229-4 73232-4 "
+            "73235-5 73242-3 73247-8 73254-6 73337-6 73347-5 73383-3 73390-1 73397-0 "
+            "73404-5 73411-3 73414-4 73464-9 73636-0 73650-6 73661-2 73668-1",
+}
 
 # ECSCW's journal papers appear in the journal CSCW, which marks them only by its
 # collection "ECSCW contributions" (https://link.springer.com/collections/ejfghegaae,
@@ -161,6 +195,49 @@ EDITIONS: dict[str, dict[str, list[str]]] = {
                   y2025="emnlp-main"),
     "naacl": _acl(y2021="naacl-main", y2022="naacl-main", y2024="naacl-long naacl-short",
                   y2025="naacl-long naacl-short"),
+}
+EDITIONS.update({
+    "acm-sigir": _acm(y2021="3404835", y2022="3477495", y2023="3539618", y2024="3626772", y2025="3726302"),
+    "acm-wsdm": _acm(y2021="3437963", y2022="3488560", y2023="3539597", y2024="3616855", y2025="3701551"),
+    "acm-cikm": _acm(y2021="3459637", y2022="3511808", y2023="3583780", y2024="3627673", y2025="3746252"),
+    "ecir": _springer(y2021="030-72113-8 030-72240-1", y2022="030-99736-6 030-99739-7",
+                      y2023="031-28244-7 031-28238-6 031-28241-6",
+                      y2024="031-56027-9 031-56060-6 031-56063-7 031-56066-8 031-56069-9 031-56072-9",
+                      y2025="031-88708-6 031-88711-6 031-88714-7 031-88717-8 031-88720-8"),
+    "icwsm": {str(2006 + v): [f"doi_starts_with:10.1609/icwsm.v{v}"] for v in range(15, 20)},
+    "ijcai": {str(y): [f"doi_starts_with:10.24963/ijcai.{y}/"] for y in range(2021, 2026)},
+    "ecai": {"2023": _faia(230247, 230647), "2024": _faia(240459, 241076), "2025": _faia(250778, 251489)},
+    "ieee-iccv": {"2021": ["doi_starts_with:10.1109/iccv48922"], "2023": ["doi_starts_with:10.1109/iccv51070"],
+                  "2025": ["doi_starts_with:10.1109/iccv51701"]},
+    "eccv": {year: [f"doi_starts_with:10.1007/978-3-031-{v}" for v in vols.split()] for year, vols in _ECCV.items()},
+    "eacl": _acl(y2021="eacl-main", y2023="eacl-main", y2024="eacl-long eacl-short"),
+    "interspeech": {str(y): [f"doi_starts_with:10.21437/interspeech.{y}-"] for y in range(2021, 2026)},
+    "ieee-percom": {str(y): [f"doi_starts_with:10.1109/percom{n}"] for y, n in
+                    zip(range(2021, 2026), (50583, 53586, 56429, 59722, 64205))},
+    "acm-sigcse-ts": _acm(y2021="3408877", y2022="3478431", y2023="3545945", y2024="3626252", y2025="3641554"),
+    "acm-icer": _acm(y2021="3446871", y2022="3501385", y2023="3568813", y2024="3632620", y2025="3702652"),
+    "aied": _springer(y2021="030-78292-4 030-78270-2", y2022="031-11644-5", y2023="031-36272-9",
+                      y2024="031-64302-6 031-64299-9",
+                      y2025="031-98414-3 031-98417-4 031-98420-4 031-98459-4 031-98462-4 031-98465-5"),
+    "lak": _acm(y2021="3448139", y2022="3506860", y2023="3576050", y2024="3636555", y2025="3706468"),
+    "acm-mm": _acm(y2021="3474085", y2022="3503161", y2023="3581783", y2024="3664647", y2025="3746027"),
+    # Journal papers are one issue of the year's volume, conference papers have their own volume.
+    "ieee-ismar": _issues(TVCG, {str(1994 + v): f"{v}/11" for v in range(27, 32)}),
+    "acm-siggraph": _issues(TOG, {str(1981 + v): f"{v}/4" for v in range(40, 45)}),
+})
+for _year, _doi in {"2021": "ismar52148", "2022": "ismar55827", "2023": "ismar59233", "2024": "ismar62088",
+                    "2025": "ismar67309"}.items():
+    EDITIONS["ieee-ismar"][_year].append(f"doi_starts_with:10.1109/{_doi}")
+for _year, _doi in {"2022": "3528233", "2023": "3588432", "2024": "3641519", "2025": "3721238"}.items():
+    EDITIONS["acm-siggraph"][_year].append(f"doi_starts_with:10.1145/{_doi}")
+# Proceedings without DOIs, and with no OpenAlex source of their own: counted by
+# matching the titles of the official list, never by a filter.
+BY_TITLE = {
+    "aamas": "https://www.ifaamas.org/Proceedings/aamas2025/forms/contents.htm",
+    "aistats": "https://proceedings.mlr.press/",
+    "colt": "https://proceedings.mlr.press/",
+    "soups": "https://www.usenix.org/conferences/byname/884",
+    "uai": "https://proceedings.mlr.press/",
 }
 for _year, _doi in {"2021": "vr50410", "2022": "vr51125", "2023": "vr55154", "2024": "vr58804",
                     "2025": "vr59515"}.items():

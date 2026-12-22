@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210240362,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 736.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Emotional Intelligence and Performance | 562 |
-| Psychological Well-being and Life Satisfaction | 373 |
-| Health and Well-being Studies | 345 |
-| COVID-19 and Mental Health | 325 |
-| Resilience and Mental Health | 239 |
-| Child and Adolescent Psychosocial and Emotional Development | 227 |
-| Optimism, Hope, and Well-being | 208 |
-| Impact of Technology on Adolescents | 173 |
-| Diverse Scientific Research Studies | 146 |
-| COVID-19 Pandemic Impacts | 130 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| COVID-19 and Mental Health | 54 | 54 of 736 |
+| Impact of Technology on Adolescents | 47 | 47 of 736 |
+| Psychological Well-being and Life Satisfaction | 42 | 42 of 736 |
+| Emotional Intelligence and Performance | 32 | 32 of 736 |
+| Student Stress and Coping | 29 | 29 of 736 |
+| Personality Traits and Psychology | 23 | 23 of 736 |
+| Child and Adolescent Psychosocial and Emotional Development | 17 | 17 of 736 |
+| Mindfulness and Compassion Interventions | 17 | 17 of 736 |
+| Attachment and Relationship Dynamics | 15 | 15 of 736 |
+| Religion, Spirituality, and Psychology | 14 | 14 of 736 |
 
 ### Orientation
 
@@ -207,24 +207,24 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://ijip.in/reviewer-guidelines/ (要求審稿人於收到稿件後 30 天內回覆意見，同屬期刊自身規範而非第三方經驗)
+- https://ijip.in/reviewer-guidelines/ (requires reviewers to reply with comments within 30 days of receiving the manuscript; likewise the journal's own rule rather than third-party experience)
 - https://ijip.in/submission-criteria/
-- https://ijip.in/submission-criteria/ (期刊自稱：審稿約需時，未達第三方查證標準，故未採用為 experiential 數值)
-- https://ijip.in/wp-content/uploads/2025/05/18.01.219.20251302.pdf (近期論文範例，含 AI 相關主題篇名)
+- https://ijip.in/submission-criteria/ (journal's own claim: the time review takes; does not meet the third-party verification standard, so not used as an experiential value)
+- https://ijip.in/wp-content/uploads/2025/05/18.01.219.20251302.pdf (example of a recent paper, with an AI-related title)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate / leniency_1_5**: ijip.in 的投稿頁 (submission-criteria) 與審稿頁 (reviewer-guidelines) 皆未提及 AI/ChatGPT/生成式 AI 使用規範,出版商 RED'SHINE Publication 亦查無獨立公開的 AI 政策頁,故無法判定寬鬆度或是否需揭露/授權。
-- **peer_review.type**: 官網僅稱 Editorial Board 先做初審(範疇/格式/原創性),再送外部 referee,但未寫明是否為 blind/double-blind、每篇幾位審稿人,故無法標註具體審稿類型。
-- **preprint.allowed**: ijip.in 全站(含 submission-criteria、about-us)未見任何 preprint/預印本政策文字,無公開來源可查。
-- **experiential.review_time_months / desk_reject_pct**: 官網自稱『審稿 14 天、接受後 20 天內出版』,但這是期刊自我陳述而非第三方經驗證據;SciRev 上查無此刊條目(僅查到同名相似刊 International Journal of Psychology 的資料,非本刊),小木虫/知乎/Reddit r/AskAcademia 均查無討論串,故未列入 experiential 數值,僅存疑地保留於 notes。
-- **experiential.reviewer_culture**: 無任何跨語言論壇(小木虫、知乎、fabiaoji、Reddit)提及本刊審稿人風格或互動經驗,無具體來源支撐,依規則留白不編造。
+- **ai_policy.gate / leniency_1_5**: Neither the submission page (submission-criteria) nor the review page (reviewer-guidelines) on ijip.in mentions rules on AI/ChatGPT/generative AI use, and no separately published AI policy page of the publisher RED'SHINE Publication was found, so neither the degree of leniency nor whether disclosure/permission is needed can be determined.
+- **peer_review.type**: The journal's own site only says the Editorial Board does an initial review first (scope/format/originality) and then sends to external referees, but does not state whether it is blind/double-blind or how many reviewers per article, so the specific review type cannot be marked.
+- **preprint.allowed**: No preprint policy text was seen anywhere on ijip.in (including submission-criteria, about-us), and there is no public source to consult.
+- **experiential.review_time_months / desk_reject_pct**: The journal's own site claims 'review 14 days, publication within 20 days after acceptance', but this is the journal's self-statement rather than third-party experiential evidence; no entry for this journal was found on SciRev (only data for the similarly named International Journal of Psychology, not this journal), and no thread was found on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia, so it was not listed as an experiential value and is only kept in notes as doubtful.
+- **experiential.reviewer_culture**: No cross-language forum (小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, Reddit) mentions this journal's reviewer style or interaction experience; with no concrete source, under this atlas's sourcing rule it is left blank and not made up.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋 "Indian Psychology" 查無與本刊相關的討論串,結果全為與 IJIP 無關的『印度心理學』學術介紹頁面 (0 relevant results)
-- 知乎 zhihu — 搜尋「International Journal of Indian Psychology 版面費 審稿」查無知乎討論串,僅回傳 ijip.in 官網自身頁面 (0 forum results)
-- fabiaoji — 未搜到任何獨立索引結果,查詢未返回 fabiaoji 站內內容 (0 results)
-- Reddit r/AskAcademia — 搜尋 "International Journal of Indian Psychology" IJIP 查無 Reddit 討論串,僅回傳期刊官方/索引站頁面 (0 forum results)
-- SciRev — 直接查詢頁面回傳 400 錯誤;透過搜尋僅找到同名相似但不同的『International Journal of Psychology』(Wiley 刊物)之 SciRev 資料,非本刊,故視為 0 relevant reviews for IJIP
+- 小木虫 (Muchong) muchong.com — the search "Indian Psychology" found no thread related to this journal; all results were academic introduction pages on 'Indian psychology' unrelated to IJIP (0 relevant results)
+- 知乎 (Zhihu) zhihu — the search "International Journal of Indian Psychology page charges review" found no Zhihu thread, returning only pages of the ijip.in official site itself (0 forum results)
+- fabiaoji — no separate indexed result found; the query returned no content from within the fabiaoji site (0 results)
+- Reddit r/AskAcademia — the search "International Journal of Indian Psychology" IJIP found no Reddit thread, returning only the journal's official/indexing site pages (0 forum results)
+- SciRev — a direct page query returned error 400; search found only SciRev data for the similarly named but different 'International Journal of Psychology' (a Wiley journal), not this journal, so treated as 0 relevant reviews for IJIP
 
 ---
 

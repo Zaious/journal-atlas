@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | Yes |
 | **Explicit permission gate?** | No: a full bar, not a permission rule |
 | **Leniency (1-5)** | 1 |
-| **Summary** | Journal's own: forbids the use of AI in any part of the writing process (generative AI): papers that use it for drafting, editing, language refinement or translation are not accepted ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22). This is stricter than the policy of Taylor & Francis, under which AI cannot be an author |
+| **Summary** | Journal's own: forbids the use of AI in any part of the writing process (generative AI): papers that use it for drafting, editing, language refinement or translation are not accepted ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22). This is stricter than the policy of Taylor & Francis, under which AI cannot be an author. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20 |
 
 ### Preprint Policy
@@ -217,19 +217,19 @@
 - https://www.thepsychoanalyticquarterly.org/submission-information
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 無此刊條目;小木虫、知乎、letpub、sfabiao、Reddit r/AskAcademia 均查無任何審稿週期的第一手經驗分享
-- **experiential.desk_reject_pct**: 無任何公開來源(含期刊自身、T&F、SciRev、中英文論壇)揭露退稿率數據
-- **experiential.acceptance_note**: letpub 明確顯示『同領域作者分享投稿经验：共0条』,無中國作者第一手投稿結果描述;英文論壇亦無相關討論
-- **experiential.reviewer_culture**: 查無任何具體來源描述審稿人風格/文化,依規則不可用通用敘事填補,故留空
-- **ai_policy.leniency_1_5 (journal-specific)**: 本刊官方投稿頁(thepsychoanalyticquarterly.org/submission-information)未提及 AI 政策字樣;僅能引用 T&F 集團通用政策作為推定值,非本刊確認的期刊層級規定
+- **experiential.review_time_months**: SciRev has no entry for this journal; no first-hand experience sharing on review time was found on 小木虫 (Muchong), 知乎 (Zhihu), letpub, sfabiao or Reddit r/AskAcademia
+- **experiential.desk_reject_pct**: no public source (including the journal itself, T&F, SciRev, Chinese and English forums) discloses rejection rate data
+- **experiential.acceptance_note**: letpub clearly shows 'submission experience shared by authors in the same field: 0 entries', with no first-hand description of submission outcomes from authors in China; English forums also have no relevant discussion
+- **experiential.reviewer_culture**: no specific source describing reviewer style/culture was found; under this atlas's sourcing rule it must not be filled with generic narrative, so it is left blank
+- **ai_policy.leniency_1_5 (journal-specific)**: the journal's official submission page (thepsychoanalyticquarterly.org/submission-information) contains no AI policy wording; only the T&F group's general policy can be cited as a presumed value, not a journal-level rule confirmed by this journal
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋『Psychoanalytic Quarterly 审稿』無相關討論結果(0 results)
-- 知乎 zhihu — 搜尋『Psychoanalytic Quarterly 投稿』僅出現該刊介紹性文章列表(精神分析文獻清單),無具體投審稿經驗分享(0 first-hand results)
-- letpub.com.cn(中國學者投稿經驗平台,近似 fabiaoji)— 期刊頁面明確顯示『同領域作者分享投稿经验：共0条』,即目前無任何中國作者投稿經驗記錄(confirmed 0 results)
-- sfabiao.com(SCI 期刊查詢,近似 fabiaoji)— 僅提供期刊影響因子等 metrics,無審稿週期/接受率等經驗數據(0 experiential results)
-- Reddit r/AskAcademia — site:reddit.com 搜尋『Psychoanalytic Quarterly』未返回任何 Reddit 討論串(0 results)
-- SciRev — 嘗試查詢該期刊審稿數據,平台無此刊之審稿記錄可存取(fetch failed / no entry found)
+- 小木虫 (Muchong) muchong.com — searching 'Psychoanalytic Quarterly review' (in Chinese) had no relevant discussion results (0 results)
+- 知乎 (Zhihu) zhihu — searching 'Psychoanalytic Quarterly submission' (in Chinese) turned up only lists of introductory articles about the journal (psychoanalytic literature lists), with no specific submission and review experience sharing (0 first-hand results)
+- letpub.com.cn (a platform for Chinese scholars' submission experience, similar to fabiaoji) — the journal page clearly shows 'submission experience shared by authors in the same field: 0 entries', that is, there is currently no record of submission experience from any author in China (confirmed 0 results)
+- sfabiao.com (SCI journal lookup, similar to fabiaoji) — provides only metrics such as journal impact factor, with no experience data such as review time/acceptance rate (0 experiential results)
+- Reddit r/AskAcademia — a site:reddit.com search for 'Psychoanalytic Quarterly' returned no Reddit thread (0 results)
+- SciRev — tried to query review data for the journal; the platform has no accessible review records for it (fetch failed / no entry found)
 
 ---
 
@@ -240,6 +240,7 @@
 ### Hard Blockers
 
 - Any use of generative AI in the writing process: drafting, editing, language refinement or translation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22)
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -270,3 +271,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: submission fee added; submission language added; the journal's own AI rule added; peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

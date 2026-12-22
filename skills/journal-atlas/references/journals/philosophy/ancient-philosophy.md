@@ -191,17 +191,17 @@ Only a single anonymous commenter states that "reports are, in my experience, al
 - https://www.pdcnet.org/ancientphil/ancient-philosophy (aims & scope, editor info)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate/leniency/summary**: PDC 官方頁面與期刊自身頁面均無 AI 政策聲明；未搜得任何一手來源，故留白而非套用通用生成式 AI 政策敘事
-- **positioning.accepts_now / recent article titles**: PDC 官網文章列表頁與 Seton Hall vol.35 iss.1 頁面回傳 403 或僅顯示編輯前言，無法取得 2024-2026 實際發表篇目清單，故未能具體列出近期接受主題，僅能依 scope 敘述推論
-- **experiential.desk_reject_pct**: SciRev 條目網頁本身回傳 403 無法讀取，且 Endoxa 問卷未拆分 desk-reject 比例；查無任何一手數據
-- **experiential.acceptance_note**: 查無關於接受率、審稿輪數或改稿要求的具體一手敘述
-- **cross_language sources for this journal**: 小木虫/知乎/PTT 等中文學術社群幾乎不討論西方古典哲學小眾期刊，Reddit r/AskAcademia 亦無相關討論串，屬預期內的 0 結果，非搜尋失敗
+- **ai_policy.gate/leniency/summary**: Neither the official PDC page nor the journal's own page states an AI policy; no first-hand source was found, so it is left blank rather than applying a generic generative AI policy narrative
+- **positioning.accepts_now / recent article titles**: The article list page on the PDC site and the Seton Hall vol.35 iss.1 page returned 403 or showed only the editorial foreword, so a list of articles actually published in 2024-2026 could not be obtained; recently accepted topics therefore could not be listed specifically and can only be inferred from the scope statement
+- **experiential.desk_reject_pct**: The SciRev entry page itself returned 403 and could not be read, and the Endoxa survey does not break out the desk-reject proportion; no first-hand data was found
+- **experiential.acceptance_note**: No specific first-hand account of the acceptance rate, number of review rounds, or revision requirements was found
+- **cross_language sources for this journal**: Chinese academic communities such as 小木虫 (Muchong)/知乎 (Zhihu)/PTT hardly discuss niche journals of Western classical philosophy, and Reddit r/AskAcademia has no related thread either; this is an expected 0 result, not a search failure
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內搜尋 "Ancient Philosophy" 期刊：0 相關結果 (僅索引到與主題無關頁面)
-- 知乎 zhihu.com — 搜尋 "Ancient Philosophy 期刊 投稿"：0 直接相關結果，僅命中哲學期刊分區列表泛用文章
+- 小木虫 (Muchong, muchong.com) — on-site search for the journal "Ancient Philosophy": 0 relevant results (only pages unrelated to the topic were indexed)
+- 知乎 (Zhihu, zhihu.com) — search for "Ancient Philosophy journal submission" (Chinese search terms, translated): 0 directly relevant results, only a general article listing philosophy journal ranking tiers was matched
 - Reddit r/AskAcademia — 搜尋 "Ancient Philosophy journal Pittsburgh submission"：0 結果
-- SciRev.sc — 直接頁面回傳 HTTP 403，改以 Google 搜尋摘要取得的資訊有限，未能取得平台聚合統計數字
+- SciRev.sc — the direct page returned HTTP 403; the information obtained instead from Google search summaries was limited, and the platform's aggregate statistics could not be obtained
 
 ---
 

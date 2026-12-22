@@ -274,7 +274,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev: 1 review, first round 2.6 months, quality 4.0 of 5, overall 5.0 of 5; immediate-rejection fields n/a.
 - LetPub: 4 reviews, average peer review 6 weeks, no competitiveness value, no comment text.
-- 小木虫 (muchong) and 知乎: search "International Journal of Educational Technology in Higher Education letpub review time 审稿 投稿经验 小木虫 知乎" returned 0 posts about this journal.
+- Muchong (小木虫) and Zhihu (知乎): search "International Journal of Educational Technology in Higher Education letpub review time review submission experience Muchong Zhihu" (partly in Chinese) returned 0 posts about this journal.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: search for submission, review and desk-reject experience returned 0 relevant threads.
 

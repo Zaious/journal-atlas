@@ -86,7 +86,7 @@
 | **Has journal-specific AI policy?** | Partly. The live instructions' checklist asks for a 'Declaration of generative AI use' statement saying whether and how generative AI was used, and, if not used, saying so (suggested wording given), and refers to the publisher's AI guidance for permitted scenarios (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20, read in a real browser on 2026-11-24). The permitted-use rules themselves are the Taylor & Francis publisher-wide policy; the 2022 archive copy predated any AI rule. |
 | **Explicit permission gate?** | conditional — disclosure is required for article submissions. |
 | **Leniency (1-5)** | 3 (this atlas's own scale: use is allowed for ideas, copyediting, translation, literature classification and coding help, with a mandatory disclosure statement; replacing core author responsibilities is not allowed) |
-| **Summary** | Taylor & Francis (policy page archive 2026-11-20) supports responsible use for idea exploration, copyediting, language improvement and translation, literature classification and coding assistance; authors must acknowledge any use with the tool's full name and version, how it was used and why, in a specific disclosure statement; AI tools must not be listed as authors; authors stay accountable for content and references. |
+| **Summary** | Taylor & Francis (policy page archive 2026-11-20) supports responsible use for idea exploration, copyediting, language improvement and translation, literature classification and coding assistance; authors must acknowledge any use with the tool's full name and version, how it was used and why, in a specific disclosure statement; AI tools must not be listed as authors; authors stay accountable for content and references. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rics20 (journal checklist item); https://web.archive.org/web/20261120051400/https://taylorandfrancis.com/our-policies/ai-policy/ (publisher policy) |
 
 ### Preprint Policy
@@ -271,7 +271,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev: two guessed addresses for the journal both returned HTTP 404; 0 reviews located.
 - LetPub: not located in the searches run; 0 results.
-- 小木虫 (muchong) and 知乎: search "Information, Communication & Society 期刊 投稿经验 审稿周期 letpub 小木虫 知乎" returned 0 posts about this journal; the results were a third-party indexing page and publisher pages.
+- Muchong (小木虫) and Zhihu (知乎): search "Information, Communication & Society journal submission experience review time letpub Muchong Zhihu" (in Chinese) returned 0 posts about this journal; the results were a third-party indexing page and publisher pages.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: search for submission, desk-reject and review-time experience returned 0 relevant threads.
 
@@ -287,6 +287,7 @@
 - English only; double-anonymized review requires an anonymised manuscript (Format; Peer Review).
 - A 10% acceptance rate for the last full calendar year, as stated by the journal (Metrics > Acceptance Rate).
 - Typical papers run to no more than 8,000 words including abstract, tables, references, captions and endnotes (live instructions, read in a real browser on 2026-11-24; Format > Word limit); a data availability statement is required, and survey-based work must follow the disclosure standards named in the instructions (Format; Framing Requirements).
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -328,3 +329,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

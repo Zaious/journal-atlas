@@ -199,18 +199,18 @@
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
 
 **Fields deliberately left blank, and why:**
-- **ai_policy — journal-specific page**: Utilitas的author-instructions與peer-review-information頁均未提及AI/生成式AI政策;僅能引用CUP出版社通用政策,無法確認是否有期刊層級的額外限制或豁免
-- **experiential.review_time_months**: SciRev該期刊條目顯示0筆審稿人回報數據('No reviews have yet been submitted for this journal');無小木虫/知乎/fabiaoji/Reddit r/AskAcademia討論串可查(此為冷門哲學期刊,非中國學術圈常見投稿目標,搜尋均為0結果)
-- **experiential.desk_reject_pct**: SciRev '% immediately rejected last year' 欄位無資料;無其他公開來源提供具體數字
-- **experiential.reviewer_culture**: 無任何論壇/社群第一手經驗分享可查,不可依產業刻板印象杜撰
-- **experiential.acceptance_note quantified figure**: 僅能提供期刊專屬的時效性事實(2026-06-30暫停投稿、審稿積壓),無法提供具體接受率數字;不套用哲學期刊產業通論作為本刊數字
-- **preprint.allowed — journal-specific confirmation**: 僅查得CUP通用green OA/preprint政策頁,未查得Utilitas期刊專屬確認頁面明文引用此政策
+- **ai_policy — journal-specific page**: Neither Utilitas's author-instructions page nor its peer-review-information page mentions an AI/generative AI policy; only CUP's publisher generic policy can be cited, and it could not be confirmed whether there are additional journal-level restrictions or exemptions
+- **experiential.review_time_months**: The SciRev entry for this journal shows 0 reviewer-experience data reports ('No reviews have yet been submitted for this journal'); there is no thread on 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit r/AskAcademia (this is a little-known philosophy journal, not a common submission target in Chinese academic circles, and all searches gave 0 results)
+- **experiential.desk_reject_pct**: SciRev's '% immediately rejected last year' field has no data; no other public source provides a specific figure
+- **experiential.reviewer_culture**: There is no first-hand forum/community experience sharing to consult, and it must not be invented from industry stereotypes
+- **experiential.acceptance_note quantified figure**: Only journal-specific time-sensitive facts can be provided (submissions paused on 2026-06-30, review backlog); no specific acceptance rate figure can be provided; general claims about the philosophy journal field are not applied as this journal's figures
+- **preprint.allowed — journal-specific confirmation**: Only CUP's general green OA/preprint policy page was found; no journal-specific confirmation page for Utilitas explicitly citing this policy was found
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 未見Utilitas期刊專屬討論串;論壇以理工/SCI期刊為主,效益主義/分析哲學冷門期刊無相關帖子 (0 results)
-- fabiaoji 發表記 — 未能直接查詢該平台資料庫,一般性描述其涵蓋SSCI但無法確認是否收錄Utilitas (無法查證/0 results)
-- 知乎 zhihu.com — 搜尋僅返回「功利主義」哲學概念詞條與百科內容,無Utilitas期刊投稿/審稿經驗分享 (0 results)
-- Reddit r/AskAcademia — site:reddit.com搜尋未返回任何Utilitas相關討論串 (0 results)
+- 小木虫 (Muchong) muchong.com — no thread dedicated to Utilitas seen; the forum is mainly about science and engineering/SCI journals, with no posts on niche utilitarianism/analytic philosophy journals (0 results)
+- fabiaoji 發表記 — the platform's database could not be queried directly; general descriptions say it covers SSCI, but whether it includes Utilitas could not be confirmed (unverifiable/0 results)
+- 知乎 (Zhihu) zhihu.com — the search returned only entries and encyclopedia content on the philosophical concept of utilitarianism, with no submission/review experience for the journal Utilitas (0 results)
+- Reddit r/AskAcademia — a site:reddit.com search returned no thread about Utilitas (0 results)
 
 ---
 

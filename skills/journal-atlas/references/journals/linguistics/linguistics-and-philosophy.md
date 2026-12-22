@@ -287,7 +287,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page and reviews page exist, 2 reviews (figures used above).
 - LetPub: journal page exists (https://www.letpub.com/journal-selector/journal/12402), 0 reviews, no review-speed or competitiveness value shown.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Linguistics and Philosophy 期刊 Springer 投稿 经验 审稿 周期 小木虫 知乎 语言学 哲学" returned no muchong or zhihu thread about this journal.
+- 小木虫 (Muchong) and 知乎 (Zhihu): web search "Linguistics and Philosophy journal Springer submission experience review cycle Muchong Zhihu linguistics philosophy" (Chinese search terms, translated) returned no muchong or zhihu thread about this journal.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "reddit", "submission", "review time", "desk reject" returned no Reddit thread; only Daily Nous posts on philosophy journals in general, none about this journal.
 

@@ -200,16 +200,16 @@
 - https://uhpress.hawaii.edu/title/pew/ (投稿格式要求)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5 / gate**: UH Press 期刊頁與 journal 自身頁面均未公開 AI 政策；亦無 UH Press 出版社層級的通用生成式 AI 政策頁可查到（Google/WebSearch 未命中）。未見即不可捏造，故留空。
-- **peer_review.type**: 官方頁面僅稱'peer-reviewed'/'blind PDF' 投稿，未明確聲明是 single-blind 或 double-blind；Wikipedia 與 UH Press 頁均無明確聲明，故不填具體類型，僅記錄'blind submission'此一可查事實。
-- **preprint.allowed**: 查無期刊或出版社公開的 preprint 政策聲明（UH Press 期刊頁、Project MUSE 頁均未提及）。
-- **experiential.review_time_months / desk_reject_pct / acceptance_note / reviewer_culture**: SciRev 該刊條目全部欄位為 n/a（0 reviews 已提交）；小木虫/知乎搜尋未命中該刊任何討論串；Reddit r/AskAcademia 搜尋亦未命中。無任何第一手或跨語言公開討論可供引用，依規則誠實留空而非編造。
+- **ai_policy.leniency_1_5 / gate**: Neither the UH Press journal page nor the journal's own page publishes an AI policy; no UH Press publisher-level generic generative AI policy page could be found either (no Google/web search hit). What was not seen must not be fabricated, so it is left blank.
+- **peer_review.type**: The official page says only 'peer-reviewed'/'blind PDF' submission and does not explicitly state single-blind or double-blind; neither Wikipedia nor the UH Press page has an explicit statement, so no specific type is filled in and only the checkable fact of 'blind submission' is recorded.
+- **preprint.allowed**: No public preprint policy statement from the journal or publisher was found (neither the UH Press journal page nor the Project MUSE page mentions it).
+- **experiential.review_time_months / desk_reject_pct / acceptance_note / reviewer_culture**: All fields of the SciRev entry for this journal are n/a (0 reviews submitted); 小木虫 (Muchong)/知乎 (Zhihu) searches matched no thread on this journal; a Reddit r/AskAcademia search had no hit either. There is no first-hand or cross-language public discussion to cite, so under this atlas's sourcing rule it is honestly left blank rather than fabricated.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「Philosophy East and West 期刊 投稿」無命中該刊專門討論串，僅回傳論壇版面通用頁面
-- 知乎 zhihu.com — 同上搜尋僅命中「哪些期刊點評網站可靠」的泛用討論，未提及本刊
-- Reddit r/AskAcademia — 搜尋「Philosophy East and West journal submit review」未命中任何 Reddit 討論串，僅回傳期刊官方頁面與 Wikipedia
-- SciRev scirev.org/journal/philosophy-east-and-west — 條目存在但 0 reviews submitted，所有量化欄位顯示 n/a
+- 小木虫 (Muchong, muchong.com) — the search "Philosophy East and West journal submission" (Chinese search terms, translated) matched no thread dedicated to this journal, returning only general forum board pages
+- 知乎 (Zhihu, zhihu.com) — the same search matched only general discussion of 'which journal review sites are reliable', with no mention of this journal
+- Reddit r/AskAcademia — the search "Philosophy East and West journal submit review" matched no Reddit thread, returning only the journal's official page and Wikipedia
+- SciRev scirev.org/journal/philosophy-east-and-west — the entry exists but has 0 reviews submitted, and all quantitative fields show n/a
 
 ---
 

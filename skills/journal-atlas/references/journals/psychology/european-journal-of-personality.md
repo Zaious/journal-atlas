@@ -120,24 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S13823553,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 266.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Personality Traits and Psychology | 684 |
-| Social and Intergroup Psychology | 299 |
-| Mental Health Research Topics | 284 |
-| Personality Disorders and Psychopathology | 257 |
-| Behavioral Health and Interventions | 243 |
-| Cognitive Abilities and Testing | 196 |
-| Cultural Differences and Values | 170 |
-| Child and Adolescent Psychosocial and Emotional Development | 137 |
-| Psychological Well-being and Life Satisfaction | 115 |
-| Attachment and Relationship Dynamics | 92 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Personality Traits and Psychology | 137 | 137 of 266 |
+| Psychological Well-being and Life Satisfaction | 10 | 10 of 266 |
+| Attachment and Relationship Dynamics | 7 | 7 of 266 |
+| Aging and Gerontology Research | 7 | 7 of 266 |
+| Cultural Differences and Values | 7 | 7 of 266 |
+| Behavioral Health and Interventions | 6 | 6 of 266 |
+| Psychometric Methodologies and Testing | 5 | 5 of 266 |
+| Child and Adolescent Psychosocial and Emotional Development | 4 | 4 of 266 |
+| Career Development and Diversity | 4 | 4 of 266 |
+| Perfectionism, Procrastination, Anxiety Studies | 4 | 4 of 266 |
 
 ### Orientation
 
@@ -203,11 +201,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 發表方為 SAGE(EJP 現由 SAGE 出版,原 Wiley)。依 SAGE 通用 AI 政策(EJP 未見期刊專屬 AI 政策頁,套用 SAGE 通則):AI 聊天機器人(如 ChatGPT)不得列為作者;若使用生成式 AI 產出文字/圖表/資料摘要等內容,須揭露所用模型與用途(建議寫在 Methods 或 Acknowledgements);作者對 AI 產出內容之正確性、原創性負全責;僅用於語言潤飾/文法/結構改善者可不揭露;僅因使用 AI 不會被直接拒稿。因此判定為「有條件許可」(conditional gate=需揭露,非全面禁止亦非完全自由)。leniency 給 3(可用但要揭露,非全開放)。未能直接抓到 EJP 專屬 AI 政策子頁(嘗試 journals.sagepub.com/page/erp/chatgpt_and_generativeaipolicy 回傳 404),故 signal_quality 偏低,屬 publisher-level 政策推論,非期刊逐字頁面。
+**AI-research finding (policy):** The publisher is SAGE (EJP is now published by SAGE, formerly Wiley). Under SAGE's general AI policy (no journal-specific AI policy page seen for EJP, so SAGE's general rules apply): AI chatbots (such as ChatGPT) may not be listed as author; if generative AI is used to produce text/figures and tables/data summaries or other content, the model used and its purpose must be disclosed (recommended in Methods or Acknowledgements); authors bear full responsibility for the correctness and originality of AI-produced content; use only for language polishing/grammar/structure improvement need not be disclosed; using AI alone does not lead to direct rejection. It is therefore judged 'conditionally permitted' (conditional gate=disclosure required, neither a total ban nor completely free). leniency is given 3 (usable but must be disclosed, not fully open). The EJP-specific AI policy subpage could not be fetched directly (trying journals.sagepub.com/page/erp/chatgpt_and_generativeaipolicy returned 404), so signal_quality is on the low side; this is a publisher-level policy inference, not the journal's verbatim page.
 
-**AI-research finding (positioning — what the journal accepts now):** 以實證研究為主,涵蓋人格結構、評估工具、人格差異之成因與後果、個體內變異與發展變化、及其與經驗的交互作用;近年(2023-2025)刊出主題包括:超越自陳式 Big Five 的人格評量(Rauthmann 2024)、IPIP-NEO 人格階層之 Taxonomic Graph Analysis 重新檢視、跨 16 個縱貫樣本的 Big Five 特質軌跡協調分析(Graham et al.)、孤獨感與 Big Five 之統合分析。方法學上明顯歡迎:網絡心理計量(network psychometrics)、Taxonomic Graph Analysis 等新興計算心理學方法、統合分析(meta-analysis)、縱貫研究協調分析(coordinated/integrative data analysis)。
+**AI-research finding (positioning — what the journal accepts now):** Mainly empirical research, covering personality structure, assessment tools, causes and consequences of personality differences, within-person variation and developmental change, and their interaction with experience; topics published in recent years (2023-2025) include: personality assessment beyond the self-report Big Five (Rauthmann 2024), a Taxonomic Graph Analysis re-examination of the IPIP-NEO personality hierarchy, a coordinated analysis of Big Five trait trajectories across 16 longitudinal samples (Graham et al.), and a meta-analysis of loneliness and the Big Five. Methodologically it clearly welcomes: emerging computational psychology methods such as network psychometrics and Taxonomic Graph Analysis, meta-analysis, and coordinated analysis of longitudinal studies (coordinated/integrative data analysis).
 
-**AI-research finding (experiential):** 期刊自我定位為高選擇性(highly selective),強調審稿快且具建設性回饋('committed to constructive and fast in-depth feedback')。此為期刊自述,非投稿者第一手經驗。 
+**AI-research finding (experiential):** The journal describes itself as highly selective, stressing fast review with constructive feedback ('committed to constructive and fast in-depth feedback'). This is the journal's self-description, not submitters' first-hand experience.
 
 **Sources cited in this pass:**
 - https://journals.sagepub.com/author-instructions/erp
@@ -218,17 +216,17 @@
 - https://www.fabiao.com/sci/08902070.html
 
 **Fields no evidence was found for:**
-- **ai_policy (期刊專屬頁面)**: journals.sagepub.com/page/erp/chatgpt_and_generativeaipolicy 回傳 404,無法確認 EJP 是否有專屬於 SAGE 通則之外的加註;僅能以 SAGE 出版社通用 AI 政策 + 二手摘要(WebSearch 生成摘要,非逐字頁面)推論,故只給 leniency 中等偏低信心
-- **peer_review.type 是否為 single- or double-anonymized**: 多個 WebSearch 摘要用詞不一(有稱 anonymized peer review、有稱 traditional peer review),未能用 WebFetch 逐字核對原始頁面(頁面多次回傳僅 nav/footer 或 402),故匿名方式的具體層級未能百分之百確認
-- **experiential.reviewer_culture**: SciRev 僅 1 筆評論,無質性描述可引;PTT/小木虫/知乎/muchong.com 搜尋均未找到具體投稿者的審稿文化敘述(僅找到期刊自我行銷用語與二手期刊資料庫頁面);Reddit r/AskAcademia 站內搜尋 'European Journal of Personality' 完全 0 結果。故此欄位誠實留空,不編造
-- **positioning.framing_required 細節**: 期刊提及投稿須符合其 'Evaluation Criteria',但該準則具體內容未在本次檢索中取得逐字文本,僅知其存在
-- **experiential.acceptance_note 的第一手來源**: 目前僅有期刊官方自述的統計數字(88%拒絕/55%桌拒/20天首次決定),缺乏獨立投稿者經驗貼文佐證這些數字是否為近期(2024-2026)實況,故列為期刊自報而非第一手交叉驗證
+- **ai_policy (journal-specific page)**: journals.sagepub.com/page/erp/chatgpt_and_generativeaipolicy returned 404, so whether EJP has its own additions beyond SAGE's general rules could not be confirmed; inference can only be made from SAGE's publisher-wide AI policy + a second-hand summary (a web search-generated summary, not the verbatim page), so leniency is given only medium-low confidence
+- **whether peer_review.type is single- or double-anonymized**: Several web search summaries use different wording (some say anonymized peer review, some traditional peer review), and the original page could not be checked word for word to a direct page read (the page several times returned only nav/footer or 402), so the specific level of anonymity could not be confirmed with complete certainty
+- **experiential.reviewer_culture**: SciRev has only 1 review, with no qualitative description to quote; PTT/小木虫 (Muchong)/知乎 (Zhihu)/muchong.com searches found no specific submitter's account of review culture (only the journal's self-marketing language and second-hand journal database pages); the Reddit r/AskAcademia on-site search for 'European Journal of Personality' had exactly 0 results. This field is therefore left blank, with nothing made up
+- **positioning.framing_required details**: The journal mentions that submissions must meet its 'Evaluation Criteria', but the verbatim text of those criteria was not obtained in this search; only their existence is known
+- **first-hand source for experiential.acceptance_note**: At present there are only the journal's officially self-reported statistics (88% rejection/55% desk rejection/20 days to first decision), with no independent submitter experience posts to support that these figures reflect the recent (2024-2026) situation, so they are listed as journal self-reports rather than first-hand cross-verification
 
 **Cross-language checks performed:**
-- SciRev (scirev.org/journal/european-journal-of-personality/): 1 筆使用者評論,首輪審查約1.4個月,總處理時間約1.5個月,審稿品質評分5.0/5.0,審稿難度3.0/5.0(中等),結果為Accepted
-- 小木虫 muchong.com: 站內搜尋未找到 EJP 專屬投稿討論串(僅找到其他期刊如 European Journal of Operational Research 的投稿帖),0 個直接相關結果
-- 知乎 zhihu.com: WebSearch 未回傳知乎上關於此期刊的具體討論串,0 個直接相關結果
-- fabiao.com / sfabiao.com / haozazhi.com / fabiao.com.cn (中文期刊資料庫聚合站): 提供審稿週期粗略區間(首次決定6-9天、審稿44-64天、投稿到接受54-82天)及基本期刊資訊(創刊1987、SAGE出版、SCIE/SSCI收錄、IF (figure not copied)),但無質性審稿文化描述,且未逐字核對原始頁面
+- SciRev (scirev.org/journal/european-journal-of-personality/): 1 user review, first review round about 1.4 months, total handling time about 1.5 months, review quality score 5.0/5.0, review difficulty 3.0/5.0 (medium), outcome Accepted
+- 小木虫 (Muchong) muchong.com: on-site search found no submission thread dedicated to EJP (only submission posts for other journals such as European Journal of Operational Research), 0 directly relevant results
+- 知乎 (Zhihu) zhihu.com: web search returned no specific Zhihu thread about this journal, 0 directly relevant results
+- fabiao.com / sfabiao.com / haozazhi.com / fabiao.com.cn (Chinese journal database aggregator sites): provide rough review time ranges (first decision 6-9 days, review 44-64 days, submission to acceptance 54-82 days) and basic journal information (founded 1987, published by SAGE, indexed in SCIE/SSCI, IF (figure not copied)), but no qualitative description of review culture, and the original pages were not checked word for word
 - Reddit r/AskAcademia: site:reddit.com 搜尋 'European Journal of Personality' 回傳 0 個結果
 
 ---
@@ -270,6 +268,6 @@
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from SAGE/EAPP publisher + European personality psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule sourced; submission fee added; optional transparent review added. | @Zaious (AI-assisted) |

@@ -209,7 +209,7 @@
 - SciRev (scirev.org): searched directly -- no entry/page exists for 'The Thomist' (0 results, confirmed via search page and Google site: search)
 - Reddit r/AskAcademia: WebSearch for journal name + reddit/AskAcademia -- 0 relevant discussion threads found
 - 小木虫 muchong.com: no indexed muchong.com discussion of this journal found across multiple queries (0 results)
-- 知乎 zhihu: Chinese-language WebSearch ('The Thomist 期刊 投稿 神學 哲學') returned 0 zhihu or muchong results -- only English-language institutional/publisher pages
+- 知乎 (Zhihu): Chinese-language web search ('The Thomist journal submission theology philosophy' (Chinese search terms, translated)) returned 0 zhihu or muchong results -- only English-language institutional/publisher pages
 - fabiaoji: not found in any search result -- 0 results
 
 ---

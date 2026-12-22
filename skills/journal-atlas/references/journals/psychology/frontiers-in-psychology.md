@@ -250,9 +250,9 @@ Counts are title-or-abstract keyword matches over the random sample of 1,090 abs
 
 **AI-research finding (policy):** Generative AI/LLMs permitted for writing and editing on condition of mandatory disclosure in the Acknowledgments (tool name/version/source); AI may NOT be listed as an author (cannot meet accountability criteria); authors remain fully responsible for factual accuracy of AI-generated text, citations, and figures. Not a ban and not fully open -> conditional gate. Publisher-wide policy that applies to this journal.
 
-**AI-research finding (positioning — what the journal accepts now):** 心理學全領域，分 30 個 specialty sections，涵蓋認知心理、社會心理、臨床心理、發展心理、知覺、意識、人因、動物認知、組織心理等。每篇必須有明確的心理學核心基礎 (fundamental psychological basis)。明確排除：教育學/語言學/商業/經濟/管理/AI/環境等無心理學基礎的稿件、純技術性 (數位科技、神經網路分析) 研究、以及單純的文獻計量 (bibliometric) 研究。(2026-11-23 更正:期刊 about 頁現列 33 個 specialty sections。)
+**AI-research finding (positioning — what the journal accepts now):** All of psychology, divided into 30 specialty sections, covering cognitive psychology, social psychology, clinical psychology, developmental psychology, perception, consciousness, human factors, animal cognition, organizational psychology and others. Every article must have a clear fundamental psychological basis. Explicitly excluded: manuscripts in education/linguistics/business/economics/management/AI/environment etc. without a psychological basis, purely technical research (digital technology, neural network analysis), and purely bibliometric studies. (Correction of 2026-11-23: the journal's about page now lists 33 specialty sections.)
 
-**AI-research finding (experiential):** 知乎資料：2024 年接受率約 37%，近年拒稿率上升、審查趨嚴，非「易發」期刊 (儘管發文量大)。APC：Original Research 約 US$2,950、B 類 (如 case report) 約 US$1,850。 SciRev 綜合評分 3.8/5、審稿難度 3.2/5、報告品質 3.7/5；多數描述為速度快、互動式線上審稿論壇、審稿建設性。負評：有作者收到冷淡制式拒信、編輯中途退出後久候替補。聲譽爭議 (有具體來源)：Frontiers Media 曾列入 Beall 潛在掠奪性出版商清單；挪威科學索引 2023 年將其下調至 X 名單 (存疑渠道)；社群有『Frontiers 系列水刊』之辯。(2026-11-23:USD APC 與聲譽來源未重讀;期刊費用頁現列 A 類 CHF 3,150、B 類 CHF 2,500。 2026-12-22: the fees page now lists CHF 3,250 for A-type and CHF 2,600 for B-type articles.)
+**AI-research finding (experiential):** 知乎 (Zhihu) material: acceptance rate about 37% in 2024, the rejection rate has risen and review has become stricter in recent years, not an 'easy to publish' journal (despite its large output). APC: Original Research about US$2,950, type B (such as case report) about US$1,850. SciRev overall score 3.8/5, review difficulty 3.2/5, report quality 3.7/5; most describe it as fast, with an interactive online review forum and constructive review. Negative comments: one author received a cold form rejection letter, and a long wait for a replacement after the editor quit midway. Reputation controversies (with specific sources): Frontiers Media was once on Beall's list of potential predatory publishers; the Norwegian science index downgraded it to the X list in 2023 (questionable channel); the community debates whether the 'Frontiers series are low-quality mass-publishing journals'. (2026-11-23: the USD APC and the reputation sources were not re-read; the journal's fees page now lists type A CHF 3,150, type B CHF 2,500. 2026-12-22: the fees page now lists CHF 3,250 for A-type and CHF 2,600 for B-type articles.)
 
 **Sources cited in this pass:**
 - SciRev journal stats (n=33): https://scirev.org/journal/frontiers-in-psychology/
@@ -264,18 +264,18 @@ Counts are title-or-abstract keyword matches over the random sample of 1,090 abs
 - recent-topics + scope synthesis (research.com): https://research.com/journal/frontiers-in-psychology
 - reputation/predatory 爭議 (Wikipedia, 引 Beall/挪威索引): https://en.wikipedia.org/wiki/Frontiers_in_Psychology
 - 小木虫 muchong 投稿討論串: https://muchong.com/html/201605/10326757.html (2026-12-22: only the page shell opens; what this line rests on could not be confirmed)
-- 知乎投稿攻略 (接受率/審稿人數/APC): https://zhuanlan.zhihu.com/p/501241722
+- 知乎 (Zhihu) submission guide (acceptance rate/number of reviewers/APC): https://zhuanlan.zhihu.com/p/501241722
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: 無 journal-specific 桌拒率的第一手公開來源；SciRev 未列即時退稿『率』(僅列即時退稿決定時間約16天)。網路上 54% 桌拒率為 Frontiers 全出版社 2022 數據 (publisher-wide)，非本刊專屬，故留空以免誤植。
-- **experiential (Reddit)**: r/AskAcademia 兩次英文查詢 0 命中，無第一手 Reddit 討論可佐證；跨語言證據改由 SciRev(英) + 小木虫/知乎(中) 支撐。
-- **peer_review.exact_blinding**: 先前註記為協作式/透明審稿;2026-11-23 期刊 about 頁明載 single anonymized review(審稿人對作者匿名、作者對審稿人可見),已於 Peer Review 更正。
+- **experiential.desk_reject_pct**: There is no public first-hand source for a journal-specific desk rejection rate; SciRev does not list an immediate rejection 'rate' (only an immediate rejection decision time of about 16 days). The 54% desk rejection rate found online is 2022 data for the whole Frontiers publisher (publisher-wide), not specific to this journal, so left blank to avoid mislabeling.
+- **experiential (Reddit)**: Two English queries of r/AskAcademia had 0 matches, with no first-hand Reddit discussion to support; cross-language evidence is instead supported by SciRev (English) + 小木虫 (Muchong)/知乎 (Zhihu) (Chinese).
+- **peer_review.exact_blinding**: Previously noted as collaborative/transparent review; on 2026-11-23 the journal's about page explicitly states single anonymized review (reviewers anonymous to authors, authors visible to reviewers), corrected under Peer Review.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 命中多條真實投稿進度討論串 — 首輪約1個月、後續往返1-2週、有人3個月內接受、末端編輯階段偶有延遲
-- 知乎 zhihu: 命中投稿攻略與期刊介紹 — 2024接受率約37%、約3位審稿人、修回約25天、APC US$2,950、『水刊』與拒稿率上升之辯
-- fabiaoji.com: 命中『Frontiers in Psychology 發表記』條目 (存在使用者投稿紀錄，未逐條抽取細節)
-- English Reddit r/AskAcademia: 0 直接命中 — WebSearch 兩次查詢均未回傳 Reddit 連結，無第一手 Reddit 討論可引用
+- 小木虫 (Muchong) muchong.com: matched several real submission progress threads — first round about 1 month, later exchanges 1-2 weeks, some accepted within 3 months, occasional delays at the final editorial stage
+- 知乎 (Zhihu) zhihu: matched submission guides and journal introductions — 2024 acceptance rate about 37%, about 3 reviewers, about 25 days for revision, APC US$2,950, debate over being a 'low-quality mass-publishing journal' and the rising rejection rate
+- fabiaoji.com: matched the 'Frontiers in Psychology 發表記' entry (user submission records exist; details not extracted one by one)
+- English Reddit r/AskAcademia: 0 direct matches — neither of two web search queries returned a Reddit link, no first-hand Reddit discussion to cite
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 

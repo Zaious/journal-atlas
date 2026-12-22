@@ -207,24 +207,24 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://ooir.org/j.php?issn=0893-3200 (429 Too Many Requests，未能取得完整近期文章清單)
+- https://ooir.org/j.php?issn=0893-3200 (429 Too Many Requests, the full list of recent articles could not be obtained)
 - https://scirev.org/journal/journal-of-family-psychology/ (0 reviews submitted, all fields n/a)
 - https://www.apa.org/pubs/journals/fam
 - https://www.apa.org/pubs/journals/fam/about
-- https://www.apa.org/pubs/journals/fam/reviewer-guidelines (官方政策：要求審稿人 30 天內完成，總 turnaround 目標 ≤45 天——此為期刊對審稿人的內部要求，非投稿者實際經驗數據)
+- https://www.apa.org/pubs/journals/fam/reviewer-guidelines (official policy: reviewers are asked to finish within 30 days, with a total turnaround target of ≤45 days — this is the journal's internal requirement for reviewers, not actual experience data from submitters)
 - https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 該期刊條目 0 筆評論；未找到 Reddit r/AskAcademia、小木蟲、知乎、fabiaoji 上針對本期刊的第一手審稿時程討論，僅有期刊官方對審稿人的政策性 turnaround 目標（30-45天），非投稿者實測數據，不採用避免混淆政策與經驗
-- **experiential.desk_reject_pct**: 無任何公開來源（SciRev、論壇、社群）提供本期刊桌拒率的第一手數據
-- **experiential.acceptance_note**: 僅有 fabiao.com（中文期刊資訊聚合站）籠統敘述「審稿難度高、學術水準與編輯品質名列前茅」，屬第三方通用形容非第一手投稿經驗，且無法驗證來源真實性，故不採用
-- **experiential.reviewer_culture**: 未找到任何具體、可歸因來源（論壇貼文、社群討論）描述審稿人風格或文化，依規則不得憑空生成敘事
-- **positioning.accepts_now (完整 CFP 細節)**: APA calls-for-papers 頁面目前未列出當前開放中的特刊徵稿；special-issues 頁面僅列出過往六期已結束的特刊，故無法提供 2026 現行 CFP 的具體徵稿框架
+- **experiential.review_time_months**: the SciRev entry for this journal has 0 reviews; no first-hand discussion of this journal's review timeline was found on Reddit r/AskAcademia, 小木虫 (Muchong), 知乎 (Zhihu) or fabiaoji; there is only the journal's official policy turnaround target for reviewers (30-45 days), which is not data measured by submitters and is not used, to avoid confusing policy with experience
+- **experiential.desk_reject_pct**: no public source (SciRev, forums, communities) provides first-hand data on this journal's desk rejection rate
+- **experiential.acceptance_note**: only fabiao.com (a Chinese journal-information aggregator) states in general terms that "review is very difficult, and academic level and editorial quality are among the best"; this is a third-party generic description, not first-hand submission experience, and the authenticity of the source cannot be verified, so it is not used
+- **experiential.reviewer_culture**: no specific, attributable source (forum post, community discussion) describing reviewer style or culture was found; under this atlas's sourcing rule a narrative must not be generated from nothing
+- **positioning.accepts_now (full CFP details)**: the APA calls-for-papers page currently lists no open special-issue call; the special-issues page lists only six past special issues that have closed, so no concrete call framing for a current 2026 CFP can be provided
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com — 未找到 JFP 專屬投稿討論串（搜尋僅返回中文期刊資訊聚合站如 fabiao.com、xueshu.com 的靜態期刊資料頁，非論壇第一手貼文）
-- fabiaoji (fabiao.com) — 找到期刊基本資訊頁，含一句籠統敘述「審稿難度高」，但無具體數字或可驗證第一手經驗，未採用為 experiential 數據
-- 知乎 zhihu.com — 搜尋僅返回關於「桌拒是什麼體驗」的通用討論串，未提及 Journal of Family Psychology 本刊
+- 小木虫 (Muchong) muchong.com — no submission thread dedicated to JFP was found (the search returned only static journal data pages from Chinese journal-information aggregators such as fabiao.com and xueshu.com, not first-hand forum posts)
+- fabiaoji (fabiao.com) — found a basic journal information page containing one general statement that "review is very difficult", but with no specific figures or verifiable first-hand experience; not adopted as experiential data
+- 知乎 (Zhihu) zhihu.com — the search returned only general threads on "what a desk rejection is like", with no mention of Journal of Family Psychology itself
 - Reddit r/AskAcademia (site:reddit.com) — 0 結果，無相關討論串
 
 ---

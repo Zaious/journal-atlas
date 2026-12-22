@@ -200,11 +200,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 跟隨 Springer Nature 標準政策(非期刊特有客製條款)。LLM(如 ChatGPT)不符合作者資格認定標準(因無法承擔當責),但可用於寫作輔助,須在 Methods 章節(或適當替代處)揭露使用情形。「AI 輔助文字潤色」(改善可讀性、文法、拼寫,不涉及內容生成)則免揭露。生成式 AI 圖像:依 Springer Nature 通用政策,原則上不允許出版品中含 AI 生成圖像。此為 permission gate=conditional(可用但需揭露,非全開放亦非全面禁止)。
+**AI-research finding (policy):** Follows Springer Nature's standard policy (no journal-tailored clause). LLMs (such as ChatGPT) do not meet the authorship criteria (because they cannot bear accountability), but may be used for writing assistance, with the use disclosed in the Methods section (or a suitable alternative). 'AI-assisted copy editing' (improving readability, grammar, spelling, not involving content generation) needs no disclosure. Generative AI images: under Springer Nature's general policy, AI-generated images are in principle not allowed in publications. This is permission gate=conditional (usable but must be disclosed, neither fully open nor a full ban).
 
-**AI-research finding (positioning — what the journal accepts now):** 2024-2026近期發表主題明顯轉向LLM與生成式AI在社交機器人上的應用與倫理審視: 'LLM-Driven Robots Risk Enacting Discrimination, Violence, and Unlawful Actions'、'Focus Group-Led Refinement of an LLM-Enabled Companion Robot for Older People'、'Socially Assistive Robots in Mental Healthcare: Principles and Conceptual Framework for User-Centered Design'、'Concerns and Values in Human-Robot Interactions: A Focus on Social Robotics'。傳統範疇涵蓋核心賦能技術、系統整合、美學設計、應用與社會意涵,橫跨工程、計算、藝術與社會科學。
+**AI-research finding (positioning — what the journal accepts now):** Themes published recently in 2024-2026 have clearly shifted to applications and ethical scrutiny of LLMs and generative AI in social robots: 'LLM-Driven Robots Risk Enacting Discrimination, Violence, and Unlawful Actions', 'Focus Group-Led Refinement of an LLM-Enabled Companion Robot for Older People', 'Socially Assistive Robots in Mental Healthcare: Principles and Conceptual Framework for User-Centered Design', 'Concerns and Values in Human-Robot Interactions: A Focus on Social Robotics'. The traditional scope covers core enabling technologies, systems integration, aesthetic design, applications and societal implications, spanning engineering, computing, the arts and social sciences.
 
-**AI-research finding (experiential):** 第三方(非首手)聚合站LetPub估算2024年投稿483篇、接受110篇,約25%接受率;此為聚合估算而非期刊官方或首手投稿人數據,可信度中等。 
+**AI-research finding (experiential):** The third-party (not first-hand) aggregator site LetPub estimates 483 submissions and 110 acceptances in 2024, about a 25% acceptance rate; this is an aggregate estimate rather than official journal data or first-hand submitter data, medium credibility.
 
 **Sources cited in this pass:**
 - https://link.springer.com/article/10.1007/s12369-025-01301-x
@@ -219,17 +219,17 @@
 - https://www.youfabiao.com/sci/18754791/
 
 **Fields no evidence was found for:**
-- **review_time_months**: SciRev頁面明確顯示0篇評論,所有數據為'n/a'。中文聚合站(gwyoo、youfabiao)僅泛稱審稿時間較長、請預留充裕時間,無具體月數且非首手投稿人陳述,不採信為具體數字。
-- **desk_reject_pct**: 所有查詢來源(SciRev、LetPub、gwyoo、youfabiao)皆未提供具體退稿率數據,LetPub頁面顯示7則評論但內容需登入才能檢視,未能取得。
-- **reviewer_culture**: 未在小木蟲(muchong.com)、知乎、Reddit r/AskAcademia找到任何針對此期刊的具體投稿人討論串或評論;僅有期刊本身及聚合站的制式介紹文字,無首手審稿文化描述可徵引。
-- **preprint.allowed**: 該刊submission-guidelines完整頁面需登入跳轉,僅取得片段引用(AI政策部分),未能確認期刊/Springer對此刊的preprint政策具體條款,未查證前不填入假設性數據。
+- **review_time_months**: the SciRev page clearly shows 0 reviews, with all data 'n/a'. Chinese aggregator sites (gwyoo, youfabiao) only say generically that review takes fairly long and ample time should be allowed, with no specific number of months and not statements by first-hand submitters, so they are not accepted as a specific figure.
+- **desk_reject_pct**: None of the queried sources (SciRev, LetPub, gwyoo, youfabiao) provides a specific desk rejection rate; the LetPub page shows 7 comments, but viewing them requires login, so they could not be obtained.
+- **reviewer_culture**: No submitter thread or comment specific to this journal was found on 小木蟲 (Muchong, muchong.com), 知乎 (Zhihu), or Reddit r/AskAcademia; there is only boilerplate introductory text from the journal itself and aggregator sites, with no first-hand description of review culture to cite.
+- **preprint.allowed**: The journal's full submission-guidelines page requires a login redirect, and only a fragmentary quote was obtained (the AI policy part); the specific terms of the journal's / Springer's preprint policy for this journal could not be confirmed, and no hypothetical data is filled in before verification.
 
 **Cross-language checks performed:**
-- 小木蟲muchong.com — WebSearch未找到針對此期刊的具體投稿經驗討論串,0 first-hand results
-- 知乎zhihu — WebSearch未返回任何知乎相關結果,0 results
-- Reddit r/AskAcademia — WebSearch未返回任何相關討論串,0 results
-- 中文審稿聚合站(youfabiao.com, gwyoo.com, sfabiao.com) — 有頁面但審稿時間/退稿率欄位皆為空值或僅有制式描述,無具體數字或首手經驗
-- SciRev — 頁面存在但0 reviews,所有量化欄位為n/a
+- 小木虫 (Muchong, muchong.com) — web search found no submission experience thread specific to this journal, 0 first-hand results
+- 知乎 (Zhihu) — web search returned no Zhihu-related results, 0 results
+- Reddit r/AskAcademia — web search returned no related thread, 0 results
+- Chinese review aggregator sites (youfabiao.com, gwyoo.com, sfabiao.com) — pages exist, but the review time / desk rejection rate fields are all empty or contain only boilerplate text, with no specific figures or first-hand experience
+- SciRev — the page exists but has 0 reviews, and all quantitative fields are n/a
 
 ---
 

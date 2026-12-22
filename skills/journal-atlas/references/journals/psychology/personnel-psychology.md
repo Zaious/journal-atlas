@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S84664706,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 166.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Job Satisfaction and Organizational Behavior | 730 |
-| Academic and Historical Perspectives in Psychology | 340 |
-| Gender Diversity and Inequality | 231 |
-| Management Theory and Practice | 170 |
-| Human Resource Development and Performance Evaluation | 158 |
-| Psychometric Methodologies and Testing | 155 |
-| Employer Branding and e-HRM | 148 |
-| Social and Intergroup Psychology | 140 |
-| Personality Traits and Psychology | 137 |
-| Human auditory perception and evaluation | 131 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 36 | 36 of 166 |
+| Team Dynamics and Performance | 15 | 15 of 166 |
+| Entrepreneurship Studies and Influences | 9 | 9 of 166 |
+| Work-Family Balance Challenges | 8 | 8 of 166 |
+| Gender Diversity and Inequality | 8 | 8 of 166 |
+| Employer Branding and e-HRM | 8 | 8 of 166 |
+| Retirement, Disability, and Employment | 5 | 5 of 166 |
+| Human Resource and Talent Management | 5 | 5 of 166 |
+| AI and HR Technologies | 5 | 5 of 166 |
+| Ethics in Business and Education | 3 | 3 of 166 |
 
 ### Orientation
 
@@ -203,11 +201,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 找不到 Personnel Psychology 期刊專屬的 AI 政策頁（forauthors.html 回傳 402 無法直接抓取）。適用的是 Wiley 出版社通用政策：AI 不得列為作者/共同作者，僅能用於語言潤飾、結構調整、文獻分類等輔助工作，且須在 Methods 或 Acknowledgements 中「透明揭露」使用細節；基礎編輯工具豁免揭露。未見到針對本刊的加嚴或放寬條款，故標記為「僅出版社層級政策，非刊物專屬證實」。
+**AI-research finding (policy):** No AI policy page specific to Personnel Psychology was found (forauthors.html returned 402 and could not be fetched directly). What applies is Wiley's publisher-wide policy: AI must not be listed as an author/co-author and may only be used for auxiliary work such as language polishing, restructuring and literature classification, and details of use must be "transparently disclosed" in Methods or Acknowledgements; basic editing tools are exempt from disclosure. No stricter or looser clause for this journal was seen, so it is marked "publisher-level policy only, not confirmed as journal-specific".
 
-**AI-research finding (positioning — what the journal accepts now):** 涵蓋工業組織心理學(I-O)、人力資源管理、組織行為全領域：職務與工作設計、選才與評估、訓練發展、績效管理、薪酬、職涯、工作家庭議題、領導、團隊、員工健康福祉、DEI、科技與工作、跨文化、策略性人資系統。接受實證研究、理論建構、後設分析(meta-analysis)、文獻回顧，強調「meaningfully inform real-world working lives」（需真實世界實務意涵）。近期(2025-2026)中國學者發表主題含：職場八卦(work gossip)、團隊策略、領導、人資管理系統(見 LetPub 列表)。
+**AI-research finding (positioning — what the journal accepts now):** Covers the whole of industrial-organizational psychology (I-O), human resource management, and organizational behavior: job and work design, selection and assessment, training and development, performance management, compensation, careers, work-family issues, leadership, teams, employee health and well-being, DEI, technology and work, cross-cultural topics, and strategic HR systems. It accepts empirical research, theory building, meta-analysis and literature reviews, stressing "meaningfully inform real-world working lives" (real-world practical implications required). Topics of recent (2025-2026) publications by scholars from China include: work gossip, team strategy, leadership, HR management systems (see the LetPub list).
 
-**AI-research finding (experiential):** SciRev 樣本(3筆)中至少1筆最終被拒（「審稿意見具攻擊性但編輯優秀」的評論）；未找到可靠的整體接受率或退稿率數字。曾見網路二手來源聲稱「4%接受率」，但無法在原始頁面(Editage/manusights)驗證出處，故不採用、視為不可信。 SciRev 單一評論提及：Associate Editor 表現優異，但審稿人意見「aggressive without constructive suggestions」（積極/嚴厲但缺乏建設性）——樣本僅1筆，不足以代表整體文化。小木虫、知乎、Reddit r/AskAcademia 均未搜到針對本刊的專門討論串。
+**AI-research finding (experiential):** In the SciRev sample (3 entries), at least 1 was ultimately rejected (the review saying 'review comments were aggressive but the editor was excellent'); no reliable overall acceptance rate or rejection rate figure was found. A second-hand online source claiming a '4% acceptance rate' was seen, but its origin could not be verified on the original pages (Editage/manusights), so it is not adopted and is regarded as not credible. A single SciRev review mentions: the Associate Editor performed excellently, but the reviewers' comments were 'aggressive without constructive suggestions' (aggressive/harsh but lacking constructiveness) — a sample of only 1, not enough to represent the overall culture. No dedicated thread on this journal was found on 小木虫 (Muchong), 知乎 (Zhihu) or Reddit r/AskAcademia.
 
 **Sources cited in this pass:**
 - https://letpub.com.cn/index.php?journalid=11422&page=journalapp&view=detail
@@ -217,18 +215,18 @@
 - https://scirev.org/journal/personnel-psychology/
 
 **Fields no evidence was found for:**
-- **ai_policy.summary/gate**: Wiley 期刊專屬頁 (onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html) 回傳 HTTP 402，無法直接驗證是否有本刊特殊AI條款，僅能引用 Wiley 出版社通用政策 PDF，故 signal_quality 降為 2。
-- **preprint.allowed**: 同上，forauthors.html 402 無法抓取，找不到本刊專屬 preprint 頁面原文，只有二手網站間接推論，未直接引用官方原文，故留為不確定描述而非明確 yes/no。
-- **experiential.desk_reject_pct**: SciRev 該欄位標示 n/a（編輯未填），LetPub 未提供具體退稿率數字，小木虫/知乎/Reddit 均無討論串命中，因此留空。
-- **experiential.acceptance_note (整體接受率)**: 找不到可信的官方或社群整體接受率數字；網路上流傳的「4%」數字經查證(Editage、manusights頁面)並未實際出現該數字，判斷為AI摘要幻覺，故不採用並留空。
-- **experiential.reviewer_culture**: 僅 SciRev 1筆評論提及審稿風格，小木虫/知乎/Reddit r/AskAcademia 搜尋均未命中本刊專屬討論，樣本太小不足以下結論，故標記低信度。
+- **ai_policy.summary/gate**: the Wiley journal-specific page (onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html) returned HTTP 402, so it could not be directly verified whether this journal has special AI clauses; only Wiley's publisher-wide policy PDF could be cited, so signal_quality is lowered to 2.
+- **preprint.allowed**: same as above, forauthors.html returned 402 and could not be fetched; the original text of a preprint page specific to this journal was not found, there is only indirect inference from second-hand websites, with no official original text quoted directly, so it is left as an uncertain description rather than a clear yes/no.
+- **experiential.desk_reject_pct**: this field is marked n/a on SciRev (not filled in by the editors), LetPub provides no specific rejection rate figure, and no thread was matched on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit, so it is left blank.
+- **experiential.acceptance_note (overall acceptance rate)**: no credible official or community overall acceptance rate figure was found; the '4%' figure circulating online was checked (Editage, manusights pages) and does not actually appear there; it is judged to be an AI summary hallucination, so it is not adopted and is left blank.
+- **experiential.reviewer_culture**: only 1 SciRev review mentions reviewing style, and searches of 小木虫 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia matched no discussion dedicated to this journal; the sample is too small to draw a conclusion, so it is marked low reliability.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com：搜尋未命中本刊專屬討論串，僅命中通用「論文投稿」板塊入口，0筆針對Personnel Psychology的第一手心得
-- fabiaoji.com：出現 Journal of Personnel Psychology（易與本刊 Personnel Psychology 混淆的姊妹/相似名稱期刊，Hogrefe出版）頁面，非本刊，未採用
-- 知乎 zhihu.com：搜尋未命中針對本刊的專屬投稿經驗文章，僅有心理學期刊總論文章提及列表
-- LetPub (中國學術社群，功能類似小木虫)：命中本刊專屬頁面，取得 7.2/10 總評分(50人)、聲譽8.7、速度7.0，以及近期中國學者發表清單，視為有效中文社群信號
-- Reddit r/AskAcademia：搜尋未命中任何討論本刊的貼文，0 results
+- 小木虫 (Muchong) muchong.com: the search matched no thread dedicated to this journal, only the entry to the general "paper submission" board, 0 first-hand accounts about Personnel Psychology
+- fabiaoji.com: a page for Journal of Personnel Psychology appeared (a sister/similarly named journal easily confused with Personnel Psychology, published by Hogrefe), which is not this journal and was not adopted
+- 知乎 (Zhihu) zhihu.com: the search found no submission experience article dedicated to this journal, only general psychology journal overview articles mentioning it in lists
+- LetPub (a Chinese academic community, similar in function to 小木虫 (Muchong)): matched a page dedicated to this journal, obtaining an overall score of 7.2/10 (50 people), reputation 8.7, speed 7.0, and a list of recent publications by scholars from China, regarded as a valid Chinese community signal
+- Reddit r/AskAcademia: the search matched no post discussing this journal, 0 results
 
 ---
 
@@ -268,6 +266,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,750; preprint rule sourced. | @Zaious (AI-assisted) |

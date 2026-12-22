@@ -272,7 +272,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev: 2 reviews, first review round 3.0 months, total handling time for accepted manuscripts 5.3 months, immediate-rejection decision 42 days, overall handling rated 5.0 of 5, average review rounds 2.0.
 - LetPub (journal 11931): the page shows 0 user reviews and no average peer-review value.
-- 小木虫 (muchong) and 知乎: search "Science Technology & Human Values 期刊 投稿经验 审稿周期 小木虫 知乎" returned 0 posts about this journal; the results were publisher and indexing pages.
+- Muchong (小木虫) and Zhihu (知乎): search "Science Technology & Human Values journal submission experience review time Muchong Zhihu" (in Chinese) returned 0 posts about this journal; the results were publisher and indexing pages.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: search for submission, desk-reject and review-time experience returned 0 relevant threads.
 

@@ -216,15 +216,15 @@
 - https://www.sciencedirect.com/journal/jaacap-open/publish/guide-for-authors
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency/gate**: 未能存取 JAACAP 在 ScienceDirect 上的 guide-for-authors 頁面本身(回傳 403 Forbidden),無法確認是否有期刊層級(而非 Elsevier 集團通稿)的 AI 特別條款;目前結論僅基於 Elsevier 通用政策外推。
-- **experiential.desk_reject_pct**: SciRev 僅 6 筆評論且未拆分 desk-reject 比例;無任何論壇(小木虫/知乎/Reddit)提供具體數字,故留白。
-- **experiential.acceptance_note**: 查無任何第一手投稿者對接受理由/委婉拒絕/修改意見風格的具體敘述。
-- **experiential.reviewer_culture**: 查無任何具體、可歸因來源(論壇貼文、SciRev 質性評論)描述審稿人風格或文化;依規則不得無來源臆造敘事,故留空。
-- **positioning.framing_required**: 查無明確「投稿須用特定框架/敘事角度」的官方或社群說法,僅有泛用 aims & scope,不構成具體 framing 要求。
+- **ai_policy.leniency/gate**: JAACAP's guide-for-authors page on ScienceDirect itself could not be accessed (returned 403 Forbidden), so it could not be confirmed whether there is a journal-level (rather than Elsevier group boilerplate) special AI clause; the current conclusion is based only on extrapolation from Elsevier's general policy.
+- **experiential.desk_reject_pct**: SciRev has only 6 reviews and does not break out a desk-reject ratio; no forum (Muchong/Zhihu/Reddit) provides a specific figure, so it is left blank.
+- **experiential.acceptance_note**: no specific first-hand account from any submitter of acceptance reasons/polite rejections/revision comment style was found.
+- **experiential.reviewer_culture**: no specific, attributable source (forum post, qualitative SciRev review) describing reviewer style or culture was found; under this atlas's sourcing rule a narrative must not be invented without a source, so it is left blank.
+- **positioning.framing_required**: no clear official or community statement that "submissions must use a particular framework/narrative angle" was found; there is only a generic aims & scope, which does not amount to a specific framing requirement.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「JAACAP 小木虫 投稿 儿童青少年精神病学」無相關討論串命中(0 results)
-- 知乎 zhihu.com — 搜尋「JAACAP 知乎 投稿 审稿」無 JAACAP 專屬討論命中,僅泛用投稿/審稿文章(0 results)
+- 小木虫 (Muchong) muchong.com — searching "JAACAP Muchong submission child and adolescent psychiatry" (in Chinese) matched no relevant thread (0 results)
+- 知乎 (Zhihu) zhihu.com — searching "JAACAP Zhihu submission review" (in Chinese) matched no discussion specific to JAACAP, only generic submission/review articles (0 results)
 - Reddit r/AskAcademia — 搜尋「JAACAP reddit AskAcademia review time desk reject」無結果(0 results)
 
 ---

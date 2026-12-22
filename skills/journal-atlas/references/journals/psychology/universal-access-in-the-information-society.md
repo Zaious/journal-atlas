@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S30338973,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 479.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Digital Accessibility for Disabilities | 341 |
-| Tactile and Sensory Interactions | 227 |
-| Technology Use by Older Adults | 217 |
-| Assistive Technology in Communication and Mobility | 175 |
-| Usability and User Interface Design | 136 |
-| Gaze Tracking and Assistive Technology | 97 |
-| Technology Adoption and User Behaviour | 96 |
-| Interactive and Immersive Displays | 93 |
-| Subtitles and Audiovisual Media | 88 |
-| Innovative Human-Technology Interaction | 84 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Digital Accessibility for Disabilities | 119 | 119 of 479 |
+| Technology Use by Older Adults | 42 | 42 of 479 |
+| Assistive Technology in Communication and Mobility | 27 | 27 of 479 |
+| Usability and User Interface Design | 23 | 23 of 479 |
+| Subtitles and Audiovisual Media | 14 | 14 of 479 |
+| Technology Adoption and User Behaviour | 13 | 13 of 479 |
+| Educational Games and Gamification | 13 | 13 of 479 |
+| Hand Gesture Recognition Systems | 11 | 11 of 479 |
+| Teaching and Learning Programming | 10 | 10 of 479 |
+| Augmented Reality Applications | 9 | 9 of 479 |
 
 ### Orientation
 
@@ -201,35 +199,35 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 此為 Springer Nature 出版社通用政策（未找到本刊專屬 AI 政策頁）。LLM 不可列為作者（無法承擔究責）。若使用 LLM/生成式 AI 協助撰寫內容，須在 Methods 章節（或適當替代處）揭露；純粹的「AI 輔助文字潤色」（文法/拼字/語氣校對，非生成新內容）則免揭露。AI 生成圖像/圖表一律不接受發表，僅有限例外（如有合約授權的圖庫、以 AI 為研究主題本身的圖片、可歸因驗證之科學數據生成圖）。故評為條件式允許（3/5）：非全面禁止，但生成內容需揭露、生成圖像被禁。
+**AI-research finding (policy):** This is Springer Nature's publisher-wide policy (no AI policy page specific to this journal was found). LLMs cannot be listed as authors (they cannot bear accountability). If LLMs/generative AI are used to help write content, this must be disclosed in the Methods section (or a suitable alternative); pure "AI-assisted copy editing" (grammar/spelling/tone proofreading, not generating new content) is exempt from disclosure. AI-generated images/figures are never accepted for publication, with only limited exceptions (such as contractually licensed image libraries, images where AI is itself the research topic, and figures generated from attributable and verifiable scientific data). It is therefore rated conditionally allowed (3/5): not a total ban, but generated content must be disclosed and generated images are prohibited.
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2024-2026)主題聚焦身心障礙者/高齡者之資訊科技可及性(accessibility)、可用性(usability)研究，近年明顯納入 AI/生成式AI 於無障礙情境的應用與倫理議題（如AI輔助輔具、演算法偏誤、AI於身心障礙者生活品質影響之敘事性回顧）。
+**AI-research finding (positioning — what the journal accepts now):** Recent (2024-2026) topics focus on information technology accessibility and usability research for people with disabilities/older adults; in recent years it has clearly included the application and ethical issues of AI/generative AI in accessibility contexts (such as AI-assisted assistive devices, algorithmic bias, and narrative reviews of AI's effect on the quality of life of people with disabilities).
 
-**AI-research finding (experiential):** 中文投稿經驗聚合站(letpub/ablesci，僅2筆網友分享)標註接受難度為「容易」，但樣本量極小(2筆)，不足以視為可靠統計 
+**AI-research finding (experiential):** Chinese submission experience aggregators (letpub/ablesci, only 2 user-shared entries) label the acceptance difficulty as "easy", but the sample is extremely small (2 entries), not enough to be considered a reliable statistic
 
 **Sources cited in this pass:**
 - WebSearch: 2025 narrative review on AI revolutionizing accessibility (title/topic level, not full-text verified)
 - http://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=8716&xuanxiangk_id=2 (2筆網友經驗)
 - https://link.springer.com/journal/10209/aims-and-scope
-- https://www.ablesci.com/journal/detail?id=p1amap (同一批網友經驗數據的鏡像)
-- https://www.ifabiao.com/sci/16155289/ (聚合站二手審稿週期數字)
+- https://www.ablesci.com/journal/detail?id=p1amap (a mirror of the same batch of user experience data)
+- https://www.ifabiao.com/sci/16155289/ (second-hand review time figures from an aggregator)
 - https://www.scirev.org/journal/universal-access-in-the-information-society/ (0篇網友評論，全部n/a)
 - https://link.springer.com/journal/10209/submission-guidelines (publisher-wide policy; not journal-specific page found)
 
 **Fields no evidence was found for:**
-- **ai_policy (journal-specific)**: 找不到本刊(UAIS)自訂的AI政策頁，僅能引用Springer Nature出版社層級通用政策做外推，非本刊逐字確認
-- **experiential.desk_reject_pct**: SciRev本刊頁面0篇評論、全部欄位顯示n/a；中文聚合站(小木虫/letpub/ablesci)均未提供具體退稿率數字
-- **experiential.reviewer_culture**: 查無小木虫、知乎、Reddit r/AskAcademia針對本刊審稿人風格/文化的具體第一手討論串；搜尋均未命中相關實質內容
-- **experiential.review_time_months**: 僅有中文論文情報聚合站(非一手投稿人)的兩組互相矛盾之數字(>12週 vs 平均82天)，且來源疑似互相轉載同一數據庫，未經獨立第一手投稿人驗證，故數值保留但標記低信度
-- **preprint.allowed (journal-specific)**: 未找到UAIS期刊專屬頁面(link.springer.com投稿指南頁需登入牆擋下)，僅能以Springer出版社通用預印本政策外推
+- **ai_policy (journal-specific)**: no AI policy page set by this journal (UAIS) itself was found; only Springer Nature's publisher-level general policy can be cited as an extrapolation, not confirmed verbatim for this journal
+- **experiential.desk_reject_pct**: the SciRev page for this journal has 0 reviews and all fields show n/a; none of the Chinese aggregators (小木虫 (Muchong)/letpub/ablesci) provides a specific rejection rate figure
+- **experiential.reviewer_culture**: no specific first-hand thread on this journal's reviewer style/culture was found on 小木虫 (Muchong), 知乎 (Zhihu) or Reddit r/AskAcademia; searches matched no relevant substantive content
+- **experiential.review_time_months**: there are only two mutually contradictory figures (>12 weeks vs an average of 82 days) from Chinese paper-information aggregators (not first-hand submitters), and the sources appear to repost the same database from each other, unverified by independent first-hand submitters, so the values are kept but marked low reliability
+- **preprint.allowed (journal-specific)**: no page specific to UAIS was found (the link.springer.com submission guidelines page is blocked by a login wall), so it can only be extrapolated from the Springer publisher's general preprint policy
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 未直接檢索到本刊專屬討論串(搜尋改導向聚合鏡像站xueshu.com/fabiao.com/ifabiao.com等，非muchong本體)
-- 知乎 zhihu: 0 直接命中結果，搜尋僅返回聚合資訊站(letpub/ablesci/peeref)而非知乎討論串本身
-- Reddit r/AskAcademia: 0 results，未找到任何針對本刊的討論帖
-- letpub.com.cn: 命中，取得2筆網友投稿經驗(審稿週期>12週、接受難度「容易」)
-- ablesci.com/科研通: 命中，與letpub數據重複(疑似同一資料庫鏡像)
-- ifabiao.com/fabiao聚合站群: 命中，提供審稿週期聚合數字(初審9天/審稿64天/投稿至接收82天)，但與letpub的>12週數字不一致
+- 小木虫 (Muchong) muchong.com: no thread dedicated to this journal was retrieved directly (searches were diverted to aggregator mirror sites xueshu.com/fabiao.com/ifabiao.com, etc., not muchong itself)
+- 知乎 (Zhihu) zhihu: 0 direct matches; the search returned only aggregator information sites (letpub/ablesci/peeref) rather than Zhihu threads themselves
+- Reddit r/AskAcademia: 0 results, no discussion post about this journal was found
+- letpub.com.cn: matched, obtaining 2 user-shared submission experiences (review time >12 weeks, acceptance difficulty "easy")
+- ablesci.com/科研通: matched, duplicating the letpub data (apparently a mirror of the same database)
+- ifabiao.com/fabiao aggregator group: matched, providing aggregated review time figures (initial review 9 days/peer review 64 days/submission to acceptance 82 days), but inconsistent with letpub's >12 weeks figure
 
 ---
 
@@ -271,5 +269,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |

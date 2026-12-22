@@ -201,11 +201,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 查無 T-AFFC 期刊專屬 AI 政策頁；適用 IEEE 全社通用規則（2023 年生效，涵蓋所有 IEEE 期刊含本刊）：AI 不得列名作者；使用 AI 生成內容（文字/圖/程式碼）須於 acknowledgments 揭露並註明使用的 AI 系統與程度；僅供文法潤飾/編輯用途則不強制揭露（建議揭露）；審稿中的稿件內容不得上傳至公開 AI 平台（視為違反保密義務）。因是 publisher-wide 而非 journal-specific 頁面，signal_quality 定為 2。
+**AI-research finding (policy):** No AI policy page specific to the journal T-AFFC was found; IEEE's society-wide general rules apply (effective 2023, covering all IEEE journals including this one): AI must not be listed as an author; use of AI-generated content (text/figures/code) must be disclosed in the acknowledgments, stating the AI system used and the extent; disclosure is not mandatory when used only for grammar polishing/editing (but recommended); content of manuscripts under review must not be uploaded to public AI platforms (treated as a breach of confidentiality). Because this is a publisher-wide rather than journal-specific page, signal_quality is set at 2.
 
-**AI-research finding (positioning — what the journal accepts now):** 情感運算跨領域研究：多模態情緒辨識（臉部/語音/生理訊號如EEG）、情感LLM與心理健康應用、社交媒體情感/情緒推理分析。近期(2025) special issue 主題可作為目前徵稿重點的直接證據。
+**AI-research finding (positioning — what the journal accepts now):** Interdisciplinary affective computing research: multimodal emotion recognition (face/speech/physiological signals such as EEG), affective LLMs and mental health applications, social media sentiment/emotion reasoning analysis. Recent (2025) special issue themes can serve as direct evidence of the current call priorities.
 
-**AI-research finding (experiential):** 一則經WebSearch聚合之知乎/CSDN文章聲稱拒稿率約70%，但直接抓取該知乎原文(zhuanlan.zhihu.com/p/674046111)遭403拒絕，僅能以搜尋引擎摘要間接佐證，可信度中等，未列為高信度數字。 SciRev唯一一則評論(2.5/5.0整體評分)指出審查過程「不必要地冗長」，且審稿意見疑似對錯稿件（引用非投稿內容的陳述），顯示可能存在審稿混亂個案（樣本數=1，不可泛化）。CSDN/知乎文章形容審稿「較為嚴格」「國人評價高」，中國大陸作者占該刊發文23.3%，中國科學院為主要投稿機構之一，但這些屬於行銷性部落格文字，非嚴謹統計。
+**AI-research finding (experiential):** A Zhihu/CSDN article aggregated via web search claims a rejection rate of about 70%, but direct fetching of the original Zhihu text (zhuanlan.zhihu.com/p/674046111) was refused with 403, so it can only be indirectly supported by the search engine summary, medium credibility, not listed as a high-confidence figure. SciRev's only review (overall rating 2.5/5.0) says the review process was 'unnecessarily long' and that the review comments seemed to be for the wrong manuscript (citing statements not in the submission), showing there may be individual cases of review mix-up (sample size=1, not generalizable). CSDN/Zhihu articles describe review as 'fairly strict' and 'highly rated by Chinese authors', with mainland Chinese authors making up 23.3% of the journal's publications and the Chinese Academy of Sciences one of the main submitting institutions, but these are marketing-style blog text, not rigorous statistics.
 
 **Sources cited in this pass:**
 - http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=186558&copyownerid=71031 (TAC_SI 2025: Affective Impact of Next-Generation Intelligent Health Systems)
@@ -219,17 +219,17 @@
 - https://zhuanlan.zhihu.com/p/674046111 (indirect, fetch blocked 403, via search snippet only)
 
 **Fields no evidence was found for:**
-- **peer_review.type**: 查無 T-AFFC 或 IEEE Computer Society 官方頁面明確聲明 single-blind 或 double-blind／double-anonymous；WebSearch摘要出現「double-blind」字樣但無法追溯到具體官方來源頁面，判定為AI幻覺風險過高，故留白。
-- **experiential.desk_reject_pct**: SciRev 僅2筆評論未提供 desk-reject 數據；LetPub/知乎/小木虫/CSDN 來源均未提供明確的初篩拒稿百分比，未見任何具體數字，故留白而非套用通用值。
-- **positioning.framing_required**: 未找到期刊要求特定投稿包裝/框架(如必須強調臨床應用或必須含資料集釋出)的具體聲明，故留白。
-- **ai_policy source journal-specific page**: 多次搜尋未能找到 T-AFFC 或 IEEE Computer Society 針對本刊獨有(有別於IEEE全社通用規則)的AI使用政策頁面，僅能引用IEEE Author Center通用政策，layer signal_quality因此降為2。
+- **peer_review.type**: no explicit statement of single-blind or double-blind/double-anonymous was found on the official T-AFFC or IEEE Computer Society pages; the word 'double-blind' appeared in a web search summary but could not be traced to a specific official source page, judged too high a risk of AI hallucination, so left blank.
+- **experiential.desk_reject_pct**: SciRev has only 2 reviews and provides no desk-reject data; none of the LetPub/Zhihu/Muchong/CSDN sources gives a clear initial-screening rejection percentage, no specific figure was seen, so it is left blank rather than applying a generic value.
+- **positioning.framing_required**: no specific statement was found that the journal requires a particular submission packaging/framing (such as having to emphasize clinical application or having to include a dataset release), so left blank.
+- **ai_policy source journal-specific page**: repeated searches could not find an AI use policy page from T-AFFC or IEEE Computer Society unique to this journal (distinct from IEEE's society-wide general rules); only the IEEE Author Center general policy can be cited, so the layer signal_quality is lowered to 2.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 找到1篇相關投稿經驗文(2017年,三輪審查約8個月),站內搜尋僅此1筆具體可查證的討論串
-- 知乎 zhihu.com: 找到多篇相關文章(如 zhuanlan.zhihu.com/p/674046111 討論CCF-B類IEEE Trans系列口碑; zhihu.com/question/545689458 討論審稿修改時間)，惟部分原文頁面直接抓取遭403阻擋，僅取得WebSearch摘要層級之資訊
-- fabiaoji: 0 results — 搜尋未命中任何 fabiaoji 站內關於本刊的討論
-- Reddit r/AskAcademia: 0 results — 未找到任何提及 'Transactions on Affective Computing' 的討論串
-- LetPub (中英版): 找到期刊頁面含111則網友分享入口，惟WebFetch多次嘗試僅取得頁面框架(JS動態載入)，未能直接讀取逐條評論內容，僅透過WebSearch摘要取得聚合數字(初審約45天/7-9個月修改週期)
+- Muchong (小木虫) muchong.com: found 1 relevant submission experience post (2017, three rounds of review, about 8 months); on-site search found only this 1 specific verifiable thread
+- Zhihu (知乎) zhihu.com: found several related articles (such as zhuanlan.zhihu.com/p/674046111 discussing the reputation of CCF-B class IEEE Trans series; zhihu.com/question/545689458 discussing review and revision time), but direct fetching of some original pages was blocked with 403, so only web search summary level information was obtained
+- fabiaoji: 0 results — the search matched no discussion of this journal within fabiaoji
+- Reddit r/AskAcademia: 0 results — no thread mentioning 'Transactions on Affective Computing' was found
+- LetPub (Chinese and English versions): found the journal page with an entry point to 111 user accounts, but repeated direct page read attempts obtained only the page frame (JS dynamic loading), so individual comments could not be read directly; only aggregate figures (first review about 45 days/7-9 month revision cycle) were obtained through the web search summary
 
 ---
 

@@ -215,16 +215,16 @@
 - https://www.arvo.org/uploads/files/general/Annual-Meeting/Abstracts/2026/2026-Abstract-Submission-Policies-Procedures.pdf
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 無法存取 jov.arvojournals.org 的 Instructions for Authors / Terms and Conditions 頁面(WebFetch 回傳 403),搜尋引擎亦未找到明確說明 JOV 採單盲/雙盲/公開審稿的第三方來源。
-- **experiential.reviewer_culture**: SciRev 樣本量極小(僅約 2 筆評論),小木虫詞條頁無審稿留言,知乎/fabiaoji 未查得討論串,Reddit r/AskAcademia 搜尋『Journal of Vision』無結果——無足夠具體、可歸因的一手描述可支撐審稿人文化的主觀論斷。
-- **positioning.framing_required**: 未能取得期刊近期(2024-2026)徵稿啟事(CFP)或特刊主題頁面,搜尋僅返回其他視覺相關期刊(IJCV、Vision等)的特刊資訊,無法確認 JOV 是否要求特定敘事框架或未涵蓋的方法/主題。
-- **ai_policy.summary (JOV-specific manuscript-level detail)**: jov.arvojournals.org/ss/forauthors.aspx 與 arvo.org 出版倫理頁對 WebFetch 皆回傳 403 Forbidden,僅能確認 ARVO 年會摘要層級的生成式 AI 政策存在且被 JOV 的 ForAuthors 頁面引用,無法直接讀取稿件層級政策原文以核實是否與摘要政策完全一致。
+- **peer_review.type**: the Instructions for Authors / Terms and Conditions pages on jov.arvojournals.org could not be accessed (direct page read returned 403), and search engines also found no third-party source stating clearly whether JOV uses single-blind/double-blind/open review.
+- **experiential.reviewer_culture**: the SciRev sample is extremely small (only about 2 reviews), the Muchong entry page has no review comments, no thread was found on Zhihu/fabiaoji, and a Reddit r/AskAcademia search for 'Journal of Vision' had no results — there is not enough specific, attributable first-hand description to support a subjective judgment on reviewer culture.
+- **positioning.framing_required**: the journal's recent (2024-2026) calls for papers (CFP) or special issue topic pages could not be obtained; searches returned only special issue information for other vision-related journals (IJCV, Vision, etc.), so it could not be confirmed whether JOV requires a specific narrative framing or has methods/topics it does not cover.
+- **ai_policy.summary (JOV-specific manuscript-level detail)**: both jov.arvojournals.org/ss/forauthors.aspx and the arvo.org publication ethics page returned 403 Forbidden to a direct page read, so it could only be confirmed that a generative AI policy at the ARVO annual meeting abstract level exists and is cited by JOV's ForAuthors page; the original manuscript-level policy text could not be read directly to verify whether it fully matches the abstract policy.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — Journal of Vision 期刊詞條頁存在,但僅有基本出版資訊(ISSN、出版頻率、索引資料庫),無審稿速度/接受率/審稿人評論等實測數據(0 條相關評論)
-- 知乎 zhihu — 搜尋『Journal of Vision 投稿 審稿』未返回針對本刊的具體討論,僅有其他視覺類期刊(如 IJCV)的相關文章
-- fabiaoji — 未查得任何針對本刊的獨立討論串(搜尋結果中未出現)
-- Reddit r/AskAcademia — 搜尋『Journal of Vision』相關審稿經驗查無結果(0 results)
+- 小木虫 (Muchong) muchong.com — a journal entry page for Journal of Vision exists, but it has only basic publication information (ISSN, publication frequency, indexing databases), with no measured data such as review speed/acceptance rate/reviewer comments (0 relevant comments)
+- 知乎 (Zhihu) zhihu — searching 'Journal of Vision submission review' (in Chinese) returned no specific discussion of this journal, only related articles on other vision journals (such as IJCV)
+- fabiaoji — no separate thread about this journal was found (it did not appear in the search results)
+- Reddit r/AskAcademia — searching for review experience related to 'Journal of Vision' found nothing (0 results)
 
 ---
 

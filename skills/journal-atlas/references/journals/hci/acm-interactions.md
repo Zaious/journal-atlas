@@ -76,11 +76,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Follows ACM publisher AI policy |
-| **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 4 (disclosure-based) |
-| **Summary** | Publisher-wide (ACM): Interactions contributors are subject to all ACM publications policies, including the authorship policy, which covers the use of AI tools ([source](https://interactions.acm.org/submissions), read 2026-12-18) |
-| **Source URL** | https://interactions.acm.org/submissions |
+| **Has journal-specific AI policy?** | No own rule found: the ACM policy applies |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
+| **Leniency (1-5)** | 4 |
+| **Summary** | Interactions contributors are subject to all ACM publications policies, including the authorship policy ([source](https://interactions.acm.org/submissions), read 2026-12-18). Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -198,7 +198,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** This is an ACM-wide policy, not Interactions-specific (no separate Interactions AI policy page found). ACM permits authors to use generative AI/LLM tools to create content, provided the use is fully disclosed (e.g. in Acknowledgements); GenAI tools cannot be listed as authors; basic word processors are exempt from disclosure; authors remain fully responsible for any fabricated/plagiarized AI-generated content (e.g. fake citations). No explicit editor pre-approval step beyond mandatory disclosure, so coded 'conditional' rather than fully open. Search snippets indicate ACM issued an updated authorship policy around June 2026 revising the 2023 version; could not directly read the live page (403 on WebFetch), so this is reconstructed from secondary/cached sources, hence signal_quality capped at 3.
+**AI-research finding (policy):** This is an ACM-wide policy, not Interactions-specific (no separate Interactions AI policy page found). The earlier ACM rule, that any AI-made content must be fully disclosed, was replaced on 14 May 2026: AI help with writing needs no disclosure, AI used in the research must be described in the methods section (sources in the AI Policy table).
 
 **AI-research finding (positioning — what the journal accepts now):** Interactions is a bimonthly SIGCHI-affiliated trade/practice magazine (not a research journal) bridging HCI research and practice. Recent (2025-2026) content includes forum pieces on AI-simulated users in UX research, child-centered AI design principles, generative-AI discourse critique in design research, and a recurring 'Climate for Change' forum on climate-focused HCI/design work. Content is organized into standing forums (each editor-curated, appearing roughly 3 issues/year) rather than open topical calls.
 
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

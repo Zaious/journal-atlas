@@ -201,16 +201,16 @@ The sample is tiny (only 1 SciRev record); that author describes the referee com
 - https://www.dukeupress.edu/the-philosophical-review
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (期刊專屬版本)**: Philosophical Review 自己的 Submission Guidelines 頁面(read.dukeupress.edu/the-philosophical-review/pages/Submission_Guidelines)回傳 403 無法讀取，且官方 PDF《Editorial Policies for Authors》全文讀取後完全未提及 AI/LLM，僅能以 Duke University Press 社級通用政策代替，非期刊逐字確認。
-- **preprint.allowed (期刊專屬版本)**: 同上，期刊自己的頁面無法讀取；SHERPA RoMEO / Open Policy Finder 搜尋未取得該刊獨立收錄結果，僅能援引 DUP 社級政策推論。
-- **review_time_months / desk_reject_pct 之即時官方統計數字**: 官方 PDF 指向即時統計頁 https://philreview.gorgesapps.us/statistics，但該網域無法解析(DNS 查詢失敗 ENOTFOUND)，故僅能引用 2016 年舊數據與 SciRev 單一樣本，非即時查詢時點(2026-07-13)之當前數字。
-- **cross-language reviewer_culture (中文論壇)**: 小木虫(muchong.com)搜尋僅命中 Physical Review(物理評論)之誤判結果，與 Philosophical Review 無關；知乎搜尋僅得一般哲學期刊列表文章，無任何具體投稿/審稿經驗討論；Reddit r/AskAcademia 及 r/academicphilosophy 搜尋均無命中結果。三處皆為 0 筆一手經驗，故 reviewer_culture 僅能依賴單一 SciRev 樣本，可信度低。
+- **ai_policy (journal-specific version)**: Philosophical Review's own Submission Guidelines page (read.dukeupress.edu/the-philosophical-review/pages/Submission_Guidelines) returned 403 and could not be read, and a full-text reading of the official PDF "Editorial Policies for Authors" found no mention of AI/LLMs at all; only Duke University Press's press-level generic policy can be substituted, not confirmed verbatim by the journal.
+- **preprint.allowed (journal-specific version)**: As above, the journal's own page could not be read; SHERPA RoMEO / Open Policy Finder searches obtained no separate listing for this journal, so only an inference from the DUP press-level policy can be cited.
+- **review_time_months / desk_reject_pct live official statistics**: The official PDF points to a live statistics page, https://philreview.gorgesapps.us/statistics, but the domain could not be resolved (DNS lookup failed, ENOTFOUND), so only the old 2016 data and a single SciRev sample can be cited, not figures current at the time of the query (2026-07-13).
+- **cross-language reviewer_culture (Chinese forums)**: A 小木虫 (Muchong) (muchong.com) search matched only mistaken results for Physical Review, unrelated to Philosophical Review; a 知乎 (Zhihu) search yielded only general philosophy journal list articles, with no specific submission/review experience discussion; Reddit r/AskAcademia and r/academicphilosophy searches both had no hits. All three gave 0 first-hand experiences, so reviewer_culture can rely only on a single SciRev sample, with low credibility.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com：搜尋「Philosophical Review 哲学 期刊 投稿」僅命中一篇討論 Physical Review(物理評論)的無關文章，0 筆與本刊相關的一手投稿/審稿經驗
-- 知乎 zhihu.com：搜尋「Philosophical Review 投稿 审稿」僅得哲學期刊總覽類文章(如《國際著名哲學期刊匯編》)，0 筆具體投稿/審稿一手經驗討論
+- 小木虫 (Muchong) muchong.com: the search "Philosophical Review philosophy journal submission" (Chinese search terms, translated) matched only one unrelated article discussing Physical Review, 0 first-hand submission/review experiences related to this journal
+- 知乎 (Zhihu) zhihu.com: the search "Philosophical Review submission review" (Chinese search terms, translated) yielded only philosophy journal overview articles (such as "Compilation of Internationally Renowned Philosophy Journals", a Chinese title, translated), 0 specific first-hand submission/review experience discussions
 - Reddit r/AskAcademia / r/academicphilosophy：搜尋「philosophical review desk reject / submission review」0 筆命中結果
-- LetPub 科研通(中文期刊投稿經驗平台)：頁面因 IP 請求過於頻繁被限流，無法讀取內容，未取得數據
+- LetPub 科研通 (Chinese journal submission experience platform): the page was rate-limited because of too many requests from the IP, the content could not be read, and no data was obtained
 
 ---
 

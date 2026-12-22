@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal guidelines: a statement on whether and how generative AI was used is asked for, also when none was used. Publisher-wide (Taylor & Francis): generative AI tools must not be listed as an author ([source 1](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Summary** | Journal guidelines: a statement on whether and how generative AI was used is asked for, also when none was used. Publisher-wide (Taylor & Francis): generative AI tools must not be listed as an author ([source 1](https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions); [source 2](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?journalCode=heco20&page=instructions |
 
 ### Preprint Policy
@@ -122,24 +122,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:1040-7413), retrieved 2026-12-22).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S182132525,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 72.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Embodied and Extended Cognition | 385 |
-| Motor Control and Adaptation | 170 |
-| Visual perception and processing mechanisms | 161 |
-| Action Observation and Synchronization | 114 |
-| Academic and Historical Perspectives in Psychology | 77 |
-| Tactile and Sensory Interactions | 73 |
-| Philosophy and Theoretical Science | 61 |
-| Child and Animal Learning Development | 51 |
-| Philosophy of Biology and Scientific Explanation | 42 |
-| Categorization, perception, and language | 34 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Embodied and Extended Cognition | 24 | 24 of 72 |
+| Motor Control and Adaptation | 6 | 6 of 72 |
+| Tactile and Sensory Interactions | 4 | 4 of 72 |
+| Academic and Historical Perspectives in Psychology | 4 | 4 of 72 |
+| Aesthetic Perception and Analysis | 4 | 4 of 72 |
+| Virtual Reality Applications and Impacts | 3 | 3 of 72 |
+| Sport Psychology and Performance | 3 | 3 of 72 |
+| Social and Intergroup Psychology | 2 | 2 of 72 |
+| Visual perception and processing mechanisms | 2 | 2 of 72 |
+| Action Observation and Synchronization | 2 | 2 of 72 |
 
 ### Orientation
 
@@ -203,7 +201,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -228,4 +226,5 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

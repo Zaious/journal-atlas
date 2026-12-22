@@ -88,6 +88,13 @@ function cacheControl(url, response) {
   return "public, max-age=3600";
 }
 
+// Entry files that were renamed: old page name -> new.
+const RENAMED = {
+  "computers-and-compositioncomputers-and-composition": "computers-and-composition",
+  "sophia-international-journal-of-philosophy-and-traditions-philosophy-and-traditions":
+    "sophia-international-journal-of-philosophy-and-traditions",
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -96,6 +103,12 @@ export default {
       url.protocol = "https:";
       url.port = "";
       return Response.redirect(url.toString(), 302);
+    }
+
+    const page = url.pathname.split("/").find((part) => Object.hasOwn(RENAMED, part));
+    if (page) {
+      url.pathname = url.pathname.replace(page, RENAMED[page]);
+      return Response.redirect(url.toString(), 301);
     }
 
     let upstream = await env.ASSETS.fetch(request);

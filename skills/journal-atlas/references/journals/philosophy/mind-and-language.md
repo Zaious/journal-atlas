@@ -264,7 +264,7 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 - OpenAlex `works` keyword counts: daily budget exhausted, replaced by Crossref (abstracts for 274 of 304 articles, so counts are lower bounds).
 
 **Cross-language and forum checks performed:**
-- 小木虫 / 知乎: one web search on 2026-11-23 for "Mind & Language 期刊 投稿 审稿周期 经验 小木虫 知乎" returned 0 first-hand posts (only aggregator pages: Editage, researcher.life, iikx). An earlier pass (2026-07-13) also recorded 0 results on muchong and zhihu.
+- 小木虫 (Muchong) / 知乎 (Zhihu): one web search on 2026-11-23 for "Mind & Language journal submission review time experience Muchong Zhihu" (Chinese search terms, translated) returned 0 first-hand posts (only aggregator pages: Editage, researcher.life, iikx). An earlier pass (2026-07-13) also recorded 0 results on muchong and zhihu.
 - Editage's aggregator page (a figure of more than 9 months to publish for 59% of 2022 papers, as reported in a search summary) is secondary and unverified and is not used above. The iikx page classifies the journal under medicine, which disagrees with other sources, and is not used.
 - fabiaoji (ifabiao.com): generic submission description only, no data (earlier pass). LetPub (earlier pass): review-speed and acceptance-rate sections empty ("暂无"); not re-fetched this pass.
 - Reddit: one search for review-time or desk-reject reports returned 0 posts about this journal.

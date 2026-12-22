@@ -81,10 +81,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows ACM publisher default) |
-| **Explicit permission gate?** | No — disclosure-based |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Publisher-wide (ACM): ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Summary** | Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -200,7 +200,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** ACM (publisher level, applies to TiiS): generative AI use to create content is allowed with mandatory disclosure; word-processing/grammar tools exempted from disclosure; AI cannot be an author; reviewers are separately barred from uploading confidential submissions to LLMs. No TiiS-journal-specific AI clause was found beyond this ACM-wide policy.
+**AI-research finding (policy):** The ACM-wide policy applies to TiiS; reviewers are separately barred from uploading confidential submissions to LLMs. No TiiS-specific AI clause was found. The earlier ACM rule, that any AI-made content must be fully disclosed, was replaced on 14 May 2026: AI help with writing needs no disclosure, AI used in the research must be described in the methods section (sources in the AI Policy table).
 
 **AI-research finding (positioning — what the journal accepts now):** Human-AI interaction / interactive intelligent systems work that satisfies BOTH of TiiS's two defining criteria: 'Intelligence' (the system incorporates AI/ML/inference/language-vision understanding/recommendation/decision support) AND 'Interaction' (a human user can influence, interpret, or act on the system's behavior) — papers must clearly connect both sides, not just one.
 
@@ -218,12 +218,12 @@
 - **ai_policy.leniency exact wording from TiiS-specific page**: dl.acm.org/journal/tiis/author-guidelines returned HTTP 403 to WebFetch and a bot-check wall to the browser tool; relied on ACM publisher-wide policy page and search-engine snippets quoting it instead of a TiiS-specific AI clause
 - **experiential.review_time_months**: SciRev page for this journal shows all timing fields as 'n/a' and 0 submitted reviews; LetPub author-experience page shows the '平均审稿速度' (avg review speed) field present but empty (no user-submitted data); no Reddit r/AskAcademia thread found
 - **experiential.desk_reject_pct**: SciRev shows '% immediately rejected last year: n/a'; no other first-hand source found
-- **experiential.reviewer_culture**: No forum thread (小木虫/知乎/fabiaoji/Reddit) with concrete first-hand reviewer-culture commentary was found for this specific journal; search results for 小木虫 and 知乎 queries returned only generic aggregator/index pages or results for an unrelated journal (IEEE TII), not TiiS-specific discussion threads
+- **experiential.reviewer_culture**: No forum thread (小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit) with concrete first-hand reviewer-culture commentary was found for this specific journal; search results for Muchong and Zhihu queries returned only generic aggregator/index pages or results for an unrelated journal (IEEE TII), not TiiS-specific discussion threads
 - **experiential.acceptance_note**: No first-hand acceptance-rate discussion found on SciRev, LetPub, muchong, or zhihu specific to TiiS; only publisher-side counts (e.g. LetPub shows 13 considering / 14 submitted / 3 published self-reported tallies with no narrative detail) which are too thin to state as a fact
 
 **Cross-language checks performed:**
 - SciRev (scirev.org/journal/acm-transactions-on-interactive-intelligent-systems): all review-time/acceptance/desk-reject fields 'n/a', 0 user reviews submitted — 0 usable results
-- LetPub (letpub.com.cn, journalid=11069, Chinese, first-hand author-experience aggregator): page structure for '平均审稿速度' (avg review speed) and '平均录用比例' (avg acceptance rate) exists but is empty/unfilled by users; only non-narrative tally '13 considering submission, 14 submitted, 3 published' — near-0 usable results
+- LetPub (letpub.com.cn, journalid=11069, Chinese, first-hand author-experience aggregator): page structure for 'average review speed' and 'average acceptance rate' exists but is empty/unfilled by users; only non-narrative tally '13 considering submission, 14 submitted, 3 published' — near-0 usable results
 - 小木虫 muchong.com: targeted search for a TiiS-specific journal review-detail page (jid) did not surface one; only unrelated ACM journal detail pages (ACM TOIS jid=34, ACM TECS jid=31, ACM TISSEC jid=33) appeared — 0 results for TiiS
 - 知乎 zhihu.com: search for TiiS + 投稿 returned no TiiS-specific threads; results were entirely about a different, unrelated journal (IEEE Transactions on Industrial Informatics, also abbreviated 'TII') — 0 results for TiiS
 - fabiaoji: not surfaced by search engine for this journal — 0 results
@@ -272,3 +272,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; preprint rule sourced. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

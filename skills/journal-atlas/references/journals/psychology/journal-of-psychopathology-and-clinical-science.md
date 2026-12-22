@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex source record of the 2022 title ([OpenAlex](https://api.openalex.org/sources/S4210191519), read 2026-12-22). The counts cover all its years, 2022 to 2026 in the main, and one article can count under several topics.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210191519,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 333.
 
-### Top Topics (all years of the current title)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mental Health Research Topics | 352 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 205 |
-| Child and Adolescent Psychosocial and Emotional Development | 188 |
-| Personality Disorders and Psychopathology | 120 |
-| Neural and Behavioral Psychology Studies | 115 |
-| Schizophrenia research and treatment | 111 |
-| Suicide and Self-Harm Studies | 79 |
-| Substance Abuse Treatment and Outcomes | 67 |
-| Mental Health and Psychiatry | 67 |
-| Mental Health via Writing | 57 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Mental Health Research Topics | 48 | 48 of 333 |
+| Schizophrenia research and treatment | 31 | 31 of 333 |
+| Child and Adolescent Psychosocial and Emotional Development | 25 | 25 of 333 |
+| Suicide and Self-Harm Studies | 25 | 25 of 333 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 23 | 23 of 333 |
+| Eating Disorders and Behaviors | 21 | 21 of 333 |
+| Substance Abuse Treatment and Outcomes | 10 | 10 of 333 |
+| Posttraumatic Stress Disorder Research | 10 | 10 of 333 |
+| Personality Disorders and Psychopathology | 10 | 10 of 333 |
+| Mental Health and Psychiatry | 9 | 9 of 333 |
 
 ### Orientation
 

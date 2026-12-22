@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | No own rule found: the ACM policy applies |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (ACM Policy on Authorship): AI may be used to help write a submission, and ACM no longer requires disclosure of that writing help; AI used in conducting the research must be described in the methods; AI tools cannot be listed as authors. ([source](https://www.acm.org/publications/policies/new-acm-policy-on-authorship), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
+| **Summary** | Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -231,7 +231,7 @@
 - 小木虫 muchong.com: targeted search query returned no matching forum threads about this journal
 - 知乎 zhihu.com: search surfaced only generic ACM Transactions投稿經驗文章 (not TSC-specific); no thread names this journal
 - Reddit r/AskAcademia: search returned no thread mentioning this journal
-- myhuiban.com (中文期刊社群): journal page exists (ISSN listed as 2469-7826, likely the online ISSN) but comment section is empty — '尚無留言'
+- myhuiban.com (Chinese journal community): journal page exists (ISSN listed as 2469-7826, likely the online ISSN) but comment section is empty — 'no comments yet'
 
 ---
 
@@ -272,3 +272,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

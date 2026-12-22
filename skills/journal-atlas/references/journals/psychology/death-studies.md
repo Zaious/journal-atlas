@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20 |
 
 ### Preprint Policy
@@ -225,7 +225,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com -- 0 results found via targeted search (site:muchong.com "Death Studies" and general Chinese-language queries); no accessible forum threads discussing this journal specifically
 - 知乎 zhihu.com -- 0 first-hand experience posts found; only tangential mentions in aggregator list-articles (e.g. an SSCI psychology-journal roundup zhuanlan.zhihu.com/p/565115337) with no reviewer-culture or review-time detail
-- fabiaoji-type Chinese submission-advice sites (sfabiao.com, LetPub letpub.com.cn, peipusci.com) -- found aggregate/paid-service pages, not first-hand peer accounts. LetPub shows a crowd score (5.2/10 overall from 50 raters; speed 7.0/10, reputation 6.3/10, influence 3.9/10) but explicitly '同领域作者分享投稿经验：共0条' (0 written submission-experience entries). peipusci.com repeats the same official '58-day review cycle' figure with no independent first-hand account -- appears to be marketing content for a paid manuscript-service, treated as low-trust/no new signal.
+- fabiaoji-type Chinese submission-advice sites (sfabiao.com, LetPub letpub.com.cn, peipusci.com) -- found aggregate/paid-service pages, not first-hand peer accounts. LetPub shows a crowd score (5.2/10 overall from 50 raters; speed 7.0/10, reputation 6.3/10, influence 3.9/10) but explicitly 'submission experience shared by authors in the same field: 0 entries' (0 written submission-experience entries). peipusci.com repeats the same official '58-day review cycle' figure with no independent first-hand account -- appears to be marketing content for a paid manuscript-service, treated as low-trust/no new signal.
 - Reddit r/AskAcademia -- 0 results found for Death Studies-specific submission/review discussion
 
 ---
@@ -236,7 +236,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -266,3 +266,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type corrected; abstract limit filled; submission fee added; submission language added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

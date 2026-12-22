@@ -197,25 +197,25 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://hypatiaphilosophy.org/for-contributors/review-policy-practice/ (官方一手資料，非讀者/作者社群回報)
+- https://hypatiaphilosophy.org/for-contributors/review-policy-practice/ (official first-hand material, not a reader/author community report)
 - https://hypatiaphilosophy.org/for-contributors/submission-guidelines/
 - https://hypatiaphilosophy.org/uncategorized/call-for-papers-hypatia-special-issue-on-feminist-philosophy-of-mind/
-- https://scirev.org/journal/hypatia/ (SciRev 上 0 筆使用者回報，所有欄位顯示 n/a)
+- https://scirev.org/journal/hypatia/ (0 user reports on SciRev, all fields show n/a)
 - https://www.cambridge.org/core/journals/hypatia/information/author-instructions/preparing-your-materials
 - https://www.cambridge.org/core/journals/hypatia/latest-issue
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev 該期刊頁面顯示 0 篇使用者回報，'% immediately rejected' 欄位為 n/a；官網雖有審稿流程說明但未公布具體 desk-reject 百分比數字，只說明流程與『需兩位編輯同意才拒』，故留空。
-- **experiential.reviewer_culture**: 未找到任何一手社群討論 (無 Reddit r/AskAcademia 相關討論串、無小木虫/知乎/fabiaoji 上的實際投稿者第一手經驗分享——中文站點搜尋結果全部是期刊資訊聚合站如 fabiao.com.cn/haotougao.com，非論壇上真人投稿者的敘述)。SciRev 亦無使用者評論可供引用。無具體來源即不編造審稿人文化敘事。
-- **experiential.review_time_months (SciRev cross-check)**: SciRev 頁面本身顯示該期刊 0 篇社群回報 (與早前一次網頁摘要搜尋結果中出現的 40/44/52 天中位數矛盾)，直接 WebFetch 該頁確認為 n/a，故不採用未經證實的中位數天數，僅採信期刊官網自述的 12-13 週。
-- **peer_review.type journal-specific note**: 確認為 Hypatia 自有審稿流程頁面 (hypatiaphilosophy.org) 一手描述，非套用 CUP 通用範本，故此欄位信心較高，未列為 blank，僅在此註記查證路徑。
+- **experiential.desk_reject_pct**: The SciRev page for this journal shows 0 user reports, with the '% immediately rejected' field n/a; the official site does describe the review process but publishes no specific desk-reject percentage, only the process and that 'rejection requires the agreement of two editors', so it is left blank.
+- **experiential.reviewer_culture**: No first-hand community discussion was found (no related Reddit r/AskAcademia thread, and no actual first-hand submitter experience on 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji — the Chinese-site search results were all journal information aggregator sites such as fabiao.com.cn/haotougao.com, not accounts by real submitters on forums). SciRev also has no user comments to cite. Without a specific source, no reviewer culture narrative is invented.
+- **experiential.review_time_months (SciRev cross-check)**: The SciRev page itself shows 0 community reports for this journal (contradicting the 40/44/52-day medians that appeared in an earlier web summary search result); a direct direct page read of the page confirmed n/a, so the unverified median day counts are not used, and only the 12-13 weeks stated on the journal's own site is accepted.
+- **peer_review.type journal-specific note**: Confirmed as a first-hand description on Hypatia's own review process page (hypatiaphilosophy.org), not a generic CUP template, so confidence in this field is higher and it is not listed as blank; the verification path is only noted here.
 
 **Cross-language checks performed (mandatory per methodology):**
-- muchong.com (小木虫) — 搜尋 'Hypatia 女性主义哲学 期刊 投稿' 及相關詞，僅出現論壇分類頁 (投稿版總覽)，無 Hypatia 專屬討論串，0 一手結果
-- zhihu.com (知乎) — 搜尋結果未見任何專門討論 Hypatia 投稿/審稿經驗的文章或問答，0 一手結果
-- fabiaoji / 期刊資訊聚合站 (fabiao.com.cn, haotougao.com, 21ks.net, xueshu.com, hfabiao.com, yunzazhi.com) — 均為自動生成的期刊資訊聚合頁 (影響因子、分區等)，無投稿者第一手經驗分享，資訊價值低，未採用其審稿相關內容
+- muchong.com (小木虫) — searches for 'Hypatia feminist philosophy journal submission' (Chinese search terms, translated) and related terms showed only forum category pages (submission board overview), with no Hypatia-specific thread, 0 first-hand results
+- zhihu.com (知乎) — the search results showed no article or Q&A specifically discussing Hypatia submission/review experience, 0 first-hand results
+- fabiaoji / journal information aggregator sites (fabiao.com.cn, haotougao.com, 21ks.net, xueshu.com, hfabiao.com, yunzazhi.com) — all are auto-generated journal information aggregation pages (impact factor, ranking tier, etc.) with no first-hand submitter experience; low information value, and their review-related content was not used
 - reddit.com r/AskAcademia — site:reddit.com 搜尋 'Hypatia journal feminist philosophy' 回傳 0 筆結果
-- SciRev.org — 直接查證頁面：0 筆使用者提交的評論，所有量化欄位 (審稿時長、拒稿率、接受率、審稿品質) 均為 n/a
+- SciRev.org — page checked directly: 0 user-submitted comments, all quantitative fields (review duration, rejection rate, acceptance rate, review quality) are n/a
 
 ---
 

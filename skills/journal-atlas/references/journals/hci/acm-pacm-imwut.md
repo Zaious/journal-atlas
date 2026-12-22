@@ -77,11 +77,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
-| **Explicit permission gate?** | No — disclosure-based |
+| **Has journal-specific AI policy?** | No own rule found: the ACM policy applies |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Summary** | Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -197,7 +197,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** IMWUT follows the general ACM (publisher-wide) generative-AI policy, not a journal-specific one: generative AI tools (e.g. ChatGPT) may be used to help create content but their use must be disclosed (e.g. in Acknowledgements, level of disclosure proportional to how much content was AI-generated); AI tools cannot be listed as authors; authors remain fully responsible for accuracy, plagiarism, and fabricated references. Separately, an arXiv survey on CS-venue Gen-AI policies documents IMWUT as one of a small number of ACM SIGCHI-family venues with an explicit Gen-AI policy for reviewers, prohibiting reviewers from uploading submissions to LLM tools. Because this is the ACM-wide policy applied to IMWUT rather than a bespoke IMWUT clause, a distinct IMWUT-only AI policy page could not be confirmed (dl.acm.org/journal/imwut/author-policies returned HTTP 403 to automated fetch).
+**AI-research finding (policy):** IMWUT follows the ACM-wide policy, not a journal-specific one. Separately, an arXiv survey on CS-venue Gen-AI policies documents IMWUT as one of a small number of ACM SIGCHI-family venues with an explicit Gen-AI policy for reviewers, prohibiting reviewers from uploading submissions to LLM tools. The earlier ACM rule, that any AI-made content must be fully disclosed, was replaced on 14 May 2026: AI help with writing needs no disclosure, AI used in the research must be described in the methods section (sources in the AI Policy table).
 
 **AI-research finding (positioning — what the journal accepts now):** Not directly confirmed via 2024-2026 title sampling: dl.acm.org listing/TOC pages returned HTTP 403 to automated fetch, and dblp's IMWUT index page plus the UbiComp-ISWC 2025 papers page returned only metadata/navigation (no actual titles) when fetched. This field relies on the journal's stated charter/scope rather than an observed-title survey — lower confidence.
 
@@ -217,7 +217,7 @@
 - **positioning.framing_required**: No current special-issue CFP or explicit 'preferred framing' language was found in this search pass (dl.acm.org CFP/about pages blocked at 403); left null rather than inferring a framing requirement from generic scope text.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — searched '小木虫 IMWUT 投稿 审稿 UbiComp' and '小木虫 IMWUT 大修 拒稿 经验': 0 results specific to IMWUT; only generic unrelated journal revision/rejection threads surfaced.
+- Muchong (小木虫) muchong.com — searched 'Muchong IMWUT submission review UbiComp' and 'Muchong IMWUT major revision rejection experience' (in Chinese): 0 results specific to IMWUT; only generic unrelated journal revision/rejection threads surfaced.
 - 知乎 zhihu.com — searched '知乎 IMWUT 投稿经验': found background/informational posts only (e.g. Tsinghua team's IMWUT Best Paper announcement, an explainer on IMWUT-vs-UbiComp equivalence); no first-hand review-experience or reviewer-culture threads.
 - fabiaoji — not independently queryable via general web search in this pass; no results surfaced organically alongside 小木虫/知乎 queries, treated as 0 results rather than skipped.
 - Reddit r/AskAcademia — searched 'reddit AskAcademia IMWUT review experience': 0 relevant results; search returned unrelated patent/document-review and open-science papers.
@@ -265,3 +265,4 @@
 | 2026-12-19 | Added a link to the new UbiComp/ISWC conference entry, whose main-track papers are published here (batch 10). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

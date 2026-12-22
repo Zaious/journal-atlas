@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | Partly. The live instructions page (read in a real browser 2026-11-24) asks every submission to include a "Declaration of generative AI use": a statement disclosing whether and how generative AI was used in the research and manuscript preparation (https://www.tandfonline.com/action/authorSubmission?journalCode=rjec20&page=instructions). The 2022-08-08 copy predates this. The publisher-wide Taylor & Francis policy applies, and it tells authors to check a journal's own instructions because some journals allow AI only for language improvement |
 | **Explicit permission gate?** | No gate found. Use is allowed with a disclosure statement |
 | **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
-| **Summary** | Publisher policy: generative AI tools must not be listed as authors. Any use must be acknowledged in the article with the tool name and version, how it was used and why. Permitted uses include idea generation, copyediting, language improvement, translation, literature classification and coding assistance. Generating text or code without rigorous revision, synthetic data replacing missing data without a robust method, and AI creation or manipulation of research outputs are prohibited or high-risk. Editors and reviewers may not upload unpublished manuscripts into AI tools. Retrieved 2026-11-23 |
+| **Summary** | Publisher policy: generative AI tools must not be listed as authors. Any use must be acknowledged in the article with the tool name and version, how it was used and why. Permitted uses include idea generation, copyediting, language improvement, translation, literature classification and coding assistance. Generating text or code without rigorous revision, synthetic data replacing missing data without a robust method, and AI creation or manipulation of research outputs are prohibited or high-risk. Editors and reviewers may not upload unpublished manuscripts into AI tools. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -325,7 +325,7 @@ autoethnography      \bautoethnograph\w*                                        
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists; the only filled item is an immediate-rejection decision time of 72 days; every rating and round figure is n/a.
 - LetPub: not queried for this journal (the one LetPub fetch made in this session, for another journal, returned a generic listing); unchecked here.
-- 小木虫 (muchong) and 知乎 (zhihu): one web search in Chinese (journal name with 投稿, 审稿, 周期, 经验, 小木虫, 知乎) returned no thread on this journal.
+- Muchong (小木虫) and Zhihu (知乎): one web search in Chinese (journal name with submission, review, turnaround time, experience, Muchong, Zhihu) returned no thread on this journal.
 - Reddit, Daily Nous and other English forums: one web search (journal name with submission experience, review time, desk reject, reddit) returned no thread naming this journal.
 - fabiaoji: not checked directly.
 
@@ -345,6 +345,7 @@ autoethnography      \bautoethnograph\w*                                        
 - **Language and anonymity**: English only, and review is double-blind; a manuscript already on a preprint server loses any anonymity guarantee (Format, Peer Review, Preprint Policy).
 - **AI use**: undisclosed generative AI use breaches the publisher's disclosure rule (AI Policy).
 - No other hard blocker is supported by a fact I could read; ethics-approval rules are not stated in the passages of the live instructions read (Practical Concerns blank).
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -389,3 +390,4 @@ autoethnography      \bautoethnograph\w*                                        
 | 2026-11-23 | Corrections after Chrome verification (board countries: United Kingdom 11 stated as 9 printed + 2 inferred from affiliation names; United States 6 printed) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

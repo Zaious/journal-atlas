@@ -216,16 +216,16 @@
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
 
 **Fields deliberately left blank, and why:**
-- **desk_reject_pct**: SciRev 頁面該欄位標示為 n/a,無其他一手來源
-- **acceptance_note**: SciRev 未提供錄取率數據;搜尋小木虫/知乎/fabiaoji 僅出現期刊基本介紹頁與代寫代編廣告,無使用者第一手投審稿經驗分享
-- **reviewer_culture**: 跨語言檢索(小木虫、知乎、fabiaoji、Reddit r/AskAcademia)均未找到針對本刊審稿人風格/立場的具體一手討論串,僅有期刊介紹與投稿仲介廣告頁,不構成可信來源,故留白避免捏造
-- **ai_policy leniency exact journal-specific page**: 查無 JSPR 期刊專屬 AI 政策頁,僅有 SAGE 出版社通用政策;leniency 分數基於通用政策推斷,可能與期刊實際執行有落差
+- **desk_reject_pct**: this field is marked n/a on the SciRev page, with no other first-hand source
+- **acceptance_note**: SciRev provides no acceptance rate data; searches of 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji turned up only basic journal introduction pages and ghostwriting/ghost-editing advertisements, with no first-hand submission and review experience shared by users
+- **reviewer_culture**: cross-language searches (小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, Reddit r/AskAcademia) found no specific first-hand thread on this journal's reviewer style/stance; there are only journal introduction and submission agency advertising pages, which are not credible sources, so it is left blank to avoid fabrication
+- **ai_policy leniency exact journal-specific page**: no AI policy page specific to JSPR was found, only SAGE's publisher-wide policy; the leniency score is inferred from the general policy and may differ from the journal's actual practice
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org/journal/journal-of-social-and-personal-relationships) — 5 筆使用者自報評論,提供 review time 但無 desk-reject/acceptance 數據
-- 小木虫 muchong.com — 搜尋 "Journal of Social and Personal Relationships 小木虫 投稿" 僅返回期刊介紹頁與代編代投廣告網站(deeredit.com, xueshu.com 等),無小木虫論壇內一手討論串命中
-- fabiaoji ifabiao.com — 僅出現期刊基本資料頁,無審稿經驗分享
-- 知乎 zhihu.com — 搜尋 "知乎 审稿" 未命中任何針對本刊的專欄或問答,僅泛用心理學期刊介紹文
+- SciRev (scirev.org/journal/journal-of-social-and-personal-relationships) — 5 user self-reported reviews, providing review time but no desk-reject/acceptance data
+- 小木虫 (Muchong) muchong.com — searching "Journal of Social and Personal Relationships Muchong submission" (in Chinese) returned only journal introduction pages and ghost-editing/submission-agency advertising sites (deeredit.com, xueshu.com, etc.), with no first-hand thread on the Muchong forum matched
+- fabiaoji ifabiao.com — only a basic journal information page appeared, with no review experience shared
+- 知乎 (Zhihu) zhihu.com — searching "Zhihu review" (in Chinese) matched no column or Q&A about this journal, only generic psychology journal introduction articles
 - Reddit r/AskAcademia — 0 results,無相關討論串
 
 ---

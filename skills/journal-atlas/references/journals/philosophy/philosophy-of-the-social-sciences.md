@@ -264,7 +264,7 @@ Counts of articles mentioning each topic in titles/abstracts, 138 articles with 
 - OpenAlex `works` keyword counts: daily budget exhausted, replaced by Crossref (138 of 170 articles with abstracts, so counts are lower bounds).
 
 **Cross-language and forum checks performed (2026-11-23):**
-- 小木虫 / 知乎: one web search for "Philosophy of the Social Sciences 期刊 投稿 审稿 周期 经验 小木虫 知乎" returned 0 first-hand posts (aggregators only, such as iikx and ablesci pages, with empty review-speed and acceptance fields in the search summary). An earlier pass (2026-07-13) also recorded 0 results on muchong, zhihu and reddit.
+- 小木虫 (Muchong) / 知乎 (Zhihu): one web search for "Philosophy of the Social Sciences journal submission review cycle experience Muchong Zhihu" (Chinese search terms, translated) returned 0 first-hand posts (aggregators only, such as iikx and ablesci pages, with empty review-speed and acceptance fields in the search summary). An earlier pass (2026-07-13) also recorded 0 results on muchong, zhihu and reddit.
 - Reddit and blogs: one English search for submission, review-time or desk-reject reports returned 0 posts about this journal.
 - SciRev: page exists, 0 reviews. APA Journal Survey: no entry among 108 listed journals.
 

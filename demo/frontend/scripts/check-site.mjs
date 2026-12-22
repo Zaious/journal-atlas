@@ -645,6 +645,12 @@ async function checkWorker({ SITE }, js) {
   const zhHome = await get("/zh-hant/");
   need("/zh-hant/", zhHome.status === 200, `status ${zhHome.status}`);
   need("/zh-hant/", /Content-Security-Policy|content-security-policy/i.test([...zhHome.headers.keys()].join(",")), "the Chinese pages lack the security headers");
+  // A renamed entry keeps its old address. Entry pages exist in English only.
+  const renamed = await get("/journals/computers-and-compositioncomputers-and-composition/");
+  const renamedTo = new URL(renamed.headers.get("location") ?? "https://x/").pathname;
+  need("renamed entry", renamed.status === 301 && renamedTo === "/journals/computers-and-composition/", `got ${renamed.status} to ${renamedTo}`);
+  need("renamed entry", (await get(renamedTo)).status === 200, `${renamedTo} does not exist`);
+
   need("/zh-hant", (await get("/zh-hant")).status === 308, "/zh-hant does not redirect to /zh-hant/");
 
   for (const f of ["/robots.txt", "/sitemap.xml", "/llms.txt"]) {

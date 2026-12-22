@@ -219,7 +219,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org/journal/studia-logica) — checked directly: 0 reviews submitted, all quantitative fields n/a
 - 小木虫 muchong.com — searched for 'Studia Logica 投稿经验' and related queries: 0 on-topic results (only unrelated journal threads surfaced)
-- 知乎 zhihu.com — found one relevant thread '如何评价逻辑学期刊Studia Logica？' (question/401268246) but WebFetch returned HTTP 403; content not recoverable, so excluded from claims
+- 知乎 (Zhihu, zhihu.com) — found one relevant thread 'How do you rate the logic journal Studia Logica?' (question/401268246) but direct page read returned HTTP 403; content not recoverable, so excluded from claims
 - 发表记 fabiaoji.com — identified as a candidate platform via search but no Studia-Logica-specific thread/page located
 - Reddit r/AskAcademia — searched 'Studia Logica review time/months' and general AskAcademia query: 0 results found
 

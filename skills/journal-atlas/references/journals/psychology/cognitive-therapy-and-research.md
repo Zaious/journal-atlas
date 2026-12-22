@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S47649111,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 493.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 1498 |
-| Child and Adolescent Psychosocial and Emotional Development | 1124 |
-| Mental Health Research Topics | 799 |
-| Behavioral Health and Interventions | 205 |
-| Attachment and Relationship Dynamics | 187 |
-| Perfectionism, Procrastination, Anxiety Studies | 186 |
-| Obsessive-Compulsive Spectrum Disorders | 185 |
-| Eating Disorders and Behaviors | 167 |
-| Psychotherapy Techniques and Applications | 162 |
-| Human auditory perception and evaluation | 136 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 176 | 176 of 493 |
+| Obsessive-Compulsive Spectrum Disorders | 34 | 34 of 493 |
+| Posttraumatic Stress Disorder Research | 31 | 31 of 493 |
+| Psychotherapy Techniques and Applications | 26 | 26 of 493 |
+| COVID-19 and Mental Health | 17 | 17 of 493 |
+| Eating Disorders and Behaviors | 17 | 17 of 493 |
+| Digital Mental Health Interventions | 17 | 17 of 493 |
+| Suicide and Self-Harm Studies | 16 | 16 of 493 |
+| Mental Health Research Topics | 16 | 16 of 493 |
+| Child and Adolescent Psychosocial and Emotional Development | 15 | 15 of 493 |
 
 ### Orientation
 
@@ -202,11 +200,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 採用 Springer Nature 通用 AI 政策(非期刊專屬客製條款):LLM(如 ChatGPT)不符合作者資格認定,因其無法承擔問責。使用 LLM 需在 Methods 段落(或適當替代處)揭露。「AI 輔助文字潤色」(僅改善可讀性/文法/拼字/語氣,不變更內容)免揭露。生成式 AI 圖像/影片原則禁止發表,僅有限例外(內容本身即關於 AI 主題)需個案審查。此為 Springer 集團共通政策,非本刊獨有條款,故信心中等。
+**AI-research finding (policy):** Uses Springer Nature's general AI policy (no journal-specific customized terms): LLMs (such as ChatGPT) do not qualify for authorship because they cannot take accountability. LLM use must be disclosed in the Methods section (or a suitable alternative). 'AI-assisted copy editing' (only improving readability/grammar/spelling/tone, without changing content) is exempt from disclosure. Generative AI images/videos are in principle not permitted for publication, with only limited exceptions (where the content itself is about an AI topic) requiring case-by-case review. This is the Springer group's common policy, not terms unique to this journal, so confidence is moderate.
 
-**AI-research finding (positioning — what the journal accepts now):** 跨學科期刊,聚焦認知歷程在人類適應與調適中的角色,涵蓋臨床、認知、諮商、發展、實驗、學習、人格與社會心理學。主題含情緒障礙、焦慮症、思覺失調症、飲食障礙、物質濫用、兒童青少年心理障礙、老化相關心理功能障礙、人格。近期編輯方向鼓勵跨領域尖端臨床科學,如轉譯研究、複雜網路分析(complex network analyses)、機器學習(machine learning)、以及新興藥物治療(如迷幻藥 psychedelics)的治療機轉研究,亦重視治療的可近性推廣(dissemination)與發展/文化面向。
+**AI-research finding (positioning — what the journal accepts now):** An interdisciplinary journal focusing on the role of cognitive processes in human adaptation and adjustment, covering clinical, cognitive, counseling, developmental, experimental, learning, personality and social psychology. Topics include mood disorders, anxiety disorders, schizophrenia, eating disorders, substance abuse, psychological disorders in children and adolescents, aging-related psychological dysfunction, and personality. The recent editorial direction encourages cutting-edge interdisciplinary clinical science, such as translational research, complex network analyses, machine learning, and research on the treatment mechanisms of emerging drug therapies (such as psychedelics), and also values dissemination of accessible treatment and developmental/cultural aspects.
 
-**AI-research finding (experiential):** SciRev 上唯一近期紀錄顯示一篇稿件經「Excellent process」5.0/5.0 高評價但最終仍被「立即拒絕 (Rejected im.)」,顯示即使流程評價良好也可能快速拒稿,但因僅單一案例,不可推論為普遍模式。 
+**AI-research finding (experiential):** The only recent record on SciRev shows a manuscript that gave a high "Excellent process" 5.0/5.0 rating but was still in the end "rejected immediately (Rejected im.)", showing that rapid rejection is possible even when the process is rated well, but as it is only a single case, it cannot be inferred to be a general pattern.
 
 **Sources cited in this pass:**
 - https://link.springer.com/journal/10608 (Springer Nature general journal AI policy, redirected from https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500)
@@ -218,7 +216,7 @@
 - **peer_review.type**: Springer submission-guidelines and journal-home pages both redirected to an authentication wall (idp.springer.com); no public non-authenticated source confirmed single- vs double-blind for this specific journal. A WebSearch AI-generated summary claiming single-blind (referencing a garbled 'CTG' abbreviation, likely conflated with a different Springer journal's double-blind announcement page) was discarded as unreliable.
 - **preprint.allowed**: No journal-specific or reachable Springer-general preprint policy page was retrievable (submission-guidelines page paywalled by login redirect); no public statement located via search.
 - **experiential.desk_reject_pct**: SciRev shows only n=2 reviews for this journal; no aggregate desk-reject percentage is reported, and no other public source was found.
-- **experiential.reviewer_culture**: No first-hand discussion found on 小木虫 muchong.com (0 relevant results), 知乎 zhihu (search returned only journal-metric aggregator pages, no personal reviewer-culture accounts), fabiaoji (same), or Reddit r/AskAcademia (0 relevant threads). Chinese review-comment site eshukan.com explicitly states '暫無點評信息' (no comments yet posted) for this journal.
+- **experiential.reviewer_culture**: No first-hand discussion found on 小木虫 (Muchong) muchong.com (0 relevant results), 知乎 (Zhihu) (search returned only journal-metric aggregator pages, no personal reviewer-culture accounts), fabiaoji (same), or Reddit r/AskAcademia (0 relevant threads). Chinese review-comment site eshukan.com explicitly states 'no comments yet' for this journal.
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com: site-restricted search returned 0 relevant results (only off-target clinical-trial/PMC pages)
@@ -226,7 +224,7 @@
 - fabiaoji: search returned only aggregator/metrics pages (scispace, scimagojr, resurchify, EBSCO); 0 first-hand submission accounts
 - Reddit r/AskAcademia: 0 relevant threads found via search
 - SciRev (scirev.org/journal/cognitive-therapy-and-research): n=2 reviews only — review-time and process-rating numbers extracted, but no acceptance rate, no desk-reject %, no free-text reviewer-culture commentary
-- eshukan.com (期刊點評/review-comment page): explicitly '暫無點評信息' (no comments posted) — confirmed absence, not a search miss
+- eshukan.com (journal review-comment page): explicitly 'no comments yet' (no comments posted) — confirmed absence, not a search miss
 
 ---
 
@@ -268,6 +266,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; the journal's own AI rule added. | @Zaious (AI-assisted) |

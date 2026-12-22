@@ -120,24 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S177929781,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 685.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 2367 |
-| Autism Spectrum Disorder Research | 1099 |
-| Attention Deficit Hyperactivity Disorder | 968 |
-| Family and Disability Support Research | 598 |
-| Early Childhood Education and Development | 566 |
-| Child Abuse and Trauma | 520 |
-| Behavioral and Psychological Studies | 368 |
-| Cognitive Abilities and Testing | 352 |
-| Language Development and Disorders | 334 |
-| Maternal Mental Health During Pregnancy and Postpartum | 333 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Adolescent Psychosocial and Emotional Development | 120 | 120 of 685 |
+| Autism Spectrum Disorder Research | 89 | 89 of 685 |
+| Attention Deficit Hyperactivity Disorder | 67 | 67 of 685 |
+| Suicide and Self-Harm Studies | 32 | 32 of 685 |
+| Child Abuse and Trauma | 32 | 32 of 685 |
+| Sleep and related disorders | 24 | 24 of 685 |
+| Genetic Associations and Epidemiology | 17 | 17 of 685 |
+| Eating Disorders and Behaviors | 17 | 17 of 685 |
+| Maternal Mental Health During Pregnancy and Postpartum | 16 | 16 of 685 |
+| Psychopathy, Forensic Psychiatry, Sexual Offending | 12 | 12 of 685 |
 
 ### Orientation
 
@@ -221,7 +219,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 未找到 JCPP 期刊專屬 AI 政策頁面(作者指南頁 onlinelibrary.wiley.com/page/journal/14697610/homepage/forauthors.html 兩次抓取皆回 HTTP 402,無法直接驗證期刊層級文字)。查到的是 Wiley 出版社通用政策:生成式 AI/LLM 不得列為作者或共同作者,作者須對內容負全責、揭露 AI 工具使用於方法/致謝欄,並自行檢視智財風險。leniency=2 為推斷值(僅到出版社通用規範,未見期刊特化文字或明確「禁止 AI 生成內文/僅允許潤色」的分級聲明),故 signal_quality 僅 2。
+**AI-research finding (policy):** No AI policy page specific to JCPP was found (two fetches of the author guide page onlinelibrary.wiley.com/page/journal/14697610/homepage/forauthors.html both returned HTTP 402, so journal-level text could not be verified directly). What was found is Wiley's publisher-wide policy: generative AI/LLMs may not be listed as author or co-author; authors must take full responsibility for the content, disclose AI tool use in the methods/acknowledgements section, and check intellectual property risks themselves. leniency=2 is an inferred value (reaching only the publisher's general rules, with no journal-specific text or explicit graded statement such as 'AI-generated body text prohibited/only polishing allowed' seen), so signal_quality is only 2.
 
 **AI-research finding (positioning — what the journal accepts now):** Clinically-relevant empirical research on child/adolescent psychopathology and mental health across the developmental-psychopathology spectrum: RCTs/intervention trials, prospective longitudinal cohort studies, epidemiology, neuroscience/neurobiology/genetics of childhood disorders, and psychometric/measure-development papers. Recent 2025-2026 exemplars: co-produced self-report measure validation for ADHD/autism emotional burden (Lukito 2025, doi:10.1111/jcpp.70003); prospective longitudinal infant-sibling study of autism/ADHD family-history outcomes at mid-childhood (Charman 2026, doi:10.1111/jcpp.70048); methodology editorial on longitudinal data analysis in child/adolescent mental health.
 
@@ -288,6 +286,6 @@
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: submission language added; word limit: two live author pages disagree, both now given. | @Zaious (AI-assisted) |

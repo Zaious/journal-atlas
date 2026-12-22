@@ -223,8 +223,8 @@
 - **experiential.reviewer_culture**: Zero first-hand cross-language discussion found: muchong.com search returned no JSLHR-specific threads, zhihu returned only generic SSCI-journal-listing articles (no first-hand review accounts), reddit site-search returned 0 results for JSLHR. SciRev's single review notes 'difficulty of reviewer comments: 4/5 (difficult)' but this is one anonymous data point, not a narrative — too thin to characterize reviewer culture without fabricating.
 
 **Cross-language checks performed (mandatory per methodology):**
-- muchong.com (小木虫): searched '投稿 審稿 小木虫 語言病理' — 0 JSLHR-specific results, only generic forum/platform pages
-- zhihu.com (知乎): searched 'JSLHR 投稿 语言病理学 期刊' — 0 first-hand submission-experience posts; results were generic SSCI-linguistics-journal listicles that merely name-check JSLHR's scope
+- muchong.com (小木虫): searched 'submission review Muchong speech-language pathology' (in Chinese) — 0 JSLHR-specific results, only generic forum/platform pages
+- zhihu.com (知乎): searched 'JSLHR submission speech-language pathology journal' (in Chinese) — 0 first-hand submission-experience posts; results were generic SSCI-linguistics-journal listicles that merely name-check JSLHR's scope
 - reddit.com (site-restricted search 'JSLHR site:reddit.com'): 0 results
 - scirev.org: 1 review found (used above)
 

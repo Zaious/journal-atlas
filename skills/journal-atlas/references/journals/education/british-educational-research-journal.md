@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | Yes. The live guidelines have an "Artificial Intelligence Generated Content" paragraph that points to the BERA AI Statement and COPE's position: AI tools cannot be listed as authors; use of an AI tool to develop any portion of a manuscript "must be described, transparently and in detail" in the Methods or Acknowledgements; tools for spelling, grammar, language polishing and formatting need no disclosure; and the journal's editor decides whether use is permissible. Authors must also include an "AI Use Declaration Statement" at the end of the paper, alongside the conflict-of-interest and data-availability statements, naming the tool and the purpose, or stating that no AI tools were used (https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/forauthors.html, read in a real browser 2026-11-24). The 2024-02-01 copy had no such rule. The publisher-wide Wiley policy also applies |
 | **Explicit permission gate?** | No gate; the editor decides on permissibility case by case (live guidelines, read 2026-11-24). Disclosure is mandatory for anything beyond spelling, grammar, language polishing and formatting |
 | **Leniency (1-5)** | 3 (allowed with mandatory disclosure and an AI Use Declaration Statement; same rubric as other entries in this corpus) |
-| **Summary** | Wiley guidance: authors must disclose use of AI technologies when submitting to a Wiley-published journal and keep documentation of the tool, its purpose and how they verified the output; AI may be a companion to writing, not a replacement; AI tools cannot be authors because they cannot be held accountable. Retrieved 2026-11-23 |
+| **Summary** | Wiley guidance: authors must disclose use of AI technologies when submitting to a Wiley-published journal and keep documentation of the tool, its purpose and how they verified the output; AI may be a companion to writing, not a replacement; AI tools cannot be authors because they cannot be held accountable. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 
 ### Preprint Policy
@@ -284,7 +284,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists with 4 reviews (https://scirev.org/journal/british-educational-research-journal/).
 - LetPub: search for the journal returned LetPub pages for other education titles only; no BERJ page located.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "British Educational Research Journal BERJ 投稿 审稿 周期 经验 小木虫 知乎" returned no muchong or zhihu thread; one Chinese journal-listing site (iikx.com) came back.
+- Muchong (小木虫) and Zhihu (知乎): web search "British Educational Research Journal BERJ submission review time experience Muchong Zhihu" (partly in Chinese) returned no muchong or zhihu thread; one Chinese journal-listing site (iikx.com) came back.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "submission experience reviewers desk rejected reddit" returned no Reddit thread. A BERA blog post reporting a 63 per cent desk-rejection rate (https://www.bera.ac.uk/?p=42570) is about a different journal (System) and is not used.
 
@@ -301,6 +301,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Data statement**: all papers need a data archiving statement with the dataset cited in the Methods, except where legal or ethical limits are explained to the editors at submission (Practical Concerns).
 - **AI use**: undisclosed AI use breaches the publisher policy (AI Policy, https://www.wiley.com/en-us/publish/article/ai-guidelines/).
 - **AI use**: the live guidelines require an AI Use Declaration Statement and a detailed description of any non-trivial AI use in the Methods or Acknowledgements (AI Policy; read 2026-11-24). No other hard blocker is supported by a fact read.
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -344,3 +345,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

@@ -283,7 +283,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists with popularity score and 0 reviews (https://scirev.org/journal/simulation-and-gaming/, read 2026-11-23).
-- Web search (2026-11-23) "Simulation & Gaming journal SAGE 投稿 审稿 经验 OR reddit submission experience review time" returned official SAGE pages, an ABSEL paper from 2000 on the journal's review process (https://absel-ojs-ttu.tdl.org/absel/article/view/878; not read) and no Reddit, 小木虫 or 知乎 thread.
+- Web search (2026-11-23) "Simulation & Gaming journal SAGE submission review experience OR reddit submission experience review time" (partly in Chinese) returned official SAGE pages, an ABSEL paper from 2000 on the journal's review process (https://absel-ojs-ttu.tdl.org/absel/article/view/878; not read) and no Reddit, Muchong (小木虫) or Zhihu (知乎) thread.
 - LetPub and fabiaoji: not checked.
 
 ---

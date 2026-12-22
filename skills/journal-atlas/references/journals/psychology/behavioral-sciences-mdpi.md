@@ -219,15 +219,15 @@
 - https://zhuanlan.zhihu.com/p/1952317985395042160
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 僅取得 MDPI 出版社層級通用聲明(single-blind + optional open review)，未能直接抓取 Behavioral Sciences 期刊專屬 Instructions for Authors 頁面確認是否有期刊特例(mdpi.com 對 WebFetch 回傳 403)。
-- **ai_policy**: 同樣因 mdpi.com/ethics 與 mdpi.com/journal/behavsci/instructions 均回傳 403 無法直接抓取期刊專屬頁，僅能以 MDPI 2024 出版社公告(announcements/5687)代表推定政策，非逐刊確認。
-- **experiential.desk_reject_pct**: SciRev 上未找到 Behavioral Sciences (MDPI, ISSN 2076-328X) 專屬條目(僅找到同名但不同期刊如 Behavioral Sciences and the Law、Behavioral Neuroscience 等，非本刊)，故無法給出量化 desk-reject 百分比，僅有小木蟲個案敘述型證據。
-- **experiential.reviewer_culture**: 未在小木蟲/知乎/Reddit r/AskAcademia 檢索到針對本刊審稿人風格(嚴格度/友善度/政治傾向等)的具體第一手描述，Reddit 搜尋（reddit AskAcademia "Behavioral Sciences" MDPI）零結果，故留空避免捏造。
+- **peer_review.type**: Only MDPI's publisher-level general statement (single-blind + optional open review) was obtained; the journal Behavioral Sciences' own Instructions for Authors page could not be fetched directly to confirm whether the journal has an exception (mdpi.com returned 403 to a direct page read).
+- **ai_policy**: Likewise, because mdpi.com/ethics and mdpi.com/journal/behavsci/instructions both returned 403 and the journal-specific page could not be fetched directly, the policy can only be presumed from MDPI's 2024 publisher announcement (announcements/5687), not confirmed journal by journal.
+- **experiential.desk_reject_pct**: No entry specific to Behavioral Sciences (MDPI, ISSN 2076-328X) was found on SciRev (only similarly named but different journals such as Behavioral Sciences and the Law and Behavioral Neuroscience, not this one), so no quantitative desk-reject percentage can be given; there is only anecdotal evidence from individual cases on 小木蟲 (Muchong).
+- **experiential.reviewer_culture**: No concrete first-hand description of this journal's reviewer style (strictness/friendliness/political leaning, etc.) was found on 小木蟲 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia; the Reddit search (reddit AskAcademia "Behavioral Sciences" MDPI) had zero results, so left blank to avoid fabrication.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com — 有結果：找到2則相關個案投稿/拒稿經驗帖(如 'muchong.com/html/201801/11936292.html' 泛論MDPI審稿問題, 另有本刊7天拒稿/40天四審稿人案例)
-- fabiaoji.com 發表記 — 有結果：本刊專屬投稿經驗頁存在(periodicalDetail id=02cc0689...)，但WebSearch摘要未能提取具體文字內容
-- 知乎 zhihu.com — 有結果：找到SSCI心理學灌水指南收錄本刊及審稿週期/版面費討論頁(wdcsci.com/letpub.com.cn 為知乎外部連結來源整合)
+- 小木蟲 (Muchong) muchong.com — results: found 2 related individual submission/rejection experience posts (such as 'muchong.com/html/201801/11936292.html' on MDPI review problems in general, and another case about this journal with rejection in 7 days/four reviewers in 40 days)
+- fabiaoji.com 發表記 — results: a dedicated submission experience page for this journal exists (periodicalDetail id=02cc0689...), but the web search summary could not extract the specific text
+- 知乎 (Zhihu) zhihu.com — results: found pages with an SSCI psychology easy-publication guide that lists this journal, and discussion of review time/page charges (wdcsci.com/letpub.com.cn being the external link sources integrated from Zhihu)
 - Reddit r/AskAcademia — 0 results：搜尋 'reddit AskAcademia Behavioral Sciences MDPI journal experience' 無任何連結返回
 
 ---

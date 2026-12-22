@@ -7,26 +7,26 @@ The headline numbers and the per-field table stay in the [README](../README.md#c
 
 On 2026-07-30 the corpus held **zero** entries for library and information
 science, sociology and anthropology. Library and information science now has
-<!--n:entries_library_science-->30<!--/n--> journals. Most other fields added since then are small, and have gaps
+<!--n:entries_library_science-->35<!--/n--> journals. Other fields grew a lot in December 2026, and still have gaps
 that matter when you read a recommendation:
 
-- **Organization and management: <!--n:entries_management-->11<!--/n-->.** Organization studies and information systems
-  only; no marketing, finance or accounting.
-- **Communication: <!--n:entries_communication-->10<!--/n-->.** Good first answers, few alternatives after a rejection.
-- **Economics: <!--n:entries_economics-->6<!--/n-->.** No finance journal.
-- **Game studies: <!--n:entries_game_studies-->6<!--/n-->. Sociology: <!--n:entries_sociology-->5<!--/n-->. Political science: <!--n:entries_political_science-->5<!--/n-->. Linguistics: <!--n:entries_linguistics-->4<!--/n-->.
-  Anthropology: <!--n:entries_anthropology-->4<!--/n-->**, all of these general, with no regional, medical or visual
-  anthropology journal.
+- **Organization and management: <!--n:entries_management-->48<!--/n-->.** Organization studies and information systems
+  first; a few leading journals each in marketing, accounting, strategy, finance and tourism, and little below them.
+- **Communication: <!--n:entries_communication-->25<!--/n-->.** Good first answers, few alternatives after a rejection.
+- **Economics: <!--n:entries_economics-->34<!--/n-->.** General and field journals at the top of the ranking, with five in finance; few mid-tier ones.
+- **Game studies: <!--n:entries_game_studies-->6<!--/n-->. Sociology: <!--n:entries_sociology-->24<!--/n-->. Political science: <!--n:entries_political_science-->26<!--/n-->. Linguistics: <!--n:entries_linguistics-->35<!--/n-->.
+  Anthropology: <!--n:entries_anthropology-->26<!--/n-->**, mostly general journals; anthropology has three medical ones
+  and no visual anthropology journal.
 
 The older small fields are landmarks only: biology (<!--n:entries_biology-->15<!--/n-->) is cell and molecular biology
-and bioinformatics, medicine (<!--n:entries_medical-->7<!--/n-->) is general medicine and digital health, and physics has
+and bioinformatics, medicine (<!--n:entries_medical-->33<!--/n-->) is general medicine, public health,
+psychiatry, nursing and digital health, and physics has
 <!--n:entries_physics-->3<!--/n-->. A handful of entries cannot say what a field's mid-tier looks like, and a
 recommendation drawn from them is a lead to check, not a ranking.
 
-Still at **zero**: **chemistry, mathematics and the earth sciences**, law,
-marketing and consumer research, finance and accounting, and engineering outside
-robotics. For nursing there is one journal, on psychosocial and mental health
-nursing, filed under psychology.
+Still at **zero**: **chemistry, mathematics and the earth sciences**, law
+(apart from one journal on law and technology), and engineering outside robotics
+and industrial engineering.
 
 **If your field is at zero, this tool has nothing to offer you yet, and it
 will say so.** It is built to answer "I don't have data on this" rather than to
@@ -55,12 +55,12 @@ Measured 2026-12-22 with `python skills/journal-atlas/scripts/coverage_by_tier.p
 
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 60% (40–75).** Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->448<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->747<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See
   [SEED_DATA_QUALITY.md](../SEED_DATA_QUALITY.md).
-- **<!--n:skeleton-->4<!--/n--> Skeleton entries: 25%.** Structure only: they say nothing about reviewers.
+- **<!--n:skeleton-->10<!--/n--> Skeleton entries: 25%.** Structure only: they say nothing about reviewers.
 
 So `62.5/100 · 45% evidence` and `73.0/100 · 75% evidence` are different claims,
 and the interface shows you which one you got. A high score on thin evidence is
@@ -76,7 +76,7 @@ yours is listed before every venue without a match, whatever their scores, and a
 topic counts for more the larger its share of what the venue publishes
 ([the rules and how they were tested](status/TOPIC_SHARE_2026-12.md)).
 
-**Philosophy is the sharpest case: <!--n:philosophy-->123<!--/n--> entries, none human-verified.** It is the
-second-largest field in the corpus and, with <!--n:philosophy_ai-->99<!--/n--> AI-Researched entries still, the
+**Philosophy is the sharpest case: <!--n:philosophy-->145<!--/n--> entries, none human-verified.** It is the
+second-largest field in the corpus and, with <!--n:philosophy_ai-->121<!--/n--> AI-Researched entries still, the
 least substantiated. Treat those
 recommendations as leads to check, not as findings.

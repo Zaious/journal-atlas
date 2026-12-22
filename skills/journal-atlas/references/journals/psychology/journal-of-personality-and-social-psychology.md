@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S29984966,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 610.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Social and Intergroup Psychology | 3498 |
-| Cultural Differences and Values | 2097 |
-| Behavioral Health and Interventions | 1887 |
-| Attachment and Relationship Dynamics | 1187 |
-| Personality Traits and Psychology | 1127 |
-| Child and Adolescent Psychosocial and Emotional Development | 944 |
-| Decision-Making and Behavioral Economics | 936 |
-| Psychological Well-being and Life Satisfaction | 929 |
-| Psychology of Moral and Emotional Judgment | 912 |
-| Evolutionary Psychology and Human Behavior | 882 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 134 | 134 of 610 |
+| Personality Traits and Psychology | 100 | 100 of 610 |
+| Attachment and Relationship Dynamics | 49 | 49 of 610 |
+| Psychological Well-being and Life Satisfaction | 32 | 32 of 610 |
+| Psychology of Moral and Emotional Judgment | 25 | 25 of 610 |
+| Decision-Making and Behavioral Economics | 23 | 23 of 610 |
+| Cultural Differences and Values | 16 | 16 of 610 |
+| Social Power and Status Dynamics | 14 | 14 of 610 |
+| Experimental Behavioral Economics Studies | 12 | 12 of 610 |
+| Face Recognition and Perception | 12 | 12 of 610 |
 
 ### Orientation
 
@@ -230,7 +228,7 @@
 
 **Cross-language checks performed:**
 - SciRev (EN): 4 first-hand reviews WITH numbers — first-round 16.1/21.1/25.3 weeks, 1/4 immediate rejection, all 4 rejected, one 'outright offensive' reviewer comment flagged.
-- LetPub 投稿经验 (CN aggregator): '同领域作者分享投稿经验：共0条' — 0 first-hand Chinese experience entries.
+- LetPub 投稿经验 (CN aggregator): 'submission experience shared by authors in the same field: 0 entries' — 0 first-hand Chinese experience entries.
 - 知乎 zhihu (CN): only a general introductory article (zhuanlan.zhihu.com/p/595932523) describing scope/IF; NO first-hand submission-timeline or reviewer-culture data.
 - 小木虫 muchong.com (CN): no muchong-specific first-hand thread surfaced in search; 0 usable first-hand data.
 - Reddit r/AskAcademia (EN): no indexed JPSP-specific submission/review discussion found via site:reddit.com — 0 results.
@@ -277,6 +275,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

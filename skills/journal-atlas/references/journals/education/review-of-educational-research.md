@@ -272,7 +272,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev (https://scirev.org/journal/review-of-educational-research/): one immediate-rejection entry (21 days); all review-duration, rating and share fields n/a; page text says "No reviews yet".
 - LetPub: a search for this journal returned 0 results.
-- 小木虫 (muchong) and 知乎: search "Review of Educational Research 期刊 投稿经验 审稿周期 录用 小木虫 知乎 fabiaoji" returned 0 posts about this journal (results were publisher pages, SciRev and encyclopedia entries); an earlier search for the sister journal also surfaced an aggregator page with basic journal details and no experience reports.
+- Muchong (小木虫) and Zhihu (知乎): search "Review of Educational Research journal submission experience review time acceptance Muchong Zhihu fabiaoji" (partly in Chinese) returned 0 posts about this journal (results were publisher pages, SciRev and encyclopedia entries); an earlier search for the sister journal also surfaced an aggregator page with basic journal details and no experience reports.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: search for submission, review and desk-reject experience returned 0 relevant threads.
 

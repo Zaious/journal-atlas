@@ -116,24 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S25746158,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 337.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Job Satisfaction and Organizational Behavior | 1160 |
-| Career Development and Diversity | 1158 |
-| Gender Diversity and Inequality | 519 |
-| Higher Education and Employability | 504 |
-| Work-Family Balance Challenges | 473 |
-| Employment and Welfare Studies | 317 |
-| Education, Achievement, and Giftedness | 300 |
-| Diverse Scientific and Economic Studies | 293 |
-| Human auditory perception and evaluation | 257 |
-| Higher Education Research Studies | 255 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 99 | 99 of 337 |
+| Career Development and Diversity | 69 | 69 of 337 |
+| Work-Family Balance Challenges | 45 | 45 of 337 |
+| Higher Education and Employability | 13 | 13 of 337 |
+| Employment and Welfare Studies | 8 | 8 of 337 |
+| Workplace Spirituality and Leadership | 6 | 6 of 337 |
+| Employer Branding and e-HRM | 5 | 5 of 337 |
+| Stress and Burnout Research | 5 | 5 of 337 |
+| Entrepreneurship Studies and Influences | 4 | 4 of 337 |
+| Gender Diversity and Inequality | 4 | 4 of 337 |
 
 ### Orientation
 
@@ -196,11 +194,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Elsevier 出版社通用政策，未見 JVB 期刊專屬頁面內容（Guide for Authors 頁面 403 無法讀取）。政策要點：作者可用生成式 AI 輔助撰寫（如整理文獻、產生想法、潤飾語言），但投稿時須揭露使用情形；AI 工具不得列為作者或共同作者；生成式 AI 不得用於製作或修改圖像（研究方法本身涉及 AI 者除外）。屬「有條件允許」（conditional gate = 需揭露），寬容度中等（3/5：允許輔助寫作但明確禁止圖像生成與掛名）。因是出版社層級政策而非期刊專屬頁，signal_quality 訂為 2。
+**AI-research finding (policy):** This is Elsevier's publisher-wide policy; no JVB journal-specific page content was seen (the Guide for Authors page returned 403 and could not be read). Policy points: authors may use generative AI to assist writing (such as organizing literature, generating ideas, polishing language), but must disclose the use at submission; AI tools must not be listed as authors or co-authors; generative AI must not be used to create or modify images (except where the research method itself involves AI). This is "conditionally allowed" (conditional gate = disclosure required), with moderate leniency (3/5: assisted writing is allowed but image generation and authorship are explicitly prohibited). Because it is a publisher-level policy rather than a journal-specific page, signal_quality is set at 2.
 
-**AI-research finding (positioning — what the journal accepts now):** 聚焦於個人層次（非組織層次）之職涯選擇、職涯發展與工作適應研究，涵蓋生涯選擇（如主修選擇、初次求職、組織吸引力）、生涯發展、工作轉換、工作—家庭管理、工作適應與態度（工作承諾、多重角色管理、離職）等主題，涵蓋實證與理論性文章，強調對諮商與生涯發展實務的應用價值。
+**AI-research finding (positioning — what the journal accepts now):** Focuses on research on career choice, career development and work adjustment at the individual level (not the organizational level), covering topics such as career choice (e.g., choice of major, first job search, organizational attraction), career development, work transitions, work-family management, work adjustment and attitudes (work commitment, multiple role management, turnover), including empirical and theoretical articles, with an emphasis on applied value for counseling and career development practice.
 
-**AI-research finding (experiential):** *(not researched)* SciRev評分：審查意見難度4.0/5.0（偏嚴格）、審查報告品質4.0/5.0、整體投稿處理體驗4.3/5.0（'Very good process'）。樣本僅6筆評論，代表性有限。
+**AI-research finding (experiential):** *(not researched)* SciRev scores: difficulty of review comments 4.0/5.0 (on the strict side), review report quality 4.0/5.0, overall submission handling experience 4.3/5.0 ('Very good process'). The sample is only 6 reviews, with limited representativeness.
 
 **Sources cited in this pass:**
 - https://research.com/journal/journal-of-vocational-behavior
@@ -210,17 +208,17 @@
 - https://www.youfabiao.com/sci/00018791/119.html
 
 **Fields no evidence was found for:**
-- **peer_review.type**: 官方 Guide for Authors 頁面回傳 403 無法讀取；WebSearch 未找到明確標示 JVB 採單盲或雙盲審查的一手來源，故留空避免臆測。
-- **experiential.desk_reject_pct**: SciRev 頁面該欄位標示為 n/a（編輯部尚未提交數據）；小木虫、知乎、Reddit r/AskAcademia 搜尋均未找到針對本刊的具體桌拒比例討論。
-- **experiential.acceptance_note**: 未找到任何一手投稿者分享的接受信/接受經驗描述（中英文論壇搜尋均無結果）。
-- **experiential.reviewer_culture (政治立場等主觀描述)**: 未找到具體來源提及審稿人政治傾向或特定文化偏好之一手證據，依規則不予臆測，僅保留 SciRev 量化評分。
-- **cross_language: 小木虫/知乎/PTT 專屬討論串**: 多次搜尋（'小木虫 JVB 投稿'、'知乎 JVB 审稿'）僅返回期刊資訊聚合站（万维学术、優發表、學術之家等），未找到論壇原生一手討論串連結。
+- **peer_review.type**: the official Guide for Authors page returned 403 and could not be read; web search found no first-hand source clearly marking JVB as single-blind or double-blind, so it is left blank to avoid speculation.
+- **experiential.desk_reject_pct**: this field is marked n/a on the SciRev page (the editorial office has not yet submitted data); searches of 小木虫 (Muchong), 知乎 (Zhihu) and Reddit r/AskAcademia found no specific discussion of this journal's desk rejection ratio.
+- **experiential.acceptance_note**: no description of an acceptance letter/acceptance experience shared first-hand by any submitter was found (searches of Chinese and English forums had no results).
+- **experiential.reviewer_culture (subjective descriptions such as political stance)**: no specific source with first-hand evidence of reviewers' political leanings or particular cultural preferences was found; under this atlas's sourcing rule no speculation is made, and only the SciRev quantitative scores are retained.
+- **cross_language: threads dedicated on 小木虫 (Muchong)/知乎 (Zhihu)/PTT**: several searches ('Muchong JVB submission', 'Zhihu JVB review', in Chinese) returned only journal information aggregators (万维学术, 优发表, 学术之家, etc.), and no link to a native first-hand forum thread was found.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com：搜尋未直接命中期刊專屬討論串，僅命中聚合型學術服務網站（万维学术、優發表、學術之家、科研通）之期刊資訊頁，非論壇原生投稿經驗分享
-- 知乎 zhihu：搜尋未找到針對本刊審稿經驗的具體回答，僅命中同一批聚合型中文學術服務網站
-- 優發表 youfabiao.com（中文期刊評論站）：找到一則發表難度評論，指出高影響因子/佳分區代表『發表難度較大』，但未提供審稿時間、接受率、桌拒率等具體數字
-- Reddit r/AskAcademia（及 site:reddit.com 全站搜尋）：0 結果，僅返回引用本刊論文的學術論文（非論壇貼文）
+- 小木虫 (Muchong) muchong.com: the search did not directly match any thread dedicated to the journal, only journal information pages on aggregator-type academic service sites (万维学术, 优发表, 学术之家, 科研通), not native forum submission experience sharing
+- 知乎 (Zhihu) zhihu: the search found no specific answer on review experience at this journal, matching only the same group of aggregator-type Chinese academic service sites
+- 优发表 youfabiao.com (a Chinese journal review site): found one comment on publication difficulty, stating that a high impact factor/good zone ranking means 'publication is relatively difficult', but no specific figures such as review time, acceptance rate or desk rejection rate were provided
+- Reddit r/AskAcademia (and a site:reddit.com site-wide search): 0 results, only academic papers citing this journal were returned (not forum posts)
 
 ---
 
@@ -260,4 +258,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -216,16 +216,16 @@ SciRev shows a review report quality rating of 4.5/5.0, review comment difficult
 - https://www.ieee-ras.org/publications/guidelines-for-generative-ai-usage/
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev 未提供此欄位數字(標記 n/a),小木虫/LetPub 討論中亦未見具體桌拒比例;未查得任何一手數字,故留空而非套用通用值。
-- **positioning.accepts_now (量化接受率/退稿率)**: 僅有質性描述(『較易』vs『難』互相矛盾),無可信的一手量化資料源,故未在 accepts_now 中給出百分比。
-- **cross_language_checked r/AskAcademia**: WebSearch 未找到任何 Reddit r/AskAcademia 討論串專門提及 IEEE Transactions on Robotics 的審稿經驗,搜尋結果僅回傳 SciRev/Peeref 聚合頁,視為 0 results 誠實記錄。
-- **experiential.reviewer_culture 政治/立場面向**: 任務要求不得無來源臆測審稿人文化的政治傾向,查無此類具體來源,故未涉及,僅呈現審稿嚴謹度與意見難度之量化評分。
+- **experiential.desk_reject_pct**: SciRev provides no figure for this field (marked n/a), and no specific desk rejection ratio was seen in Muchong/LetPub discussions either; no first-hand figure was found, so it is left blank rather than applying a generic value.
+- **positioning.accepts_now (quantified acceptance/rejection rate)**: there are only qualitative descriptions ('fairly easy' vs 'hard', contradicting each other) and no credible first-hand quantitative data source, so no percentage is given in accepts_now.
+- **cross_language_checked r/AskAcademia**: web search found no Reddit r/AskAcademia thread specifically mentioning review experience with IEEE Transactions on Robotics; search results returned only SciRev/Peeref aggregator pages, honestly recorded as 0 results.
+- **experiential.reviewer_culture, political/stance aspect**: no specific source of this kind was found, so it is not addressed, and only quantitative ratings of review rigor and comment difficulty are presented.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 找到討論串 https://muchong.com/t-13431889-1:使用者稱審稿速度較同類期刊快但錄取難度高(質性描述,無具體週數);另有一篇 2012 年舊帖抱怨『自引嚴重』(年代久遠,未採用於本次結論)
-- LetPub (letpub.com.cn) — 中國作者統計頁面:平均審稿週期 6.0 個月,錄取描述為『較易』(質性、方法論不明)
-- 知乎 zhihu.com — 搜尋結果出現一篇《IEEE Transactions on Robotics,投稿過程交流》專欄文章連結(zhuanlan.zhihu.com/p/614196902),因非工具直接可讀取全文之管道限制,僅記錄連結存在,內容未逐字擷取核實,故未採用其具體宣稱
-- Reddit r/AskAcademia — 0 results,WebSearch 未回傳任何相關討論串
+- Muchong (小木虫) muchong.com — found thread https://muchong.com/t-13431889-1: a user says review is faster than at similar journals but acceptance is hard (qualitative description, no specific number of weeks); another old 2012 post complains of 'heavy self-citation' (very old, not used in this conclusion)
+- LetPub (letpub.com.cn) — statistics page from Chinese authors: average review cycle 6.0 months, acceptance described as 'fairly easy' (qualitative, methodology unknown)
+- Zhihu (知乎) zhihu.com — search results showed a link to a column article 'IEEE Transactions on Robotics, an exchange on the submission process' (zhuanlan.zhihu.com/p/614196902); because no channel allowed the tool to read the full text directly, only the existence of the link is recorded, the content was not extracted and verified verbatim, so its specific claims were not used
+- Reddit r/AskAcademia — 0 results, web search returned no related thread
 
 ---
 

@@ -215,17 +215,17 @@
 - https://www.apa.org/pubs/journals/rev/submit (paper types)
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev 該頁面此欄位標示 n/a(編輯未提供統計);中文/英文論壇(小木虫、知乎、Reddit r/AskAcademia)均未查得具體桌拒比例之一手貼文內容
-- **experiential.reviewer_culture**: 知乎問題「你在 Psychological Review 期刊投稿的情況怎麼樣」(zhihu.com/question/650220083)確實存在但無可提取的具體回答內容(頁面被封鎖/無展示答案);小木虫搜尋未找到該刊專屬討論串;Reddit r/AskAcademia 搜尋無相關結果;fabiaoji.com 網站上未收錄 Psychological Review 詞條頁面。故此欄位缺乏具體、可歸因來源,依規則留空而非杜撰
-- **positioning.framing_required (special issue CFP)**: APA 官方 calls-for-papers 頁面(apa.org/pubs/journals/rev/calls-for-papers)僅顯示連結框架,未展示任何 2024-2026 具體特刊主題或截止日期
-- **experiential.acceptance_note (statistical)**: 僅有1則近期 SciRev 評論可供解讀,樣本過小,無法得出可靠的錄取傾向或審稿人風格通則,已於 acceptance_note 中註明樣本限制而非提供籠統敘述
+- **experiential.desk_reject_pct**: this field on the SciRev page is marked n/a (the editors provided no statistics); no first-hand post content with a specific desk rejection ratio was found on Chinese/English forums (小木虫 (Muchong), 知乎 (Zhihu), Reddit r/AskAcademia)
+- **experiential.reviewer_culture**: the Zhihu question "How did your submission to the journal Psychological Review go" (zhihu.com/question/650220083) does exist but has no extractable specific answer content (the page is blocked/no answers are displayed); a Muchong search found no thread dedicated to this journal; a Reddit r/AskAcademia search had no relevant results; the fabiaoji.com site has no entry page for Psychological Review. This field therefore lacks a specific, attributable source, and under this atlas's sourcing rule it is left blank rather than fabricated
+- **positioning.framing_required (special issue CFP)**: the official APA calls-for-papers page (apa.org/pubs/journals/rev/calls-for-papers) shows only a link framework, with no specific 2024-2026 special issue topics or deadlines displayed
+- **experiential.acceptance_note (statistical)**: only 1 recent SciRev review is available for interpretation, a sample too small to derive any reliable general rule on acceptance tendency or reviewer style; the sample limitation is noted in acceptance_note rather than giving a vague account
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋 "muchong.com Psychological Review 心理学评论" 及 "Psychological Review 小木虫 投稿 审稿"：未找到該刊專屬投稿/審稿討論串，僅出現同名中文期刊《心理学评论》(核心期刊,非同一刊物)及其他期刊的無關結果 — 0 relevant results
-- 知乎 zhihu.com — 找到專屬提問「你在 Psychological Review 期刊投稿的情況怎麼樣，審稿和錄用速度如何？」(question/650220083)，但 WebFetch 遭 403 阻擋，且後續搜尋未能提取任何實際回答內容 — question exists, 0 extractable answers
-- fabiaoji.com 发表记 — 搜尋 "Psychological Review fabiaoji 期刊"：平台未收錄 Psychological Review 詞條頁面（僅有 Psychological Reports、Current Psychology 等其他期刊）— 0 results for this journal
-- Reddit r/AskAcademia — 搜尋 "Psychological Review reddit AskAcademia submission reject" 及 "Psychological Review journal reddit review time months"：無相關貼文返回 — 0 results
-- LetPub letpub.com.cn — 額外查得之中文投稿經驗頁面：標示「多是約稿，週期不定」，並顯示「共4條」同行分享但實際留言內容未能於頁面摘要中取得 — partial signal, comments not extractable
+- 小木虫 (Muchong) muchong.com — searching "muchong.com Psychological Review 心理学评论" and "Psychological Review Muchong submission review": no submission/review thread dedicated to this journal was found, only the similarly named Chinese journal '心理学评论' (a core journal, not the same publication) and unrelated results for other journals appeared — 0 relevant results
+- 知乎 (Zhihu) zhihu.com — found a dedicated question "How did your submission to the journal Psychological Review go, and how fast are review and acceptance?" (question/650220083), but direct page read was blocked with 403, and follow-up searches could not extract any actual answer content — question exists, 0 extractable answers
+- fabiaoji.com publication records — searching "Psychological Review fabiaoji journal": the platform has no entry page for Psychological Review (only other journals such as Psychological Reports, Current Psychology) — 0 results for this journal
+- Reddit r/AskAcademia — searching "Psychological Review reddit AskAcademia submission reject" and "Psychological Review journal reddit review time months": no relevant post returned — 0 results
+- LetPub letpub.com.cn — a Chinese submission experience page found additionally: it is labeled "mostly invited manuscripts, variable timeline" and shows "4 entries" of peer sharing, but the actual comment content could not be obtained from the page summary — partial signal, comments not extractable
 
 ---
 

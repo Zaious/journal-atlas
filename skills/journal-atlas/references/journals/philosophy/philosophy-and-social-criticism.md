@@ -271,7 +271,7 @@ Counts of articles mentioning each topic in titles/abstracts, 498 records with a
 
 **Cross-language and forum checks performed (2026-11-23):**
 - SciRev: page exists, 0 reviews.
-- 小木虫 / 知乎: one Chinese-language search for "Philosophy & Social Criticism 期刊 投稿 经验 审稿周期" returned only aggregator pages (editage.cn, researcher.life) and Sage pages; 0 first-hand posts. An earlier pass also recorded 0 results on 小木虫, 知乎 and fabiao.com.cn.
+- 小木虫 (Muchong) / 知乎 (Zhihu): one Chinese-language search for "Philosophy & Social Criticism journal submission experience review time" (Chinese search terms, translated) returned only aggregator pages (editage.cn, researcher.life) and Sage pages; 0 first-hand posts. An earlier pass also recorded 0 results on 小木虫 (Muchong), 知乎 (Zhihu) and fabiao.com.cn.
 - Reddit / philosophy forums: one English search (Reddit, LetPub, philosophy job-market sites) returned 0 posts about this journal; Daily Nous and Leiter Reports threads came up for other journals only.
 - APA Journal Survey Project: 32 initial verdicts for this journal, 6 dated 2020 or later.
 - Editage aggregator figures were seen only as a search-result title and are not used.

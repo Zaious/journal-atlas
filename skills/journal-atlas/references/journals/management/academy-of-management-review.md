@@ -334,7 +334,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists with a popularity score only; reviews page shows "no reviews to display".
 - LetPub: journal page 11309 shows "0 Review(s)", no peer-review-speed or competitiveness value in the page text.
-- 小木虫 (muchong) / 知乎 (zhihu): web search "Academy of Management Review AMR 投稿 审稿周期 经验 小木虫 OR 知乎" returned no thread about this journal (only AOM's own support page and unrelated journals).
+- 小木虫 (Muchong) / 知乎 (Zhihu): web search "Academy of Management Review AMR submission review time experience Muchong OR Zhihu" (Chinese search terms, translated) returned no thread about this journal (only AOM's own support page and unrelated journals).
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "reddit", "submission", "desk reject", "review time" returned no Reddit thread; only vendor blogs and AOM pages. Vendor-blog acceptance-rate figures were not opened and are not used.
 

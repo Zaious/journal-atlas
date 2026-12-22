@@ -216,15 +216,15 @@
 - https://www.srcd.org/publications/journals/srcd-generative-artificial-intelligence-ai-policy
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev 該欄位編輯未填(n/a);SRCD 官方頁僅文字說明桌拒是常見結果但未給比例;中文/英文論壇均無具體數字討論
-- **experiential.reviewer_culture**: 無任何一手來源(小木虫連結誤植到別的期刊、LetPub經驗分享欄為空殼、知乎文章403無法讀取、Reddit零結果)描述審稿人風格/文化,依規則不可用官方頁面泛泛之詞替代,故留白
-- **experiential.acceptance_note**: 僅有 SRCD 官方文字提及桌拒機制存在,無實際接受率或個案經驗數字,acceptance_note 因此僅能引用桌拒機制存在的事實,不能量化
+- **experiential.desk_reject_pct**: The editors have not filled in this SciRev field (n/a); the SRCD official page only says in text that desk rejection is a common outcome but gives no proportion; neither Chinese nor English forums discuss a specific figure
+- **experiential.reviewer_culture**: No first-hand source (the 小木虫 (Muchong) link was mistakenly attached to another journal, the LetPub experience sharing field is an empty shell, the 知乎 (Zhihu) article returned 403 and could not be read, Reddit had zero results) describes reviewer style/culture; under this atlas's sourcing rule generic official page wording may not be substituted, so left blank
+- **experiential.acceptance_note**: There is only SRCD's official text mentioning that a desk rejection mechanism exists, with no actual acceptance rate or individual experience figures, so acceptance_note can only cite the fact that the desk rejection mechanism exists and cannot quantify it
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com: 搜尋到的期刊頁為誤植(該站 jid=2274 實際對應期刊為 Development ISSN 0950-1991,非 Child Development ISSN 0009-3920)——0 個有效結果
-- LetPub (中文投稿經驗分享平台): 找到期刊頁面,但「同領域作者分享投稿經驗」欄位僅顯示「共1條」佔位符,無實際文字內容——實質 0 條可用經驗
-- 知乎 zhihu.com: 搜尋到相關文章(如 zhuanlan.zhihu.com/p/607735911 期刊介紹文),但該文章因 403 無法擷取內容;搜尋摘要僅提供期刊基本資訊(影響因子、投稿網址),無審稿經驗或評審文化描述——實質 0 條經驗性結果
-- Reddit r/AskAcademia: site:reddit.com 搜尋無任何相關討論串——0 results
+- 小木虫 (Muchong) muchong.com: the journal page found is a mix-up (the site's jid=2274 actually corresponds to the journal Development ISSN 0950-1991, not Child Development ISSN 0009-3920) — 0 valid results
+- LetPub (Chinese submission experience sharing platform): found the journal page, but the "submission experience shared by authors in the same field" field shows only a "1 entry in total" placeholder, with no actual text — effectively 0 usable experiences
+- 知乎 (Zhihu) zhihu.com: found related articles (such as the journal introduction zhuanlan.zhihu.com/p/607735911), but the article could not be extracted because of 403; the search summary gives only basic journal information (impact factor, submission URL), with no description of review experience or review culture — effectively 0 experiential results
+- Reddit r/AskAcademia: site:reddit.com search found no relevant thread — 0 results
 
 ---
 

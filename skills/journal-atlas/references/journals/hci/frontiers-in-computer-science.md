@@ -217,11 +217,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 此為 Frontiers 出版社通用政策（非本刊獨有頁面）。允許作者使用生成式 AI 協助寫作/編輯，但須在致謝（acknowledgements）中揭露所用工具之名稱、版本、模型與來源；若 AI 產生圖片或影響方法內容，須於 methods 一併說明。AI 不得列為共同作者（無法承擔文責）。作者對 AI 產出內容（含引文、參考文獻）之事實正確性與抄襲檢查負全責。出版社鼓勵（非強制）上傳 prompt 與輸出作為補充材料。因未找到本刊 for-authors 頁面單獨列出 AI 政策，判定為集團層級政策沿用到本刊，非本刊獨有頁。
+**AI-research finding (policy):** This is Frontiers' publisher-wide policy (not a page unique to the journal). Authors are allowed to use generative AI to assist writing/editing, but must disclose in the acknowledgements the name, version, model and source of the tool used; if AI produced images or affected the methods content, this must also be explained in the methods. AI must not be listed as a co-author (it cannot bear authorial responsibility). Authors are fully responsible for the factual accuracy and plagiarism checking of AI output (including citations and references). The publisher encourages (does not require) uploading prompts and outputs as supplementary material. Because no separately listed AI policy was found on the journal's for-authors page, it is judged to be group-level policy applied to the journal, not a page unique to the journal.
 
-**AI-research finding (positioning — what the journal accepts now):** 目前熱門主題：醫學影像／醫療 AI（深度學習分割、乳癌篩檢多模態）、資安與網路（釣魚偵測、IoT 入侵偵測、量子啟發式模型、對抗式攻擊偵測）、教育與人機互動（LLM 融入教學、學術壓力分類、AI 對學習表現之影響）、量子運算（變分量子演算法）、數位孿生／文化遺產、穿戴式感測與 VR。
+**AI-research finding (positioning — what the journal accepts now):** Current hot topics: medical imaging/medical AI (deep learning segmentation, multimodal breast cancer screening), cybersecurity and networks (phishing detection, IoT intrusion detection, quantum-inspired models, adversarial attack detection), education and human-computer interaction (LLMs in teaching, academic stress classification, the effect of AI on learning performance), quantum computing (variational quantum algorithms), digital twins/cultural heritage, wearable sensing and VR.
 
-**AI-research finding (experiential):** LetPub 評分 4.1/5（52 位評分者）、速度評分 7.1/10；頁面提及「同領域作者分享投稿經驗共2條」但實際文字內容未顯示，故無法引用具體個人經驗敘述。SciRev 上「% accepted last year」「% immediately rejected last year」均顯示 n/a，無數據。 
+**AI-research finding (experiential):** LetPub rating 4.1/5 (52 raters), speed rating 7.1/10; the page mentions '2 submission experiences shared by authors in the same field', but the actual text is not displayed, so no specific personal account can be cited. On SciRev, '% accepted last year' and '% immediately rejected last year' both show n/a, no data.
 
 **Sources cited in this pass:**
 - https://scirev.org/journal/frontiers-in-computer-science/
@@ -232,17 +232,17 @@
 - https://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=32287
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev 該刊頁面顯示『% immediately rejected last year』為 n/a（0 篇評論回報）；LetPub 頁面亦未提供具體桌拒率數字，只有籠統評分。
-- **experiential.reviewer_culture**: 未找到任何具體、可引註的審稿人風格/文化描述。小木虫與知乎搜尋結果多混淆本刊（Frontiers in Computer Science, Frontiers Media, ISSN 2624-9898）與同名但不同出版社的《Frontiers of Computer Science》（Higher Education Press／Springer, ISSN 1673-7350）——後者的審稿經驗文字不能歸屬本刊，故排除未採用。Reddit r/AskAcademia 搜尋亦未返回本刊專屬討論串。
-- **ai_policy.gate 是否本刊獨有**: 找到的 AI 政策頁為 Frontiers 出版社集團層級（policies-and-publication-ethics），未找到本刊 for-authors 頁面單獨重申或加嚴此政策的證據，故標記為集團政策沿用，而非本刊獨有規定。
-- **positioning.framing_required 之量化門檻**: 官方 About 頁僅以文字描述『可能不符合期刊焦點』的稿件類型，未提供具體審稿否決率或明確的量化篩選標準，故僅能定性描述。
+- **experiential.desk_reject_pct**: the SciRev page for this journal shows '% immediately rejected last year' as n/a (0 reviews reported); the LetPub page also gives no specific desk rejection figure, only general ratings.
+- **experiential.reviewer_culture**: no specific, citable description of reviewer style/culture was found. Muchong and Zhihu search results mostly confused this journal (Frontiers in Computer Science, Frontiers Media, ISSN 2624-9898) with the similarly named journal from a different publisher, 'Frontiers of Computer Science' (Higher Education Press/Springer, ISSN 1673-7350) — review experience text for the latter cannot be attributed to this journal, so it was excluded and not used. The Reddit r/AskAcademia search also returned no thread specific to this journal.
+- **ai_policy.gate: whether it is unique to the journal**: the AI policy page found is at the Frontiers publisher group level (policies-and-publication-ethics); no evidence was found that the journal's for-authors page separately restates or tightens this policy, so it is marked as following group policy rather than a rule unique to the journal.
+- **quantified threshold for positioning.framing_required**: the official About page only describes in words the types of manuscript that 'may not fit the journal's focus', giving no specific review rejection rate or explicit quantified screening criteria, so only a qualitative description is possible.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com：搜尋『Frontiers in Computer Science 审稿 期刊』，結果混入《Frontiers of Computer Science》(Higher Education Press/Springer, 不同刊物, ISSN 1673-7350) 之投稿經驗文章，與本刊（ISSN 2624-9898, Frontiers Media）無關，予以排除，未採用其內容。
-- 知乎 zhihu.com：搜尋『Frontiers in Computer Science frontiersin 期刊 审稿 经验』，主要命中 LetPub、科研通(ablesci)、iikx 等期刊資料彙整站而非知乎討論串本身；未找到知乎用戶第一手審稿經驗貼文，0 筆可用第一手內容。
-- LetPub（中文投稿經驗彙整站，非純論壇但含中國作者眾包評分）：確認為本刊（journalid=32287, Frontiers in Computer Science）專屬頁面，提供審稿週期13週、評分4.1/5(52人)、速度7.1/10，但頁面聲稱『2條』投稿經驗留言未實際顯示文字內容。
-- Reddit r/AskAcademia：搜尋未返回任何本刊專屬討論串，0 results。
-- fabiaoji：未查得任何本刊專屬中文討論內容，0 results（搜尋結果被 LetPub/xueshu 等資料站取代，非論壇原生帖）。
+- Muchong (小木虫) muchong.com: searching 'Frontiers in Computer Science review journal' (partly in Chinese), the results mixed in submission experience articles about 'Frontiers of Computer Science' (Higher Education Press/Springer, a different journal, ISSN 1673-7350), unrelated to this journal (ISSN 2624-9898, Frontiers Media); excluded, content not used.
+- Zhihu (知乎) zhihu.com: searching 'Frontiers in Computer Science frontiersin journal review experience' (partly in Chinese) mainly matched journal data compilation sites such as LetPub, Keyantong (科研通) (ablesci) and iikx rather than Zhihu threads themselves; no first-hand review experience post by a Zhihu user was found, 0 usable first-hand items.
+- LetPub (Chinese submission experience compilation site, not purely a forum but with crowdsourced ratings from Chinese authors): confirmed to be a page specific to this journal (journalid=32287, Frontiers in Computer Science), giving a 13-week review cycle, rating 4.1/5 (52 people), speed 7.1/10, but the '2' submission experience comments the page claims do not actually display any text.
+- Reddit r/AskAcademia: the search returned no thread specific to this journal, 0 results.
+- fabiaoji: no Chinese discussion content specific to this journal was found, 0 results (search results were displaced by data sites such as LetPub/xueshu, not native forum posts).
 
 ---
 

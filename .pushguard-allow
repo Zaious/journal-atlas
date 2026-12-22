@@ -1,0 +1,2 @@
+# Journal entries whose titles hold a word that the maintainer's local push check blocks in file names.
+^skills/journal-atlas/references/journals/[a-z-]+/[a-z0-9-]*(financ|strateg)[a-z0-9-]*[.]md$

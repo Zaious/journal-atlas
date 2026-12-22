@@ -196,23 +196,23 @@
 - https://apasurvey.philx.org/?direction=asc&order=acceptance_rate
 - https://cas.stthomas.edu/_media-library/_documents/philosophy/acpq-article-submission-guidelines.pdf
 - https://en.wikipedia.org/wiki/American_Catholic_Philosophical_Quarterly
-- https://philevents.org/event/show/145689 (WebSearch摘要, 原頁403無法直接讀取)
+- https://philevents.org/event/show/145689 (web search summary, the original page returned 403 and could not be read directly)
 - https://scirev.org/journal/american-catholic-philosophical-quarterly/
 - https://www.editage.com/research-solutions/journal/american-catholic-philosophical-quarterly/10879
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5 / gate**: PDC/ACPA 未公開任何 AI 使用政策；官方投稿指引為 2015 年版，早於生成式 AI 議題，全文讀取確認無相關字句。
-- **preprint.allowed**: 投稿指引僅要求稿件『非已發表且非同時投稿他刊』，未特別提及預印本(preprint)政策，一手文件與二手來源均未觸及此議題。
-- **experiential.review_time_months**: 唯一一手來源只說『數個月』，無具體週數；SciRev 該刊頁面 0 篇評論；APA Journal Survey Project 資料庫未收錄此刊；跨語言（小木虫/知乎/PTT/Reddit r/AskAcademia）搜尋均無實質討論串。
-- **experiential.desk_reject_pct**: 無任何一手或社群來源提供此刊的退稿率數字；SciRev 0 評論，PhilX survey 未收錄。
-- **experiential.reviewer_culture**: 無任何個人投稿經驗分享（英文或中文論壇）可查證；哲學類小眾天主教取向期刊在 SciRev/PhilX/Reddit/小木虫 均無使用者留下經驗文字。
-- **positioning.framing_required (CFP細節)**: PhilEvents CFP 原始頁面 (philevents.org/event/show/145689) 對 WebFetch 回傳 403，僅能取得搜尋引擎摘要中的標題/客座編輯/期限資訊，CFP 全文措辭與投稿框架要求未能一手核實。
+- **ai_policy.leniency_1_5 / gate**: PDC/ACPA have published no AI use policy; the official submission guidelines are the 2015 version, which predates the generative AI issue, and a full-text reading confirmed there is no related wording.
+- **preprint.allowed**: The submission guidelines require only that manuscripts be 'unpublished and not simultaneously submitted to another journal' and do not specifically mention a preprint policy; neither the first-hand documents nor second-hand sources touch on this issue.
+- **experiential.review_time_months**: The only first-hand source says just 'several months', with no specific number of weeks; the SciRev page for this journal has 0 reviews; the APA Journal Survey Project database does not include this journal; cross-language searches (小木虫 (Muchong)/知乎 (Zhihu)/PTT/Reddit r/AskAcademia) found no substantive thread.
+- **experiential.desk_reject_pct**: No first-hand or community source provides a rejection rate figure for this journal; SciRev has 0 reviews, and the PhilX survey does not include it.
+- **experiential.reviewer_culture**: No individual account of submission experience (English or Chinese forums) is available to verify; for this niche Catholic-oriented philosophy journal, users have left no experience text on SciRev/PhilX/Reddit/小木虫 (Muchong).
+- **positioning.framing_required (CFP details)**: The original PhilEvents CFP page (philevents.org/event/show/145689) returned 403 to a direct page read; only the title/guest editor/deadline information in the search engine summary could be obtained, and the full CFP wording and submission framing requirements could not be verified first-hand.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 知乎 (zhihu) — WebSearch 查詢「American Catholic Philosophical Quarterly 知乎」：0 相關結果
-- 小木虫 (muchong.com) — WebSearch 同上組合查詢：0 相關結果
-- Reddit r/AskAcademia — WebSearch 查詢「American Catholic Philosophical Quarterly reddit AskAcademia」：無討論串命中，僅出現期刊自身官方頁面
-- fabiaoji — 未見於任何搜尋結果中提及此刊，未執行進一步查詢因無跡象顯示該平台收錄此類小眾天主教哲學期刊
+- 知乎 (Zhihu) — web search query "American Catholic Philosophical Quarterly Zhihu" (Chinese search terms, translated): 0 relevant results
+- 小木虫 (Muchong, muchong.com) — the same combined web search query: 0 relevant results
+- Reddit r/AskAcademia — web search query "American Catholic Philosophical Quarterly reddit AskAcademia": no thread matched, only the journal's own official pages appeared
+- fabiaoji — this journal was not seen mentioned in any search result; no further query was run, since nothing indicated that the platform covers this kind of niche Catholic philosophy journal
 
 ---
 

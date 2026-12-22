@@ -247,8 +247,8 @@ Without persisted output, a 30-minute interview becomes throwaway work the momen
 ## Where Mode B helps most
 
 Mode B works on any entry in `../journal-atlas/references/journals/`. The
-knowledge base has <!--n:total-->566<!--/n--> entries; <!--n:first_hand-->12<!--/n-->
-of them carry a first-hand report. The <!--n:ai-->448<!--/n--> AI-Researched
+knowledge base has <!--n:total-->871<!--/n--> entries; <!--n:first_hand-->12<!--/n-->
+of them carry a first-hand report. The <!--n:ai-->747<!--/n--> AI-Researched
 entries gain most: their policies and topics come from cited pages, and most
 say little or nothing about reviewers, framing and how a submission goes. In
 every entry, look for `*(pending)*`, blanks with a reason, and "no source": the

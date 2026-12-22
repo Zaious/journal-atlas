@@ -194,11 +194,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Elsevier 出版社通用政策（未見 NeuroImage 專屬頁面覆寫，NeuroImage: Clinical 姊妹刊則有專屬條款，詳見 blanks）。作者面:允許生成式 AI／AI 輔助工具改善語言與可讀性（含程式碼格式化澄清），且不禁止在研究設計/方法論脈絡使用 AI（如資料處理），但須在方法章節揭露；AI/LLM 不得列為作者或共同作者，作者需對內容負全責，禁止用 AI 生成圖形摘要(graphical abstract)，AI 生成封面藝術需經編輯與出版社事前許可。審稿人/編輯面:明確禁止將手稿或審稿溝通內容上傳至生成式 AI 工具（保密與原創評估考量），僅可用 AI 輔助潤飾審稿意見/決定信的結構與語言。故整體屬「作者可用但需揭露、審稿人禁止上傳手稿」的有條件開放，非全面禁止亦非完全開放，評 3/5。
+**AI-research finding (policy):** This is Elsevier's publisher-wide policy (no NeuroImage-specific page overriding it was seen; the sister journal NeuroImage: Clinical does have a specific clause, see blanks). Author side: generative AI/AI-assisted tools are allowed to improve language and readability (including code formatting and clarification), and the use of AI in the context of study design/methodology (such as data processing) is not prohibited, but must be disclosed in the methods section; AI/LLMs must not be listed as authors or co-authors, authors must take full responsibility for the content, generating graphical abstracts with AI is prohibited, and AI-generated cover art requires prior permission from the editor and publisher. Reviewer/editor side: uploading manuscripts or review correspondence to generative AI tools is explicitly prohibited (confidentiality and originality assessment concerns); AI may only be used to help polish the structure and language of review reports/decision letters. So overall it is conditional openness, 'authors may use it but must disclose, reviewers are forbidden to upload manuscripts', neither a full ban nor fully open, rated 3/5.
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
-**AI-research finding (experiential):** SciRev 樣本(n=8):1 篇接受、7 篇拒絕,近似 12.5% 接受率,樣本過小不可靠。小木虫頁面另一則使用者估計「國內作者接受率約 20%」，屬個人經驗描述非官方數據。 SciRev 一則回報描述:兩位審稿人中一位提供建設性意見,另一位「除了態度不佳外,似乎不熟悉技術細節」,詢問手稿中已明確說明的內容。另一則回報稱 NeuroImage「可謂神經影像領域的頂尖期刊」,即使認同方法論仍維持「極高拒絕率」。小木虫使用者反映審稿意見「公允且具建設性」,但文章品質參差,對非中國大陸機構的國際作者接受度較高、母語作者被拒率提及較少(此為單一站台個人化陳述,未交叉驗證,信度有限)。
+**AI-research finding (experiential):** SciRev sample (n=8): 1 accepted, 7 rejected, roughly a 12.5% acceptance rate; the sample is too small to be reliable. Another user on a Muchong page estimates that 'the acceptance rate for domestic (Chinese) authors is about 20%', a description of personal experience, not official data. One SciRev report describes: of two reviewers, one gave constructive comments, while the other 'besides having a bad attitude, seemed unfamiliar with technical details' and asked about content already clearly explained in the manuscript. Another report says NeuroImage 'can be called a top journal in the neuroimaging field' and maintains an 'extremely high rejection rate' even when the methodology is agreed with. A Muchong user reports that review comments are 'fair and constructive' but article quality is uneven, acceptance is higher for international authors from institutions outside mainland China, and rejection of native-language authors is mentioned less (this is a personalized statement from a single site, not cross-validated, of limited reliability).
 
 **Sources cited in this pass:**
 - https://academic-accelerator.com/Review-Speed/NeuroImage
@@ -207,16 +207,16 @@
 - https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier; https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process; https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals
 
 **Fields no evidence was found for:**
-- **positioning.accepts_now / methods_welcome / framing_required**: WebFetch 對 ScienceDirect guide-for-authors 頁面與 aims-and-scope 頁面皆回傳 403 Forbidden(反爬蟲阻擋),WebSearch 摘要未能取得近期(2024-2026)具體收錄主題/方法清單或現行徵稿(CFP)內容。未取得可信第一手資料,故此層留白,signal_quality=1(僅有出版社頁面存在之泛用資訊,無法驗證實際 scope 細節)。
-- **ai_policy (journal-specific override)**: 僅找到 Elsevier 出版社通用生成式 AI 政策,以及姊妹刊 NeuroImage: Clinical 的專屬審稿人條款(禁止上傳手稿),但未能確認 NeuroImage(ISSN 1053-8119)本刊是否有獨立於通用政策的專屬頁面或額外限制,故標註「未見專屬覆寫」而非武斷假設兩刊完全一致。
-- **experiential.reddit_r_AskAcademia**: WebSearch 對 'NeuroImage desk reject reddit AskAcademia' 及 'site:reddit.com NeuroImage journal review' 均無有效結果(可能因 Reddit 內容未被此次搜尋索引),故 cross_language_checked 中列為 0 results,誠實留白,未杜撰 Reddit 討論內容。
-- **experiential.知乎/fabiaoji**: 本次研究時間內未執行對知乎與 fabiaoji 的獨立查詢(僅執行小木虫查詢並取得結果),故不確知這兩個來源是否有進一步資訊;為避免虛構,不在 cross_language_checked 中聲稱已查證,僅誠實標記小木虫為唯一實際查得之中文來源。
+- **positioning.accepts_now / methods_welcome / framing_required**: direct page read returned 403 Forbidden (anti-crawler blocking) on both the ScienceDirect guide-for-authors page and the aims-and-scope page, and web search summaries did not yield recent (2024-2026) specific lists of published topics/methods or current call for papers (CFP) content. No credible first-hand material was obtained, so this layer is left blank, signal_quality=1 (only generic information that the publisher page exists; actual scope details cannot be verified).
+- **ai_policy (journal-specific override)**: only Elsevier's publisher-wide generative AI policy and the specific reviewer clause of the sister journal NeuroImage: Clinical (no uploading manuscripts) were found, but it could not be confirmed whether NeuroImage (ISSN 1053-8119) itself has a dedicated page or extra restrictions independent of the general policy, so it is marked 'no specific override seen' rather than arbitrarily assuming the two journals are fully identical.
+- **experiential.reddit_r_AskAcademia**: web search gave no useful results for 'NeuroImage desk reject reddit AskAcademia' or 'site:reddit.com NeuroImage journal review' (possibly because Reddit content was not indexed by this search), so it is listed as 0 results in cross_language_checked, honestly left blank, with no Reddit discussion content fabricated.
+- **experiential.Zhihu (知乎)/fabiaoji**: within this research session no separate query of Zhihu or fabiaoji was run (only the Muchong query was run and results obtained), so it is not known whether these two sources have further information; to avoid fabrication, cross_language_checked does not claim they were checked, and only honestly marks Muchong as the one Chinese source actually consulted.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 找到期刊點評頁 (jid=6178),回報平均首次決定約 2 個月(非官方)、審稿意見公允但文章品質參差、國際作者接受度較高
-- SciRev scirev.org: 找到 8 筆回報,平均審稿週期 6.1 週、75% 桌拒(小樣本)、1 則審稿人態度負評、1 則描述極高拒絕率
-- Reddit r/AskAcademia: 0 results(WebSearch 未索引到任何相關討論)
-- 知乎 zhihu / fabiaoji: 本次未執行查詢,未涵蓋(見 blanks)
+- Muchong (小木虫) muchong.com: found the journal review page (jid=6178), reporting an average first decision of about 2 months (unofficial), fair review comments but uneven article quality, and higher acceptance for international authors
+- SciRev scirev.org: found 8 reports, average review cycle 6.1 weeks, 75% desk rejection (small sample), 1 negative comment on a reviewer's attitude, 1 describing an extremely high rejection rate
+- Reddit r/AskAcademia: 0 results (web search indexed no related discussion)
+- Zhihu (知乎) zhihu / fabiaoji: no query was run this time, not covered (see blanks)
 
 ---
 

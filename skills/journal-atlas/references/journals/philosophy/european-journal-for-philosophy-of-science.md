@@ -199,20 +199,20 @@
 - https://www.springernature.com/gp/policies/editorial-policies
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 僅有中文 SCI 投稿代寫/彙整站（fabiao.com、gwyoo.com）聲稱雙盲審查，非期刊官方頁面原文確認（Springer submission-guidelines 頁被登入牆阻擋，WebFetch 收到 303 導向 idp.springer.com 登入頁未能繞過）；建議視為中信度而非高信度
-- **preprint.allowed**: 找不到 EJPS 或 Springer 13194 期刊頁的具體預印本條款文字，只有集團層級『鼓勵預印本』的通則
-- **ai_policy.leniency_1_5**: 沒有 EJPS 專屬 AI 政策頁，只能套用 Springer Nature 集團通用政策，非期刊實測
-- **positioning.methods_welcome / accepts_now 細節**: 未取得 2024-2026 近期文章標題清單或現行特刊 CFP；WebSearch 對『special issue call for papers 2026』查詢無相關結果，Springer 期刊首頁因登入牆無法讀取近期目錄
-- **experiential.review_time_months**: SciRev 上僅有『Philosophy of Science』（Cambridge/PSA 出版的另一本同名近似期刊）條目，3.5 個月/2.3 份審稿意見，但這不是 European Journal for Philosophy of Science（ISSN 1879-4912）本刊，故不可混用；本刊在 SciRev 無獨立條目（0 reviews）
-- **experiential.desk_reject_pct**: 無任何公開來源（SciRev、小木虫、知乎、Reddit r/AskAcademia）找到本刊具體退稿率數字
-- **experiential.acceptance_note / reviewer_culture**: 小木虫（muchong.com）site-search 無結果；知乎搜尋無相關討論；Reddit 搜尋未命中本刊專屬討論串；唯一相關中文彙整站片段為殘缺句『一般投稿過審時間都較長，投稿過審時間平均-』（數字缺失/斷尾），視為雜訊不予採用
+- **peer_review.type**: Only Chinese SCI ghostwriting/aggregator sites (fabiao.com, gwyoo.com) claim double-blind review, not confirmed by the original text of an official journal page (the Springer submission-guidelines page was blocked by a login wall; direct page read received a 303 redirect to the idp.springer.com login page and could not get past it); it should be treated as medium rather than high confidence
+- **preprint.allowed**: No specific preprint clause text was found on the EJPS or Springer 13194 journal page, only the group-level general rule that 'preprints are encouraged'
+- **ai_policy.leniency_1_5**: There is no EJPS-specific AI policy page; only the Springer Nature group generic policy can be applied, not something tested for the journal
+- **positioning.methods_welcome / accepts_now details**: No list of recent 2024-2026 article titles or current special issue CFP was obtained; the web search query 'special issue call for papers 2026' gave no relevant results, and the recent contents on the Springer journal home page could not be read because of a login wall
+- **experiential.review_time_months**: SciRev has only an entry for 'Philosophy of Science' (another, similarly named journal published by Cambridge/PSA), with 3.5 months/2.3 review reports, but this is not the European Journal for Philosophy of Science (ISSN 1879-4912) itself, so they must not be mixed; this journal has no separate entry on SciRev (0 reviews)
+- **experiential.desk_reject_pct**: No public source (SciRev, 小木虫 (Muchong), 知乎 (Zhihu), Reddit r/AskAcademia) yielded a specific rejection rate figure for this journal
+- **experiential.acceptance_note / reviewer_culture**: A 小木虫 (Muchong, muchong.com) site-search gave no results; a 知乎 (Zhihu) search showed no related discussion; a Reddit search matched no thread specific to the journal; the only related fragment on a Chinese aggregator site is a broken sentence, 'submissions generally take a fairly long time to pass review, average time to pass review -' (figure missing/truncated), treated as noise and not used
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org/journal/philosophy-of-science) — 有條目但屬於另一本同名期刊（Cambridge/PSA 出版的 Philosophy of Science），非本刊，不可用；本刊本身 0 reviews / 無獨立條目
-- 小木虫 muchong.com — WebSearch site:muchong.com 對『Philosophy of Science 投稿』查詢 0 相關結果
-- 知乎 zhihu — 查詢『philosophy of science 期刊 AI 揭露』0 相關結果
-- fabiao.com / gwyoo.com（中文 SCI 投稿經驗彙整站）— 有頁面但內容多為模板化描述（相似度、參考文獻篇數等通用規則），審稿速度頁的關鍵數字缺失/斷尾，僅『雙盲審查』一句可用，信度中等
-- Reddit r/AskAcademia — WebSearch 未命中任何提及本刊的討論串
+- SciRev (scirev.org/journal/philosophy-of-science) — there is an entry, but it belongs to another, similarly named journal (Philosophy of Science, published by Cambridge/PSA), not this one, and cannot be used; this journal itself has 0 reviews / no separate entry
+- 小木虫 (Muchong, muchong.com) — web search site:muchong.com query for 'Philosophy of Science submission' (Chinese search terms, translated), 0 relevant results
+- 知乎 (Zhihu) — query 'philosophy of science journal AI disclosure' (Chinese search terms, translated), 0 relevant results
+- fabiao.com / gwyoo.com (Chinese SCI submission experience aggregator sites) — pages exist, but the content is mostly templated description (general rules such as similarity score and number of references), and the key figures on the review speed page are missing/truncated; only the single phrase 'double-blind review' is usable, medium reliability
+- Reddit r/AskAcademia — web search matched no thread mentioning this journal
 
 ---
 

@@ -198,17 +198,17 @@
 - https://www.pjip.org/journal/1000252/social-theory-and-practice
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (全部子欄位)**: 無期刊專屬或 PDC 出版單位層級的公開 AI/生成式 AI 政策頁面可查；官網因憑證錯誤無法擷取，pdcnet.org 對自動化請求回傳 403。
-- **peer_review.type**: 多方來源僅確認『peer-reviewed』，但沒有任何來源明確指出是 single-blind 或 double-blind，故不編造具體審稿制度類型。
-- **experiential.review_time_months**: SciRev 該期刊頁面所有時間相關欄位皆標示 n/a（無人回報），中文論壇（小木虫 muchong.com）、知乎 zhihu.com、發表記 fabiaoji.com 搜尋均 0 篇直接討論本刊，Reddit r/AskAcademia 亦無相關討論串。
-- **experiential.reviewer_culture**: 跨語言查核（小木虫、知乎、發表記、Reddit r/AskAcademia）均無第一手審稿經驗分享可引用，故不生成一般性審稿文化敘事。
-- **positioning.accepts_now / framing_required**: 期刊官網（stp.philosophy.fsu.edu）SSL 憑證與網域不符無法擷取；pdcnet.org 的 Browse/Special-Issues/Online-First 頁面對自動化請求一律回傳 403，故無法核實 2024-2026 實際近期刊出文章標題或現行徵稿啟事。
+- **ai_policy (all subfields)**: There is no public AI/generative AI policy page, either journal-specific or at the level of the PDC publishing unit; the official site could not be fetched because of a certificate error, and pdcnet.org returned 403 to automated requests.
+- **peer_review.type**: Multiple sources confirm only 'peer-reviewed', but none explicitly states single-blind or double-blind, so no specific review system type is fabricated.
+- **experiential.review_time_months**: All time-related fields on the SciRev page for this journal are marked n/a (no one has reported); searches of the Chinese forum (小木虫 (Muchong) muchong.com), 知乎 (Zhihu) zhihu.com, and 發表記 fabiaoji.com found 0 articles directly discussing this journal, and Reddit r/AskAcademia has no related thread either.
+- **experiential.reviewer_culture**: Cross-language checks (小木虫 (Muchong), 知乎 (Zhihu), 發表記 (fabiaoji), Reddit r/AskAcademia) found no first-hand review experience sharing to cite, so no general review culture narrative is generated.
+- **positioning.accepts_now / framing_required**: The journal's official site (stp.philosophy.fsu.edu) could not be fetched because the SSL certificate does not match the domain; the Browse/Special-Issues/Online-First pages on pdcnet.org always returned 403 to automated requests, so actual recent 2024-2026 published article titles or current calls for papers could not be verified.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋『Social Theory and Practice』未命中任何相關討論串（0 results）
-- 知乎 zhihu.com — 搜尋未命中任何直接討論本刊投審稿經驗的文章（0 relevant results，僅命中不相關的 SSCI 期刊清單文章）
-- 發表記 fabiaoji.com — 搜尋僅命中另一本無關期刊（Humanities & Social Sciences Communications）的投稿經驗分享，本刊本身 0 results
-- Reddit r/AskAcademia — 搜尋未命中任何提及本刊審稿/投稿經驗的討論串（0 results）
+- 小木虫 (Muchong, muchong.com) — the search for 『Social Theory and Practice』 matched no related thread (0 results)
+- 知乎 (Zhihu, zhihu.com) — the search matched no article directly discussing submission and review experience at this journal (0 relevant results, only an unrelated SSCI journal list article matched)
+- 發表記 fabiaoji.com — the search matched only submission experience sharing for another, unrelated journal (Humanities & Social Sciences Communications); 0 results for this journal itself
+- Reddit r/AskAcademia — the search matched no thread mentioning review/submission experience at this journal (0 results)
 
 ---
 

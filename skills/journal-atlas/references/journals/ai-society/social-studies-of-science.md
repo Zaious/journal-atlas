@@ -283,7 +283,7 @@ Regexes used for every keyword count (case-insensitive, run on 2026-11-23 over t
 **Cross-language and experiential checks performed:**
 - SciRev: page shows a count of 2 reviews on one link and "No reviews yet" in the latest-review box; immediate-rejection decision time 2 days; all other numeric fields empty.
 - LetPub (journal 7534): the page was reached only through a search summary, which reports "over 12 weeks" and a "Moderate" competitiveness label; secondary and unverified.
-- 小木虫 (muchong) and 知乎: search "LetPub SOCIAL STUDIES OF SCIENCE journal selector 审稿 投稿经验 小木虫" returned 0 posts about this journal; the results were publisher, indexing and CSDN pages.
+- Muchong (小木虫) and Zhihu (知乎): search "LetPub SOCIAL STUDIES OF SCIENCE journal selector review submission experience Muchong" (partly in Chinese) returned 0 posts about this journal; the results were publisher, indexing and CSDN pages.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: not searched separately for this journal after the sister-journal search on Science, Technology, & Human Values returned 0 relevant threads; recorded as a gap.
 

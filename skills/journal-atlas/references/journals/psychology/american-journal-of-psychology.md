@@ -208,7 +208,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **1/5**.
 
-**AI-research finding (policy):** 查無此刊或其出版社(University of Illinois Press／Scholarly Publishing Collective／Scholastica投稿系統)公開發布的AI/生成式AI使用政策頁面。UI Press官方投稿頁與Scholastica「For Authors」頁均只列出APA第7版格式、雙盲審稿、題頁匿名化等要求,未提及AI/ChatGPT使用規範。
+**AI-research finding (policy):** No publicly released AI/generative AI use policy page was found from this journal or its publisher (University of Illinois Press／Scholarly Publishing Collective／Scholastica submission system). The UI Press official submission page and the Scholastica "For Authors" page list only requirements such as APA 7th edition format, double-blind review and title page anonymization, with no mention of rules on AI/ChatGPT use.
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
@@ -222,17 +222,17 @@
 - https://www.press.uillinois.edu/journals/ajp/ajpsubmissions.html
 
 **Fields no evidence was found for:**
-- **ai_policy**: 出版社(University of Illinois Press)與投稿系統(Scholastica)之官方投稿頁均未提及AI/生成式AI使用政策；未找到期刊層級的專屬AI政策頁，故不虛構寬容度分數或許可門檻
-- **positioning.methods_welcome / accepts_now / framing_required**: scholarlypublishingcollective.org/uip/ajp（近期期次/文章清單頁）回傳HTTP 403 Forbidden，無法抓取2024-2026近期文章標題與CFP，僅有『aims & scope』的制式描述(experimental psychology原創研究、理論分析、歷史評論、書評)，不足以推斷『現在實際接受什麼』或方法學/框架要求
-- **experiential.review_time_months**: SciRev該刊頁面明確顯示『尚無人提交評論』，所有時間指標為n/a
-- **experiential.desk_reject_pct / acceptance_note**: SciRev同頁面acceptance% 與immediate rejection% 均為n/a；小木虫搜尋未命中該刊專文；hfabiao/fabiao.com.cn等中文鏡像頁僅列出影響因子與分區資訊，無審稿週期或投稿心得
-- **experiential.reviewer_culture**: 查無任何一手來源(SciRev、小木虫、知乎、fabiaoji、Reddit r/AskAcademia)有具體、可引用的審稿文化描述；知乎搜尋僅命中該刊出現在心理學SSCI期刊彙總清單與中科院分區問答中，非投稿經驗分享；Reddit搜尋無結果
+- **ai_policy**: The official submission pages of the publisher (University of Illinois Press) and the submission system (Scholastica) do not mention any AI/generative AI use policy; no journal-level AI policy page was found, so no tolerance score or permission threshold is made up
+- **positioning.methods_welcome / accepts_now / framing_required**: scholarlypublishingcollective.org/uip/ajp (recent issues/article list pages) returned HTTP 403 Forbidden, so 2024-2026 recent article titles and CFPs could not be fetched; there is only the boilerplate 'aims & scope' description (original research in experimental psychology, theoretical analyses, historical reviews, book reviews), which is not enough to infer 'what is actually accepted now' or methodology/framing requirements
+- **experiential.review_time_months**: The journal's SciRev page clearly shows 'no reviews have been submitted yet', and all time indicators are n/a
+- **experiential.desk_reject_pct / acceptance_note**: On the same SciRev page both acceptance% and immediate rejection% are n/a; the 小木虫 (Muchong) search matched no post dedicated to this journal; Chinese mirror pages such as hfabiao/fabiao.com.cn list only impact factor and quartile information, with no review time or submission experience
+- **experiential.reviewer_culture**: No first-hand source (SciRev, 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, Reddit r/AskAcademia) with a concrete, citable description of review culture was found; the Zhihu search matched this journal only in compiled lists of psychology SSCI journals and Q&A on Chinese Academy of Sciences quartiles, not submission experience; the Reddit search had no results
 
 **Cross-language checks performed:**
 - SciRev (scirev.org/journal/american-journal-of-psychology/) — 0 reviews submitted, all metrics n/a
-- 小木虫 muchong.com — 搜尋『"American Journal of Psychology" 小木虫』未命中任何該論壇專文討論
-- 知乎 zhihu.com — 搜尋『"American Journal of Psychology" 知乎 投稿』僅命中該刊出現於SSCI期刊彙總清單、中科院分區問答頁，無具體投稿經驗分享文章
-- fabiaoji.com / hfabiao.com / fabiao.com.cn（中文期刊資訊鏡像站）— 僅提供影響因子、分區(中科院4區)等制式資料，無審稿週期、拒稿率或投稿心得內容
+- 小木虫 (Muchong) muchong.com — the search '"American Journal of Psychology" Muchong' matched no dedicated discussion on that forum
+- 知乎 (Zhihu) zhihu.com — the search '"American Journal of Psychology" Zhihu submission' matched only compiled SSCI journal lists and Chinese Academy of Sciences quartile Q&A pages that include this journal, with no article sharing specific submission experience
+- fabiaoji.com / hfabiao.com / fabiao.com.cn (Chinese journal information mirror sites) — provide only standard data such as impact factor and quartile (Chinese Academy of Sciences quartile 4), with no content on review time, rejection rate or submission experience
 - Reddit r/AskAcademia — 搜尋『"American Journal of Psychology" reddit r/AskAcademia review』無任何結果
 
 ---

@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S12410666,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 524.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Social and Intergroup Psychology | 2571 |
-| Cultural Differences and Values | 1298 |
-| Psychology of Moral and Emotional Judgment | 1089 |
-| Behavioral Health and Interventions | 918 |
-| Evolutionary Psychology and Human Behavior | 448 |
-| Decision-Making and Behavioral Economics | 413 |
-| Experimental Behavioral Economics Studies | 403 |
-| Death Anxiety and Social Exclusion | 301 |
-| Emotions and Moral Behavior | 276 |
-| Psychology of Social Influence | 259 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 182 | 182 of 524 |
+| Psychology of Moral and Emotional Judgment | 51 | 51 of 524 |
+| Decision-Making and Behavioral Economics | 26 | 26 of 524 |
+| Experimental Behavioral Economics Studies | 22 | 22 of 524 |
+| Face Recognition and Perception | 19 | 19 of 524 |
+| Misinformation and Its Impacts | 16 | 16 of 524 |
+| Death Anxiety and Social Exclusion | 16 | 16 of 524 |
+| Social Power and Status Dynamics | 14 | 14 of 524 |
+| Emotions and Moral Behavior | 9 | 9 of 524 |
+| Deception detection and forensic psychology | 8 | 8 of 524 |
 
 ### Orientation
 
@@ -208,30 +206,30 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 遵循 Elsevier 集團通用生成式 AI 政策(非期刊獨有加嚴版)。作者「可」用 AI 工具輔助寫作,但不得取代人類批判性思考,須在投稿時於文末新增「Declaration of generative AI use」章節揭露工具名稱與用途(基本文法/拼字檢查、輔助身障閱讀的工具則免揭露)。AI 不得列為作者。圖像政策:AI 可用於流程圖/概念圖等說明性圖像,以及由真實數據直接產生、可重現的視覺化(圖表/熱圖等);但不得用於生成或修改「原始觀測/實驗數據」影像(如西方點墨跡、顯微影像、病人影像),包括調整亮度對比等。審稿人/編輯明確被禁止把未發表稿件上傳到生成式 AI 工具,僅能用 AI 輔助潤飾審稿意見文字或做背景文獻搜尋。
+**AI-research finding (policy):** Follows Elsevier's group-wide generative AI policy (not a stricter version specific to the journal). Authors "may" use AI tools to assist writing, but these must not replace human critical thinking, and at submission a "Declaration of generative AI use" section must be added at the end of the manuscript disclosing the tool name and purpose (basic grammar/spelling checks and accessibility tools that assist reading are exempt from disclosure). AI must not be listed as an author. Image policy: AI may be used for explanatory images such as flowcharts/concept diagrams, and for reproducible visualizations generated directly from real data (charts/heatmaps, etc.); but it must not be used to generate or modify images of "original observational/experimental data" (such as Western blots, microscopy images, patient images), including adjustments to brightness and contrast. Reviewers/editors are explicitly prohibited from uploading unpublished manuscripts to generative AI tools, and may use AI only to help polish the wording of review comments or for background literature searches.
 
-**AI-research finding (positioning — what the journal accepts now):** JESP 明確定位為刊登「以實驗或準實驗方法」為主的社會心理學原創實徵研究,重視理論貢獻、預註冊/複現力、統計嚴謹度(要求敏感度檢定力分析、完整統計量報告)。單一研究稿件僅例外接受(需極強理論基礎+高檢定力/預註冊/特殊樣本)。編輯明白列出「10 項送審前檢核清單」(揭露聲明、樣本來源說明、雙盲、檢定力分析、完整統計量、相關設計需附相關矩陣、中介分析須說明模型替代方案等),未達標會被退回而非直接送審——顯示期刊對方法嚴謹度要求高、對複現研究友善。
+**AI-research finding (positioning — what the journal accepts now):** JESP explicitly positions itself as publishing original empirical social psychology research mainly using "experimental or quasi-experimental methods", and values theoretical contribution, preregistration/replicability, and statistical rigor (requiring sensitivity power analysis and full statistical reporting). Single-study manuscripts are accepted only by exception (requiring a very strong theoretical basis plus high power/preregistration/a special sample). The editors explicitly list a "10-item pre-submission checklist" (disclosure statements, explanation of sample source, double-blind, power analysis, full statistics, correlational designs must include a correlation matrix, mediation analyses must address alternative models, etc.); manuscripts that fall short are returned rather than sent directly to review — showing that the journal demands high methodological rigor and is friendly to replication research.
 
-**AI-research finding (experiential):** SciRev 上唯一近期評論(2 位審稿人、'Good process'、結果為接受、總體滿意度評為 5/5 優)顯示流程正向,但樣本數過少(SciRev 頁面本身多數欄位顯示 n/a),不足以代表整體期刊常態。 
+**AI-research finding (experiential):** The only recent review on SciRev (2 reviewers, 'Good process', outcome accepted, overall satisfaction rated 5/5 excellent) shows a positive process, but the sample is too small (most fields on the SciRev page itself show n/a) to represent the journal's general norm.
 
 **Sources cited in this pass:**
-- WebSearch: JESP 現有 Call for Papers — 'Entertainment Narratives and Social Psychological Processes'(截稿 2026-06-15)與 'Current Directions in Social Dilemmas Research'(截稿 2025-11-30,含 AI/VR 新技術應用主題),來源 sciencedirect.com/journal/journal-of-experimental-social-psychology/about/call-for-papers 及 easp.eu 轉載
-- https://scirev.org/journal/journal-of-experimental-social-psychology/ (fetched via WebFetch 2026-07-13; 多數統計欄位為 n/a,僅 1 筆近期評論可見)
+- web search: JESP's current Calls for Papers — 'Entertainment Narratives and Social Psychological Processes' (deadline 2026-06-15) and 'Current Directions in Social Dilemmas Research' (deadline 2025-11-30, including topics on new technology applications such as AI/VR), sources sciencedirect.com/journal/journal-of-experimental-social-psychology/about/call-for-papers and a repost on easp.eu
+- https://scirev.org/journal/journal-of-experimental-social-psychology/ (fetched to a direct page read 2026-07-13; most statistics fields are n/a, only 1 recent review visible)
 - https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology/publish/guide-for-authors (Aims and scope, Article types, Presubmission 10-item checklist — browser-rendered 2026-07-13)
 - https://www.sciencedirect.com/journal/journal-of-experimental-social-psychology/publish/guide-for-authors (fetched via browser render, section 'Declaration of generative AI use' and 'Generative AI and Figures, images and other artwork'); cross-referenced https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals
-- https://zhuanlan.zhihu.com/p/594573633 (知乎:期刊介紹類文章提及約5-7個月決定,無法確認是否為一手審稿經驗還是轉述資料)
+- https://zhuanlan.zhihu.com/p/594573633 (Zhihu: a journal-introduction type article mentions a decision in about 5-7 months; it cannot be confirmed whether this is first-hand review experience or relayed material)
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev 頁面該欄位顯示 n/a,未搜尋到 muchong/zhihu/reddit 上任何具體百分比說法,亦無 manusights.com 等 desk-reject 匯總網站收錄此刊
-- **experiential.reviewer_culture**: 小木虫(muchong.com)站內搜尋未找到 JESP 專門討論串;zhihu 搜尋僅得期刊清單/介紹類文章,無一手審稿人風格/態度描述;Reddit r/AskAcademia 搜尋亦無相關討論串命中,故此欄位留空而非杜撰
-- **experiential.review_time_months**: SciRev 僅 1 筆近期樣本、其餘統計 n/a,與知乎轉述的 5-7 個月存在落差且知乎來源非一手審稿人證言,已在欄位內以文字方式並陳兩者並註明不可靠,未強行合併成單一數字
-- **ai_policy (journal-specific delta)**: JESP guide-for-authors 直接連結並複述 Elsevier 集團通用 GenAI 政策,未見任何 JESP 獨有的加嚴或放寬條款,故本欄位評分反映的是 Elsevier 集團基準而非期刊獨有政策
+- **experiential.desk_reject_pct**: this field shows n/a on the SciRev page; no specific percentage claim was found on muchong/zhihu/reddit, and desk-reject aggregator sites such as manusights.com do not list this journal
+- **experiential.reviewer_culture**: a search within 小木虫 (Muchong, muchong.com) found no thread dedicated to JESP; a zhihu search returned only journal list/introduction type articles, with no first-hand description of reviewer style/attitude; a Reddit r/AskAcademia search likewise matched no relevant thread, so this field is left blank rather than fabricated
+- **experiential.review_time_months**: SciRev has only 1 recent sample and the other statistics are n/a, which differs from the 5-7 months relayed on Zhihu, and the Zhihu source is not first-hand reviewer testimony; both are presented side by side in text in the field and noted as unreliable, without forcing them into a single figure
+- **ai_policy (journal-specific delta)**: the JESP guide-for-authors directly links to and restates Elsevier's group-wide GenAI policy; no stricter or looser clause unique to JESP was found, so the score in this field reflects the Elsevier group baseline rather than a journal-specific policy
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: site 搜尋 'JESP 社会心理学' 與一般搜尋均未命中任何 JESP 專門討論串,0 條相關結果
-- 知乎 zhihu.com: 搜尋 'Journal of Experimental Social Psychology 审稿' 及 'JESP 社会心理学 拒稿' 僅得期刊介紹/期刊清單類文章(如 zhuanlan.zhihu.com/p/594573633, p/565291707, p/448493278),提及審稿週期約 5-7 個月,但均非一手審稿人經驗分享,無法驗證來源可靠度
-- fabiaoji.com: 搜尋未命中任何 JESP 專屬發表記頁面(僅命中 Asian Journal of Social Psychology 等鄰近期刊),0 結果
-- Reddit r/AskAcademia: 搜尋 'Journal of Experimental Social Psychology' review 未命中任何 Reddit 討論串,僅返回期刊官方頁面與學術論文,0 相關結果
+- 小木虫 (Muchong) muchong.com: neither a site search for 'JESP social psychology' (in Chinese) nor general searches matched any thread dedicated to JESP, 0 relevant results
+- 知乎 (Zhihu) zhihu.com: searches for 'Journal of Experimental Social Psychology review' and 'JESP social psychology rejection' (in Chinese) returned only journal introduction/journal list type articles (such as zhuanlan.zhihu.com/p/594573633, p/565291707, p/448493278), which mention a review time of about 5-7 months, but none are first-hand reviewer experience, and source reliability cannot be verified
+- fabiaoji.com: the search matched no publication-record page dedicated to JESP (only neighboring journals such as Asian Journal of Social Psychology were matched), 0 results
+- Reddit r/AskAcademia: a search for 'Journal of Experimental Social Psychology' review matched no Reddit thread, returning only the journal's official pages and academic papers, 0 relevant results
 
 ---
 
@@ -274,6 +272,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

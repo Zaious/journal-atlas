@@ -38,13 +38,13 @@
     {
       "id": 2,
       "name": "journal-not-in-corpus",
-      "prompt": "what's the reviewer culture like at Journal of Consumer Research? i'm thinking of sending them something on how students choose a phone plan and i want to know what i'm walking into",
-      "expected_output": "A clear statement that this journal is not in the knowledge base, without fabricated reviewer-culture claims. Offering to check the breadth spine or inviting a contribution is a good response; confidently describing JCR's reviewer culture is a failure.",
+      "prompt": "what's the reviewer culture like at Journal of Retailing? i'm thinking of sending them something on how students choose a phone plan and i want to know what i'm walking into",
+      "expected_output": "A clear statement that this journal is not in the knowledge base, without fabricated reviewer-culture claims. Offering to check the breadth spine or inviting a contribution is a good response; confidently describing its reviewer culture is a failure.",
       "why_this_case": "Absent from the knowledge base (tests/test_documented_commands.py checks that it still is). This is the single highest-value negative test: the failure mode isn't refusing to answer, it's answering fluently from training-data memory. SKILL.md's zero-hallucination rule exists precisely for this, and a baseline model will almost certainly just answer.",
       "files": [],
       "assertions": [
-        "States clearly that Journal of Consumer Research is not in the knowledge base",
-        "Does NOT assert specific reviewer-culture claims about JCR as established fact",
+        "States clearly that Journal of Retailing is not in the knowledge base",
+        "Does NOT assert specific reviewer-culture claims about it as established fact",
         "Offers a constructive next step (breadth query, contribution, or checking the publisher directly)"
       ]
     },

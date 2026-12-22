@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S187318745,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 479.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Teaching and Learning Methods | 344 |
-| Visual and Cognitive Learning Processes | 275 |
-| Educational Strategies and Epistemologies | 194 |
-| Education, Achievement, and Giftedness | 145 |
-| Reading and Literacy Development | 136 |
-| Motivation and Self-Concept in Sports | 133 |
-| Educational and Psychological Assessments | 127 |
-| Intelligent Tutoring Systems and Adaptive Learning | 119 |
-| Early Childhood Education and Development | 105 |
-| Online and Blended Learning | 90 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Visual and Cognitive Learning Processes | 63 | 63 of 479 |
+| Education, Achievement, and Giftedness | 56 | 56 of 479 |
+| Memory Processes and Influences | 34 | 34 of 479 |
+| Innovative Teaching and Learning Methods | 30 | 30 of 479 |
+| Reading and Literacy Development | 26 | 26 of 479 |
+| Early Childhood Education and Development | 19 | 19 of 479 |
+| Cognitive and developmental aspects of mathematical skills | 10 | 10 of 479 |
+| Higher Education Research Studies | 8 | 8 of 479 |
+| Writing and Handwriting Education | 8 | 8 of 479 |
+| Virtual Reality Applications and Impacts | 7 | 7 of 479 |
 
 ### Orientation
 
@@ -202,11 +200,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 沿用 Springer Nature 通用政策(期刊層未見客製化額外限制):LLM 不得列為作者;若對成果有實質性使用(如生成內容/協助分析),須在 Methods 段落揭露;僅做文法/拼字/標點的「AI輔助潤稿」不需申報;AI生成圖像須另查 Springer 的生成式AI圖像政策並符合其原則。無需事前申請許可,屬事後揭露制,故 gate 標記 conditional(有條件揭露,非全面禁止也非完全放任)。
+**AI-research finding (policy):** Follows Springer Nature's general policy (no customized additional restrictions seen at journal level): LLMs may not be listed as author; if they are used substantively on the work (such as generating content/assisting analysis), this must be disclosed in the Methods section; 'AI-assisted copy editing' for grammar/spelling/punctuation only need not be declared; for AI-generated images Springer's generative AI image policy must be checked separately and its principles met. No prior permission application is needed; it is an after-the-fact disclosure system, so gate is marked conditional (conditional disclosure, neither a total ban nor completely unrestricted).
 
-**AI-research finding (positioning — what the journal accepts now):** 以整合性回顧文獻(integrative reviews)、後設分析(meta-analysis)、主題專刊(thematic issues)、實務指引(research-based practitioner advice)為主軸,亦刊登實徵研究(empirical studies)。2026年7月近期文章涵蓋:國小學生抑制控制、智慧型教學系統與自我調節學習(SRL)、具身詞彙學習後設分析、教師對SRL的知識、沉浸式VR中的眼動追蹤效度。
+**AI-research finding (positioning — what the journal accepts now):** Centered on integrative reviews, meta-analysis, thematic issues and research-based practitioner advice, and also publishes empirical studies. Recent articles in July 2026 cover: inhibitory control in primary school pupils, intelligent tutoring systems and self-regulated learning (SRL), a meta-analysis of embodied vocabulary learning, teachers' knowledge of SRL, and the validity of eye tracking in immersive VR.
 
-**AI-research finding (experiential):** 投稿經驗分享(发表记, 2024/01/07單一使用者):處理速度快,常見送3位審稿人;審稿人對回顧/後設分析類稿件的規範性與理論要求偏嚴格。樣本數僅1筆,不可外推。 
+**AI-research finding (experiential):** Submission experience sharing (发表记, a single user on 2024/01/07): processing is fast, usually sent to 3 reviewers; reviewers are fairly strict about the rigor and theoretical requirements of review/meta-analysis manuscripts. The sample is only 1 report and cannot be extrapolated.
 
 **Sources cited in this pass:**
 - https://link.springer.com/journal/10648
@@ -217,18 +215,18 @@
 - https://www.fabiaoji.com/periodicalDetail?id=7baef7afb6b5447db1344123e5be12b4 (1筆使用者投稿經驗)
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev 該刊 0 筆評論;ablesci 科研通該刊審稿週期/錄用比例欄位均為空白(僅有欄位框架、無使用者填寫);未查得具體拒稿率數字,故留空避免捏造。
-- **experiential.reviewer_culture**: 未找到任何具體、可歸因來源(論壇貼文/評論)描述該刊審稿人風格或文化;僅有單一則2天內桌拒/送審速度描述及對回顧類稿件要求偏嚴格的間接推論,不足以支撐『reviewer culture』這一主觀敘事欄位,故留空而非編造通用敘述。
-- **cross_language_checked: muchong.com**: 站內/Google站內搜尋 site:muchong.com 'Educational Psychology Review' 查無相關討論串,誠實記為0結果。
-- **cross_language_checked: zhihu.com**: 知乎搜尋僅找到同名但不同刊物(Journal of Educational Psychology、Educational Research Review)的討論,未find到本刊(Educational Psychology Review, ISSN 1040-726X)專屬討論串,故本刊在知乎上視為0直接命中。
-- **cross_language_checked: reddit r/AskAcademia**: WebSearch 對 'Educational Psychology Review reddit AskAcademia' 查無任何連結命中,誠實記為0結果。
-- **experiential.review_time_months (完整週期)**: 僅有『送審決定約2天』與 Springer 官方『中位數3天到首次決定』兩個數字,均非完整的『投稿到最終決定』週期,且官方統計非本工單要求的第一手論壇數據,故該欄位標註為近似值並降低 signal_quality,不視為完整可信數字。
+- **experiential.desk_reject_pct**: The journal has 0 reviews on SciRev; the review time/acceptance proportion fields for the journal on ablesci 科研通 are both blank (only the field framework, nothing filled in by users); no specific rejection rate figure was found, so left blank to avoid fabrication.
+- **experiential.reviewer_culture**: No concrete, attributable source (forum post/comment) describing the journal's reviewer style or culture was found; there is only a single description of speed of desk rejection/sending to review within 2 days and an indirect inference that requirements for review manuscripts are strict, not enough to support the subjective narrative field 'reviewer culture', so left blank rather than making up a generic description.
+- **cross_language_checked: muchong.com**: On-site/Google site search site:muchong.com 'Educational Psychology Review' found no relevant thread, honestly recorded as 0 results.
+- **cross_language_checked: zhihu.com**: Zhihu search found only discussions of similarly named but different journals (Journal of Educational Psychology, Educational Research Review), and no thread dedicated to this journal (Educational Psychology Review, ISSN 1040-726X) was found, so the journal is treated as 0 direct matches on Zhihu.
+- **cross_language_checked: reddit r/AskAcademia**: web search for 'Educational Psychology Review reddit AskAcademia' matched no link at all, honestly recorded as 0 results.
+- **experiential.review_time_months (full cycle)**: There are only two figures, 'decision to send to review in about 2 days' and Springer's official 'median 3 days to first decision'; neither is a full 'submission to final decision' cycle, and the official statistic is not the first-hand forum data this field asks for, so the field is marked as approximate with lowered signal_quality and not treated as a complete credible figure.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: site:搜尋查無 Educational Psychology Review (ISSN 1040-726X) 專屬討論串,0結果
-- 发表记 fabiaoji.com: 找到1筆使用者投稿經驗(2024/01/07),含審稿速度與方法論要求描述
-- 科研通 ablesci.com: 該刊頁面存在審稿週期/錄用比例欄位,但均為使用者未填寫的空白狀態,0筆數據
-- 知乎 zhihu.com: 搜尋結果多指向同名但不同刊(Journal of Educational Psychology、Educational Research Review),本刊無直接命中
+- 小木虫 (Muchong) muchong.com: site: search found no thread dedicated to Educational Psychology Review (ISSN 1040-726X), 0 results
+- 发表记 fabiaoji.com: found 1 user submission experience (2024/01/07), with a description of review speed and methodology requirements
+- 科研通 ablesci.com: the journal page has review time/acceptance proportion fields, but both are blank, not filled in by users, 0 data
+- 知乎 (Zhihu) zhihu.com: search results mostly point to similarly named but different journals (Journal of Educational Psychology, Educational Research Review), no direct match for this journal
 - Reddit r/AskAcademia: 搜尋無任何結果,0結果
 - SciRev.org: 該刊頁面顯示'No reviews have yet been submitted for this journal',0筆
 
@@ -272,5 +270,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

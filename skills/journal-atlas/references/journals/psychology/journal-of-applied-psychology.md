@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S166002381,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 519.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Job Satisfaction and Organizational Behavior | 1896 |
-| Emotional Intelligence and Performance | 833 |
-| Human Resource Development and Performance Evaluation | 542 |
-| Gender Diversity and Inequality | 490 |
-| Team Dynamics and Performance | 483 |
-| Social and Intergroup Psychology | 456 |
-| Personality Traits and Psychology | 417 |
-| Psychometric Methodologies and Testing | 394 |
-| Behavioral Health and Interventions | 371 |
-| Employment and Welfare Studies | 305 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 142 | 142 of 519 |
+| Team Dynamics and Performance | 40 | 40 of 519 |
+| Work-Family Balance Challenges | 31 | 31 of 519 |
+| Social and Intergroup Psychology | 23 | 23 of 519 |
+| Gender Diversity and Inequality | 23 | 23 of 519 |
+| Workplace Violence and Bullying | 20 | 20 of 519 |
+| Ethics in Business and Education | 16 | 16 of 519 |
+| Psychometric Methodologies and Testing | 15 | 15 of 519 |
+| Employer Branding and e-HRM | 13 | 13 of 519 |
+| Personality Traits and Psychology | 12 | 12 of 519 |
 
 ### Orientation
 
@@ -217,7 +215,7 @@
 
 **AI-research finding (positioning — what the journal accepts now):** Core scope unchanged: original empirical/theoretical work on cognitive, motivational, affective, and behavioral phenomena in work and organizational settings (I-O psychology, personnel selection, leadership, motivation, job attitudes, teams, occupational health). One confirmed 2024-2026 special-issue push: 'Social Impact' special issue (full-paper deadline 2024-11-01, decisions ~2025-11-01, targeted publication March 2026) requiring papers to show societal relevance / practical implications for organizational policy or public policy, with an explicit preference for field data with ecological validity over lab-only designs.
 
-**AI-research finding (experiential):** No first-hand acceptance-rate or desk-reject percentage found anywhere. SciRev explicitly lists 'acceptance rate' and 'desk rejection %' as fields the editor did not supply. LetPub's Chinese aggregator page also has these fields empty (only generic ad copy for LetPub's own editing service, not journal data). Only one concrete first-hand data point (fabiaoji.com, single Chinese author, 2021 submission): reviewers described as knowledgeable and substantive ('reviewer也非常懂研究，基本上提出的意见都很有用'), rejection attributed to a fundamental design flaw ('文章的硬伤'), overall process described as professional/pleasant despite rejection. This is one anecdote and should not be generalized.
+**AI-research finding (experiential):** No first-hand acceptance-rate or desk-reject percentage found anywhere. SciRev explicitly lists 'acceptance rate' and 'desk rejection %' as fields the editor did not supply. LetPub's Chinese aggregator page also has these fields empty (only generic ad copy for LetPub's own editing service, not journal data). Only one concrete first-hand data point (fabiaoji.com, single Chinese author, 2021 submission): reviewers described as knowledgeable and substantive ('the reviewers also understood research very well, and basically all the comments were useful'), rejection attributed to a fundamental design flaw (a 'fatal flaw in the article'), overall process described as professional/pleasant despite rejection. This is one anecdote and should not be generalized.
 
 **Sources cited in this pass:**
 - https://scirev.org/journal/journal-of-applied-psychology/
@@ -281,6 +279,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: a hard blocker without support removed (single-study designs). | @Zaious (AI-assisted) |

@@ -278,7 +278,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports beyond SciRev):**
 - SciRev (English): page exists with 13 reviews (numbers used above; popularity score 98.9 in January 2026 is SciRev's own measure and not used for any claim).
-- LetPub, 小木虫 (muchong), 知乎 (zhihu): the search "British Journal of Political Science BJPolS 投稿 经验 审稿 周期 LetPub 小木虫 知乎" returned no LetPub, muchong or zhihu page about this journal. fabiaoji: not reached by that search; not checked directly.
+- LetPub, 小木虫 (muchong), 知乎 (zhihu): the search "British Journal of Political Science BJPolS submission experience review time LetPub Muchong Zhihu" returned no LetPub, muchong or zhihu page about this journal. fabiaoji: not reached by that search; not checked directly.
 - Reddit: no Reddit search was run for this journal (the search tool refused Reddit-restricted queries on 2026-11-23, domain not accessible), so Reddit is unchecked, not zero.
 - A statistics page headed "BJPS Stats 2020" on thebsps.org described a different journal ("triple-anonymised" process, society site for philosophy of science) and was excluded; one search summary had attributed it to this journal.
 

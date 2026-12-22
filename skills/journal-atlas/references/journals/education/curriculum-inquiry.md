@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | No journal-specific policy found in the journal's own pages read; the publisher's instructions page was unreadable (403) and the 2022-04-18 copy predates generative-AI wording. The publisher-wide Taylor & Francis policy applies; that policy itself warns that some journals may restrict AI use beyond language improvement and tells authors to check the journal's instructions |
 | **Explicit permission gate?** | No gate found. Use is allowed with a mandatory disclosure statement |
 | **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
-| **Summary** | Publisher policy: AI tools cannot be listed as authors. Authors must acknowledge any generative AI use in a specific statement giving the tool name and version, how it was used and why. Text or code generation without rigorous revision, synthetic data standing in for missing data, and AI creation or manipulation of research outputs or images are not permitted. Retrieved 2026-11-23 |
+| **Summary** | Publisher policy: AI tools cannot be listed as authors. Authors must acknowledge any generative AI use in a specific statement giving the tool name and version, how it was used and why. Text or code generation without rigorous revision, synthetic data standing in for missing data, and AI creation or manipulation of research outputs or images are not permitted. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -282,7 +282,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists, no reviews (https://scirev.org/journal/curriculum-inquiry/).
 - LetPub: not located by search.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Curriculum Inquiry journal 投稿 审稿 经验 小木虫 OR 知乎 OR reddit review time" returned no muchong or zhihu thread; an aggregator page of metrics came back and was not used.
+- Muchong (小木虫) and Zhihu (知乎): web search "Curriculum Inquiry journal submission review experience Muchong OR Zhihu OR reddit review time" (partly in Chinese) returned no muchong or zhihu thread; an aggregator page of metrics came back and was not used.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: the same search returned no Reddit thread for this journal. A BERA blog post quoting a 63 per cent desk-rejection rate (https://www.bera.ac.uk/?p=42570) is about a different journal and is not used.
 
@@ -299,6 +299,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Prior online posting**: the journal says it publishes work available for the first time through the journal and that posting the manuscript to a widely accessible website does not fall under the sharing it tolerates (Preprint Policy). A public preprint therefore risks conflict with that stated policy.
 - **AI use**: undisclosed generative AI use, unrevised AI-generated text, or AI-manipulated research outputs breach the publisher policy (AI Policy, https://taylorandfrancis.com/our-policies/ai-policy/).
 - No other hard blocker is supported by a fact read.
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -343,3 +344,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

@@ -212,7 +212,7 @@
 - https://letpub.com.cn/index.php?journalid=11861&page=journalapp&view=detail (0 shared submission experiences: '共0条')
 - https://research.com/journal/international-journal-of-social-psychiatry
 - https://scirev.org/journal/international-journal-of-social-psychiatry/ (0 reviews submitted, all fields 'n/a')
-- https://www.ablesci.com/journal/detail?id=r7X3Yp (科研通: '平均审稿周期' and '平均录用比例' fields present but empty, no user data)
+- https://www.ablesci.com/journal/detail?id=r7X3Yp (科研通: 'average review time' and 'average acceptance proportion' fields present but empty, no user data)
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
 - https://zhuanlan.zhihu.com/p/564356961 (SSCI psychiatry-journal roundup, secondhand aggregator, not verified first-hand submitter account)
 

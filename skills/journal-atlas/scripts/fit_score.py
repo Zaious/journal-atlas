@@ -488,8 +488,10 @@ def describe_length_limit(journal: dict[str, Any]) -> Optional[str]:
 _OTHER_UNIT = re.compile(
     r"\s*(?:(?:[-–—]|to\b)\s*[\d,]+\s*)?(?:(?:double|single)[- ]spaced\s+|(?:printed|journal|manuscript|A4)\s+)*"
     r"(?:pages?|pp\.?|figures?|tables?|references|Chinese\s+characters?|char(?:acter)?s?|signs?)\b", re.IGNORECASE)
+_LIMIT_OF_PAGES = re.compile(
+    r"\d\s+(?:(?:double|single)[- ]spaced\s+|(?:manuscript|journal|printed)\s+)*pages\b", re.IGNORECASE)
 _NO_LENGTH_LIMIT = re.compile(
-    r"no (?:strict|explicit|formal|hard)\b|not specified|unlimited|"
+    r"no (?:strict|explicit|formal|hard)\b|not specified|unlimited|no limit on words|"
     r"no (?:word|page|length)(?: or (?:word|page))? (?:count )?limits?", re.IGNORECASE)
 _LIMIT_IN_PAGES = re.compile(
     r"(?:stated|counted|given) (?:as|in) pages|pages, not words|one limit, in pages", re.IGNORECASE)
@@ -537,6 +539,10 @@ def _extract_word_limit(content: str) -> Optional[int]:
             r"not (?:stated|specified|given|found)|unknown|counted in pages)", cell, re.IGNORECASE):
         return None
 
+    # "At least 5,000 words; no maximum found": the figure is the lower end.
+    if re.search(r"\bno (?:maximum|upper limit)\b", cell, re.IGNORECASE):
+        return None
+
     # Discouraged is not refused, so it must not eliminate.
     if re.search(r"\bwords?\b[^.;]{0,20}\bdiscouraged\b", cell, re.IGNORECASE):
         return None
@@ -555,13 +561,21 @@ def _extract_word_limit(content: str) -> Optional[int]:
     if no_limit and not (worded and worded[0].start() < no_limit.start()):
         return None
 
+    # "Research Articles at most 50 double-spaced pages; Research Reports less
+    # than 4,000 words": the main article type, named first, is limited in
+    # pages, and the words are another type's.
+    first = re.split(r"[;.]\s", cell)[0]
+    if worded and _LIMIT_OF_PAGES.search(first) and worded[0].start() > len(first):
+        return None
+
     # When any figure is labelled as words, unlabelled ones count only if they
-    # continue the list with a thousands comma ("Reports 4,000 words; research
-    # articles 7,000"). Beside a figure in Chinese characters none does, and a
+    # continue the list in thousands ("Reports 4,000 words; research articles
+    # 7,000", "Article 3500 words, randomised trials 4500"). Beside a figure in Chinese characters none does, and a
     # cell with only such figures is for extract_character_limit().
     unlabelled = [] if _CHARACTER_FIGURE.search(cell) else [
         m for m in re.finditer(r"(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)(?!,?\d)", cell)
-        if ("," in m.group(1) if worded else not re.fullmatch(r"(?:19|20)\d\d", m.group(1)))
+        if (not worded or "," in m.group(1) or len(m.group(1)) == 4)
+        and not re.fullmatch(r"(?:19|20)\d\d", m.group(1))
         and not _OTHER_UNIT.match(cell, m.end()) and about_the_manuscript(m)]
 
     # A figure stated only for a commentary, a brief report or a book review
@@ -884,7 +898,12 @@ _NOT_ABOUT_THE_AUTHORS_TEXT = re.compile(
 # The venue does not take text that an AI tool wrote, whether disclosed or not.
 _AI_TEXT_BANNED = re.compile(
     r"may not be used to (?:create, )?(?:draft|write|generate)[^.;]{0,30}\bany part|"
+    r"AI may not (?:write or draft major intellectual parts|"
+    r"generate (?:substantive content|submission content|theories, arguments))|"
+    r"should not use AI to draft the paper|AI may not write the paper in the author's place|"
+    r"may not generate data[^.;]{0,30}\bcreate academic content|"
     r"writing with (?:LLMs|large language models|generative AI)[^.;]{0,50}\bnot allowed|"
+    r"using (?:generative )?AI to (?:author|write) (?:articles|original text) is not permitted|"
     r"prohibited:[^.]{0,120}\b(?:producing written text|write main text)|"
     r"(?<!not )AI must not generate text\b|"
     r"(?:does not allow|prohibits) (?:the use of|using) AI to create article content|"
@@ -902,6 +921,12 @@ _AI_TEXT_LIMITED = re.compile(
     r"(?:without|not) (?:rigorous|proper) revision|without rigorous|unrevised AI|raw AI output|"
     r"may not be used to draft papers[^.;]{0,80}from a prompt|substantial portions of (?:the )?text|substitutive AI writing|write entire manuscripts|writing a first draft|"
     r"generating (?:primary manuscript text|manuscript sections)|AI-generated text[^.;]{0,60}not allowed unless|"
+    r"substantially written by generative AI|text is mostly made by AI|"
+    r"text, figures or images made by AI tools cannot be used without|"
+    r"In the writing, AI may only improve|may not write the whole paper|"
+    r"entirely (?:developed or )?written by (?:AI|generative AI)|"
+    r"may be used only for copyediting|allowed only for organising literature|should not be copied in full|"
+    r"should not copy generative AI output straight|AI text may not be taken over without|"
     r"text produced by AI[^.;]{0,120}unless|to write the literature review|"
     r"writing (?:the )?results or (?:discussion|interpretations)|"
     r"\b(?:only|solely) (?:to|for) (?:improv\w+|correct\w+|polish\w*) (?:the |their )?(?:language|readability|English)", re.IGNORECASE)
@@ -933,6 +958,7 @@ def _extract_ai_text_rule(content: str) -> Optional[str]:
 
 _AI_EDITING_BANNED = re.compile(
     r"not used generative AI to contribute to the content, style|"
+    r"productive phase \(writing, revising, editing\)|"
     r"forbids the use of (?:AI|artificial intelligence) in any|"
     r"tools\b[^;]{0,140}\bare not permitted in preparing submissions", re.IGNORECASE)
 

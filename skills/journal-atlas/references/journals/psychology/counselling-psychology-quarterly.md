@@ -78,7 +78,7 @@
 | **Has journal-specific AI policy?** | Yes (publisher default + may have journal overlay) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
+| **Summary** | Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -116,24 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S1553775,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 195.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 418 |
-| Counseling Practices and Supervision | 360 |
-| Counseling, Therapy, and Family Dynamics | 247 |
-| Child and Adolescent Psychosocial and Emotional Development | 147 |
-| Attachment and Relationship Dynamics | 108 |
-| Educational and Psychological Assessments | 98 |
-| Academic and Historical Perspectives in Psychology | 91 |
-| Child Therapy and Development | 70 |
-| Mental Health Treatment and Access | 58 |
-| Resilience and Mental Health | 52 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychotherapy Techniques and Applications | 44 | 44 of 195 |
+| Counseling Practices and Supervision | 19 | 19 of 195 |
+| Suicide and Self-Harm Studies | 15 | 15 of 195 |
+| Mental Health Treatment and Access | 8 | 8 of 195 |
+| LGBTQ Health, Identity, and Policy | 7 | 7 of 195 |
+| COVID-19 and Mental Health | 7 | 7 of 195 |
+| Mindfulness and Compassion Interventions | 6 | 6 of 195 |
+| Telemedicine and Telehealth Implementation | 6 | 6 of 195 |
+| Psychological Well-being and Life Satisfaction | 5 | 5 of 195 |
+| Racial and Ethnic Identity Research | 4 | 4 of 195 |
 
 ### Orientation
 
@@ -196,31 +194,31 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Taylor & Francis 出版社通用政策(未查得 CPQ 期刊專屬 AI 頁面,故視為適用但非期刊獨有)。允許生成式 AI 用於研究方法(需遵循 CONSORT-AI/TRIPOD-AI 等報告規範)、文獻回顧/統合分析、語言潤飾、Plain Language Summary。強制揭露:須聲明工具名稱與版本、確認原創性與準確性、確認已檢視工具使用條款、作者對全文完整性(含參考文獻正確性)負全責,並須保留提示詞(prompt)紀錄以備查。AI 工具不得列為作者。同源政策亦見 https://newsroom.taylorandfrancisgroup.com/expanded-guidance-on-ai-application-for-authors-editors-and-reviewers/ 。
+**AI-research finding (policy):** This is Taylor & Francis's publisher-wide policy (no AI page specific to CPQ was found, so it is treated as applicable but not unique to the journal). Generative AI is allowed in research methods (following reporting guidelines such as CONSORT-AI/TRIPOD-AI), literature review/meta-analysis, language polishing and Plain Language Summary. Mandatory disclosure: authors must state the tool name and version, confirm originality and accuracy, confirm they have reviewed the tool's terms of use, take full responsibility for the integrity of the whole text (including reference accuracy), and keep a record of prompts for reference. AI tools may not be listed as authors. The same-source policy also appears at https://newsroom.taylorandfrancisgroup.com/expanded-guidance-on-ai-application-for-authors-editors-and-reviewers/ .
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2025下半-2026)實際刊出內容顯示:量化研究(ROC curve 分析、心理計量量表驗證如 Maladaptive Daydreaming Scale-16 於越南樣本、網絡分析 network analysis)、質化研究(現象學/主題分析式的病人經驗研究,如子宮內膜異位症 CBT 質化研究、治療終止之病人經驗)、概念性/文獻回顧報告(Report 類文章,如去殖民化諮商心理學教育者實踐之概念性回顧)、實務導向的介入效果研究(大學諮商服務成效、e-learning 訓練成效)。Vol 39 Issue 1(2026)為「Decolonizing Counselling Psychology」去殖民化特輯;近期亦刊出多篇涉及文化回應督導(culturally responsive supervision)、少數群體/戰時身份定位(如以色列阿拉伯女性教育諮商師)等社會正義/多元文化取向文章,顯示編輯部目前明顯歡迎批判/去殖民/文化回應框架的投稿。
+**AI-research finding (positioning — what the journal accepts now):** Content actually published recently (second half of 2025-2026) shows: quantitative research (ROC curve analysis, psychometric scale validation such as the Maladaptive Daydreaming Scale-16 in a Vietnamese sample, network analysis), qualitative research (phenomenological/thematic analysis studies of patient experience, such as a qualitative study of CBT for endometriosis, patients' experience of treatment termination), conceptual/literature review reports (Report-type articles, such as a conceptual review of decolonizing counselling psychology educator practice), and practice-oriented intervention outcome studies (effectiveness of university counselling services, outcomes of e-learning training). Vol 39 Issue 1 (2026) is the "Decolonizing Counselling Psychology" decolonization special issue; several recent articles also take social justice/multicultural approaches involving culturally responsive supervision, identity positioning of minority groups/in wartime (such as Israeli Arab female educational counsellors), showing that the editorial office currently clearly welcomes submissions with critical/decolonial/culturally responsive framings.
 
-**AI-research finding (experiential):** 官方期刊指標頁(tandfonline about-this-journal)列出:平均投稿至首次決定 11 天、平均投稿至首次審後決定 125 天、平均接受至線上發表 8 天、接受率 21%(數據為 T&F 官方公佈,非第三方論壇一手經驗,故信號品質中等而非高)。 
+**AI-research finding (experiential):** The official journal metrics page (tandfonline about-this-journal) lists: average 11 days from submission to first decision, average 125 days from submission to first post-review decision, average 8 days from acceptance to online publication, acceptance rate 21% (data published officially by T&F, not first-hand experience from third-party forums, so signal quality is medium rather than high).
 
 **Sources cited in this pass:**
 - https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/
 - https://www.tandfonline.com/journals/ccpq20/about-this-journal (Aims and scope 官方文字)
 - https://www.tandfonline.com/journals/ccpq20/about-this-journal (Journal metrics: Speed/acceptance 區塊,擷取數字:11 days avg first decision / 125 days avg first post-review decision / 8 days avg acceptance-to-online / 21% acceptance rate)
-- https://www.tandfonline.com/toc/ccpq20/current (Vol 39 Issue 2, 2026 目錄,逐篇標題與方法類型)
+- https://www.tandfonline.com/toc/ccpq20/current (Vol 39 Issue 2, 2026 table of contents, titles and method types article by article)
 
 **Fields no evidence was found for:**
-- **ai_policy (journal-specific)**: 查無 Counselling Psychology Quarterly 或 ccpq20 頁面上獨立列出的 AI 政策;僅有 Taylor & Francis 集團通用 AI 政策頁,推定適用於本刊但未見期刊層級的額外限制或放寬聲明。
-- **preprint.source_url (journal-specific)**: 找到的是 Taylor & Francis 集團通用 preprint/green OA 政策(AOM 可上傳非商業性 preprint server,不視為重複發表),未查得 CPQ 專屬 preprint 頁面確認是否有例外。
-- **experiential.desk_reject_pct**: SciRev 查無 Counselling Psychology Quarterly 條目(搜尋與嘗試進入 scirev.org/journal/counselling-psychology-quarterly/ 均未取得資料),故桌拒率無法取得,不編造數字。
-- **experiential.reviewer_culture**: 小木虫(muchong.com)、知乎(zhihu)、fabiaoji 均搜尋不到針對本刊的具體投稿/審稿討論串;Reddit r/AskAcademia 搜尋亦零結果。無第一手審稿人風格描述來源,故此欄留空,不做主觀推論。
-- **experiential.desk_reject_pct 之外的 SciRev 質化評論**: SciRev 平台對此刊沒有使用者評論可供擷取數字,非藏匿不查,而是平台本身無資料。
+- **ai_policy (journal-specific)**: No separately listed AI policy was found for Counselling Psychology Quarterly or on the ccpq20 page; there is only the Taylor & Francis group's general AI policy page, presumed to apply to this journal, with no journal-level statement of additional restrictions or relaxations seen.
+- **preprint.source_url (journal-specific)**: What was found is the Taylor & Francis group's general preprint/green OA policy (the AOM may be uploaded to a non-commercial preprint server and is not treated as duplicate publication); no CPQ-specific preprint page was found to confirm whether there are exceptions.
+- **experiential.desk_reject_pct**: No Counselling Psychology Quarterly entry was found on SciRev (neither search nor an attempt to open scirev.org/journal/counselling-psychology-quarterly/ obtained data), so the desk rejection rate could not be obtained and no figure is made up.
+- **experiential.reviewer_culture**: 小木虫 (Muchong) (muchong.com), 知乎 (Zhihu) (zhihu) and fabiaoji searches found no specific submission/review thread on this journal; the Reddit r/AskAcademia search also had zero results. There is no first-hand source describing reviewer style, so this field is left blank, with no subjective inference.
+- **SciRev qualitative comments other than experiential.desk_reject_pct**: The SciRev platform has no user reviews of this journal to extract figures from; this is not withholding or failing to check, but the platform itself having no data.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — WebSearch 站內/相關關鍵字查詢 0 筆與本刊直接相關的投稿討論
-- 知乎 zhihu.com — 搜尋 '咨询心理学季刊'/期刊名相關關鍵字,僅命中泛用心理學 SSCI 期刊彙總文章,未見針對 Counselling Psychology Quarterly 的具體討論串;嘗試 WebFetch 其中一篇彙總文章遭 403 無法確認內文是否列出本刊審稿速度
+- 小木虫 (Muchong) muchong.com — web search on-site/related keyword queries found 0 submission discussions directly related to this journal
+- 知乎 (Zhihu) zhihu.com — searching 'Counselling Psychology Quarterly' (in Chinese)/journal name keywords matched only generic compilation articles of psychology SSCI journals, with no specific thread on Counselling Psychology Quarterly seen; an attempt to a direct page read one of the compilation articles got 403, so whether it lists this journal's review speed could not be confirmed
 - fabiaoji — WebSearch 查詢 0 相關結果
 - Reddit r/AskAcademia — WebSearch 'reddit AskAcademia "Counselling Psychology Quarterly"' 0 結果
-- SciRev — 嘗試直接進入 scirev.org/journal/counselling-psychology-quarterly/ 頁面失敗(導覽被阻擋),WebSearch 亦未返回該刊專屬 SciRev 頁面或評論數據,判定為平台無此刊資料
+- SciRev — the attempt to open the scirev.org/journal/counselling-psychology-quarterly/ page directly failed (navigation blocked), and web search returned no SciRev page or review data specific to this journal; judged that the platform has no data on it
 
 ---
 
@@ -230,7 +228,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -261,5 +259,6 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

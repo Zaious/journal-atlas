@@ -209,7 +209,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - Zhihu (知乎): searched "Canadian Journal of Philosophy 知乎 投稿" — 0 journal-specific discussion results; only a general list of philosophy journals mentioning CJP by name with no submission/review commentary.
-- 小木虫 muchong.com: searched "Canadian Journal of Philosophy 小木虫 投稿 审稿" — 0 results specific to this journal; muchong's philosophy-journal coverage appears sparse/absent for CJP.
+- 小木虫 (Muchong, muchong.com): searched "Canadian Journal of Philosophy Muchong submission review" (Chinese search terms, translated) — 0 results specific to this journal; muchong's philosophy-journal coverage appears sparse/absent for CJP.
 - Reddit r/AskAcademia (site:reddit.com search): 0 results found for this journal.
 
 ---

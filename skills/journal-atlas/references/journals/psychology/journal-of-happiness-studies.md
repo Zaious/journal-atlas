@@ -209,25 +209,25 @@ Review difficulty rated 3.8/5.0 (on the hard side), review report quality 3.1/5.
 
 **Sources cited across this entry:**
 - Editorial『Well-being in Asia』: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12365984/
-- LetPub(5 條投稿經驗存在但內文未擷取,指標數據): http://letpub.com.cn/index.php?journalid=11504&page=journalapp&view=detail
-- SciRev(9 則評論,數值:6.8 月首輪/11.6 月接受/31 天即拒/1.9 輪/2.4 份報告/難度3.8/品質3.1/整體3.4): https://scirev.org/journal/journal-of-happiness-studies/
+- LetPub (5 submission experience entries exist but their text was not retrieved; metrics data): http://letpub.com.cn/index.php?journalid=11504&page=journalapp&view=detail
+- SciRev (9 reviews, values: 6.8 months first round/11.6 months to acceptance/31 days immediate rejection/1.9 rounds/2.4 reports/difficulty 3.8/quality 3.1/overall 3.4): https://scirev.org/journal/journal-of-happiness-studies/
 - aims&scope: https://link.springer.com/journal/10902/aims-and-scope
 - https://link.springer.com/journal/10902/submission-guidelines
 - special issue CFP『Well-Being and Happiness in the Global South』: https://link.springer.com/collections/cdgecddghj
 - volumes/issues 近期文章: https://link.springer.com/journal/10902/volumes-and-issues
-- 中文彙整(經濟學稿 4 輪/15 月、寫作嚴): https://sci.justscience.cn/details.html?sci=1&id=2654
-- 小木虫 muchong(單筆完整時間軸+『送審前周期太長』評語): https://muchong.com/f-125-1
+- Chinese compilation (economics manuscript 4 rounds/15 months, strict on writing): https://sci.justscience.cn/details.html?sci=1&id=2654
+- 小木虫 (Muchong) muchong (a single complete timeline plus the comment 'the period before being sent to review is too long'): https://muchong.com/f-125-1
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.journal_specific**: 未見本刊專屬 AI 條文;採 Springer Nature 全社標準政策,故標註為 publisher-wide 而非 journal-specific
-- **experiential.desk_reject_pct**: SciRev 接受率/拒稿率欄位標示 n/a;無論壇提供百分比,僅有個別即拒案例
-- **experiential.acceptance_note(第一手接受率)**: SciRev n/a;LetPub 5 條經驗內文無法擷取;無公開第一手接受率數字
+- **ai_policy.journal_specific**: no AI clause specific to this journal was found; Springer Nature's standard publisher-wide policy applies, so it is marked publisher-wide rather than journal-specific
+- **experiential.desk_reject_pct**: the SciRev acceptance/rejection rate fields are marked n/a; no forum provides a percentage, only individual cases of immediate rejection
+- **experiential.acceptance_note (first-hand acceptance rate)**: SciRev n/a; the text of the 5 LetPub experience entries could not be retrieved; no public first-hand acceptance rate figure
 - **experiential.reddit**: r/AskAcademia 針對本刊 0 則相關討論
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com:命中 1 筆完整審稿時間軸(2/24投稿→7/6拒)+評語『送審前周期太長,進審後很快』
-- fabiaoji/LetPub:存在 5 條投稿經驗但內文未能擷取,僅取得 IF (figure not copied) / CiteScore 7.10 / 心理學2區 Q1 等指標
-- 知乎 zhihu:無直接主題串;經由中文彙整站得經濟學稿件 4 輪/15 月與『寫作把關嚴』之敘述
+- 小木虫 (Muchong) muchong.com: matched 1 complete review timeline (submitted 2/24 → rejected 7/6) plus the comment 'the period before being sent to review is too long, very fast once in review'
+- fabiaoji/LetPub: 5 submission experience entries exist but their text could not be retrieved; only metrics such as IF (figure not copied) / CiteScore 7.10 / Psychology Zone 2 Q1 were obtained
+- 知乎 (Zhihu) zhihu: no thread directly on the topic; a Chinese compilation site gave the account of an economics manuscript with 4 rounds/15 months and 'strict gatekeeping on writing'
 - Reddit r/AskAcademia:針對本刊 0 則相關討論(0 results)
 
 ---

@@ -201,19 +201,19 @@
 - https://www.ifabiao.com/sci/00223611/94.html
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific clause)**: JPL 投稿指南頁僅連結到 Springer 集團通用 AI 政策,未見期刊自訂細則;故標記為套用集團政策而非期刊專屬第一手來源。
-- **positioning.accepts_now (近期實際文章清單)**: Springer 的 volumes-and-issues 頁面對未登入請求觸發 303 重導向到登入牆(idp.springer.com),無法取得 2024-2026 實際發表文章標題清單,僅能以官方 aims&scope 頁面推論收稿範圍,未經近期發表案例驗證。
-- **positioning.framing_required**: 未找到任何現行 special issue CFP 或編輯來信要求特定 framing 的公開資訊,留空。
-- **experiential.desk_reject_pct**: SciRev 僅 1 筆評論且未提供退稿率數據；小木虫/知乎/PTT 等中文論壇搜尋無相關期刊專屬討論串,無法交叉驗證,故留空而非套用其他哲學期刊的常見數字。
-- **experiential.reviewer_culture**: Reddit r/AskAcademia 搜尋「Journal of Philosophical Logic」無任何結果；中文小木虫/知乎搜尋僅返回投稿代辦網站的制式介紹頁,未見任何作者第一手審稿人風格描述,故留空,不套用『哲學界普遍嚴謹/analytic』等泛泛敘述。
+- **ai_policy (journal-specific clause)**: The JPL submission guidelines page only links to the Springer group's generic AI policy, with no journal-defined rules seen; it is therefore marked as applying group policy rather than a journal-specific first-hand source.
+- **positioning.accepts_now (actual recent article list)**: Springer's volumes-and-issues page triggers a 303 redirect to a login wall (idp.springer.com) for requests not logged in, so a list of titles of articles actually published in 2024-2026 could not be obtained; the scope of accepted work can only be inferred from the official aims&scope page, not verified against recent published cases.
+- **positioning.framing_required**: No public information was found on any current special issue CFP or editorial letter requiring a particular framing; left blank.
+- **experiential.desk_reject_pct**: SciRev has only 1 review and provides no rejection rate data; searches of Chinese forums such as 小木虫 (Muchong)/知乎 (Zhihu)/PTT found no thread specific to the journal, so cross-verification is impossible; it is left blank rather than applying common figures from other philosophy journals.
+- **experiential.reviewer_culture**: A Reddit r/AskAcademia search for "Journal of Philosophical Logic" gave no results; Chinese 小木虫 (Muchong)/知乎 (Zhihu) searches returned only boilerplate introduction pages from submission agency sites, with no first-hand author description of reviewer style seen, so it is left blank, without applying vague statements such as 'philosophy is generally rigorous/analytic'.
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org): 找到 1 筆使用者評論,含審稿輪數/時間與滿意度評分
-- 小木虫 muchong.com: 站內搜尋無 Journal of Philosophical Logic 專屬討論結果(僅返回無關頁面),0 手資料
-- 知乎 zhihu.com: 搜尋僅命中投稿代辦網站(愛發表 ifabiao.com 等)的制式期刊介紹頁,非真實作者第一手經驗,判定為低信度來源
-- fabiaoji/愛發表 ifabiao.com: 找到期刊投稿要求制式頁面(格式、頁數、相似度等),但無審稿時間/退稿率/審稿人風格等經驗性資訊
+- SciRev (scirev.org): found 1 user review, with number of review rounds/time and satisfaction ratings
+- 小木虫 (Muchong, muchong.com): the on-site search had no discussion result specific to Journal of Philosophical Logic (only irrelevant pages returned), 0 first-hand material
+- 知乎 (Zhihu, zhihu.com): the search matched only boilerplate journal introduction pages from submission agency sites (愛發表 ifabiao.com etc.), not real first-hand author experience; judged a low-confidence source
+- fabiaoji/愛發表 ifabiao.com: found a boilerplate page of the journal's submission requirements (format, page count, similarity score, etc.), but no experiential information such as review time/rejection rate/reviewer style
 - Reddit r/AskAcademia: 搜尋「Journal of Philosophical Logic」+ review experience,0 結果
-- Philosophers' Cocoon (哲學界部落格社群,補充英文管道): 找到 1 則關於快速 R&R 轉圜時間(2-3週)的討論串引用
+- Philosophers' Cocoon (philosophy blog community, supplementing English channels): found 1 thread citation about a quick R&R turnaround time (2-3 weeks)
 
 ---
 

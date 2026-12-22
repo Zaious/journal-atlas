@@ -202,14 +202,14 @@
 - publisher self-report: https://ojs.lib.uwo.ca/index.php/fpq/information/readers
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate / ai_policy.leniency_1_5**: 期刊為小型大學圖書館自營 OJS 刊物，Submissions/About/Information for Authors 三頁皆未提及 AI 或生成式 AI 使用規範，也查無獨立政策頁或聲明；沒有一手來源可引，故留空而非套用產業通用假設。
-- **preprint.allowed**: 官方頁面（About、Submissions、Information for Authors）均未提及預印本(preprint)政策，也未查到第三方（如 Sherpa Romeo）條目；無一手來源，留空。
-- **experiential.reviewer_culture**: 查無 SciRev 該刊條目、查無 Reddit r/AskAcademia 討論串、查無小木虫/知乎/發表吧任何提及此刊的一手心得帖；唯一可信的評閱文化相關資訊是期刊官方 Information for Readers 頁自我揭露的統計數字（見 review_time_months/desk_reject_pct 來源），但那是量化數據非質化評閱文化敘述，因此質化 reviewer_culture 欄位留空，不臆測『審稿友善/嚴苛』等敘事。
+- **ai_policy.gate / ai_policy.leniency_1_5**: The journal is a small OJS publication run by a university library; none of its Submissions/About/Information for Authors pages mentions rules on the use of AI or generative AI, and no separate policy page or statement was found; there is no first-hand source to cite, so it is left blank rather than applying a general industry assumption.
+- **preprint.allowed**: The official pages (About, Submissions, Information for Authors) do not mention a preprint policy, and no third-party (such as Sherpa Romeo) entry was found; no first-hand source, left blank.
+- **experiential.reviewer_culture**: No SciRev entry for this journal, no Reddit r/AskAcademia thread, and no first-hand experience post on 小木虫 (Muchong)/知乎 (Zhihu)/發表吧 (fabiaoji) mentioning this journal was found; the only credible information related to review culture is the statistics the journal discloses itself on its official Information for Readers page (see the sources of review_time_months/desk_reject_pct), but that is quantitative data rather than a qualitative account of review culture, so the qualitative reviewer_culture field is left blank, and no narrative such as 'reviewer-friendly/harsh' is speculated.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com: 0 results for "Feminist Philosophy Quarterly" — 站台聚焦理工科不涉哲學期刊
+- 小木虫 (Muchong, muchong.com): 0 results for "Feminist Philosophy Quarterly" — the site focuses on science and engineering and does not cover philosophy journals
 - 發表吧 fabiaoji: 0 results — 未見任何提及
-- 知乎 zhihu.com: 0 results directly on FPQ — 搜尋僅命中泛女性主義理論科普文，與投稿/審稿經驗無關
+- 知乎 (Zhihu, zhihu.com): 0 results directly on FPQ — the search matched only general popular articles on feminist theory, unrelated to submission/review experience
 - Reddit r/AskAcademia (via web search): 0 results — 未見討論串
 
 ---

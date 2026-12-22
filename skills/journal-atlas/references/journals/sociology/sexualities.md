@@ -121,24 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:1363-4607), retrieved 2026-12-22).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S46109600,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 357.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Gender and Feminist Studies | 1767 |
-| LGBTQ Health, Identity, and Policy | 797 |
-| Gender, Sexuality, and Education | 729 |
-| Gender, Feminism, and Media | 266 |
-| African Sexualities and LGBTQ+ Issues | 193 |
-| Sex work and related issues | 153 |
-| Sexuality, Behavior, and Technology | 148 |
-| Marriage and Sexual Relationships | 125 |
-| Feminist Theory and Gender Studies | 96 |
-| HIV, Drug Use, Sexual Risk | 59 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Gender and Feminist Studies | 141 | 141 of 357 |
+| LGBTQ Health, Identity, and Policy | 40 | 40 of 357 |
+| Sex work and related issues | 23 | 23 of 357 |
+| Gender, Feminism, and Media | 19 | 19 of 357 |
+| Marriage and Sexual Relationships | 18 | 18 of 357 |
+| Gender, Sexuality, and Education | 14 | 14 of 357 |
+| Sexual Assault and Victimization Studies | 11 | 11 of 357 |
+| African Sexualities and LGBTQ+ Issues | 11 | 11 of 357 |
+| Sexuality, Behavior, and Technology | 10 | 10 of 357 |
+| HIV, Drug Use, Sexual Risk | 5 | 5 of 357 |
 
 ### Orientation
 
@@ -227,5 +225,5 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

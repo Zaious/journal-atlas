@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S110204754,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 430.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 1737 |
-| Child and Adolescent Psychosocial and Emotional Development | 1069 |
-| Posttraumatic Stress Disorder Research | 573 |
-| Mental Health Research Topics | 549 |
-| Obsessive-Compulsive Spectrum Disorders | 424 |
-| Psychosomatic Disorders and Their Treatments | 256 |
-| Child Abuse and Trauma | 234 |
-| Perfectionism, Procrastination, Anxiety Studies | 200 |
-| Diverse Scientific and Economic Studies | 191 |
-| Migration, Health and Trauma | 185 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 149 | 149 of 430 |
+| Posttraumatic Stress Disorder Research | 107 | 107 of 430 |
+| Obsessive-Compulsive Spectrum Disorders | 25 | 25 of 430 |
+| COVID-19 and Mental Health | 21 | 21 of 430 |
+| Digital Mental Health Interventions | 20 | 20 of 430 |
+| Child and Adolescent Psychosocial and Emotional Development | 15 | 15 of 430 |
+| Sleep and related disorders | 9 | 9 of 430 |
+| Climate Change Communication and Perception | 8 | 8 of 430 |
+| Maternal Mental Health During Pregnancy and Postpartum | 6 | 6 of 430 |
+| Mental Health Research Topics | 6 | 6 of 430 |
 
 ### Orientation
 
@@ -208,24 +208,24 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://scirev.org/journal/journal-of-anxiety-disorders/ (僅 3 筆回報:首輪 2.0 個月、總處理 2.7 個月、審稿報告品質 4.3/5、整體處理評分 4.3/5、審稿意見難度 3.0/5、平均 1.7 輪;無接受率/退稿率數字)
-- https://www.letpub.com.cn/index.php?journalid=11453&page=journalapp&view=detail (LetPub 綜合評分 7.6/10,50 人評分;IF (figure not copied),Q1;中國作者發文量可觀,但審稿週期/退稿率欄位無具體數值填寫)
-- https://www.sciencedirect.com/journal/journal-of-anxiety-disorders (經搜尋引擎快取摘要取得 aims & scope 文字,直接 WebFetch 遭 403)
-- https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/about/call-for-papers (嘗試查詢當期 CFP,WebFetch 403,未能確認具體徵稿主題與截稿日)
+- https://scirev.org/journal/journal-of-anxiety-disorders/ (only 3 reports: first round 2.0 months, total handling 2.7 months, review report quality 4.3/5, overall handling score 4.3/5, difficulty of review comments 3.0/5, average 1.7 rounds; no acceptance/rejection rate figures)
+- https://www.letpub.com.cn/index.php?journalid=11453&page=journalapp&view=detail (LetPub overall score 7.6/10, rated by 50 people; IF (figure not copied), Q1; considerable output by Chinese authors, but no specific values entered in the review time/rejection rate fields)
+- https://www.sciencedirect.com/journal/journal-of-anxiety-disorders (aims & scope text obtained via search engine cached summary, direct direct page read got 403)
+- https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/about/call-for-papers (tried to query current CFPs, direct page read 403, specific call themes and deadlines could not be confirmed)
 - https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/publish/guide-for-authors
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev(n=3 reviews)與 LetPub 皆未公布數字,搜尋未見任何論壇(小木虫/知乎/Reddit AskAcademia)有具體退稿率或桌拒率討論,故留空而非套用通用估計值。
-- **experiential.reviewer_culture**: 僅有 1 則 SciRev 質化留言,內容過於單薄(1 篇經驗)不足以歸納「審稿人文化」此類主觀敘事;小木虫/知乎搜尋僅找到期刊介紹類文章(影響因子、分區),未見具體审稿人風格/態度的第一手討論串,故不編造敘事,留空。
-- **positioning.accepts_now (JAD 本刊近期文章實例)**: ScienceDirect 期刊首頁與 Call for Papers 頁皆回傳 403,無法直接列出 JAD 本刊 2024-2026 實際刊登文章標題清單以佐證「現在真正接受什麼」,僅能以鄰近期刊(JMIR、Frontiers)的同主題熱度做間接推論,已在 accepts_now 欄位註明此限制。
+- **experiential.desk_reject_pct**: Neither SciRev (n=3 reviews) nor LetPub publishes a figure, and the search saw no specific discussion of rejection or desk rejection rate on any forum (小木虫 (Muchong)/知乎 (Zhihu)/Reddit AskAcademia), so left blank rather than applying a generic estimate.
+- **experiential.reviewer_culture**: There is only 1 qualitative SciRev comment, too thin (1 experience) to generalize a subjective narrative such as 'reviewer culture'; 小木虫 (Muchong)/知乎 (Zhihu) searches found only journal introduction articles (impact factor, quartile), with no specific first-hand thread on reviewer style/attitude seen, so no narrative is made up and it is left blank.
+- **positioning.accepts_now (examples of recent JAD articles)**: The ScienceDirect journal home page and Call for Papers page both returned 403, so a list of titles actually published by JAD in 2024-2026 could not be listed directly to support 'what is really accepted now'; only an indirect inference from the popularity of the same topics in neighboring journals (JMIR, Frontiers) can be made, and this limitation is noted in the accepts_now field.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 直接站內搜尋未取得結果;透過 Google 搜尋 "小木虫 Journal of Anxiety Disorders 审稿" 僅回傳 LetPub/爱科学/云杂志等期刊介紹類站點(IF、分區、自引率),未見小木虫論壇原始帖文或具體審稿週期討論串。
-- 知乎 zhihu — 搜尋 "知乎 Journal of Anxiety Disorders 投稿" 僅回傳期刊介紹類文章(SSCI 期刊清單、影響因子變化),未見針對本刊審稿經驗的知乎專欄或問答帖。
-- fabiaoji — 未執行到有效搜尋(工具搜尋未回傳 fabiaoji.net 專屬結果,列為 0 results)。
-- Reddit r/AskAcademia — 搜尋 "reddit AskAcademia Journal of Anxiety Disorders review" 僅回傳 Wikipedia 與臨床研究論文連結,0 筆 Reddit 討論結果。
-- LetPub — 有效取得:綜合評分 7.6/10(50人評分)、IF (figure not copied) Q1、中國作者發文量顯著,但審稿速度/錄用比例欄位本身未填具體數字(視為部分信號)。
-- SciRev — 有效取得:n=3 篇審稿人回報,首輪 2.0 個月、總處理 2.7 個月、品質評分 4.3/5,含 1 則質化留言。
+- 小木虫 (Muchong) muchong.com — direct on-site search obtained no results; a Google search "Muchong Journal of Anxiety Disorders review" returned only journal introduction sites such as LetPub/爱科学/云杂志 (IF, quartile, self-citation rate), with no original Muchong forum post or specific review time thread seen.
+- 知乎 (Zhihu) zhihu — the search "Zhihu Journal of Anxiety Disorders submission" returned only journal introduction articles (SSCI journal lists, impact factor changes), with no Zhihu column or Q&A post on review experience with this journal seen.
+- fabiaoji — no effective search was carried out (the tool search returned no results specific to fabiaoji.net, listed as 0 results).
+- Reddit r/AskAcademia — the search "reddit AskAcademia Journal of Anxiety Disorders review" returned only Wikipedia and clinical research paper links, 0 Reddit discussion results.
+- LetPub — effectively obtained: overall score 7.6/10 (rated by 50 people), IF (figure not copied) Q1, notable output by Chinese authors, but the review speed/acceptance proportion fields themselves have no specific figures (treated as a partial signal).
+- SciRev — effectively obtained: n=3 reviewer reports, first round 2.0 months, total handling 2.7 months, quality score 4.3/5, including 1 qualitative comment.
 
 ---
 

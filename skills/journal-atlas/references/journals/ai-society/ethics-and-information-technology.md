@@ -290,7 +290,7 @@
 - SciRev: 0 reviews (https://scirev.org/journal/ethics-and-information-technology/, retrieved 2026-11-23).
 - APA Journal Survey (https://apasurvey.philx.org/journals/327): 13 rows from 2009 to 2023, acceptance rate 38.46%, average response time 5.1 months, average publication time 4 months, average 2 reviewers; the page's own comment-quality figure (76.92%) conflicts with the absence of any comment text on the rows, so the page data may be incomplete.
 - LetPub: 2 user reviews, verified 2026-12-16 at https://www.letpub.com/journal-selector/journal/12654; average peer review field empty, no outcome in either report (both status N/A; see Review Cycle Time).
-- 小木虫 (muchong) and 知乎: a search for the journal name with 投稿, 审稿周期, 经验 returned 0 posts about this journal; it returned journal-information sites only.
+- Muchong (小木虫) and Zhihu (知乎): a search for the journal name with submission, review time, experience (Chinese terms) returned 0 posts about this journal; it returned journal-information sites only.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: a search for submission and review experience returned 0 relevant threads.
 

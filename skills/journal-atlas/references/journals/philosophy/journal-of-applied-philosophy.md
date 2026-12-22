@@ -271,7 +271,7 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 - OpenAlex `works` keyword counts: the free daily budget was exhausted, so Crossref replaced them.
 
 **Cross-language and forum checks performed (2026-11-23):**
-- 小木虫 / 知乎 / fabiaoji / LetPub: one Chinese-language web search for the journal name plus 投稿 / 审稿 / 周期 / 经验 returned only aggregator pages (iikx.com, researcher.life) with an empty "experience" section and turnaround figures belonging to a different journal (Journal of the History of Philosophy); 0 first-hand posts. The earlier pass also recorded 0 results on 小木虫, 知乎, fabiaoji and Reddit.
+- 小木虫 (Muchong) / 知乎 (Zhihu) / fabiaoji / LetPub: one Chinese-language web search for the journal name plus submission / review / cycle / experience (Chinese search terms, translated) returned only aggregator pages (iikx.com, researcher.life) with an empty "experience" section and turnaround figures belonging to a different journal (Journal of the History of Philosophy); 0 first-hand posts. The earlier pass also recorded 0 results on 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji and Reddit.
 - Reddit / Daily Nous / PhilJobs: one search returned general philosophy-journal threads and none about this journal; 0 posts.
 - SciRev: journal page and reviews page read; 0 reviews.
 

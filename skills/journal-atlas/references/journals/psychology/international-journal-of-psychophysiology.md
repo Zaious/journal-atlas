@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S129135363,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 696.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural and Behavioral Psychology Studies | 1910 |
-| EEG and Brain-Computer Interfaces | 1762 |
-| Neural dynamics and brain function | 1389 |
-| Functional Brain Connectivity Studies | 966 |
-| Heart Rate Variability and Autonomic Control | 860 |
-| Neuroscience and Music Perception | 652 |
-| Human auditory perception and evaluation | 535 |
-| Diverse Scientific and Economic Studies | 524 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 521 |
-| Mental Health Research Topics | 521 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Neural and Behavioral Psychology Studies | 101 | 101 of 696 |
+| Heart Rate Variability and Autonomic Control | 68 | 68 of 696 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 28 | 28 of 696 |
+| Neural dynamics and brain function | 22 | 22 of 696 |
+| Face Recognition and Perception | 21 | 21 of 696 |
+| Neuroscience and Music Perception | 18 | 18 of 696 |
+| Stress Responses and Cortisol | 17 | 17 of 696 |
+| Transcranial Magnetic Stimulation Studies | 17 | 17 of 696 |
+| Memory and Neural Mechanisms | 15 | 15 of 696 |
+| Neurobiology of Language and Bilingualism | 14 | 14 of 696 |
 
 ### Orientation
 

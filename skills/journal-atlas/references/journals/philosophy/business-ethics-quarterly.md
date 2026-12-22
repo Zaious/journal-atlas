@@ -201,17 +201,17 @@ A single recent SciRev review reflects a negative experience: one reviewer's rep
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (期刊專屬版本)**: BEQ 官方 Author Instructions 與 Publishing Ethics 頁面均未提及 AI/生成式AI/ChatGPT 專屬規定；僅能引用 Cambridge University Press 出版社層級2023年通則政策，非BEQ客製，故標記為弱訊號而非留白，但特此註明來源層級落差。
-- **desk_reject_pct**: SciRev、LetPub、fabiaoji、小木虫、知乎搜尋均未見具體退稿率或桌拒比例數字，無任何一手來源提供此數據。
-- **acceptance_note**: 未查得任何中英文論壇(LetPub 0則投稿經驗分享、fabiaoji無經驗數據、Reddit r/AskAcademia無討論串)提及BEQ具體接受/決策細節或作者第一手敘述，故留空。
-- **reviewer_culture (中文來源)**: 小木虫搜尋僅返回泛用SCI分區/影響因子頁面，無論壇討論串；LetPub「同領域作者分享投稿經驗」欄位明確顯示『共0條』，fabiaoji頁面同樣無投稿經驗敘述；知乎搜尋亦未見BEQ專屬審稿討論(僅Journal of Business Ethics相關內容，為不同期刊)。跨語言查證確認中文社群對此期刊討論量極低。
+- **ai_policy (journal-specific version)**: Neither BEQ's official Author Instructions nor its Publishing Ethics page mentions any specific rule on AI/generative AI/ChatGPT; only Cambridge University Press's 2023 publisher-wide policy can be cited, not one tailored to BEQ, so it is marked as a weak signal rather than left blank, with this note on the difference in source level.
+- **desk_reject_pct**: Searches of SciRev, LetPub, fabiaoji, 小木虫 (Muchong), and 知乎 (Zhihu) showed no specific rejection rate or desk rejection proportion; no first-hand source provides this figure.
+- **acceptance_note**: No mention was found on any Chinese or English forum (LetPub 0 shared submission experiences, fabiaoji no experience data, Reddit r/AskAcademia no thread) of specific BEQ acceptance/decision details or a first-hand author account, so it is left blank.
+- **reviewer_culture (Chinese sources)**: A 小木虫 (Muchong) search returned only generic SCI ranking-tier / impact factor pages, with no forum thread; LetPub's 'submission experience shared by authors in the same field' field clearly shows '0 entries', and the fabiaoji page likewise has no account of submission experience; a 知乎 (Zhihu) search also showed no BEQ-specific review discussion (only content related to Journal of Business Ethics, a different journal). The cross-language check confirms that the Chinese community discusses this journal very little.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「Business Ethics Quarterly 小木虫 投稿」僅返回SCI分區資訊網站(deeredit.com等)及一則不相關的2013年財經類期刊諮詢帖，未見BEQ專屬投稿討論串，實質0結果
-- 知乎 zhihu.com — 搜尋「Business Ethics Quarterly 审稿 知乎」未返回任何知乎專欄或問答直接討論BEQ審稿經驗，僅一則討論Journal of Business Ethics(不同期刊)的知乎專欄，BEQ本身0結果
-- fabiaoji (fabiao.com.cn) — 頁面存在但僅列出影響因子數字(未轉錄)及一篇近期發表紀錄，無審稿週期/退稿率/作者經驗分享內容
-- LetPub letpub.com.cn — 期刊詳情頁明確顯示「同領域作者分享投稿經驗：共0條」，屬誠實0結果
-- Reddit r/AskAcademia — 搜尋未找到任何具名討論BEQ審稿或投稿經驗的貼文，搜尋引擎僅返回維基百科及Cambridge官方頁面，0結果
+- 小木虫 (Muchong, muchong.com) — the search "Business Ethics Quarterly Muchong submission" (Chinese search terms, translated) returned only SCI ranking-tier information sites (deeredit.com etc.) and one unrelated 2013 post asking about finance/economics journals; no BEQ-specific submission thread was seen, effectively 0 results
+- 知乎 (Zhihu, zhihu.com) — the search "Business Ethics Quarterly review Zhihu" (Chinese search terms, translated) returned no Zhihu column or Q&A directly discussing review experience at BEQ, only one Zhihu column discussing Journal of Business Ethics (a different journal); 0 results for BEQ itself
+- fabiaoji (fabiao.com.cn) — the page exists but lists only impact factor figures (not transcribed) and one recent publication record, with no review time / rejection rate / author experience content
+- LetPub (letpub.com.cn) — the journal details page clearly shows "submission experiences shared by authors in the same field: 0 in total" (translated), an honest 0 result
+- Reddit r/AskAcademia — the search found no post discussing review or submission experience at BEQ by name; the search engine returned only Wikipedia and official Cambridge pages, 0 results
 
 ---
 

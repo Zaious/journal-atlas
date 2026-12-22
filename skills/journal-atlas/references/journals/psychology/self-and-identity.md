@@ -79,7 +79,7 @@
 | **Has journal-specific AI policy?** | Not determinable. The T&F AI policy says "some journals may not allow use of Generative AI tools beyond language improvement" and tells authors to read the journal's "Instructions for authors"; that page is unreadable, so a journal-specific rule could exist (unreadable: https://www.tandfonline.com/journals/psai20/about-this-journal , 403). |
 | **Explicit permission gate?** | No — disclosure-based under the publisher policy. |
 | **Leniency (1-5)** | 3 (my judgment from the publisher rules below; a stricter journal rule cannot be excluded). |
-| **Summary** | Taylor & Francis AI policy, read live 2026-11-23: supported uses include idea generation and exploration, copyediting, language improvement and translation, literature classification and coding assistance; authors must include a disclosure statement with the tool's full name and version, how it was used and why; generative AI tools cannot be listed as authors; submissions must not use AI to replace core author responsibilities (uncorrected text or code generation, synthetic data replacing missing data, inaccurate content). AI may assist research data visualizations and conceptual illustrations, but must not be used to create or manipulate research outputs such as results or diagnostic images. |
+| **Summary** | Taylor & Francis AI policy, read live 2026-11-23: supported uses include idea generation and exploration, copyediting, language improvement and translation, literature classification and coding assistance; authors must include a disclosure statement with the tool's full name and version, how it was used and why; generative AI tools cannot be listed as authors; submissions must not use AI to replace core author responsibilities (uncorrected text or code generation, synthetic data replacing missing data, inaccurate content). AI may assist research data visualizations and conceptual illustrations, but must not be used to create or manipulate research outputs such as results or diagnostic images. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -280,6 +280,7 @@ Each line names the recorded fact it rests on.
 - Listing an AI tool as an author: Taylor & Francis policy says generative AI tools must not be listed as authors (Policies > AI Policy).
 - AI used to create or manipulate research results or diagnostic images: not permitted by the T&F policy (Policies > AI Policy).
 - Submission-level hard limits (word, abstract, reference, anonymization rules) are not recorded: the instructions page was unreadable (Format). Check the live instructions page before relying on this entry for formatting.
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -330,3 +331,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

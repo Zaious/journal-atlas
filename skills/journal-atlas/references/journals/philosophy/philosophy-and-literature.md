@@ -204,17 +204,17 @@
 - https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate / leniency**: 找不到 Philosophy and Literature 期刊層級專屬 AI 政策頁面(press.jhu.edu 對 WebFetch 回傳 403,只能靠搜尋引擎摘要間接取得出版社通用政策文字,非直接讀取原文核實);目前引用的是 Johns Hopkins University Press 出版社層級 2023 通用政策,不確定是否有本刊專屬加註。
-- **peer_review.type**: 期刊網頁文字描述的是主編主導、視情況諮詢編委的審查流程,未見『peer review』『double-blind』等正式字眼的明確宣告,故標記為『編輯主導式審查』而非標準雙盲外審,但無法100%確認是否另有未公開的外部審稿人制度。
-- **preprint.allowed**: 搜尋未能找到本刊或 Hopkins Press 對 Philosophy and Literature 的預印本(preprint)政策說明,無第一手來源,故留白。
-- **experiential.review_time_months / desk_reject_pct / reviewer_culture**: SciRev.org 該刊頁面明確顯示『尚無使用者提交評論』(0 reviews, review duration/desk reject/quality rating 均為 n/a)。Reddit r/AskAcademia 搜尋未找到任何提及本刊的討論。小木虫、知乎、fabiaoji 等中文學術社群搜尋亦無任何提及本刊的第一手投稿經驗(此刊屬純英美人文哲學/文學期刊,非中文學界常見投稿目標,查證顯示 0 筆相關結果而非查證失敗)。故此三欄位誠實留白。
+- **ai_policy.gate / leniency**: No journal-level AI policy page specific to Philosophy and Literature was found (press.jhu.edu returned 403 to a direct page read, so the publisher's generic policy text could only be obtained indirectly through search engine summaries, not verified by reading the original directly); what is currently cited is Johns Hopkins University Press's publisher-level 2023 generic policy, and it is uncertain whether there is a journal-specific addition.
+- **peer_review.type**: The journal web page text describes a review process led by the editor in chief, consulting the editorial board as appropriate, with no explicit declaration using formal wording such as 'peer review' or 'double-blind', so it is marked as 'editor-led review' rather than standard double-blind external review, but it cannot be confirmed 100% whether there is an unpublicised external reviewer system.
+- **preprint.allowed**: The search did not find any statement of a preprint policy for Philosophy and Literature from the journal or Hopkins Press; there is no first-hand source, so it is left blank.
+- **experiential.review_time_months / desk_reject_pct / reviewer_culture**: The SciRev.org page for this journal clearly shows 'no user-submitted reviews yet' (0 reviews, review duration/desk reject/quality rating all n/a). A Reddit r/AskAcademia search found no discussion mentioning this journal. Searches of Chinese academic communities such as 小木虫 (Muchong), 知乎 (Zhihu), and fabiaoji also showed no first-hand submission experience mentioning it (this is a purely Anglo-American humanities philosophy/literature journal, not a common submission target in Chinese academia; checking showed 0 relevant results rather than a failed check). These three fields are therefore honestly left blank.
 
 **Cross-language checks performed (mandatory per methodology):**
-- muchong.com (小木虫) — 站內搜尋「Philosophy and Literature」無相關討論結果
-- zhihu.com (知乎) — 搜尋「Philosophy and Literature 期刊 投稿」未見任何專門討論本刊的文章或問答,僅有泛用投稿平台/CSSCI核心期刊列表等不相關內容
-- fabiaoji — 搜尋未直接命中本刊頁面或討論
+- muchong.com (小木虫) — the on-site search for "Philosophy and Literature" had no relevant discussion result
+- zhihu.com (知乎) — the search "Philosophy and Literature journal submission" (Chinese search terms, translated) showed no article or Q&A specifically discussing this journal, only irrelevant content such as generic submission platforms / CSSCI core journal lists
+- fabiaoji — the search did not directly match a page or discussion for this journal
 - Reddit r/AskAcademia — 搜尋「philosophy and literature journal review time」無相關討論串
-- SciRev.org — 本刊頁面存在但顯示 0 reviews,duration/desk-reject/quality 均為 n/a(已直接 WebFetch 確認)
+- SciRev.org — the journal page exists but shows 0 reviews, duration/desk-reject/quality all n/a (confirmed by direct direct page read)
 
 ---
 

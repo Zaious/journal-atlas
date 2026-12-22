@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes, one rule of its own on references, beside the ACM policy |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (ACM Policy on Authorship): AI may be used to help write a submission, and ACM no longer requires disclosure of that writing help; AI used in conducting the research must be described in the methods; AI tools cannot be listed as authors. TOCE adds its own rule: authors must check that every reference exists, and a paper citing a non-existent reference is unsubmitted. ([ACM policy](https://www.acm.org/publications/policies/new-acm-policy-on-authorship); [TOCE guidelines](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
+| **Summary** | TOCE's own rule: authors must check that every reference exists, and a paper citing a non-existent reference is unsubmitted ([TOCE guidelines](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-18). Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -208,7 +208,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- http://www.letpub.com.cn/index.php?journalid=9929&page=journalapp&view=detail (0 網友分享經驗，審稿速度/錄用比例欄位皆空)
+- http://www.letpub.com.cn/index.php?journalid=9929&page=journalapp&view=detail (0 user-shared experiences, the review speed/acceptance ratio fields are both empty)
 - https://arxiv.org/pdf/2510.04443
 - https://arxiv.org/pdf/2511.15768
 - https://arxiv.org/pdf/2604.03256
@@ -217,18 +217,18 @@
 - https://www.acm.org/publications/policies/new-acm-policy-on-authorship
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (TOCE-specific policy text)**: dl.acm.org/journal/toce/author-guidelines 回傳 HTTP 403，無法直接讀取期刊專屬 AI 政策文字；改用 ACM 出版商層級 Policy on Authorship 作為適用政策，並以無法獨立驗證原文連結的 WebSearch 摘要補充 TOCE 對虛構引用問題的提醒
-- **experiential.review_time_months**: SciRev 該刊 0 筆審稿紀錄；letpub.com.cn 該刊頁面亦為 0 條網友分享；WebSearch 曾出現兩組互相矛盾的審稿天數（9天/64天/82天 vs 6天/44天/54天），且都無法回溯到可獨立驗證的原始頁面或具名作者，判定不可信，故留空
-- **experiential.desk_reject_pct**: 所有查詢管道（SciRev、letpub、小木虫、知乎、Reddit AskAcademia）均無任何一手退稿率數據
-- **experiential.acceptance_note**: letpub.com.cn 該刊「網友投稿經驗」區塊確認為 0 條；曾有 WebSearch 摘要聲稱『過審相對不難』但無法回溯至可查證原文或具名作者，可信度過低不採用
-- **experiential.reviewer_culture**: 小木虫、知乎、Reddit r/AskAcademia 搜尋均未命中針對本刊審稿人風格/文化的具體一手討論串
+- **ai_policy (TOCE-specific policy text)**: dl.acm.org/journal/toce/author-guidelines returned HTTP 403, so the journal-specific AI policy text could not be read directly; ACM's publisher-level Policy on Authorship is used instead as the applicable policy, supplemented on TOCE's reminder about fabricated citations by a web search summary whose original link could not be independently verified
+- **experiential.review_time_months**: SciRev has 0 review records for this journal; the letpub.com.cn page for this journal also has 0 user accounts; web search once showed two mutually contradictory sets of review day counts (9 days/64 days/82 days vs 6 days/44 days/54 days), neither traceable to an independently verifiable original page or named author, judged not credible, so left blank
+- **experiential.desk_reject_pct**: none of the query channels (SciRev, letpub, Muchong 小木虫, Zhihu 知乎, Reddit AskAcademia) had any first-hand rejection rate data
+- **experiential.acceptance_note**: the 'user submission experience' section for this journal on letpub.com.cn was confirmed to have 0 entries; a web search summary once claimed 'getting through review is relatively not hard' but it could not be traced to a verifiable original or named author, too low in credibility to adopt
+- **experiential.reviewer_culture**: searches of Muchong (小木虫), Zhihu (知乎) and Reddit r/AskAcademia matched no specific first-hand thread about this journal's reviewer style/culture
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋未命中 TOCE 專屬討論頁（唯一命中的期刊點評頁是同名前綴的 ACM Trans. on Multimedia Computing），對 TOCE 本身為 0 條可用一手討論
-- 中國 SCI 期刊資訊聚合站（fabiaoji/youfabiao/xueshu/haoqikan/sfabiao/gwyoo 等）— 僅提供公開影響因子/分區等元資料，審稿速度欄位多為空白或矛盾，無可信一手投稿經驗文字
-- letpub.com.cn — 期刊頁面存在但「審稿速度」「錄用比例」「網友投稿經驗」欄位均為 0/空，誠實確認無數據
-- 知乎 zhihu.com — 搜尋命中文章（如 zhuanlan.zhihu.com/p/1549857261）經查為其他 ACM Trans. 期刊或泛用投稿建議文，非 TOCE 專屬一手經驗；直接 WebFetch 該文遭 403 無法核實內容
-- Reddit r/AskAcademia — WebSearch 未返回任何 Reddit 討論串結果，僅返回期刊介紹性頁面，判定 0 results
+- Muchong (小木虫) muchong.com — the search matched no TOCE-specific discussion page (the only journal review page matched was ACM Trans. on Multimedia Computing, which shares a name prefix); 0 usable first-hand discussions for TOCE itself
+- Chinese SCI journal information aggregator sites (fabiaoji/youfabiao/xueshu/haoqikan/sfabiao/gwyoo, etc.) — only provide public metadata such as impact factor/ranking tier, review speed fields mostly blank or contradictory, with no credible first-hand submission experience text
+- letpub.com.cn — the journal page exists, but the 'review speed', 'acceptance ratio' and 'user submission experience' fields are all 0/empty; honestly confirmed as no data
+- Zhihu (知乎) zhihu.com — articles matched by the search (such as zhuanlan.zhihu.com/p/1549857261) turned out on checking to concern other ACM Trans. journals or to be generic submission advice, not first-hand experience specific to TOCE; a direct direct page read of that article returned 403, so its content could not be verified
+- Reddit r/AskAcademia — web search returned no Reddit thread results, only journal introduction pages, judged 0 results
 
 ---
 
@@ -269,3 +269,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Preprint rule added; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

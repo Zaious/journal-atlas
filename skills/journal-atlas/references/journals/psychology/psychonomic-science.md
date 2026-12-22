@@ -200,10 +200,10 @@
 - https://portal.issn.org/resource/ISSN/0033-3131
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5, ai_policy.gate, ai_policy.type**: 期刊已於 1972 年停刊(ISSN Portal 確認:1964-1972,26 卷 200 期 5155 篇文章),現由 Psychonomic Society 列為歷史/非現行出版品(other_publications 頁面),不接受新投稿,無現行 AI 政策可查。
-- **positioning.accepts_now, positioning.methods_welcome, positioning.framing_required**: 無 2024-2026 近期文章可供分析,期刊已停止出版超過 50 年,不存在'現在接受什麼'的問題。
-- **experiential.review_time_months, experiential.desk_reject_pct, experiential.acceptance_note, experiential.reviewer_culture**: SciRev 無此刊條目(期刊停刊於現代線上審稿追蹤工具出現前);中文論壇(小木虫/fabiaoji/知乎)與 Reddit r/AskAcademia 搜尋均無關於此刊的一手投稿經驗討論,因為沒有人會投稿一份 1972 年停刊的期刊。
-- **peer_review.type, preprint.allowed**: 找不到公開來源說明此已停刊期刊當年的同行評審類型或預印本政策;Psychonomic Society 現行出版政策頁面(psychonomic.org/page/publications)僅涵蓋其現行七本期刊,不含 Psychonomic Science。
+- **ai_policy.leniency_1_5, ai_policy.gate, ai_policy.type**: the journal ceased publication in 1972 (confirmed by ISSN Portal: 1964-1972, 26 volumes, 200 issues, 5155 articles) and is now listed by the Psychonomic Society as a historical/non-current publication (other_publications page); it accepts no new submissions, and there is no current AI policy to check.
+- **positioning.accepts_now, positioning.methods_welcome, positioning.framing_required**: there are no recent 2024-2026 articles to analyze; the journal stopped publishing more than 50 years ago, so the question of 'what it accepts now' does not arise.
+- **experiential.review_time_months, experiential.desk_reject_pct, experiential.acceptance_note, experiential.reviewer_culture**: SciRev has no entry for this journal (it ceased before modern online review tracking tools appeared); searches of Chinese forums (小木虫 (Muchong)/fabiaoji/知乎 (Zhihu)) and Reddit r/AskAcademia found no first-hand submission experience discussion of this journal, because nobody would submit to a journal that ceased in 1972.
+- **peer_review.type, preprint.allowed**: no public source was found stating the peer review type or preprint policy of this discontinued journal at the time; the Psychonomic Society's current publication policy page (psychonomic.org/page/publications) covers only its seven current journals, not including Psychonomic Science.
 
 **Cross-language checks performed (mandatory per methodology):**
 - WebSearch (English): "Psychonomic Science ISSN 0033-3131 journal" — confirmed via ISSN Portal that journal is inactive, published 1964-1972 only

@@ -198,18 +198,18 @@
 - https://www.wiley.com/en-us/publish/book/resources/ai-guidelines/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (期刊專屬頁)**: Philosophy Compass 的 Author Guidelines 頁面 (compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/forauthors.html) 兩次嘗試 fetch 皆回傳 HTTP 402 Payment Required,無法確認是否有期刊層級的加嚴/放寬條款,僅能以 Wiley 出版社通用政策代入。
-- **peer_review.type**: 查無 Philosophy Compass 官方頁面明確聲明 single-blind/double-blind/open peer review;找到的 1990s 版 PDF (blackwellpublishing.com/pdf/compass/PHCO_peer.pdf) 內容編碼無法可靠解析,且年代久遠不可信,故留白。
-- **experiential.review_time_months**: SciRev 搜尋無 Philosophy Compass 專屬頁面(僅有 Philosophical Studies、Philosophical Review、Philosophy and Phenomenological Research 等其他期刊頁),0 筆評論資料。
-- **experiential.desk_reject_pct**: 同上,SciRev 無資料;Reddit r/AskAcademia 搜尋 "Philosophy Compass" 相關投稿經驗貼文,0 筆結果。
-- **experiential.acceptance_note**: 無任何第一手投稿經驗來源(SciRev/Reddit/中文論壇皆 0 筆),不編造。
-- **experiential.reviewer_culture**: 無具體來源支持任何審稿文化描述,依規則不得無來源臆測。
-- **positioning.accepts_now (特刊)**: 搜尋當前 CFP 特刊訊息無結果,可能目前無進行中特刊,非資料缺漏而是查證後確認無。
+- **ai_policy (journal-specific page)**: Two attempts to fetch Philosophy Compass's Author Guidelines page (compass.onlinelibrary.wiley.com/hub/journal/17479991/homepage/forauthors.html) both returned HTTP 402 Payment Required, so it could not be confirmed whether there are stricter/looser journal-level clauses; only Wiley's publisher generic policy can be substituted.
+- **peer_review.type**: No official Philosophy Compass page explicitly stating single-blind/double-blind/open peer review was found; the encoding of the content of a 1990s PDF that was found (blackwellpublishing.com/pdf/compass/PHCO_peer.pdf) could not be parsed reliably, and it is too old to be trusted, so it is left blank.
+- **experiential.review_time_months**: The SciRev search found no page specific to Philosophy Compass (only pages for other journals such as Philosophical Studies, Philosophical Review, and Philosophy and Phenomenological Research), 0 review data.
+- **experiential.desk_reject_pct**: As above, SciRev has no data; a Reddit r/AskAcademia search for submission experience posts related to "Philosophy Compass", 0 results.
+- **experiential.acceptance_note**: There is no first-hand submission experience source (0 from SciRev/Reddit/Chinese forums), so nothing is fabricated.
+- **experiential.reviewer_culture**: No specific source supports any description of review culture; under this atlas's sourcing rule, it must not be speculated without a source.
+- **positioning.accepts_now (special issue)**: The search for current CFP special issue notices gave no results; there may be no special issue under way at present, which is not missing data but a confirmed absence after checking.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋 "Philosophy Compass" 相關投稿討論,0 筆直接命中(僅泛用學術投稿板塊,無此刊專屬討論串)
-- 知乎 zhihu.com — 搜尋 "Philosophy Compass" 投稿/評價,0 筆直接命中(僅有泛用哲學期刊分區討論,未點名此刊)
-- fabiaoji (发表记) — 未找到獨立可查詢頁面或此刊專屬討論,0 筆
+- 小木虫 (Muchong, muchong.com) — search for submission discussion related to "Philosophy Compass", 0 direct hits (only general academic submission boards, no thread specific to this journal)
+- 知乎 (Zhihu, zhihu.com) — search for "Philosophy Compass" submission/assessment, 0 direct hits (only general discussion of philosophy journal ranking tiers, not naming this journal)
+- fabiaoji (发表记) — no separately searchable page or discussion specific to this journal was found, 0
 - Reddit r/AskAcademia — 搜尋 "Philosophy Compass" review/desk reject/acceptance,0 筆結果
 
 ---

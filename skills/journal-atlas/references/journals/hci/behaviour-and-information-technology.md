@@ -79,7 +79,7 @@
 | **Has journal-specific AI policy?** | Follows Taylor & Francis publisher AI policy |
 | **Explicit permission gate?** | No — not a pre-approval gate; conditional on mandatory disclosure (tool name, purpose, rationale in Methods/Acknowledgments) |
 | **Leniency (1-5)** | 4 (disclosure-based; AI cannot be listed as author) |
-| **Summary** | Publisher-wide (Taylor & Francis): AI tools must not be listed as a co-author; any use of generative AI tools must be clearly acknowledged within the article ([source](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/), read 2026-12-18) |
+| **Summary** | Publisher-wide (Taylor & Francis): AI tools must not be listed as a co-author; any use of generative AI tools must be clearly acknowledged within the article ([source](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/ |
 
 ### Preprint Policy
@@ -202,11 +202,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 無法直接抓取該期刊專屬的 Instructions for Authors 頁面（tandfonline 回傳 403），故僅能確認 Taylor & Francis 集團通用 AI 政策，未找到 Behaviour & Information Technology 期刊層級的加嚴或放寬版本。集團政策：允許 GenAI 用於語言潤飾、文獻檢索/分類、輔助程式撰寫；禁止列為作者；要求在 Methods 或 Acknowledgments 揭露工具全名、用途與理由；作者仍需對內容原創性與正確性負全責。部分期刊可能有更嚴格規定，需查該刊 Instructions for Authors（此次因 403 未能查證）。
+**AI-research finding (policy):** The journal's own Instructions for Authors page could not be fetched directly (tandfonline returned 403), so only the Taylor & Francis group general AI policy could be confirmed; no stricter or looser Behaviour & Information Technology journal-level version was found. Group policy: GenAI is allowed for language polishing, literature search/classification and coding assistance; it is prohibited from being listed as an author; the tool's full name, purpose and reason must be disclosed in Methods or Acknowledgments; authors remain fully responsible for the originality and correctness of the content. Some journals may have stricter rules, which requires checking the journal's Instructions for Authors (not verified this time because of the 403).
 
-**AI-research finding (positioning — what the journal accepts now):** 以人為本的 IT 研究：可用性(usability)、使用者經驗(UX)、人機互動(HCI)、以人/使用者為中心的設計，以及數位世界的社會、商業與人文面向；接受原創實證研究、實務案例研究、以及論述性文章(thoughtful articles)。
+**AI-research finding (positioning — what the journal accepts now):** Human-centered IT research: usability, user experience (UX), human-computer interaction (HCI), human/user-centered design, and the social, business and human aspects of the digital world; accepts original empirical research, practical case studies, and thoughtful articles.
 
-**AI-research finding (experiential):** LetPub 聚合評分將接受難度標示為「容易」(5.1/10分)，但無具體百分比數據；fabiaoji.com 使用者評語稱其「是個好期刊」但因方向不符仍遭拒。 小木虫(muchong.com)單一投稿者描述編輯在reject & resubmit後提供具體回饋與個人化指導（"Maybe I can help"），並在多輪修改中密切配合直到接受——屬單一個案(n=1)，不足以代表整體審稿文化。
+**AI-research finding (experiential):** The LetPub aggregate rating labels acceptance difficulty 'easy' (5.1/10), but with no specific percentage data; a user comment on fabiaoji.com calls it 'a good journal' but was still rejected because the topic did not fit. A single submitter on Muchong (小木虫) (muchong.com) describes the editor giving specific feedback and personalized guidance after a reject & resubmit ("Maybe I can help"), and working closely through several rounds of revision until acceptance — a single case (n=1), not enough to represent the overall review culture.
 
 **Sources cited in this pass:**
 - https://letpub.com.cn/index.php?journalid=1051&page=journalapp&view=detail
@@ -216,17 +216,17 @@
 - https://www.tandfonline.com/journals/tbit20/about-this-journal (aims & scope，經 WebSearch 快取取得，直接 WebFetch 回傳403)
 
 **Fields no evidence was found for:**
-- **ai_policy (journal-specific override)**: tandfonline.com 的 Instructions for Authors 頁面回傳 HTTP 403，無法確認該刊是否比 T&F 集團通用政策更嚴格；僅能引用集團層級政策
-- **preprint.allowed**: 未找到該刊專屬 preprint/預印本政策頁面（SHERPA/RoMEO 與 tandfonline 皆未成功取得），僅有 T&F 通用綠色開放取用政策（12個月後可自存檔postprint），不等同於preprint政策，故留白
-- **positioning.framing_required**: 未找到近期(2024-2026) CFP 或特刊徵稿要求特定敘事框架的公開資訊
-- **experiential.desk_reject_pct**: SciRev 該刊頁面回傳404(無資料)，muchong/letpub/fabiaoji 均未提供具體桌拒百分比數字
-- **experiential (Reddit r/AskAcademia)**: WebSearch 查詢無相關討論串出現，0 results
-- **experiential (知乎 zhihu)**: 唯一找到的知乎文章(zhuanlan.zhihu.com/p/517422844)回傳HTTP 403，內容無法取得
+- **ai_policy (journal-specific override)**: the Instructions for Authors page on tandfonline.com returned HTTP 403, so it cannot be confirmed whether the journal is stricter than the T&F group general policy; only the group-level policy can be cited
+- **preprint.allowed**: no preprint policy page specific to the journal was found (neither SHERPA/RoMEO nor tandfonline was successfully retrieved); there is only T&F's general green open access policy (the postprint may be self-archived after 12 months), which is not the same as a preprint policy, so it is left blank
+- **positioning.framing_required**: no public information was found on recent (2024-2026) CFPs or special issue calls requiring a particular narrative framing
+- **experiential.desk_reject_pct**: the SciRev page for this journal returned 404 (no data), and none of muchong/letpub/fabiaoji gave a specific desk rejection percentage figure
+- **experiential (Reddit r/AskAcademia)**: no related thread appeared in the web search query, 0 results
+- **experiential (Zhihu 知乎)**: the only Zhihu article found (zhuanlan.zhihu.com/p/517422844) returned HTTP 403, so its content could not be obtained
 
 **Cross-language checks performed:**
-- muchong.com 小木虫 (jid=1062): 取得— 一則個案顯示投稿到接受約11個月、審稿人回饋屬合作型
-- letpub.com.cn: 取得— 平均審稿6.0個月、接受難度標示「容易」、IF/CiteScore等指標
-- fabiaoji.com: 取得— 兩則使用者個案(2021/2024)，拒稿約1-2個月
+- muchong.com Muchong (小木虫) (jid=1062): retrieved — one case shows about 11 months from submission to acceptance, with cooperative reviewer feedback
+- letpub.com.cn: retrieved — average review 6.0 months, acceptance difficulty labelled 'easy', metrics such as IF/CiteScore
+- fabiaoji.com: retrieved — two user cases (2021/2024), rejection in about 1-2 months
 - zhihu.com/zhuanlan (p/517422844): 0 results（HTTP 403，無法讀取內容）
 - reddit.com r/AskAcademia: 0 results（WebSearch未返回相關討論）
 
@@ -239,6 +239,7 @@
 ### Hard Blockers
 
 - Failure to disclose AI use per T&F publisher policy (see Policies > AI Policy)
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -270,3 +271,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

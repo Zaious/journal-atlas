@@ -201,17 +201,17 @@
 - thephilosophypaperboy.com journal listing (article-title level, 2025 issues) — https://www.thephilosophypaperboy.com/journal/320
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: JMP 官方 Instructions for Authors PDF (https://brill.com/fileasset/downloads_products/Author_Instructions/JMP.pdf) 與 Brill overview 頁均未明確聲明是 single-blind 或 double-blind;僅能確認採 anonymized/peer review 經 Editorial Manager 系統,審稿流程本身有匿名性但公開資料未指明是否對作者身分也匿名(double-blind)。未找到期刊自述的明確聲明,故此欄位置 null,不臆測。
-- **preprint.allowed**: 官方 PDF 與 Brill 頁面只談 self-archiving(作者可自存 submitted 版本與 accepted 版本,RoMEO yellow),但未見到期刊對『投稿時是否已可為 preprint 狀態』的明確立場聲明(即是否允許先掛 SSRN/PhilPapers 前置本再投稿)。因涉及的是自存版權而非投稿前政策,保守記為 null。
-- **experiential.review_time_months**: SciRev 頁面 (https://scirev.org/journal/journal-of-moral-philosophy/) 顯示 'No reviews yet',除了 immediate-rejection decision time 7 天外,average review time/rounds 均為 n/a。中文論壇(小木虫關鍵字搜尋、知乎關鍵字搜尋)與 Reddit r/AskAcademia 搜尋均未找到任何具體時長討論。
-- **experiential.desk_reject_pct**: SciRev 該項亦為 n/a(0 篇評論),無其他一手來源提供退稿率數字。
-- **experiential.reviewer_culture**: 未找到任何一手論壇貼文(小木虫/知乎/Reddit)描述審稿人文化或審稿風格,無具體來源可引用,依規則不臆測填寫。
+- **peer_review.type**: Neither JMP's official Instructions for Authors PDF (https://brill.com/fileasset/downloads_products/Author_Instructions/JMP.pdf) nor the Brill overview page explicitly states whether it is single-blind or double-blind; it can only be confirmed that anonymized/peer review is conducted through the Editorial Manager system; the process itself has anonymity, but public material does not specify whether the author's identity is also anonymous (double-blind). No explicit statement by the journal itself was found, so this field is set to null without speculation.
+- **preprint.allowed**: The official PDF and Brill pages discuss only self-archiving (authors may self-archive the submitted and accepted versions, RoMEO yellow), but no explicit statement of the journal's position on 'whether the work may already be a preprint at the time of submission' was seen (that is, whether posting a preprint on SSRN/PhilPapers before submitting is allowed). Because this concerns self-archiving rights rather than pre-submission policy, it is conservatively recorded as null.
+- **experiential.review_time_months**: The SciRev page (https://scirev.org/journal/journal-of-moral-philosophy/) shows 'No reviews yet'; apart from an immediate-rejection decision time of 7 days, average review time/rounds are n/a. Searches of Chinese forums (小木虫 (Muchong) keyword search, 知乎 (Zhihu) keyword search) and Reddit r/AskAcademia found no specific discussion of duration.
+- **experiential.desk_reject_pct**: SciRev's entry is also n/a (0 reviews), and no other first-hand source provides a rejection rate figure.
+- **experiential.reviewer_culture**: No first-hand forum post (小木虫 (Muchong)/知乎 (Zhihu)/Reddit) describing reviewer culture or review style was found; there is no specific source to cite, and under this atlas's sourcing rule it is not filled in by speculation.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內搜尋「Journal of Moral Philosophy」在一般 Web 搜尋中無直接命中結果(0 results found via WebSearch site query)
-- 知乎 zhihu — 搜尋「Journal of Moral Philosophy 投稿」僅回傳期刊基本資料頁(萬維學術、學術之家等索引站),未見知乎一手投稿心得貼文 (0 first-hand results)
-- Reddit r/AskAcademia — 搜尋「Journal of Moral Philosophy reddit AskAcademia review」僅回傳 Wikipedia 條目,未見任何 Reddit 討論串 (0 results)
-- fabiaoji — 未單獨執行,因前述中文管道(小木虫、知乎)均無結果,且無法直接存取 fabiaoji 站內搜尋介面,以現有工具(WebSearch)未找到相關命中
+- 小木虫 (Muchong, muchong.com) — an on-site search for "Journal of Moral Philosophy" had no direct hit in general Web search (0 results found via web search site query)
+- 知乎 (Zhihu) — the search "Journal of Moral Philosophy submission" (Chinese search terms, translated) returned only basic journal information pages (index sites such as 萬維學術 (Wanwei) and 學術之家), with no first-hand Zhihu submission experience post seen (0 first-hand results)
+- Reddit r/AskAcademia — the search "Journal of Moral Philosophy reddit AskAcademia review" returned only a Wikipedia entry, with no Reddit thread seen (0 results)
+- fabiaoji — not run separately, because the preceding Chinese channels (小木虫, 知乎) all gave no results and the fabiaoji on-site search interface could not be accessed directly; no relevant hit was found with the available tool (web search)
 
 ---
 

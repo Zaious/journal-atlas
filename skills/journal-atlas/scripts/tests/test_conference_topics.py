@@ -50,7 +50,7 @@ def test_filter_means_the_same_on_a_snapshot_extract():
 
 
 def test_every_conference_entry_has_editions():
-    assert {p.stem for p in CONFERENCES.rglob("*.md")} <= set(ct.EDITIONS)
+    assert {p.stem for p in CONFERENCES.rglob("*.md")} <= set(ct.EDITIONS) | set(ct.BY_TITLE)
     assert all(e and all(e.values()) for e in ct.EDITIONS.values())
 
 

@@ -207,26 +207,26 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- WebSearch reddit.com/AskAcademia 'Psychotherapy journal APA review' — 0 relevant results (僅一般APA出版流程頁面,非投稿者第一手經驗)
-- WebSearch 知乎/小木虫 'Psychotherapy APA 期刊 投稿 审稿' — 0 針對本刊之第一手討論;僅有泛用心理學期刊投稿指南文章,未特別提及本刊
+- web search reddit.com/AskAcademia 'Psychotherapy journal APA review' — 0 relevant results (only general APA publication process pages, not first-hand submitter experience)
+- web search 知乎 (Zhihu)/小木虫 (Muchong) 'Psychotherapy APA journal submission review' (in Chinese) — 0 first-hand discussions of this journal; there are only generic psychology journal submission guide articles that do not particularly mention this journal
 - https://scirev.org/journal/psychotherapy/ — 0 reviews submitted, 所有統計欄位皆為 n/a
 - https://www.apa.org/pubs/journals/pst
 - https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai
-- zhuanlan.zhihu.com/p/2045498522552856909 (審稿效率高心理學SCI期刊推薦) — 無法讀取(HTTP 403),未能確認是否提及本刊
+- zhuanlan.zhihu.com/p/2045498522552856909 (recommendations of psychology SCI journals with efficient review) — could not be read (HTTP 403), so it could not be confirmed whether this journal is mentioned
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev該刊頁面顯示0筆評論,無審稿週期數據;英文Reddit/AskAcademia與中文知乎/小木虫搜尋均未找到針對本刊的第一手審稿時長討論
-- **experiential.desk_reject_pct**: 無任何公開來源(SciRev/論壇)提供本刊桌拒率數據,APA官方頁面亦未公布
-- **experiential.acceptance_note**: 查無投稿者第一手接受/拒稿經驗分享(中英文皆無),僅有期刊官方之收錄範疇描述,不構成經驗性事實
-- **experiential.reviewer_culture**: 無具體來源支持任何審稿人文化/傾向的主觀描述,依規則不可無來源杜撰
-- **peer_review.type (journal-specific confirmation)**: 確認的是APA出版社層級『多數APA期刊採masked review』之通則,未找到Psychotherapy期刊專屬頁面逐字重申此規則的獨立來源
-- **positioning special-issue CFP**: 未搜得2024-2026年度Psychotherapy期刊具體徵稿專刊(special issue CFP)之現行公告,故未列入methods_welcome/framing_required
+- **experiential.review_time_months**: the SciRev page for this journal shows 0 reviews, with no review time data; searches of English Reddit/AskAcademia and Chinese 知乎 (Zhihu)/小木虫 (Muchong) found no first-hand discussion of review duration for this journal
+- **experiential.desk_reject_pct**: no public source (SciRev/forums) provides desk rejection rate data for this journal, and the official APA page does not publish it either
+- **experiential.acceptance_note**: no first-hand sharing of acceptance/rejection experience by submitters was found (none in Chinese or English), only the journal's official description of its scope, which does not constitute an experiential fact
+- **experiential.reviewer_culture**: no specific source supports any subjective description of reviewer culture/tendencies; under this atlas's sourcing rule it must not be fabricated without a source
+- **peer_review.type (journal-specific confirmation)**: what is confirmed is the APA publisher-level general rule that 'most APA journals use masked review'; no independent source was found in which a page specific to the journal Psychotherapy restates this rule verbatim
+- **positioning special-issue CFP**: no current announcement of a specific special issue call (CFP) by the journal Psychotherapy for 2024-2026 was found, so none is listed in methods_welcome/framing_required
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org/journal/psychotherapy) — 0 reviews, all stats n/a
 - Reddit r/AskAcademia (via WebSearch site:reddit.com) — 0 results specific to this journal
-- 知乎 Zhihu (WebSearch '"Psychotherapy" APA 期刊 投稿 审稿 知乎') — 0 results specifically discussing this journal; only general psychology-journal-submission guides returned, and one specifically relevant article (審稿效率較高的心理學SCI期刊推薦) could not be fetched (HTTP 403)
-- 小木虫 muchong.com — 0 direct hits on this journal; general forum board (论文投稿/学术交流区) surfaced but no thread specific to Psychotherapy (APA) found via search
+- 知乎 Zhihu (web search '"Psychotherapy" APA journal submission review Zhihu', in Chinese) — 0 results specifically discussing this journal; only general psychology-journal-submission guides returned, and one specifically relevant article (recommending psychology SCI journals with relatively efficient review) could not be fetched (HTTP 403)
+- 小木虫 muchong.com — 0 direct hits on this journal; general forum board (paper submission/academic exchange section, 论文投稿/学术交流区) surfaced but no thread specific to Psychotherapy (APA) found via search
 
 ---
 

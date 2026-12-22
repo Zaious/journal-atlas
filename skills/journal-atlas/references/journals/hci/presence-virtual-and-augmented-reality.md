@@ -222,7 +222,7 @@
 - **preprint.allowed (pre-submission)**: Only a general green-OA self-archiving policy was found (what authors may post AFTER/around publication); no explicit statement on whether PRESENCE accepts submissions that are already posted as preprints (e.g., on arXiv) before peer review.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — searched "PRESENCE 期刊 虚拟现实 投稿/审稿" and "拒稿/审稿周期": 0 journal-specific results (forum has general submission-experience sections but no thread found naming PRESENCE/MIT Press VR journal specifically)
+- 小木虫 (Muchong, muchong.com) — searched "PRESENCE journal virtual reality submission / review" and "rejection / review time" (Chinese terms in these searches translated): 0 journal-specific results (forum has general submission-experience sections but no thread found naming PRESENCE/MIT Press VR journal specifically)
 - 知乎 zhihu.com — searched combined with MIT Press/VR/AR journal terms: 0 PRESENCE-specific results returned (only tangential CS-journal review-speed discussions unrelated to this title)
 - Reddit r/AskAcademia (site:reddit.com query) — 0 results; search returned only arXiv preprints citing the journal's name, no Reddit discussion threads
 - SciRev.org — no journal entry found; both the slugged URL and an ID-based URL (/j/2966/...) returned 404/Page not found, indicating zero submitted reviews for this journal on SciRev

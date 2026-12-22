@@ -284,7 +284,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Cross-language and forum checks performed:**
 - SciRev (English): journal and reviews pages exist, 2 reviews (figures used above).
-- Web search "Minerva Springer 期刊 投稿 经验 审稿周期 小木虫 OR 知乎": 0 results about this journal (only Springer Nature support pages and a general guide to finding review times).
+- Web search "Minerva Springer journal submission experience review time Muchong OR Zhihu" (in Chinese): 0 results about this journal (only Springer Nature support pages and a general guide to finding review times).
 - LetPub, fabiaoji and Reddit were not queried directly for this journal.
 
 ---

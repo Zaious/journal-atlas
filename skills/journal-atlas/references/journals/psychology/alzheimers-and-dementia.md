@@ -194,11 +194,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 期刊採 Wiley/COPE 標準 AI 政策:AI/AI輔助工具(如ChatGPT)可用於改善拼字與文法,但不得列為作者或共同作者,不具備原創研究發起與問責能力。若作者使用此類工具產出手稿任何部分,須在 Methods 或 Acknowledgments 段落揭露。政策為期刊層級公開頁面文字,非該刊獨有(全 Wiley 期刊通用),未見該刊對圖像生成式AI或AI輔助審稿的專屬額外規定。
+**AI-research finding (policy):** The journal follows the standard Wiley/COPE AI policy: AI/AI-assisted tools (such as ChatGPT) may be used to improve spelling and grammar, but may not be listed as author or co-author, as they cannot originate research or take accountability. If authors used such tools to produce any part of the manuscript, this must be disclosed in the Methods or Acknowledgments section. The policy is text on a public journal-level page and is not unique to this journal (common to all Wiley journals); no additional rules specific to this journal on image-generating AI or AI-assisted peer review were seen.
 
-**AI-research finding (positioning — what the journal accepts now):** 旗艦刊(ISSN 1552-5260)為阿茲海默症協會(Alzheimer's Association)官方期刊,涵蓋 bench-to-bedside 全光譜:基礎科學/分子機轉、遺傳體學與體學(omics)、影像與生物標記、臨床試驗與藥物治療、AI/數位健康應用於失智症研究(2023年曾有一系列 AI in dementia research 專題文章,如 AI for dementia genetics/omics、AI for dementia prevention、AI for applied models & digital health)、社會/行為/照護面向、跨領域研究、深度綜述與評論。要求每篇文章附 150 字以內 'Research in Context' 摘要段落,置於前序研究脈絡中。搜尋到的近期 Call for Papers(如 Multilingualism and Literacy、Real-World Evidence on Amyloid-Targeting Treatments)主要掛在姊妹刊 DADM(ISSN 2352-8729)頁面下,未能確認是否同時適用旗艦刊,故未列為此刊專屬徵稿證據。
+**AI-research finding (positioning — what the journal accepts now):** The flagship journal (ISSN 1552-5260) is the official journal of the Alzheimer's Association and covers the full bench-to-bedside spectrum: basic science/molecular mechanisms, genetics and omics, imaging and biomarkers, clinical trials and drug treatment, AI/digital health applications in dementia research (in 2023 there was a series of themed articles on AI in dementia research, such as AI for dementia genetics/omics, AI for dementia prevention, AI for applied models & digital health), social/behavioral/care aspects, interdisciplinary research, and in-depth reviews and commentaries. Every article must include a 'Research in Context' summary paragraph of no more than 150 words, situating it in the context of prior research. The recent Calls for Papers found by search (such as Multilingualism and Literacy, Real-World Evidence on Amyloid-Targeting Treatments) are mainly listed under the sister journal DADM (ISSN 2352-8729) pages; whether they also apply to the flagship journal could not be confirmed, so they are not listed as evidence of calls specific to this journal.
 
-**AI-research finding (experiential):** LetPub網友評語形容「錄用比例:很難」(即競爭激烈、不易錄取),但未附具體百分比數字。SciRev 直接頁面(scirev.org/journal/alzheimers-dementia/)嘗試存取回傳404,無法確認該刊在SciRev上的評論數與滿分/拒稿率數據,故此欄位視為未查得。 
+**AI-research finding (experiential):** LetPub user comments describe it as "acceptance rate: very hard" (i.e. competitive and hard to get accepted), but give no specific percentage. An attempt to access the SciRev page directly (scirev.org/journal/alzheimers-dementia/) returned 404, so the number of reviews and the score/rejection rate data for this journal on SciRev could not be confirmed; this field is therefore treated as not found.
 
 **Sources cited in this pass:**
 - https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.13463
@@ -211,19 +211,19 @@
 - https://www.medsci.cn/sci/submit.do?id=4ff39790
 
 **Fields no evidence was found for:**
-- **experiential.reviewer_culture**: 無任何具體來源(小木虫個別留言、知乎討論串、Reddit r/AskAcademia)描述審稿人風格/文化的具體記述;搜尋僅返回期刊官方流程描述(編輯初篩+2名審稿人),非第一手審稿人風格評論,故不捏造敘事,留空。
-- **experiential.desk_reject_pct**: SciRev 該刊頁面(scirev.org/journal/alzheimers-dementia/)存取回傳404,無法確認樣本數與拒稿率；中文論壇僅有定性描述「很難」，無百分比數字，故留空避免捏造。
-- **experiential.review_time_months**: 雖然提供了範圍(未設為null),但需註明:三個中文來源數字互相矛盾(6-12週 vs 8週 vs 96天 vs 個案5個月)，且最詳細的個案記錄(muchong)已是2017-2018年8年前資料，時效性存疑，讀者應視為低信度區間而非精確值。
-- **positioning.accepts_now special-issue CFP**: 搜尋到的具體CFP(Multilingualism and Literacy; Real-World Evidence on Amyloid-Targeting Treatments)頁面顯示掛於姊妹刊 Alzheimer's & Dementia: DADM (ISSN 2352-8729)而非本刊(ISSN 1552-5260)的CFP頁面下；旗艦刊本身的 call-for-papers 頁面(alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/call-for-papers)因訂閱牆(HTTP 402)無法直接存取確認，故未將這些CFP列為本刊之確定證據。
-- **ai_policy.journal_specific_addendum**: 查得的AI政策文字為Wiley出版社/期刊集團通用頁面內容，未發現此刊(相對於同系列其他Alzheimer's & Dementia姊妹刊)有任何獨有的額外AI細則，故policy欄位標註為通用政策而非期刊特有。
+- **experiential.reviewer_culture**: No concrete source (individual 小木虫 (Muchong) comments, 知乎 (Zhihu) threads, Reddit r/AskAcademia) gives a specific account of reviewer style/culture; the search returned only the journal's official process description (editorial screening + 2 reviewers), not first-hand comments on reviewer style, so no narrative is made up and it is left blank.
+- **experiential.desk_reject_pct**: Access to the journal's SciRev page (scirev.org/journal/alzheimers-dementia/) returned 404, so sample size and rejection rate could not be confirmed; Chinese forums have only the qualitative description "very hard", with no percentage, so left blank to avoid fabrication.
+- **experiential.review_time_months**: Although a range is provided (not set to null), note that: the figures from three Chinese sources contradict one another (6-12 weeks vs 8 weeks vs 96 days vs an individual case of 5 months), and the most detailed case record (muchong) is data from 2017-2018, already 8 years old, so its currency is doubtful; readers should treat this as a low-confidence range rather than a precise value.
+- **positioning.accepts_now special-issue CFP**: The pages of the specific CFPs found by search (Multilingualism and Literacy; Real-World Evidence on Amyloid-Targeting Treatments) show they are listed under the CFP pages of the sister journal Alzheimer's & Dementia: DADM (ISSN 2352-8729), not this journal (ISSN 1552-5260); the flagship journal's own call-for-papers page (alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/call-for-papers) could not be accessed directly to confirm because of a paywall (HTTP 402), so these CFPs are not listed as established evidence for this journal.
+- **ai_policy.journal_specific_addendum**: The AI policy text found is content from a Wiley publisher/journal group general page; no additional AI rules unique to this journal (relative to the other Alzheimer's & Dementia sister journals in the same family) were found, so the policy field is marked as a general policy rather than journal-specific.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com (ALZHEIMERS & DEMENTIA 期刊點評頁, jid=387): 查得一則2017-2018年個案投稿時間軸(投稿10/31→有條件接受2/2→修回3/12→終審4/2,約5個月),及模糊敘述'40 submissions received small decision letters within 10 months'(來源可信度存疑,未附原始留言連結)
-- LetPub letpub.com.cn (journalid=385): 查得網友分享'審稿較慢,6-12週'及'錄用比例:很難'的定性評語,無具體拒稿率百分比
-- 知乎 zhihu.com: 搜尋未返回針對此刊具體投稿經驗的知乎專欄/回答連結(僅返回一篇泛論阿茲海默症研究可關注期刊的清單文章zhuanlan.zhihu.com/p/504768937,未含本刊審稿細節),視為0條可用第一手discussion
-- fabiaoji/sfabiao/yfabiao 系列SCI導航站: 多次出現在搜尋結果中但均為期刊基本資訊(影響因子、分區)彙整頁,非投稿人第一手經驗貼文,未採用其定量數字
-- Reddit r/AskAcademia: 搜尋'reddit AskAcademia Alzheimer's & Dementia journal review time desk reject'0筆相關討論串命中,僅返回期刊官方頁面,判定為0 results
-- SciRev scirev.org: 直接URL存取回傳404 Not Found,無法確認該刊在SciRev資料庫是否存在條目或其樣本數,視為未查得(0 results/無法驗證)
+- 小木虫 (Muchong) muchong.com (ALZHEIMERS & DEMENTIA journal review page, jid=387): Found one individual submission timeline from 2017-2018 (submitted 10/31→conditional acceptance 2/2→revision 3/12→final review 4/2, about 5 months), and a vague statement '40 submissions received small decision letters within 10 months' (source credibility doubtful, no link to the original post attached)
+- LetPub letpub.com.cn (journalid=385): Found qualitative user comments 'review is rather slow, 6-12 weeks' and 'acceptance rate: very hard', with no specific rejection percentage
+- 知乎 (Zhihu) zhihu.com: The search returned no links to Zhihu columns/answers on specific submission experience with this journal (only one general list article on journals to follow for Alzheimer's research, zhuanlan.zhihu.com/p/504768937, without review details for this journal), treated as 0 usable first-hand discussions
+- fabiaoji/sfabiao/yfabiao series of SCI navigation sites: appeared repeatedly in search results but are all compilation pages of basic journal information (impact factor, quartile), not first-hand posts from submitters; their quantitative figures were not used
+- Reddit r/AskAcademia: The search 'reddit AskAcademia Alzheimer's & Dementia journal review time desk reject' matched 0 relevant threads, returning only the journal's official pages; judged as 0 results
+- SciRev scirev.org: Direct URL access returned 404 Not Found; whether the journal has an entry in the SciRev database, or its sample size, could not be confirmed; treated as not found (0 results/unverifiable)
 
 ---
 

@@ -215,17 +215,17 @@ Founding editor Danielle McNamara, in her outgoing editorial (Winter 2026 issue,
 - https://www.apa.org/pubs/journals/tmb/special-collections
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 官方期刊頁面與 apaopen.org 投稿指南頁面因 403 無法直接存取,搜尋結果未提供明確 double-blind/open 標示,僅知有「action editor 主導、審稿人評論、作者往返修訂」流程
-- **preprint.allowed**: 查無期刊或 APA 針對此刊之明確 preprint 政策頁面(apaopen.org 提交頁 403 無法讀取),搜尋結果未提及
-- **experiential.review_time_months**: 第三方彙整站(journalseeker/askbisht)給出「平均30週」投稿到刊出時間,但此為聚合站數據非期刊/SciRev/論壇之第一手來源,且與 Retraction Watch 案例中約2個月審查週期不一致,故不採信、留白;SciRev 查無該刊獨立頁面
-- **experiential.desk_reject_pct**: 無任何第一手或論壇來源提及退稿率或直接拒稿比例
-- **cross_language**: 小木虫、知乎、Reddit r/AskAcademia 均查無關於此期刊的具體投稿/審稿經驗討論(見 cross_language_checked)
+- **peer_review.type**: The official journal page and the apaopen.org submission guidelines page could not be accessed directly because of 403, and the search results gave no explicit double-blind/open label; it is known only that the process is 'led by an action editor, reviewers comment, authors revise back and forth'
+- **preprint.allowed**: No explicit preprint policy page from the journal or APA for this journal was found (the apaopen.org submission page returned 403 and could not be read), and the search results do not mention it
+- **experiential.review_time_months**: Third-party aggregator sites (journalseeker/askbisht) give 'an average of 30 weeks' from submission to publication, but this is aggregator data, not a first-hand source from the journal/SciRev/forums, and it is inconsistent with the review cycle of about 2 months in a Retraction Watch case, so it is not accepted and is left blank; no separate SciRev page for this journal was found
+- **experiential.desk_reject_pct**: No first-hand or forum source mentions a rejection rate or the proportion of outright rejections
+- **cross_language**: No specific submission/review experience discussion about this journal was found on 小木虫 (Muchong), 知乎 (Zhihu), or Reddit r/AskAcademia (see cross_language_checked)
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com: 0 results — 站內搜尋未見任何針對 Technology, Mind, and Behavior 之投稿/審稿討論串
-- 知乎 zhihu.com: 0 results — 搜尋僅返回不相關的其他期刊介紹文章
-- Reddit r/AskAcademia: 0 results — 未查得任何討論此期刊的貼文
-- fabiaoji: 未查得任何結果(搜尋引擎未返回該站點對應資料)
+- 小木虫 (Muchong, muchong.com): 0 results — the on-site search showed no submission/review thread for Technology, Mind, and Behavior
+- 知乎 (Zhihu, zhihu.com): 0 results — the search returned only irrelevant articles introducing other journals
+- Reddit r/AskAcademia: 0 results — no post discussing this journal was found
+- fabiaoji: no results found (the search engine returned no corresponding material from that site)
 
 ---
 

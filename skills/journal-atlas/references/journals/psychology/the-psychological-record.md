@@ -229,9 +229,9 @@
 - **positioning (full text of 2025 editorial and aims-and-scope page)**: link.springer.com article and aims-and-scope pages redirected to an authentication wall during this session; positioning facts above are reconstructed from WebSearch result snippets/summaries rather than a direct primary-source read, which caps positioning signal_quality at 2.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — searched "Psychological Record 投稿 审稿 小木虫"; 0 relevant results (only unrelated journals like Physical Review Letters, Psychological Reports surfaced)
+- 小木虫 muchong.com — searched "Psychological Record submission review Muchong" (in Chinese); 0 relevant results (only unrelated journals like Physical Review Letters, Psychological Reports surfaced)
 - fabiaoji.com 发表记 — searched "fabiaoji Psychological Record 审稿周期"; 0 results, no journal-detail page exists for this title on the platform
-- 知乎 zhihu.com — searched "知乎 Psychological Record 期刊 审稿 行为分析"; 0 relevant results (only articles about Psychological Review, Psychological Bulletin, Annual Review of Psychology, etc. surfaced)
+- 知乎 zhihu.com — searched "Zhihu Psychological Record journal review behavior analysis" (in Chinese); 0 relevant results (only articles about Psychological Review, Psychological Bulletin, Annual Review of Psychology, etc. surfaced)
 - Reddit r/AskAcademia — site:reddit.com search for "Psychological Record" journal; 0 results
 - SciRev (English, query-time review-experience aggregator) — direct page fetch confirms 'No reviews have yet been submitted for this journal', 0 data points
 - iikx.com 爱科学 (Chinese SCI-journal database) — page has a submission-experience-sharing section but it is empty; only citation metrics (IF (figure not copied)/Q3, 分区 心理学4区) were present, no review-time/acceptance data

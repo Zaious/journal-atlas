@@ -201,17 +201,17 @@
 - https://www.cambridge.org/core/journals/philosophy-of-science/latest-issue
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev頁面未提供退稿率數字;PhilSci官方編輯政策頁未量化退稿率;中文論壇(小木蟲/知乎)因該刊屬純哲學期刊,非小木蟲主流理工科投稿社群覆蓋範圍,搜尋未見具體第一手退稿率討論;僅有SEO型論文仲介網站(letpub/iikx等)提供籠統「6-12週」數字且誤植出版社為Elsevier(實為Cambridge University Press),判定該來源不可靠,故不採用,留空。
-- **experiential.acceptance_note**: 未找到任何第一手論壇/社群對該刊接受率、接受偏好的具體討論(reddit r/AskAcademia 搜尋無相關結果;知乎搜尋只返回SCI分區/影響因子類SEO頁面,非真實投稿經驗分享)。
-- **experiential.reviewer_culture**: 沒有具體來源描述該刊審稿人文化(嚴苛/友善/意識形態傾向等);唯一具體第一手經驗(SciRev單則評論)僅提及流程冗長、編輯專業度受質疑,不足以概括「審稿人文化」,故不寫入該欄位,僅保留在review_time_months的敘述中並註明來源。
-- **ai_policy.gate/leniency (journal-specific)**: 未找到該刊獨有的 AI 使用政策頁面(僅連結至 CUP 出版集團通用倫理政策),故本欄位判定為集團層級政策套用而非期刊客製化規則,已在 summary 中註明。
-- **positioning.accepts_now (CFP)**: 搜尋未發現該刊(Philosophy of Science, PSA官方期刊)近期(2024-2026)有任何專刊徵稿(special issue CFP);找到的專刊徵稿屬於同領域其他期刊(Journal for General Philosophy of Science、Studies in History and Philosophy of Science),非本刊,故不計入本刊的positioning佐證,僅以最新一期實際刊出主題與官方稿約範圍推論。
+- **experiential.desk_reject_pct**: The SciRev page provides no rejection rate figure; PhilSci's official editorial policy page does not quantify the rejection rate; because this is a pure philosophy journal, it is outside the coverage of the mainstream science and engineering submission community on the Chinese forums (小木蟲 (Muchong)/知乎 (Zhihu)), and searching showed no specific first-hand discussion of rejection rates; only SEO-style paper agency sites (letpub/iikx etc.) give a vague '6-12 weeks' figure and wrongly name the publisher as Elsevier (it is actually Cambridge University Press), so that source is judged unreliable, not used, and the field is left blank.
+- **experiential.acceptance_note**: No specific first-hand forum/community discussion of the journal's acceptance rate or acceptance preferences was found (a reddit r/AskAcademia search had no relevant result; a 知乎 (Zhihu) search returned only SCI ranking-tier / impact factor SEO pages, not real submission experience sharing).
+- **experiential.reviewer_culture**: No specific source describes the journal's reviewer culture (harsh/friendly/ideological leaning etc.); the only specific first-hand experience (a single SciRev review) mentions only a drawn-out process and doubts about editorial professionalism, which is not enough to summarise 'reviewer culture', so it is not written into that field and is only kept in the review_time_months description with the source noted.
+- **ai_policy.gate/leniency (journal-specific)**: No AI use policy page unique to this journal was found (it only links to the CUP publishing group's generic ethics policy), so this field is judged to apply a group-level policy rather than journal-customised rules, as noted in the summary.
+- **positioning.accepts_now (CFP)**: The search found no recent (2024-2026) special issue call (special issue CFP) from this journal (Philosophy of Science, the official PSA journal); the special issue calls found belong to other journals in the same field (Journal for General Philosophy of Science, Studies in History and Philosophy of Science), not this one, so they are not counted as positioning support for this journal; inference is made only from the topics actually published in the latest issue and the scope of the official call for submissions.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com — 站內搜尋未見該刊(Philosophy of Science, CUP/PSA)專屬投稿討論串;該站社群以理工科SCI投稿為主,純哲學期刊覆蓋率低,判定為0 first-hand results
-- 知乎 zhihu — 搜尋僅返回SCI分區/影響因子類集稿/中介網站(letpub, iikx, xueshu等SEO頁面),其中至少一筆資訊有明確錯誤(誤稱出版社為Elsevier),判定為不可靠來源,0條可用第一手經驗
-- Reddit r/AskAcademia — WebSearch未檢索到任何該刊投稿/審稿經驗討論串,0 results
-- fabiaoji/相關中文論文代理網站 — 出現但性質為SEO/中介宣傳頁,非第一手經驗分享,不採信
+- 小木蟲 (Muchong, muchong.com) — the on-site search showed no submission thread specific to this journal (Philosophy of Science, CUP/PSA); the site's community mainly submits to science and engineering SCI journals, coverage of pure philosophy journals is low, judged as 0 first-hand results
+- 知乎 (Zhihu) — the search returned only SCI ranking-tier / impact factor submission-collection/agency sites (SEO pages from letpub, iikx, xueshu etc.), at least one of which has a clear error (wrongly naming the publisher as Elsevier); judged unreliable sources, 0 usable first-hand experience
+- Reddit r/AskAcademia — web search retrieved no submission/review experience thread for this journal, 0 results
+- fabiaoji / related Chinese paper agency sites — they appeared, but are SEO/agency promotional pages, not first-hand experience sharing, and are not accepted
 
 ---
 

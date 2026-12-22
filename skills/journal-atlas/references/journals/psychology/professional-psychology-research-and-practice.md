@@ -214,18 +214,18 @@
 - https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: APA 官方期刊頁與投稿指南頁均未載明是否為單盲/雙盲/開放式審查,搜尋未找到本刊專屬聲明
-- **positioning.accepts_now**: 無法直接存取近期(2024-2026)發表文章標題清單(scispace 頁面回傳403 Forbidden,APA PsycNet 期刊列表未逐篇檢視),故不敢對「當下實際接受什麼」下具體結論,僅能以官方 scope/writing guidelines 推論 methods_welcome
-- **experiential.desk_reject_pct**: SciRev 僅1筆評論未揭露此欄位,LetPub 頁面該期刊「同領域作者分享投稿經驗」顯示0條,無任何來源提供退稿率數字
-- **experiential.reviewer_culture**: 跨語言查核(小木虫、知乎、LetPub 投稿經驗欄、Reddit r/AskAcademia)均未找到針對本刊審稿人文化/風格的具體討論或第一手描述,唯一 SciRev 評論僅提及流程慢、意見不難,不足以構成「文化」敘事,故不編造
-- **peer_review.source_url**: 無專屬審查類型頁面可引用,故留空
+- **peer_review.type**: neither the official APA journal page nor the submission guidelines page states whether review is single-blind/double-blind/open, and searching found no statement specific to this journal
+- **positioning.accepts_now**: a list of recently (2024-2026) published article titles could not be accessed directly (the scispace page returned 403 Forbidden, and the APA PsycNet journal listing was not examined article by article), so no specific conclusion is drawn about 'what is actually accepted now', and methods_welcome can only be inferred from the official scope/writing guidelines
+- **experiential.desk_reject_pct**: SciRev's single review does not disclose this field, the LetPub page shows 0 entries for this journal's "submission experience shared by authors in the same field", and no source provides a rejection rate figure
+- **experiential.reviewer_culture**: cross-language checks (小木虫 (Muchong), 知乎 (Zhihu), the LetPub submission experience section, Reddit r/AskAcademia) found no specific discussion or first-hand description of this journal's reviewer culture/style; the only SciRev review mentions just that the process was slow and the comments not difficult, which is not enough to form a 'culture' narrative, so none is invented
+- **peer_review.source_url**: there is no dedicated review type page to cite, so it is left blank
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫(muchong.com): 搜尋「Professional Psychology Research and Practice 审稿」未返回本刊相關討論串
-- 知乎(zhihu): 搜尋「Professional Psychology Research and Practice 投稿」與「知乎 投稿」查詢僅返回期刊基本資料頁與其他期刊(如Frontiers in Psychology)投稿攻略,無本刊第一手投稿心得
-- LetPub(letpub.com.cn) 投稿經驗分享區: 該刊「同領域作者分享投稿經驗」欄位顯示0條(共0条),僅提供期刊速度評分7.0/10、去年發文52篇,無審稿週期/退稿率細節
+- 小木虫 (Muchong) (muchong.com): searching "Professional Psychology Research and Practice review" (in Chinese) returned no thread related to this journal
+- 知乎 (Zhihu) (zhihu): the queries "Professional Psychology Research and Practice submission" and "Zhihu submission" (in Chinese) returned only basic journal information pages and submission guides for other journals (such as Frontiers in Psychology), with no first-hand submission account for this journal
+- LetPub (letpub.com.cn) submission experience sharing section: this journal's "submission experience shared by authors in the same field" field shows 0 entries (total 0 entries), providing only a journal speed score of 7.0/10 and 52 articles published last year, with no review time/rejection rate details
 - Reddit r/AskAcademia: 搜尋「Professional Psychology: Research and Practice review」無返回結果
-- SciRev: 僅1筆評論,提供審查時長與流程評分(見 experiential 欄位)
+- SciRev: only 1 review, providing review duration and process score (see the experiential fields)
 
 ---
 

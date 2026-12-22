@@ -324,7 +324,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists with 1 review (https://scirev.org/journal/international-journal-on-digital-libraries/).
 - LetPub: a search page for another journal in this batch returned a generic list; no journal-specific page for this journal was identified, so 0 usable results.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "International Journal on Digital Libraries 期刊 投稿 审稿 经验 小木虫 知乎" returned no muchong or zhihu thread (0 results); it returned aggregator pages (impact-factor and Chinese Academy of Sciences partition data), which are secondary, unverified and not used.
+- 小木虫 (Muchong) and 知乎 (Zhihu): web search "International Journal on Digital Libraries journal submission review experience Muchong Zhihu" (Chinese search terms, translated) returned no muchong or zhihu thread (0 results); it returned aggregator pages (impact-factor and Chinese Academy of Sciences partition data), which are secondary, unverified and not used.
 - fabiaoji: not reached by web search; not checked directly.
 - Reddit: web search '"International Journal on Digital Libraries" IJDL submission experience review time reddit OR JCDL extended paper' returned no Reddit thread or first-hand author account (0 results).
 

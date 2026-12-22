@@ -216,19 +216,19 @@
 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8185493/
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 無法確認是 single-blind 或 double-blind；Springer 官方 submission-guidelines 頁被登入牆擋下，第三方資料庫搜尋摘要片段中也未見明確陳述
-- **preprint.allowed**: 未查得本刊具體適用的預印本政策頁面內容，不應套用其他期刊的通用 Springer 規則以免張冠李戴
-- **experiential.desk_reject_pct**: SciRev 查無本刊獨立頁面，中文彙整站僅給出審稿週期與模糊'容易'標籤，無具體退稿率數字
-- **experiential.reviewer_culture**: 無任何一手論壇/社群貼文描述審稿人風格、國籍傾向或審稿文化，僅有審稿週期數字，不足以支撐主觀敘述
-- **positioning.methods_welcome**: 無法在未登入情況下取得 2024-2026 文章標題列表，僅能依賴期刊 aims&scope 摘要與單一 2023 專刊 CFP 推斷大方向，不足以列出具體方法清單
-- **positioning.framing_required**: 同上，缺乏近期文章標題/摘要作為推斷依據
+- **peer_review.type**: it cannot be confirmed whether it is single-blind or double-blind; the official Springer submission-guidelines page was blocked by a login wall, and no explicit statement was seen in third-party database search summary fragments either
+- **preprint.allowed**: no content of a preprint policy page specifically applicable to this journal was found; general Springer rules from other journals should not be applied, to avoid misattribution
+- **experiential.desk_reject_pct**: no separate SciRev page for this journal was found; Chinese compilation sites give only review time and a vague 'easy' label, with no specific rejection rate figure
+- **experiential.reviewer_culture**: no first-hand forum/community post describes reviewer style, nationality leanings or review culture; there are only review time figures, not enough to support a subjective description
+- **positioning.methods_welcome**: the list of 2024-2026 article titles could not be obtained without logging in; only the journal aims&scope summary and a single 2023 special issue CFP can be relied on to infer the general direction, not enough to list specific methods
+- **positioning.framing_required**: same as above, lacking recent article titles/abstracts as a basis for inference
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — site-restricted search 無命中此期刊專屬討論串 (0 results)
-- 知乎 zhihu — 搜尋'審稿周期'僅命中同名但不同刊物的《Cognition》期刊問答，非本刊 (0 results for this journal)
-- 科研通/ablesci、letpub、gwyoo(中文投稿經驗彙整站，含使用者自填數據)— 一致回報 >12週審稿、接受難度「容易」，但疑似同源數據
-- SciRev scirev.org — 無此期刊獨立頁面(僅有其他同名系列期刊如 Cognition、Journal of Cognition、Brain and Cognition 等，均非本刊)，0 results
-- Reddit r/AskAcademia — WebSearch 無命中任何討論此期刊的貼文 (0 results)
+- Muchong (小木虫) muchong.com — the site-restricted search matched no dedicated thread on this journal (0 results)
+- Zhihu (知乎) zhihu — the 'review time' search matched only Q&As on the similarly named but different journal 'Cognition', not this journal (0 results for this journal)
+- Keyantong (科研通)/ablesci, letpub, gwyoo (Chinese submission experience compilation site with user-entered data) — consistently report >12 weeks of review and acceptance difficulty 'easy', but possibly data from the same source
+- SciRev scirev.org — no separate page for this journal (only other similarly named journals such as Cognition, Journal of Cognition, Brain and Cognition, none of them this journal), 0 results
+- Reddit r/AskAcademia — web search matched no post discussing this journal (0 results)
 
 ---
 

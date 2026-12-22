@@ -221,18 +221,18 @@ Consistent observations with concrete source support: (1) Slowness is the main c
 - zh-知乎: https://zhuanlan.zhihu.com/p/1588498096
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.journal_specific**: 找不到 Current Psychology 專屬 AI 政策頁;採用的是 Springer Nature 出版社層級通用政策,故 policy 層 signal 設中等(3)而非高。
-- **experiential.desk_reject_pct**: SciRev 該欄位為 n/a,官方與各聚合站均無公開 desk-reject 百分比;中文社群僅定性稱『稀少』,故留 null。
-- **experiential.acceptance_rate_numeric**: 無任何來源給出官方接受率數字(SciRev、editage、LetPub 皆 n/a 或未列),僅有定性描述,故不填數字。
-- **peer_review.source_url_direct**: Springer submission-guidelines 頁對 WebFetch 觸發 IdP 登入轉址,無法直取原文;double-blind/最少兩位審稿人之事實由搜尋結果摘要交叉確認,URL 仍列官方頁。
+- **ai_policy.journal_specific**: No AI policy page specific to Current Psychology could be found; Springer Nature's publisher-level general policy is used, so the policy layer signal is set to medium (3) rather than high.
+- **experiential.desk_reject_pct**: This SciRev field is n/a, and neither the official site nor any aggregator publishes a desk-reject percentage; the Chinese community only says qualitatively 'rare', so left null.
+- **experiential.acceptance_rate_numeric**: No source gives an official acceptance rate figure (SciRev, editage and LetPub are all n/a or do not list it); there are only qualitative descriptions, so no figure is entered.
+- **peer_review.source_url_direct**: The Springer submission-guidelines page triggered an IdP login redirect for direct page read, so the original could not be fetched directly; the facts of double-blind/at least two reviewers were cross-confirmed from search result summaries, and the URL still lists the official page.
 
 **Cross-language checks performed (mandatory per methodology):**
-- zh 小木虫/muchong: 直接站內結果 0 筆(搜尋可見但無獨立可引頁);相關訊息由 LetPub/發表记 聚合站補足
-- zh LetPub (letpub.com.cn): 命中 — IF (figure not copied)、中科院心理學 3 區(2023=4 區)、SSCI、年約 1,406 篇、對國人投稿活躍;無逐案審稿時間
-- zh 发表记 fabiaoji.com: 命中 — 逐案時間線:最快 4 個月接受、最長 16 個月多輪大修;審稿人『跑路』頻繁;編輯『相對溫和/耐心負責』;『除了慢沒缺點』重複三次
-- zh 知乎 zhihu.com: 命中 — 定位為 SSCI 老牌綜合刊,主編預審快、無版面費、對國人友善
-- en Reddit r/AskAcademia: 未取得 Current Psychology 專屬討論串(搜尋未回傳具體貼文);以 SciRev 英文逐案評論替代第一手英文經驗
-- en SciRev: 命中 — 20 則評論、含首輪 2.7 月/總 5.3 月/immediate rejection 33 天等量化數字與 18 則逐案明細
+- zh 小木虫 (Muchong)/muchong: 0 direct on-site results (visible in search but no standalone citable page); related information supplemented by LetPub/發表记 aggregator sites
+- zh LetPub (letpub.com.cn): matched — IF (figure not copied), Chinese Academy of Sciences psychology quartile 3 (2023=quartile 4), SSCI, about 1,406 articles a year, active for submissions from Chinese authors; no case-by-case review times
+- zh 发表记 fabiaoji.com: matched — case-by-case timelines: fastest acceptance 4 months, longest 16 months with multiple rounds of major revision; reviewers often 'disappear'; editors 'relatively gentle/patient and responsible'; 'no drawback except slow' repeated three times
+- zh 知乎 (Zhihu) zhihu.com: matched — positioned as a long-established SSCI general journal, fast editor-in-chief pre-screening, no page charges, friendly to Chinese authors
+- en Reddit r/AskAcademia: no thread dedicated to Current Psychology obtained (the search returned no specific post); SciRev's English case-by-case reviews are used in place of first-hand English experience
+- en SciRev: matched — 20 reviews, with quantitative figures such as first round 2.7 months/total 5.3 months/immediate rejection 33 days, and 18 case-by-case details
 
 ---
 

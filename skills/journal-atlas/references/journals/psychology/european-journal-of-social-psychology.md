@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S10288104,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 467.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Social and Intergroup Psychology | 2032 |
-| Cultural Differences and Values | 1200 |
-| Psychology of Moral and Emotional Judgment | 548 |
-| Behavioral Health and Interventions | 474 |
-| Experimental Behavioral Economics Studies | 221 |
-| Evolutionary Psychology and Human Behavior | 201 |
-| Gender Diversity and Inequality | 193 |
-| Emotions and Moral Behavior | 175 |
-| Death Anxiety and Social Exclusion | 166 |
-| Decision-Making and Behavioral Economics | 158 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 180 | 180 of 467 |
+| Misinformation and Its Impacts | 20 | 20 of 467 |
+| Psychology of Moral and Emotional Judgment | 18 | 18 of 467 |
+| Decision-Making and Behavioral Economics | 13 | 13 of 467 |
+| Attachment and Relationship Dynamics | 13 | 13 of 467 |
+| Death Anxiety and Social Exclusion | 13 | 13 of 467 |
+| Forgiveness and Related Behaviors | 10 | 10 of 467 |
+| LGBTQ Health, Identity, and Policy | 9 | 9 of 467 |
+| Psychological Well-being and Life Satisfaction | 9 | 9 of 467 |
+| Cultural Differences and Values | 8 | 8 of 467 |
 
 ### Orientation
 
@@ -203,11 +201,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** Publisher(Wiley)層級政策適用於此期刊(未見期刊自訂 AI 頁面)。允許用生成式AI輔助語言潤飾、結構調整、構想發展、文獻檢索,但禁止列AI為作者/共同作者、禁止用AI生成或竄改圖像/圖表/原始數據、禁止產出未經查核的內容;要求在Materials/Methods或同等章節揭露AI工具使用。leniency=3(允許輔助但門檻明確、需揭露,非全面禁止亦非完全開放)。gate=conditional(需揭露,非需要編輯部逐案批准)。
+**AI-research finding (policy):** The Publisher (Wiley)-level policy applies to this journal (no journal-written AI page seen). Generative AI is allowed to assist with language polishing, restructuring, idea development and literature search, but it is prohibited to list AI as author/co-author, to use AI to generate or alter images/figures/raw data, or to produce unchecked content; disclosure of AI tool use is required in Materials/Methods or an equivalent section. leniency=3 (assistance allowed but with clear thresholds and disclosure required, neither a total ban nor fully open). gate=conditional (disclosure required, not case-by-case editorial approval).
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2025)刊出文章涵蓋:跨群體接觸與社會凝聚力之縱貫研究(青少年,分裂社會脈絡,Belfast/Bradford)、社會認知、態度、群體歷程等傳統社會心理學主題。期刊明確歡迎「empirical, meta-analytical or theoretical research」以及「methodological contributions」,涵蓋跨群體關係、群體歷程、社會認知、態度、社會影響與說服、自我與認同、語言與思考、情感、具身認知、跨文化現象等。
+**AI-research finding (positioning — what the journal accepts now):** Recently (2025) published articles include: longitudinal research on intergroup contact and social cohesion (adolescents, divided society context, Belfast/Bradford), and traditional social psychology topics such as social cognition, attitudes and group processes. The journal explicitly welcomes "empirical, meta-analytical or theoretical research" and "methodological contributions", covering intergroup relations, group processes, social cognition, attitudes, social influence and persuasion, self and identity, language and thought, affect, embodied cognition, cross-cultural phenomena, etc.
 
-**AI-research finding (experiential):** SciRev 樣本量極小(僅5筆評論,1區間即2.3份審查報告、1.0輪審查),最近一筆記錄結果為「immediately rejected」;無足夠樣本推論整體拒稿率或接受率 
+**AI-research finding (experiential):** The SciRev sample is very small (only 5 reviews, 1 range being 2.3 review reports and 1.0 review rounds), and the most recent record's outcome is "immediately rejected"; there is not enough of a sample to infer an overall rejection or acceptance rate
 
 **Sources cited in this pass:**
 - https://onlinelibrary.wiley.com/doi/10.1002/ejsp.3121
@@ -225,7 +223,7 @@
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com — 0 results for this journal (site-restricted search returned no muchong.com hits)
-- 知乎 zhihu.com — hits only in generic SSCI/CSSCI journal-ranking list articles (e.g. 心理學類SSCI期刊匯總); no first-hand submission/review-experience posts found
+- 知乎 (Zhihu) zhihu.com — hits only in generic SSCI/CSSCI journal-ranking list articles (e.g. compilations of psychology SSCI journals); no first-hand submission/review-experience posts found
 - fabiaoji — no results found (not indexed / not searched successfully)
 - Reddit r/AskAcademia — 0 threads found discussing this journal specifically
 
@@ -267,6 +265,6 @@
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + EASP European social-psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

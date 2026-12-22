@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S146984626,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 464.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Social and Intergroup Psychology | 463 |
-| Cultural Differences and Values | 303 |
-| Behavioral Health and Interventions | 257 |
-| Psychology of Moral and Emotional Judgment | 197 |
-| Diverse Scientific and Economic Studies | 148 |
-| Human auditory perception and evaluation | 148 |
-| Educational Robotics and Engineering | 148 |
-| Psychological Well-being and Life Satisfaction | 96 |
-| Mental Health Research Topics | 94 |
-| Death Anxiety and Social Exclusion | 87 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 75 | 75 of 464 |
+| COVID-19 and Mental Health | 32 | 32 of 464 |
+| Attachment and Relationship Dynamics | 30 | 30 of 464 |
+| Personality Traits and Psychology | 25 | 25 of 464 |
+| Racial and Ethnic Identity Research | 21 | 21 of 464 |
+| Vaccine Coverage and Hesitancy | 20 | 20 of 464 |
+| Cultural Differences and Values | 16 | 16 of 464 |
+| Behavioral Health and Interventions | 16 | 16 of 464 |
+| Psychological Well-being and Life Satisfaction | 11 | 11 of 464 |
+| LGBTQ Health, Identity, and Policy | 8 | 8 of 464 |
 
 ### Orientation
 
@@ -200,11 +198,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 找不到 SPPC 期刊專屬的 AI 政策頁面；適用的是 Wiley 出版社通用政策(未見期刊層級覆寫)。政策要點(經二手摘要確認,原始 PDF 因 402 付費牆無法直接讀取全文):生成式 AI 工具(如 ChatGPT)不得列名為作者(理由:無法在無人類指導下發起原創研究,依循 COPE 立場聲明);若作者使用 AIGC 工具產出手稿任何部分,須在 Methods 或 Acknowledgements 段落透明揭露使用的工具、原因與人工查核方式。屬於「允許使用但強制揭露、禁止掛名」型政策,故列為 conditional gate、寬容度中等(3/5)。因無法確認是否有 SPPC 期刊層級的補充規定,且原始政策全文未能直接讀取(僅靠 WebSearch 摘要),信號品質定為 2。
+**AI-research finding (policy):** No AI policy page specific to SPPC was found; what applies is Wiley's publisher-wide policy (no journal-level override was seen). Policy points (confirmed through second-hand summaries; the full text of the original PDF could not be read directly because of a 402 paywall): generative AI tools (such as ChatGPT) must not be listed as authors (reason: they cannot initiate original research without human direction, following the COPE position statement); if authors use AIGC tools to produce any part of the manuscript, the tools used, the reasons and the manner of human checking must be transparently disclosed in the Methods or Acknowledgements section. This is an "allowed but mandatory disclosure, authorship prohibited" type of policy, hence listed as a conditional gate with moderate leniency (3/5). Because it could not be confirmed whether there are SPPC journal-level supplementary rules, and the full original policy could not be read directly (relying only on a web search summary), signal quality is set at 2.
 
-**AI-research finding (positioning — what the journal accepts now):** 傳統上為「同儕評閱的文獻回顧/立場性綜述」期刊(不刊登原創實徵研究),但近期(依 2025-2026 搜尋結果)已開放「簡潔實徵報告」(concise submissions reporting research findings based on high quality datasets),包括資料驅動的理論發展、科學創新、重複驗證研究(replication studies)、期中發現(interim findings)等,字數上限 5000 字(不含摘要與參考文獻),通常落在 3000-4000 字。另有現行 Special Issue CFP「Policy Impacts on Social Psychology」(摘要截止 2025-04-21,聯絡人 Debbie Ma),要求論文對非科學背景讀者(non-science audiences)可讀。
+**AI-research finding (positioning — what the journal accepts now):** Traditionally a journal of "peer-reviewed literature reviews/position overviews" (not publishing original empirical research), but recently (according to 2025-2026 search results) it has opened to "concise empirical reports" (concise submissions reporting research findings based on high quality datasets), including data-driven theory development, scientific innovation, replication studies, interim findings, etc., with a word limit of 5000 words (excluding abstract and references), usually in the range of 3000-4000 words. There is also a current Special Issue CFP "Policy Impacts on Social Psychology" (abstract deadline 2025-04-21, contact Debbie Ma), requiring papers to be readable for non-science audiences.
 
-**AI-research finding (experiential):** SciRev 唯一一筆評論(n=1)：審稿意見被評為「Professional and helpful reviews that helped significantly improve the manuscript」,審稿品質評分 5.0/5.0、期刊整體處理評分 5.0/5.0,但該篇稿件最終被建議拒絕(reject recommendation)。樣本數極小(僅1筆),不足以代表期刊整體。 
+**AI-research finding (experiential):** The only review on SciRev (n=1): the review comments were rated "Professional and helpful reviews that helped significantly improve the manuscript", with a review quality score of 5.0/5.0 and an overall journal handling score of 5.0/5.0, but the manuscript ultimately received a reject recommendation. The sample is extremely small (only 1 entry), not enough to represent the journal as a whole.
 
 **Sources cited in this pass:**
 - WebSearch snippet citing compass.onlinelibrary.wiley.com forauthors.html (accepted article types incl. concise empirical reports)
@@ -213,17 +211,17 @@
 - https://www.thesify.ai/blog/ai-policies-academic-publishing-2025 (secondary summary of Wiley general policy; primary Wiley PDF at https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf returned HTTP 402 on direct fetch)
 
 **Fields no evidence was found for:**
-- **peer_review.type**: 未能在可存取頁面找到明確標示(單盲/雙盲/開放),Wiley 期刊頁面 forauthors.html 對此稿件的直接 WebFetch 回傳 HTTP 402(付費牆),WebSearch 摘要亦未提及審稿制度細節
-- **preprint.allowed**: 無法取得期刊專屬的 preprint 政策原文；僅查到一般投稿聲明(未曾發表過)，未見對 preprint server(如 PsyArXiv)存放前發表的明確允許/禁止表述
-- **experiential.desk_reject_pct**: SciRev 對此期刊的 immediate rejection rate 欄位顯示 n/a(僅1筆評論且該欄未填)
-- **experiential.reviewer_culture**: 小木虫(muchong.com)、知乎、Reddit r/AskAcademia 均查無與此期刊相關的具體審稿文化討論(見 cross_language_checked，皆為0筆)，唯一可用的第一手資料只有 SciRev 的單一筆評論，不足以描述審稿文化
-- **ai_policy.source_url (primary)**: Wiley 官方 Generative AI Policy PDF 與 authors.wiley.com 政策頁在直接 WebFetch 時均回傳 HTTP 402(付費牆/需授權),僅能透過 WebSearch 對該文件的二手摘要取得政策內容,未讀到政策全文原文
+- **peer_review.type**: no clear marking (single-blind/double-blind/open) was found on accessible pages; a direct direct page read of the Wiley journal page forauthors.html for this manuscript returned HTTP 402 (paywall), and web search summaries also mention no review system details
+- **preprint.allowed**: the original text of a journal-specific preprint policy could not be obtained; only the general submission statement (not previously published) was found, with no clear wording allowing/prohibiting prior posting on a preprint server (such as PsyArXiv)
+- **experiential.desk_reject_pct**: the SciRev immediate rejection rate field for this journal shows n/a (only 1 review, and the field was not filled in)
+- **experiential.reviewer_culture**: no specific discussion of review culture related to this journal was found on 小木虫 (Muchong) (muchong.com), 知乎 (Zhihu) or Reddit r/AskAcademia (see cross_language_checked, all 0 entries); the only usable first-hand material is the single SciRev review, not enough to describe review culture
+- **ai_policy.source_url (primary)**: Wiley's official Generative AI Policy PDF and the authors.wiley.com policy page both returned HTTP 402 (paywall/authorization required) on direct direct page read, so the policy content could only be obtained through second-hand web search summaries of the document, and the original full policy text was not read
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 站內搜尋(site:muchong.com + 期刊名)0筆相關結果
-- 知乎 zhihu — 關鍵字「Social and Personality Psychology Compass 知乎 审稿」與「审稿经验/投稿经验 spc3」均0筆針對本刊的第一手討論
+- 小木虫 (Muchong) muchong.com — on-site search (site:muchong.com + journal name) had 0 relevant results
+- 知乎 (Zhihu) zhihu — the keywords "Social and Personality Psychology Compass Zhihu review" and "review experience/submission experience spc3" (in Chinese) both had 0 first-hand discussions of this journal
 - Reddit r/AskAcademia — site:reddit.com 搜尋「Social and Personality Psychology Compass」0筆結果
-- SciRev — 找到期刊專屬頁面，1筆評論(first review round 12.9週,審稿品質5.0/5.0,建議拒絕)
+- SciRev — found the journal-specific page, 1 review (first review round 12.9 weeks, review quality 5.0/5.0, rejection recommended)
 
 ---
 
@@ -262,5 +260,5 @@
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Wiley publisher + Wiley Compass series accessible-review editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

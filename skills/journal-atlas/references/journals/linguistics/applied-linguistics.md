@@ -294,7 +294,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page and reviews page exist, 5 reviews (figures used above).
 - LetPub: journal page exists, header shows 1 review; the text of the review was not in the fetched page.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Applied Linguistics Oxford journal 投稿 审稿周期 经验 小木虫 OR 知乎 OR 发表记 applin" returned no muchong or zhihu thread about this journal.
+- 小木虫 (Muchong) and 知乎 (Zhihu): web search "Applied Linguistics Oxford journal submission review time experience Muchong OR Zhihu OR Fabiaoji applin" (Chinese search terms, translated) returned no muchong or zhihu thread about this journal.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "reddit", "submission experience", "review time", "desk reject" returned no Reddit thread.
 - Princeton "Reviews of Peer-Reviewed Journals in the Humanities and Social Sciences" (2022): a short descriptive review by one author with word count, issues per year and style; no review-time experience (secondary).

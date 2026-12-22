@@ -211,24 +211,24 @@
 **Sources cited across this entry:**
 - http://www.letpub.com.cn/index.php?journalid=11436&page=journalapp&view=detail (欄位存在但無資料)
 - https://istss.org/education-research/journal-of-traumatic-stress/jts-special-topics-issue-on-trauma-and-posttraumatic-stress-among-2slgbtqia-individuals-and-communities/
-- https://klxksci.com/zixun/5139.html (行銷性質頁面,聲稱審稿週期短但無可查核數據,且無法二次驗證原文)
+- https://klxksci.com/zixun/5139.html (a marketing-type page claiming a short review time but with no checkable data, and the original text could not be re-verified)
 - https://onlinelibrary.wiley.com/page/journal/15736598/homepage/call-for-papers
 - https://scipubplus.com/hub/blog/comparing-ai-policies-for-academic-authors-elsevier-vs-wiley/ ; https://www.wiley.com/en-us/publish/book/resources/ai-guidelines/
 - https://scirev.org/journal/journal-of-traumatic-stress/ (0 reviews, all metrics n/a)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: Wiley 官方 forauthors.html 與 aims.htm 頁面回傳 HTTP 402 Payment Required,無法直接讀取期刊審稿制度說明;ISTSS 官網頁面僅提及「peer-reviewed」但未指明 single/double-blind;WebSearch 未找到任何來源明確指出 JTS 採用何種審稿盲法。
-- **experiential.review_time_months**: SciRev 該期刊頁面 0 筆評論,所有時間指標 n/a;LetPub 中文論壇對應欄位為空;未在小木蟲、知乎、Reddit r/AskAcademia 找到任何具體月數/週數的第一手審稿時長討論。
-- **experiential.desk_reject_pct**: SciRev「去年立即拒絕比例」欄位為 n/a;未找到任何論壇貼文提供具體拒稿率數字。
-- **experiential.reviewer_culture**: 未找到任何具體、可歸因來源(小木蟲/知乎/Reddit)描述審稿人風格或文化的第一手貼文;僅有 klxksci.com 泛泛提及「對中國作者不太友善、Chinese author 佔比 5-10%」,但該說法缺乏可查核的具體審稿互動描述,且來源本身為行銷網站,未達採信門檻。
-- **peer_review.source_url**: 同 peer_review.type:官方頁面 402 無法存取,無替代第一手來源確認審稿制度細節(僅能確認期刊為 peer-reviewed,制度細節未知)。
+- **peer_review.type**: Wiley's official forauthors.html and aims.htm pages returned HTTP 402 Payment Required, so the journal's description of its review system could not be read directly; the ISTSS website page mentions only "peer-reviewed" without specifying single/double-blind; web search found no source stating clearly which blinding method JTS uses.
+- **experiential.review_time_months**: the SciRev page for this journal has 0 reviews and all time metrics are n/a; the corresponding field on the LetPub Chinese forum is empty; no first-hand discussion of review duration with specific months/weeks was found on 小木虫 (Muchong), 知乎 (Zhihu) or Reddit r/AskAcademia.
+- **experiential.desk_reject_pct**: the SciRev field "immediate rejection ratio last year" is n/a; no forum post providing a specific rejection rate figure was found.
+- **experiential.reviewer_culture**: no first-hand post from a specific, attributable source (Muchong/Zhihu/Reddit) describing reviewer style or culture was found; only klxksci.com mentions in passing that it is "not very friendly to Chinese authors, with Chinese authors at 5-10%", but that claim lacks a checkable description of specific review interactions, and the source itself is a marketing website, so it does not meet the threshold for adoption.
+- **peer_review.source_url**: same as peer_review.type: the official page returned 402 and could not be accessed, and there is no alternative first-hand source to confirm details of the review system (only that the journal is peer-reviewed can be confirmed; system details unknown).
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com — 透過 WebSearch 間接命中(klxksci.com 引用小木蟲式論壇語氣的投稿經驗頁),但未能直接開啟 muchong.com 原始討論串取得逐字第一手資料;klxksci.com 頁面本身 403 無法核實
-- LetPub — 找到期刊專頁,含「審稿週期」「錄用比例」欄位但均為空白(0 筆使用者填寫)
-- 知乎 zhihu — WebSearch 查詢未返回任何 JTS 專屬討論串
-- Reddit r/AskAcademia — site:reddit.com 查詢 0 相關結果,未找到任何討論
-- SciRev — 找到期刊頁面,0 reviews,全部指標 n/a
+- 小木虫 (Muchong) muchong.com — matched indirectly via web search (a submission experience page on klxksci.com citing a Muchong-forum-style tone), but the original muchong.com thread could not be opened directly to obtain verbatim first-hand material; the klxksci.com page itself returned 403 and could not be verified
+- LetPub — found the journal's dedicated page, with "review time" and "acceptance ratio" fields but both empty (0 user entries)
+- 知乎 (Zhihu) zhihu — the web search query returned no thread dedicated to JTS
+- Reddit r/AskAcademia — site:reddit.com query had 0 relevant results, no discussion found
+- SciRev — found the journal page, 0 reviews, all metrics n/a
 
 ---
 

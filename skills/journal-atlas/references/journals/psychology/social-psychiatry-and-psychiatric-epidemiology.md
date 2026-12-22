@@ -215,16 +215,16 @@
 - https://scirev.org/reviews/social-psychiatry-and-psychiatric-epidemiology/
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev 該欄位標示為 n/a,無其他一手數據來源提供具體桌拒百分比。
-- **experiential.reviewer_culture**: 小木蟲(muchong.com)該刊頁面經查為 0 則使用者評論/心得(頁面顯示 '0 users provide references');WebSearch 對 Reddit r/AskAcademia 該刊名稱查無討論串;知乎與 fabiaoji 未查得具體一手心得。無足夠一手描述可支撐審稿人文化的具體論斷,故留空,不編造通用敘事。
-- **preprint.allowed (journal-specific nuance)**: 本刊投稿指引頁面本身未見專屬預印本條款文字,僅能以 Springer Nature 集團通用政策推定適用;未找到本刊編輯部對預印本的專屬聲明或案例。
+- **experiential.desk_reject_pct**: this field is marked n/a on SciRev, and no other first-hand data source provides a specific desk rejection percentage.
+- **experiential.reviewer_culture**: the page for this journal on 小木虫 (Muchong) (muchong.com) was checked and has 0 user comments/accounts (the page shows '0 users provide references'); a web search of Reddit r/AskAcademia for the journal name found no thread; no specific first-hand account was found on Zhihu or fabiaoji. There is not enough first-hand description to support any specific judgment on reviewer culture, so it is left blank and no generic narrative is invented.
+- **preprint.allowed (journal-specific nuance)**: no dedicated preprint clause text was seen on the journal's own submission guidelines page, so the Springer Nature group's general policy can only be presumed to apply; no dedicated statement or case on preprints from the journal's editorial office was found.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com (SCI期刊點評頁 jid=7581): 頁面存在但顯示 0 則使用者評論/心得,僅基本期刊metadata(ISSN、月刊、Springer出版、SCI/SSCI收錄),無審稿經驗文字
-- 知乎 zhihu: WebSearch 未檢索到針對本刊的具體討論串或心得文章 (0 results)
-- fabiaoji: 未檢索到針對本刊的具體投稿心得結果 (0 results)
-- Reddit r/AskAcademia: WebSearch 未檢索到針對本刊名稱的具體討論串 (0 results)
-- SciRev (英文, query-time 量化來源): 7 則評論,提供審稿時長/輪數/品質評分等具體數字,已採用
+- 小木虫 (Muchong) muchong.com (SCI journal review page jid=7581): the page exists but shows 0 user comments/accounts, only basic journal metadata (ISSN, monthly, published by Springer, indexed in SCI/SSCI), with no review experience text
+- 知乎 (Zhihu) zhihu: web search retrieved no specific thread or experience article about this journal (0 results)
+- fabiaoji: no specific submission experience result for this journal was retrieved (0 results)
+- Reddit r/AskAcademia: web search retrieved no specific thread for this journal's name (0 results)
+- SciRev (English, query-time quantitative source): 7 reviews, providing specific figures such as review duration/rounds/quality scores, adopted
 
 ---
 

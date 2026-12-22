@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20 |
 
 ### Preprint Policy
@@ -215,18 +215,18 @@
 - https://www.theijp.org/submissions/
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 該刊頁面顯示 0 筆使用者評論，Duration first review round 標示為 n/a；跨語言論壇（小木虫/知乎/fabiaoji/Reddit）搜尋均無具體討論串，故無第一手數據可用
-- **experiential.desk_reject_pct**: SciRev 顯示 % immediately rejected last year: n/a，無其他公開來源提供具體數字
-- **experiential.acceptance_note**: SciRev 顯示 % accepted last year: n/a，且無跨語言論壇一手經驗分享可佐證
-- **experiential.reviewer_culture**: 未找到任何具體、可引用來源描述審稿人文化或風格，僅有期刊自陳採雙盲審稿制度，缺乏第一手投稿人敘述，為避免無來源的主觀敘事故留空
-- **ai_policy (journal-specific detail)**: 僅找到 Taylor & Francis 出版社層級通用 AI 政策，期刊自身 submissions 頁未訂立針對作者使用生成式 AI 撰稿的專屬規則（僅提及出版流程中 AI 產製圖像描述），此欄為推論自出版社政策，非期刊獨有確認
+- **experiential.review_time_months**: the SciRev page for this journal shows 0 user reviews, and Duration first review round is marked n/a; searches of cross-language forums (小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit) found no specific thread, so no first-hand data is available
+- **experiential.desk_reject_pct**: SciRev shows % immediately rejected last year: n/a, and no other public source provides a specific figure
+- **experiential.acceptance_note**: SciRev shows % accepted last year: n/a, and there is no first-hand experience sharing on cross-language forums to corroborate
+- **experiential.reviewer_culture**: no specific, citable source describing reviewer culture or style was found; there is only the journal's own statement that it uses double-blind review, and first-hand submitter accounts are lacking, so it is left blank to avoid a subjective narrative without a source
+- **ai_policy (journal-specific detail)**: only Taylor & Francis's publisher-level general AI policy was found; the journal's own submissions page sets no dedicated rule for authors' use of generative AI in writing (it only mentions a description of AI-produced images in the publishing process); this field is inferred from the publisher policy and is not confirmed as unique to the journal
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內搜尋僅回傳一般投稿版塊連結，未找到針對此期刊的具體討論串或審稿經驗分享，0 results
-- 知乎 zhihu — 未回傳知乎站內針對此刊的具體討論結果，0 results
-- fabiaoji — 搜尋未回傳任何針對此期刊的頁面，0 results
-- Reddit r/AskAcademia — 搜尋未回傳任何相關討論串，0 results
-- SciRev — 期刊有專屬頁面但『No reviews have yet been submitted for this journal』，所有欄位(% accepted, % immediately rejected, review duration, decision time, avg review reports)均為 n/a
+- 小木虫 (Muchong) muchong.com — the on-site search returned only general submission board links, with no specific thread or review experience sharing about this journal found, 0 results
+- 知乎 (Zhihu) zhihu — no specific discussion of this journal within Zhihu was returned, 0 results
+- fabiaoji — the search returned no page about this journal, 0 results
+- Reddit r/AskAcademia — the search returned no relevant thread, 0 results
+- SciRev — the journal has a dedicated page but 'No reviews have yet been submitted for this journal', and all fields (% accepted, % immediately rejected, review duration, decision time, avg review reports) are n/a
 
 ---
 
@@ -236,7 +236,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; submission language added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

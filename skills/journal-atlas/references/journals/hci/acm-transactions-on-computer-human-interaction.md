@@ -77,11 +77,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Follows ACM publisher AI policy |
-| **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 4 (disclosure-based; AI cannot be listed as author) |
-| **Summary** | Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Has journal-specific AI policy?** | No own rule found: the ACM policy applies |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
+| **Leniency (1-5)** | 4 |
+| **Summary** | Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -200,7 +200,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** This is an ACM publisher-wide policy (ACM Policy on Authorship), not TOCHI-specific. Use of generative AI tools to create content (text, tables, graphs, code, data, citations) is PERMITTED but must be fully disclosed (e.g., an Acknowledgements statement such as "ChatGPT was utilized to generate sections of this Work..."). Generative AI tools cannot be listed as authors; all co-authors must meet ACM's authorship criteria. Separately, ACM prohibits reviewers from submitting papers to LLMs/plagiarism detectors/summarizers or using generative AI to write reviews. Basic word-processing/grammar tools are exempt from disclosure. No TOCHI-specific supplementary AI policy was found beyond this ACM-wide policy referenced on the journal's pages.
+**AI-research finding (policy):** This is an ACM-wide policy, not TOCHI-specific. Separately, ACM prohibits reviewers from submitting papers to LLMs/plagiarism detectors/summarizers or using generative AI to write reviews. The earlier ACM rule, that any AI-made content must be fully disclosed, was replaced on 14 May 2026: AI help with writing needs no disclosure, AI used in the research must be described in the methods section (sources in the AI Policy table).
 
 **AI-research finding (positioning — what the journal accepts now):** Flagship general HCI journal; recent scope/CFP signals show breadth across: interaction techniques and interactive systems, accessibility, human-AI/generative-AI interaction (esp. in healthcare and design contexts), VR/AR and embodied interaction, computational/quantitative HCI methods, qualitative and Research-through-Design work, critical/theoretical HCI (e.g. 'unmaking' HCI), and HCI history/theory. Also runs themed special issues (e.g., 'HCI and the Body - Reimagining Women's Health', 'Human-centred AI in healthcare', 'Digital Touch and HCI').
 
@@ -271,3 +271,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-18 | Removed the First-hand reports line: it records a publication announcement only, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
 | 2026-12-22 | The subscription route and the restricted version of record removed, because every article is now open access. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

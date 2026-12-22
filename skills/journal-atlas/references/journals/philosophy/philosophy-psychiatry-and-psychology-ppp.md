@@ -264,7 +264,7 @@ Counts of records mentioning each topic in titles/abstracts among the 139 with a
 - OpenAlex `works` keyword counts: the free daily budget was exhausted, so Crossref replaced them. Because only 30% of records have abstracts, all keyword counts are weak lower bounds.
 
 **Cross-language and forum checks performed (2026-11-23):**
-- 小木虫 / 知乎 / LetPub: one Chinese-language web search for the journal name plus 投稿 / 审稿周期 / 经验 returned only an aggregator page (iikx.com) with empty "experience" fields and pages for a different journal (Philosophical Psychology); 0 first-hand posts. The earlier pass also recorded 0 results on 小木虫, 知乎 and fabiaoji.
+- 小木虫 (Muchong) / 知乎 (Zhihu) / LetPub: one Chinese-language web search for the journal name plus submission / review time / experience (Chinese search terms, translated) returned only an aggregator page (iikx.com) with empty "experience" fields and pages for a different journal (Philosophical Psychology); 0 first-hand posts. The earlier pass also recorded 0 results on 小木虫 (Muchong), 知乎 (Zhihu) and fabiaoji.
 - Reddit / Daily Nous: one search for submission experience returned 0 posts about PPP; review-time figures that surfaced belong to Philosophical Psychology, not PPP, and were discarded.
 - SciRev: journal page and reviews page both read; 0 reviews.
 

@@ -75,11 +75,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
-| **Explicit permission gate?** | No — disclosure-based (routine grammar/spell-check tools exempt) |
+| **Has journal-specific AI policy?** | No own rule found: the ACM policy applies |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Summary** | Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -195,11 +195,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 ACM 出版社統一政策(非 TACCESS 專屬頁面)。AI 生成工具不得列為作者;使用 AI 撰寫文稿現已「不再要求揭露」;但若 AI 被用於研究執行本身(方法設計、資料生成、程式碼、分析、模擬等),則必須在方法章節詳述用途。所有掛名作者對內容(含 AI 產出部分)負完全責任,發現誠信問題可導致拒稿或已發表文章撤稿。截至查證時(2026-07-13)未找到 TACCESS 期刊層級的獨立 AI 政策頁面,推定沿用 ACM 全站政策。
+**AI-research finding (policy):** This is ACM's publisher-wide unified policy (not a TACCESS-specific page). AI generation tools must not be listed as authors; using AI to write the manuscript is now 'no longer required to be disclosed'; but if AI is used in carrying out the research itself (method design, data generation, code, analysis, simulation, etc.), its use must be described in detail in the methods section. All named authors bear full responsibility for the content (including AI-produced parts), and discovered integrity problems may lead to rejection or retraction of published articles. As of the time of checking (2026-07-13) no standalone TACCESS journal-level AI policy page was found, so it is presumed to follow the ACM-wide policy.
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2025)刊出文章涵蓋:自閉症成人壓力管理的 AR 自助介入需求蒐集、四邊形學習的實體使用者介面(Tangible UI)、HCI 研究中 VR 無障礙性的概念化批判回顧、視覺化描述(audio description)專業工作實務變遷之質性研究、智能障礙成人的數位獨立與功能獨立相關性研究、BLV(全盲/低視力)觸覺回饋系統性文獻回顧的勘誤。另有專屬 ASSETS 研討會擴充論文專區(TACCESS 與 ASSETS/W4A 有正式論文互通機制)。
+**AI-research finding (positioning — what the journal accepts now):** Recently (2025) published articles cover: requirements gathering for AR self-help interventions for stress management in autistic adults, a tangible user interface (Tangible UI) for learning quadrilaterals, a conceptual critical review of VR accessibility in HCI research, a qualitative study of changes in the professional practice of audio description, research on the correlation between digital independence and functional independence in adults with intellectual disabilities, and an erratum to a systematic literature review of haptic feedback for BLV (blind/low vision) people. There is also a dedicated section for extended ASSETS conference papers (TACCESS has a formal paper exchange mechanism with ASSETS/W4A).
 
-**AI-research finding (experiential):** 期刊自述審稿目標為投稿後三個月內回覆,採 3-4 位審稿人、最多兩輪大修;此為期刊官方聲明的政策目標,非投稿人第一手經驗數據,故不計入 review_time_months 欄位。 
+**AI-research finding (experiential):** The journal states that its review goal is to respond within three months of submission, using 3-4 reviewers and at most two rounds of major revision; this is a policy goal officially stated by the journal, not first-hand submitter experience data, so it is not counted in the review_time_months field.
 
 **Sources cited in this pass:**
 - https://dl.acm.org/journal/taccess/about
@@ -209,18 +209,18 @@
 - https://www.acm.org/publications/policies/frequently-asked-questions
 
 **Fields no evidence was found for:**
-- **peer_review.type**: TACCESS 官方頁面未明文標示 single-blind 或 double-blind;推定為 single-blind 是根據 author-guidelines 要求投稿時即需附上作者姓名與單位(無匿名化稿件格式要求),而非期刊明文聲明,信心中等。
-- **experiential.review_time_months**: SciRev 該期刊頁面所有欄位(accept %, desk-reject %, review duration, impact factor)皆為 'n/a'(0 筆讀者提交評論);查無小木虫(muchong.com)、知乎、fabiaoji 相關討論串;Reddit r/AskAcademia 及一般 Reddit 搜尋亦無提及 TACCESS 的貼文。僅有期刊自述的政策目標(3 個月),非第一手經驗,不足以作為 experiential 欄位依據。
-- **experiential.desk_reject_pct**: SciRev 該欄位為 'n/a',無任何第一手來源。
-- **experiential.reviewer_culture**: 查無任何論壇(中文或英文)第一手審稿文化描述,無法在不捏造的前提下填寫。
-- **ai_policy (journal-specific page)**: 未能找到 TACCESS 期刊層級專屬的 AI 使用政策頁面(dl.acm.org/journal/taccess 下無對應頁籤);本記錄採用 ACM 出版社全站政策作為代理,已於 ai_policy.summary 註明此限制。
+- **peer_review.type**: the official TACCESS pages do not explicitly state single-blind or double-blind; the presumption of single-blind rests on the author-guidelines requiring author names and affiliations at submission (no anonymized manuscript format requirement), not on an explicit statement by the journal, medium confidence.
+- **experiential.review_time_months**: all fields on the SciRev page for this journal (accept %, desk-reject %, review duration, impact factor) are 'n/a' (0 reader-submitted reviews); no related thread was found on Muchong (小木虫) (muchong.com), Zhihu (知乎) or fabiaoji; Reddit r/AskAcademia and general Reddit searches also had no post mentioning TACCESS. There is only the journal's self-stated policy goal (3 months), which is not first-hand experience and is not enough to support the experiential field.
+- **experiential.desk_reject_pct**: this SciRev field is 'n/a', with no first-hand source.
+- **experiential.reviewer_culture**: no first-hand description of review culture was found on any forum (Chinese or English), so it cannot be filled in without fabrication.
+- **ai_policy (journal-specific page)**: no TACCESS journal-level AI use policy page could be found (there is no corresponding tab under dl.acm.org/journal/taccess); this record uses ACM's publisher-wide policy as a proxy, and the limitation is noted in ai_policy.summary.
 
 **Cross-language checks performed:**
-- SciRev (scirev.org/journal/acm-transactions-on-accessible-computing) — 0 篇讀者評論,所有數據欄位皆為 n/a
-- 小木虫 muchong.com — 搜尋無 TACCESS/Accessible Computing 相關討論串
-- 知乎 zhihu.com — 搜尋無 TACCESS 投稿經驗文章,僅有無關的其他期刊投稿經驗分享
-- fabiaoji — 搜尋未見獨立結果(併入一般搜尋,未產生 fabiaoji 站內內容)
-- Reddit r/AskAcademia 及站內搜尋 — 0 筆與 TACCESS 相關貼文,僅有 arXiv 論文引用 TACCESS 作為文獻,非投稿經驗討論
+- SciRev (scirev.org/journal/acm-transactions-on-accessible-computing) — 0 reader reviews, all data fields n/a
+- Muchong (小木虫) muchong.com — the search found no thread related to TACCESS/Accessible Computing
+- Zhihu (知乎) zhihu.com — the search found no TACCESS submission experience article, only unrelated submission experience accounts for other journals
+- fabiaoji — no separate results seen in search (merged into the general search, which produced no content from within fabiaoji)
+- Reddit r/AskAcademia and on-site search — 0 posts related to TACCESS, only arXiv papers citing TACCESS as literature, not submission experience discussion
 
 ---
 
@@ -264,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

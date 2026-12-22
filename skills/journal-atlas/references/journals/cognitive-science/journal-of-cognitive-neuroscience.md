@@ -213,11 +213,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **4/5**.
 
-**AI-research finding (policy):** JoCN 有專屬 AI 政策(補充 MIT Press 出版倫理)。禁止 AI 掛名作者。允許用途:潤飾文字語言(需作者驗證)、生成模擬/合成資料做方法學開發(如測試演算法)、產生「卡通式」示意圖。禁止用途:產生主要研究資料(含合成神經影像 fMRI/EEG/MEG/fNIRS 或捏造統計輸出)、在無人類監督下生成實質研究內容/假設/詮釋、產生不直接代表研究資料的圖像。若 agentic AI 自主/半自主執行研究任務(如寫程式碼、管理資料流程),須在 Methods 章節以與其他方法同等細節揭露所用工具與模型名稱(如 GPT-4o、Claude 3.5 Sonnet)及其邏輯目的,並鼓勵公開 prompt 與 AI 生成的程式碼。作者對全文(含 AI 輔助部分)之準確性、完整性、原創性負完全責任。審稿人被強烈勸阻使用 AI 分析/評估稿件科學內容(擔心機密外洩與偏見放大),但可用 AI 潤飾審稿意見文字;送出審稿意見時系統會詢問是否使用 AI,若答「是」則後續問題答案僅編輯可見、作者不可見。定性為 conditional gate(允許但有明確邊界與揭露義務),寬鬆度中等偏嚴(3/5:非全面禁止,但對「實質內容生成」與「主要資料生成」設有硬性紅線)。
+**AI-research finding (policy):** JoCN has its own AI policy (supplementing MIT Press publication ethics). AI is prohibited from being named as an author. Permitted uses: polishing the wording (authors must verify), generating simulated/synthetic data for methods development (such as testing algorithms), producing 'cartoon-style' schematic illustrations. Prohibited uses: producing primary research data (including synthesized neuroimaging fMRI/EEG/MEG/fNIRS or fabricated statistical output), generating substantive research content/hypotheses/interpretations without human oversight, producing images that do not directly represent research data. If agentic AI carries out research tasks autonomously/semi-autonomously (such as writing code, managing data pipelines), the tools and model names used (such as GPT-4o, Claude 3.5 Sonnet) and their logical purpose must be disclosed in the Methods section in the same detail as other methods, and making prompts and AI-generated code public is encouraged. Authors bear full responsibility for the accuracy, completeness and originality of the whole text (including AI-assisted parts). Reviewers are strongly discouraged from using AI to analyze/evaluate the scientific content of manuscripts (out of concern about confidentiality leaks and bias amplification), but may use AI to polish the wording of review reports; when a review is submitted the system asks whether AI was used, and if the answer is 'yes', the answers to the follow-up questions are visible only to editors, not to authors. Characterized as a conditional gate (allowed, but with clear boundaries and disclosure duties), leniency moderately strict (3/5: not a full ban, but with hard red lines on 'substantive content generation' and 'primary data generation').
 
-**AI-research finding (positioning — what the journal accepts now):** 2026 年出刊(Vol.38)近期文章涵蓋:睡眠與認知(phase dynamics/thought-behavior bridge)、創造力任務的功能腦網絡連結(fMRI)、詞形/正字法/語意促發之 ERP 比較研究、視覺工作記憶在眼動後的皮質表徵(fMRI)。整體仍以嚴謹實證腦-行為研究(fMRI/EEG/MEG/ERP/NHP 電生理等)為主軸,強調方法學透明度(樣本量、效應量、貝氏統計)。未查到 2026 年度特刊/CFP。
+**AI-research finding (positioning — what the journal accepts now):** Recent articles published in 2026 (Vol.38) cover: sleep and cognition (phase dynamics/thought-behavior bridge), functional brain network connectivity in creativity tasks (fMRI), ERP comparison studies of morphological/orthographic/semantic priming, and cortical representation of visual working memory after eye movements (fMRI). Overall the main line is still rigorous empirical brain-behavior research (fMRI/EEG/MEG/ERP/NHP electrophysiology, etc.), with emphasis on methodological transparency (sample size, effect size, Bayesian statistics). No 2026 special issue/CFP was found.
 
-**AI-research finding (experiential):** LetPub 網友評分(50人):聲譽 7.6、影響力 5.3、速度 9.4(滿分10,速度偏快)。網友分享『平均錄取比例』標示為『較難』;唯一可見具體留言(2016年,近期更新於2024)稱『比較容易，審稿也挺快的，不錯！』。SciRev 僅2筆評論,其一為『編輯與3位審稿人中2位表現優異』但1位審稿人拖延且審查草率後退出,最終『Accepted』,整體流程評4/5→3/5(good process)。 
+**AI-research finding (experiential):** LetPub user ratings (50 people): reputation 7.6, influence 5.3, speed 9.4 (out of 10; on the fast side). The user-shared 'average acceptance ratio' is labelled 'fairly hard'; the only specific comment visible (2016, recently updated 2024) says 'Fairly easy, and review is quite fast, good!'. SciRev has only 2 reviews, one of which is 'the editor and 2 of the 3 reviewers performed excellently' but 1 reviewer delayed and reviewed carelessly before withdrawing, with a final result of 'Accepted', and the overall process rated 4/5→3/5 (good process).
 
 **Sources cited in this pass:**
 - http://www.letpub.com.cn/index.php?journalid=4337&page=journalapp&view=detail
@@ -225,17 +225,17 @@
 - https://scirev.org/journal/journal-of-cognitive-neuroscience/
 
 **Fields no evidence was found for:**
-- **experiential.reviewer_culture**: 無 SciRev/小木虫/知乎/Reddit 上針對本刊(ISSN 0898-929X)審稿人風格、政治傾向或審稿文化的具體第一手敘述;muchong.com 搜到的同名條目實為另一本英國期刊 Cognitive Neuroscience (ISSN 1758-8928),非本刊,故不採用。
-- **experiential.desk_reject_pct**: 未查到任何來源(SciRev、LetPub、小木虫、知乎、Reddit)提供具體桌拒比例數字;官方頁面僅描述桌拒的兩種分類邏輯,無比例統計。
-- **positioning.framing_required 之外的CFP資訊**: 未查到 JoCN 近期(2024-2026)任何特刊 Call for Papers,搜尋僅返回其他期刊的CFP。
-- **cross_language:知乎/Reddit 第一手經驗**: 知乎搜尋僅返回期刊介紹類文章,無具體投稿經驗貼文;Reddit r/AskAcademia 搜尋『Journal of Cognitive Neuroscience』無相關結果。
+- **experiential.reviewer_culture**: no specific first-hand account of this journal's (ISSN 0898-929X) reviewer style, political leaning or review culture on SciRev/Muchong/Zhihu/Reddit; the same-named entry found on muchong.com is actually a different British journal, Cognitive Neuroscience (ISSN 1758-8928), not this journal, so it was not used.
+- **experiential.desk_reject_pct**: no source found (SciRev, LetPub, Muchong, Zhihu, Reddit) gives a specific desk rejection figure; the official page only describes the two categories of desk rejection logic, with no proportions.
+- **CFP information beyond positioning.framing_required**: no recent (2024-2026) JoCN special issue Call for Papers was found; searches returned only CFPs of other journals.
+- **cross_language: Zhihu (知乎)/Reddit first-hand experience**: the Zhihu search returned only journal introduction articles, with no specific submission experience post; the Reddit r/AskAcademia search for 'Journal of Cognitive Neuroscience' had no relevant results.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 搜尋 ISSN 0898-929X 及刊名關鍵字未命中本刊專屬點評頁(命中的 jid=8372 頁面經核實為同名而不同刊的英國期刊 Cognitive Neuroscience, ISSN 1758-8928, 0人參與點評, 已排除不採用)
-- LetPub letpub.com.cn: 命中本刊專屬頁面,有50人評分(聲譽7.6/影響力5.3/速度9.4)、16則投稿經驗留言(僅1則可見全文,其餘需登入)、審稿速度『一般3-8週』、錄取比例『較難』、近期中國學者發文4篇列表
-- 知乎 zhihu.com: 搜尋『Journal of Cognitive Neuroscience 知乎 投稿』僅得刊物介紹類文章與期刊分區列表,無具體審稿/投稿經驗貼文 (0 first-hand results)
-- Reddit r/AskAcademia: 搜尋未返回任何相關討論串 (0 results)
-- eshukan.com 萬維書刊網: 命中頁面但遭滑動拼圖驗證碼阻擋,無法讀取內容 (blocked, not accessed)
+- Muchong (小木虫) muchong.com: searches for ISSN 0898-929X and journal name keywords found no review page specific to this journal (the page found, jid=8372, was verified to be a different British journal with a similar name, Cognitive Neuroscience, ISSN 1758-8928, with 0 participants; excluded and not used)
+- LetPub letpub.com.cn: found the page specific to this journal, with ratings from 50 people (reputation 7.6/influence 5.3/speed 9.4), 16 submission experience comments (only 1 visible in full, the rest require login), review speed 'generally 3-8 weeks', acceptance ratio 'fairly hard', and a list of 4 recent articles by Chinese scholars
+- Zhihu (知乎) zhihu.com: the search 'Journal of Cognitive Neuroscience Zhihu submission' (partly in Chinese) obtained only journal introduction articles and journal ranking-tier lists, with no specific review/submission experience post (0 first-hand results)
+- Reddit r/AskAcademia: the search returned no relevant thread (0 results)
+- eshukan.com (万维书刊网): a page was found but blocked by a slider-puzzle CAPTCHA, so the content could not be read (blocked, not accessed)
 
 ---
 

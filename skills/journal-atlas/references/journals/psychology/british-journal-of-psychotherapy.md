@@ -211,20 +211,20 @@
 - https://jungian.directory/resources/british-journal-of-psychotherapy/
 - https://onlinelibrary.wiley.com/page/journal/17520118/homepage/forauthors.html
 - https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf
-- https://scirev.org/journal/british-journal-of-psychotherapy/ (查證:0 reviews, 頁面明示尚無審稿人提交任何評價,"n/a"於審稿時間/桌拒率/接受備註)
+- https://scirev.org/journal/british-journal-of-psychotherapy/ (checked: 0 reviews; the page states that no reviewer has yet submitted any review, "n/a" for review time/desk rejection rate/acceptance notes)
 - https://www.britishpsychotherapyfoundation.org.uk/resources/bjp-journal/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (期刊專屬)**: onlinelibrary.wiley.com 該刊 forauthors 頁與 Wiley 官方 Generative AI Policy PDF 均回傳 HTTP 402,無法直接讀取原文確認是否有期刊層級補充規定;僅能以 WebSearch 摘要之 Wiley 出版社通用政策代入,故 leniency/gate 為外推而非期刊確認值。
-- **preprint.allowed**: 未找到 British Journal of Psychotherapy 或 Wiley 心理治療類期刊專屬的 preprint 政策說明;forauthors 頁無法直接讀取,WebSearch 摘要也未提及。
-- **experiential.review_time_months**: SciRev 該刊頁面 0 reviews,無任何送審者回報數據;WebSearch 未找到 Reddit r/AskAcademia 相關討論。
-- **experiential.desk_reject_pct**: 同上,SciRev 無資料;僅第三方聚合網站(Resurchify/Editage/manusights 等)顯示「50% acceptance rate」等數字,但這類站點屬自動生成聚合資料、非一手來源,依規則不採信亦不列入 experiential 欄位。
-- **experiential.acceptance_note / reviewer_culture**: 小木蟲(muchong.com)、知乎、Reddit r/AskAcademia 均搜尋不到任何提及本刊的投稿/審稿經驗討論串(繁體/簡體/英文皆為 0 results)。
+- **ai_policy (journal-specific)**: The journal's forauthors page on onlinelibrary.wiley.com and Wiley's official Generative AI Policy PDF both returned HTTP 402, so the original text could not be read directly to confirm whether there are journal-level supplementary rules; only Wiley's publisher-wide policy from web search summaries could be substituted, so leniency/gate are extrapolated rather than journal-confirmed values.
+- **preprint.allowed**: No preprint policy statement specific to the British Journal of Psychotherapy or Wiley psychotherapy journals was found; the forauthors page could not be read directly, and the web search summaries did not mention it either.
+- **experiential.review_time_months**: The journal's SciRev page has 0 reviews, with no data reported by any submitter; web search found no related discussion on Reddit r/AskAcademia.
+- **experiential.desk_reject_pct**: Same as above, SciRev has no data; only third-party aggregator sites (Resurchify/Editage/manusights etc.) show figures such as "50% acceptance rate", but these sites are auto-generated aggregated data, not first-hand sources, and under this atlas's sourcing rule they are not accepted or listed in the experiential field.
+- **experiential.acceptance_note / reviewer_culture**: Searches of 小木蟲 (Muchong) (muchong.com), 知乎 (Zhihu) and Reddit r/AskAcademia found no submission/review experience thread mentioning this journal (0 results in Traditional Chinese/Simplified Chinese/English).
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org/journal/british-journal-of-psychotherapy/): 0 reviews, 所有量化欄位顯示 n/a
-- 小木蟲 muchong.com: WebSearch 站內查詢「Psychotherapy 投稿」未命中任何討論本刊之帖子,0 results
-- 知乎 zhihu.com: WebSearch 查詢未找到專門討論 British Journal of Psychotherapy 投稿/審稿經驗之文章,0 results(僅有心理學期刊總覽文章未點名本刊)
+- 小木蟲 (Muchong) muchong.com: web search on-site query "Psychotherapy submission" matched no post discussing this journal, 0 results
+- 知乎 (Zhihu) zhihu.com: web search query found no article specifically discussing submission/review experience with the British Journal of Psychotherapy, 0 results (only psychology journal overview articles that do not name this journal)
 - Reddit r/AskAcademia: site:reddit.com 查詢 "British Journal of Psychotherapy" 0 results
 
 ---

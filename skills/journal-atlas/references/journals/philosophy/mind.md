@@ -209,8 +209,8 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com: searched 'Mind 期刊 哲学 投稿' — 0 Mind-specific results (only unrelated journal threads and aggregator SEO pages surfaced)
-- 知乎 zhihu: searched 'Mind 哲学期刊 投稿 审稿' — 0 first-hand zhihu results surfaced (search returned only English OUP/Wikipedia pages)
-- gwyoo.com (Chinese SCI journal info aggregator): page titled 'Mind-审稿速度' found but contained no concrete review-speed figure ('投稿过审时间平均-' left blank on the page itself), only a vague qualitative note that review times are 'generally long' for this 'top-tier' journal
+- 知乎 (Zhihu): searched 'Mind philosophy journal submission review' (Chinese search terms, translated) — 0 first-hand zhihu results surfaced (search returned only English OUP/Wikipedia pages)
+- gwyoo.com (Chinese SCI journal info aggregator): page titled 'Mind - review speed' found but contained no concrete review-speed figure ('average time to pass review -' left blank on the page itself), only a vague qualitative note that review times are 'generally long' for this 'top-tier' journal
 - fabiaoji: no results found via web search, likely not indexed/reachable for this query
 - Reddit r/AskAcademia and r/askphilosophy: searched multiple queries — 0 relevant threads specifically about Mind (philosophy journal) surfaced
 - SciRev (English, but a query-time experiential data source): found — 5 reviews, 6.3-month first round, 14.4-month total handling, 3.4/5 review-report quality, 2.6/5 overall handling score

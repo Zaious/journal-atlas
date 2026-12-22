@@ -281,7 +281,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Cross-language and forum checks performed:**
 - SciRev (English): no page for this journal (HTTP 404, 2026-11-23).
-- Web search (2026-11-23) "Game Studies journal gamestudies.org submission experience review time reddit OR 知乎 OR 小木虫 game studies 投稿" returned the journal's own guideline pages (several issue-numbered copies), SAGE and Septentrio pages and other games-journal pages, and no Reddit, 小木虫 or 知乎 thread about this journal. A search-result summary mentioned an unusually high volume of submissions in 2025 as the reason for closing; it was later confirmed in the Wayback copy dated 2026-04-18 (https://web.archive.org/web/20260418203749id_/https://gamestudies.org/2601/submission_guidelines), which has no reopening sentence.
+- Web search (2026-11-23) "Game Studies journal gamestudies.org submission experience review time reddit OR Zhihu OR Muchong game studies submission" (partly in Chinese) returned the journal's own guideline pages (several issue-numbered copies), SAGE and Septentrio pages and other games-journal pages, and no Reddit, Muchong (小木虫) or Zhihu (知乎) thread about this journal. A search-result summary mentioned an unusually high volume of submissions in 2025 as the reason for closing; it was later confirmed in the Wayback copy dated 2026-04-18 (https://web.archive.org/web/20260418203749id_/https://gamestudies.org/2601/submission_guidelines), which has no reopening sentence.
 - LetPub and fabiaoji: not checked.
 
 ---

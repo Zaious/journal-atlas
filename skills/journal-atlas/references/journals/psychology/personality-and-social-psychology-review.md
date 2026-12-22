@@ -120,24 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S37739784,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 84.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Social and Intergroup Psychology | 231 |
-| Cultural Differences and Values | 193 |
-| Behavioral Health and Interventions | 81 |
-| Psychology of Moral and Emotional Judgment | 67 |
-| Evolutionary Psychology and Human Behavior | 55 |
-| Attachment and Relationship Dynamics | 46 |
-| Personality Traits and Psychology | 42 |
-| Mental Health Research Topics | 42 |
-| Death Anxiety and Social Exclusion | 37 |
-| Emotions and Moral Behavior | 34 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 22 | 22 of 84 |
+| Cultural Differences and Values | 7 | 7 of 84 |
+| Attachment and Relationship Dynamics | 6 | 6 of 84 |
+| Personality Traits and Psychology | 5 | 5 of 84 |
+| Emotions and Moral Behavior | 4 | 4 of 84 |
+| Psychological Well-being and Life Satisfaction | 3 | 3 of 84 |
+| Psychology of Moral and Emotional Judgment | 3 | 3 of 84 |
+| Death Anxiety and Social Exclusion | 3 | 3 of 84 |
+| Evolutionary Psychology and Human Behavior | 2 | 2 of 84 |
+| Aging and Gerontology Research | 2 | 2 of 84 |
 
 ### Orientation
 
@@ -215,7 +213,7 @@
 
 **Sources cited in this pass:**
 - http://letpub.com.cn/index.php?journalid=11462&page=journalapp&view=detail (Chinese-author example article title, 2025)
-- http://letpub.com.cn/index.php?journalid=11462&page=journalapp&view=detail — 审稿周期/录用比例 fields present but empty ('网友分享经验' placeholder, no submissions populated).
+- http://letpub.com.cn/index.php?journalid=11462&page=journalapp&view=detail — review time/acceptance ratio fields present but empty ('user-shared experience' placeholder, no submissions populated).
 - https://journals.sagepub.com/author-instructions/PSR
 - https://journals.sagepub.com/home/psr (aims and scope)
 - https://scirev.org/journal/personality-and-social-psychology-review/ — only 1 data point on record: an immediate-rejection decision reported at 6 days, with one free-text comment 'Very courteous and helpful editor. 10/10 would submit again to this journal.' No data for full review-round duration, desk-reject %, or acceptance rate.
@@ -273,6 +271,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; open access model worded as "Hybrid"; preprint rule sourced; submission fee added. | @Zaious (AI-assisted) |

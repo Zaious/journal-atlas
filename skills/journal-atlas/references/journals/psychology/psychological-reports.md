@@ -213,20 +213,20 @@ According to 知乎 search summaries (the original could not be verified directl
 - https://journals.sagepub.com/home/prx
 - https://scirev.org/journal/psychological-reports/
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
-- https://www.zhihu.com/question/629096822 (經搜尋引擎摘要轉述,直接抓取回傳403)
+- https://www.zhihu.com/question/629096822 (relayed through a search engine summary; direct fetching returned 403)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 未在期刊官方頁面或投稿指南中找到明確的single-blind/double-blind/open聲明;SAGE首頁與投稿指南頁面抓取結果均未含此細節
-- **preprint.allowed (期刊專屬頁面)**: 僅取得SAGE集團通用預印本政策的搜尋引擎摘要,未能直接抓取本刊專屬投稿指南頁面(journals.sagepub.com/author-instructions/prx與prxa均只回傳首頁模板內容,無法取得完整頁面內文)
-- **experiential.desk_reject_pct**: SciRev上本刊僅1筆評論且無實質數據欄位(皆顯示n/a),無公開拒稿率統計;無其他論壇提供具體百分比
-- **experiential一手可信度**: 知乎與小木蟲相關資訊僅透過WebSearch摘要取得,直接WebFetch該zhihu.com頁面回傳HTTP 403,無法逐字查核原文,故信號品質降級
+- **peer_review.type**: no clear single-blind/double-blind/open statement was found on the journal's official pages or submission guidelines; neither the fetched SAGE home page nor the submission guidelines page contains this detail
+- **preprint.allowed (journal-specific page)**: only a search engine summary of the SAGE group's general preprint policy was obtained; the submission guidelines page specific to this journal could not be fetched directly (journals.sagepub.com/author-instructions/prx and prxa both returned only home page template content, and the full page text could not be obtained)
+- **experiential.desk_reject_pct**: this journal has only 1 review on SciRev with no substantive data fields (all show n/a), and there are no public rejection rate statistics; no other forum provides a specific percentage
+- **experiential first-hand credibility**: the Zhihu and Muchong information was obtained only through web search summaries; a direct direct page read of the zhihu.com page returned HTTP 403, so the original text could not be checked verbatim, and the signal quality is downgraded
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org/journal/psychological-reports/): 僅1筆評論,立即拒稿1天,無實質審稿時間/接受率數據,評論內容空洞
-- 知乎 zhihu.com/question/629096822「psychological reports?」: 經WebSearch摘要顯示有使用者分享審稿週期約2個月、編輯回應快、審稿人詳細公正等經驗;直接WebFetch原頁面回傳403無法驗證逐字內容
-- 小木蟲 muchong.com: WebSearch未直接命中本刊專屬投稿經驗討論串,僅間接透過其他站點摘要提及審稿週期資訊(來源實為知乎內容之轉述)
+- SciRev (scirev.org/journal/psychological-reports/): only 1 review, immediate rejection in 1 day, with no substantive review time/acceptance rate data, and empty review content
+- 知乎 (Zhihu) zhihu.com/question/629096822 "psychological reports?": a web search summary shows users sharing experiences such as a review time of about 2 months, fast editor responses, and detailed and fair reviewers; a direct direct page read of the original page returned 403, so the verbatim content could not be verified
+- 小木虫 (Muchong) muchong.com: web search did not directly match any submission experience thread dedicated to this journal; review time information was only mentioned indirectly through other sites' summaries (the source is actually a relay of Zhihu content)
 - Reddit r/AskAcademia: 搜尋「Psychological Reports journal reddit AskAcademia review」無任何結果 (0 results)
-- fabiaoji/其他中文期刊資料庫 (fabiao.com.cn, eshukan.com等): 僅提供分區/影響因子等文獻計量資訊,無投稿經驗質性內容
+- fabiaoji/other Chinese journal databases (fabiao.com.cn, eshukan.com, etc.): provide only bibliometric information such as zone ranking/impact factor, with no qualitative submission experience content
 
 ---
 

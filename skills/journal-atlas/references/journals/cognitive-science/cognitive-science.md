@@ -206,28 +206,28 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Wiley 出版社通用政策(非本刊專屬頁面,本刊 forauthors.html 未見加碼條款)。AI 不得列為作者,不得被視為能獨立發起原創研究;人類作者需對內容正確性與誠信負全責。若使用生成式 AI 工具(如 ChatGPT)協助寫作,須在 Methods 或 Acknowledgements 段落「透明且詳細」揭露;基礎文字編輯工具(如文法檢查)豁免揭露。作者亦被要求檢查所用 AI 工具的條款是否與出版合約有智慧財產衝突。因為是政策允許使用但要求揭露(非全面禁止,也非完全開放),故評為 3/5(有條件許可)。未找到本刊(Cognitive Science Society/Wiley)針對此政策的期刊專屬加註頁面,故 signal_quality 僅 2。
+**AI-research finding (policy):** This is Wiley's publisher-wide policy (not a page specific to the journal; no additional clause was seen on the journal's forauthors.html). AI must not be listed as an author and must not be regarded as able to independently initiate original research; human authors must take full responsibility for the correctness and integrity of the content. If generative AI tools (such as ChatGPT) are used to assist writing, this must be disclosed 'transparently and in detail' in the Methods or Acknowledgements section; basic text editing tools (such as grammar checkers) are exempt from disclosure. Authors are also asked to check whether the terms of the AI tools used create intellectual property conflicts with the publishing agreement. Because the policy allows use but requires disclosure (neither a full ban nor fully open), it is rated 3/5 (conditionally permitted). No journal-specific annotation page from this journal (Cognitive Science Society/Wiley) on this policy was found, so signal_quality is only 2.
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
-**AI-research finding (experiential):** SciRev 樣本回報接受率約 25%;平均審查輪數 1.7 輪,平均每案 2.7 位審稿人;審稿意見「困難度」評 4.5/5.0(偏嚴格) 
+**AI-research finding (experiential):** The SciRev sample reports an acceptance rate of about 25%; 1.7 review rounds on average, 2.7 reviewers per case on average; review report 'difficulty' rated 4.5/5.0 (on the strict side)
 
 **Sources cited in this pass:**
 - https://cognitivesciencesociety.org/submissions/
 - https://en.wikipedia.org/wiki/Cognitive_Science_(journal)
 - https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf
-- https://scirev.org/journal/cognitive-science/ (SciRev, n=5 reviews on file — 樣本數極小,需謹慎解讀)
+- https://scirev.org/journal/cognitive-science/ (SciRev, n=5 reviews on file — the sample is extremely small and needs cautious interpretation)
 
 **Fields no evidence was found for:**
-- **positioning.accepts_now / framing_required**: 無法在不觸發 Wiley 付費牆的情況下取得本刊近期(2024-2026)實際目錄或具體收錄文章標題清單;WebFetch 對 onlinelibrary.wiley.com 回傳 402 Payment Required,搜尋引擎摘要多混入姊妹刊(WIREs Cognitive Science、Topics in Cognitive Science)之文章,無法確認為本刊(ISSN 0364-0213)專屬,故留空避免誤植。
-- **experiential.reviewer_culture**: 跨語言查核(小木蟲 muchong.com、知乎、Reddit r/AskAcademia)均未找到針對本刊(區別於 Trends in Cognitive Sciences 等同名/近名刊物)的第一手審稿文化描述,故留空。
-- **ai_policy journal-specific page**: 僅取得 Wiley 出版社通用生成式 AI 政策(2023-09),未能存取本刊 forauthors.html 全文(402 付費牆)確認是否有期刊層級加註,故標記為出版社層級政策,signal_quality 降為 2。
+- **positioning.accepts_now / framing_required**: the journal's actual recent (2024-2026) tables of contents or a list of specific article titles could not be obtained without hitting the Wiley paywall; direct page read on onlinelibrary.wiley.com returned 402 Payment Required, and search-engine summaries mostly mixed in articles from sister journals (WIREs Cognitive Science, Topics in Cognitive Science) that could not be confirmed as belonging to this journal (ISSN 0364-0213), so it is left blank to avoid misattribution.
+- **experiential.reviewer_culture**: cross-language checks (Muchong 小木蟲 muchong.com, Zhihu 知乎, Reddit r/AskAcademia) all found no first-hand description of review culture for this journal (as distinct from same-named/similarly named publications such as Trends in Cognitive Sciences), so it is left blank.
+- **ai_policy journal-specific page**: only Wiley's publisher-wide generative AI policy (2023-09) was obtained; the full text of the journal's forauthors.html could not be accessed (402 paywall) to confirm whether there is a journal-level annotation, so it is marked as a publisher-level policy and signal_quality is lowered to 2.
 
 **Cross-language checks performed:**
-- 小木蟲 muchong.com SCI期刊點評庫:站內搜尋與 site: 搜尋均未找到「COGNITIVE SCIENCE」(區別於 Trends in Cognitive Sciences、Cognitive Psychology 等近名刊)之獨立條目 — 0 results
-- 知乎 zhihu.com:搜尋僅返回 Trends in Cognitive Sciences、Cognitive Systems Research 等近名期刊之投稿經驗文章,未見本刊(Cognitive Science, ISSN 0364-0213)第一手審稿週期或文化討論 — 0 first-hand results
-- Reddit r/AskAcademia:一般與 site:reddit.com 搜尋均未返回本刊相關討論串,結果多為 WIREs Cognitive Science 之百科/指標頁面 — 0 results
-- SciRev.org:找到本刊專屬條目,提取到量化數字(n=5 reviews,詳見 experiential),但樣本數極小,解讀需謹慎
+- Muchong (小木蟲) muchong.com SCI journal review database: neither on-site search nor site: search found a separate entry for "COGNITIVE SCIENCE" (as distinct from similarly named journals such as Trends in Cognitive Sciences and Cognitive Psychology) — 0 results
+- Zhihu (知乎) zhihu.com: the search returned only submission-experience articles for similarly named journals such as Trends in Cognitive Sciences and Cognitive Systems Research; no first-hand discussion of review time or culture for this journal (Cognitive Science, ISSN 0364-0213) was seen — 0 first-hand results
+- Reddit r/AskAcademia: neither the general search nor the site:reddit.com search returned a thread about this journal; the results were mostly encyclopedia/metrics pages for WIREs Cognitive Science — 0 results
+- SciRev.org: an entry specific to this journal was found and quantitative figures were extracted (n=5 reviews, see experiential), but the sample is extremely small and needs cautious interpretation
 
 ---
 

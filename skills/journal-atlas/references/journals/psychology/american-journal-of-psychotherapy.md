@@ -215,17 +215,17 @@
 - https://scirev.org/journal/american-journal-of-psychotherapy/ (0 reviews submitted, 全部欄位 n/a)
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev該期刊頁面顯示0筆讀者評論，all fields n/a；小木虫/知乎/Reddit均無使用者第一手投稿時程分享；唯一找到的『三個月內通知決定』說法來源不明確(疑似泛用性審稿週期敘述而非本刊第一手來源)，未達可採信門檻，故留空
-- **experiential.desk_reject_pct**: 無任何公開來源(SciRev/小木虫/知乎/Reddit)提供本刊退稿率數字，出版社頁面亦未公布
-- **experiential.acceptance_note**: 無第一手投稿人經驗分享可查證，僅有官方『初審後送至少2位獨立審稿人』的流程說明，非『接受傾向』相關經驗描述
-- **experiential.reviewer_culture**: 無跨語言論壇或英文Reddit討論串提及審稿人風格、意見嚴苛程度或文化傾向，無具體來源支撐，依規則不得憑空生成
-- **ai_policy verbatim verification**: psychiatryonline.org 對本代理的自動化請求回傳 Cloudflare 人機驗證(403)，AI政策內容僅能透過搜尋引擎片段摘錄取得，未能直接讀取官方頁面全文逐字核對，建議後續由人工瀏覽器複查 https://psychiatryonline.org/apt/psychotherapy_ifora 原文
+- **experiential.review_time_months**: The journal's SciRev page shows 0 reader reviews, all fields n/a; 小木虫 (Muchong)/知乎 (Zhihu)/Reddit have no first-hand user accounts of submission timelines; the only statement found, 'decision notified within three months', has an unclear source (apparently a generic description of review time rather than a first-hand source for this journal), does not meet the threshold for acceptance, and so it is left blank
+- **experiential.desk_reject_pct**: No public source (SciRev/小木虫 (Muchong)/知乎 (Zhihu)/Reddit) gives a rejection rate figure for this journal, and the publisher's pages publish none either
+- **experiential.acceptance_note**: No first-hand submitter experience is available to verify; there is only the official process statement 'after initial review, sent to at least 2 independent reviewers', which is not an experiential description of 'acceptance tendency'
+- **experiential.reviewer_culture**: No cross-language forum or English Reddit thread mentions reviewer style, harshness of comments or cultural leanings; with no concrete source, under this atlas's sourcing rule it must not be generated out of nothing
+- **ai_policy verbatim verification**: psychiatryonline.org returned a Cloudflare human verification challenge (403) to automated requests; the AI policy content could only be obtained from search engine snippets, and the full official page could not be read directly to check it word for word; a later manual browser re-check of the original at https://psychiatryonline.org/apt/psychotherapy_ifora is recommended
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「American Journal of Psychotherapy 投稿」無相關討論串命中,僅出現其他期刊(如JASIST、European Journal of Operational Research)之投稿討論，0 results
-- 知乎 zhihu.com — 僅命中一篇文章引用本刊2020年一篇論文作為文獻來源，非投稿/審稿經驗分享，等同 0 results for experiential signal
+- 小木虫 (Muchong) muchong.com — the search "American Journal of Psychotherapy submission" matched no relevant thread; only submission discussions of other journals (such as JASIST, European Journal of Operational Research) appeared, 0 results
+- 知乎 (Zhihu) zhihu.com — matched only one article citing a 2020 paper from this journal as a reference, not submission/review experience, equivalent to 0 results for experiential signal
 - Reddit r/AskAcademia — 搜尋無相關討論串，0 results
-- fabiaoji — 未執行專門搜尋(搜尋引擎對該站點索引極少，且與muchong/zhihu查詢已顯示無經驗性內容跡象，判斷邊際命中率低)
+- fabiaoji — no dedicated search run (search engines index very little of this site, and the muchong and zhihu queries had already shown no sign of experiential content, so the marginal hit rate was judged low)
 
 ---
 

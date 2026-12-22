@@ -6,6 +6,7 @@ factor, the reviewer pool). A fixture cannot show that; the corpus can.
 """
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -32,9 +33,11 @@ def corpus():
 
 # ---------- a reader that reads nothing must fail ----------
 
-# (tool, field): share of entries with a value on 2026-12-22, less about a
-# tenth for entries added later. When a reader is made stricter on purpose,
+# (tool, field): share of the 566 entries of 2026-12-22 with a value, less about
+# a tenth. Compared as a number of entries, so that new entries with honest
+# blanks do not fail it. When a reader is made stricter on purpose,
 # lower its floor in the same commit and say why.
+ENTRIES_THEN = 566
 FLOORS = {
     ("fit", "oa_model"): 0.61,                 # 387 of 566
     ("fit", "apc_usd_oa"): 0.49,               # 313
@@ -74,9 +77,9 @@ def filled(records, name):
 
 @pytest.mark.parametrize("tool,name", FLOORS)
 def test_the_reader_still_reads(corpus, tool, name):
-    share = filled(corpus[tool], name)
+    share = filled(corpus[tool], name) * len(corpus[tool]) / ENTRIES_THEN
     assert share >= FLOORS[tool, name], (
-        f"{tool}.{name}: {share:.1%} of the entries have a value, the floor is {FLOORS[tool, name]:.1%}")
+        f"{tool}.{name}: {share:.1%} of the number of entries then have a value, the floor is {FLOORS[tool, name]:.1%}")
 
 
 def test_fields_without_any_real_value_stay_empty(corpus):
@@ -213,7 +216,8 @@ def test_language_editing_is_refused_only_where_the_entry_says_so(corpus):
     assert refused == {"american-catholic-philosophical-quarterly", "ancient-philosophy", "environmental-ethics",
                        "kennedy-institute-of-ethics-journal", "the-thomist-a-speculative-quarterly-review",
                        "nova-religio-the-journal-of-alternative-and-emergent-religions",
-                       "the-psychoanalytic-quarterly"}
+                       "the-psychoanalytic-quarterly", "isis",
+                       "humanities-methods-in-librarianship"}
     for journal in corpus["fit"]:
         if journal["ai_text_rule"] == "banned" or journal["has_ai_permission_gate"]:
             assert (journal["ai_editing_banned"]
@@ -375,3 +379,36 @@ def test_similar_journals_share_a_topic(corpus, target):
     scores = sorted((similar_journals.compute_similarity(wanted, p) for p in profiles if p is not wanted),
                     key=similar_journals.ranking_key)
     assert all(s.shared_topics for s in scores[:5])
+
+
+@pytest.mark.parametrize("cell,limit", [
+    ("At least 5,000 words; no maximum found", None),
+    ("Research articles: limit given in pages, 50 double-spaced; Methods Articles 3,000-4,000 words", None),
+    ("Research Articles at most 50 double-spaced pages; Research Reports less than 4,000 words", None),
+    ("Regular: 40 double-spaced pages. Frontiers: 6,000 words, stringently enforced", None),
+    ("About 30 pages (8,000 words); Short Communications at most 15 pages", 8000),
+    ("Article 3500 words, randomised trials 4500; Comment 750", 4500),
+    ("Article 3500 words; the rule dates from 2024", 3500),
+    ("Research articles: no limit on words or figures. Reviews 4000-5000 words", None),
+    ("At most 9,000 words; most articles run to at least 5,000 words", 9000)])
+def test_a_minimum_is_not_a_limit(cell, limit):
+    assert fit_score._extract_word_limit(f"| **Word limit** | {cell} |") == limit
+
+
+@pytest.mark.parametrize("summary", [
+    "AI may not write or draft major intellectual parts of the manuscript, such as arguments",
+    "Shared policy: AI may not generate substantive content, which includes arguments",
+    "Authors should not use AI to draft the paper or substantial parts of it",
+    "AI may not write the paper in the author's place; it may improve readability",
+    "using generative AI to author articles is not permitted.",
+    "Using AI to write original text is not permitted; editing is allowed if disclosed"])
+def test_two_more_wordings_of_a_ban(summary):
+    entry = "### AI Policy" + chr(10) * 2 + f"| **Summary** | {summary} |" + chr(10)
+    assert fit_score._extract_ai_text_rule(entry) == "banned"
+
+
+def test_no_template_marker_is_left_where_a_link_belongs():
+    """"@d" and "@f" stood for source links in the generator of the conference entries."""
+    left = [p.stem for p in FILES
+            if re.search(r"(?:^|[ (|])@[a-z](?:[ ,;.)|]|$)", p.read_text(encoding="utf-8"), re.M)]
+    assert left == []

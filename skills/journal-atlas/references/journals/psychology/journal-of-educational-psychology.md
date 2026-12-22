@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S61703936,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 408.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Reading and Literacy Development | 1183 |
-| Education, Achievement, and Giftedness | 820 |
-| Education and Critical Thinking Development | 819 |
-| Early Childhood Education and Development | 812 |
-| Cognitive and developmental aspects of mathematical skills | 792 |
-| Educational and Psychological Assessments | 695 |
-| Innovative Teaching and Learning Methods | 676 |
-| Educational Strategies and Epistemologies | 566 |
-| Visual and Cognitive Learning Processes | 499 |
-| Cognitive Abilities and Testing | 471 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Achievement, and Giftedness | 84 | 84 of 408 |
+| Cognitive and developmental aspects of mathematical skills | 56 | 56 of 408 |
+| Reading and Literacy Development | 55 | 55 of 408 |
+| Visual and Cognitive Learning Processes | 18 | 18 of 408 |
+| Memory Processes and Influences | 15 | 15 of 408 |
+| Innovative Teaching and Learning Methods | 12 | 12 of 408 |
+| Writing and Handwriting Education | 11 | 11 of 408 |
+| Early Childhood Education and Development | 9 | 9 of 408 |
+| Science Education and Pedagogy | 8 | 8 of 408 |
+| Child and Adolescent Psychosocial and Emotional Development | 7 | 7 of 408 |
 
 ### Orientation
 
@@ -213,11 +211,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** APA 出版政策(適用全部 APA 期刊,含 JEP,無 JEP 專屬頁面):允許作者使用生成式 AI 協助撰稿/文獻檢索/程式/資料視覺化等,但 AI 不得列名作者,且須在對應章節(Intro/Methods/Author note 依用途而定)揭露使用之工具與方式,作者對 AI 產出內容(含引用文獻)之正確性負完全責任。無需事前向編輯部申請許可(non-gate),但揭露為強制要求,故標記為 conditional(有條件放行,非全開放亦非全面禁止)。未查到 JEP 特定於此政策外之額外規定。
+**AI-research finding (policy):** APA publishing policy (applies to all APA journals, including JEP; no JEP-specific page): authors are allowed to use generative AI to help with writing/literature search/code/data visualization etc., but AI may not be listed as author, and the tool and manner of use must be disclosed in the corresponding section (Intro/Methods/Author note depending on the use); authors bear full responsibility for the accuracy of AI-produced content (including references). No prior permission from the editorial office is needed (non-gate), but disclosure is mandatory, so it is marked conditional (conditionally permitted, neither fully open nor a total ban). No additional JEP-specific rules beyond this policy were found.
 
-**AI-research finding (positioning — what the journal accepts now):** 以量化實證研究為主的教育心理學原創研究，涵蓋各年齡層與教育階段；偶爾刊登具重大意義的統合分析(meta-analysis)與理論性回顧文章。不收特定測驗工具的信效度研究。近期(2024-2026)主題示例：沉浸式虛擬實境與生成式學習策略對學習之影響、同儕社會接納與學業成就、一年級學童基模導向文字應用題介入。
+**AI-research finding (positioning — what the journal accepts now):** Original educational psychology research, mainly quantitative empirical studies, covering all age groups and educational stages; occasionally publishes meta-analyses and theoretical review articles of major significance. It does not take reliability/validity studies of particular test instruments. Recent (2024-2026) example topics: effects of immersive virtual reality and generative learning strategies on learning, peer social acceptance and academic achievement, schema-based word problem intervention for first-grade children.
 
-**AI-research finding (experiential):** SciRev 樣本極小(僅 3 筆評論)：首輪審查平均 2.0 個月，總處理時間 2.0 個月，快速拒稿(desk reject)平均約 5 天。最新一筆評論為拒稿案例，評論者表示「編輯很快就拒絕了，其實還蠻感謝的」。品質評分與整體處理評分均為 4.0/5.0。另一獨立管道(第三方學術服務網站彙整之非第一手數據)提及首輪審稿約 60 天、3 位審稿人、1-3 輪審查，但無法追溯至具名一手投稿者評論，故僅作為輔助參考不單獨採信。 
+**AI-research finding (experiential):** The SciRev sample is very small (only 3 reviews): first review round average 2.0 months, total handling time 2.0 months, quick rejection (desk reject) average about 5 days. The latest review is a rejection case, in which the reviewer says "the editor rejected it quickly, which I am actually quite grateful for". Quality score and overall handling score are both 4.0/5.0. Another independent channel (non-first-hand data compiled by a third-party academic service site) mentions a first review round of about 60 days, 3 reviewers and 1-3 rounds of review, but it cannot be traced to named first-hand submitter comments, so it is only supplementary reference and not accepted on its own.
 
 **Sources cited in this pass:**
 - https://research.com/journal/journal-of-educational-psychology
@@ -226,15 +224,15 @@
 - https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai
 
 **Fields no evidence was found for:**
-- **experiential.acceptance_desk_reject_pct**: SciRev 該期刊僅 3 筆評論且未提供整體 acceptance rate 數字(顯示為 n/a)，樣本太小不足以量化 desk-reject 百分比，故留空。
-- **experiential.reviewer_culture**: 小木虫(muchong.com)、知乎、Reddit r/AskAcademia 均未搜得針對 Journal of Educational Psychology 的第一手審稿文化討論；知乎唯一相關文章(zhuanlan.zhihu.com/p/611591759)因該站反爬蟲機制回傳 403，無法擷取內文查證，不可採信為來源，故此欄位留空。
-- **positioning.framing_required (special issue CFP)**: APA 官方 Calls for papers 頁面確認 JEP 目前僅有 general call for submissions，無主題式特刊或 CFP 可供列出。
-- **preprint.source_url (journal-specific)**: 未找到 JEP 頁面上逐字重申的 preprint 專屬聲明，僅有 APA 整體政策與第三方學術文獻佐證，故来源標記為間接。
+- **experiential.acceptance_desk_reject_pct**: SciRev has only 3 reviews of the journal and provides no overall acceptance rate figure (shown as n/a); the sample is too small to quantify a desk-reject percentage, so left blank.
+- **experiential.reviewer_culture**: No first-hand discussion of review culture at Journal of Educational Psychology was found on 小木虫 (Muchong) (muchong.com), 知乎 (Zhihu) or Reddit r/AskAcademia; the only related Zhihu article (zhuanlan.zhihu.com/p/611591759) returned 403 because of the site's anti-crawler mechanism, so its text could not be fetched and checked and it cannot be accepted as a source; this field is therefore left blank.
+- **positioning.framing_required (special issue CFP)**: APA's official Calls for papers page confirms that JEP currently has only a general call for submissions, with no themed special issue or CFP to list.
+- **preprint.source_url (journal-specific)**: No preprint statement specific to and restated verbatim on the JEP page was found, only APA's overall policy and support from third-party academic literature, so the source is marked as indirect.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 站內未搜得針對 Journal of Educational Psychology 的具名投稿/審稿討論串(搜尋結果僅回傳期刊資訊彙整站，非 muchong 論壇原文，0 first-hand results)
-- 知乎 zhihu — 找到 1 篇相關文章(zhuanlan.zhihu.com/p/611591759)但該站回傳 HTTP 403，無法擷取查證內容，視為 0 可用結果
-- fabiaoji — 搜尋結果中未出現 fabiaoji 站上關於本刊的頁面，0 results
+- 小木虫 (Muchong) muchong.com — on-site search found no submission/review thread naming Journal of Educational Psychology (search results returned only journal information compilation sites, not original muchong forum text, 0 first-hand results)
+- 知乎 (Zhihu) zhihu — found 1 related article (zhuanlan.zhihu.com/p/611591759), but the site returned HTTP 403 and the content could not be fetched to check, treated as 0 usable results
+- fabiaoji — no page about this journal on the fabiaoji site appeared in search results, 0 results
 - Reddit r/AskAcademia — site:reddit.com 搜尋「Journal of Educational Psychology」未回傳任何 Reddit 貼文，0 results
 
 ---
@@ -276,5 +274,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit filled; word limit filled. | @Zaious (AI-assisted) |

@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S31497010,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 389.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Language Development and Disorders | 1879 |
-| Reading and Literacy Development | 1164 |
-| Child and Animal Learning Development | 622 |
-| Phonetics and Phonology Research | 489 |
-| Diverse Scientific and Economic Studies | 391 |
-| Neurobiology of Language and Bilingualism | 380 |
-| Language, Discourse, Communication Strategies | 359 |
-| Syntax, Semantics, Linguistic Variation | 309 |
-| Multilingual Education and Policy | 236 |
-| Hearing Impairment and Communication | 214 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Language Development and Disorders | 290 | 290 of 389 |
+| Phonetics and Phonology Research | 22 | 22 of 389 |
+| Hearing Impairment and Communication | 10 | 10 of 389 |
+| Reading and Literacy Development | 9 | 9 of 389 |
+| Child and Animal Learning Development | 4 | 4 of 389 |
+| Language, Metaphor, and Cognition | 3 | 3 of 389 |
+| EFL/ESL Teaching and Learning | 2 | 2 of 389 |
+| Autism Spectrum Disorder Research | 2 | 2 of 389 |
+| Hearing Loss and Rehabilitation | 2 | 2 of 389 |
+| Second Language Acquisition and Learning | 2 | 2 of 389 |
 
 ### Orientation
 
@@ -211,20 +211,20 @@
 - https://www.cambridge.org/core/journals/journal-of-child-language
 - https://www.cambridge.org/core/journals/journal-of-child-language/announcements/call-for-papers/special-issue-on-later-language-development
 - https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials
-- https://www.ifabiao.com/sci/03050009/ (中文期刊資訊聚合站,僅泛稱「審稿周期相對較長」,無具體數字，非第一手投稿者經驗)
+- https://www.ifabiao.com/sci/03050009/ (Chinese journal information aggregator, only saying in general 'review time is relatively long', no specific figure, not first-hand submitter experience)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: Cambridge Core 期刊首頁與投稿說明頁均未明確標示 single-blind/double-blind/double-anonymous,搜尋未找到期刊專屬聲明,故留空。
-- **experiential.review_time_months**: SciRev 該刊頁面顯示 0 reviews submitted,無使用者回報數據;小木虫、知乎、Reddit r/AskAcademia 搜尋均未找到針對本刊的第一手投稿者審稿時間討論串,故留空而非套用泛用估計。
-- **experiential.desk_reject_pct**: 無任何公開來源(SciRev/論壇/期刊官方)提供本刊 desk-reject 比例數字。
-- **experiential.acceptance_note**: 無第一手投稿者經驗貼文可供摘要,僅有中文期刊資訊站的模糊定性描述(「審稿周期相對較長」),未達可引用的具體事實門檻。
-- **experiential.reviewer_culture**: 未找到任何具體、可歸因來源描述審稿人風格/文化,依規則不得無來源杜撰敘事。
+- **peer_review.type**: Neither the Cambridge Core journal home page nor the submission instructions page clearly states single-blind/double-blind/double-anonymous, and the search found no journal-specific statement, so left blank.
+- **experiential.review_time_months**: The journal's SciRev page shows 0 reviews submitted, with no user-reported data; searches of 小木虫 (Muchong), 知乎 (Zhihu) and Reddit r/AskAcademia found no first-hand submitter thread on this journal's review time, so left blank rather than applying a generic estimate.
+- **experiential.desk_reject_pct**: No public source (SciRev/forums/journal official) provides a desk-reject percentage figure for this journal.
+- **experiential.acceptance_note**: No first-hand submitter experience post is available to summarize, only a vague qualitative description on a Chinese journal information site ('review time is relatively long'), which does not reach the threshold of a citable concrete fact.
+- **experiential.reviewer_culture**: No concrete, attributable source describing reviewer style/culture was found; under this atlas's sourcing rule a narrative must not be invented without a source.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com 站內搜尋:未找到針對 Journal of Child Language 投稿/審稿經驗的討論串(搜尋介面僅回傳版面導覽,無實質內容命中)
-- fabiaoji/ifabiao.com:有期刊資訊聚合頁,含影響因子與『審稿周期相對較長』之定性描述,但無具體數字與第一手經驗
-- 知乎 zhihu.com:搜尋『Journal of Child Language 投稿』僅回傳 SSCI 語言學期刊總覽類文章,未見針對本刊的投稿經驗分享或討論
-- Reddit r/AskAcademia:搜尋未命中任何討論本刊審稿經驗的貼文(結果均為與本刊無關的一般學術文章)
+- 小木虫 (Muchong) muchong.com on-site search: no thread on submission/review experience with Journal of Child Language found (the search interface returned only board navigation, no substantive content matches)
+- fabiaoji/ifabiao.com: there is a journal information aggregator page with impact factor and the qualitative description 'review time is relatively long', but no specific figures or first-hand experience
+- 知乎 (Zhihu) zhihu.com: the search 'Journal of Child Language submission' returned only overview articles of SSCI linguistics journals, with no submission experience sharing or discussion of this journal seen
+- Reddit r/AskAcademia: the search matched no post discussing review experience with this journal (all results were general academic articles unrelated to it)
 
 ---
 

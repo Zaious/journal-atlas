@@ -77,11 +77,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
+| **Has journal-specific AI policy?** | No own rule for authors in the KDD 2027 call: it refers to the ACM policy ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-22) |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | KDD 2026 research track: any use of generative AI tools must be disclosed and elaborated in the submission form ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
-| **Source URL** | https://kdd2026.kdd.org/research-track-call-for-papers/ |
+| **Summary** | KDD 2027 research track call: it refers authors to the ACM authorship policy and its guide on generative AI tools and adds no rule of its own ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-22). The KDD 2026 call still asked authors to disclose any use in the submission form ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-22). Publisher-wide (ACM Policy on Authorship, updated on 14 May 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; date from [a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/); acm.org did not open to our reader) |
+| **Source URL** | https://kdd2027.kdd.org/research-track-call-for-papers/ |
 
 ### Preprint Policy
 
@@ -283,3 +283,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; a template abstract length without a source removed; submission language added. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 3,064 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

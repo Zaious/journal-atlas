@@ -200,31 +200,31 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 標準 Springer Nature AI 政策(非期刊特有頁面,經 WebSearch 摘要 Springer 條款):LLM 不可列為作者(無法承擔責任);LLM 使用須在 Methods 章節(或替代段落)揭露;僅供潤飾文字/文法/風格的 AI 輔助編輯('AI assisted copy editing')不需揭露;生成式 AI 圖片需另遵 Springer 圖片政策。未見期刊特有加嚴或放寬版本,判定為 Springer 集團標準政策,gate=conditional(揭露即可,非全面允許也非全面禁止)。
+**AI-research finding (policy):** The standard Springer Nature AI policy (not a journal-specific page; Springer's terms as summarised by web search): LLMs cannot be listed as authors (they cannot bear responsibility); LLM use must be disclosed in the Methods section (or a substitute section); AI assisted editing used only to polish text/grammar/style ('AI assisted copy editing') needs no disclosure; generative AI images must additionally follow Springer's image policy. No stricter or looser journal-specific version was seen; judged to be the standard Springer group policy, gate=conditional (disclosure suffices, neither fully permitted nor fully banned).
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2024-2026)UbiComp/PUC 生態圈內容明顯轉向 LLM/生成式 AI 與穿戴式感測結合的研究(如 LLM 驅動之活動辨識、IoT 任務推理、被動感測資料的 LLM 意義建構、AI 生成 persona 之效度研究),同時保留傳統穿戴式運算、行動運算、社會運算、擴增實境等主題。
+**AI-research finding (positioning — what the journal accepts now):** Recent (2024-2026) content in the UbiComp/PUC ecosystem has clearly shifted toward research combining LLMs/generative AI with wearable sensing (such as LLM-driven activity recognition, IoT task reasoning, LLM sensemaking of passive sensing data, and validity studies of AI-generated personas), while keeping topics such as traditional wearable computing, mobile computing, social computing, and augmented reality.
 
-**AI-research finding (experiential):** LetPub 頁面上使用者標註接受難度為「容易」,但未附具體百分比或樣本數,可信度低 
+**AI-research finding (experiential):** A user on the LetPub page labelled the acceptance difficulty "easy", but gave no specific percentage or sample size; low credibility
 
 **Sources cited in this pass:**
 - https://link.springer.com/journal/779/aims-and-scope (WebSearch 摘要版)
 - https://link.springer.com/journal/779/submission-guidelines
 - https://scirev.org/journal/personal-and-ubiquitous-computing/ (SciRev: 0 reviews submitted, all fields n/a)
 - https://slogix.in/research/journals/personal-and-ubiquitous-computing/
-- https://www.letpub.com.cn/index.php?journalid=6564&page=journalapp&view=detail (LetPub 中文投稿經驗彙整,無署名個案,無樣本數)
+- https://www.letpub.com.cn/index.php?journalid=6564&page=journalapp&view=detail (LetPub compilation of Chinese submission experience, no named individual cases, no sample size)
 
 **Fields no evidence was found for:**
-- **peer_review.type**: link.springer.com 對此工具的請求一律被導向登入頁(303 redirect to idp.springer.com),投稿指南頁面內容無法直接讀取;WebSearch 未能單獨定位 single-blind/double-blind 的明確聲明,故留空。
-- **experiential.desk_reject_pct**: SciRev 該期刊頁面顯示 0 reviews submitted,所有欄位為 n/a;未在小木虫、知乎、Reddit r/AskAcademia 找到任何附數字的桌拒討論。
-- **experiential.reviewer_culture**: 跨語言檢索(小木虫、知乎、Reddit)均未找到針對此期刊審稿人風格/文化的具體第一手描述,只有通用期刊資訊頁與無署名投稿經驗彙整,不足以支撐主觀判斷。
-- **positioning.accepts_now (量化)**: 未能直接讀取 link.springer.com 最新目次(因登入牆),僅能以 WebSearch 摘要及 UbiComp 生態圈相鄰會議論文題目做旁證推斷,非該期刊本身逐篇覆核。
+- **peer_review.type**: Automated requests to link.springer.com were always redirected to a login page (303 redirect to idp.springer.com), and the submission guidelines page content could not be read directly; web search could not separately locate an explicit single-blind/double-blind statement, so it is left blank.
+- **experiential.desk_reject_pct**: The SciRev page for this journal shows 0 reviews submitted and all fields as n/a; no desk rejection discussion with figures was found on 小木虫 (Muchong), 知乎 (Zhihu), or Reddit r/AskAcademia.
+- **experiential.reviewer_culture**: Cross-language searches (小木虫, 知乎, Reddit) found no specific first-hand description of this journal's reviewer style/culture, only generic journal information pages and unattributed compilations of submission experience, which are insufficient to support a subjective judgment.
+- **positioning.accepts_now (quantified)**: The latest table of contents at link.springer.com could not be read directly (because of the login wall); the inference relies only on web search summaries and on paper titles from adjacent UbiComp-ecosystem conferences as circumstantial support, not on an article-by-article check of the journal itself.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com (journal.php?jid=6592): 僅列出基本刊物資訊(雙月刊、ISSN、出版社),無審稿時間/桌拒/接受率之具體討論串內容
-- LetPub letpub.com.cn (journalid=6564): 找到具體字句「較慢,6-12週」(審稿時間)與「容易」(接受難度標籤),但無樣本數或署名個案,信度中低
-- 知乎 zhihu: WebSearch 未返回知乎上關於此期刊審稿經驗的直接結果,僅返回其他中文期刊資訊聚合站,0 個知乎第一手結果
-- Reddit r/AskAcademia 及站內搜尋 site:reddit.com: 0 results,無任何 Reddit 討論串提及此期刊
-- SciRev: 期刊頁面存在但「0 reviews」,所有量化欄位顯示 n/a,官方確認無使用者提交資料
+- 小木虫 (Muchong, muchong.com) (journal.php?jid=6592): lists only basic journal information (bimonthly, ISSN, publisher), with no thread content on review time / desk rejection / acceptance rate
+- LetPub (letpub.com.cn) (journalid=6564): found the specific wording "slow, 6-12 weeks" (review time) and "easy" (acceptance difficulty label), but no sample size or named individual cases; low-to-medium reliability
+- 知乎 (Zhihu): web search returned no direct result on Zhihu about review experience at this journal, only other Chinese journal information aggregator sites; 0 first-hand Zhihu results
+- Reddit r/AskAcademia and on-site search site:reddit.com: 0 results, no Reddit thread mentions this journal
+- SciRev: the journal page exists but shows "0 reviews", and all quantitative fields show n/a, officially confirming that users have submitted no data
 
 ---
 

@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S135831435,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 300.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Counseling Practices and Supervision | 2048 |
-| Psychotherapy Techniques and Applications | 1174 |
-| Child and Adolescent Psychosocial and Emotional Development | 714 |
-| Career Development and Diversity | 606 |
-| Attachment and Relationship Dynamics | 488 |
-| Counseling, Therapy, and Family Dynamics | 483 |
-| Child Therapy and Development | 353 |
-| Educational and Psychological Assessments | 307 |
-| Resilience and Mental Health | 257 |
-| Racial and Ethnic Identity Research | 253 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychotherapy Techniques and Applications | 73 | 73 of 300 |
+| LGBTQ Health, Identity, and Policy | 37 | 37 of 300 |
+| Racial and Ethnic Identity Research | 36 | 36 of 300 |
+| Counseling Practices and Supervision | 31 | 31 of 300 |
+| Career Development and Diversity | 16 | 16 of 300 |
+| Mental Health Treatment and Access | 8 | 8 of 300 |
+| Mindfulness and Compassion Interventions | 6 | 6 of 300 |
+| Perfectionism, Procrastination, Anxiety Studies | 6 | 6 of 300 |
+| Indigenous Health, Education, and Rights | 5 | 5 of 300 |
+| Psychometric Methodologies and Testing | 5 | 5 of 300 |
 
 ### Orientation
 
@@ -206,7 +204,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** APA公司統一政策適用於旗下所有期刊(含本刊，未見期刊層級加嚴版本)。允許作者使用生成式AI輔助草擬、編輯、翻譯、程式碼、文獻回顧、圖表製作，但強制要求在方法/作者註或相關位置揭露並引用所用AI工具；AI不得列為作者；作者須自行驗證AI產生內容的正確性並負全責。審稿人與編輯被明文禁止將投稿內容輸入生成式AI工具(視為違反同行評審保密性)。故評為「有條件開放」：允許使用+強制揭露，屬中等寬容度(3/5)，非全面禁止亦非完全不設限。
+**AI-research finding (policy):** APA's company-wide uniform policy applies to all its journals (including this one; no tightened journal-level version seen). Authors are allowed to use generative AI to assist with drafting, editing, translation, code, literature review and figure/table production, but must disclose and cite the AI tool used in the methods/author note or other relevant place; AI may not be listed as author; authors must themselves verify the accuracy of AI-generated content and take full responsibility. Reviewers and editors are explicitly prohibited from entering submission content into generative AI tools (deemed a breach of peer review confidentiality). It is therefore rated 'conditionally open': use allowed + mandatory disclosure, medium leniency (3/5), neither a total ban nor completely unrestricted.
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
@@ -218,7 +216,7 @@
 
 **Fields no evidence was found for:**
 - **positioning.accepts_now / methods_welcome / framing_required**: APA journal page only gave general aims-and-scope text (counseling activities, career/vocational development, diversity, measure development, theoretical reviews); no 2024-2026 recent article titles, no current special-issue CFP were retrieved via WebFetch/WebSearch in this session. Would need PsycNet table-of-contents scraping (not accessible/rate-limited here) to populate accepts_now and methods_welcome with real evidence.
-- **experiential.review_time_months**: No dedicated SciRev page exists for this journal (confirmed via direct search — only related journals like Journal of Counseling and Development have SciRev entries). LetPub's Chinese-author-experience page for this journal explicitly states '同领域作者分享投稿经验：共0条' (0 shared submission experiences) — zero first-hand entries. A third-party aggregator (tougaozixun.com) surfaced numbers via search snippet (~6 days first decision, ~44 days review, ~54 days to acceptance) but the source page returned HTTP 403 on fetch, so provenance/methodology could not be verified as first-hand rather than auto-scraped/estimated; excluded per facts-only rule rather than risk citing unverified/possibly-fabricated aggregator math.
+- **experiential.review_time_months**: No dedicated SciRev page exists for this journal (confirmed via direct search — only related journals like Journal of Counseling and Development have SciRev entries). LetPub's Chinese-author-experience page for this journal explicitly states 'submission experience shared by authors in the same field: 0 entries' (0 shared submission experiences) — zero first-hand entries. A third-party aggregator (tougaozixun.com) surfaced numbers via search snippet (~6 days first decision, ~44 days review, ~54 days to acceptance) but the source page returned HTTP 403 on fetch, so provenance/methodology could not be verified as first-hand rather than auto-scraped/estimated; excluded per facts-only rule rather than risk citing unverified/possibly-fabricated aggregator math.
 - **experiential.desk_reject_pct**: No source (SciRev, zhihu, muchong, Reddit, letpub) returned any concrete desk-reject percentage for this journal.
 - **experiential.acceptance_note**: No first-hand acceptance-experience post was retrievable; the one Zhihu thread found (zhihu.com/question/271956591) returned HTTP 403 on WebFetch and could not be read for content.
 - **experiential.reviewer_culture**: No concrete first-hand source (forum post, Reddit thread) describing reviewer culture was found. Only vague third-party aggregator language ('journal has relatively high requirements') surfaced in a WebSearch AI-summary, which is not a traceable primary quote/URL, so excluded per no-subjective-claim-without-concrete-source rule.
@@ -271,5 +269,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |

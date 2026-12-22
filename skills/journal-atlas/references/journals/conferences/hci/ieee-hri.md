@@ -76,10 +76,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
+| **Has journal-specific AI policy?** | Own section that restates the ACM policy, with no requirement beyond it ([source](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22) |
+| **Explicit permission gate?** | No permission needed ([source](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | HRI 2027 follows the ACM Policy on Authorship and the ACM Publications Policy FAQ, with no requirements beyond ACM's ([source](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-18) |
+| **Summary** | HRI 2027 call: AI may help write the submission without disclosure, but a submission that is primarily AI-generated is not accepted (it must not be primarily the product of a tool's generative capabilities) and may be desk rejected; AI used in the research must be described in detail in the methods section; AI tools cannot be authors ([source](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22). These are the rules of the publisher-wide ACM Policy on Authorship, updated on 14 May 2026 ([date from a University of Göttingen guide](https://aicards.uni-goettingen.de/ai-disclosure-for-computer-science-research-papers/), read 2026-12-22) |
 | **Source URL** | https://humanrobotinteraction.org/2027/full-papers/ |
 
 ### Preprint Policy
@@ -284,3 +284,4 @@
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 787 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

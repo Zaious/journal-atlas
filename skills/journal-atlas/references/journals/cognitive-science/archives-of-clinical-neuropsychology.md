@@ -201,9 +201,9 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **1/5**.
 
-**AI-research finding (policy):** 查到的是 Oxford University Press 出版社層級的通用 Gen AI 政策，非本刊獨立頁面（本刊 General Instructions 頁未列出 AI 專屬條款）。OUP 通用政策：Gen AI 不得列為作者、不得用於產生論點/科學洞見/分析結論等『主要著作責任』；若使用須在投稿時揭露使用地點、工具、版本、使用方式與驗證步驟；若要提交 Gen AI 生成內容（含圖像）需另取得 OUP 書面許可；作者對內容之準確性與原創性負全責。因是出版社層級而非本刊訂製條款，寬容度評為 2（近乎需事前許可 gate，但非全面禁止），信心不高。
+**AI-research finding (policy):** What was found is Oxford University Press's publisher-level general Gen AI policy, not a page specific to this journal (the journal's General Instructions page lists no AI-specific clause). OUP general policy: Gen AI must not be listed as an author, and must not be used for 'primary authorial responsibilities' such as producing arguments, scientific insights or analytical conclusions; if used, the submission must disclose where it was used, the tool, the version, how it was used and the verification steps; submitting Gen AI-generated content (including images) requires separate written permission from OUP; authors bear full responsibility for the accuracy and originality of the content. Because this is publisher-level rather than a journal-tailored clause, leniency is rated 2 (close to a gate requiring prior permission, but not a full ban), with low confidence.
 
-**AI-research finding (positioning — what the journal accepts now):** 以實證研究報告 (empirical reports) 與重要文獻回顧 (key reviews) 為優先；亦接受簡短研究報告 (brief research reports)、對已刊文章的評論 (commentaries)、以及能對腦-行為關係提供新見解的個案研究 (case studies)；偶爾接受理論性論文。核心範疇為中樞神經系統功能障礙所致病症之心理層面（病因、診斷、治療），亦涵蓋神經心理學服務的提供與評估、倫理與法律議題、教育訓練取向。
+**AI-research finding (positioning — what the journal accepts now):** Empirical reports and key reviews have priority; it also accepts brief research reports, commentaries on published articles, and case studies that offer new insight into brain-behavior relationships; theoretical papers are accepted occasionally. The core scope is the psychological aspects (etiology, diagnosis, treatment) of disorders arising from central nervous system dysfunction, and also covers the provision and evaluation of neuropsychological services, ethical and legal issues, and approaches to education and training.
 
 **AI-research finding (experiential):** *(not researched)* 
 
@@ -215,20 +215,20 @@
 - https://scirev.org/journal/archives-of-clinical-neuropsychology/ (0 reviews submitted / n/a on all metrics)
 
 **Fields no evidence was found for:**
-- **preprint.allowed**: 查無本刊獨立的 preprint 政策頁面；General Instructions 頁面未包含此條款，未找到本刊專屬 preprint 頁面內容。
-- **experiential.review_time_months**: SciRev 該刊條目顯示 0 筆評論，所有欄位為 n/a；小木虫/知乎/Reddit AskAcademia 均查無本刊專門討論串。
-- **experiential.desk_reject_pct**: 同上，SciRev 無資料，中英文論壇皆查無具體數字。
-- **experiential.acceptance_note**: 無第一手投稿者經驗貼文可查（exediting.com 該刊詳情頁 404，sinoscript 頁面搜尋摘要未含具體審稿週期數字，僅期刊基本資訊）。
-- **experiential.reviewer_culture**: 無任何論壇（小木虫、知乎、Reddit r/AskAcademia）命中本刊專屬討論，無法產出具體來源支持的審稿文化描述。
-- **ai_policy (journal-specific)**: 僅找到 OUP 出版社層級通用 Gen AI 政策頁面，本刊自身 General Instructions 頁未見期刊訂製 AI 條款，故此評分信心有限（signal_quality=2）。
+- **preprint.allowed**: no separate preprint policy page for this journal was found; the General Instructions page does not include this clause, and no preprint page content specific to this journal was found.
+- **experiential.review_time_months**: the SciRev entry for this journal shows 0 reviews, with all fields n/a; no thread dedicated to this journal was found on Muchong (小木虫), Zhihu (知乎) or Reddit AskAcademia.
+- **experiential.desk_reject_pct**: same as above, SciRev has no data, and no specific figure was found on Chinese or English forums.
+- **experiential.acceptance_note**: no first-hand submitter experience posts were found (the exediting.com detail page for this journal is 404; the search summary of the sinoscript page contains no specific review time figure, only basic journal information).
+- **experiential.reviewer_culture**: no forum (Muchong 小木虫, Zhihu 知乎, Reddit r/AskAcademia) had a match for discussion specific to this journal, so no source-backed description of review culture can be produced.
+- **ai_policy (journal-specific)**: only the OUP publisher-level general Gen AI policy page was found; the journal's own General Instructions page shows no journal-tailored AI clause, so confidence in this rating is limited (signal_quality=2).
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — Google 搜尋 "Archives of Clinical Neuropsychology 小木虫" 未命中任何小木虫討論串（0 results）
-- fabiaoji — 未查得該平台上關於此刊的獨立條目或討論（0 results）
-- 知乎 zhihu — 搜尋 "Archives of Clinical Neuropsychology 知乎" 0 筆相關討論命中
-- Reddit r/AskAcademia — 搜尋未命中任何提及本刊的貼文或留言（0 results）
-- SciRev — 該刊條目存在但顯示 0 reviews，審稿時間/退稿率/接受率欄位皆為 n/a
-- 中文投稿經驗站 (exediting.com, sinoscript.com, wanweixueshu.com) — 有基本期刊資訊條目但未含具體審稿週期或作者一手經驗文字（exediting 詳情頁連結已404）
+- Muchong (小木虫) muchong.com — the Google search "Archives of Clinical Neuropsychology Muchong" (site name in Chinese) matched no Muchong thread (0 results)
+- fabiaoji — no separate entry or discussion about this journal was found on that platform (0 results)
+- Zhihu (知乎) zhihu — the search "Archives of Clinical Neuropsychology Zhihu" matched 0 relevant discussions
+- Reddit r/AskAcademia — the search matched no post or comment mentioning this journal (0 results)
+- SciRev — the entry for this journal exists but shows 0 reviews; the review time, rejection rate and acceptance rate fields are all n/a
+- Chinese submission-experience sites (exediting.com, sinoscript.com, wanweixueshu.com) — have entries with basic journal information but no specific review time or first-hand author account (the exediting detail page link is now 404)
 
 ---
 

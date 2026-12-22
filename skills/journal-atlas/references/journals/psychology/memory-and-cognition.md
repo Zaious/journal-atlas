@@ -116,24 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S114265899,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 673.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Memory Processes and Influences | 1946 |
-| Neural and Behavioral Psychology Studies | 1176 |
-| Child and Animal Learning Development | 1072 |
-| Reading and Literacy Development | 992 |
-| Neurobiology of Language and Bilingualism | 770 |
-| Visual and Cognitive Learning Processes | 758 |
-| Memory and Neural Mechanisms | 481 |
-| Deception detection and forensic psychology | 420 |
-| Decision-Making and Behavioral Economics | 338 |
-| Visual perception and processing mechanisms | 298 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Memory Processes and Influences | 293 | 293 of 673 |
+| Neurobiology of Language and Bilingualism | 41 | 41 of 673 |
+| Neural and Behavioral Psychology Studies | 39 | 39 of 673 |
+| Reading and Literacy Development | 27 | 27 of 673 |
+| Decision-Making and Behavioral Economics | 23 | 23 of 673 |
+| Visual perception and processing mechanisms | 17 | 17 of 673 |
+| Language, Metaphor, and Cognition | 14 | 14 of 673 |
+| Face Recognition and Perception | 13 | 13 of 673 |
+| Cognitive Abilities and Testing | 13 | 13 of 673 |
+| Cognitive Functions and Memory | 13 | 13 of 673 |
 
 ### Orientation
 
@@ -212,13 +210,13 @@
 - **ai_policy.journal_specific_page**: Could not locate a Memory & Cognition or Psychonomic Society-specific generative-AI policy page distinct from the generic Springer Nature group policy; psychonomic.org/page/MC returned 403 Forbidden so could not verify whether Psychonomic Society layers additional rules.
 - **peer_review.type_confirmed_first_hand**: WebSearch AI-summary states 'double-blind' but this could not be independently verified against the actual Springer submission-guidelines page, which redirected to an IdP login (403/303) and was not fetchable without authentication. Treat as low-confidence, not first-hand.
 - **experiential.desk_reject_pct**: SciRev page for Memory and Cognition (https://scirev.org/journal/memory-and-cognition/) shows only 3 submitted reviews total and reports no desk-rejection percentage field populated.
-- **experiential.reviewer_culture**: No first-hand forum discussion found on 小木虫 (muchong.com), 知乎 (zhihu), fabiaoji, letpub.com.cn (which explicitly showed '同领域作者分享投稿经验 共0条' — zero shared submission experiences), or Reddit r/AskAcademia specifically naming Memory & Cognition (as opposed to the confusable APA journal 'Journal of Experimental Psychology: Learning, Memory, and Cognition'). Leaving null rather than inventing a narrative.
+- **experiential.reviewer_culture**: No first-hand forum discussion found on 小木虫 (muchong.com), 知乎 (zhihu), fabiaoji, letpub.com.cn (which explicitly showed 'submission experience shared by authors in the same field: 0 entries' — zero shared submission experiences), or Reddit r/AskAcademia specifically naming Memory & Cognition (as opposed to the confusable APA journal 'Journal of Experimental Psychology: Learning, Memory, and Cognition'). Leaving null rather than inventing a narrative.
 - **positioning.framing_required**: No current (2026) Memory & Cognition-specific special-issue CFP page was accessible (psychonomic.org/page/MCjacoby returned 403); could not confirm whether it requires specific framing beyond general aims and scope.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — searched via WebSearch; forum has a general 论文投稿/学术交流 submission-experience board but no thread specifically discussing Memory & Cognition (ISSN 0090-502X) surfaced; 0 first-hand results
+- 小木虫 muchong.com — searched via web search; forum has a general paper submission/academic exchange (论文投稿/学术交流) submission-experience board but no thread specifically discussing Memory & Cognition (ISSN 0090-502X) surfaced; 0 first-hand results
 - 知乎 zhihu.com — searched via WebSearch; results returned were about a different, confusable journal (APA's 'Journal of Experimental Psychology: Learning, Memory, and Cognition') and general peer-review Q&A, not Memory & Cognition specifically; 0 on-topic first-hand results
-- letpub.com.cn journal profile page (fetched directly) — has a dedicated '同领域作者分享投稿经验' (peer submission-experience) section for this exact journal, which explicitly displayed '共0条' (0 entries); confirms absence rather than presence of data
+- letpub.com.cn journal profile page (fetched directly) — has a dedicated 'submission experience shared by authors in the same field' (peer submission-experience) section for this exact journal, which explicitly displayed 'total 0 entries' (0 entries); confirms absence rather than presence of data
 - Reddit r/AskAcademia — WebSearch for site:reddit.com Memory & Cognition journal review returned 0 relevant threads (results were unrelated arXiv/clinical-trial PDFs)
 - fabiaoji — not separately searched due to no results pattern already established across the other three Chinese sources; treated as 0-result by extension, not confirmed
 
@@ -260,5 +258,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

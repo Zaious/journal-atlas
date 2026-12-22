@@ -8,18 +8,17 @@ Everything else you can do: [README](../README.md#contributing--the-two-things-t
 
 > **Hole 1: most of the academy is thin or missing.** Journals are in
 > <!--n:journal_fields-->20<!--/n--> field folders, but
-> <!--n:core_pct-->69<!--/n-->% of all entries are in psychology, philosophy,
-> human-computer interaction and cognitive science. Anthropology, linguistics,
-> political science and game studies have a handful of journals each. There is no
-> law or marketing, and physics has <!--n:entries_physics-->3<!--/n--> entries.
+> <!--n:core_pct-->51<!--/n-->% of all entries are in psychology, philosophy,
+> human-computer interaction and cognitive science. Game studies has a
+> handful of journals. There is next to no law, no chemistry or mathematics, and physics has <!--n:entries_physics-->3<!--/n--> entries.
 > Current numbers per field are in the table in the
 > [README](../README.md).
 >
 > **Hole 2: hardly any entry has a person behind it who has submitted or
 > reviewed there.** <!--n:first_hand-->12<!--/n--> of
-> <!--n:total-->566<!--/n--> entries carry a first-hand report, and
+> <!--n:total-->871<!--/n--> entries carry a first-hand report, and
 > <!--n:first_hand_public_log-->12<!--/n--> of these quote a submission log that
-> an author keeps in public. The <!--n:ai-->448<!--/n--> AI-Researched entries
+> an author keeps in public. The <!--n:ai-->747<!--/n--> AI-Researched entries
 > have policy and topic facts with sources and little about how a submission
 > goes. The <!--n:sourced-->114<!--/n--> Sourced entries cite more, but
 > were not checked by a person either.

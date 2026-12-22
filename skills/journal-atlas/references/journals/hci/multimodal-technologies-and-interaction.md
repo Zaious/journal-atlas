@@ -200,33 +200,33 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為MDPI出版社統一政策，非期刊專屬條款（MTI官網未見額外加碼規定）。事實：(1) 生成式AI/LLM不得列為作者；(2) 若作者使用ChatGPT等工具產生內容，須在Materials & Methods章節揭露並說明使用方式；(3) 僅做基礎語言潤飾（文法/標點/格式）則免揭露；(4) 審稿人被禁止將稿件全文/部分內容、圖表上傳至任何GenAI工具（保密政策）。屬有條件放行（disclosure gate），非全面禁止也非完全開放，故評leniency 3/5。因是通用出版社政策而非本刊獨有立場，且mdpi.com/ethics原頁因反爬蟲機制回傳403無法直接一手截取，資訊透過WebSearch摘要交叉比對取得，signal_quality定為2（政策頁/範疇層級，非期刊獨有一手資料）。
+**AI-research finding (policy):** This is MDPI's publisher-wide uniform policy, not a journal-specific clause (no additional requirement was seen on the MTI site). Facts: (1) generative AI/LLMs must not be listed as authors; (2) if authors use tools such as ChatGPT to produce content, this must be disclosed, with the manner of use described, in the Materials & Methods section; (3) basic language polishing only (grammar/punctuation/formatting) needs no disclosure; (4) reviewers are prohibited from uploading the manuscript in full or in part, or its figures and tables, to any GenAI tool (confidentiality policy). This is conditional permission (a disclosure gate), neither a total ban nor fully open, hence leniency 3/5. Because it is a generic publisher policy rather than a position unique to this journal, and the original mdpi.com/ethics page returned 403 due to anti-crawler measures and could not be captured first-hand, the information was obtained by cross-checking web search summaries; signal_quality is set to 2 (policy page / scope level, not first-hand material unique to the journal).
 
-**AI-research finding (positioning — what the journal accepts now):** 根據2026年開放中的Special Issue主題，本刊目前積極徵稿方向包含：uHealth介入與數位療法（截止2026-06-30）、行為網路安全與欺騙偵測/安全設計（截止2026-06-30）、智慧互動設計：創新模型與人機經驗未來（截止2026-06-30）、多模態學習環境/線上與混合教育/學習分析（截止2026-05-31）。搜尋結果亦顯示近期文章含生成式AI原型設計工具可用性評估等主題，顯示本刊對AI驅動之HCI應用研究持開放態度。
+**AI-research finding (positioning — what the journal accepts now):** Based on the Special Issue topics open in 2026, the journal's current active calls include: uHealth interventions and digital therapeutics (deadline 2026-06-30), behavioural cybersecurity and deception detection / security design (deadline 2026-06-30), smart interaction design: the future of innovative models and human-computer experience (deadline 2026-06-30), and multimodal learning environments / online and blended education / learning analytics (deadline 2026-05-31). Search results also show that recent articles include topics such as usability evaluation of generative AI prototyping tools, showing that the journal is open to AI-driven HCI application research.
 
 **AI-research finding (experiential):** *(not researched)* 
 
 **Sources cited in this pass:**
-- https://www.mdpi.com/journal/mti/about (期刊頁面引用MDPI出版社統一政策，原始政策見 https://www.mdpi.com/ethics)
+- https://www.mdpi.com/journal/mti/about (journal page citing MDPI's publisher-wide uniform policy; for the original policy see https://www.mdpi.com/ethics)
 - https://www.mdpi.com/journal/mti/special_issues
 - https://www.mdpi.com/journal/mti/special_issues/AI_People
 - https://www.mdpi.com/journal/mti/special_issues/Multimodal_Learning
 - https://www.mdpi.com/journal/mti/special_issues/deep_learning
 - https://www.mdpi.com/journal/mti/stats (publisher's own figure: 23 days to the first decision; read 2026-12-22)
-- https://www.scirev.org/journal/multimodal-technologies-and-interaction/ — 0則使用者評論，審稿時長/桌拒率/接受率等欄位均顯示n/a
+- https://www.scirev.org/journal/multimodal-technologies-and-interaction/ — 0 user reviews; the review time / desk rejection rate / acceptance rate fields all show n/a
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev該刊頁面0則評論，所有數據皆為n/a；未見任何一手使用者揭露之桌拒率
-- **experiential.acceptance_note**: SciRev無評論；Reddit r/AskAcademia搜尋無相關討論串；小木虫/知乎/fabiaoji搜尋未命中任何針對本刊的具體投稿心得
-- **experiential.reviewer_culture**: 無任何論壇（中/英文）發現針對本刊審稿人風格/文化之具體一手描述，依規則不得杜撰通用敘事
-- **positioning.framing_required**: 未查得MTI期刊獨有的強制框架要求文件（如必須含使用者研究段落之明文規定），僅有通用MDPI寫作規範，證據不足以列為期刊專屬事實，故留空
-- **ai_policy 期刊專屬條款 vs 通用MDPI政策之區別**: mdpi.com/ethics與mdpi.com/journal/mti/about兩頁面均因反爬蟲機制回傳403，無法直接一手引用原文；現有事實均透過WebSearch摘要交叉比對取得，未能確認MTI是否有超出MDPI通用政策之額外規定
+- **experiential.desk_reject_pct**: The SciRev page for this journal has 0 reviews and all data is n/a; no desk rejection rate disclosed by any first-hand user was seen
+- **experiential.acceptance_note**: SciRev has no reviews; a search of Reddit r/AskAcademia found no related thread; searches of 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji found no specific submission experience for this journal
+- **experiential.reviewer_culture**: No forum (Chinese/English) was found to have a specific first-hand description of this journal's reviewer style/culture; under this atlas's sourcing rule, a generic narrative must not be invented
+- **positioning.framing_required**: No document setting out mandatory framing requirements unique to the MTI journal was found (such as an explicit rule that a user study section must be included), only generic MDPI writing guidelines; the evidence is insufficient to list this as a journal-specific fact, so it is left blank
+- **ai_policy distinction between journal-specific terms and generic MDPI policy**: Both mdpi.com/ethics and mdpi.com/journal/mti/about returned 403 due to anti-crawler measures, so the original text could not be quoted first-hand; the existing facts were all obtained by cross-checking web search summaries, and it could not be confirmed whether MTI has additional rules beyond MDPI's generic policy
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — WebSearch查詢「MTI MDPI 投稿 审稿」未返回任何小木虫論壇貼文命中（0 results）
-- 知乎 zhihu.com — WebSearch查詢未返回任何知乎針對本刊之具體討論（0 results）
-- fabiaoji — WebSearch查詢未返回任何fabiaoji相關結果（0 results）
-- Reddit r/AskAcademia — WebSearch查詢「Multimodal Technologies and Interaction journal reddit AskAcademia review experience」未返回任何相關討論串，僅返回一般期刊資訊頁（0 results）
+- 小木虫 (Muchong, muchong.com) — the web search query "MTI MDPI submission review" (Chinese search terms, translated) returned no 小木虫 forum post (0 results)
+- 知乎 (Zhihu, zhihu.com) — the web search query returned no Zhihu discussion specific to this journal (0 results)
+- fabiaoji — the web search query returned no fabiaoji-related results (0 results)
+- Reddit r/AskAcademia — the web search query "Multimodal Technologies and Interaction journal reddit AskAcademia review experience" returned no related thread, only general journal information pages (0 results)
 
 ---
 

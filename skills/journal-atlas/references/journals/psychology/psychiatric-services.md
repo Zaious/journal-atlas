@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S171176648,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,185.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Mental Health Treatment and Access | 4910 |
-| Mental Health and Psychiatry | 3181 |
-| Schizophrenia research and treatment | 3119 |
-| Child and Adolescent Psychosocial and Emotional Development | 2905 |
-| Psychiatric care and mental health services | 2803 |
-| Psychotherapy Techniques and Applications | 1647 |
-| Healthcare Decision-Making and Restraints | 1639 |
-| Mental Health and Patient Involvement | 1282 |
-| Healthcare Policy and Management | 1160 |
-| Diverse Scientific and Economic Studies | 981 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychiatric care and mental health services | 158 | 158 of 1185 |
+| Mental Health Treatment and Access | 108 | 108 of 1185 |
+| Suicide and Self-Harm Studies | 79 | 79 of 1185 |
+| Schizophrenia research and treatment | 67 | 67 of 1185 |
+| Mental Health and Patient Involvement | 63 | 63 of 1185 |
+| Healthcare Decision-Making and Restraints | 50 | 50 of 1185 |
+| Opioid Use Disorder Treatment | 45 | 45 of 1185 |
+| Healthcare Policy and Management | 36 | 36 of 1185 |
+| Homelessness and Social Issues | 33 | 33 of 1185 |
+| Telemedicine and Telehealth Implementation | 32 | 32 of 1185 |
 
 ### Orientation
 
@@ -223,7 +223,7 @@
 - **ai_policy exact current wording on journal's own live page**: Direct fetch of the journal's own Information for Contributors page was blocked (403); policy summary relies on WebSearch snippets rather than a verified live read
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — searched '"Psychiatric Services" 小木虫 投稿 审稿'; no dedicated muchong thread surfaced in results, only a LetPub listing page and generic muchong forum index pages — effectively 0 usable results from muchong itself
+- 小木虫 muchong.com — searched '"Psychiatric Services" Muchong submission review' (in Chinese); no dedicated muchong thread surfaced in results, only a LetPub listing page and generic muchong forum index pages — effectively 0 usable results from muchong itself
 - LetPub (letpub.com.cn, Chinese SCI-submission aggregator) — YIELDED DATA: IF (figure not copied), 2区, review cycle '3-8 weeks' rated fast 9.7/10, acceptance described as '容易' (easy), ~147 articles/year, no OA
 - 知乎 zhihu — not separately queried beyond general searches; no zhihu-specific result appeared in any search performed, 0 results
 - fabiaoji (ifabiao.com) — appeared only as an unrelated journal listing (Journal of Psychosocial Nursing) in search results, 0 results specific to Psychiatric Services

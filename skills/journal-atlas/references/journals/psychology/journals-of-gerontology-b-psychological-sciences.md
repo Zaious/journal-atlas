@@ -116,24 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2735447094,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,084.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Health disparities and outcomes | 1351 |
-| Aging and Gerontology Research | 1223 |
-| Intergenerational Family Dynamics and Caregiving | 868 |
-| Dementia and Cognitive Impairment Research | 736 |
-| Geriatric Care and Nursing Homes | 336 |
-| Retirement, Disability, and Employment | 265 |
-| Identity, Memory, and Therapy | 260 |
-| Psychological Well-being and Life Satisfaction | 221 |
-| Technology Use by Older Adults | 195 |
-| Family Dynamics and Relationships | 188 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Dementia and Cognitive Impairment Research | 183 | 183 of 1084 |
+| Aging and Gerontology Research | 152 | 152 of 1084 |
+| Health disparities and outcomes | 115 | 115 of 1084 |
+| Intergenerational Family Dynamics and Caregiving | 82 | 82 of 1084 |
+| Retirement, Disability, and Employment | 37 | 37 of 1084 |
+| COVID-19 and Mental Health | 34 | 34 of 1084 |
+| Aging, Health, and Disability | 34 | 34 of 1084 |
+| Technology Use by Older Adults | 22 | 22 of 1084 |
+| Sleep and related disorders | 15 | 15 of 1084 |
+| Aging, Elder Care, and Social Issues | 15 | 15 of 1084 |
 
 ### Orientation
 
@@ -196,11 +194,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 期刊指引(2026-07 查詢)採 COPE/ICMJE 立場：AI 工具不得列為作者；作者使用生成式 AI(如 ChatGPT)協助寫作/資料處理時，須在 Methods 中揭露所用工具與用途，作者對含 AI 產出內容之全文負完全責任。未見該刊獨立公告的『全面禁止』或『完全自由』字樣，屬「揭露即可用」的中度寬容政策，故評 3/5。Oxford Academic 旗下另一期刊 Journal of Pediatric Psychology 有更完整的 AI 專頁範例，但 JGB:Psych Sci 頁面本身即為期刊專屬指引，非泛用轉貼。
+**AI-research finding (policy):** The journal guidelines (queried 2026-07) take the COPE/ICMJE position: AI tools must not be listed as authors; when authors use generative AI (such as ChatGPT) to assist writing/data processing, they must disclose the tool used and its purpose in Methods, and authors bear full responsibility for the entire text including AI output. No separate announcement by the journal of a 'total ban' or 'complete freedom' was seen; it is a moderately lenient "usable if disclosed" policy, hence rated 3/5. Another journal under Oxford Academic, Journal of Pediatric Psychology, has a more complete example of a dedicated AI page, but the JGB:Psych Sci page is itself journal-specific guidance, not a generic repost.
 
-**AI-research finding (positioning — what the journal accepts now):** 2024-2026 實際刊出主題以量化橫斷/縱貫老化心理學研究為主：社會認知隨老化的多向變化、中年至老年的『控制感』如何緩衝認知衰退、憂鬱-快感缺失症狀隨年齡的關聯轉變、亞太地區死亡率的跨國社經梯度比較等。偏好具理論意義的實證研究，也接受統合分析(meta-analysis)、混合方法、及分析方法創新之研究。
+**AI-research finding (positioning — what the journal accepts now):** Topics actually published in 2024-2026 are mainly quantitative cross-sectional/longitudinal aging psychology research: multidirectional changes in social cognition with aging, how a 'sense of control' from middle to old age buffers cognitive decline, age-related shifts in the association between depression and anhedonia symptoms, cross-national comparisons of socioeconomic gradients in mortality in the Asia-Pacific region, etc. It prefers empirical research with theoretical significance, and also accepts meta-analyses, mixed methods, and research with analytic method innovation.
 
-**AI-research finding (experiential):** 中文聚合站(學術之家)聲稱『收稿率低於 20%』，但該說法無法追溯到期刊官方數據或第一手投稿者證言，僅供參考不採信為硬數字。SciRev 上唯一一筆完整評論回報結果為 Accepted，整體流程評分 5/5，但樣本數過小(n=1 完整敘述)不足以代表通案。 SciRev 單一評論(近期)原文大意：處理編輯非常專業，流程順暢，審稿人提供了具建設性的批評意見以改進論文；此為單一樣本第一手評論，非通案結論。未在小木虫、知乎、fabiaoji 或 Reddit r/AskAcademia 找到針對本刊審稿人風格/立場的具體第一手討論串。
+**AI-research finding (experiential):** A Chinese aggregator (学术之家) claims 'the acceptance rate is below 20%', but that claim cannot be traced to official journal data or first-hand submitter testimony; it is for reference only and not accepted as a hard figure. The only completed review on SciRev reports the outcome as Accepted, with an overall process score of 5/5, but the sample is too small (n=1 full account) to represent the general case. The gist of the single (recent) SciRev review: the handling editor was very professional, the process was smooth, and the reviewers gave constructive criticism to improve the paper; this is a single-sample first-hand review, not a general conclusion. No specific first-hand thread on this journal's reviewer style/stance was found on 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji or Reddit r/AskAcademia.
 
 **Sources cited in this pass:**
 - http://www.letpub.com.cn/index.php?journalid=5466&page=journalapp&view=detail
@@ -212,15 +210,15 @@
 - https://www.xueshu.com/sci/45591/08.html
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev 該期刊頁面未單獨列出 desk-reject 百分比(僅有 immediate rejection decision time = 42 天，無比例)；小木虫未搜到相關第一手討論串；未找到任何可信的具體百分比，故留白而非套用通案數字。
-- **experiential.acceptance_note (精確接受率數字)**: 唯一提及具體比率的是中文聚合站『收稿率低於20%』，來源非期刊官方公告也非第一手投稿者證言，可信度不足以作為硬事實填入，故僅在 acceptance_note 中以附註方式呈現、不單獨列為 fact。
-- **positioning.accepts_now (現行徵稿 special issue CFP)**: 官方 general_instruction 頁面指向 GSA 集中式 Calls for Papers 頁面，但該頁未列出 Series B: Psychological Sciences 專屬且仍開放中的特刊徵稿，故未納入具體 CFP 主題。
-- **cross_language forums (小木虫/知乎/Reddit 第一手審稿貼文)**: 三個平台皆未搜得針對本刊的第一手『我投了這期刊、審稿過程如何』論壇貼文，僅有 SEO 聚合站(好期刊/學術之家/letpub)轉述的通則性審稿週期描述，不算嚴格第一手經驗。
+- **experiential.desk_reject_pct**: the SciRev page for this journal does not list a desk-reject percentage separately (only immediate rejection decision time = 42 days, with no ratio); no relevant first-hand thread was found on Muchong; no credible specific percentage was found, so it is left blank rather than applying a general-case figure.
+- **experiential.acceptance_note (exact acceptance rate figure)**: the only mention of a specific ratio is the Chinese aggregator's 'acceptance rate below 20%', whose source is neither an official journal announcement nor first-hand submitter testimony, and is not credible enough to be entered as a hard fact, so it is presented only as a side note in acceptance_note and not listed separately as a fact.
+- **positioning.accepts_now (current special issue CFP)**: the official general_instruction page points to GSA's centralized Calls for Papers page, but that page lists no special issue call that is specific to Series B: Psychological Sciences and still open, so no specific CFP topic is included.
+- **cross_language forums (first-hand review posts on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit)**: none of the three platforms turned up a first-hand 'I submitted to this journal, how did review go' forum post about this journal; there are only general descriptions of review time relayed by SEO aggregators (好期刊/学术之家/letpub), which do not count as strictly first-hand experience.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 直接站內搜尋無結果；改以廣泛搜尋引擎查詢仍僅命中 SEO 聚合站(好期刊/學術之家/peipusci/klxksci)而非小木虫論壇原生貼文
-- 知乎 zhihu.com: 找到 1 篇相關專欄文章(zhuanlan.zhihu.com/p/1950998237445067366，談聯合多老化資料庫發表本刊文章)，但內容偏向研究方法心得而非審稿流程/文化第一手描述
-- fabiaoji (fabiao.com.cn): 有期刊資訊頁但為聚合站數據轉載，非論壇討論
+- 小木虫 (Muchong) muchong.com: a direct on-site search had no results; a broad search engine query instead still matched only SEO aggregators (好期刊/学术之家/peipusci/klxksci) rather than native Muchong forum posts
+- 知乎 (Zhihu) zhihu.com: found 1 related column article (zhuanlan.zhihu.com/p/1950998237445067366, on publishing in this journal using multiple combined aging databases), but the content leans toward research method reflections rather than a first-hand description of the review process/culture
+- fabiaoji (fabiao.com.cn): there is a journal information page, but it is reposted aggregator data, not forum discussion
 - Reddit r/AskAcademia: 0 results，未搜得任何討論串
 
 ---
@@ -262,5 +260,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,813. | @Zaious (AI-assisted) |

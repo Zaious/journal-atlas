@@ -196,15 +196,15 @@ The scholar Diego Machuca noted in a comment on the Endoxa blog that Apeiron's r
 - https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (期刊專屬版本)**: Apeiron官方期刊頁面未見獨立於De Gruyter Brill集團政策之外的專屬AI政策文字,只能引用出版社統一頁面,無法確認該刊編輯部是否有加嚴或放寬的實務做法。
-- **experiential.desk_reject_pct**: 無任何公開來源(SciRev 0筆評論、Endoxa部落格、學術論壇)提供Apeiron的具體退稿率或桌拒比例數字,僅有籠統的『2個月內可能無附評語桌拒』之投稿須知敘述,非統計數字,故留白。
-- **cross_language(小木蟲/知乎/fabiaoji)**: 此為冷門的西方古典學/哲學史期刊,中文學術論壇與問答社群幾乎沒有針對此刊的投稿討論,搜尋僅命中詞源『apeiron(無定)』的哲學概念科普文,與期刊投稿經驗無關。
+- **ai_policy (journal-specific version)**: No AI policy text separate from the De Gruyter Brill group policy was seen on Apeiron's official journal page; only the publisher's uniform page can be cited, and it could not be confirmed whether the journal's editorial office applies a stricter or looser practice.
+- **experiential.desk_reject_pct**: No public source (SciRev 0 reviews, the Endoxa blog, academic forums) provides a specific rejection rate or desk rejection proportion for Apeiron; there is only a vague statement in the submission notes that a manuscript 'may be desk rejected without comments within 2 months', which is not a statistic, so it is left blank.
+- **cross_language (小木蟲 (Muchong)/知乎 (Zhihu)/fabiaoji)**: This is a little-known journal of Western classics / history of philosophy; Chinese academic forums and Q&A communities have almost no submission discussion about it, and searches matched only popular explainers of the philosophical concept behind the etymology 'apeiron (無定, the indefinite)', unrelated to journal submission experience.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com: 0 results — 搜尋『Apeiron 期刊 投稿』未命中任何該刊專屬討論串,僅命中論壇通用頁面
-- 知乎 zhihu.com: 0 results — 搜尋結果全為『無定(apeiron)』哲學概念科普文章,非期刊投稿經驗
-- fabiaoji: 0 results — 未搜尋到任何相關頁面(該平台主要服務中文核心期刊圈,此冷門西方古典學刊未見收錄)
-- Reddit r/AskAcademia: 0 direct results — 搜尋未命中Reddit討論串,改為命中英文學術部落格Endoxa(非Reddit但屬古代哲學學者社群第一手分享,已採用)
+- 小木蟲 (Muchong, muchong.com): 0 results — the search "Apeiron journal submission" (Chinese search terms, translated) matched no thread specific to the journal, only general forum pages
+- 知乎 (Zhihu, zhihu.com): 0 results — the search results were all popular articles on the philosophical concept 'apeiron (無定)', not journal submission experience
+- fabiaoji: 0 results — no related page was found (the platform mainly serves the Chinese core-journal community, and this little-known Western classics journal was not seen to be covered)
+- Reddit r/AskAcademia: 0 direct results — the search matched no Reddit thread, but instead matched the English academic blog Endoxa (not Reddit, but first-hand sharing from the ancient philosophy scholarly community, which has been used)
 
 ---
 

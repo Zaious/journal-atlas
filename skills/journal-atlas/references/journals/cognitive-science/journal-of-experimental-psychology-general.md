@@ -211,11 +211,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 APA 出版社層級（非本刊獨有）政策：AI 不得列為作者；作者若用生成式 AI 產生想法/內容/分析/程式碼等，須在方法或引言段落揭露並引註；純粹的『延伸式 AI 校對潤稿』僅需在 author note 註明，不強制正文揭露；編輯與審稿人被明文禁止將投稿內容輸入 AI 工具（保密考量）。未見 XGE 期刊頁對此政策做任何加嚴或放寬的期刊專屬聲明，故判定為 APA 通用政策沿用。
+**AI-research finding (policy):** This is an APA publisher-level policy (not unique to the journal): AI must not be listed as an author; authors who use generative AI to produce ideas/content/analyses/code, etc., must disclose it in the methods or introduction section and cite it; pure 'extended AI proofreading and polishing' only needs to be noted in the author note, with no mandatory disclosure in the body; editors and reviewers are explicitly forbidden to input submissions into AI tools (confidentiality). No journal-specific statement on the XGE page tightening or loosening this policy was seen, so it is judged to follow APA's general policy.
 
-**AI-research finding (positioning — what the journal accepts now):** 官方 Aims & Scope：刊登廣泛心理學領域中，具跨社群（跨兩個以上心理學傳統次領域）興趣的實證與理論研究，主題可涉及社會歷程、發展歷程、精神疾病、神經科學或計算建模等；另收 Brief Reports（≤3000字），但此類稿件未經審查即拒稿比例較高，需展現高度結果穩健性且優先偏好跨多個心理學領域的影響力。
+**AI-research finding (positioning — what the journal accepts now):** Official Aims & Scope: publishes empirical and theoretical research across broad areas of psychology that is of cross-community interest (spanning two or more traditional subfields of psychology), on topics that may involve social processes, developmental processes, psychopathology, neuroscience or computational modeling, etc.; also takes Brief Reports (≤3000 words), but a higher share of these manuscripts is rejected without review, and they must show high robustness of results, with preference for influence across several areas of psychology.
 
-**AI-research finding (experiential):** 無具體接受率數字來源。APA 官方頁面提及 Brief Reports 類型『未經審查即拒稿的比例較高』，但未給出百分比，僅為定性描述，非可引用之接受率。 SciRev 彙整之量化評分：審稿報告品質 3.8/5.0；整體投稿處理流程評價 3.6/5.0（『流程良好』）；其中一筆評論將審稿難度評為 4.7/5.0（『非常困難』）。SciRev 摘要敘述審稿人『非常專業並提供大量有用建議』（此為 SciRev 平台對多筆評論的摘要措辭，樣本量小僅 6 筆，需謹慎採信）。
+**AI-research finding (experiential):** No source for a specific acceptance rate figure. The official APA page mentions that for the Brief Reports type 'the proportion rejected without review is higher', but gives no percentage; it is only a qualitative description, not a citable acceptance rate. Quantitative ratings compiled by SciRev: review report quality 3.8/5.0; overall submission handling rating 3.6/5.0 ('good process'); one review rated review difficulty 4.7/5.0 ('very difficult'). The SciRev summary describes reviewers as 'very professional and providing many useful suggestions' (this is the SciRev platform's summary wording for several reviews; the sample is small, only 6, and should be trusted with caution).
 
 **Sources cited in this pass:**
 - https://scirev.org/journal/journal-of-experimental-psychology-general/
@@ -224,18 +224,18 @@
 - https://www.apa.org/pubs/journals/xge
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev 該刊頁面此欄位標示為 n/a；小木虫、fabiaoji、知乎搜尋均未查得具體拒稿率數字。
-- **cross_language: 小木虫 (muchong.com)**: 以 site:muchong.com 加期刊名搜尋未回傳任何 muchong.com 站內結果，判定為查無可索引討論串。
-- **cross_language: fabiaoji**: 查得的是 fabiao.com.cn / ifabiao.com 等期刊資訊頁，內容為投稿格式規範，並非一手審稿週期或拒稿經驗分享。
+- **experiential.desk_reject_pct**: this field on the SciRev page for the journal is marked n/a; searches of Muchong, fabiaoji and Zhihu found no specific rejection rate figure.
+- **cross_language: Muchong (小木虫) (muchong.com)**: a site:muchong.com search with the journal name returned no results within muchong.com, judged as no indexable thread found.
+- **cross_language: fabiaoji**: what was found are journal information pages such as fabiao.com.cn / ifabiao.com, whose content is submission format rules, not first-hand accounts of review time or rejection experience.
 - **cross_language: Reddit r/AskAcademia**: WebSearch 未回傳任何 reddit.com 網域結果，0 results。
-- **preprint.allowed**: XGE 期刊專屬頁面未提及 preprint 政策；僅有 APA 通用原則片段，無法確認是否逐字適用於本刊。
-- **positioning (recent 2024-2026 article titles / full CFP text)**: APA 期刊頁僅顯示一則被截斷的特刊徵稿標題，未能取得完整 CFP 或近期文章標題列表佐證 accepts_now 的具體方法學趨勢。
+- **preprint.allowed**: the XGE journal page does not mention a preprint policy; there are only fragments of APA general principles, and it cannot be confirmed whether they apply verbatim to this journal.
+- **positioning (recent 2024-2026 article titles / full CFP text)**: the APA journal page shows only one truncated special issue call title; no full CFP or list of recent article titles was obtained to support specific methodological trends in accepts_now.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — site:muchong.com 搜尋：0 個站內結果
-- fabiaoji (fabiao.com.cn/ifabiao.com) — 查得期刊基本資料與投稿格式規範頁面，但無一手審稿經驗/週期分享
-- 知乎 zhihu.com — 查得的是同系列 JEP 期刊介紹性專欄文章，非本刊 XGE 的一手審稿經驗討論
-- letpub.com.cn（補充中文投稿經驗源）— 頁面明確標示『同領域作者分享投稿經驗：共0條』
+- Muchong (小木虫) muchong.com — site:muchong.com search: 0 results within the site
+- fabiaoji (fabiao.com.cn/ifabiao.com) — found pages with basic journal data and submission format rules, but no first-hand review experience/timeline accounts
+- Zhihu (知乎) zhihu.com — what was found are introductory column articles on JEP series journals, not first-hand review experience discussion of this journal, XGE
+- letpub.com.cn (additional Chinese submission experience source) — the page explicitly states 'submission experience shared by authors in the same field: 0 entries'
 - Reddit r/AskAcademia — WebSearch 查詢回傳 0 個 reddit.com 網域結果
 
 ---

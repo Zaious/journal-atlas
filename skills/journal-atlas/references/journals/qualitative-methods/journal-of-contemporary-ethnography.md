@@ -122,24 +122,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:0891-2416), retrieved 2026-12-22).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S17740374,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 158.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Qualitative Research Methods and Ethics | 569 |
-| Anthropological Studies and Insights | 377 |
-| Urban and sociocultural dynamics | 251 |
-| Contemporary Sociological Theory and Practice | 172 |
-| Gender and Feminist Studies | 123 |
-| Posthumanist Ethics and Activism | 97 |
-| Criminal Justice and Penology | 83 |
-| Crime, Deviance, and Social Control | 79 |
-| Language, Discourse, Communication Strategies | 74 |
-| Management and Organizational Studies | 73 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Qualitative Research Methods and Ethics | 32 | 32 of 158 |
+| Anthropological Studies and Insights | 5 | 5 of 158 |
+| Geographies of human-animal interactions | 4 | 4 of 158 |
+| Employment, Labor, and Gender Studies | 4 | 4 of 158 |
+| Sports, Gender, and Society | 3 | 3 of 158 |
+| Policing Practices and Perceptions | 3 | 3 of 158 |
+| Grief, Bereavement, and Mental Health | 3 | 3 of 158 |
+| Emotional Labor in Professions | 3 | 3 of 158 |
+| Focus Groups and Qualitative Methods | 3 | 3 of 158 |
+| Sociology, History and Politics of Sport | 3 | 3 of 158 |
 
 ### Orientation
 
@@ -228,5 +226,5 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

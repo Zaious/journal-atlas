@@ -128,24 +128,22 @@ Source for this section: https://journals.sagepub.com/author-instructions/qhr (W
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16. These are OpenAlex topic-assignment counts (a work can carry several topics), not counts of distinct articles.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S32648145,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 809.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Qualitative Research Methods and Ethics | 368 |
-| Mental Health and Patient Involvement | 336 |
-| Health Policy Implementation Science | 267 |
-| Participatory Visual Research Methods | 235 |
-| Grief, Bereavement, and Mental Health | 222 |
-| Family Support in Illness | 206 |
-| Palliative Care and End-of-Life Issues | 194 |
-| Empathy and Medical Education | 193 |
-| HIV/AIDS Research and Interventions | 166 |
-| Migration, Health and Trauma | 166 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Qualitative Research Methods and Ethics | 30 | 30 of 809 |
+| Indigenous Health, Education, and Rights | 24 | 24 of 809 |
+| Participatory Visual Research Methods | 24 | 24 of 809 |
+| Palliative Care and End-of-Life Issues | 23 | 23 of 809 |
+| LGBTQ Health, Identity, and Policy | 19 | 19 of 809 |
+| Qualitative Research Methods and Applications | 19 | 19 of 809 |
+| HIV/AIDS Research and Interventions | 17 | 17 of 809 |
+| Patient-Provider Communication in Healthcare | 17 | 17 of 809 |
+| COVID-19 and Mental Health | 14 | 14 of 809 |
+| Grief, Bereavement, and Mental Health | 14 | 14 of 809 |
 
 ### Orientation
 
@@ -285,9 +283,9 @@ Counts of records mentioning each topic in titles/abstracts among the 902 with a
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** SAGE 出版社整體政策:LLM/生成式AI(如ChatGPT)可作為寫作生產力工具(構思結構、摘要、改寫、潤色),不得列為作者。QHR 期刊投稿須知進一步要求:凡使用生成式AI協助構思、研究設計、資料生成、分析協助或呈現研究發現等『構成質性研究要素』的活動,須在正文中明確標示,並在 Acknowledgements 中揭露所用技術名稱、存取時間與用途。允許使用範圍相對寬(涵蓋研究設計/分析輔助),但強制揭露,屬有條件開放而非全面禁止或無限制開放。(2026-11-23: confirmed against the guidelines snapshot; the rule also covers NVivo, ATLAS.ti and Quirkos.)
+**AI-research finding (policy):** SAGE's publisher-wide policy: LLMs/generative AI (such as ChatGPT) may be used as writing productivity tools (idea structuring, summarizing, rewriting, polishing) and must not be listed as authors. The QHR journal submission guidelines further require: any use of generative AI in activities that 'constitute elements of qualitative research', such as assisting with ideation, research design, data generation, analysis or presentation of research findings, must be clearly indicated in the body text, and the name of the technology used, the time of access and the purpose must be disclosed in Acknowledgements. The scope of permitted use is relatively broad (covering research design/analysis assistance), but disclosure is mandatory; it is conditionally open rather than a total ban or unrestricted openness. (2026-11-23: confirmed against the guidelines snapshot; the rule also covers NVivo, ATLAS.ti and Quirkos.)
 
-**AI-research finding (positioning — what the journal accepts now):** 疾病/患病經驗(illness experience)、健康與就醫行為(health and health-seeking behaviors)、照顧者經驗、健康照護之社會文化組織、健康照護政策等議題的質性研究,強調 novelty、方法論嚴謹度與分析深度。(2026-11-23: the guidelines' rejection-reasons paragraph, section 2.3, states novelty, interpretative depth, scope and ethics; the page was readable via the Wayback snapshot.)
+**AI-research finding (positioning — what the journal accepts now):** Qualitative research on topics such as illness experience, health and health-seeking behaviors, caregiver experience, the sociocultural organization of health care, and health care policy, emphasizing novelty, methodological rigor and analytic depth. (2026-11-23: the guidelines' rejection-reasons paragraph, section 2.3, states novelty, interpretative depth, scope and ethics; the page was readable via the Wayback snapshot.)
 
 **AI-research finding (experiential):** *(see the 2026-11-23 pass below)*
 
@@ -299,14 +297,14 @@ Counts of records mentioning each topic in titles/abstracts among the 902 with a
 - https://www.ifabiao.com/sci/10497323/
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev 該期刊頁面 acceptance rate 欄位標示為 n/a,且未找到任何論壇/社群提供具體退稿率數字,故留空。
-- **experiential.reviewer_culture**: 跨語言查核(小木虫 muchong.com、知乎 zhihu、發表記/ifabiao 等中文學術論壇、Reddit r/AskAcademia)均未找到針對本刊審稿人風格/文化的第一手心得貼文,僅有期刊代辦/資訊聚合站的制式介紹(影響因子、分區等),不構成審稿文化的具體證據,依規則留空。
+- **experiential.desk_reject_pct**: the acceptance rate field on the SciRev page for this journal is marked n/a, and no forum/community providing a specific rejection rate figure was found, so it is left blank.
+- **experiential.reviewer_culture**: cross-language checks (小木虫 (Muchong) muchong.com, 知乎 (Zhihu) zhihu, Chinese academic forums such as 发表记/ifabiao, Reddit r/AskAcademia) found no first-hand experience post on this journal's reviewer style/culture, only boilerplate introductions from submission agency/information aggregator sites (impact factor, zone ranking, etc.), which are not specific evidence of review culture, so under this atlas's sourcing rule it is left blank.
 
 **Cross-language checks performed:**
-- muchong.com (小木虫): 搜尋『Qualitative Health Research 期刊點評』未找到針對本刊的論壇討論串,僅間接連結至其他期刊點評版面 — 0 first-hand結果
-- zhihu.com (知乎): 找到 SSCI 期刊列表提及本刊(僅列名+影響因子),未找到具體投稿經驗文章 — 0 first-hand結果
-- fabiaoji / ifabiao.com / peipusci.com (中文期刊代辦/資訊聚合站): 找到制式期刊介紹頁,含影響因子、分區、『投稿相對容易』等籠統評語,無具體審稿人/退稿率一手數據 — 僅聚合資訊,非一手經驗
-- reddit.com/r/AskAcademia: 搜尋未返回任何提及本刊的討論串 — 0 results
+- muchong.com (小木虫): searching 'Qualitative Health Research journal review' (in Chinese) found no forum thread about this journal, only indirect links to review boards of other journals — 0 first-hand results
+- zhihu.com (知乎): found an SSCI journal list mentioning this journal (name + impact factor only), no specific submission experience article found — 0 first-hand results
+- fabiaoji / ifabiao.com / peipusci.com (Chinese journal agency/information aggregators): found boilerplate journal introduction pages with impact factor, zone ranking and vague comments such as 'submission is relatively easy', with no specific first-hand data on reviewers/rejection rate — aggregated information only, not first-hand experience
+- reddit.com/r/AskAcademia: the search returned no thread mentioning this journal — 0 results
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 
@@ -394,5 +392,5 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
-| 2026-12-22 | Data audit: old tier wording removed; topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: old tier wording removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S156995526,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 385.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Personality Traits and Psychology | 931 |
-| Social and Intergroup Psychology | 668 |
-| Behavioral Health and Interventions | 493 |
-| Mental Health Research Topics | 330 |
-| Personality Disorders and Psychopathology | 311 |
-| Evolutionary Psychology and Human Behavior | 311 |
-| Cultural Differences and Values | 288 |
-| Child and Adolescent Psychosocial and Emotional Development | 262 |
-| Psychological Well-being and Life Satisfaction | 249 |
-| Attachment and Relationship Dynamics | 221 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Personality Traits and Psychology | 151 | 151 of 385 |
+| Psychological Well-being and Life Satisfaction | 23 | 23 of 385 |
+| Identity, Memory, and Therapy | 22 | 22 of 385 |
+| Attachment and Relationship Dynamics | 13 | 13 of 385 |
+| Social and Intergroup Psychology | 10 | 10 of 385 |
+| Psychometric Methodologies and Testing | 10 | 10 of 385 |
+| Perfectionism, Procrastination, Anxiety Studies | 8 | 8 of 385 |
+| Psychology of Moral and Emotional Judgment | 8 | 8 of 385 |
+| Psychopathy, Forensic Psychiatry, Sexual Offending | 7 | 7 of 385 |
+| Behavioral Health and Interventions | 7 | 7 of 385 |
 
 ### Orientation
 
@@ -202,16 +200,16 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 採 Elsevier 出版社通用政策(非本刊特定)。作者僅可用生成式 AI 改善語言與可讀性,且必須揭露;不得用 AI 產生/撰寫論文內容,AI 不得列為作者。唯一例外:若 AI 為研究設計/方法之一部分,須於方法段可重現地說明(工具名、版本、廠商)。屬「有條件許可+強制揭露」的閘門,故 leniency 偏低(2)。
+**AI-research finding (policy):** Adopts Elsevier's publisher-wide policy (not specific to this journal). Authors may use generative AI only to improve language and readability, and must disclose it; AI must not be used to produce/write paper content, and AI must not be listed as an author. The only exception: if AI is part of the research design/methods, it must be described reproducibly in the methods section (tool name, version, vendor). This is a "conditional permission + mandatory disclosure" gate, so leniency is on the low side (2).
 
-**AI-research finding (positioning — what the journal accepts now):** 人格心理學的實證與理論研究:特質取向與動態歷程取向並收,及與人格理解相關的遺傳、生理、動機、認知、跨文化、發展、社會歷程。收錄整合多研究的論文、理論/方法學評論、單一具創新性的嚴謹研究,以及含複製與無效結果的簡短報告(brief reports)。近期(2024-2026)實際刊出主題含自戀(grandiose/vulnerable)、自尊動態、Big Five、跨時間後設分析。
+**AI-research finding (positioning — what the journal accepts now):** Empirical and theoretical research in personality psychology: both trait approaches and dynamic process approaches are accepted, as well as genetic, physiological, motivational, cognitive, cross-cultural, developmental and social processes relevant to understanding personality. It includes multi-study integrative papers, theoretical/methodological reviews, rigorous single studies with innovation, and brief reports including replications and null results. Topics actually published recently (2024-2026) include narcissism (grandiose/vulnerable), self-esteem dynamics, the Big Five, and cross-temporal meta-analyses.
 
-**AI-research finding (experiential):** *(not researched)* 僅有 SciRev 單一第一手回報(1 則),為一次 desk rejection:作者稱編輯耗時約 5 週(SciRev 記錄即時拒稿決定時間 35 天)才給出僅一兩句回饋的桌拒,並批評『不該花 5 週只讀完、拒稿並給一兩句意見』。此為單一軼事,不足以概化審稿文化,僅如實記錄。
+**AI-research finding (experiential):** *(not researched)* There is only a single first-hand report on SciRev (1 entry), about a desk rejection: the author stated that the editor took about 5 weeks (SciRev records an immediate-rejection decision time of 35 days) to give a desk rejection with only one or two sentences of feedback, and criticized that it 'should not take 5 weeks just to read it, reject it and give one or two sentences of comment'. This is a single anecdote, not enough to generalize about review culture, and is only recorded as it is.
 
 **Sources cited in this pass:**
 - https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier
-- type:Chinese-directory(fabiao, 年發文量68/6期一年, 無審稿週期或錄用率, 無投稿經驗); url:https://www.fabiao.com.cn/sci/00926566/
-- type:Chinese-directory(iikx, IF/分區, 投稿經驗欄位空白); url:https://www.iikx.com/sci/medcine/34998.html
+- type:Chinese-directory(fabiao, 68 articles per year/6 issues a year, no review time or acceptance rate, no submission experience); url:https://www.fabiao.com.cn/sci/00926566/
+- type:Chinese-directory(iikx, IF/zone ranking, submission experience field empty); url:https://www.iikx.com/sci/medcine/34998.html
 - type:SciRev(1 review, desk-reject anecdote, 35-day immediate-reject decision time); url:https://scirev.org/journal/journal-of-research-in-personality/
 - type:aims-scope; url:https://www.sciencedirect.com/journal/journal-of-research-in-personality
 - type:recent-article(ESM narcissism/self-esteem,2025-26); url:https://www.sciencedirect.com/science/article/pii/S0191886926000371
@@ -219,18 +217,18 @@
 - type:wikipedia-scope; url:https://en.wikipedia.org/wiki/Journal_of_Research_in_Personality
 
 **Fields no evidence was found for:**
-- **experiential.review_time_months**: SciRev 僅 1 則且為 desk-reject 軼事,無已接受稿件的完整處理時間;中英論壇皆無討論,無法給出審稿月數。
-- **experiential.desk_reject_pct**: SciRev 僅 1 則評論,樣本不足以計算桌拒百分比;無其他來源。
-- **experiential.acceptance_note**: 無任何第一手『接受』經驗來源(SciRev 唯一記錄為拒稿)。
-- **peer_review.type**: Elsevier/ScienceDirect 作者指南頁面均回傳 403,無法直接驗證本刊為單盲或雙盲;僅能確認為 peer-reviewed。
-- **ai_policy(journal-specific)**: 僅找到 Elsevier 出版社通用生成式 AI 政策,無 JRP 本刊特定 AI 條款。
+- **experiential.review_time_months**: SciRev has only 1 entry and it is a desk-reject anecdote, with no full handling time for any accepted manuscript; there is no discussion on Chinese or English forums, so review months cannot be given.
+- **experiential.desk_reject_pct**: SciRev has only 1 review, a sample insufficient to calculate a desk rejection percentage; no other source.
+- **experiential.acceptance_note**: there is no first-hand source of any 'acceptance' experience (the only SciRev record is a rejection).
+- **peer_review.type**: the Elsevier/ScienceDirect author guidelines pages all returned 403, so it could not be directly verified whether the journal is single-blind or double-blind; only that it is peer-reviewed can be confirmed.
+- **ai_policy(journal-specific)**: only Elsevier's publisher-wide generative AI policy was found, with no AI clause specific to JRP.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com:搜尋 JRP 投稿/審稿經驗,僅得論壇版面索引,0 則本刊第一手投稿討論串。
-- 爱科学 iikx.com:期刊目錄頁,列 IF (figure not copied)/中科院2區/ISSN,『投稿經驗分享』欄位為空,0 則經驗。
-- fabiao.com.cn:期刊目錄頁,列年發文量約68、一年6期,無審稿週期/錄用率,0 則第一手經驗。
-- 知乎 zhihu:0 則 JRP 專屬投稿/審稿討論(結果多為 JPSP 等鄰近期刊)。
-- Reddit r/AskAcademia:0 則 JRP 專屬投稿經驗(結果多指向 JPSP/Journal of Personality)。
+- 小木虫 (Muchong) muchong.com: searching for JRP submission/review experience returned only forum board indexes, 0 first-hand submission threads for this journal.
+- 爱科学 iikx.com: journal directory page, listing IF (figure not copied)/CAS Zone 2/ISSN, with the 'submission experience sharing' field empty, 0 experiences.
+- fabiao.com.cn: journal directory page, listing about 68 articles per year and 6 issues a year, with no review time/acceptance rate, 0 first-hand experiences.
+- 知乎 (Zhihu) zhihu: 0 submission/review discussions specific to JRP (results are mostly about neighboring journals such as JPSP).
+- Reddit r/AskAcademia: 0 submission experiences specific to JRP (results mostly point to JPSP/Journal of Personality).
 
 ---
 
@@ -271,6 +269,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

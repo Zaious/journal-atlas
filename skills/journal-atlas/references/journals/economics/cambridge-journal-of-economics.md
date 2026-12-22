@@ -328,7 +328,7 @@ The case-sensitive `marx_keynes_tradition` pattern misses variants such as "Sraf
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists with 4 reviews (figures in Review Cycle Time and Reviewer Pool).
 - LetPub: the journal's page exists (https://www.letpub.com/journal-selector/journal/11808) with 0 reviews and no review-speed or competitiveness value.
-- 小木虫 (muchong) and 知乎 (zhihu): one web search in Chinese (journal name with 投稿, 审稿周期, 经验, 小木虫, 知乎) returned no thread on this journal; an index page on iikx.com and one on peeref.com appeared and were not read.
+- Muchong (小木虫) and Zhihu (知乎): one web search in Chinese (journal name with submission, review time, experience, Muchong, Zhihu) returned no thread on this journal; an index page on iikx.com and one on peeref.com appeared and were not read.
 - Reddit and other English forums: one web search (journal name with submission experience, desk reject, preliminary assessment, reddit, blog) returned no first-hand report.
 - fabiaoji: not checked directly.
 

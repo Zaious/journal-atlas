@@ -219,18 +219,18 @@ The latest SciRev review (overall rating 2/5) specifically points out "審稿意
 - https://www.sciencedirect.com/journal/sleep-medicine
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 多次搜尋未找到 Sleep Medicine 期刊官方 Guide for Authors 頁面明確聲明 single-blind/double-blind/open；ScienceDirect guide-for-authors 頁面回傳 403 無法直接讀取原文確認，且搜尋結果彼此矛盾（一說作者機構對審稿人/編輯 blind，一說姊妹刊 Sleep Medicine Reviews 為 single anonymized），無法可靠歸因至本刊，故留空。
-- **ai_policy 期刊專屬條款**: 僅找到 Elsevier 集團層級通用 AI 政策頁，未見 Sleep Medicine 期刊指南頁對 AI 使用有加嚴或放寬的專屬文字（guide-for-authors 頁面 403 無法讀取核實），故 gate/leniency 為集團預設值之推論，非期刊專屬第一手證據。
-- **experiential.desk_reject_pct**: SciRev 頁面該欄位列為 n/a；中文投稿站與 Reddit r/AskAcademia 搜尋均未找到具體桌拒率數字（Reddit 搜尋無相關討論結果）。
-- **experiential.acceptance_note（確定數字）**: 唯一提及具體接受率（~50%）的來源為 LetPub 單一頁面且屬用戶自報彙整，無法交叉驗證，SciRev 樣本量僅 3 筆亦列為 n/a，故不作為可信結論列出，僅在 acceptance_note 中註明來源侷限性。
+- **peer_review.type**: several searches found no official Guide for Authors page of Sleep Medicine clearly stating single-blind/double-blind/open; the ScienceDirect guide-for-authors page returned 403 and the original text could not be read directly to confirm, and the search results contradict each other (one says author institutions are blinded to reviewers/editors, another says the sister journal Sleep Medicine Reviews is single anonymized), so it cannot be reliably attributed to this journal and is left blank.
+- **ai_policy journal-specific clauses**: only Elsevier's group-level general AI policy page was found; no journal-specific text on the Sleep Medicine guide page tightening or loosening AI use was seen (the guide-for-authors page returned 403 and could not be read to verify), so gate/leniency is an inference from the group default, not journal-specific first-hand evidence.
+- **experiential.desk_reject_pct**: this field is listed as n/a on the SciRev page; searches of Chinese submission sites and Reddit r/AskAcademia found no specific desk rejection rate figure (the Reddit search had no relevant discussion results).
+- **experiential.acceptance_note (definite figure)**: the only source mentioning a specific acceptance rate (~50%) is a single LetPub page that is a compilation of user self-reports and cannot be cross-validated, and the SciRev sample of only 3 reviews also lists it as n/a, so it is not listed as a credible conclusion; only the limitation of the source is noted in acceptance_note.
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org/journal/sleep-medicine): 3 reviews found — review time, quality ratings extracted
-- 小木虫 muchong.com: 搜尋僅命中該站姊妹刊（Sleep Medicine Reviews, Journal of Clinical Sleep Medicine）之期刊點評頁連結，未找到 Sleep Medicine 本刊專屬頁面內容，實質為 0 條可用第一手評論
-- LetPub (letpub.com.cn): 找到期刊專屬頁面，含審稿週期、接受率、中國作者比例等自報數據
-- 科研匯 klxksci.com: 找到 2 篇中文投稿經驗分享文章，含審稿週期與編輯態度描述
-- 知乎 zhihu.com: 搜尋命中 1 篇相關文章 (zhuanlan.zhihu.com/p/629546663)，但 WebFetch 遭 403 拒絕，內容僅能依賴搜尋摘要片段，未能核實原文
-- Reddit r/AskAcademia: 搜尋 0 相關結果，未找到任何討論串
+- 小木虫 (Muchong) muchong.com: the search matched only links to journal review pages for sister journals on the site (Sleep Medicine Reviews, Journal of Clinical Sleep Medicine); no page content specific to Sleep Medicine itself was found, effectively 0 usable first-hand comments
+- LetPub (letpub.com.cn): found a journal-specific page with self-reported data such as review time, acceptance rate and share of Chinese authors
+- 科研汇 klxksci.com: found 2 Chinese articles sharing submission experience, with descriptions of review time and editor attitude
+- 知乎 (Zhihu) zhihu.com: the search matched 1 related article (zhuanlan.zhihu.com/p/629546663), but direct page read was refused with 403, so the content could only rely on search summary snippets and the original text could not be verified
+- Reddit r/AskAcademia: the search had 0 relevant results, no thread found
 
 ---
 

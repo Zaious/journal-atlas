@@ -212,22 +212,22 @@
 - https://link.springer.com/journal/10764/aims-and-scope
 - https://scirev.org/journal/international-journal-of-primatology/ (0 reviews submitted, 全部指標顯示 n/a)
 - https://www.deeredit.com/scitougao/3494-107800.html (同上,附加 IF/CAS分區資訊)
-- https://www.deeredit.com/scitougao/3494-107814.html (較慢6-12週/較易, 標註非官方)
+- https://www.deeredit.com/scitougao/3494-107814.html (rather slow 6-12 weeks/fairly easy, marked unofficial)
 - https://www.springernature.com/gp/policies/editorial-policies
 
 **Fields deliberately left blank, and why:**
-- **preprint.allowed**: 未找到 IJP 或 Springer 官方針對此刊之明確 preprint 政策頁面;僅知 Springer Nature 集團 2019 年起統一鼓勵 preprint 分享(PubMed 31092948),但未能取得該政策是否適用/期刊專屬條款的一手來源,故留白避免臆測。
-- **ai_policy.gate/source_url**: 未找到 International Journal of Primatology 或 link.springer.com/journal/10764 專屬的AI政策頁面(該刊 aims-and-scope/how-to-publish-with-us 頁面因需登入被重導向,無法直接讀取),故僅能以 Springer Nature 集團通用編輯政策代表,可能與期刊實際執行有落差。
-- **experiential.desk_reject_pct**: SciRev 該刊 0 篇評論提交,無桌拒率數據;中英文論壇(小木虫/知乎/fabiaoji/Reddit AskAcademia)搜尋均未找到針對此刊桌拒率的具體討論或數字,故留白。
-- **experiential.reviewer_culture**: 小木虫、知乎、fabiaoji、Reddit r/AskAcademia 搜尋皆未找到針對本刊審稿人風格/文化的具體一手討論串,僅有期刊官方『雙盲審』制度說明,無法支撐主觀敘事,故留白而非套用泛用模板。
-- **experiential.review_time_months (信心)**: 唯一數字來源為中國期刊資訊聚合站(刊鹿論文編譯)且明確自稱非官方網友分享,未見於 SciRev(0筆)、小木虫討論串、Reddit 等一手管道佐證,故雖填入但 signal_quality 已相應調低,不應視為可靠承諾值。
+- **preprint.allowed**: No clear preprint policy page from IJP or Springer specific to this journal was found; it is only known that the Springer Nature group has uniformly encouraged preprint sharing since 2019 (PubMed 31092948), but no first-hand source on whether that policy applies/journal-specific terms could be obtained, so left blank to avoid conjecture.
+- **ai_policy.gate/source_url**: No AI policy page specific to International Journal of Primatology or link.springer.com/journal/10764 was found (the journal's aims-and-scope/how-to-publish-with-us pages redirected because login was required and could not be read directly), so only the Springer Nature group's general editorial policy can represent it, which may differ from the journal's actual practice.
+- **experiential.desk_reject_pct**: The journal has 0 reviews submitted on SciRev and no desk rejection rate data; searches of Chinese and English forums (小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit AskAcademia) found no specific discussion or figure on this journal's desk rejection rate, so left blank.
+- **experiential.reviewer_culture**: 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji and Reddit r/AskAcademia searches found no specific first-hand thread on this journal's reviewer style/culture; there is only the journal's official description of its 'double-blind review' system, which cannot support a subjective narrative, so left blank rather than applying a generic template.
+- **experiential.review_time_months (confidence)**: The only source of figures is a Chinese journal information aggregator (刊鹿论文编译), which explicitly describes them as unofficial user-shared, and they are not supported by first-hand channels such as SciRev (0 reviews), 小木虫 (Muchong) threads or Reddit, so although entered, signal_quality has been lowered accordingly and they should not be treated as a reliable promised value.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋『International Journal of Primatology 投稿 审稿』未找到該刊專屬討論串,僅出現論壇分區首頁及第三方聚合站連結
-- 知乎 zhihu — 搜尋『International Journal of Primatology 投稿经验』0 筆針對本刊之一手經驗分享
-- fabiaoji.com — 搜尋『International Journal of Primatology fabiaoji』未在 fabiaoji 網站上找到本刊詞條頁面
-- Reddit r/AskAcademia — 搜尋審稿時間/接受率相關討論,0 筆結果
-- 刊鹿論文編譯 deeredit.com(中文期刊聚合站,非題目原列來源但屬同類中文管道)— 提供審稿週期6-12週、接受難度『較易』等網友彙整數據(明確標註非官方)
+- 小木虫 (Muchong) muchong.com — the search 'International Journal of Primatology submission review' found no thread dedicated to the journal, only the forum section home page and third-party aggregator links
+- 知乎 (Zhihu) zhihu — the search 'International Journal of Primatology submission experience' found 0 first-hand experiences on this journal
+- fabiaoji.com — the search 'International Journal of Primatology fabiaoji' found no entry page for this journal on the fabiaoji site
+- Reddit r/AskAcademia — search for discussions on review time/acceptance rate, 0 results
+- 刊鹿论文编译 deeredit.com (Chinese journal aggregator, a Chinese channel of the same kind) — provides user-compiled data such as review time 6-12 weeks and acceptance difficulty 'fairly easy' (clearly marked unofficial)
 
 ---
 

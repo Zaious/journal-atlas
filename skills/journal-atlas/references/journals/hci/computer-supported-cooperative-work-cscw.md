@@ -207,7 +207,7 @@
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
-**AI-research finding (experiential):** LetPub rates '平均录用比例：容易' (average acceptance ratio: easy) and a separate Chinese ranking-guide aggregator describes the journal as low-IF and comparatively easy to get accepted ('录用比例很高，投稿比较容易，但影响因子不算高'). These are aggregator/ranking-guide characterizations, not individual first-hand submission narratives, so treat as directional only. 
+**AI-research finding (experiential):** LetPub rates 'average acceptance ratio: easy' (in Chinese) and a separate Chinese ranking-guide aggregator describes the journal as low-IF and comparatively easy to get accepted ('the acceptance rate is very high and submission is fairly easy, but the impact factor is not high'). These are aggregator/ranking-guide characterizations, not individual first-hand submission narratives, so treat as directional only.
 
 **Sources cited in this pass:**
 - https://link.springer.com/journal/10606/aims-and-scope (content reached only via search-engine cache/snippet, not direct fetch — Springer login wall blocked direct verification)

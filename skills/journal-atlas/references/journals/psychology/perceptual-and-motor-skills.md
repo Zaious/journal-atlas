@@ -215,17 +215,17 @@ The only 1 review outcome recorded on SciRev is a rejection, with the review com
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (期刊專屬)**: 僅找到SAGE出版社層級的通用AI政策頁面,未找到Perceptual and Motor Skills期刊自有的AI使用政策或加嚴/放寬條款頁面,故標註為publisher-level而非journal-specific
-- **experiential.desk_reject_pct**: SciRev頁面該欄位顯示n/a,無其他公開來源提供具體桌拒率數字
-- **experiential.review_time_months (信心度)**: SciRev樣本僅2筆評論,11.4週/2.3個月數字統計效力極低,不足以視為穩定估計,僅供參考
-- **experiential.reviewer_culture (中文論壇)**: 小木蟲、知乎、fabiaoji均未搜得針對本刊的第一手投審稿經驗分享,故無法補充跨語言審稿人文化描述
-- **experiential.acceptance_note (英文論壇)**: Reddit r/AskAcademia未搜得任何提及本刊的討論串,無法交叉驗證SciRev數據
+- **ai_policy (journal-specific)**: only SAGE's publisher-level general AI policy page was found; no AI use policy of Perceptual and Motor Skills itself or a page with stricter/looser clauses was found, so it is marked publisher-level rather than journal-specific
+- **experiential.desk_reject_pct**: this field shows n/a on the SciRev page, and no other public source provides a specific desk rejection rate figure
+- **experiential.review_time_months (confidence)**: the SciRev sample is only 2 reviews, so the 11.4 weeks/2.3 months figures have very low statistical power, are not enough to be considered a stable estimate, and are for reference only
+- **experiential.reviewer_culture (Chinese forums)**: no first-hand submission and review experience sharing about this journal was found on 小木虫 (Muchong), 知乎 (Zhihu) or fabiaoji, so no cross-language description of reviewer culture can be added
+- **experiential.acceptance_note (English forums)**: Reddit r/AskAcademia turned up no thread mentioning this journal, so the SciRev data cannot be cross-validated
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com — site搜尋與一般搜尋均未找到針對本刊的討論串(0 results)
-- 知乎 zhihu.com — 僅找到中科院期刊分區表提及本刊列為心理學4區(2022年表),無投稿/審稿經驗分享(0篇經驗文)
-- fabiaoji — 未搜尋到任何相關頁面或討論(0 results)
-- Reddit r/AskAcademia — 搜尋未返回任何提及本刊的討論串(0 results)
+- 小木虫 (Muchong) muchong.com — neither a site search nor a general search found a thread about this journal (0 results)
+- 知乎 (Zhihu) zhihu.com — found only a CAS journal zone table mentioning that this journal is listed as Psychology Zone 4 (2022 table), with no submission/review experience sharing (0 experience articles)
+- fabiaoji — no relevant page or discussion was found (0 results)
+- Reddit r/AskAcademia — the search returned no thread mentioning this journal (0 results)
 
 ---
 

@@ -231,33 +231,33 @@ Counts are keyword matches over the 173 Crossref records (168 abstracts), 2021 t
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 生成式 AI 允許使用但須強制揭露 (disclose AI use);ChatGPT 等聊天機器人不得列為作者;附有禁止用途清單。屬「有條件開放」——揭露為前置門檻,非全禁亦非全開。政策見於 Sage 出版商作者須知頁 (期刊已由 APA 移至 Sage 平台),非期刊獨有客製政策。
+**AI-research finding (policy):** Generative AI use is allowed but disclosure is mandatory (disclose AI use); chatbots such as ChatGPT must not be listed as authors; a list of prohibited uses is attached. This is "conditionally open" — disclosure is the prerequisite threshold, neither a total ban nor fully open. The policy is on the publisher Sage's author instructions page (the journal has moved from APA to the Sage platform) and is not a policy customized for this journal.
 
-**AI-research finding (positioning — what the journal accepts now):** 理論性、概念性與方法學論文 (theoretical / conceptual / methodological)。聚焦人類主體性 (human subjectivity)、心理學的歷史/理論/批判研究、以及全球/國際/原住民 (indigenous) 視角;涵蓋研究文獻的整合與評估、歷史分析,並鼓勵心理科學與心理學人文 (psychological humanities) 及相關社會/人文學科的對話。稿件通常 5,000–10,000 字,視主題可延伸至 15,000 字。演化心理學為該刊歷史上常見主題之一。近期辦有特刊『The Next Big Idea』(2025 年 8 月出刊),並規劃 2027 年再辦一次同主題特刊。
+**AI-research finding (positioning — what the journal accepts now):** Theoretical, conceptual and methodological papers (theoretical / conceptual / methodological). Focuses on human subjectivity, historical/theoretical/critical studies of psychology, and global/international/indigenous perspectives; covers integration and evaluation of the research literature and historical analysis, and encourages dialogue between psychological science and the psychological humanities and related social science/humanities disciplines. Manuscripts are usually 5,000–10,000 words, extendable to 15,000 words depending on the topic. Evolutionary psychology has historically been one of the journal's common topics. It recently ran a special issue 'The Next Big Idea' (published August 2025) and plans another special issue on the same theme in 2027.
 
 **AI-research finding (experiential):** *(not researched)* 
 
 **Sources cited in this pass:**
-- SciRev (0 完整評論,但記錄到一筆即時退稿 outcome,其『即時退稿決定時間』欄位顯示 35 天): https://scirev.org/journal/review-of-general-psychology/
+- SciRev (0 completed reviews, but one immediate rejection outcome is recorded, whose 'immediate rejection decision time' field shows 35 days): https://scirev.org/journal/review-of-general-psychology/
 - aims&scope+wiki: https://en.wikipedia.org/wiki/Review_of_General_Psychology
 - https://journals.sagepub.com/author-instructions/rgp
 - publisher-scope: https://journals.sagepub.com/author-instructions/rgp
 - special-issue-CFP: https://apadiv15.org/2026/05/03/call-for-the-next-big-idea-papers-division-1/
 
 **Fields no evidence was found for:**
-- **review_time_months**: SciRev 該刊 0 篇完整評論(僅一筆即時退稿紀錄),無完整審稿輪次時長;中文站 sfabiao/iikx/eshukan 之『平均審稿速度』欄位全為空;無論壇討論。
-- **desk_reject_pct**: 無任何來源提供退稿率百分比;SciRev 僅有單一即時退稿事件、無比率統計。
-- **acceptance_note**: 無第一手公開錄用率或投稿經驗來源;中文聚合站錄用比例欄位皆空。
-- **reviewer_culture**: 無任何具體來源描述審稿人風格/文化;不憑空編造敘述。
+- **review_time_months**: SciRev has 0 completed reviews for this journal (only one immediate rejection record), with no duration of full review rounds; the 'average review speed' fields on the Chinese sites sfabiao/iikx/eshukan are all empty; no forum discussion.
+- **desk_reject_pct**: no source provides a rejection rate percentage; SciRev has only a single immediate rejection event, with no ratio statistics.
+- **acceptance_note**: no first-hand public source for acceptance rate or submission experience; the acceptance ratio fields on Chinese aggregator sites are all empty.
+- **reviewer_culture**: no specific source describes reviewer style/culture; no description is invented from nothing.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 搜尋該刊投稿/審稿經驗:0 則相關討論串
-- fabiaoji.com (发表记) — 無該刊發表記條目
-- 知乎 zhihu — 搜尋普通心理学评论 审稿周期/录用:0 則實質經驗貼
-- sfabiao.com(中文期刊頁)— 有條目但『平均審稿速度/平均录用比例』欄位皆空,無用戶投稿
-- iikx.com(爱科学)— 有條目但審稿速度/录用比例/投稿经验分享欄位皆空
-- eshukan.com(万维书刊)— 有條目但無用戶審稿經驗或評分留言
-- Reddit r/AskAcademia — 搜尋該刊審稿/投稿經驗:0 則結果
+- 小木虫 (Muchong) muchong.com — searching for submission/review experience with this journal: 0 relevant threads
+- fabiaoji.com (publication records) — no publication record entry for this journal
+- 知乎 (Zhihu) zhihu — searching 'General Psychology Review (in Chinese) review time/acceptance': 0 substantive experience posts
+- sfabiao.com (Chinese journal page) — there is an entry, but the 'average review speed/average acceptance ratio' fields are both empty, with no user submissions
+- iikx.com (爱科学) — there is an entry, but the review speed/acceptance ratio/submission experience sharing fields are all empty
+- eshukan.com (万维书刊) — there is an entry, but no user review experience or rating comments
+- Reddit r/AskAcademia — searching for review/submission experience with this journal: 0 results
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 
