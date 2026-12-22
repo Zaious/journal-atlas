@@ -400,10 +400,16 @@ def test_half_of_a_small_sample_scores_below_half_of_a_large_one():
     assert 50.0 < small < 60.0 < middle < large < 100.0
 
 
-def test_large_venue_gets_full_marks_for_volume_but_not_for_a_minor_topic():
-    assert _topic("Major", 1283, 36624) == 100.0        # 3.4%, but over 500 articles
+def test_large_venue_gets_high_marks_for_volume_but_not_for_a_minor_topic():
+    assert _topic("Major", 1283, 36624) == 90.0         # 3.4%, but over 500 articles
     assert _topic("Sizeable", 400, 19600) == 80.0       # 2%, but 400 of the 500
     assert _topic("Minor", 60, 5940) < 20.0             # count x 2 gave 100
+
+
+def test_volume_alone_does_not_tie_with_a_specialised_venue():
+    """AAAI (508 of 10,629) tied with ACL (1,824 of 5,133) until 2026-12-22."""
+    aaai, acl, tacl = (fit_score.topic_match_score(*n) for n in ((508, 10629), (1824, 5133), (147, 446)))
+    assert aaai == 90.0 < tacl < acl
 
 
 def test_small_venue_is_scored_by_share_not_size():
@@ -650,7 +656,7 @@ def test_unknown_dimensions_are_dropped_not_averaged_in():
     paper = fit_score.Paper(topics=["Embodied Cognition"], methodology=None)
     journal = {"topics": [("Embodied Cognition", 500)]}
     total, dims = fit_score.compute_score(paper, journal, fit_score.DEFAULT_WEIGHTS)
-    assert dims["topic_density"] == 100.0
+    assert dims["topic_density"] == fit_score.topic_match_score(500, 500)
     assert dims["methodology_fit"] is None
     assert dims["reviewer_pool"] is None
     # Shrunk toward the prior because coverage is partial, but still above it.

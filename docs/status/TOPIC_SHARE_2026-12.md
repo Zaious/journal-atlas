@@ -16,7 +16,8 @@ to the strategic score, and Not Recommended For 80 (201 venues have such text).
 
 **A topic gets full marks when it makes up a tenth of the venue's articles, or
 reaches 500 articles; less in proportion; and the fewer articles the table
-covers, the closer the score stays to a neutral 50.**
+covers, the closer the score stays to a neutral 50.** (Since later the same day
+500 articles give 90, not full marks: see the last section.)
 
 - Articles in total: M where a row says "N of M", otherwise the sum of the
   table's counts. Total Works is not used: it is missing for 274 of the 510
@@ -118,7 +119,42 @@ a paper appeared, not where it should have been sent.
 - **A listed venue can score below an unlisted one.** The order puts matches
   first, so a match at 45 may stand above a venue without one at 50.
 
-**Later on 2026-12-22:** 31 conference entries got their topic tables, so the ties
-at 50 described above no longer apply to them. The constants were not fitted again.
-One effect to know: at 500 articles a topic of a very large conference has full
-marks at a small share. All ten NeurIPS topics do, some at 3.0% of its papers.
+## Later the same day: 500 articles give 90, not full marks
+
+31 conference entries got their topic tables, so the ties at 50 described above
+no longer apply to them. That showed a fault in the 500-article rule: very large
+conferences reach it at a small share. All ten NeurIPS topics did, some at 3.0%
+of its papers.
+
+**Check with made-up papers.** Recommender systems, tutoring systems, network
+analysis and misinformation: no fault, NeurIPS and AAAI do not list them and the
+specialised venues lead. "Topic Modeling" (OpenAlex's name for much of language
+technology): NeurIPS (5.3%) and AAAI (4.8%) tied with ACL (35%) and came before
+Transactions of the ACL (33%) and Computational Linguistics (22%). With the rule
+chosen below, Transactions of the ACL is ahead of them (95 against 90) and
+Computational Linguistics, a small journal, just behind (89).
+
+**Limits tried** on published papers: the earlier development samples, plus 20
+papers from each of 31 conferences. A minimum share of 1, 2, 3 or 5%; a ceiling
+of 95, 90, 80, 70 or 60 for what the count alone can give; share alone. A minimum
+share is worse: large journals publish many papers on topics that are 1 to 3% of
+their output. A ceiling is not. 90 was chosen before the second half was opened.
+
+Second half (journal papers of the third and confirmation samples, 20 other
+papers per conference), papers with a topic in their venue's table, no method
+given. Typical rank, and share of papers whose venue is in the top ten:
+
+| Sample | Papers | Before | Ceiling 90 | Minimum share 3% |
+|---|---|---|---|---|
+| Journals, by output | 767 | 3.80, 81.1% | **3.76, 81.9%** | 4.41, 75.9% |
+| Journals, by venue | 534 | 5.57, 67.4% | **5.50, 69.2%** | 5.56, 67.6% |
+| Conferences | 388 | 4.56, 79.6% | **4.70, 79.6%** | 4.53, 79.6% |
+
+No difference between "before" and the ceiling is outside the noise, in any
+sample, also with a method given. So this is not a measured gain: it breaks ties
+in favour of specialised venues at no measured cost. The journal samples had been
+used to test the earlier rules, not to choose this one. The conference papers
+have one topic each, because the snapshot gives only the main one.
+
+**Still open:** where no specialised venue lists a topic, the large conference
+stays first (privacy-preserving methods, bandit algorithms: NeurIPS at 3%).

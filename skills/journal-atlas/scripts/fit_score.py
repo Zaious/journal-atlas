@@ -104,7 +104,8 @@ SHRINKAGE_PRIOR = 50.0
 # How a matched topic is scored; see topic_match_score(). How the three numbers
 # were chosen and tested: docs/status/TOPIC_SHARE_2026-12.md.
 TOPIC_FULL_SHARE = 0.10    # this share of the venue's articles gives full marks
-TOPIC_FULL_COUNT = 500     # so does this many articles, whatever the share
+TOPIC_FULL_COUNT = 500     # this many articles give TOPIC_COUNT_MARKS, whatever the share
+TOPIC_COUNT_MARKS = 90.0   # below full marks: a large venue is not a specialised one
 TOPIC_PRIOR_ARTICLES = 50  # with this many articles, evidence and neutral weigh equally
 
 # Below both of these a topic row is not a match; see is_trace().
@@ -1809,17 +1810,19 @@ def is_trace(count: int, total: int) -> bool:
 def topic_match_score(count: float, total: float) -> float:
     """0-100 for a matched topic on `count` of the venue's `total` articles.
 
-    Full marks when the topic makes up a tenth of the articles, or reaches 500
-    articles whatever the share; less in proportion. The fewer articles the
-    table covers, the closer the share result stays to the neutral 50, so 5 of
-    10 scores 58 and 250 of 500 scores 95.
+    Full marks when the topic makes up a tenth of the articles; 90 when it
+    reaches 500 articles whatever the share; less in proportion. The fewer
+    articles the table covers, the closer the share result stays to the neutral
+    50, so 5 of 10 scores 58 and 250 of 500 scores 95. Until later on 2026-12-22
+    500 articles gave full marks too, so AAAI (4.8% of its papers) tied with ACL
+    (35%) on a language-technology topic.
     """
     if total <= 0:
         return NAME_ONLY_TOPIC_MATCH
     by_share = 100.0 * min(1.0, count / total / TOPIC_FULL_SHARE)
     by_share = ((total * by_share + TOPIC_PRIOR_ARTICLES * NAME_ONLY_TOPIC_MATCH)
                 / (total + TOPIC_PRIOR_ARTICLES))
-    return max(by_share, 100.0 * min(1.0, count / TOPIC_FULL_COUNT))
+    return max(by_share, min(TOPIC_COUNT_MARKS, 100.0 * count / TOPIC_FULL_COUNT))
 
 
 def score_topic_density(paper: Paper, journal: dict[str, Any]) -> Optional[float]:

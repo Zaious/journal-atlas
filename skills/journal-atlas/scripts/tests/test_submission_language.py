@@ -318,7 +318,7 @@ def test_similar_journals_leaves_out_what_the_target_cannot_reach(monkeypatch, c
 
 def test_chinese_topics_match():
     paper = fit_score.Paper(topics=["教育政策"])
-    assert fit_score.score_topic_density(paper, {"topics": [("教育政策研究", 500)]}) == 100.0
+    assert fit_score.score_topic_density(paper, {"topics": [("教育政策研究", 500)]}) > 90.0
     assert fit_score._mentions_any("不收教育類稿件", ["教育"])
     assert not fit_score._mentions_any("Partial data", ["art"])
 
