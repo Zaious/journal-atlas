@@ -155,6 +155,8 @@ ChatGPT 會讀條目，但不會執行評分程式，所以它給的順序是模
 
 編輯委員會（試行，20 種期刊與會議）：依各刊自己的頁面列出誰在哪個編委會，並附跨刊索引，見 [`data/editorial-boards/`](data/editorial-boards/)。
 
+徵稿（第一版，哲學）：開放中的特刊、研討會場次、工作坊與獎項，只記事實與來源網址，與條目分開存放，見 [`data/calls-for-papers/`](data/calls-for-papers/)。
+
 不熟 SSCI、JCR 分區、APC、鑽石開放取用這些名詞？請看[名詞解釋](skills/journal-atlas/references/glossary.zh-Hant.md)。
 
 ---
