@@ -94,3 +94,11 @@ It is not counted and no report line is expected for it.
   marker matches no row or more than one row of the same reporter and
   journal, points to a marked row, joins two different submission IDs, or
   has nothing after the colon.
+
+## Facts tables
+
+A research pass can also hand over a table of facts with a quote and a URL
+for each row, instead of a ledger of submissions. The nine tables delivered
+in December 2026 are kept in [`facts-tables/`](facts-tables/README.md) as
+delivered, with the result of the row-by-row check that came before they
+were written into the entries. `check_inbox.py` does not read them.
