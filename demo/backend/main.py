@@ -916,7 +916,7 @@ def build_followup_prompt(req: FollowupRequest) -> str:
     # A venue that the question or the recommendation names is shortened last.
     order = sorted(range(len(names)), key=lambda i: (names[i].lower() not in req.question.lower(),
                                                      names[i].lower() not in req.recommendation.lower(), i))
-    fixed = len(contract) + len(explain.SHOWN_RULE) + 1000 + sum(len(h) + 3 for h in heads)
+    fixed = len(contract) + len(explain.SHOWN_RULE) + 1500 + sum(len(h) + 3 for h in heads)
     texts = explain.excerpts([known[name] for name in names], req.question + " " + req.paper_description,
                              trim.PROMPT_CHARS - fixed, order)
     entries = [f"{h}\n{t}" for h, t in zip(heads, texts)]
