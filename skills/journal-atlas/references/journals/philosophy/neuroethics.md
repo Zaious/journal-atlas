@@ -1,0 +1,241 @@
+<!-- schema: v1.3 -->
+
+# Neuroethics
+
+> **Last verified**: 2026-12-22
+> **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Auto-populated from**: OpenAlex Sources API (CC0)
+
+---
+
+## Identity
+
+| Field | Value |
+|-------|-------|
+| **Abbreviation** | *(pending)* |
+| **Venue type** | Journal |
+| **Publisher** | Springer ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
+| **ISSN (Print)** | 1874-5490 ([OpenAlex](https://api.openalex.org/sources/S112842941), read 2026-12-22) |
+| **ISSN (Online)** | 1874-5504 ([source](https://link.springer.com/journal/12152), read 2026-12-22) |
+| **Founded** | *(pending)* |
+| **URL** | https://link.springer.com/journal/12152 |
+| **Author Guidelines** | https://link.springer.com/journal/12152/submission-guidelines |
+| **Society / Association** | *(pending)* |
+| **Submission Languages** | *(pending)* |
+| **Stated scope** | Ethics of neuroscience and the neuroscience of ethics: ethical issues of new neurotechnologies, of the practice of neuroscience and of its regulation, and what the sciences of the mind say about free will, responsibility and personhood ([source](https://link.springer.com/journal/12152), read 2026-12-22) |
+| **OpenAlex ID** | https://openalex.org/S112842941 |
+
+---
+
+## Metrics
+
+> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2026-12-22.
+
+| Metric | Value | Date |
+|--------|-------|------|
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
+| **h-index** | 71 | 2026-12-22 |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* |  |
+| **Desk Rejection Rate** | *(pending)* |  |
+| **Quartile (by field)** | *(pending)* | |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.05 | 2026-12-22 |
+| **i10-index** | 374 | 2026-12-22 |
+| **Total Works** | 682 | 2026-12-22 |
+
+### Review Cycle Time
+
+| Stage | Typical Time | Notes |
+|-------|-------------|-------|
+| **Time to first decision** | 22 days, median, submission to first decision ([source](https://link.springer.com/journal/12152), read 2026-12-22) | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
+
+### Publication Frequency
+
+| Aspect | Detail |
+|--------|--------|
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | *(pending)* |
+| **Special issues?** | 1 open call: At the Crossroads of Mind and Machine: Neuroethics Reshaped by LLMs (31 December 2026) ([source](https://link.springer.com/journal/12152), read 2026-12-22) |
+
+---
+
+## Policies
+
+### Peer Review
+
+| Aspect | Detail |
+|--------|--------|
+| **Type** | Double-anonymized for articles; single-anonymized for comments on published articles ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22) |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | No ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22) |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
+
+### AI Policy
+
+| Aspect | Detail |
+|--------|--------|
+| **Has journal-specific AI policy?** | No: the guidelines carry the publisher's text ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22) |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
+| **Summary** | Publisher's text: large language models cannot be authors and their use must be documented in the Methods section or a suitable part of the paper; AI-assisted copy editing of the author's own text need not be declared ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22). Publisher-wide: AI may support but not replace scholarly judgement; hypotheses, analyses or conclusions made by AI may not be presented as the author's own ([source](https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500), read 2026-12-22) |
+| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 |
+
+### Preprint Policy
+
+| Stage | Allowed? | Notes |
+|-------|----------|-------|
+| Pre-submission | Yes | Publisher-wide: posting a preprint is encouraged and is not prior publication ([source](https://www.springer.com/gp/editorial-policies/preprint-sharing), read 2026-12-22) |
+| Under review | Yes | Publisher-wide: at any time during peer review ([source](https://www.springer.com/gp/editorial-policies/preprint-sharing), read 2026-12-22) |
+| Post-acceptance (AAM) | After 12 months | Publisher-wide, for hybrid journals: 12 months for a repository, at once on a personal website ([source](https://www.springernature.com/gp/open-science/policies/journal-policies), read 2026-12-22) |
+| Version of Record | Only if open access | Publisher-wide: otherwise a read-only link can be shared ([source](https://www.springernature.com/gp/open-science/policies/journal-policies), read 2026-12-22) |
+
+### Open Access
+
+| Aspect | Detail |
+|--------|--------|
+| **Model** | Hybrid: subscription, with an open access option under CC BY or CC BY-NC-ND ([source](https://link.springer.com/journal/12152/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,290 / EUR 2,590 excl. tax; no charge on the subscription route ([source](https://link.springer.com/journal/12152/how-to-publish-with-us), read 2026-12-22); USD 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | *(pending)* |
+
+---
+
+## Format
+
+| Aspect | Detail |
+|--------|--------|
+| **Article types accepted** | Research article; Review article; Brief Correspondence; Comment on a published article; Book review (by invitation only) ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22) |
+| **Word limit** | Research and Review articles at most 10,000 words; Brief Correspondence, Comments and Book reviews at most 3,000 words; references not counted ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22) |
+| **Word limit negotiability** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22) |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | Accepted ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22) |
+| **Figure/Table limits** | *(pending)* |
+| **Data, materials and code** | Sharing is strongly encouraged; original research needs a data availability statement ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22) |
+
+---
+
+## Subject Density
+
+> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S112842941), retrieved 2026-12-22): 682 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+
+### Top Topics (all years)
+
+| Topic | Article Count |
+|-------|--------------|
+| Neuroethics, Human Enhancement, Biomedical Innovations | 453 |
+| Ethics and bioethics in healthcare | 156 |
+| Philosophical Ethics and Theory | 127 |
+| Free Will and Agency | 110 |
+| Ethics in Clinical Research | 91 |
+| Psychology of Moral and Emotional Judgment | 64 |
+| Philosophy and Theoretical Science | 57 |
+| Mental Health and Psychiatry | 52 |
+| Deep Brain Stimulation and Movement Disorders | 48 |
+| Substance Abuse Treatment and Outcomes | 45 |
+
+### Orientation
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
+
+---
+
+## Soft Metadata
+
+> [!NOTE]
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+### Epistemological & Political Leanings
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
+| **Stated by the journal** | Contributions from a range of traditions and geo-cultural contexts are welcome ([source](https://link.springer.com/journal/12152/aims-and-scope), read 2026-12-22) |
+
+### Framing Requirements
+
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
+
+### Methodological Preferences
+
+| Method | Receptiveness (0-5) | Evidence |
+|--------|---------------------|----------|
+| Quantitative experimental | *(pending)* |  |
+| Qualitative interviews | *(pending)* |  |
+| Autoethnography | *(pending)* |  |
+| Theoretical / Conceptual | *(pending)* |  |
+| Mixed methods | *(pending)* |  |
+| Meta-analysis | *(pending)* |  |
+
+### Voice & Style
+
+*(pending — no evidentiary basis collected)*
+
+### Reviewer Pool Characteristics
+
+*(pending — no per-journal source)*
+
+### Sensitive Topics
+
+| Topic Category | Receptiveness | Evidence |
+|----------------|---------------|----------|
+|  | *(pending)* | |
+
+### Practical Concerns
+
+| Concern | Detail |
+|---------|--------|
+| **IRB requirement strictness** | *(pending)* |
+| **Single-author acceptance** | *(pending)* |
+| **Independent scholar friendliness** | *(pending)* |
+| **Data transparency requirement** | See the data row under Format |
+| **OPSEC compatibility** | *(pending)* |
+
+---
+
+## Strategic Notes
+
+> These notes restate rules and preferences the journal itself publishes; nothing here comes from submission experience. The rest stay pending until a public source or someone with submission experience fills them in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
+### Hard Blockers
+
+- More than 10,000 words for an article, references not counted ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22)
+- Book reviews without an invitation ([source](https://link.springer.com/journal/12152/submission-guidelines), read 2026-12-22)
+
+### Soft Tax
+
+*(pending)*
+
+### Best Suited For
+
+- Ethical or philosophical arguments about neuroscience and its technologies ([source 1](https://link.springer.com/journal/12152/aims-and-scope); [source 2](https://link.springer.com/journal/12152), read 2026-12-22)
+
+### Not Recommended For
+
+- Empirical studies whose main purpose is not to raise ethical or philosophical questions ([source](https://link.springer.com/journal/12152/aims-and-scope), read 2026-12-22)
+
+### Rejection Fallback Chain
+
+*(pending — no fallback-chain research performed)*
+
+---
+
+## Changelog
+
+| Date | Change | By |
+|------|--------|----|
+| 2026-12-22 | New entry (batch P6: philosophy and history of science): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
