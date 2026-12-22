@@ -42,7 +42,7 @@ under the maintainer's direction.
 | Correcting a record | The [dispute process](GOVERNANCE.md) and its `Disputed` marker |
 
 This describes how the work is divided. It does not claim a librarian's
-judgment: no tier means that a person verified an entry, and the README says so
+judgment: none of the tiers means that a person verified an entry, and the README says so
 where it explains the [tiers](../README.md#tier-system). The project is run
 independently of any publisher, and anyone may fork the entries and the code
 under their licences.
