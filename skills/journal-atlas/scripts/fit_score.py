@@ -183,6 +183,8 @@ class JournalScore:
     submission_languages: Optional[list[str]] = None
     # Why it was left out for language ("language" / "preference"), else None.
     language_exclusion: Optional[str] = None
+    # "ceased" / "dormant" from the entry's Publication status banner, else None.
+    publication_status: Optional[str] = None
 
     @property
     def language_class(self) -> str:
@@ -192,9 +194,16 @@ class JournalScore:
         """Record the venue's languages, and a note when nobody checked them."""
         self.submission_languages = journal.get("submission_languages")
         excluded = language_exclusion(paper, journal)
-        self.language_exclusion = excluded[0] if excluded else None
+        # A title that is no longer published was not left out for its language.
+        self.language_exclusion = excluded[0] if excluded and self.publication_status != CEASED else None
         if not self.submission_languages:
             self.warnings.append(LANGUAGE_UNVERIFIED_NOTE)
+
+    def set_publication_status(self, journal: dict[str, Any]) -> None:
+        """Record a ceased or dormant venue, with a note when it is dormant."""
+        self.publication_status = journal.get("publication_status")
+        if self.publication_status == DORMANT:
+            self.warnings.append(DORMANT_NOTE)
 
     def set_length(self, paper: Paper, journal: dict[str, Any]) -> None:
         """Record a note when a length limit could not be compared."""
@@ -233,10 +242,35 @@ class JournalScore:
             "cost_note": self.cost_note(),
             "language_class": self.language_class,
             "submission_languages": self.submission_languages,
+            "publication_status": self.publication_status,
         }
 
 
 # ---------- Markdown parsing helpers ----------
+
+
+CEASED = "ceased"
+DORMANT = "dormant"
+DORMANT_NOTE = ("may be dormant: no recent issue was found, so confirm that it takes "
+                "submissions before preparing one")
+_PUBLICATION_STATUS = re.compile(r"^>\s*\*\*Publication status:\*\*\s*(.+)$", re.M)
+
+
+def publication_status(content: str) -> tuple[Optional[str], Optional[str]]:
+    """(status, note) from the entry's Publication status banner.
+
+    "ceased" (the title can no longer take a manuscript; the note says what
+    became of it, usually its successor), "dormant" (nobody could confirm
+    either way), or (None, None) for the venues with no banner. A banner in
+    any other wording counts as dormant: it was put there as a warning."""
+    m = _PUBLICATION_STATUS.search(content)
+    if not m:
+        return None, None
+    text = m.group(1)
+    if not re.match(r"appears to have ceased", text, re.I):
+        return DORMANT, DORMANT_NOTE
+    after = re.search(r"live submission target\*\*\.\s*(.*?)\s*(?:If this is an OpenAlex|$)", text)
+    return CEASED, (after.group(1).replace("*", "") if after else None) or None
 
 
 def parse_journal_file(path: Path) -> dict[str, Any]:
@@ -253,6 +287,7 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
 
     name = _extract_h1(content) or path.stem
 
+    status, status_note = publication_status(content)
     listed_apc = _extract_listed_apc(content)
     has_subscription_path = _detect_subscription_path(content)
     oa_model = _detect_oa_model(content, has_subscription_path)
@@ -279,6 +314,8 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "not_recommended_for": _extract_strategic_text(content, "Not Recommended For"),
         "best_suited_for": _extract_strategic_text(content, "Best Suited For"),
         "submission_languages": submission_languages(content),
+        "publication_status": status,
+        "publication_status_note": status_note,
     }
 
 
@@ -1248,7 +1285,11 @@ def check_length(paper: Paper, journal: dict[str, Any]) -> tuple[Optional[str], 
 
 def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[str]:
     """Return elimination reason if hard constraint fails, else None."""
-    # First, so that every venue in another language is counted as such by
+    if journal.get("publication_status") == CEASED:
+        note = journal.get("publication_status_note")
+        return "no longer published" + (f": {note}" if note else "")
+
+    # Next, so that every venue in another language is counted as such by
     # language_left_out(), whatever else it would have failed on.
     excluded = language_exclusion(paper, journal)
     if excluded:
@@ -1735,6 +1776,7 @@ def main() -> int:
             apc_subscription_usd=journal_data.get("apc_usd_subscription"),
             apc_oa_usd=journal_data.get("apc_usd_oa"),
         )
+        js.set_publication_status(journal_data)
         js.set_language(paper, journal_data)
         js.set_length(paper, journal_data)
         limits[path] = describe_length_limit(journal_data)

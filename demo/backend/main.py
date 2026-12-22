@@ -381,6 +381,7 @@ def _score_all(paper: fit_score.Paper,
             apc_subscription_usd=journal_data.get("apc_usd_subscription"),
             apc_oa_usd=journal_data.get("apc_usd_oa"),
         )
+        js.set_publication_status(journal_data)
         js.set_language(paper, journal_data)
         js.set_length(paper, journal_data)
         elim = fit_score.check_hard_constraints(paper, journal_data)
@@ -525,6 +526,10 @@ def build_evidence_card(path: Path) -> dict:
     return {
         "tier": fit_score.detect_tier(content),
         "disputes": fit_score.detect_disputes(content),
+        "slug": path.stem,
+        # "dormant" is the only value a candidate can have: ceased venues are
+        # eliminated before this.
+        "publication_status": journal_data.get("publication_status"),
         "top_topics": [{"name": name, "count": count} for name, count in top_topics],
         "venue_type": ident.get("Venue type"),
         "publisher": ident.get("Publisher"),
@@ -639,6 +644,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         basis = fit_score.topic_basis(paper, c)
         if basis:
             header += f" | topic match: {fit_score.TOPIC_BASIS_NOTES[basis]}"
+        if c.publication_status:
+            header += f" | WARNING: {fit_score.DORMANT_NOTE}"
         if disputes:
             header += f" | DISPUTED: {'; '.join(disputes)}"
         sections.append(header + f") ===\n{excerpt}")

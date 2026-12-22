@@ -100,6 +100,7 @@ class JournalRecord:
     methodology_scores: dict[str, int] = field(default_factory=dict)
     last_verified: Optional[str] = None
     submission_languages: Optional[list[str]] = None  # None = not verified
+    publication_status: Optional[str] = None  # "ceased" / "dormant" / None
     extra: dict[str, Any] = field(default_factory=dict)
 
     @property
@@ -127,6 +128,7 @@ class JournalRecord:
             "last_verified": self.last_verified,
             "language_class": self.language_class,
             "submission_languages": self.submission_languages,
+            "publication_status": self.publication_status,
         }
 
 
@@ -147,6 +149,7 @@ def parse_journal_file(path: Path) -> JournalRecord:
     # Identity
     rec.publisher = _extract_table_value(content, "Publisher")
     rec.submission_languages = fit_score.submission_languages(content)
+    rec.publication_status = fit_score.publication_status(content)[0]
     rec.issn_print = _extract_table_value(content, r"ISSN \(Print\)")
 
     # Metrics — try several field labels
@@ -325,6 +328,9 @@ def _to_int(s: Optional[str]) -> Optional[int]:
 
 def matches(rec: JournalRecord, args: argparse.Namespace) -> bool:
     """Return True if record passes all active filters."""
+
+    if rec.publication_status == fit_score.CEASED and not args.include_ceased:
+        return False
 
     if args.field and rec.field != args.field:
         return False
@@ -538,6 +544,8 @@ def parse_args() -> argparse.Namespace:
     )
 
     # Submission language
+    parser.add_argument("--include-ceased", action="store_true",
+                   help="Also list venues that are no longer published (left out by default)")
     parser.add_argument(
         "--language-class", choices=fit_score.LANGUAGE_CLASSES,
         help="By accepted manuscript language (unverified = nobody has checked)",

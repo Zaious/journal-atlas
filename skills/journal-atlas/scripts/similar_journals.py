@@ -83,6 +83,7 @@ class JournalProfile:
     topics: set[str] = field(default_factory=set)
     methodology_scores: dict[str, int] = field(default_factory=dict)
     submission_languages: Optional[list[str]] = None  # None = not verified
+    publication_status: Optional[str] = None  # "ceased" / "dormant" / None
 
 
 @dataclass
@@ -115,6 +116,7 @@ def parse_profile(path: Path) -> JournalProfile:
     profile = JournalProfile(path=path, slug=path.stem, name=_h1(content) or path.stem, field=path.parent.name)
 
     profile.submission_languages = fit_score.submission_languages(content)
+    profile.publication_status = fit_score.publication_status(content)[0]
     profile.publisher = _table_value(content, "Publisher")
     profile.h_index = _to_int(_table_value(content, "h-index"))
     profile.word_limit = fit_score._extract_word_limit(content)
@@ -427,7 +429,9 @@ def main() -> int:
         print(str(exc), file=sys.stderr)
         return 2
 
-    candidates = [p for p in profiles if p.slug != target.slug]
+    # A ceased title can be the target (what replaces it?), never an answer.
+    candidates = [p for p in profiles
+                  if p.slug != target.slug and p.publication_status != fit_score.CEASED]
     if args.field:
         candidates = [p for p in candidates if p.field == args.field]
     left_out = [p for p in candidates if not in_reach(target, p)]
