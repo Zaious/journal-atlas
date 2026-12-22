@@ -26,8 +26,8 @@
 > **狀態（2026-12）：Pre-release。** 共 <!--n:total-->871<!--/n--> 筆：<!--n:journals-->816<!--/n--> 種期刊，分屬 <!--n:journal_fields-->20<!--/n--> 個領域
 > 資料夾；另有 <!--n:conferences-->55<!--/n--> 個會議，跨 4 個子領域（HCI / ML / NLP / Data Mining）。
 > 品質分層：**<!--n:sourced-->114<!--/n--> Sourced**（AI 研究，每項宣稱附來源）·
-> **<!--n:ai-->747<!--/n--> AI-Researched**（逐刊 AI 研究，附 `signal_quality`，查不到就留白）·
-> **<!--n:estimated-->0<!--/n--> Estimated**（依同類期刊推估，並非逐刊查證）· **<!--n:skeleton-->10<!--/n--> Skeleton**（只有結構欄位）。任何一層都不代表
+> **<!--n:ai-->748<!--/n--> AI-Researched**（逐刊 AI 研究，附 `signal_quality`，查不到就留白）·
+> **<!--n:estimated-->0<!--/n--> Estimated**（依同類期刊推估，並非逐刊查證）· **<!--n:skeleton-->9<!--/n--> Skeleton**（只有結構欄位）。任何一層都不代表
 > 有人驗證過該筆內容；**第一手報告：<!--n:total-->871<!--/n--> 筆中有 <!--n:first_hand-->12<!--/n--> 筆**（見[版本與品質分層](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)）。
 > JCDL 2026 論文描述的是 tag `jcdl2026` 當時的 399 筆。
 >
@@ -215,7 +215,7 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 
 共 <!--n:total-->871<!--/n--> 筆。下表每個數字都由 `sync_counts.py` 從語料庫計算並在 CI 檢查，因此是現況
 （JCDL 2026 論文描述的是 2026-07-30 的 399 筆，即 tag `jcdl2026` 的狀態）。某一列的筆數可能大於
-Sourced + Estimated + AI-Researched，差額是 Skeleton（共 <!--n:skeleton-->10<!--/n--> 筆）。這裡的「Sourced」指
+Sourced + Estimated + AI-Researched，差額是 Skeleton（共 <!--n:skeleton-->9<!--/n--> 筆）。這裡的「Sourced」指
 逐項附來源的研究，不是有人驗證過；見[分層名稱不代表什麼](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)。
 
 | 領域 | 筆數 | Sourced | Estimated | AI-Researched | 第一手報告 |
@@ -229,7 +229,7 @@ Sourced + Estimated + AI-Researched，差額是 Skeleton（共 <!--n:skeleton-->
 | 經濟學*（2026-11 新增）* | <!--n:entries_economics-->34<!--/n--> | <!--n:sourced_economics-->6<!--/n--> | <!--n:estimated_economics-->0<!--/n--> | <!--n:ai_economics-->28<!--/n--> | <!--n:first_hand_economics-->0<!--/n--> |
 | 組織與管理*（2026-11 新增）* | <!--n:entries_management-->48<!--/n--> | <!--n:sourced_management-->6<!--/n--> | <!--n:estimated_management-->0<!--/n--> | <!--n:ai_management-->40<!--/n--> | <!--n:first_hand_management-->0<!--/n--> |
 | AI 與社會*（2026-11 新增）* | <!--n:entries_ai_society-->26<!--/n--> | <!--n:sourced_ai_society-->11<!--/n--> | <!--n:estimated_ai_society-->0<!--/n--> | <!--n:ai_ai_society-->13<!--/n--> | <!--n:first_hand_ai_society-->8<!--/n--> |
-| 圖書資訊學*（2026-11 新增）* | <!--n:entries_library_science-->35<!--/n--> | <!--n:sourced_library_science-->4<!--/n--> | <!--n:estimated_library_science-->0<!--/n--> | <!--n:ai_library_science-->29<!--/n--> | <!--n:first_hand_library_science-->0<!--/n--> |
+| 圖書資訊學*（2026-11 新增）* | <!--n:entries_library_science-->35<!--/n--> | <!--n:sourced_library_science-->4<!--/n--> | <!--n:estimated_library_science-->0<!--/n--> | <!--n:ai_library_science-->30<!--/n--> | <!--n:first_hand_library_science-->0<!--/n--> |
 | 傳播學*（2026-11 新增）* | <!--n:entries_communication-->25<!--/n--> | <!--n:sourced_communication-->4<!--/n--> | <!--n:estimated_communication-->0<!--/n--> | <!--n:ai_communication-->21<!--/n--> | <!--n:first_hand_communication-->0<!--/n--> |
 | 社會學*（2026-11 新增）* | <!--n:entries_sociology-->24<!--/n--> | <!--n:sourced_sociology-->4<!--/n--> | <!--n:estimated_sociology-->0<!--/n--> | <!--n:ai_sociology-->20<!--/n--> | <!--n:first_hand_sociology-->0<!--/n--> |
 | 人類學*（2026-11 新增）* | <!--n:entries_anthropology-->26<!--/n--> | <!--n:sourced_anthropology-->4<!--/n--> | <!--n:estimated_anthropology-->0<!--/n--> | <!--n:ai_anthropology-->21<!--/n--> | <!--n:first_hand_anthropology-->0<!--/n--> |
@@ -277,7 +277,7 @@ Skeleton ──[依同類期刊常識書寫 Soft Metadata]──► Estimated
                                         （無 banner）
 ```
 
-當前分佈：**<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->0<!--/n--> Estimated · <!--n:ai-->747<!--/n--> AI-Researched · <!--n:skeleton-->10<!--/n--> Skeleton = 共 <!--n:total-->871<!--/n-->**（<!--n:journals-->816<!--/n--> 種期刊 + <!--n:conferences-->55<!--/n--> 個會議）。2026-11-23 與 2026-11-24，有 103 筆升為 Sourced：通過 `scripts/tier1_gate.py` 的門檻（7 個 Soft Metadata 小節至少 6 個各有兩行以上附來源），並經過獨立抽查宣稱與來源是否相符。抽查沒有發現與來源矛盾的配對，但有少數只獲得部分支持，已經修正。
+當前分佈：**<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->0<!--/n--> Estimated · <!--n:ai-->748<!--/n--> AI-Researched · <!--n:skeleton-->9<!--/n--> Skeleton = 共 <!--n:total-->871<!--/n-->**（<!--n:journals-->816<!--/n--> 種期刊 + <!--n:conferences-->55<!--/n--> 個會議）。2026-11-23 與 2026-11-24，有 103 筆升為 Sourced：通過 `scripts/tier1_gate.py` 的門檻（7 個 Soft Metadata 小節至少 6 個各有兩行以上附來源），並經過獨立抽查宣稱與來源是否相符。抽查沒有發現與來源矛盾的配對，但有少數只獲得部分支持，已經修正。
 
 **分層名稱不代表什麼。** 沒有任何一層要求第一手的人類報告：**<!--n:total-->871<!--/n--> 筆中有 <!--n:first_hand-->12<!--/n--> 筆**含有投稿或審稿的第一手敘述（`### First-hand reports` 的一行，或 `personal experience 年份`、`contributed by @帳號`）；其中 <!--n:first_hand_public_log-->12<!--/n--> 筆引自作者本人公開的投稿紀錄，而不是貢獻者寫入的。每一筆都由維護者與 AI 模型協作寫成；目前還沒有外部貢獻者。
 

@@ -55,12 +55,12 @@ Measured 2026-12-22 with `python skills/journal-atlas/scripts/coverage_by_tier.p
 
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 60% (40–75).** Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->747<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->748<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See
   [SEED_DATA_QUALITY.md](../SEED_DATA_QUALITY.md).
-- **<!--n:skeleton-->10<!--/n--> Skeleton entries: 25%.** Structure only: they say nothing about reviewers.
+- **<!--n:skeleton-->9<!--/n--> Skeleton entries: 25%.** Structure only: they say nothing about reviewers.
 
 So `62.5/100 · 45% evidence` and `73.0/100 · 75% evidence` are different claims,
 and the interface shows you which one you got. A high score on thin evidence is

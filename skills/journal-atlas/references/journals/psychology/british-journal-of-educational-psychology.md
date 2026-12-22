@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or open access under a Creative Commons licence ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,920 / GBP 2,630 / EUR 3,270 excl. tax if open access is chosen ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,920 / GBP 2,630 / EUR 3,270 excl. tax if open access is chosen ([source](https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its first sheet has USD 3,760 / GBP 2,520 / EUR 3,140 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---

@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14678519/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 5,020 / GBP 3,330 / EUR 4,200 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14678519/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 5,020 / GBP 3,330 / EUR 4,200 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14678519/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has USD 4,780 / GBP 3,170 / EUR 4,000 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---

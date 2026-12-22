@@ -106,7 +106,7 @@ Further journal rules stated in the live guidelines (read 2026-11-24; the 2024-0
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the guidelines say "Ratio is a subscription journal that offers an open access option" chosen after acceptance and subject to an article publication charge unless a waiver applies. OpenAlex open-access status of the 229 works dated 2021-2026: hybrid 124, closed 78, green 15, bronze 11, gold 1 (https://api.openalex.org/works, retrieved 2026-11-23). Crossref carries a Creative Commons licence URL on 108 of 206 journal articles |
-| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679329/homepage/fundedaccess.html), read 2026-12-22). Open access is chosen after acceptance; no submission fee (guidelines, read 2026-11-24) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679329/homepage/fundedaccess.html), read 2026-12-22). Open access is chosen after acceptance; no submission fee (guidelines, read 2026-11-24); the publisher's price file of 17 December 2026 has USD 3,040 / GBP 2,020 / EUR 2,520 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---

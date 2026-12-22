@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no fees to submit or publish otherwise ([Sage](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no fees to submit or publish otherwise ([Sage](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22); Wiley's price file of 17 December 2026 still names this journal, with USD 3,300 / GBP 2,220 / EUR 2,760 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---

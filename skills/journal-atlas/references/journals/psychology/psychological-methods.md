@@ -4,7 +4,7 @@
 
 > **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
-> **Note**: Partial entry. Every filled row is OpenAlex, Crossref or submission-system data; the journal's and the publisher's pages on apa.org answered only with a security check on 2026-12-22, so they were not read and every other row is pending.
+> **Note**: Partial entry. Every filled row is OpenAlex, Crossref, submission-system or library-consortium data; the journal's and the publisher's pages on apa.org answered only with a security check on 2026-12-22, so they were not read and every other row is pending.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
 
 ---
@@ -57,7 +57,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(pending)* |
+| **Schedule** | 6 issues in 2025 (volume 30), counted from the issue numbers in Crossref ([source](https://api.crossref.org/journals/1082-989X/works?filter=from-pub-date:2024-06,until-pub-date:2026-02&select=volume,issue&rows=1000), read 2026-12-22) |
 | **Articles per year (approx.)** | *(pending)* |
 | **Special issues?** | *(pending)* |
 
@@ -91,16 +91,16 @@
 |-------|----------|-------|
 | Pre-submission | *(pending)* |  |
 | Under review | *(pending)* |  |
-| Post-acceptance (AAM) | *(pending)* |  |
+| Post-acceptance (AAM) | Yes | No embargo, under APA's standard policy for all authors — third-party (Jisc and Chest offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
 | Version of Record | *(pending)* |  |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Hybrid — third-party (title list of the Jisc and Chest offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
 | **APC (if OA chosen)** | *(pending)* |
-| **Read & Publish agreements** | *(pending)* |
+| **Read & Publish agreements** | Australia and New Zealand: under the CAUL agreement, corresponding authors at participating institutions pay nothing in APA's hybrid journals for articles accepted after 1 January 2027 — third-party (CAUL library guide; its title list was not opened) ([source](https://caul.libguides.com/read-and-publish/APA), read 2026-12-22). UK: the Jisc agreement listed this journal and ran to 31 July 2026; whether it was renewed was not found — third-party (offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
 | **Submission fee** | *(pending)* |
 
 ---
@@ -225,3 +225,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): structural data from OpenAlex only; the APA pages answered with a security check and were not read, so submission facts are pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024); open access model from the same document. | AI-assisted (maintainer-directed) |

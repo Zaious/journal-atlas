@@ -115,7 +115,7 @@
 | **Word limit negotiability** | Hard limit: anything over the category length is returned to the authors ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
 | **Abstract limit** | Not found on the venue's own pages; the guidelines place the abstract on page 1 and give no length ([source](https://misq.umn.edu/pages/submission_guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
-| **Supplementary material** | *(pending)* |
+| **Supplementary material** | Not part of the review: papers are self-contained, appendices included. Separate transparency materials have no page limit and are not peer reviewed (June 2021 editorial, repository copy) ([source](https://wrap.warwick.ac.uk/153908/), read 2026-12-22) |
 | **Figure/Table limits** | *(pending)* |
 
 ---
@@ -191,7 +191,13 @@
 
 ### Practical Concerns
 
-*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+| Concern | Detail |
+|---------|--------|
+| **IRB requirement strictness** | *(pending)* |
+| **Single-author acceptance** | *(pending)* |
+| **Independent scholar friendliness** | *(pending)* |
+| **Data transparency requirement** | Required for submissions since January 2022. At first submission authors declare broadly what transparency materials they will supply; at minor revision the senior editor says which are needed, and the paper is accepted only once they are complete and clear. They go to a repository with permanent archiving and persistent identifiers (June 2021 editorial, repository copy; the current policy page refused automated reading) ([source](https://wrap.warwick.ac.uk/153908/), read 2026-12-22) |
+| **OPSEC compatibility** | *(pending)* |
 
 ---
 
@@ -229,3 +235,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Research transparency requirement and supplementary material filled from the June 2021 editorial that introduced the policy (University of Warwick repository copy). | AI-assisted (maintainer-directed) |

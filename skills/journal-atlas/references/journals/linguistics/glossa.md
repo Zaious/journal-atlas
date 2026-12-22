@@ -39,8 +39,8 @@
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 62 | 2026-12-22 |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 38.2% for the 2020 volume, the latest the journal publishes ([source](https://www.glossa-journal.org/site/about/), read 2026-12-22) | 2026-12-22 |
-| **Desk Rejection Rate** | 116 of the 352 submissions received for the 2020 volume were desk rejected ([source](https://www.glossa-journal.org/site/about/), read 2026-12-22) | |
+| **Acceptance Rate** | 30.7% for 2021–2023 ([source](https://www.glossa-journal.org/), read 2026-12-22); 38.2% for the 2020 volume ([source](https://www.glossa-journal.org/site/about/), read 2026-12-22) | 2026-12-22 |
+| **Desk Rejection Rate** | 407 of the 1,033 submissions received in 2021–2023 were desk rejected (39%, computed here) ([source](https://www.glossa-journal.org/), read 2026-12-22); 116 of 352 for the 2020 volume ([source](https://www.glossa-journal.org/site/about/), read 2026-12-22) | 2026-12-22 |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.98 | 2026-12-22 |
 | **i10-index** | 541 | 2026-12-22 |
@@ -52,7 +52,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | 85 days for the 2020 volume, on the journal's statistics page. If the editor finds the submission unsuitable, the author hears within a week ([source 1](https://www.glossa-journal.org/site/about/); [source 2](https://www.glossa-journal.org/submissions/), read 2026-12-22) | |
 | **Time to first review** | Reviewers have two weeks to answer the invitation and are asked for the review within four weeks ([source](https://www.glossa-journal.org/submissions/), read 2026-12-22) | |
-| **Time to acceptance (total)** | 434 days from submission to publication, for the 2020 volume ([source](https://www.glossa-journal.org/site/about/), read 2026-12-22) | |
+| **Time to acceptance (total)** | 369 days from submission to publication for 2021–2023 ([source](https://www.glossa-journal.org/), read 2026-12-22); 434 days for the 2020 volume ([source](https://www.glossa-journal.org/site/about/), read 2026-12-22) | |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -92,7 +92,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes | Papers already on preprint servers or personal websites are accepted, provided they have not been peer reviewed and the authors kept the copyright ([source](https://www.glossa-journal.org/site/journal-policies/), read 2026-12-22) |
+| Pre-submission | Yes | Papers already on preprint servers or personal websites are accepted, provided they have not been peer reviewed and the authors kept the copyright; the cover letter must declare the preprint and link to it, and anonymity can then not be guaranteed ([source](https://www.glossa-journal.org/site/journal-policies/), read 2026-12-22) |
 | Under review | *(pending)* |  |
 | Post-acceptance (AAM) | Yes, no embargo | The journal gives immediate open access under CC BY 4.0 ([source](https://www.glossa-journal.org/site/about/), read 2026-12-22) |
 | Version of Record | Yes | Published under CC BY 4.0 ([source](https://www.glossa-journal.org/site/about/), read 2026-12-22) |
@@ -113,12 +113,12 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles; squibs; Special Collections ([source](https://www.glossa-journal.org/site/author-guidelines/), read 2026-12-22) |
-| **Word limit** | Research articles 13,000 words at submission, up to 15,000 after revision; squibs 5,000 ([source](https://www.glossa-journal.org/site/author-guidelines/), read 2026-12-22) |
-| **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | At most 250 words ([source](https://www.glossa-journal.org/site/author-guidelines/), read 2026-12-22) |
+| **Word limit** | Research articles 13,000 words at submission, up to 15,000 after revision; squibs 5,000; footnotes and references count ([source](https://www.glossa-journal.org/site/author-guidelines/), read 2026-12-22) |
+| **Word limit negotiability** | Hard limit: no paper over 15,000 words is accepted for publication ([source](https://www.glossa-journal.org/site/journal-policies/), read 2026-12-22) |
+| **Abstract limit** | The guidelines give two figures: no more than 250 words in one section, 100–300 words in another ([source](https://www.glossa-journal.org/site/author-guidelines/), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | Accepted: appendices are hosted apart from the article with their own DOI and are not typeset ([source](https://www.glossa-journal.org/site/author-guidelines/), read 2026-12-22) |
-| **Figure/Table limits** | *(pending)* |
+| **Figure/Table limits** | No limit on the number stated; figures at least 300 dpi, placed with the tables inside the one PDF submitted ([source](https://www.glossa-journal.org/submissions/), read 2026-12-22) |
 | **Anonymized files** | One PDF without names, self-references that reveal the author, or document properties ([source](https://www.glossa-journal.org/submissions/), read 2026-12-22) |
 | **Data, materials and code** | Required at submission: all data, stimuli and analysis scripts openly available under the FAIR principles, and a data availability statement ([source](https://www.glossa-journal.org/site/journal-policies/), read 2026-12-22) |
 
@@ -238,4 +238,5 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily limit was used up; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P3: linguistics and second-language research): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Decision figures for 2021–2023, word and abstract limits, figures and preprint terms added from the journal's own pages, after a second draft of this entry was compared with it. | AI-assisted (maintainer-directed) |

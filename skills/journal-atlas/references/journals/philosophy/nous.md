@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid. OpenAlex open-access status of the 300 works dated 2021-2026: hybrid 161, closed 76, bronze 32, green 31 (OpenAlex works API, retrieved 2026-11-23). Crossref carries a Creative Commons licence URL on 154 of 277 journal articles in the same window |
-| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680068/homepage/fundedaccess.html), read 2026-12-22). Open access is chosen after acceptance (guidelines, read 2026-11-24) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680068/homepage/fundedaccess.html), read 2026-12-22). Open access is chosen after acceptance (guidelines, read 2026-11-24); the publisher's price file of 17 December 2026 has USD 3,040 / GBP 2,020 / EUR 2,570 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---

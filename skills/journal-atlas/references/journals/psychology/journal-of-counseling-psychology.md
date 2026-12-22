@@ -59,7 +59,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(pending)* |
+| **Schedule** | 6 issues in 2025 (volume 72), counted from the issue numbers in Crossref ([source](https://api.crossref.org/journals/0022-0167/works?filter=from-pub-date:2024-06,until-pub-date:2026-02&select=volume,issue&rows=1000), read 2026-12-22) |
 | **Articles per year (approx.)** | 94 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
@@ -91,7 +91,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes (PsyArXiv permitted) | |
 | Under review | No updates | |
-| Post-acceptance (AAM) | Yes | Embargo: 12 months |
+| Post-acceptance (AAM) | Yes | No embargo, under APA's standard policy for all authors — third-party (Jisc and Chest offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22). It replaces a one-year wait this entry gave without a source; confirm with the journal |
 | Version of Record | Restricted unless APA Open Access paid | |
 ### Open Access
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: publisher-wide (APA), APC open access is offered for all APA subscription-based journals ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,500 if open access is chosen (APA-wide: the APC for all APA subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
-| **Read & Publish agreements** | *(pending)* |
+| **Read & Publish agreements** | Australia and New Zealand: under the CAUL agreement, corresponding authors at participating institutions pay nothing in APA's hybrid journals for articles accepted after 1 January 2027 — third-party (CAUL library guide; its title list was not opened) ([source](https://caul.libguides.com/read-and-publish/APA), read 2026-12-22). UK: the Jisc agreement listed this journal and ran to 31 July 2026; whether it was renewed was not found — third-party (offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
 
 ---
 
@@ -271,3 +271,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |
+| 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia. | AI-assisted (maintainer-directed) |

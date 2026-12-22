@@ -39,7 +39,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(pending)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | *(pending)* | |
+| **Acceptance Rate** | Between 20 and 25% for papers, as the EUSSET Digital Library describes the series, with no year or counts ([source](https://dl.eusset.eu/handle/20.500.12015/1448), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -206,7 +206,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Submission deadline pattern** | 2027: conference papers 24 February 2027; exploratory papers 3 March 2027; journal papers rolling, acceptance cut-off 1 April 2027 for the 2027 programme ([source](https://ecscw.eusset.eu/), read 2026-12-19) |
-| **Acceptance rate (recent year)** | *(pending)* |
+| **Acceptance rate (recent year)** | Between 20 and 25% for papers, as the EUSSET Digital Library describes the series, with no year or counts ([source](https://dl.eusset.eu/handle/20.500.12015/1448), read 2026-12-22) |
 | **Notification timeline** | *(pending)* |
 | **Camera-ready deadline** | *(pending)* |
 | **Rebuttal allowed?** | No, for conference papers: no shepherding or further review rounds (2027) ([source](https://ecscw.eusset.eu/2027/submissions/conference-papers/), read 2026-12-19) |
@@ -229,7 +229,7 @@
 | **Format requirements** | EUSSET Conference Template; other templates are desk-rejected (conference papers, 2027) ([source](https://ecscw.eusset.eu/2027/submissions/conference-papers/), read 2026-12-19) |
 | **Supplementary material** | *(pending)* |
 | **Code / data sharing requirement** | *(pending)* |
-| **Anonymous submission** | *(pending)* |
+| **Anonymous submission** | Conference papers must be anonymised; submissions to the other categories include author names (2027) ([source](https://easychair.org/cfp/ECSCW2027), read 2026-12-22) |
 
 ### Review Format
 
@@ -283,3 +283,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 127 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Acceptance rate filled from the EUSSET Digital Library's page on the series; anonymity rule filled from the 2027 call on EasyChair. | AI-assisted (maintainer-directed) |

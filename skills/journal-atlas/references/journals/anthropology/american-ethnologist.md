@@ -101,7 +101,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, or open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481425/about/open-access), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,140 ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481425/about/open-access), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,140 ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481425/about/open-access), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 3,570 / GBP 2,380 / EUR 2,990 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | $25 (US funds), nonrefundable, for authors who are not members of the American Ethnological Society; free for members ([source](https://americanethnologist.org/wp-content/uploads/2025/06/AE-Submission-Guidelines.pdf), read 2026-12-22) |
 

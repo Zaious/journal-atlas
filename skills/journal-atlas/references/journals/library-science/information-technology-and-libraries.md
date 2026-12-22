@@ -51,16 +51,16 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | Submission to publication: 26 weeks on average — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A2163-5226), read 2026-12-22) |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(pending)* |
+| **Schedule** | Quarterly: four issues each in 2024 and 2025, counted from Crossref ([source](https://api.crossref.org/journals/2163-5226/works?filter=from-pub-date:2024-01,until-pub-date:2025-12&select=volume,issue,published&rows=300), read 2026-12-22) |
 | **Articles per year (approx.)** | 34 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | Occasionally: a guest-edited issue on generative AI tools was called for September 2026 — third-party copy of the call ([source](https://librarywriting.blogspot.com/2025/12/cfp-special-issues-on-genai-tools.html), read 2026-12-22) |
 
 ---
 
@@ -109,8 +109,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Feature articles; communications such as brief research reports, technical findings and application notes; tutorials; letters to the editor — third-party (University of Illinois Library, 2017) ([source](https://www.library.illinois.edu/infosci/is-publications/is-scholarly-journals/information-technology-and-libraries-ital/), read 2026-12-22) |
+| **Word limit** | No upper limit found: feature articles of 3,000 to 5,000 words or longer, communications of 1,000 to 3,000 words — third-party (University of Illinois Library, 2017) ([source](https://www.library.illinois.edu/infosci/is-publications/is-scholarly-journals/information-technology-and-libraries-ital/), read 2026-12-22). The call for the September 2026 special issue set 5,000 words as its own maximum — third-party copy ([source](https://librarywriting.blogspot.com/2025/12/cfp-special-issues-on-genai-tools.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -227,3 +227,4 @@
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Schedule counted from Crossref; article types and lengths from a university library profile (2017, labelled); special issue rule from a copy of its call; submission-to-publication time from DOAJ. The journal's own site did not answer. | AI-assisted (maintainer-directed) |

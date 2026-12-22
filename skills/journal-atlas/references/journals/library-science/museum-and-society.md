@@ -5,7 +5,7 @@
 > **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Note**: Partial entry. The journal's own site did not accept a connection on 2026-12-22; rows marked third-party come from its DOAJ record (last full review 2024-11-09) and OpenAlex, everything else is pending.
+> **Note**: Partial entry. The journal's own site did not accept a connection on 2026-12-22; rows marked third-party come from its DOAJ record (last full review 2024-11-09), Crossref, OpenAlex and a special-issue call of 2016, everything else is pending.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
 
 ---
@@ -51,16 +51,16 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | Submission to publication: 24 weeks on average — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A1479-8360), read 2026-12-22) |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(pending)* |
+| **Schedule** | Numbers 1 to 3 in 2024, two of them as one double issue, counted from Crossref ([source](https://api.crossref.org/journals/1479-8360/works?filter=from-pub-date:2024-01,until-pub-date:2025-12&select=volume,issue,published&rows=300), read 2026-12-22) |
 | **Articles per year (approx.)** | About 26 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2764878774,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | Occasionally: a 2016 call announced one for 2018 — third-party (University of Leeds) ([source](https://ahc.leeds.ac.uk/media/news/article/473/call-for-papers-for-a-special-issue-of-museum-amp-society), read 2026-12-22) |
 
 ---
 
@@ -110,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Not found for regular articles; a 2016 call for a special issue asked for 5,000 to 8,000 words, following the journal's guidelines — third-party (University of Leeds) ([source](https://ahc.leeds.ac.uk/media/news/article/473/call-for-papers-for-a-special-issue-of-museum-amp-society), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -225,3 +225,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the journal's own site did not accept a connection; open access, fee and peer review rows from DOAJ, metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Schedule counted from Crossref; submission-to-publication time from DOAJ; special-issue length from a 2016 call. Stays a Skeleton: the university's own site refused automated reading. | AI-assisted (maintainer-directed) |

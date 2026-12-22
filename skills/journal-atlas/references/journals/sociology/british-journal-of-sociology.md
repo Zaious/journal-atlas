@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid. OpenAlex open-access status of the 641 works dated 2021-2026 (all types): hybrid 337, closed 185, bronze 77, green 42 (OpenAlex works API group_by open_access.oa_status, retrieved 2026-11-23). The guidelines offer CC BY, CC BY-NC and CC BY-NC-ND licences "if the open access option is selected" (copy dated 2022-08-02) |
-| **APC (if OA chosen)** | USD 4,230 / GBP 3,160 / EUR 3,570 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14684446/homepage/fundedaccess), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,230 / GBP 3,160 / EUR 3,570 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14684446/homepage/fundedaccess), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 4,030 / GBP 3,010 / EUR 3,400 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. The Wiley home copy dated 2025-06-06 links "OA Advantages" and "fundedaccess" pages, which were not read |
 
 ---

@@ -5,7 +5,7 @@
 > **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
-> **Note**: Partial entry. The publisher's site refused automated reading on 2026-12-22, so no fact here comes from the journal's own pages; the figures and the three rows marked third-party come from OpenAlex, everything else is pending.
+> **Note**: Partial entry. The publisher's journal site refused automated reading on 2026-12-22, so the author guidelines were not read; the facts here come from the page of the University of New Mexico, which owns the journal, the press's shop page and OpenAlex, everything else is pending.
 > **Auto-populated from**: OpenAlex Sources API (CC0)
 
 ---
@@ -14,15 +14,16 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(pending)* |
+| **Abbreviation** | JAR ([source](https://anthropology.unm.edu/publications/index.html), read 2026-12-22) |
 | **Venue type** | Journal |
-| **Publisher** | University of Chicago Press — third-party (OpenAlex) ([source](https://api.openalex.org/sources/S30381306), read 2026-12-22) |
+| **Publisher** | University of Chicago Press ([source](https://anthropology.unm.edu/publications/index.html), read 2026-12-22) |
 | **ISSN (Print)** | 0091-7710 — third-party (OpenAlex) ([source](https://api.openalex.org/sources/S30381306), read 2026-12-22) |
 | **ISSN (Online)** | 2153-3806 — third-party (OpenAlex) ([source](https://api.openalex.org/sources/S30381306), read 2026-12-22) |
-| **Founded** | *(pending)* |
+| **Founded** | 1945, as the Southwestern Journal of Anthropology; renamed in 1973 ([source](https://anthropology.unm.edu/publications/index.html), read 2026-12-22) |
 | **URL** | https://www.journals.uchicago.edu/toc/jar/current |
 | **Author Guidelines** | https://www.journals.uchicago.edu/journals/jar/instruct |
-| **Society / Association** | *(pending)* |
+| **Society / Association** | None; owned by the University of New Mexico ([source](https://anthropology.unm.edu/publications/index.html), read 2026-12-22) |
+| **Stated scope** | Theoretically informed, original research in all areas of anthropology, on peoples and cultures past and present, in any region ([source](https://anthropology.unm.edu/publications/index.html), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S30381306 |
 
 ---
@@ -57,7 +58,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(pending)* |
+| **Schedule** | Four issues a year: March, June, September and December 2025 ([source](https://press.uchicago.edu/ucp/journals/issues/jar.html), read 2026-12-22) |
 | **Articles per year (approx.)** | About 17 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S30381306,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Peer-reviewed; whether names are hidden is not stated on the page read ([source](https://anthropology.unm.edu/publications/index.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -108,7 +109,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
+| **Article types accepted** | Substantive articles and book reviews ([source](https://anthropology.unm.edu/publications/index.html), read 2026-12-22) |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
@@ -224,3 +225,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the publisher's site refused automated reading; metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Founding, ownership, scope, article types and peer review from the owner's page (University of New Mexico); schedule from the press's list of issues. Stays a Skeleton: the author guidelines were not read. | AI-assisted (maintainer-directed) |

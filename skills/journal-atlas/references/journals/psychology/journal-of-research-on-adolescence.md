@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with an open access option under CC BY, CC BY-NC or CC BY-NC-ND ([source 1](https://onlinelibrary.wiley.com/page/journal/15327795/homepage/fundedaccess.html); [source 2](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
-| **APC (if OA chosen)** | US$3,750 / £2,500 / €3,160 plus tax for the open access option ([source](https://onlinelibrary.wiley.com/page/journal/15327795/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | US$3,750 / £2,500 / €3,160 plus tax for the open access option ([source](https://onlinelibrary.wiley.com/page/journal/15327795/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its first sheet has USD 3,570 / GBP 2,380 / EUR 3,010 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15327795/homepage/forauthors.html), read 2026-12-22) |
 

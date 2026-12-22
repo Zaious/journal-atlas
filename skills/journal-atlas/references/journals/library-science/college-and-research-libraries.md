@@ -3,7 +3,7 @@
 
 # College & Research Libraries
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-19, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -51,14 +51,14 @@
 |-------|-------------|-------|
 | **Time to first decision** | The review process takes ten to twelve weeks (undated author guide) ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-19) | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | Submission to publication: 45 weeks on average — third-party (DOAJ) ([source](https://doaj.org/api/search/journals/issn%3A2150-6701), read 2026-12-22) |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(pending)* |
+| **Schedule** | Bimonthly — third-party (University of Illinois Library, December 2025) ([source](https://www.library.illinois.edu/infosci/is-publications/is-scholarly-journals/college-research-libraries/), read 2026-12-22); Crossref shows seven issue numbers for 2024 ([source](https://api.crossref.org/journals/2150-6701/works?filter=from-pub-date:2024-01,until-pub-date:2025-12&select=volume,issue,published&rows=300), read 2026-12-22) |
 | **Articles per year (approx.)** | 90 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
@@ -80,20 +80,20 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes, approved by the editorial board in March 2025 ([source](https://knowledge.uchicago.edu/records/j61q5-27k71), read 2026-12-22) |
+| **Explicit permission gate?** | No; support such as ideas, translation, editing or revision of the author's own writing does not need to be noted ([source](https://knowledge.uchicago.edu/records/j61q5-27k71), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | As the May 2025 editorial introducing the policy describes it: all content of a manuscript, data collection and analysis included, should be human work, so AI may not write the paper in the author's place and cannot be an author. AI may help find sources, which authors must check, but not write the literature review. AI-generated data are barred unless the technology is the subject of the study. Reviewers and editors should not use generative AI to evaluate manuscripts or write reviews ([source](https://knowledge.uchicago.edu/records/j61q5-27k71), read 2026-12-22). The policy text itself, on the journal's site, did not open |
+| **Source URL** | https://knowledge.uchicago.edu/records/j61q5-27k71 |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* | |
+| Pre-submission | Yes | Welcome in preprint repositories before submission; authors are encouraged to give the DOI ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-22) |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
-| Version of Record | *(pending)* | |
+| Post-acceptance (AAM) | Yes | May go to a digital repository once accepted, before publication ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-22) |
+| Version of Record | Yes | On an institutional or personal web page after publication ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-22) |
 
 ### Open Access
 
@@ -109,9 +109,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
+| **Article types accepted** | Reports of original research, the journal's focus; descriptive narratives of successful and unsuccessful ventures; discussions of issues in librarianship; book reviews; letters ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-22) |
 | **Word limit** | 3,000 to 6,000 words most suitable; longer works may be considered ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-19) |
-| **Word limit negotiability** | *(pending)* |
+| **Word limit negotiability** | Soft: longer works may be considered ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-22) |
 | **Abstract limit** | 75 to 100 words ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-19) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
@@ -190,7 +190,13 @@
 
 ### Practical Concerns
 
-*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+| Concern | Detail |
+|---------|--------|
+| **IRB requirement strictness** | *(pending)* |
+| **Single-author acceptance** | *(pending)* |
+| **Independent scholar friendliness** | *(pending)* |
+| **Data transparency requirement** | Flexible: the editorial board decided not to adopt a data sharing policy; authors are encouraged to share data and add a data availability statement ([source](https://acrl.libguides.com/CRLguide/sharing-data), read 2026-12-22) |
+| **OPSEC compatibility** | *(pending)* |
 
 ---
 
@@ -212,7 +218,7 @@
 
 ### Not Recommended For
 
-*(pending)*
+- Local innovations or practices written for practitioners: the journal says these may not meet its standards and points to College & Research Libraries News ([source](https://acrl.libguides.com/CRLguide), read 2026-12-22)
 
 ### Rejection Fallback Chain
 
@@ -227,3 +233,4 @@
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI policy filled from the editorial board's May 2025 editorial (University of Chicago repository copy); preprint and self-archiving rules, article types, length flexibility and data rule from the journal's guide for authors; schedule and submission-to-publication time from third parties, labelled. | AI-assisted (maintainer-directed) |

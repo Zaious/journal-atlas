@@ -39,7 +39,7 @@
 | **5-Year IF** | *(N/A — conferences)* | |
 | **h-index** | *(pending)* | |
 | **CiteScore** | *(N/A)* | |
-| **Acceptance Rate** | *(pending)* |  |
+| **Acceptance Rate** | 16.5% (32 of 194) in 2017, the latest year found — third-party (conference listing site that names no source) ([source](https://www.myhuiban.com/conference/214.md), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | |
 | **Quartile (by field)** | *(N/A — conferences)* | |
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double-blind: authors make a good-faith effort to anonymize and cite their own work in the third person (2027, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -88,7 +88,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* |  |
+| Pre-submission | Yes | Posting to arXiv is not considered a violation of the double-blind rule (2027, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
 | Under review | *(pending)* |  |
 | Post-acceptance (AAM) | *(pending)* |  |
 | Version of Record | *(pending)* |  |
@@ -193,9 +193,9 @@
 | Concern | Detail |
 |---------|--------|
 | **Archival status** | *(pending)* |
-| **Dual submission** | *(pending)* |
-| **Author registration duty** | *(pending)* |
-| **Attendance rule** | *(pending)* |
+| **Dual submission** | Not allowed: papers must be unpublished and not under review elsewhere until the notification date (2027, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
+| **Author registration duty** | The presenting author needs a full registration, or the paper leaves the proceedings and the IEEE Digital Library (2026, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2026.html), read 2026-12-22) |
+| **Attendance rule** | At least one author of each accepted paper must attend in person; remote presentation only in exceptional cases such as visa or health issues (2027, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
 | **Submission limit per author** | *(pending)* |
 | **Reviewing duty for authors** | *(pending)* |
 | **IRB requirement strictness** | *(pending)* |
@@ -212,17 +212,17 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Submission deadline pattern** | *(pending)* |
-| **Acceptance rate (recent year)** | *(pending)* |
-| **Notification timeline** | *(pending)* |
-| **Camera-ready deadline** | *(pending)* |
-| **Rebuttal allowed?** | *(pending)* |
+| **Submission deadline pattern** | Annual: registration, then the paper a week later. For 2027, 11 and 18 September 2026 (call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
+| **Acceptance rate (recent year)** | 16.5% (32 of 194) in 2017, the latest year found — third-party (conference listing site that names no source) ([source](https://www.myhuiban.com/conference/214.md), read 2026-12-22) |
+| **Notification timeline** | Two stages. For 2027, early rejection or rebuttal invitation on 20 November 2026 and the decision on 18 December 2026, about 13 weeks after the deadline (call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
+| **Camera-ready deadline** | February 2027 for the 2027 edition, exact date to be announced (call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
+| **Rebuttal allowed?** | Yes, by invitation after the first stage; for 2027, due 27 November 2026, a week after the invitation (call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
 
 ### Program Committee
 
 | Aspect | Detail |
 |--------|--------|
-| **PC Structure** | *(pending)* |
+| **PC Structure** | A TPC chair with vice-chairs (2026, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2026.html), read 2026-12-22) |
 | **Track / Subcommittee structure** | *(pending)* |
 | **Reviewer count per paper** | *(pending)* |
 | **Meta-review process** | *(pending)* |
@@ -231,28 +231,29 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Page limit (submission)** | *(pending)* |
+| **Page limit (submission)** | At most 9 pages of technical content, with figures, tables and appendices, plus 1 page for references only (2027, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
 | **Page limit (camera-ready)** | *(pending)* |
-| **Format requirements** | *(pending)* |
+| **Format requirements** | IEEE two-column format, 10-point font, LaTeX or Word template (2027, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
 | **Supplementary material** | *(pending)* |
 | **Code / data sharing requirement** | *(pending)* |
-| **Anonymous submission** | *(pending)* |
+| **Anonymous submission** | Yes (2027, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
 
 ### Review Format
 
 | Aspect | Detail |
 |--------|--------|
-| **Anonymization** | *(pending)* |
-| **Author response (rebuttal)** | *(pending)* |
+| **Anonymization** | Double-blind (2027, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
+| **Author response (rebuttal)** | Allowed; introduced in 2026 for clarifying points and explaining misunderstandings (2026, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2026.html), read 2026-12-22) |
 | **Discussion phase** | *(pending)* |
 | **Re-submission policy** | *(pending)* |
-| **Multiple rounds** | *(pending)* |
+| **Multiple rounds** | Single decision in two stages: early rejection, then rebuttal and decision (2027, call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) |
 
 ### Conference Calendar (recent + upcoming)
 
 | Year | Submission deadline | Notification | Conference dates | Location |
 |------|---------------------|--------------|------------------|----------|
-| 2027 |  |  | 8–12 March 2027 ([source](https://www.computer.org/conferences/cfp-ieee-percom), read 2026-12-22) | Goa, India ([source](https://www.computer.org/conferences/cfp-ieee-percom), read 2026-12-22) |
+| 2026 | 19 September 2025 (call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2026.html), read 2026-12-22) | 22 December 2025 ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2026.html), read 2026-12-22) | 16–20 March 2026 — third-party (WikiCFP) ([source](http://www.wikicfp.com/cfp/servlet/tool.search?q=percom&year=a), read 2026-12-22) | Pisa, Italy ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2026.html), read 2026-12-22) |
+| 2027 | 18 September 2026 (call reproduced by the IEEE Security and Privacy calendar) ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) | 18 December 2026 ([source](https://www.ieee-security.org/Calendar/cfps/cfp-PerCom2027.html), read 2026-12-22) | 8–12 March 2027 ([source](https://www.computer.org/conferences/cfp-ieee-percom), read 2026-12-22) | Goa, India ([source](https://www.computer.org/conferences/cfp-ieee-percom), read 2026-12-22) |
 
 ---
 
@@ -287,3 +288,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Page limit, review model, rebuttal, dates, submission and attendance rules filled from the 2026 and 2027 calls as reproduced by the IEEE Security and Privacy calendar, because percom.org refuses automated reading; acceptance rate for 2017 from a listing site. No AI rule was found. | AI-assisted (maintainer-directed) |
