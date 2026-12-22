@@ -109,9 +109,12 @@ def _date(value, where, errors, optional=False) -> dt.date | None:
 
 
 def _url(value, where, errors, optional=False, https=False) -> None:
+    """`https` asks for an https address, or one on a site that is read and answers on http only."""
     if value is None and optional:
         return
-    ok = isinstance(value, str) and value.startswith(("https://",) if https else ("https://", "http://")) and " " not in value
+    plain = tuple(home + "/" for home in (getattr(m, "HOME", "") for m in SOURCES.values()) if home.startswith("http://"))
+    starts = ("https://",) + plain if https else ("https://", "http://")
+    ok = isinstance(value, str) and value.startswith(starts) and " " not in value
     if not ok:
         errors.append(f"{where}: must be an {'https' if https else 'http(s)'} address" + (" or null" if optional else ""))
 
@@ -270,7 +273,8 @@ def validate_sites(data) -> list[str]:
         if site.get("status") != "read" and not site.get("reason"):
             errors.append(f"{where}: a site that was not read says why (reason)")
         _date(site.get("read"), f"{where}.read", errors)
-        _url(site.get("home"), f"{where}.home", errors, https=True)
+        if site.get("site") not in SOURCES or site.get("home") != getattr(SOURCES[site["site"]], "HOME", None):
+            _url(site.get("home"), f"{where}.home", errors, https=True)
     return errors
 
 

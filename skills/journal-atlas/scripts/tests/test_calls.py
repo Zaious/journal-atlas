@@ -21,7 +21,7 @@ import collect_calls  # noqa: E402
 import validate_calls  # noqa: E402
 from cfp import fetch, match, model  # noqa: E402
 from cfp.model import Listing  # noqa: E402
-from cfp.sources import SOURCES, philevents  # noqa: E402
+from cfp.sources import philevents  # noqa: E402
 
 TODAY = dt.date(2026, 12, 22)
 HOME = "https://philevents.org"
@@ -650,7 +650,7 @@ def test_the_real_parser_through_the_command(tmp_path, journals, monkeypatch):
     web = Web(SITE)
     real = fetch.Fetcher
     monkeypatch.setattr(fetch, "Fetcher", lambda **kw: real(transport=web, sleep=lambda s: None, **kw))
-    data, load = _run(tmp_path, journals, monkeypatch, dict(SOURCES))
+    data, load = _run(tmp_path, journals, monkeypatch, {"philevents": philevents})
     calls = load("calls.json")["calls"]
     assert len(calls) == 5 and all(c["sources"][0]["site"] == "philevents" for c in calls)
     assert "Ada Example" not in (data / "calls.json").read_text(encoding="utf-8")       # neither the editor nor the contact

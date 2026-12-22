@@ -1,7 +1,8 @@
 """The reader every parser uses.
 
-It asks robots.txt first, waits between requests, keeps what it read in a
-cache outside the repository, and stops when a site refuses automated reading.
+It asks robots.txt first, waits between requests (longer when the site's
+robots.txt sets a Crawl-delay), keeps what it read in a cache outside the
+repository, and stops when a site refuses automated reading.
 A refusal (HTTP 401, 403, 429, a challenge page, a captcha) is final for that
 site in this run: there is no retry with another client, no headless browser
 and no archived copy. The site is recorded as not readable and the run goes on
@@ -82,6 +83,7 @@ class Fetcher:
         self.from_cache = 0    # pages served from the cache
         self._last: float | None = None
         self._robots: dict[str, urllib.robotparser.RobotFileParser] = {}
+        self._crawl_delay: dict[str, float] = {}
 
     # ---------- cache ----------
 
@@ -116,7 +118,9 @@ class Fetcher:
         if self.offline:
             raise FetchError(f"{url}: not in the cache, and --offline was given")
         if self._last is not None:
-            wait = self.delay - (self.clock() - self._last)
+            # A site's own Crawl-delay is kept when it asks for more than the reader's pause.
+            asked = self._crawl_delay.get(urllib.parse.urlsplit(url).netloc, 0.0)
+            wait = max(self.delay, asked) - (self.clock() - self._last)
             if wait > 0:
                 self.sleep(wait)
         try:
@@ -142,6 +146,10 @@ class Fetcher:
                 self._store(robots_url, text)
             rules.parse(text.splitlines())
             self._robots[host] = rules
+            try:
+                self._crawl_delay[parts.netloc] = float(rules.crawl_delay(USER_AGENT) or 0.0)
+            except (TypeError, ValueError):
+                pass
         return self._robots[host].can_fetch(USER_AGENT, url)
 
     def get(self, url: str, max_age_days: float | None = 1.0) -> str:

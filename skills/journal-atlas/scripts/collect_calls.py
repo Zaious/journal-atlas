@@ -175,7 +175,8 @@ def summary(records: list[dict], stats: dict, sites: list[dict], cands: dict, fe
     for s in sites:
         extra = f" ({s['reason']})" if s.get("reason") else ""
         lines.append(f"site {s['site']}: {s['status']}{extra}, {s.get('listings', 0)} listings" +
-                     "".join(f"; {k} list says {v['listed']}, read {v['read']}, pages not read {v.get('pages_not_read', 0)}"
+                     "".join(f"; {k} list" + (f" says {v['listed']}," if v.get("listed") is not None else "") +
+                             f" read {v['read']}, pages not read {v.get('pages_not_read', 0)}"
                              for k, v in s.get("lists", {}).items()))
     if fetcher:
         lines.append(f"requests made: {fetcher.requests}; pages from the cache: {fetcher.from_cache}")

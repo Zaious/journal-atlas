@@ -92,6 +92,114 @@
       ]
     },
     {
+      "id": "wikicfp-194785",
+      "title": "2027 8th International Conference on Machine Learning and Human-Computer Interaction (MLHMI 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-25",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "intelligent systems",
+        "software engineering",
+        "computer engineering",
+        "human-computer interaction"
+      ],
+      "event": {
+        "start": "2027-03-03",
+        "end": "2027-03-05",
+        "city": "Sapporo",
+        "country": "Japan",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.mlhmi.org",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194785",
+          "listing": "event",
+          "deadline": "2026-12-25",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-203828",
+      "title": "2027 International Conference on Artificial Intelligence and Education (ICAIE 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-25",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "intelligent systems",
+        "e-education",
+        "human-computer interaction",
+        "machine learning"
+      ],
+      "event": {
+        "start": "2027-05-28",
+        "end": "2027-05-30",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "mode": "in-person"
+      },
+      "official_url": "http://www.icaie.org",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203828",
+          "listing": "event",
+          "deadline": "2026-12-25",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-191401",
+      "title": "International Journal of Ubiquitous Computing",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "journal-word",
+      "venue_name": "International Journal of Ubiquitous Computing",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-26",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "HCI",
+        "ubiquitous computing",
+        "ubiquitous",
+        "computer science"
+      ],
+      "official_url": "https://www.airccse.org/journal/iju/index.html",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191401",
+          "listing": "publication",
+          "deadline": "2026-12-26",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philevents-147669",
       "title": "Balkan Journal of Philosophy Special Issue on “THEORETICAL RATIONALITY AND PRACTICAL REASON”",
       "kind": "special-issue",
@@ -997,7 +1105,11 @@
       "extended": false,
       "status": "open",
       "topics": [
-        "General"
+        "General",
+        "interdisciplinary",
+        "memory",
+        "literature",
+        "psychology"
       ],
       "event": {
         "start": "2027-01-21",
@@ -1010,6 +1122,123 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/157645",
+          "listing": "event",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        },
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=71759",
+          "listing": "event",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-202571",
+      "title": "VI International Congress on Student Engagement in Learning and in the Academic Community: Challenges of Education in the Age of Artificial Intelligence",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "education",
+        "psychology",
+        "teaching and learning",
+        "artificial intelligence"
+      ],
+      "event": {
+        "start": "2027-06-23",
+        "end": "2027-06-25",
+        "city": "Faro",
+        "country": "Portugal",
+        "mode": "in-person"
+      },
+      "official_url": "https://selac.ipb.pt/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202571",
+          "listing": "event",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-202682",
+      "title": "The Polish Journal of the Arts and Culture. New Series - 1/2027",
+      "kind": "journal-call",
+      "class": "standalone",
+      "venue": null,
+      "venue_rule": "journal-word",
+      "venue_name": "The Polish Journal of the Arts and Culture",
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "culture",
+        "religion",
+        "philosophy",
+        "anthropology"
+      ],
+      "official_url": "https://www.facebook.com/events/2994522464229521",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202682",
+          "listing": "publication",
+          "deadline": "2026-12-31",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-204351",
+      "title": "2027 2nd International Conference on Robot Perception and Intelligent Control",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2026-12-31",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "robotics",
+        "control",
+        "artificial intelligence",
+        "human-computer interaction"
+      ],
+      "event": {
+        "start": "2027-01-22",
+        "end": "2027-01-24",
+        "city": "Tokyo",
+        "country": "Japan",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.aischolar.com/u/miqaqu",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204351",
           "listing": "event",
           "deadline": "2026-12-31",
           "first_seen": "2026-12-22",
@@ -1497,6 +1726,44 @@
       ]
     },
     {
+      "id": "wikicfp-203160",
+      "title": "International Psychological Applications Conference and Trends 2027",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-04",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "psychology",
+        "educational psychology",
+        "clinical psychology",
+        "SOCIAL PSYCHOLOGY"
+      ],
+      "event": {
+        "start": "2027-04-17",
+        "end": "2027-04-19",
+        "city": "Valencia",
+        "country": "Spain",
+        "mode": "in-person"
+      },
+      "official_url": "https://inpact-psychologyconference.org/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203160",
+          "listing": "event",
+          "deadline": "2027-01-04",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philevents-153805",
       "title": "The medieval reception of Greek antiquity",
       "kind": "conference",
@@ -1599,6 +1866,82 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/156237",
+          "listing": "event",
+          "deadline": "2027-01-05",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-199934",
+      "title": "2027 The 9th International Conference on Natural Language Processing (ICNLP 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-05",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "intelligent systems",
+        "computational intelligence",
+        "human-computer interaction",
+        "machine learning"
+      ],
+      "event": {
+        "start": "2027-04-16",
+        "end": "2027-04-18",
+        "city": "Zhenjiang",
+        "country": "China",
+        "mode": "in-person"
+      },
+      "official_url": "http://www.icnlp.net/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199934",
+          "listing": "event",
+          "deadline": "2027-01-05",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-201348",
+      "title": "2027 the 11th International Conference on Industrial and Business Engineering (ICIBE 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-05",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "artificial intelligence",
+        "business management",
+        "e-commerce",
+        "human-computer interaction"
+      ],
+      "event": {
+        "start": "2027-03-19",
+        "end": "2027-03-21",
+        "city": "Hong Kong",
+        "country": "China",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.icibe.org/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201348",
           "listing": "event",
           "deadline": "2027-01-05",
           "first_seen": "2026-12-22",
@@ -2596,6 +2939,44 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/157501",
+          "listing": "event",
+          "deadline": "2027-01-10",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-201358",
+      "title": "2027 the 11th International Conference on Innovation in Artificial Intelligence (ICIAI 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "intelligent systems",
+        "computational intelligence",
+        "human-computer interaction",
+        "deep learning"
+      ],
+      "event": {
+        "start": "2027-04-26",
+        "end": "2027-04-29",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "mode": "in-person"
+      },
+      "official_url": "https://iciai.org/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201358",
           "listing": "event",
           "deadline": "2027-01-10",
           "first_seen": "2026-12-22",
@@ -4177,6 +4558,82 @@
       ]
     },
     {
+      "id": "wikicfp-204101",
+      "title": "23RD INTERNATIONAL CONFERENCE ON INTELLIGENT TUTORING SYSTEMS FROM ITS TO INTELLIGENT LEARNING COMPANIONS",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "intelligent systems",
+        "artificial intelligence",
+        "cognitive science",
+        "PEDAGOGICAL AGENTS"
+      ],
+      "event": {
+        "start": "2027-06-14",
+        "end": "2027-06-18",
+        "city": "Rome",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://iis-international.org/its2027/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204101",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-204795",
+      "title": "2027 2nd International Conference on Computer Vision and Neural Networks",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "computer vision",
+        "neural networks",
+        "virtual reality",
+        "human computer interaction"
+      ],
+      "event": {
+        "start": "2027-01-29",
+        "end": "2027-01-31",
+        "city": "Harbin",
+        "country": "China",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.aischolar.com/u/AFvAZb",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204795",
+          "listing": "event",
+          "deadline": "2027-01-15",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philevents-145382",
       "title": "Discipline Filosofiche, XXXVII, 1, 2027: Phenomenological Analyses of Emotions in their Ontological and Metaphysical Implications",
       "kind": "journal-call",
@@ -4856,6 +5313,44 @@
       ]
     },
     {
+      "id": "wikicfp-194641",
+      "title": "2027 International Conference on Artificial Intelligence for Engineering Systems (ICAIES 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-20",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "intelligent systems",
+        "computer engineering",
+        "automation",
+        "human-computer interaction"
+      ],
+      "event": {
+        "start": "2027-03-05",
+        "end": "2027-03-07",
+        "city": "Rio de Janeiro",
+        "country": "Brazil",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.icaies.org/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194641",
+          "listing": "event",
+          "deadline": "2027-01-20",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philevents-155177",
       "title": "Social Ontology and Collective Intentionality 2027",
       "kind": "conference",
@@ -5159,6 +5654,81 @@
           "url": "https://philevents.org/event/show/157389",
           "listing": "publication",
           "deadline": "2027-01-25",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-204246",
+      "title": "The Twentieth International Conference on Advances in Computer-Human Interactions",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-26",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "human computer interaction",
+        "medical applications",
+        "games",
+        "agents"
+      ],
+      "event": {
+        "start": "2027-04-18",
+        "end": "2027-04-22",
+        "city": "Lisbon",
+        "country": "Portugal",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.iaria.org/conferences2027/ACHI27.html",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204246",
+          "listing": "event",
+          "deadline": "2027-01-26",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-204677",
+      "title": "International Conference on Computer Graphics and Interactive Techniques",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-01-28",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "computer graphics",
+        "human-computer interaction",
+        "visualization"
+      ],
+      "event": {
+        "start": "2027-08-08",
+        "end": "2027-08-12",
+        "city": "Anaheim, CA",
+        "country": "USA",
+        "mode": "in-person"
+      },
+      "official_url": "https://s2027.siggraph.org/program/technical-papers/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204677",
+          "listing": "event",
+          "deadline": "2027-01-28",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
         }
@@ -7328,6 +7898,43 @@
       ]
     },
     {
+      "id": "wikicfp-204388",
+      "title": "Graphics Interface",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-05",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "computer graphics",
+        "human computer interaction",
+        "interface"
+      ],
+      "event": {
+        "start": "2027-06-15",
+        "end": "2027-06-18",
+        "city": "Winnipeg",
+        "country": "Canada",
+        "mode": "in-person"
+      },
+      "official_url": "https://conferences.graphicsinterface.org/2027/submissions/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204388",
+          "listing": "event",
+          "deadline": "2027-02-05",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philevents-157321",
       "title": "Valencia Philosophy Lab Summer School: Experiences and Knowledge",
       "kind": "summer-school",
@@ -8048,6 +8655,41 @@
       ]
     },
     {
+      "id": "wikicfp-203910",
+      "title": "The ACM International Conference on Mobile Human-Computer Interaction",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-17",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "HCI",
+        "mobile computing",
+        "artificial intelligence",
+        "applications"
+      ],
+      "event": {
+        "start": "2027-09-20",
+        "end": "2027-09-23"
+      },
+      "official_url": "https://mobilehci.acm.org/2027/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203910",
+          "listing": "event",
+          "deadline": "2027-02-17",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philevents-156553",
       "title": "Living (in) Urbanscapes—Habitual Realms, Media Experiences, and Aesthetic Practices",
       "kind": "conference",
@@ -8144,6 +8786,41 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/157257",
+          "listing": "event",
+          "deadline": "2027-02-19",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-204651",
+      "title": "2nd Symposium on Green Artificial Intelligence",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-19",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "artificial intelligence",
+        "NLP",
+        "robotics",
+        "ethics"
+      ],
+      "event": {
+        "start": "2027-04-27",
+        "end": "2027-04-27"
+      },
+      "official_url": "https://catedrainditexalgoritmosverdes.com/en/green-artificial-intelligence-symposium-ii/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204651",
           "listing": "event",
           "deadline": "2027-02-19",
           "first_seen": "2026-12-22",
@@ -8287,6 +8964,82 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/157805",
+          "listing": "event",
+          "deadline": "2027-02-20",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-203576",
+      "title": "The 3rd International Conference on Human-AI Interaction and Experience Design (HAXD27)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-20",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "human-ai interaction",
+        "agentic & multi-agent systems",
+        "generative ai",
+        "HCI"
+      ],
+      "event": {
+        "start": "2027-06-14",
+        "end": "2027-06-16",
+        "city": "Naples",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://haxd-conference.org/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203576",
+          "listing": "event",
+          "deadline": "2027-02-20",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-204935",
+      "title": "The IEEE International Conference on Human-Centered Artificial Intelligence",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-02-20",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "human-computer interaction",
+        "human-centered ai",
+        "generative ai",
+        "agentic ai"
+      ],
+      "event": {
+        "start": "2027-06-01",
+        "end": "2027-06-04",
+        "city": "Valencia",
+        "country": "Spain",
+        "mode": "in-person"
+      },
+      "official_url": "https://intelligent-systems.net/hcai/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204935",
           "listing": "event",
           "deadline": "2027-02-20",
           "first_seen": "2026-12-22",
@@ -9109,7 +9862,11 @@
       "extended": false,
       "status": "open",
       "topics": [
-        "General"
+        "General",
+        "philosophy",
+        "psychiatry",
+        "psychology",
+        "sociology"
       ],
       "official_url": "https://psychiatria-danubina.com/articles",
       "sources": [
@@ -9117,6 +9874,15 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/157461",
+          "listing": "publication",
+          "deadline": "2027-03-01",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        },
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204842",
           "listing": "publication",
           "deadline": "2027-03-01",
           "first_seen": "2026-12-22",
@@ -9266,6 +10032,44 @@
       ]
     },
     {
+      "id": "wikicfp-203226",
+      "title": "2027 6th International Conference on Intelligent Science and Technology (ICIST 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-05",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "intelligent systems",
+        "human-computer interaction",
+        "cloud computing",
+        "deep learning"
+      ],
+      "event": {
+        "start": "2027-08-06",
+        "end": "2027-08-08",
+        "city": "Nanjing",
+        "country": "China",
+        "mode": "in-person"
+      },
+      "official_url": "http://icist.org/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203226",
+          "listing": "event",
+          "deadline": "2027-03-05",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philevents-157505",
       "title": "The Gadfly Symposium - Navigating the Algorithmic Agora",
       "kind": "conference",
@@ -9363,6 +10167,44 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/157597",
+          "listing": "event",
+          "deadline": "2027-03-10",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-203225",
+      "title": "2027 20th International Conference on Advanced Computer Theory and Engineering (ICACTE 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "cloud computing",
+        "computer science",
+        "human-computer interaction",
+        "deep learning"
+      ],
+      "event": {
+        "start": "2027-08-13",
+        "end": "2027-08-15",
+        "city": "Nanjing",
+        "country": "China",
+        "mode": "in-person"
+      },
+      "official_url": "http://www.icacte.org/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203225",
           "listing": "event",
           "deadline": "2027-03-10",
           "first_seen": "2026-12-22",
@@ -9553,6 +10395,53 @@
       ]
     },
     {
+      "id": "wikicfp-204647",
+      "title": "DMHW 2027 5th International Digital Mental Health and Wellbeing Conference",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-03-27",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "mental health",
+        "computing",
+        "wellbeing",
+        "psychology"
+      ],
+      "event": {
+        "start": "2027-05-26",
+        "end": "2027-05-28",
+        "city": "Vietri sul Mare, Amalfi Coast",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "https://dmhw.net",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204647",
+          "listing": "event",
+          "deadline": "2027-03-27",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        },
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204648",
+          "listing": "event",
+          "deadline": "2027-03-27",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philevents-156521",
       "title": "Journal of the History of Women Philosophers and Scientists",
       "kind": "journal-call",
@@ -9692,14 +10581,27 @@
       "extended": false,
       "status": "open",
       "topics": [
-        "General"
+        "General",
+        "philosophy",
+        "ecology",
+        "sociology",
+        "psychology"
       ],
-      "official_url": null,
+      "official_url": "http://savjetnik.hufp.hr",
       "sources": [
         {
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/157385",
+          "listing": "publication",
+          "deadline": "2027-03-31",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        },
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204843",
           "listing": "publication",
           "deadline": "2027-03-31",
           "first_seen": "2026-12-22",
@@ -9925,6 +10827,44 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/154997",
+          "listing": "event",
+          "deadline": "2027-04-02",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-205006",
+      "title": "38th ACM Conference on Hypertext",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-02",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "hypertext",
+        "hypermedia",
+        "web",
+        "human-computer interaction"
+      ],
+      "event": {
+        "start": "2027-09-13",
+        "end": "2027-09-17",
+        "city": "Limassol",
+        "country": "Cyprus",
+        "mode": "in-person"
+      },
+      "official_url": "https://ht.acm.org/ht2027/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205006",
           "listing": "event",
           "deadline": "2027-04-02",
           "first_seen": "2026-12-22",
@@ -10169,6 +11109,41 @@
       ]
     },
     {
+      "id": "wikicfp-204748",
+      "title": "31st The International Conference on Information Visualisation",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-15",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "information visualisation",
+        "human-computer interaction",
+        "graph & network visualisation",
+        "knowledge visualisation"
+      ],
+      "event": {
+        "start": "2027-07-28",
+        "end": "2027-07-30"
+      },
+      "official_url": "https://www.graphicslink.co.uk/ivconference/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204748",
+          "listing": "event",
+          "deadline": "2027-04-15",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "philevents-155969",
       "title": "Philosophica III - Objects and Metaphysics",
       "kind": "conference",
@@ -10198,6 +11173,82 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/155969",
+          "listing": "event",
+          "deadline": "2027-04-20",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-203818",
+      "title": "2027 8th International Conference on Natural Language Processing and Artificial Intelligence (NLPAI 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-20",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "intelligent systems",
+        "computer engineering",
+        "human-computer interaction",
+        "machine learning"
+      ],
+      "event": {
+        "start": "2027-10-08",
+        "end": "2027-10-10",
+        "city": "Urumqi",
+        "country": "China",
+        "mode": "in-person"
+      },
+      "official_url": "http://www.nlpai.org/",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203818",
+          "listing": "event",
+          "deadline": "2027-04-20",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-204770",
+      "title": "2027 The 14th International Conference on Artificial Intelligence (ICOAI 2027)",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-04-20",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "artificial intelligence",
+        "human-computer interaction",
+        "robotics",
+        "software engineering"
+      ],
+      "event": {
+        "start": "2027-09-28",
+        "end": "2027-09-30",
+        "city": "Venice",
+        "country": "Italy",
+        "mode": "in-person"
+      },
+      "official_url": "http://www.icoai.org",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204770",
           "listing": "event",
           "deadline": "2027-04-20",
           "first_seen": "2026-12-22",
@@ -10463,6 +11514,35 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/156057",
+          "listing": "publication",
+          "deadline": "2027-05-10",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-204225",
+      "title": "Hans Blumenberg and the Forms of Meaning. Symbol, Metaphor and Myth | Giornale Critico di Storia delle Idee",
+      "kind": "publication",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-05-10",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "philosophy",
+        "history of ideas"
+      ],
+      "official_url": "https://www.giornalecritico.it/hans-blumenberg-forme-del-senso",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204225",
           "listing": "publication",
           "deadline": "2027-05-10",
           "first_seen": "2026-12-22",
@@ -10816,6 +11896,44 @@
           "url": "https://philevents.org/event/show/146681",
           "listing": "event",
           "deadline": "2027-06-01",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "wikicfp-204446",
+      "title": "The Twentieth International Conference on Advances in Human-oriented and Personalized Mechanisms, Technologies, and Services",
+      "kind": "conference",
+      "class": "standalone",
+      "venue": null,
+      "venue_name": null,
+      "organizer": null,
+      "series": null,
+      "deadline": "2027-06-07",
+      "extended": false,
+      "status": "open",
+      "topics": [
+        "human-computer interaction",
+        "services",
+        "privacy",
+        "user-centric"
+      ],
+      "event": {
+        "start": "2027-09-26",
+        "end": "2027-09-30",
+        "city": "Porto",
+        "country": "Portugal",
+        "mode": "in-person"
+      },
+      "official_url": "https://www.iaria.org/conferences2027/CENTRIC27.html",
+      "sources": [
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204446",
+          "listing": "event",
+          "deadline": "2027-06-07",
           "first_seen": "2026-12-22",
           "read": "2026-12-22"
         }
@@ -11190,7 +12308,11 @@
       "topics": [
         "Epistemology",
         "Philosophy of Action",
-        "Aesthetics"
+        "Aesthetics",
+        "human-computer interaction",
+        "artificial intelligence",
+        "design",
+        "animation"
       ],
       "event": {
         "start": "2027-10-25",
@@ -11205,6 +12327,15 @@
           "site": "philevents",
           "role": "aggregator",
           "url": "https://philevents.org/event/show/156145",
+          "listing": "event",
+          "deadline": "2027-09-30",
+          "first_seen": "2026-12-22",
+          "read": "2026-12-22"
+        },
+        {
+          "site": "wikicfp",
+          "role": "aggregator",
+          "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204186",
           "listing": "event",
           "deadline": "2027-09-30",
           "first_seen": "2026-12-22",
