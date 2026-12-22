@@ -491,7 +491,7 @@ _OTHER_UNIT = re.compile(
 _LIMIT_OF_PAGES = re.compile(
     r"\d\s+(?:(?:double|single)[- ]spaced\s+|(?:manuscript|journal|printed)\s+)*pages\b", re.IGNORECASE)
 _NO_LENGTH_LIMIT = re.compile(
-    r"no (?:strict|explicit|formal|hard)\b|not specified|unlimited|"
+    r"no (?:strict|explicit|formal|hard)\b|not specified|unlimited|no limit on words|"
     r"no (?:word|page|length)(?: or (?:word|page))? (?:count )?limits?", re.IGNORECASE)
 _LIMIT_IN_PAGES = re.compile(
     r"(?:stated|counted|given) (?:as|in) pages|pages, not words|one limit, in pages", re.IGNORECASE)
@@ -569,12 +569,13 @@ def _extract_word_limit(content: str) -> Optional[int]:
         return None
 
     # When any figure is labelled as words, unlabelled ones count only if they
-    # continue the list with a thousands comma ("Reports 4,000 words; research
-    # articles 7,000"). Beside a figure in Chinese characters none does, and a
+    # continue the list in thousands ("Reports 4,000 words; research articles
+    # 7,000", "Article 3500 words, randomised trials 4500"). Beside a figure in Chinese characters none does, and a
     # cell with only such figures is for extract_character_limit().
     unlabelled = [] if _CHARACTER_FIGURE.search(cell) else [
         m for m in re.finditer(r"(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)(?!,?\d)", cell)
-        if ("," in m.group(1) if worded else not re.fullmatch(r"(?:19|20)\d\d", m.group(1)))
+        if (not worded or "," in m.group(1) or len(m.group(1)) == 4)
+        and not re.fullmatch(r"(?:19|20)\d\d", m.group(1))
         and not _OTHER_UNIT.match(cell, m.end()) and about_the_manuscript(m)]
 
     # A figure stated only for a commentary, a brief report or a book review

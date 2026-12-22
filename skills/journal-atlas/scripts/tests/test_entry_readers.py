@@ -385,6 +385,9 @@ def test_similar_journals_share_a_topic(corpus, target):
     ("Research Articles at most 50 double-spaced pages; Research Reports less than 4,000 words", None),
     ("Regular: 40 double-spaced pages. Frontiers: 6,000 words, stringently enforced", None),
     ("About 30 pages (8,000 words); Short Communications at most 15 pages", 8000),
+    ("Article 3500 words, randomised trials 4500; Comment 750", 4500),
+    ("Article 3500 words; the rule dates from 2024", 3500),
+    ("Research articles: no limit on words or figures. Reviews 4000-5000 words", None),
     ("At most 9,000 words; most articles run to at least 5,000 words", 9000)])
 def test_a_minimum_is_not_a_limit(cell, limit):
     assert fit_score._extract_word_limit(f"| **Word limit** | {cell} |") == limit

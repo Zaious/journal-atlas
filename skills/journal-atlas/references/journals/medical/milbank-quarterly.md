@@ -1,0 +1,242 @@
+<!-- schema: v1.3 -->
+
+# The Milbank Quarterly
+
+> **Last verified**: 2026-12-22
+> **Maintainer**: @Zaious
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own pages on 2026-12-22, with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Auto-populated from**: OpenAlex Sources API (CC0)
+
+---
+
+## Identity
+
+| Field | Value |
+|-------|-------|
+| **Abbreviation** | *(pending)* |
+| **Venue type** | Journal |
+| **Publisher** | Wiley, on behalf of the Milbank Memorial Fund ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **ISSN (Print)** | 0887-378X ([source](https://onlinelibrary.wiley.com/journal/14680009), read 2026-12-22) |
+| **ISSN (Online)** | 1468-0009 ([source](https://onlinelibrary.wiley.com/journal/14680009), read 2026-12-22) |
+| **Founded** | 1923 ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/productinformation.html), read 2026-12-22) |
+| **URL** | https://onlinelibrary.wiley.com/journal/14680009 |
+| **Author Guidelines** | https://www.milbank.org/quarterly/for-authors/ |
+| **Society / Association** | Milbank Memorial Fund ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Submission Languages** | *(pending)* |
+| **Stated scope** | Population health and health policy across disciplines: original research, synthesis, policy analysis and commentary ([source](https://onlinelibrary.wiley.com/journal/14680009), read 2026-12-22) |
+| **OpenAlex ID** | https://openalex.org/S1650206 |
+
+---
+
+## Metrics
+
+> Source: OpenAlex 2-year mean citedness as IF proxy. For authoritative IF, consult JCR. Retrieved 2026-12-22.
+
+| Metric | Value | Date |
+|--------|-------|------|
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
+| **h-index** | 176 | 2026-12-22 |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | 21% in 2025 ([source](https://onlinelibrary.wiley.com/journal/14680009/journal-metrics), read 2026-12-22) | 2026-12-22 |
+| **Desk Rejection Rate** | *(pending)* |  |
+| **Quartile (by field)** | *(pending)* | |
+| **2-yr Mean Citedness (OpenAlex IF proxy)** | 7.93 | 2026-12-22 |
+| **i10-index** | 1022 | 2026-12-22 |
+| **Total Works** | 1931 | 2026-12-22 |
+
+### Review Cycle Time
+
+| Stage | Typical Time | Notes |
+|-------|-------------|-------|
+| **Time to first decision** | 8 days (median, 2025) ([source](https://onlinelibrary.wiley.com/journal/14680009/journal-metrics), read 2026-12-22) | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | 134 days (median, 2025) ([source](https://onlinelibrary.wiley.com/journal/14680009/journal-metrics), read 2026-12-22) | |
+| **Time to publication (after acceptance)** | 39 days (median, 2025) ([source](https://onlinelibrary.wiley.com/journal/14680009/journal-metrics), read 2026-12-22) | |
+
+### Publication Frequency
+
+| Aspect | Detail |
+|--------|--------|
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | *(pending)* |
+| **Special issues?** | *(pending)* |
+
+---
+
+## Policies
+
+### Peer Review
+
+| Aspect | Detail |
+|--------|--------|
+| **Type** | Double-masked, after an initial decision by the editors ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
+
+### AI Policy
+
+| Aspect | Detail |
+|--------|--------|
+| **Has journal-specific AI policy?** | Yes ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
+| **Summary** | Improving readability (grammar, spelling, formatting, reference clean-up) needs no disclosure; using AI to generate content is generally discouraged. Use that can affect findings, such as analysis or synthesis, is described in the methods with tool, version, manufacturer and reason; AI cannot be an author ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Source URL** | https://www.milbank.org/quarterly/for-authors/ |
+
+### Preprint Policy
+
+| Stage | Allowed? | Notes |
+|-------|----------|-------|
+| Pre-submission | Yes, as a marked draft | Working papers and postings for feedback are usually no obstacle if labelled as a draft for comments; a version that looks final or drew press attention may be refused, and all earlier dissemination must be disclosed ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/forauthors.html), read 2026-12-22) |
+| Under review | Yes, with a notice | The notice that the paper is a draft for review stays on the website until acceptance ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/forauthors.html), read 2026-12-22) |
+| Post-acceptance (AAM) | Yes, with a notice | After publication, authors may keep the accepted version on the Internet with the citation and the copyright notice of the Milbank Memorial Fund ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/forauthors.html), read 2026-12-22) |
+| Version of Record | Only if open access | Under a Creative Commons licence ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+
+### Open Access
+
+| Aspect | Detail |
+|--------|--------|
+| **Model** | Hybrid: subscription, with open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,650 / GBP 3,160 / EUR 3,880 excl. tax ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22); the journal's own page still says USD 3,800 ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | *(pending)* |
+
+---
+
+## Format
+
+| Aspect | Detail |
+|--------|--------|
+| **Article types accepted** | Original scholarship (research, synthesis, policy analysis, systematic review); perspective; opinion (a panel of contributing writers; generally no unsolicited pieces) ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Word limit** | Counted in pages for original scholarship: 30 pages of text; perspective 2,000 to 5,000 words ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Word limit negotiability** | Longer papers on occasion, if the length is justified ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Abstract limit** | Structured, 250 to 300 words: context, methods, findings, conclusions; none for perspectives. Policy points of fewer than 100 words are required as well ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
+| **Anonymized files** | Yes: no funding sources or self-identifying citations in the text ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **Data, materials and code** | Materials, data and methods must be available to readers on request; restrictions are disclosed at submission ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/forauthors.html), read 2026-12-22) |
+| **Reporting rules** | Systematic reviews come with their protocol ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+
+---
+
+## Subject Density
+
+> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S1650206), retrieved 2026-12-22): 1,931 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+
+### Top Topics (all years)
+
+| Topic | Article Count |
+|-------|--------------|
+| Healthcare Policy and Management | 662 |
+| Healthcare Systems and Reforms | 220 |
+| Public Health Policies and Education | 200 |
+| Health disparities and outcomes | 141 |
+| Primary Care and Health Outcomes | 114 |
+| Healthcare Quality and Management | 112 |
+| Health Services Management and Policy | 102 |
+| Healthcare Systems and Practices | 93 |
+| Health, Medicine and Society | 91 |
+| Global Public Health Policies and Epidemiology | 80 |
+
+### Orientation
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
+
+---
+
+## Soft Metadata
+
+> [!NOTE]
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's and publisher's own pages (author guidelines, journal metrics pages, publisher fee and policy pages) and each cites its source; fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal: the Soft Metadata below repeats only what the journal itself states, and gives no scores. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+### Epistemological & Political Leanings
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Cross-cultural friendliness** | *(pending)* |
+| **Non-Western epistemology openness** | *(pending)* |
+| **Diversity topic receptiveness** | *(pending)* |
+| **Stated by the journal** | Lessons for the US system from other nations' health care are welcome ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/productinformation.html), read 2026-12-22) |
+
+### Framing Requirements
+
+- **Mandatory framing?** Yes, on policy
+- **If yes, what kind?** Policy points on what the paper means for a set of health policies are required ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22)
+- **Consequences of ignoring it**: *(pending)*
+
+### Methodological Preferences
+
+| Method | Receptiveness (0-5) | Evidence |
+|--------|---------------------|----------|
+| Quantitative experimental | *(pending)* |  |
+| Qualitative interviews | *(pending)* |  |
+| Autoethnography | *(pending)* |  |
+| Theoretical / Conceptual | *(pending)* |  |
+| Mixed methods | *(pending)* |  |
+| Meta-analysis | *(pending)* |  |
+
+### Voice & Style
+
+*(pending — no evidentiary basis collected)*
+
+### Reviewer Pool Characteristics
+
+*(pending — no per-journal source)*
+
+### Sensitive Topics
+
+| Topic Category | Receptiveness | Evidence |
+|----------------|---------------|----------|
+|  | *(pending)* | |
+
+### Practical Concerns
+
+| Concern | Detail |
+|---------|--------|
+| **IRB requirement strictness** | *(pending)* |
+| **Single-author acceptance** | *(pending)* |
+| **Independent scholar friendliness** | *(pending)* |
+| **Data transparency requirement** | See the data row under Format |
+| **OPSEC compatibility** | *(pending)* |
+
+---
+
+## Strategic Notes
+
+> These notes restate rules and preferences the journal itself publishes; nothing here comes from submission experience. The rest stay pending until a public source or someone with submission experience fills them in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
+### Hard Blockers
+
+- Formal published reports aimed at a wide audience, unless the paper differs enough ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/forauthors.html), read 2026-12-22)
+
+### Soft Tax
+
+*(pending)*
+
+### Best Suited For
+
+- Papers that give new insight into population health and health policy ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22)
+
+### Not Recommended For
+
+- Unsolicited opinion essays ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22)
+
+### Rejection Fallback Chain
+
+*(pending — no fallback-chain research performed)*
+
+---
+
+## Changelog
+
+| Date | Change | By |
+|------|--------|----|
+| 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
