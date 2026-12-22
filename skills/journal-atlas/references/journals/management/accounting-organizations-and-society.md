@@ -23,7 +23,7 @@
 | **URL** | https://www.sciencedirect.com/journal/accounting-organizations-and-society |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/accounting-organizations-and-society/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | *(pending)*: the guide names no language of submission; only keywords must be in English ([source](https://www.sciencedirect.com/journal/accounting-organizations-and-society/publish/guide-for-authors), read 2026-12-22) |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/accounting-organizations-and-society/publish/guide-for-authors), read 2026-12-22) |
 | **Stated scope** | Behavioral, organizational and social aspects of accounting: accounting in organizations and society, auditing, control, standard setting, sustainability reporting and accounting history ([source](https://www.sciencedirect.com/journal/accounting-organizations-and-society/publish/guide-for-authors), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S198892436 |
 

@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | No own rule; authors must follow the publisher's policy ([source](https://academic.oup.com/isq/pages/General_Instructions), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Authors must follow the central AI use and disclosure policy of Oxford University Press ([source](https://academic.oup.com/isq/pages/General_Instructions), read 2026-12-22). That policy page could not be read on 2026-12-22 |
+| **Summary** | Authors must follow the central AI use and disclosure policy of Oxford University Press ([source](https://academic.oup.com/isq/pages/General_Instructions), read 2026-12-22). Publisher-wide (OUP, updated 13 July 2026): correcting spelling and grammar or formatting references needs no disclosure; rewriting, translating, data work, code and explanatory images made with AI are typically permitted if disclosed in the cover letter and the Acknowledgements, at first submission; presenting AI content as original data and creating or altering primary images are not permitted ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-22) |
 | **Source URL** | https://academic.oup.com/isq/pages/General_Instructions |
 
 ### Preprint Policy

@@ -23,7 +23,7 @@
 | **URL** | https://link.springer.com/journal/10745 |
 | **Author Guidelines** | https://link.springer.com/journal/10745/submission-guidelines |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | English ([source](https://link.springer.com/journal/10745/submission-guidelines), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://link.springer.com/journal/10745/submission-guidelines), read 2026-12-22) |
 | **Stated scope** | Empirical, theory-informed research on human-environment relationships, across the social and natural sciences ([source](https://link.springer.com/journal/10745/aims-and-scope), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S82712235 |
 

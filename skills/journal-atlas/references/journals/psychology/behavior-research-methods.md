@@ -22,7 +22,7 @@
 | **URL** | https://link.springer.com/journal/13428 |
 | **Author Guidelines** | https://link.springer.com/journal/13428/submission-guidelines |
 | **Society / Association** | The Psychonomic Society (official publication) ([source](https://link.springer.com/journal/13428), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://link.springer.com/journal/13428/submission-guidelines), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://link.springer.com/journal/13428/submission-guidelines), read 2026-12-22) |
 | **Stated scope** | Methods, techniques and instrumentation of research in experimental psychology, with a focus on computer technology in psychological research ([source](https://link.springer.com/journal/13428/aims-and-scope), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S137478622 |
 

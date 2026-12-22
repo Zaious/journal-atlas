@@ -119,7 +119,7 @@
 | **Figure/Table limits** | *(pending)* |
 | **Data, materials and code** | Required: data and code of accepted papers go into the journal's Dataverse, and the results are reproduced before final acceptance ([source 1](https://ajps.org/guidelines-for-manuscripts/manuscript-preparation/); [source 2](https://ajps.org/ajps-verification-policy/), read 2026-12-22) |
 | **Preregistration** | Optional: a pre-analysis plan can be added as an anonymized separate file ([source](https://ajps.org/guidelines-for-manuscripts/manuscript-preparation/), read 2026-12-22) |
-| **Reporting rules** | Submission cap: three submissions per person in any rolling twelve months ([source](https://ajps.org/guidelines-for-manuscripts/), read 2026-12-22) |
+| **Reporting rules** | Submission cap: three submissions per person, as author or co-author, in any rolling twelve months, counted from 4 November 2026; one waiver for a fourth can be requested per calendar year ([source](https://ajps.org/guidelines-for-manuscripts/), read 2026-12-22) |
 
 ---
 
@@ -201,7 +201,7 @@
 
 ### Hard Blockers
 
-- A fourth submission by the same author within twelve months ([source](https://ajps.org/guidelines-for-manuscripts/), read 2026-12-22)
+- A fourth submission by the same author or co-author in any rolling twelve months, counted from 4 November 2026, unless the once-a-year waiver is granted ([source](https://ajps.org/guidelines-for-manuscripts/), read 2026-12-22)
 - Articles over 10,000 words, or research notes over 4,000 ([source](https://ajps.org/guidelines-for-manuscripts/manuscript-preparation/), read 2026-12-22)
 - Book reviews and essays on current events ([source](https://ajps.org/guidelines-for-manuscripts/), read 2026-12-22)
 - Manuscripts the journal has reviewed before ([source](https://ajps.org/guidelines-for-manuscripts/), read 2026-12-22)

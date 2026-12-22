@@ -23,7 +23,7 @@
 | **URL** | https://academic.oup.com/socpro |
 | **Author Guidelines** | https://academic.oup.com/socpro/pages/General_Instructions |
 | **Society / Association** | Society for the Study of Social Problems ([source](https://academic.oup.com/socpro/pages/About), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://academic.oup.com/socpro/pages/General_Instructions), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://academic.oup.com/socpro/pages/General_Instructions), read 2026-12-22) |
 | **Stated scope** | Theoretical and empirical sociological articles on complex social concerns, from race and gender to labor relations, environmental issues and human rights ([source](https://academic.oup.com/socpro/pages/About), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S129389861 |
 
@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | The author guidelines do not mention AI use ([source](https://academic.oup.com/socpro/pages/General_Instructions), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal page silent; the publisher's policy could not be read on 2026-12-22 |
+| **Summary** | Journal page silent. Publisher-wide (OUP, updated 13 July 2026): correcting spelling and grammar or formatting references needs no disclosure; rewriting, translating, data work, code and explanatory images made with AI are typically permitted if disclosed in the cover letter and the Acknowledgements, at first submission; presenting AI content as original data and creating or altering primary images are not permitted ([source](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors), read 2026-12-22) |
 | **Source URL** | https://academic.oup.com/socpro/pages/General_Instructions |
 
 ### Preprint Policy

@@ -23,7 +23,7 @@
 | **URL** | https://www.sciencedirect.com/journal/journal-of-business-venturing |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | *(pending)*: the guide names no language of submission; only keywords must be in English ([source](https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors), read 2026-12-22) |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors), read 2026-12-22) |
 | **Stated scope** | Entrepreneurship: its antecedents, mechanisms and consequences, from economics, psychology, sociology and other disciplines, across business functions and contexts ([source](https://www.sciencedirect.com/journal/journal-of-business-venturing/publish/guide-for-authors), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S66201313 |
 

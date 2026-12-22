@@ -22,7 +22,7 @@
 | **URL** | https://onlinelibrary.wiley.com/journal/20448325 |
 | **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/20448325/homepage/forauthors.html |
 | **Society / Association** | The British Psychological Society (BPS) ([source](https://onlinelibrary.wiley.com/journal/20448325), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/20448325/homepage/forauthors.html), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://onlinelibrary.wiley.com/page/journal/20448325/homepage/forauthors.html), read 2026-12-22) |
 | **Stated scope** | People and organizations at work: industrial, organizational, engineering, vocational and personnel psychology, industrial relations, ergonomics, human factors and industrial sociology ([source](https://onlinelibrary.wiley.com/page/journal/20448325/homepage/forauthors.html), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S87328381 |
 

@@ -23,7 +23,7 @@
 | **URL** | https://onlinelibrary.wiley.com/journal/14680491 |
 | **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html |
 | **Society / Association** | Research Committee on the Structure and Organization of Government of the International Political Science Association ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/productinformation.html), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission, but say a manuscript may be sent back if the quality of the English is poor ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22) |
 | **Stated scope** | Executive politics, public policy, administration and the organization of the state, in international or comparative perspective ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/productinformation.html), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S62375027 |
 

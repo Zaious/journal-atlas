@@ -22,7 +22,7 @@
 | **URL** | https://journals.sagepub.com/home/PPS |
 | **Author Guidelines** | https://www.psychologicalscience.org/publications/perspectives/pps-submissions |
 | **Society / Association** | Association for Psychological Science (APS) ([source](https://www.psychologicalscience.org/publications/perspectives), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://www.psychologicalscience.org/publications/aps-editorial-policies), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the policy page names no language of submission ([source](https://www.psychologicalscience.org/publications/aps-editorial-policies), read 2026-12-22) |
 | **Stated scope** | All areas of psychology, and other behavioural and social sciences, neuroscience, methodology and meta-science ([source](https://www.psychologicalscience.org/publications/perspectives/pps-submissions), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S27228949 |
 

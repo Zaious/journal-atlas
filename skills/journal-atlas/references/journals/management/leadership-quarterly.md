@@ -23,7 +23,7 @@
 | **URL** | https://www.sciencedirect.com/journal/the-leadership-quarterly |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/the-leadership-quarterly/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | *(pending)*: the guide names no language of submission; only keywords must be in English ([source](https://www.sciencedirect.com/journal/the-leadership-quarterly/publish/guide-for-authors), read 2026-12-22) |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/the-leadership-quarterly/publish/guide-for-authors), read 2026-12-22) |
 | **Stated scope** | Leadership in any walk of life, formal or informal, non-human leadership included, seen from psychology, management, political science, sociology, economics, anthropology, history and methodology ([source](https://www.sciencedirect.com/journal/the-leadership-quarterly/publish/guide-for-authors), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S152304618 |
 

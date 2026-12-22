@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | The notes to contributors do not mention AI ([source](https://journals.sagepub.com/pb-assets/cmscontent/wes/WES%20General%20Notes%20to%20Contributors%202025%20v2-1762839364927.pdf), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal page silent; the publisher's policy page was not read ([source](https://journals.sagepub.com/pb-assets/cmscontent/wes/WES%20General%20Notes%20to%20Contributors%202025%20v2-1762839364927.pdf), read 2026-12-22) |
+| **Summary** | Journal page silent ([source](https://journals.sagepub.com/pb-assets/cmscontent/wes/WES%20General%20Notes%20to%20Contributors%202025%20v2-1762839364927.pdf), read 2026-12-22). Publisher-wide (Sage): spelling, grammar and formatting help normally needs no disclosure; translation, coding, data analysis, literature synthesis and images made with AI should be disclosed on the title page and in the manuscript, with the tool, its purpose and the human checks; AI cannot be an author and must not fabricate data, sources or primary research images ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-22) |
 | **Source URL** | https://journals.sagepub.com/pb-assets/cmscontent/wes/WES%20General%20Notes%20to%20Contributors%202025%20v2-1762839364927.pdf |
 
 ### Preprint Policy

@@ -23,7 +23,7 @@
 | **URL** | https://link.springer.com/journal/11186 |
 | **Author Guidelines** | https://link.springer.com/journal/11186/submission-guidelines |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | English ([source](https://link.springer.com/journal/11186/submission-guidelines), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://link.springer.com/journal/11186/submission-guidelines), read 2026-12-22) |
 | **Stated scope** | Interdisciplinary social science: work on the regularities and dynamics that underlie social and cultural processes, open to new and eclectic points of view ([source](https://link.springer.com/journal/11186/aims-and-scope), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S118419795 |
 

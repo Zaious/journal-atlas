@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | No own rule; the guidelines point to the publisher's policy ([source](https://journals.sagepub.com/author-instructions/CCR), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The guidelines point to Sage's policies for the disclosure of AI use and for prohibited uses, and say that AI chatbots should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/CCR), read 2026-12-22). The publisher's policy page itself was not read |
+| **Summary** | The guidelines point to Sage's policies for the disclosure of AI use and for prohibited uses, and say that AI chatbots should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/CCR), read 2026-12-22). Publisher-wide (Sage): spelling, grammar and formatting help normally needs no disclosure; translation, coding, data analysis, literature synthesis and images made with AI should be disclosed on the title page and in the manuscript, with the tool, its purpose and the human checks; AI cannot be an author and must not fabricate data, sources or primary research images ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-22) |
 | **Source URL** | https://journals.sagepub.com/author-instructions/CCR |
 
 ### Preprint Policy

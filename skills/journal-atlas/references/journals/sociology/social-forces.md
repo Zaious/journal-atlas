@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | One sentence: AI tools do not qualify as authors ([source](https://academic.oup.com/sf/pages/General_Instructions), read 2026-12-22) |
+| **Has journal-specific AI policy?** | Yes: AI tools do not qualify as authors, and AI use should be disclosed ([source](https://academic.oup.com/sf/pages/General_Instructions), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal's own rule covers authorship only: natural language processing tools driven by AI do not qualify as authors, and author lists are screened for them ([source](https://academic.oup.com/sf/pages/General_Instructions), read 2026-12-22). The rest is publisher policy, which could not be read on 2026-12-22 |
+| **Summary** | Journal's own rule: AI tools do not qualify as authors, and author lists are screened for them; any use of AI, for example to generate content or images, write code, process data or translate, should be disclosed in the cover letter and in the Methods or Acknowledgements section ([source](https://academic.oup.com/sf/pages/General_Instructions), read 2026-12-22) |
 | **Source URL** | https://academic.oup.com/sf/pages/General_Instructions |
 
 ### Preprint Policy

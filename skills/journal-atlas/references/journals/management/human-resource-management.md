@@ -23,7 +23,7 @@
 | **URL** | https://onlinelibrary.wiley.com/journal/1099050X |
 | **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/1099050X/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | *(pending)*: the pages read name no language of submission ([source 1](https://onlinelibrary.wiley.com/page/journal/1099050X/homepage/forauthors.html); [source 2](https://onlinelibrary.wiley.com/page/journal/1099050X/homepage/productinformation.html), read 2026-12-22) |
+| **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/1099050X/homepage/productinformation.html), read 2026-12-22) |
 | **Stated scope** | Human resource management: a human capital or HRM construct must be a variable of interest, and practical implications are required ([source](https://onlinelibrary.wiley.com/page/journal/1099050X/homepage/forauthors.html), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S134094273 |
 

@@ -22,7 +22,7 @@
 | **URL** | https://link.springer.com/journal/13423 |
 | **Author Guidelines** | https://link.springer.com/journal/13423/submission-guidelines |
 | **Society / Association** | The Psychonomic Society (official publication) ([source](https://link.springer.com/journal/13423), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://link.springer.com/journal/13423/submission-guidelines), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://link.springer.com/journal/13423/submission-guidelines), read 2026-12-22) |
 | **Stated scope** | Theory, review articles and brief reports of outstanding experimental work across cognitive psychology; the focus is on human cognition ([source](https://link.springer.com/journal/13423/aims-and-scope), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S138679565 |
 

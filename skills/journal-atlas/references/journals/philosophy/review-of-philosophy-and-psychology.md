@@ -22,7 +22,7 @@
 | **URL** | https://link.springer.com/journal/13164 |
 | **Author Guidelines** | https://link.springer.com/journal/13164/submission-guidelines |
 | **Society / Association** | None named; hosted at the Institut Jean Nicod ([source](https://link.springer.com/journal/13164), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://link.springer.com/journal/13164/submission-guidelines), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://link.springer.com/journal/13164/submission-guidelines), read 2026-12-22) |
 | **Stated scope** | Philosophical and foundational issues in cognitive science: theoretical work grounded in empirical research, and empirical articles of philosophical relevance ([source](https://link.springer.com/journal/13164/aims-and-scope), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S47234696 |
 

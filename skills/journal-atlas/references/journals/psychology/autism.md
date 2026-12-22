@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal guidelines: AI chatbots should not be listed as authors. Publisher-wide (Sage): AI may support the work but not replace the author's own contribution and judgement; the detailed rules for authors were not read ([source 1](https://journals.sagepub.com/author-instructions/AUT); [source 2](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-22) |
+| **Summary** | Journal guidelines: AI chatbots should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/AUT), read 2026-12-22). Publisher-wide (Sage): spelling, grammar and formatting help normally needs no disclosure; translation, coding, data analysis, literature synthesis and images made with AI should be disclosed on the title page and in the manuscript, with the tool, its purpose and the human checks; AI cannot be an author and must not fabricate data, sources or primary research images ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-22) |
 | **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
 
 ### Preprint Policy
@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with an open access option (Sage Choice) ([source](https://journals.sagepub.com/author-instructions/AUT), read 2026-12-22) |
-| **APC (if OA chosen)** | For the open access option only; the amount is not on the guidelines page and the publisher's price page was not read. No fee on the subscription route ([source](https://journals.sagepub.com/author-instructions/AUT), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,170 on the publisher's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Yes: free or discounted open access, by the corresponding author's institution ([source](https://journals.sagepub.com/author-instructions/AUT), read 2026-12-22) |
 | **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/AUT), read 2026-12-22) |
 

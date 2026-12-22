@@ -23,7 +23,7 @@
 | **URL** | https://link.springer.com/journal/11133 |
 | **Author Guidelines** | https://link.springer.com/journal/11133/submission-guidelines |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | English ([source](https://link.springer.com/journal/11133/submission-guidelines), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://link.springer.com/journal/11133/submission-guidelines), read 2026-12-22) |
 | **Stated scope** | The qualitative interpretation and analysis of social life, with no restriction on theoretical or analytical orientation ([source](https://link.springer.com/journal/11133/aims-and-scope), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S143967217 |
 

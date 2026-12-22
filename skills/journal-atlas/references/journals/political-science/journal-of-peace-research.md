@@ -23,7 +23,7 @@
 | **URL** | https://academic.oup.com/jpr |
 | **Author Guidelines** | https://www.prio.org/journals/jpr/submissions |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | English ([source](https://www.prio.org/journals/jpr/submissions), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the page names no language of submission; only abstracts must be in English ([source](https://www.prio.org/journals/jpr/submissions), read 2026-12-22) |
 | **Stated scope** | Peace research, interdisciplinary and with a global perspective, with a focus on the causes of violence and on conflict resolution ([source](https://www.prio.org/journals/jpr), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S71119591 |
 

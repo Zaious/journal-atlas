@@ -22,7 +22,7 @@
 | **URL** | https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry |
 | **Author Guidelines** | https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials |
 | **Society / Association** | Royal College of Psychiatrists ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/about-this-journal), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the instructions name no language of submission ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Stated scope** | All branches of psychiatry, with particular emphasis on the clinical aspects of each topic ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/about-this-journal), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S127936299 |
 

@@ -22,7 +22,7 @@
 | **URL** | https://onlinelibrary.wiley.com/journal/14698986 |
 | **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/14698986/homepage/forauthors.html |
 | **Society / Association** | Society for Psychophysiological Research (SPR) ([source](https://onlinelibrary.wiley.com/journal/14698986), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/14698986/homepage/forauthors.html), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission, but say a manuscript may be sent back if the quality of the English is poor ([source](https://onlinelibrary.wiley.com/page/journal/14698986/homepage/forauthors.html), read 2026-12-22) |
 | **Stated scope** | Relationships between physiological and psychological aspects of brain, body and behaviour; typically psychological independent variables and noninvasive physiological dependent variables in humans ([source](https://onlinelibrary.wiley.com/page/journal/14698986/homepage/forauthors.html), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S167723465 |
 

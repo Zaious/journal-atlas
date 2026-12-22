@@ -22,7 +22,7 @@
 | **URL** | https://www.cambridge.org/core/journals/psychometrika |
 | **Author Guidelines** | https://www.cambridge.org/core/journals/psychometrika/information/author-instructions/preparing-your-materials |
 | **Society / Association** | Psychometric Society (owner) ([source](https://www.cambridge.org/core/journals/psychometrika/information/about-this-journal), read 2026-12-22) |
-| **Submission Languages** | English ([source](https://www.cambridge.org/core/journals/psychometrika/information/author-instructions/preparing-your-materials), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the instructions name no language of submission ([source](https://www.cambridge.org/core/journals/psychometrika/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Stated scope** | Psychology as a quantitative science: statistical methods, mathematical techniques, and theory for evaluating behavioural data in psychology, education and the social and behavioural sciences ([source](https://www.cambridge.org/core/journals/psychometrika/information/about-this-journal), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S186480540 |
 

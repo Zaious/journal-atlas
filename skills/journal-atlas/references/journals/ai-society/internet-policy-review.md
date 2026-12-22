@@ -82,10 +82,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes, one sentence ([source](https://policyreview.info/authors), read 2026-12-22) |
+| **Has journal-specific AI policy?** | Yes, a policy document of September 2026 ([source](https://policyreview.info/sites/default/files/assets/documents/editor/AI%20Policy%20Internet%20Policy%20Review.pdf), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal's own rule: articles are published only where authorship is clearly vested in the authors; using generative AI to author articles is not permitted. Other uses are not mentioned ([source](https://policyreview.info/authors), read 2026-12-22) |
+| **Summary** | Journal's own policy: AI tools may not be listed as authors, and the authors page rules out "using generative AI to author articles" ([source](https://policyreview.info/authors), read 2026-12-22). Language editing, grammar correction and readability help need no disclosure; text produced by AI, drafted or substantially restructured, is not accepted unless disclosed in the acknowledgements, with the tool and its part in the work; AI-made visuals must be labelled and may not represent empirical data ([source](https://policyreview.info/sites/default/files/assets/documents/editor/AI%20Policy%20Internet%20Policy%20Review.pdf), read 2026-12-22) |
 | **Source URL** | https://policyreview.info/authors |
 
 ### Preprint Policy
@@ -203,7 +203,7 @@
 
 - Topics with no connection to Europe or pan-European debates ([source](https://policyreview.info/sites/default/files/deskrejectioncriteria_v1.pdf), read 2026-12-22)
 - Purely descriptive texts, reports and summaries ([source](https://policyreview.info/sites/default/files/deskrejectioncriteria_v1.pdf), read 2026-12-22)
-- Articles authored with generative AI ([source](https://policyreview.info/authors), read 2026-12-22)
+- Articles authored by generative AI, or text drafted with it that is not disclosed ([source](https://policyreview.info/authors), read 2026-12-22)
 
 ### Soft Tax
 

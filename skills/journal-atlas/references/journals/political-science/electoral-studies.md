@@ -91,7 +91,7 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes | A preprint does not count as prior publication ([source](https://www.sciencedirect.com/journal/electoral-studies/publish/guide-for-authors), read 2026-12-22) |
-| Under review | *(pending)* |  |
+| Under review | Yes | Publisher-wide: authors can share a preprint anywhere at any time; some double-anonymized journals have other rules ([source](https://www.elsevier.com/about/policies-and-standards/sharing), read 2026-12-22) |
 | Post-acceptance (AAM) | After 24 months | 24-month embargo for this title in the publisher's list; at once on a personal homepage or by updating an arXiv or RePEc preprint ([source 1](https://assets.ctfassets.net/o78em1y1w4i4/B9Hf8A898d6upwp0Uq2Wp/58aab9d0f341d2cf581bcb090d7c7705/Embargos-per-journal.xlsx); [source 2](https://www.elsevier.com/about/policies-and-standards/sharing), read 2026-12-22) |
 | Version of Record | No, unless open access | Publisher-wide: subscription articles are shared by link; open access articles under their licence ([source](https://www.elsevier.com/about/policies-and-standards/sharing), read 2026-12-22) |
 

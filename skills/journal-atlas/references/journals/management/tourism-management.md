@@ -23,7 +23,7 @@
 | **URL** | https://www.sciencedirect.com/journal/tourism-management |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/tourism-management/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | *(pending)*: the guide names no language of submission; only keywords must be in English ([source](https://www.sciencedirect.com/journal/tourism-management/publish/guide-for-authors), read 2026-12-22) |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/tourism-management/publish/guide-for-authors), read 2026-12-22) |
 | **Stated scope** | Management of travel and tourism, with planning and policy; papers must advance theory or method and have specific implications for tourism management or policy ([source](https://www.sciencedirect.com/journal/tourism-management/publish/guide-for-authors), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S6814119 |
 

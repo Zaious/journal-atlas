@@ -23,7 +23,7 @@
 | **URL** | https://www.sciencedirect.com/journal/annals-of-tourism-research |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/annals-of-tourism-research/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | *(pending)*: the guide names no language of submission; only keywords must be in English ([source](https://www.sciencedirect.com/journal/annals-of-tourism-research/publish/guide-for-authors), read 2026-12-22) |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/annals-of-tourism-research/publish/guide-for-authors), read 2026-12-22) |
 | **Stated scope** | Tourism from a social science perspective: pioneering theory, new methods or a change of paradigm ([source](https://www.sciencedirect.com/journal/annals-of-tourism-research/publish/guide-for-authors), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S51885707 |
 

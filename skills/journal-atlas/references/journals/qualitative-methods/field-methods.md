@@ -82,7 +82,7 @@
 | **Has journal-specific AI policy?** | No own rule; the guidelines point to the publisher's policy ([source](https://journals.sagepub.com/author-instructions/FMX), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | The journal's guidelines point to Sage's AI policy for the disclosure of AI use and for prohibited uses, and say that AI chatbots should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/FMX), read 2026-12-22). The text of the publisher's policy page could not be read on 2026-12-22 |
+| **Summary** | The journal's guidelines point to Sage's AI policy for the disclosure of AI use and for prohibited uses, and say that AI chatbots should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/FMX), read 2026-12-22). Publisher-wide (Sage): spelling, grammar and formatting help normally needs no disclosure; translation, coding, data analysis, literature synthesis and images made with AI should be disclosed on the title page and in the manuscript, with the tool, its purpose and the human checks; AI cannot be an author and must not fabricate data, sources or primary research images ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-22) |
 | **Source URL** | https://journals.sagepub.com/author-instructions/FMX |
 
 ### Preprint Policy
@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with an open access option for a fee through Sage Choice ([source](https://journals.sagepub.com/author-instructions/FMX), read 2026-12-22) |
-| **APC (if OA chosen)** | None unless open access is chosen; the open access fee is not on the journal's page ([source](https://journals.sagepub.com/author-instructions/FMX), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 on the publisher's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None: no fees payable to submit or publish ([source](https://journals.sagepub.com/author-instructions/FMX), read 2026-12-22) |
 

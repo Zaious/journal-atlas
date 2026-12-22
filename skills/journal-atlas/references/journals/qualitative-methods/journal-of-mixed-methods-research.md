@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with an open access option for a fee through Sage Choice ([source](https://journals.sagepub.com/author-instructions/MMR), read 2026-12-22) |
-| **APC (if OA chosen)** | None unless open access is chosen; the open access fee is not on the journal's page ([source](https://journals.sagepub.com/author-instructions/MMR), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,170 on the publisher's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None: no fees payable to submit or publish ([source](https://journals.sagepub.com/author-instructions/MMR), read 2026-12-22) |
 
