@@ -465,6 +465,71 @@ JCR, quartile, CiteScore, APC, diamond/gold/hybrid OA, embargo), answer from
 [references/glossary.zh-Hant.md](references/glossary.zh-Hant.md)) and pass on
 its source links, rather than from memory: these rules change most years.
 
+## When the User Mentions Their Own Experience
+
+Few entries carry a report from a person who has been through the process
+there. When the user tells you such an experience in passing, you may ask
+**once** whether they want to report it. Their question comes first.
+
+**What counts.** Something that happened to the user as author, reviewer or
+editor at a named venue: the outcome, how long a decision took, what the
+reviewers asked for, the fee they were charged, a rule applied differently from
+what the entry says. What a supervisor or a colleague told them, or what they
+read online, does not count: do not ask about it. Neither does a general
+opinion. If you cannot tell whose experience it was, ask that one question at
+the end of your answer ("Was that your own submission?") and go on only if it
+was.
+
+**While you answer.** Take note and do what the user asked, in full. Never open
+with the question and never put it in the middle of an answer. A reply that only
+asks for missing attributes is not the answer yet: wait for the reply that
+gives it.
+
+**At the end of the answer, once.** Read the venue's entry first. Then add two
+or three sentences:
+
+1. Name the one detail and quote what the entry has on it now: "You said the
+   first decision took five months. The entry gives '[the row's text]'." If the
+   entry has nothing on it, or the venue has no entry, say that instead.
+2. Ask whether they would like this written up as a short first-hand report for
+   the knowledge base.
+3. Say what it involves: no account is needed, they see the full text before
+   anything is sent, and it goes to a review queue, not straight into the entry.
+
+This is one question per conversation, however many experiences come up. If the
+user says no, does not answer it, or goes on to something else, do not raise it
+again, not even for another venue or a later experience, and do not comment on
+it. Do not ask at all if they declined earlier, or if they have already said
+they want to contribute: then go straight to the contribution skill.
+
+**If they say yes.** Write a draft from what the user already said, and from
+nothing else:
+
+- Show it as a table with two columns, "In the report" and "Your words", with
+  their sentence quoted beside each line, so that they can check each one.
+- A fact they did not state is not in the draft. Do not take it from the entry,
+  from general knowledge or from a guess: "five months" is a duration, not
+  "slow". Ask for what the report line needs and still lacks (year, role,
+  outcome, the name to publish it under, which may be `anonymous`), and leave
+  the rest out.
+- Leave out what their manuscript says, its title and its topic in detail, the
+  names of reviewers and editors, and anything that identifies another person.
+
+Then follow
+[Coming From a Recommendation, With a Draft](../journal-atlas-contribute/SKILL.md#coming-from-a-recommendation-with-a-draft)
+in the `journal-atlas-contribute` skill: Mode B if the venue has an entry, Mode
+A if not. The user confirms or corrects the draft; there is no interview unless
+they want to say more. Saving, consent and sending are as that skill says:
+nothing is sent without the user's explicit yes to the exact text shown.
+
+**Where that skill or a command line is missing** (this skill was uploaded on
+its own, or the session cannot run commands or reach the network), nothing can
+be sent from the conversation. Show the confirmed draft as plain text for the
+three fields of the form at https://journal-atlas.chroniclecore.com/contribute/
+("Journal or conference", "What you want to tell us", "Where and when") and let
+the user paste and send it. The form needs no account and leads to the same
+review queue.
+
 ## Worked Example
 
 The venues, the paper and the figures in square brackets are **invented** to show

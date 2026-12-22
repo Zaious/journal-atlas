@@ -2,12 +2,16 @@
 name: journal-atlas-contribute
 description: >
   Help researchers contribute their journal submission experience to the
-  Journal Atlas knowledge base. Use when a user shares publishing experience,
-  wants to verify existing journal soft metadata, or says they want to help
-  improve Journal Atlas. Supports two modes: contributing new data from scratch
-  (Mode A) and validating/augmenting existing entries (Mode B). Generates
-  structured Markdown patches that can be submitted as GitHub PRs, or sent to
-  the maintainers without a GitHub account.
+  Journal Atlas knowledge base. Use when a user wants to share publishing
+  experience with the Atlas, wants to verify existing journal soft metadata,
+  says they want to help improve Journal Atlas, or has said yes when the
+  journal-atlas skill asked whether an experience they mentioned may become a
+  report. Not for a user who mentions an experience while asking for a
+  recommendation: the journal-atlas skill answers first and asks once.
+  Supports two modes: contributing new data from scratch (Mode A) and
+  validating/augmenting existing entries (Mode B). Generates structured
+  Markdown patches that can be submitted as GitHub PRs, or sent to the
+  maintainers without a GitHub account.
 ---
 
 # Journal Atlas — Contribution Assistant
@@ -33,11 +37,19 @@ thing to say, or no time for an interview, point to the form right away.
 
 ## When This Skill Activates
 
-- "I published in / reviewed for / was rejected by journal X"
+- "I published in / reviewed for / was rejected by journal X, and I want to add
+  that"
 - "I want to contribute my experience to Journal Atlas"
 - "Can I help improve the entry for X?"
 - "I have feedback about the Theory & Psychology entry"
 - Any variant of "let me share my submission experience"
+- The user said yes to the one question of the `journal-atlas` skill (see
+  [Coming From a Recommendation, With a Draft](#coming-from-a-recommendation-with-a-draft))
+
+It does not activate when an experience is only the background of another
+question ("X rejected me, where next?"). The `journal-atlas` skill answers that
+question and asks once, at the end, whether the experience may become a report.
+Do not ask a second time from here, and do not ask at all after a no.
 
 ## Two Operating Modes
 
@@ -136,6 +148,48 @@ When **no entry exists** for the journal the user mentions.
    ```
 
 7. **Save and send**: as in Mode B.
+
+## Coming From a Recommendation, With a Draft
+
+The `journal-atlas` skill asks a user once, after it has answered, whether an
+experience they mentioned may become a report. A user who says yes arrives here
+with a draft: a table of report lines, each beside the user's own words. They
+agreed to that much and no more.
+
+1. **Do not ask again whether they want to contribute**, and do not start the
+   interview.
+2. **Only what the user said goes into their report.** Add nothing from the
+   entry, from other sources or from what you know. What they did not state
+   stays out of a patch and stays `*(pending)*` in a new entry. For a fact the
+   report line requires (year, role, outcome, reporter, `public: yes`), ask;
+   do not guess, and do not take the name from what you know about them. A
+   label that says where a line comes from (personal experience, the year, one
+   report) is not an addition. A comment of your own on what they said is.
+3. **The venue has an entry: Mode B without step 3.** Find and read the entry
+   (steps 1 and 2). Do not quote further claims back: the entry's present text
+   on this detail was quoted when the question was asked. Record each detail as
+   a confirmation, a correction or an addition (steps 4 to 6), write the report
+   line (step 7), and go on with steps 8 and 9. A correction does not delete
+   the entry's sourced value: the patch puts the user's account beside it,
+   marked as personal experience.
+4. **The venue has no entry: Mode A, without the interview.** Confirm the
+   venue (step 1). Offer the OpenAlex scaffold as usual (step 2): it fills
+   structural facts and names their source, and it is not part of the user's
+   report. Skip steps 3 and 4 except for the report line. Then steps 5 to 7. An
+   entry with one report line and `*(pending)*` elsewhere is welcome. If the
+   check in step 6 fails only on a field that nobody has looked up, such as
+   "Last verified", leave the field pending and tell the user; do not fill it
+   in to pass the check.
+5. **Show the draft once more before you save it**, as "In the report" beside
+   "Your words", with every change since the first draft. The user confirms or
+   corrects it. Leave out what their manuscript says, the names of reviewers
+   and editors, and anything else that identifies another person.
+6. **Save and send as always**: [Output Persistence](#output-persistence-mandatory)
+   and [Sending without GitHub](#sending-without-github) apply unchanged,
+   with the explicit yes to the exact text shown.
+7. **More only if they offer it.** When the draft is settled you may say, once,
+   that the entry has other open questions they could answer. If they do not
+   take that up, finish.
 
 ## Conversational Rules
 

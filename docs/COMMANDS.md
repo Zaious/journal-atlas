@@ -27,6 +27,13 @@ recommended. Two kinds stay in the results with a warning: a venue that is
 **paused until a date**, and one that **may be dormant** (no recent issue was
 found, so confirm that it takes submissions).
 
+If you mention your own experience with a venue while asking (a submission, a
+review, a fee you were charged), the skill answers your question first. At the
+end it may ask, once, whether you would like that experience written up as a
+first-hand report. Say no, or just carry on, and it does not ask again. If you
+say yes, the report holds only what you said, and you see all of it before
+anything is sent.
+
 ### `journal-atlas-contribute`: The Contributor
 
 For when you have experience to share about a journal. You do not need a GitHub
