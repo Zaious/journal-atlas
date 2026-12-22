@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, or open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://onlinelibrary.wiley.com/page/journal/15405907/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,510 / GBP 3,000 / EUR 3,780 ([source](https://onlinelibrary.wiley.com/page/journal/15405907/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,510 / GBP 3,000 / EUR 3,780 ([source](https://onlinelibrary.wiley.com/page/journal/15405907/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 4,300 / GBP 2,860 / EUR 3,600 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned in the submission guidelines ([source](https://ajps.org/guidelines-for-manuscripts/), read 2026-12-22) |
 

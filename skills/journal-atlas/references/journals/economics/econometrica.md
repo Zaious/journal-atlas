@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: open access with a charge is optional ([source](https://onlinelibrary.wiley.com/page/journal/14680262/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 5,830 / GBP 4,380 / EUR 5,070 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680262/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 5,830 / GBP 4,380 / EUR 5,070 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680262/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 names this journal twice; its second sheet has USD 5,550 / GBP 4,170 / EUR 4,830 ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | USD 125, or USD 50 for student members; none for residents of low-income countries; the lower rates need all coauthors to qualify. Society membership is required as well. Non-refundable, also when rejected without review; invited resubmissions need only membership ([source](https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles), read 2026-12-22) |
 | **Page charge** | Half of the production cost per typeset page, on acceptance; no amount is stated; none for residents of low-income and lower-middle-income countries ([source](https://www.econometricsociety.org/publications/econometrica/information-authors/instructions-submitting-articles), read 2026-12-22) |
