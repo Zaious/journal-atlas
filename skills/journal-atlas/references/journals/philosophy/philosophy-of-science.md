@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1539-767X |
 | **Founded** | *(pending)* |
 | **URL** | https://www.cambridge.org/core/journals/philosophy-of-science |
-| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/philosophy-of-science/information/journal-policies/publishing-ethics |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -89,7 +89,7 @@
 ### Preprint Policy
 
 > AI-research note (not broken down per-stage): Allowed. Authors may deposit preprints on a personal website, in an institutional repository or in subject repositories such as PhilSci-Archive, including making them public before submission; this is not treated as duplicate publication; the accepted version may also be archived under green open access.
-> Source: https://philsci.org/editorial_policies.php
+> Source: https://web.archive.org/web/20260611030804/https://www.philsci.org/editorial_policies.php
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -193,7 +193,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://philsci.org/editorial_policies.php
+- https://web.archive.org/web/20260611030804/https://www.philsci.org/editorial_policies.php
 - https://scirev.org/journal/philosophy-of-science/
 - https://www.cambridge.org/core/journals/philosophy-of-science/information/journal-policies/publishing-ethics
 - https://www.cambridge.org/core/journals/philosophy-of-science/information/peer-review-information/review-process
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **Series ID** | ISBN 979-8-4007-2258-5 (KDD '26 proceedings, Vol. 1) ([source](https://dl.acm.org/doi/proceedings/10.1145/3770854), read 2026-12-19) |
 | **Founded** | 1995 |
 | **URL** | https://kdd.org/ |
-| **Author / Submission Guidelines** | https://kdd2026.kdd.org/call-for-papers/ |
+| **Author / Submission Guidelines** | https://kdd2027.kdd.org/research-track-call-for-papers/ |
 | **Society / Association** | ACM SIGKDD |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -269,3 +269,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

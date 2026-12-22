@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0739-7046 |
 | **ISSN (Online)** | 2153-3393 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.faithandphilosophy.com/index.php |
+| **URL** | https://www.pdcnet.org/faithphil |
 | **Author / Submission Guidelines** | https://place.asburyseminary.edu/faithandphilosophy/aimsandscope.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -250,3 +250,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, time to first decision and acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

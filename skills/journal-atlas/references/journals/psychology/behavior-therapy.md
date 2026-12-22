@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1878-1888 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.journals.elsevier.com/behavior-therapy |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Author / Submission Guidelines** | https://www.sciencedirect.com/journal/behavior-therapy/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -262,3 +262,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

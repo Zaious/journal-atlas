@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1538-1617 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://ndpr.nd.edu/archives.cfm |
+| **URL** | https://ndpr.nd.edu/ |
 | **Author / Submission Guidelines** | https://ndpr.nd.edu/for-reviewers/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -249,3 +249,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (article type (book reviews only), peer review, word limit, open access model, review deadline), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

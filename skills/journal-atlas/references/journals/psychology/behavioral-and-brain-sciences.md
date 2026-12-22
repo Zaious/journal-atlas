@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0140-525X |
 | **ISSN (Online)** | 1469-1825 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/action/displayJournal?jid=BBS |
+| **URL** | https://www.cambridge.org/core/journals/behavioral-and-brain-sciences |
 | **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -264,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

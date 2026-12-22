@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0269-9702 |
 | **ISSN (Online)** | 1467-8519 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-8519 |
+| **URL** | https://onlinelibrary.wiley.com/journal/14678519 |
 | **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/14678519/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/14678519/homepage/forauthors.html), read 2026-12-22) |
@@ -249,3 +249,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

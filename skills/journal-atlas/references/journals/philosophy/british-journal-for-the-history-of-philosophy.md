@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0960-8788 |
 | **ISSN (Online)** | 1469-3526 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.tandfonline.com/rbjh |
-| **Author / Submission Guidelines** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **URL** | https://www.tandfonline.com/journals/rbjh20 |
+| **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20 |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
@@ -251,3 +251,4 @@ Only a single Daily Nous reader comment is available as first-hand support, noti
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

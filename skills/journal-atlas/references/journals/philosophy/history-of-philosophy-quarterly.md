@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0740-0675 |
 | **ISSN (Online)** | 2152-1026 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.press.uillinois.edu/journals/hpq.html |
+| **URL** | https://www.press.uillinois.edu/journals/?id=hpq |
 | **Author / Submission Guidelines** | https://press-hpq.scholasticahq.com/for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, review duration, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1054-6863 |
 | **ISSN (Online)** | 1086-3249 |
 | **Founded** | *(pending)* |
-| **URL** | http://kiej.georgetown.edu/ |
-| **Author / Submission Guidelines** | https://kiej.georgetown.edu/announcements/ai-policy-added-to-kiej-submission-guidelines/ |
+| **URL** | https://kiej.georgetown.edu/ |
+| **Author / Submission Guidelines** | https://www.press.jhu.edu/journals/kennedy-institute-ethics-journal/author-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (average), abstract limit, open access model and APC (publisher-wide), time to first decision and acceptance rate (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

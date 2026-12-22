@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0034-6632 |
 | **ISSN (Online)** | 1549-4853 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.reviewofmetaphysics.org/index.php |
+| **URL** | https://www.reviewofmetaphysics.org/ |
 | **Author / Submission Guidelines** | https://reviewofmetaphysics.org/submissions/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -247,3 +247,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0305-0009 |
 | **ISSN (Online)** | 1469-7602 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/jcl |
+| **URL** | https://www.cambridge.org/core/journals/journal-of-child-language |
 | **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

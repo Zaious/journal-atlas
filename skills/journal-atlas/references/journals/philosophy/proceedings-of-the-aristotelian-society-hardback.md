@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1467-9264 |
 | **Founded** | *(pending)* |
 | **URL** | https://academic.oup.com/aristotelian/issue/3/1 |
-| **Author / Submission Guidelines** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
+| **Author / Submission Guidelines** | https://academic.oup.com/aristotelian/pages/General_Instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

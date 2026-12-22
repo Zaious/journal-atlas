@@ -20,7 +20,7 @@
 | **ISSN (Online)** | 1549-5469 |
 | **Founded** | 1995 |
 | **URL** | https://genome.cshlp.org/ |
-| **Author / Submission Guidelines** | https://genome.cshlp.org/site/misc/ifora.xhtml |
+| **Author / Submission Guidelines** | https://genome.cshlp.org/ifora |
 | **Society / Association** | Genome Society (informal community) |
 | **Editorial Board Location** | Cold Spring Harbor, NY, USA |
 
@@ -226,3 +226,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

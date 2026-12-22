@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1077-2626 |
 | **ISSN (Online)** | 1941-0506 |
 | **Founded** | *(pending)* |
-| **URL** | http://ieeexplore.ieee.org/servlet/opac?punumber=2945 |
-| **Author / Submission Guidelines** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
+| **URL** | https://www.computer.org/csdl/journal/tg |
+| **Author / Submission Guidelines** | https://www.computer.org/publications/author-resources |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -265,3 +265,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Added links to the new IEEE VIS and IEEE VR conference entries, whose papers are published here (batch 10). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

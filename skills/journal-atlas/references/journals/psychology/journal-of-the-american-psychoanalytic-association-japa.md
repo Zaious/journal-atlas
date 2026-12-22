@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0003-0651 |
 | **ISSN (Online)** | 1941-2460 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.sagepub.com/home/apa |
-| **Author / Submission Guidelines** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **URL** | https://journals.sagepub.com/home/apa |
+| **Author / Submission Guidelines** | https://journals.sagepub.com/author-instructions/APA |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -264,3 +264,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

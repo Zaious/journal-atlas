@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0021-9010 |
 | **ISSN (Online)** | 1939-1854 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/journals/apl/index.aspx |
+| **URL** | https://www.apa.org/pubs/journals/apl |
 | **Author Guidelines** | *(pending)* |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
@@ -226,7 +226,7 @@
 - https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai
 - https://www.fabiaoji.com/periodicalDetail?id=aabfacba25714686bc5143f9fb5cf949
 - https://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=11305
-- https://www.thejournaleditorscorner.com/social-impact-special-issue.html
+- https://web.archive.org/web/20260208082557/https://www.thejournaleditorscorner.com/social-impact-special-issue.html
 
 **Fields no evidence was found for:**
 - **positioning.accepts_now (broad topic trend beyond one special issue)**: Could not fetch a live 2024-2026 table of contents or full list of recent article titles; only the one confirmed special-issue CFP was located via search. General aims/scope text is stable/unchanged and not itself evidence of a topical shift.
@@ -283,3 +283,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |

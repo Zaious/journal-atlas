@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0003-066X |
 | **ISSN (Online)** | 1935-990X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/journals/amp/index.aspx |
+| **URL** | https://www.apa.org/pubs/journals/amp |
 | **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -267,3 +267,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

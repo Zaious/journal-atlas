@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0002-9556 |
 | **ISSN (Online)** | 1939-8298 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.press.uillinois.edu/journals/ajp.html |
-| **Author Guidelines** | *(pending)* |
+| **URL** | https://www.press.uillinois.edu/journals/?id=ajp |
+| **Author Guidelines** | https://press-ajp.scholasticahq.com/for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S206630335 |
@@ -275,3 +275,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

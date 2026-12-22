@@ -22,8 +22,8 @@
 | **ISSN (Print)** | 0033-3174 |
 | **ISSN (Online)** | 1534-7796 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.psychosomaticmedicine.org/ |
-| **Author / Submission Guidelines** | https://utsouthwestern.libguides.com/artificial-intelligence/ai-publishing-lww |
+| **URL** | https://www.ovid.com/jnls/bsam |
+| **Author / Submission Guidelines** | https://journals.lww.com/bsam/pages/informationforauthors.aspx |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -267,3 +267,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status recorded from the publisher/source page. Key submission facts from publisher pages (status (renamed 2025), open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; entry title without a working note. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

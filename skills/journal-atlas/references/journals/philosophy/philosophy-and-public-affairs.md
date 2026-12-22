@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0048-3915 |
 | **ISSN (Online)** | 1088-4963 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1088-4963 |
-| **Author / Submission Guidelines** | https://newsroom.wiley.com/press-releases/press-release-details/2025/Wiley-Releases-AI-Guidelines-for-Authors/default.aspx |
+| **URL** | https://onlinelibrary.wiley.com/journal/10884963 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -243,3 +243,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

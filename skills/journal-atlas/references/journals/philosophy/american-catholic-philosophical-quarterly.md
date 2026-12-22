@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1051-3558 |
 | **ISSN (Online)** | 2153-8441 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/acpq |
+| **URL** | https://www.pdcnet.org/acpq |
 | **Author / Submission Guidelines** | https://cas.stthomas.edu/_media-library/_documents/philosophy/acpq-article-submission-guidelines.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -250,3 +250,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (preferred length), abstract limit, open access model, time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

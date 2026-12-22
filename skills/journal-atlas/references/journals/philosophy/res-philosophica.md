@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 2168-9105 |
 | **ISSN (Online)** | 2168-9113 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/resphilosophica |
+| **URL** | https://www.pdcnet.org/resphilosophica |
 | **Author / Submission Guidelines** | https://resphilosophica.org/submissions/instructions/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -89,7 +89,7 @@
 ### Preprint Policy
 
 > AI-research note (not broken down per-stage): The main journal has no explicit preprint policy (not mentioned on the instructions page); but the sister section Res Phil Shorts explicitly states that preprints on PhilPapers or through any channel are not accepted (anything already publicly released is ineligible)
-> Source: https://resphilosophica.org/submissions/styled/
+> Source: https://web.archive.org/web/20250413114606/https://resphilosophica.org/submissions/styled/
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -246,3 +246,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |

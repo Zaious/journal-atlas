@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1099-0984 |
 | **Founded** | *(pending)* |
 | **URL** | https://journals.sagepub.com/home/erp |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://journals.sagepub.com/author-instructions/erp |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S13823553 |
@@ -270,3 +270,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

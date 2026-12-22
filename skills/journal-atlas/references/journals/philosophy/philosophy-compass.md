@@ -22,7 +22,7 @@
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/17479991 |
-| **Author / Submission Guidelines** | https://www.wiley.com/en-us/publish/book/resources/ai-guidelines/ |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/17479991/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **Series ID** | Papers are published in PACM HCI (Proceedings of the ACM on Human-Computer Interaction), CSCW track ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
 | **Founded** | 1986 |
 | **URL** | https://cscw.acm.org/ |
-| **Author / Submission Guidelines** | https://cscw.acm.org/2026/submission/papers.html |
+| **Author / Submission Guidelines** | https://cscw.acm.org/2026/papers.html |
 | **Society / Association** | ACM SIGCHI |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -274,3 +274,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-19 | Turned into a cross-reference (batch 10): the journal entry PACM HCI — CSCW (hci/acm-pacm-cscw) is the main entry. This page keeps the conference's deadlines and review cycle, rebuttal, dates and venue and links to the journal entry for review, acceptance, open access, AI policy and format; the review-cycle outcomes note stays in the journal entry, and the family-level text left in other cells is set pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1468-5914 |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/14685914 |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/14685914/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/forauthors.html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
@@ -250,3 +250,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

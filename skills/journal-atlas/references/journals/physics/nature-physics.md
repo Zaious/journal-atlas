@@ -20,7 +20,7 @@
 | **ISSN (Online)** | 1745-2481 |
 | **Founded** | 2005 |
 | **URL** | https://www.nature.com/nphys/ |
-| **Author / Submission Guidelines** | https://www.nature.com/nphys/for-authors/preparing-your-submission |
+| **Author / Submission Guidelines** | https://www.nature.com/nphys/submission-guidelines |
 | **Society / Association** | Nature Portfolio family |
 | **Editorial Board Location** | London, UK |
 
@@ -227,3 +227,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

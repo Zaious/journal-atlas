@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1747-5732 |
 | **ISSN (Online)** | 2396-8664 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
-| **Author / Submission Guidelines** | https://www.bps.org.uk/clinical-psychology-forum-cpf-reviewer-panel-and-editorial-board |
+| **URL** | https://explore.bps.org.uk/content/bpscpf |
+| **Author / Submission Guidelines** | https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -207,7 +207,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://cms.bps.org.uk/sites/default/files/2022-07/Clinical Psychology Forum - Guidelines for Contributors.pdf (word-limit facts via WebSearch snippet; PDF itself 403'd on direct fetch)
+- https://web.archive.org/web/20220803003318/https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf Psychology Forum - Guidelines for Contributors.pdf (word-limit facts via WebSearch snippet; PDF itself 403'd on direct fetch)
 - https://explore.bps.org.uk/content/bpscpf (WebSearch snippet, page 403'd on direct fetch)
 - https://explore.bps.org.uk/content/bpscpf:::1:::389:::local:::complete-issue.pdf (June 2025 issue 389 article titles via WebSearch snippet)
 - https://www.bps.org.uk/clinical-psychology-forum-cpf-reviewer-panel-and-editorial-board
@@ -263,3 +263,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit (reflective articles), open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |

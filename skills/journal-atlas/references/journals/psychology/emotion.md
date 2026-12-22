@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1528-3542 |
 | **ISSN (Online)** | 1931-1516 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/journals/emo/index.aspx |
-| **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
+| **URL** | https://www.apa.org/pubs/journals/emo |
+| **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/emo/submit |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -262,3 +262,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

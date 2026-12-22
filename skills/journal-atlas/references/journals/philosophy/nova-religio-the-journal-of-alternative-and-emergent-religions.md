@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1092-6690 |
 | **ISSN (Online)** | 1541-8480 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.ucpressjournals.com/journal.asp?j=nr |
+| **URL** | https://online.ucpress.edu/nr |
 | **Author / Submission Guidelines** | https://dhjhkxawhe8q4.cloudfront.net/penn-university-press/wp-content/uploads/sites/2/2026/03/17180726/NovaReligioStyleSheet-4March-bez.doc |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.pennpress.org/journals/journal/nova-religio/), read 2026-12-22) |
@@ -248,3 +248,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

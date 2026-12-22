@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1532-7752 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/journals/hjpa20 |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hjpa20 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S40137911 |
@@ -275,3 +275,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0022-5053 |
 | **ISSN (Online)** | 1538-4586 |
 | **Founded** | *(pending)* |
-| **URL** | http://philosophy.wisc.edu/jhp/ |
+| **URL** | https://www.press.jhu.edu/journals/journal-history-philosophy |
 | **Author / Submission Guidelines** | https://jhp.wisc.edu/instructions-english.html |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, French, German ([source](https://jhp.wisc.edu/instructions-english.html), read 2026-12-22) |
@@ -249,3 +249,4 @@ The Endoxa blog (2018 informal survey) gives JHP an overall editorial experience
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

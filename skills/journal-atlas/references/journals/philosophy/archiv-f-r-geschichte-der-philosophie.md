@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0003-9101 |
 | **ISSN (Online)** | 0943-3988 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.degruyter.com/view/j/agph |
-| **Author / Submission Guidelines** | https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence |
+| **URL** | https://www.degruyterbrill.com/journal/key/agph/html |
+| **Author / Submission Guidelines** | https://www.degruyterbrill.com/publication/journal_key/AGPH/downloadAsset/AGPH_AGPh_Instructions_for_Authors.pdf |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, German ([source](https://www.degruyterbrill.com/publication/journal_key/AGPH/downloadAsset/AGPH_AGPh_Instructions_for_Authors.pdf), read 2026-12-22) |
 | **English Share of Research Articles** | 56 of 57 (98%), 2024–2025, counted from the journal's own contents pages; vols 106–107, 'Articles' section; 1 in French, none in German ([source](https://www.degruyterbrill.com/journal/key/agph/107/1/html), read 2026-12-22) |
@@ -91,7 +91,7 @@
 ### Preprint Policy
 
 > AI-research note (not broken down per-stage): Authors may archive the submitted preprint version at any time; the accepted version may be self-archived after an embargo period (De Gruyter Brill general green-OA policy, not confirmed as AGPh-specific)
-> Source: https://www.degruyterbrill.com/publishing/services/fuer-journal-autoren/sharing-your-work/repository-policy
+> Source: https://www.degruyterbrill.com/publishing/for-authors/author-policies/repository-policy-journals
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -254,3 +254,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |

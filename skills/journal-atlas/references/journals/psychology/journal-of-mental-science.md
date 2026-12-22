@@ -26,7 +26,7 @@
 | **ISSN (Online)** | 2514-9946 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/past-title/journal-of-mental-science/all-issues/4F51B1E4B3F81774A5D21EE614CDFD45 |
-| **Author / Submission Guidelines** | *(pending)* |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -242,3 +242,4 @@
 | 2026-07-30 | Flagged as ceased: OpenAlex shows 0 publication(s) in the last 5 years (last active 1962). Entry retained for historical/fallback context but marked not-a-live-target; see scripts/spine/detect_defunct.py. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-18 | Status (renamed 1963) recorded from Cambridge Core pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

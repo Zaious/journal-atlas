@@ -25,8 +25,8 @@
 | **ISSN (Print)** | 0955-6036 |
 | **ISSN (Online)** | 1472-1473 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
-| **Author / Submission Guidelines** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **URL** | https://www.cambridge.org/core/journals/bjpsych-bulletin |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/bjpsych-bulletin/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (renamed BJPsych Bulletin, 2015) recorded from a Cambridge Core editorial. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

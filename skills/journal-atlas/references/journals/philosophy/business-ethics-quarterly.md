@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1052-150X |
 | **ISSN (Online)** | 2153-3326 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/BEQ |
-| **Author / Submission Guidelines** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **URL** | https://www.cambridge.org/core/journals/business-ethics-quarterly |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -194,7 +194,7 @@ A single recent SciRev review reflects a negative experience: one reviewer's rep
 
 **Sources cited across this entry:**
 - https://scirev.org/journal/business-ethics-quarterly/
-- https://www.cambridge.org/core/journals/business-ethics-quarterly/announcements/call-for-papers/normativity-in-business-ethics-and-beyond
+- https://web.archive.org/web/20250403052538/https://www.cambridge.org/core/journals/business-ethics-quarterly/announcements/call-for-papers/normativity-in-business-ethics-and-beyond
 - https://www.cambridge.org/core/journals/business-ethics-quarterly/information/author-instructions
 - https://www.cambridge.org/core/journals/business-ethics-quarterly/latest-issue
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
@@ -247,3 +247,4 @@ A single recent SciRev review reflects a negative experience: one reviewer's rep
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |

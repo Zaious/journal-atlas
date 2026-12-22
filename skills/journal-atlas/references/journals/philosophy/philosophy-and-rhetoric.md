@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0031-8213 |
 | **ISSN (Online)** | 1527-2079 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.psupress.org/journals/jnls_pr.html |
-| **Author / Submission Guidelines** | https://www.pennpress.org/about/for-authors/policy-on-the-use-of-artificial-intelligence/ |
+| **URL** | https://www.psupress.org/journals/jnls_pr.html |
+| **Author / Submission Guidelines** | https://www.psupress.org/Journals/SubmissionGuidelines/PhilosophyRhetoric.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -247,3 +247,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

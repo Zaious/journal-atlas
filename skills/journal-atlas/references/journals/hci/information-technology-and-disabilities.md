@@ -26,8 +26,8 @@
 | **ISSN (Print)** | 1073-5127 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://people.rit.edu/easi/itd.htm |
-| **Author / Submission Guidelines** | http://itd.athenpro.org/ (WebSearch cached snippet only, page itself unreachable 2026-07-13) |
+| **URL** | http://itd.athenpro.org/ |
+| **Author / Submission Guidelines** | http://itd.athenpro.org/guidelines.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -255,3 +255,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (no issue after March 2014) recorded from the journal's own site. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

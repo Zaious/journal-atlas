@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0037-802X |
 | **ISSN (Online)** | 2154-123X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/soctheory |
-| **Author / Submission Guidelines** | https://en.wikipedia.org/wiki/Social_Theory_and_Practice |
+| **URL** | https://www.pdcnet.org/soctheory |
+| **Author / Submission Guidelines** | https://www.pdcnet.org/soctheory/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -246,3 +246,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, review duration, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

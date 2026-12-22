@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0022-5363 |
 | **ISSN (Online)** | 1573-0492 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springer.com/philosophy/journal/10790 |
+| **URL** | https://link.springer.com/journal/10790 |
 | **Author / Submission Guidelines** | https://www.springernature.com/gp/policies/editorial-policies |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://link.springer.com/journal/10790/submission-guidelines), read 2026-12-22) |
@@ -249,3 +249,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

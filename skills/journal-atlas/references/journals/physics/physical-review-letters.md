@@ -21,7 +21,7 @@
 | **ISSN (Online)** | 1079-7114 |
 | **Founded** | *(pending)* |
 | **URL** | https://journals.aps.org/prl |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://journals.aps.org/prl/authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S24807848 |
@@ -251,3 +251,4 @@ PRL has a reputation for thorough review from expert referees — third-party (c
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

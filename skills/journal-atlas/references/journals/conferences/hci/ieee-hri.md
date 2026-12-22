@@ -21,7 +21,7 @@
 | **Series ID** | ISBN 979-8-4007-2128-1 (HRI '26 proceedings) ([source](https://dl.acm.org/doi/proceedings/10.1145/3757279), read 2026-12-19) |
 | **Founded** | 2006 |
 | **URL** | https://humanrobotinteraction.org/ |
-| **Author / Submission Guidelines** | https://humanrobotinteraction.org/2026/call-for-papers/ |
+| **Author / Submission Guidelines** | https://humanrobotinteraction.org/2027/full-papers/ |
 | **Society / Association** | IEEE RAS + ACM SIGCHI |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -271,3 +271,4 @@
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

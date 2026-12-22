@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0003-6390 |
 | **ISSN (Online)** | 2156-7093 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.degruyter.com/view/j/apeiron |
-| **Author / Submission Guidelines** | https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence |
+| **URL** | https://www.degruyterbrill.com/journal/key/apeiron/html |
+| **Author / Submission Guidelines** | https://www.degruyterbrill.com/publication/journal_key/APEIRON/downloadAsset/APEIRON_APEIRON_Style_Sheet.pdf |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.degruyterbrill.com/journal/key/apeiron/html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
@@ -90,7 +90,7 @@
 ### Preprint Policy
 
 > AI-research note (not broken down per-stage): Allowed: the submitted version (submitted preprint) may be self-archived at any time (self-archive); the accepted version (accepted peer-reviewed version) may be self-archived only after an embargo period. This is the Repository Policy at the Apeiron/De Gruyter journal level, not a generic publisher page.
-> Source: https://www.degruyter.com/publishing/services/rights-and-permissions/repository-policy-for-journal-publications
+> Source: https://www.degruyterbrill.com/publishing/for-authors/author-policies/repository-policy-journals
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -241,3 +241,4 @@ The scholar Diego Machuca noted in a comment on the Endoxa blog that Apeiron's r
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1740-4681 |
 | **ISSN (Online)** | 1745-5243 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.brill.com/jmp |
+| **URL** | https://brill.com/view/journals/jmp/jmp-overview.xml |
 | **Author / Submission Guidelines** | https://brill.com/page/509467 ; https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence?lang=en |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/JMP.pdf), read 2026-12-22) |
@@ -197,7 +197,7 @@
 - Brill overview page aims & scope (via WebSearch snippet, 403 blocked direct fetch) — https://brill.com/view/journals/jmp/jmp-overview.xml
 - SciRev journal page (0 reviews submitted; only 'decision time immediate rejection: 7 days' is populated, all other fields n/a) — https://scirev.org/journal/journal-of-moral-philosophy/
 - https://brill.com/page/509467 ; https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence?lang=en
-- researcher.life journal metrics (article count, indexing) — https://researcher.life/journal/journal-of-moral-philosophy/16330
+- researcher.life journal metrics (article count, indexing) — https://web.archive.org/web/20260711141608/https://researcher.life/journal/journal-of-moral-philosophy/16330
 - thephilosophypaperboy.com journal listing (article-title level, 2025 issues) — https://www.thephilosophypaperboy.com/journal/320
 
 **Fields deliberately left blank, and why:**
@@ -250,3 +250,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |

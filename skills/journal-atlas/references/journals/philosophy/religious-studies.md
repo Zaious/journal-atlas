@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0034-4125 |
 | **ISSN (Online)** | 1469-901X |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/action/displayJournal?jid=RES |
+| **URL** | https://www.cambridge.org/core/journals/religious-studies |
 | **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/religious-studies/information/author-instructions/preparing-your-materials |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.cambridge.org/core/journals/religious-studies/information/author-instructions/preparing-your-materials), read 2026-12-22) |
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

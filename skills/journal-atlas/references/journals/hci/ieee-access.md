@@ -21,7 +21,7 @@
 | **ISSN (Online)** | 2169-3536 ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6287639), read 2026-12-18) |
 | **Founded** | *(pending)* |
 | **URL** | https://ieeeaccess.ieee.org/ |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://ieeeaccess.ieee.org/authors/submission-guidelines/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S2485537415 |
@@ -276,3 +276,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

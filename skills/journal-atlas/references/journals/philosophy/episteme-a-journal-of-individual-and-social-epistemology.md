@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1750-0117 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.cambridge.org/core/journals/episteme |
-| **Author / Submission Guidelines** | https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/episteme/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
@@ -254,3 +254,4 @@
 | 2026-12-17 | Revision per Claude review on PR #26: Paper 24 exclusion reason corrected — not 'index-only' (index-only rows are counted elsewhere), but its title extends Paper 06's, so it is probably the same manuscript | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

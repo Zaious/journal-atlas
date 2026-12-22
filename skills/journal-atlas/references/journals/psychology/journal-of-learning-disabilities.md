@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0022-2194 |
 | **ISSN (Online)** | 1538-4780 |
 | **Founded** | *(pending)* |
-| **URL** | http://ldx.sagepub.com/ |
-| **Author / Submission Guidelines** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **URL** | https://journals.sagepub.com/home/ldx |
+| **Author / Submission Guidelines** | https://journals.sagepub.com/author-instructions/LDX |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -264,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC/decision time/acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

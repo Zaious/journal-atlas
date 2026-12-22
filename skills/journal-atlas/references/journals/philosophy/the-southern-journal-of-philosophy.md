@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0038-4283 |
 | **ISSN (Online)** | 2041-6962 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.wiley.com/bw/journal.asp?ref=SJP |
+| **URL** | https://onlinelibrary.wiley.com/journal/20416962 |
 | **Author / Submission Guidelines** | https://libguides.iou.edu.gm/c.php?g=1482669&p=11061033 (secondary summary of Wiley publisher-wide policy); https://onlinelibrary.wiley.com/page/journal/20416962/homepage/forauthors.html (journal author guidelines, no AI-specific clause found) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -247,3 +247,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; an editor's characterisation by name removed, the reported fact kept; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1872-6909 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/design-studies |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://www.sciencedirect.com/journal/design-studies/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S152445846 |
@@ -266,3 +266,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

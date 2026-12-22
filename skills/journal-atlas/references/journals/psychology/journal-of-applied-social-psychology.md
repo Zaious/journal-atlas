@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0021-9029 |
 | **ISSN (Online)** | 1559-1816 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1559-1816 |
-| **Author Guidelines** | *(pending)* |
+| **URL** | https://onlinelibrary.wiley.com/journal/15591816 |
+| **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S161350934 |
@@ -270,3 +270,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

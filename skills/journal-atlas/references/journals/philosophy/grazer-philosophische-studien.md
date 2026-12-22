@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0165-9227 |
 | **ISSN (Online)** | 1875-6735 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.rodopi.nl/senj.asp?SerieId=gps |
+| **URL** | https://brill.com/view/journals/gps/gps-overview.xml |
 | **Author / Submission Guidelines** | https://brill.com/page/509467 |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, German ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/GPS.pdf), read 2026-12-22) |
@@ -247,3 +247,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

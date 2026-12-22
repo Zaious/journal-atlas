@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0094-5323 |
 | **ISSN (Online)** | 2153-7917 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/augstudies |
+| **URL** | https://www.pdcnet.org/augstudies |
 | **Author / Submission Guidelines** | https://www.pdcnet.org/augstudies/Augustinian-Studies |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -247,3 +247,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

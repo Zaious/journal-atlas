@@ -24,9 +24,9 @@
 | **ISSN (Print)** | 0091-0627 |
 | **ISSN (Online)** | 1573-2835 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springer.com/10802 |
+| **URL** | https://link.springer.com/journal/10802 |
 | **Title history** | Research on Child and Adolescent Psychopathology is the title on the Springer journal page, which describes the journal as "previously known as the Journal of Abnormal Child Psychology" ([source](https://link.springer.com/journal/10802), read 2026-12-18) |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://link.springer.com/journal/10802/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S58220144 |
@@ -275,3 +275,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

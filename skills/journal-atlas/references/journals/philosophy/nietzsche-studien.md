@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0342-1422 |
 | **ISSN (Online)** | 1613-0790 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
-| **Author / Submission Guidelines** | https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence |
+| **URL** | https://www.degruyterbrill.com/journal/key/niet/html |
+| **Author / Submission Guidelines** | https://www.degruyterbrill.com/publication/journal_key/NIET/downloadAsset/NIET_Nietzsche-Studien%20Style%20Sheet.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -240,3 +240,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, review duration, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

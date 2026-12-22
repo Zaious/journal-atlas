@@ -25,8 +25,8 @@
 | **ISSN (Print)** | 0026-8402 |
 | **ISSN (Online)** | 2164-0726 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/schoolman |
-| **Author / Submission Guidelines** | https://en.wikipedia.org/wiki/Res_Philosophica |
+| **URL** | https://www.pdcnet.org/schoolman |
+| **Author / Submission Guidelines** | https://www.pdcnet.org/resphilosophica/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -250,3 +250,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (now Res Philosophica) recorded from the publisher pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

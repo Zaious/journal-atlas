@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1572-8749 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.springer.com/journal/11245 |
-| **Author / Submission Guidelines** | https://www.springernature.com/gp/authors/generative-ai-policy |
+| **Author / Submission Guidelines** | https://link.springer.com/journal/11245/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -89,7 +89,7 @@
 ### Preprint Policy
 
 > AI-research note (not broken down per-stage): Not confirmed journal-specific; Springer Nature's group-wide self-archiving policy generally permits posting a preprint (pre-refereeing) at any time and the accepted manuscript to personal website/institutional repository after embargo. No Topoi-specific preprint statement was located (submission-guidelines page could not be fetched directly).
-> Source: https://www.springer.com/gp/open-access/publication-policies/self-archiving-policy
+> Source: https://support.springernature.com/en/support/solutions/articles/6000257341-self-archiving
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -220,7 +220,7 @@ Evidence for this score: one substantial editorial read in full (Paglieri, "Refl
 - https://link.springer.com/journal/11245/collections
 - https://scirev.org/journal/topoi/ (fetched: all handling-time fields 'n/a', 0 reviews submitted)
 - https://www.ablesci.com/journal/detail?id=Db8Vzp (average review period / acceptance rate fields blank)
-- https://www.springernature.com/gp/authors/generative-ai-policy
+- https://link.springer.com/journal/11245/submission-guidelines
 
 **Fields deliberately left blank, and why:**
 - **experiential.review_time_months**: SciRev shows 0 submitted reviews for Topoi (all fields n/a); Chinese aggregator sites (letpub, ablesci, fabiaoji) have journal pages but zero crowd-submitted data points; no Reddit or muchong.com threads found. No first-hand public source exists. (As of 2026-07-13; superseded by the APA Journal Survey n=5 update of 2026-12-16 below.)
@@ -277,3 +277,4 @@ Evidence for this score: one substantial editorial read in full (Paglieri, "Refl
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 12 rows — the 2015 plagiarism editorial read in full, the single-topic-issue aims statement, and 10 open special issues); updated ### AI Policy (journal page silent, publisher policy only; unresolved publisher-level copy-editing inconsistency recorded, no journal-level conflict claimed) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Review fix on PR #24: the submission-guidelines page carries the Springer template (copy editing need not be declared), so the AI policy is no longer recorded as silent; Has-policy label aligned with the other Springer entries and the journal-vs-publisher copy-editing conflict marked unresolved | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |

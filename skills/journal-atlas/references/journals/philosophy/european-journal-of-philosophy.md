@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0966-8373 |
 | **ISSN (Online)** | 1468-0378 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1468-0378 |
-| **Author / Submission Guidelines** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
+| **URL** | https://onlinelibrary.wiley.com/journal/14680378 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/14680378/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -251,3 +251,4 @@ The only specific, attributable first-hand account comes from a reader letter on
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

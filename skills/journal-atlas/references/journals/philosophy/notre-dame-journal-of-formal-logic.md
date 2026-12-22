@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1939-0726 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.dukeupress.edu/Notre-Dame-Journal-of-Formal-Logic/ |
-| **Author / Submission Guidelines** | https://dukeupress.edu/journals/journal-authors-editors/ethics-statement-for-journals |
+| **Author / Submission Guidelines** | https://ndjfl.nd.edu/for-authors/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

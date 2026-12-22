@@ -26,7 +26,7 @@
 | **ISSN (Online)** | 2153-909X |
 | **Founded** | *(pending)* |
 | **URL** | https://www.pdcnet.org/newscholas |
-| **Author / Submission Guidelines** | *(pending)* |
+| **Author / Submission Guidelines** | https://www.pdcnet.org/newscholas/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -247,3 +247,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 0/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (continued as American Catholic Philosophical Quarterly since 1990) recorded from the publisher page. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

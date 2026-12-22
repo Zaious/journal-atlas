@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0031-8868 |
 | **ISSN (Online)** | 1568-5284 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
-| **Author / Submission Guidelines** | https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence ; https://brill.com/page/509467 |
+| **URL** | https://brill.com/view/journals/phro/phro-overview.xml |
+| **Author / Submission Guidelines** | https://brill.com/fileasset/downloads_products/Author_Instructions/PHRO.pdf |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, French, German, Italian ([source](https://brill.com/view/journals/phro/phro-overview.xml), read 2026-12-22) |
 | **English Share of Research Articles** | 29 of 29 (100%), 2024–2025, counted from the journal's own contents pages; vols 69–70, book notes left out ([source](https://brill.com/view/journals/phro/phro-overview.xml), read 2026-12-22) |
@@ -251,3 +251,4 @@ No first-hand narrative source found. Only available data point: Endoxa.blog 201
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1875-953X |
 | **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/entertainment-computing |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://www.sciencedirect.com/journal/entertainment-computing/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S185496201 |
@@ -269,3 +269,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

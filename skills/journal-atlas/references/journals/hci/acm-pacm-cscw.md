@@ -20,7 +20,7 @@
 | **ISSN (Online)** | 2573-0142 |
 | **Founded** | 2017 |
 | **URL** | https://dl.acm.org/journal/pacmhci |
-| **Author / Submission Guidelines** | https://cscw.acm.org/2025/index.php/submissions/ |
+| **Author / Submission Guidelines** | https://cscw.acm.org/2025/index.php/submit-papers/ |
 | **Society / Association** | ACM SIGCHI / SIGMOD |
 | **Editorial Board Location** | International (rotating editors) |
 
@@ -271,3 +271,4 @@
 | 2026-12-19 | Acceptance rate re-cited to the CSCW 2026 final-decisions blog post (was a third-party page); added the CSCW 2026 review-cycle outcomes note under Metrics (batch 7, shared with conferences/hci/acm-cscw). | AI-assisted (maintainer-directed) |
 | 2026-12-19 | Main entry for CSCW: the conference entry (conferences/hci/acm-cscw) is now a cross-reference to this one; added links to it and to the new MobileHCI entry (batch 10). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

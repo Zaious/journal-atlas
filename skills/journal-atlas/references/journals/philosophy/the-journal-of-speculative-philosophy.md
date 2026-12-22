@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1527-9383 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.psupress.org/journals/jnls_jsp.html |
-| **Author / Submission Guidelines** | *(pending)* |
+| **Author / Submission Guidelines** | https://www.psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -247,3 +247,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model (publisher-wide), time to final decision, AI policy (publisher-wide); journal URL updated to the publisher page), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

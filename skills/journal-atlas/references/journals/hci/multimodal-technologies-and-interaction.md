@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 2414-4088 ([source](https://www.mdpi.com/journal/mti/about), read 2026-12-18) |
 | **Founded** | *(pending)* |
 | **URL** | https://www.mdpi.com/journal/mti |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://www.mdpi.com/journal/mti/instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | CH |
 | **OpenAlex ID** | https://openalex.org/S4210226272 |
@@ -269,3 +269,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

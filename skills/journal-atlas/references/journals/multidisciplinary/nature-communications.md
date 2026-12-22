@@ -21,7 +21,7 @@
 | **ISSN (Online)** | 2041-1723 ([source](https://portal.issn.org/resource/ISSN/2041-1723), read 2026-12-19) |
 | **Founded** | *(pending)* |
 | **URL** | https://www.nature.com/ncomms |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://www.nature.com/ncomms/submit |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S64187185 |
@@ -231,3 +231,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

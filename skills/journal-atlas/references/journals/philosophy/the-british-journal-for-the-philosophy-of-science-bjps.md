@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1464-3537 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.journals.uchicago.edu/toc/bjps/current |
-| **Author / Submission Guidelines** | https://www.thebsps.org/faq/faq-authors/ |
+| **Author / Submission Guidelines** | https://www.journals.uchicago.edu/journals/bjps/instruct |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -248,3 +248,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; publisher corrected (it is no longer Oxford); rows that described the old publisher's rules set to pending; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

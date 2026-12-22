@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1879-0453 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.journals.elsevier.com/infant-behavior-and-development |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
+| **Author / Submission Guidelines** | https://www.sciencedirect.com/journal/infant-behavior-and-development/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

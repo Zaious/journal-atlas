@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0956-7976 |
 | **ISSN (Online)** | 1467-9280 |
 | **Founded** | *(pending)* |
-| **URL** | http://pss.sagepub.com/ |
+| **URL** | https://journals.sagepub.com/home/pss |
 | **Author / Submission Guidelines** | https://www.psychologicalscience.org/publications/psychological_science/ps-submissions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -262,3 +262,4 @@ Only SciRev aggregate ratings are available as support (not narrative): review r
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 4/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

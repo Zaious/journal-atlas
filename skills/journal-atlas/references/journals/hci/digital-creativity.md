@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1744-3806 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/ndcr20/current |
-| **Author / Submission Guidelines** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ndcr20 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -267,3 +267,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC, time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1075-2730 |
 | **ISSN (Online)** | 1557-9700 |
 | **Founded** | *(pending)* |
-| **URL** | http://psychservices.psychiatryonline.org/ |
+| **URL** | https://psychiatryonline.org/journal/ps |
 | **Author / Submission Guidelines** | https://psychiatryonline.org/ps/ps_ifora (page fetch blocked 403; facts triangulated via WebSearch snippets of this same page, plus general APA Publishing generative-AI policy referenced across APA journals) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -265,3 +265,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

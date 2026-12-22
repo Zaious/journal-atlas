@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1939-8999 |
 | **Founded** | *(pending)* |
 | **URL** | https://journals.sagepub.com/home/spq |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://journals.sagepub.com/author-instructions/SPQ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S131591925 |
@@ -272,3 +272,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0272-1716 |
 | **ISSN (Online)** | 1558-1756 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.computer.org/cga |
-| **Author / Submission Guidelines** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
+| **URL** | https://www.computer.org/csdl/magazine/cg |
+| **Author / Submission Guidelines** | https://www.computer.org/publications/author-resources/peer-review/magazines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -267,3 +267,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

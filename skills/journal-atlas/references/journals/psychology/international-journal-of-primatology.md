@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0164-0291 |
 | **ISSN (Online)** | 1573-8604 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springer.com/life+sciences/journal/10764 |
+| **URL** | https://link.springer.com/journal/10764 |
 | **Author / Submission Guidelines** | https://www.springernature.com/gp/policies/editorial-policies |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -264,3 +264,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

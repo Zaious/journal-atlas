@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0031-8116 |
 | **ISSN (Online)** | 1573-0883 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://link.springer.com/journal/11098 |
 | **Author / Submission Guidelines** | https://link.springer.com/journal/11098/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -89,7 +89,7 @@
 ### Preprint Policy
 
 > AI-research note (not broken down per-stage): Allowed. Under Springer Nature's general policy, preprints may be posted before or after submission and are not treated as duplicate publication; but the preprint DOI and licence terms must be disclosed at submission or during review.
-> Source: https://support.springer.com/en/support/solutions/articles/6000258807-preprints
+> Source: https://support.springernature.com/en/support/solutions/articles/6000258807-preprints
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -249,3 +249,4 @@ The Philosophers' Cocoon blog (2025-05) has two anonymous comments: one says tha
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |

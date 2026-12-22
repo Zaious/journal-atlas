@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0035-2942 |
 | **ISSN (Online)** | 2105-2964 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://shs.cairn.info/revue-francaise-de-psychanalyse |
 | **Author / Submission Guidelines** | https://shs.cairn.info/journal-revue-francaise-de-psychanalyse?lang=en&tab=a-propos ; https://www.rfpsy.fr/presentation/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (length limit (characters), abstract limit, open access model (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

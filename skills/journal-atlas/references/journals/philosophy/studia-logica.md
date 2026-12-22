@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1572-8730 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.springer.com/journal/11225 |
-| **Author / Submission Guidelines** | https://www.springer.com/de/editorial-policies/artificial-intelligence--ai-/25428500 |
+| **Author / Submission Guidelines** | https://link.springer.com/journal/11225/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://link.springer.com/journal/11225/submission-guidelines), read 2026-12-18) |
 | **Editorial Board Location** | *(pending)* |
@@ -260,3 +260,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

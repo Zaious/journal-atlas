@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1615-5297 |
 | **Founded** | *(pending)* |
 | **URL** | https://link.springer.com/journal/10209 |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://link.springer.com/journal/10209/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | DE |
 | **OpenAlex ID** | https://openalex.org/S30338973 |
@@ -214,7 +214,7 @@
 - https://www.ablesci.com/journal/detail?id=p1amap (同一批網友經驗數據的鏡像)
 - https://www.ifabiao.com/sci/16155289/ (聚合站二手審稿週期數字)
 - https://www.scirev.org/journal/universal-access-in-the-information-society/ (0篇網友評論，全部n/a)
-- https://www.springernature.com/gp/researchers/ai-policy (publisher-wide policy; not journal-specific page found)
+- https://link.springer.com/journal/10209/submission-guidelines (publisher-wide policy; not journal-specific page found)
 
 **Fields no evidence was found for:**
 - **ai_policy (journal-specific)**: 找不到本刊(UAIS)自訂的AI政策頁，僅能引用Springer Nature出版社層級通用政策做外推，非本刊逐字確認
@@ -272,3 +272,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |

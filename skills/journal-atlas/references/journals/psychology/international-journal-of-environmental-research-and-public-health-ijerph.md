@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1660-4601 |
 | **ISSN (Online)** | 1661-7827 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.mdpi.com/journal/ijerph/ |
+| **URL** | https://www.mdpi.com/journal/ijerph |
 | **Author / Submission Guidelines** | https://www.mdpi.com/about/announcements/5687 (via cross-source summary; direct fetch 403'd) and https://libguides.iou.edu.gm/c.php?g=1482669&p=11059956 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -265,3 +265,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

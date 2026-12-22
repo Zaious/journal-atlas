@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0004-8402 |
 | **ISSN (Online)** | 1471-6828 ([Crossref](https://api.crossref.org/journals/1471-6828), read 2026-12-22) |
 | **Founded** | *(pending)* |
-| **URL** | http://www.aap.org.au/AJP |
+| **URL** | https://www.tandfonline.com/journals/rajp20 |
 | **Author / Submission Guidelines** | https://aap.org.au/submissions |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://aap.org.au/submissions), read 2026-12-22) |
@@ -252,3 +252,4 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; an editor's characterisation by name removed, the reported fact kept; online ISSN corrected (the old number fails its check digit); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

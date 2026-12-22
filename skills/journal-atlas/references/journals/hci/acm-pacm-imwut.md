@@ -20,7 +20,7 @@
 | **ISSN (Online)** | 2474-9567 |
 | **Founded** | 2017 |
 | **URL** | https://dl.acm.org/journal/imwut |
-| **Author / Submission Guidelines** | https://www.ubicomp.org/ubicomp-iswc-2025/index.php/submissions-imwut/ |
+| **Author / Submission Guidelines** | https://dl.acm.org/journal/imwut/author-guidelines |
 | **Society / Association** | ACM SIGCHI / SIGMOBILE |
 | **Editorial Board Location** | International (rotating editors) |
 
@@ -264,3 +264,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-19 | Added a link to the new UbiComp/ISWC conference entry, whose main-track papers are published here (batch 10). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

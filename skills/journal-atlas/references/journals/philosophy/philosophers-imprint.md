@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1533-628X |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://www.philosophersimprint.org/ |
+| **URL** | https://journals.publishing.umich.edu/phimp/ |
 | **Author / Submission Guidelines** | https://journals.publishing.umich.edu/phimp/submissions/ (indexed text retrieved via search cache; direct fetch blocked by Anubis bot-check) |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, French ([source](https://journals.publishing.umich.edu/phimp/submissions/), read 2026-12-22; primarily English) |
@@ -249,3 +249,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

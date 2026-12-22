@@ -41,7 +41,7 @@
 | **CiteScore** | 4.4 for 2025, as displayed by the publisher on its journal page (live page https://www.tandfonline.com/journals/rbje20/about-this-journal, read in a real browser on 2026-11-24; the Wayback copy of 2026-10-17 showed the same). SNIP 1.361 and SJR 0.645 (2025) are printed there too, and annual usage of 272K downloads/views; Scopus itself was not read. The impact factor and quartiles printed on the page are not recorded here by policy | 2025 (per page) |
 | **Acceptance Rate** | 5%, publisher-reported, on both the live page (https://www.tandfonline.com/journals/rbje20/about-this-journal, read in a real browser on 2026-11-24) and the archived page of 2026-10-17 (https://web.archive.org/web/20261017141114/http://www.tandfonline.com/action/aboutThisJournal?journalCode=rbje20): articles accepted in the previous calendar year as a share of all papers with a final decision; the archived page states the usage and acceptance data are updated each February | 2026-11-24 |
 | **Desk Rejection Rate** | Blank. The archived page gives no desk-rejection share; SciRev lists no reviews for this journal (https://scirev.org/reviews/british-journal-of-educational-studies/) | 2026-11-23 |
-| **Quartile (by field)** | Not stated (JCR paywalled; SJR not read). The spine carries a third-party CAS-zone entry "3 [197/840]" (Chinese Academy of Sciences partition via a GitHub dataset, https://raw.githubusercontent.com/hitfyd/ShowJCR/master/); not independently checked | 2026-07-13 |
+| **Quartile (by field)** | Not stated (JCR paywalled; SJR not read). The spine carries a third-party CAS-zone entry "3 [197/840]" (Chinese Academy of Sciences partition via a GitHub dataset, https://github.com/hitfyd/ShowJCR); not independently checked | 2026-07-13 |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.56 (OpenAlex; proxy, not JCR) | 2026-12-15 |
 | **i10-index** | 1264 | 2026-12-15|
 | **Total Works** | 5330 (OpenAlex, all years and work types); Crossref lists 6,022 DOIs (https://api.crossref.org/journals/0007-1005) | 2026-12-16 / 2026-11-23 |
@@ -327,3 +327,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

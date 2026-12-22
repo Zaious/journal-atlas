@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0026-1068 |
 | **ISSN (Online)** | 1467-9973 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-9973 |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf (fetch blocked, HTTP 402 — content triangulated via secondary summaries: https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/wiley-ai-guidelines and https://www.aicerts.ai/news/academic-ethics-wileys-new-ai-peer-review-rules/) |
+| **URL** | https://onlinelibrary.wiley.com/journal/14679973 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/14679973/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -249,3 +249,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

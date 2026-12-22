@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1040-3590 |
 | **ISSN (Online)** | 1939-134X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/journals/pas/ |
-| **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
+| **URL** | https://www.apa.org/pubs/journals/pas |
+| **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/pas/submit |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

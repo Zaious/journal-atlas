@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0033-3204 |
 | **ISSN (Online)** | 1939-1536 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/journals/pst/index.aspx |
+| **URL** | https://www.apa.org/pubs/journals/pst |
 | **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract limit (third-party), open access model, APC, rejection rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; entry title without a working note; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

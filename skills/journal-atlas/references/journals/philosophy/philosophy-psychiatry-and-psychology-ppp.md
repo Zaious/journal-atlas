@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1086-3303 |
 | **Founded** | 1994 (Project MUSE lists coverage from "Vol. 1 (1994)", https://muse.jhu.edu/journal/164, retrieved 2026-11-23) |
 | **URL** | https://www.press.jhu.edu/journals/philosophy-psychiatry-psychology |
-| **Author / Submission Guidelines** | Author Guidelines are on the Hopkins Press journal page above (read via Wayback snapshot of 2026-10-16 because the live page returned HTTP 403 to automated fetch; policies may have changed since). The earlier URL in this field (a JHU Press generative-AI PDF) is publisher-wide: https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf |
+| **Author / Submission Guidelines** | https://www.press.jhu.edu/journals/philosophy-psychiatry-psychology/author-guidelines |
 | **Society / Association** | Association for the Advancement of Philosophy and Psychiatry (AAPP); the journal is its official publication (Hopkins Press page, snapshot 2026-10-16; https://inpponline.com/publications/ppp/, retrieved 2026-11-23) |
 | **Editorial Board Location** | Editor-in-Chief Werdie van Staden, University of Pretoria, South Africa; board spans 15 countries, largest USA and UK (Hopkins Press page, snapshot 2026-10-16; own count, see Reviewer Pool Characteristics) |
 
@@ -321,3 +321,4 @@ Counts of records mentioning each topic in titles/abstracts among the 139 with a
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

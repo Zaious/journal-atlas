@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0004-802X |
 | **ISSN (Online)** | 2792-4254 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://www.pdcnet.org/augustinus |
 | **Author / Submission Guidelines** | https://dialnet.unirioja.es/servlet/revista?codigo=6281 |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, Italian, German, French, Portuguese, Spanish ([source](https://www.pdcnet.org/augustinus/Submission-Guidelines), read 2026-12-18) |
@@ -251,3 +251,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

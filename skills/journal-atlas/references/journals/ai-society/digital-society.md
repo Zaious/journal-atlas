@@ -19,7 +19,7 @@
 | **ISSN (Print)** | 2731-4650 |
 | **ISSN (Online)** | 2731-4669 |
 | **Founded** | *(pending)* |
-| **URL** |  |
+| **URL** | https://link.springer.com/journal/44206 |
 | **Author Guidelines** | https://link.springer.com/journal/44206/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
@@ -253,3 +253,4 @@
 | 2026-12-15 | Filled peer review, AI policy, preprint, APC, article types and word limits from the journal's Springer pages (read 2026-12-15). Remaining rows untouched | AI-assisted (maintainer-directed) |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

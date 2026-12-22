@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0065-7638 |
 | **ISSN (Online)** | 2153-7925 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://www.pdcnet.org/acpaproc |
 | **Author / Submission Guidelines** | https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -246,3 +246,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract limit (call for papers), open access model, decision date), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

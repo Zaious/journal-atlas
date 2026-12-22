@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1873-7811 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.journals.elsevier.com/clinical-psychology-review |
-| **Author Guidelines** | *(pending)* |
+| **Author Guidelines** | https://www.sciencedirect.com/journal/clinical-psychology-review/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S4632444 |
@@ -221,7 +221,7 @@
 - http://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=11340 (LetPub, score 8.8/10 from 50 raters, no free-text experience)
 - https://manusights.com/blog/clinical-psychology-review-submission-guide (third-party SEO/consulting blog, not first-hand or official scope page — could not access official ScienceDirect Aims & Scope directly, HTTP 403)
 - https://scirev.org/journal/clinical-psychology-review/ (SciRev, n=3 reviews)
-- https://www.elsevier.com/about/policies-and-standards/the-use-of-ai-and-ai-assisted-technologies-in-writing-for-elsevier
+- https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals
 - https://zhuanlan.zhihu.com/p/2045498522552856909 (知乎 general listicle mentioning ~4-5 month cycle, not a first-hand submission account)
 
 **Fields no evidence was found for:**
@@ -276,3 +276,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |

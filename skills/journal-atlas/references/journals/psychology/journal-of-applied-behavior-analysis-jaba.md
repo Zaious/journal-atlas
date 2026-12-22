@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0021-8855 |
 | **ISSN (Online)** | 1938-3703 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1938-3703 |
+| **URL** | https://onlinelibrary.wiley.com/journal/19383703 |
 | **Author / Submission Guidelines** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ (403 on direct fetch, corroborated via WebSearch summaries) and https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html (JABA author guidelines page, 402 on direct fetch) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

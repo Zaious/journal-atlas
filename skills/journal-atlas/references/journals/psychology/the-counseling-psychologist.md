@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0011-0000 |
 | **ISSN (Online)** | 1552-3861 |
 | **Founded** | *(pending)* |
-| **URL** | http://tcp.sagepub.com/ |
-| **Author / Submission Guidelines** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **URL** | https://journals.sagepub.com/home/tcp |
+| **Author / Submission Guidelines** | https://journals.sagepub.com/author-instructions/TCP |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review (corrected to double-anonymized), length limit, abstract limit, open access model, APC/decision time/acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

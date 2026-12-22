@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0019-0365 |
 | **ISSN (Online)** | 2153-8077 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/ipq |
-| **Author / Submission Guidelines** | *(pending)* |
+| **URL** | https://www.pdcnet.org/ipq |
+| **Author / Submission Guidelines** | https://www.pdcnet.org/ipq/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -248,3 +248,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, time to first decision and acceptance rate (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

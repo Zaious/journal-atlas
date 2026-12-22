@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1573-7780 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.springer.com/journal/10902 |
-| **Author / Submission Guidelines** | https://www.springernature.com/gp/editorial-policies/ai |
+| **Author / Submission Guidelines** | https://link.springer.com/journal/10902/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -84,7 +84,7 @@
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 4 |
 | **Summary** | Springer Nature's company-wide standard AI policy applies (not a clause specific to this journal): LLMs may not be listed as authors; LLM use in research must be recorded in Methods (or a suitable alternative section); pure "AI-assisted copy editing" (improving readability/grammar/spelling) need not be declared; AI-generated images may not be published; reviewers may not upload manuscripts to generative AI tools; zero tolerance for deliberate and non-transparent misuse. Use is allowed but on condition of "disclosure/documentation", so gate=conditional, leniency=4. |
-| **Source URL** | https://www.springernature.com/gp/editorial-policies/ai |
+| **Source URL** | https://link.springer.com/journal/10902/submission-guidelines |
 
 ### Preprint Policy
 
@@ -211,7 +211,7 @@ Review difficulty rated 3.8/5.0 (on the hard side), review report quality 3.1/5.
 - LetPub(5 條投稿經驗存在但內文未擷取,指標數據): http://letpub.com.cn/index.php?journalid=11504&page=journalapp&view=detail
 - SciRev(9 則評論,數值:6.8 月首輪/11.6 月接受/31 天即拒/1.9 輪/2.4 份報告/難度3.8/品質3.1/整體3.4): https://scirev.org/journal/journal-of-happiness-studies/
 - aims&scope: https://link.springer.com/journal/10902/aims-and-scope
-- https://www.springernature.com/gp/editorial-policies/ai
+- https://link.springer.com/journal/10902/submission-guidelines
 - special issue CFP『Well-Being and Happiness in the Global South』: https://link.springer.com/collections/cdgecddghj
 - volumes/issues 近期文章: https://link.springer.com/journal/10902/volumes-and-issues
 - 中文彙整(經濟學稿 4 輪/15 月、寫作嚴): https://sci.justscience.cn/details.html?sci=1&id=2654
@@ -265,3 +265,4 @@ Review difficulty rated 3.8/5.0 (on the hard side), review report quality 3.1/5.
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 4/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |

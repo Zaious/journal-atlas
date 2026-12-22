@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0306-6800 |
 | **ISSN (Online)** | 1473-4257 |
 | **Founded** | *(pending)* |
-| **URL** | http://jme.bmj.com/ |
-| **Author / Submission Guidelines** | https://authors.bmj.com/policies/ai-use/ |
+| **URL** | https://jme.bmj.com/ |
+| **Author / Submission Guidelines** | https://jme.bmj.com/pages/authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -246,3 +246,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

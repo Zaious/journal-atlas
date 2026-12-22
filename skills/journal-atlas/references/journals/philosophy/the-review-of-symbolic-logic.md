@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1755-0203 |
 | **ISSN (Online)** | 1755-0211 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/RSL |
-| **Author / Submission Guidelines** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **URL** | https://www.cambridge.org/core/journals/review-of-symbolic-logic |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/review-of-symbolic-logic/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -246,3 +246,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

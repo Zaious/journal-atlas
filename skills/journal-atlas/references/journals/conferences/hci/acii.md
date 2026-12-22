@@ -21,7 +21,7 @@
 | **Series ID** | ISBN 979-8-3195-2147-7 (ACII 2026 workshops and demos volume, not the main proceedings) — third-party (dblp index) ([source](https://dblp.org/db/conf/acii/index.html), read 2026-12-19) |
 | **Founded** | 2005 |
 | **URL** | https://acii-conf.net/ |
-| **Author / Submission Guidelines** | *(see annual CFP)* |
+| **Author / Submission Guidelines** | https://acii-conf.net/2027/index.php/submission-guidelines/ |
 | **Society / Association** | Association for the Advancement of Affective Computing (AAAC) |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -267,3 +267,4 @@
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Soft Metadata adapted from ACM SIGACCESS / IEEE-affiliated accessibility & affective-computing conference family conventions. | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

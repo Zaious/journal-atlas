@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0031-9384 |
 | **ISSN (Online)** | 1873-507X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.journals.elsevier.com/physiology-and-behavior/ |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier ; https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals ; https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process |
+| **URL** | https://www.sciencedirect.com/journal/physiology-and-behavior |
+| **Author / Submission Guidelines** | https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -264,3 +264,4 @@ Chinese communities (journalship, zhihu, letpub title summaries) repeatedly desc
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

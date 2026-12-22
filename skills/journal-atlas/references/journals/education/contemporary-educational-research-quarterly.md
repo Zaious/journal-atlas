@@ -18,7 +18,7 @@
 | **ISSN (Print)** | 1814-4810 ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b634005a), read 2026-12-21) |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://contemporary.cere.ntnu.edu.tw |
+| **URL** | http://contemporary.cere.ntnu.edu.tw/ |
 | **Author Guidelines** | http://contemporary.cere.ntnu.edu.tw/node/34 |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | Chinese, English ([source](http://contemporary.cere.ntnu.edu.tw/node/34), read 2026-12-21) |
@@ -220,3 +220,4 @@
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

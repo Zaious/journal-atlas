@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0004-0002 |
 | **ISSN (Online)** | 1573-2800 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springer.com/public+health/journal/10508 |
+| **URL** | https://link.springer.com/journal/10508 |
 | **Author / Submission Guidelines** | https://link.springer.com/article/10.1007/s10508-025-03257-5 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -208,7 +208,7 @@ Only a single recent SciRev review mentions that the interaction with the editor
 
 **Sources cited across this entry:**
 - https://link.springer.com/article/10.1007/s10508-025-03257-5
-- https://link.springer.com/journal/10508/updates/27497494?error=cookies_not_supported
+- https://web.archive.org/web/20251205135143/https://link.springer.com/journal/10508/updates/27497494
 - https://link.springer.com/journal/10508?error=cookies_not_supported
 - https://scirev.org/journal/archives-of-sexual-behavior/
 
@@ -261,3 +261,4 @@ Only a single recent SciRev review mentions that the interaction with the editor
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |

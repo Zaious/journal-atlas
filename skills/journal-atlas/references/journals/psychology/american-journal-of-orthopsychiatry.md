@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0002-9432 |
 | **ISSN (Online)** | 1939-0025 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/journals/ort |
+| **URL** | https://www.apa.org/pubs/journals/ort |
 | **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

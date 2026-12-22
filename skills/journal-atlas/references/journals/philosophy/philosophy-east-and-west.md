@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0031-8221 |
 | **ISSN (Online)** | 1529-1898 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.uhpress.hawaii.edu/journals/pew/ |
+| **URL** | https://uhpress.hawaii.edu/title/pew/ |
 | **Author / Submission Guidelines** | https://uhpress.hawaii.edu/title/pew/ |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.uhpress.hawaii.edu/title/pew/), read 2026-12-18; a contribution written in another language needs the original and an English translation) |
@@ -248,3 +248,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (preferred length), open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0163-4275 |
 | **ISSN (Online)** | 2153-7895 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/enviroethics |
+| **URL** | https://www.pdcnet.org/enviroethics |
 | **Author / Submission Guidelines** | https://www.pdcnet.org/enviroethics/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -247,3 +247,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

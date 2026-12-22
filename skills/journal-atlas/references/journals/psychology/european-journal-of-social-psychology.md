@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0046-2772 |
 | **ISSN (Online)** | 1099-0992 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1099-0992 |
-| **Author Guidelines** | *(pending)* |
+| **URL** | https://onlinelibrary.wiley.com/journal/10990992 |
+| **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S10288104 |
@@ -268,3 +268,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

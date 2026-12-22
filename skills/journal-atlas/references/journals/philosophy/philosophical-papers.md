@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1996-8523 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/rppa20/current |
-| **Author / Submission Guidelines** | https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/tandf-ai-guidelines |
+| **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20 |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) |
 | **Editorial Board Location** | *(pending)* |
@@ -252,3 +252,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit (third-party), open access model, APC, time to first decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

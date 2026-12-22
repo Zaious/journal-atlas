@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 2348-5396 |
 | **ISSN (Online)** | 2349-3429 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.ijip.in |
+| **URL** | https://ijip.in/ |
 | **Author / Submission Guidelines** | https://ijip.in/submission-criteria/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (third-party), abstract limit, decision timeline, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

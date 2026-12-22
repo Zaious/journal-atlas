@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1943-5886 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.cambridge.org/core/journals/journal-of-symbolic-logic |
-| **Author / Submission Guidelines** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/journal-of-symbolic-logic/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -192,7 +192,7 @@
 
 **Sources cited across this entry:**
 - Reddit r/AskAcademia — WebSearch與site:reddit.com查詢均無相關討論串
-- https://aslonline.org/journals/the-journal-of-symbolic-logic/ (aims & scope)
+- https://web.archive.org/web/20261122025749/https://aslonline.org/journals/the-journal-of-symbolic-logic/ (aims & scope)
 - https://muchong.com/bbs/journal.php?view=detail&jid=5232 — 僅一則2012年連結至維基百科的貼文，無審稿經驗分享
 - https://scirev.org/journal/journal-of-symbolic-logic/ — 0則使用者評論，所有指標顯示n/a
 - https://www.cambridge.org/core/journals/journal-of-symbolic-logic/latest-issue (Vol 91 Issue 2, June 2026 實際文章標題)
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, review time (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |

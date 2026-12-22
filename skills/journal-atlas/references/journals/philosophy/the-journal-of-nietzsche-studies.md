@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0968-8005 |
 | **ISSN (Online)** | 1538-4594 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.hunter.cuny.edu/jns/ |
-| **Author / Submission Guidelines** | https://www.psupress.org/journals/jnls_ethics_policies.html |
+| **URL** | https://www.psupress.org/journals/jnls_nietzsche.html |
+| **Author / Submission Guidelines** | https://www.psupress.org/journals/jnls_nietzsche.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -251,3 +251,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model (publisher-wide), time to decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
