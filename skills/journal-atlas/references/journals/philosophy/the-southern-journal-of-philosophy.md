@@ -39,9 +39,9 @@
 | **h-index** | 66 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.78 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Multiple independent first-hand author reports on Daily Nous (Jan 2024 'Notably Good Experiences with Philosophy Journals' thread) describe SJP favorably: one author was rejected but received the decision '2 months to the day' after submission with helpful comments from 2 reviewers; another received an R&R decision and reported the editor (Remy Debes) personally helped sharpen prose and honored the original reviewer assignment even after a ~6-month author-side delay; a third lists SJP among journals giving 'helpful, quick feedback' even on rejections, calling it 'an amazing bright spot in our profession.' Of revised/conditional submissions in the APA Survey (n=26), 76.92% were ultimately accepted. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Multiple independent first-hand author reports on Daily Nous (Jan 2024 'Notably Good Experiences with Philosophy Journals' thread) describe SJP favorably: one author was rejected but received the decision '2 months to the day' after submission with helpful comments from 2 reviewers; another received an R&R decision and reported editorial help with the prose and that the original reviewers were kept even after a ~6-month author-side delay; a third lists SJP among journals giving 'helpful, quick feedback' even on rejections, calling it 'an amazing bright spot in our profession.' Of revised/conditional submissions in the APA Survey (n=26), 76.92% were ultimately accepted. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | Not separately broken out from full rejections. APA Survey initial-verdict breakdown (n=99): reject 69.70%, R&R 21.21%, conditional accept 7.07%, outright accept 2.02%. Wiley's own official 'Acceptance Rate' metric (all stages combined) = 12%. These are two different metrics (initial-verdict-reject vs final-acceptance-rate) and are not directly comparable — presented separately rather than merged. | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [62/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [62/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 無法直接讀取 Wiley 官方 AI 政策原文頁(403/402),但期刊本身的 Author Guidelines 頁面完全未提及 AI/生成式 AI 字樣——SJP 未制定期刊專屬政策,適用 Wiley 出版社統一政策。二手來源(圖書館 LibGuide)摘要該政策:允許 AI 輔助語言潤飾、結構建議、文獻分類、程式碼協助,但須在 Methods/Acknowledgments 揭露工具名稱與用途;禁止 AI 列名作者、禁止用 AI 生成或竄改研究數據/圖表、禁止未經查證的 AI 生成內容(摘要/結果/結論)。屬「有條件允許+強制揭露」,故 gate=conditional、leniency=3(非全禁,非完全開放)。這是出版社層級政策,非 SJP 期刊層級首次驗證,故 signal_quality 偏低。 |
+| **Summary** | The original text of Wiley's official AI policy page could not be read directly (403/402), but the journal's own Author Guidelines page makes no mention at all of AI/generative AI; SJP has not set a journal-specific policy, and Wiley's uniform publisher policy applies. A secondhand source (a library LibGuide) summarizes that policy: AI assistance is allowed for language polishing, structural suggestions, literature sorting and coding help, but the tool name and purpose must be disclosed in Methods/Acknowledgments; AI may not be listed as an author, using AI to generate or alter research data/figures is prohibited, and unverified AI-generated content (abstract/results/conclusions) is prohibited. This is "conditionally allowed + mandatory disclosure", so gate=conditional, leniency=3 (not a total ban, not fully open). This is a publisher-level policy, not one verified first-hand at the SJP journal level, so signal_quality is on the low side. |
 | **Source URL** | https://libguides.iou.edu.gm/c.php?g=1482669&p=11061033 (secondary summary of Wiley publisher-wide policy); https://onlinelibrary.wiley.com/page/journal/20416962/homepage/forauthors.html (journal author guidelines, no AI-specific clause found) |
 
 ### Preprint Policy
@@ -137,7 +137,7 @@
 | Political Philosophy and Ethics | 278 |
 | Pragmatism in Philosophy and Education | 259 |
 | Theology and Philosophy of Evil | 213 |
-| Philosophy and History of Science | 172 |
+| Philosophy of Biology and Scientific Explanation | 172 |
 | Phenomenology and Existential Philosophy | 166 |
 | Medieval Philosophy and Theology | 164 |
 
@@ -246,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; an editor's characterisation by name removed, the reported fact kept; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

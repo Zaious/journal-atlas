@@ -9,21 +9,23 @@
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
+> **Publication status:** Not open to submissions — articles are written by invitation of the Editorial Committee ([source](https://www.annualreviews.org/page/authors/editorial-policies), read 2026-12-18).
+
 ---
 
 ## Identity
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Annual Reviews |
 | **ISSN (Print)** | 0066-4308 |
 | **ISSN (Online)** | 1545-2085 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | http://www.annualreviews.org/journal/psych |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S90670110 |
 
@@ -35,13 +37,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 446 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 28.63 | 2026-12-16 |
 | **i10-index** | 1415 | 2026-12-16 |
 | **Total Works** | 1703 | 2026-12-16 |
@@ -50,18 +52,18 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 401 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 28 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -99,7 +101,7 @@
 |--------|--------|
 | **Model** | Open access through Subscribe to Open (S2O) since 2023 (publisher-wide) ([source](https://www.annualreviews.org/page/authors/editorial-policies), read 2026-12-18) |
 | **APC (if OA chosen)** | None: open access publication without article charges under S2O ([source](https://www.annualreviews.org/s2o_supplement), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No single limit: each article has a length assigned by the editors in the letter of invitation — third-party host of the publisher's author handbook (revised March 2018) ([source](https://crossfield.ku.edu/8901_2019A/readings/AnnRev_AuthorHandbook.pdf), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 150 words maximum — third-party host of the publisher's author handbook (revised March 2018) ([source](https://crossfield.ku.edu/8901_2019A/readings/AnnRev_AuthorHandbook.pdf), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S90670110,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 139.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Emotions and Moral Behavior | 196 |
-| Cultural Differences and Values | 181 |
-| Cognitive Abilities and Testing | 140 |
-| Social and Intergroup Psychology | 108 |
-| Child and Animal Learning Development | 103 |
-| Child and Adolescent Psychosocial and Emotional Development | 96 |
-| Memory and Neural Mechanisms | 94 |
-| Early Childhood Education and Development | 84 |
-| Mental Health Research Topics | 83 |
-| Neural and Behavioral Psychology Studies | 73 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 8 | 8 of 139 |
+| Decision-Making and Behavioral Economics | 6 | 6 of 139 |
+| Memory Processes and Influences | 5 | 5 of 139 |
+| Behavioral Health and Interventions | 5 | 5 of 139 |
+| Psychology of Moral and Emotional Judgment | 5 | 5 of 139 |
+| Neural and Behavioral Psychology Studies | 4 | 4 of 139 |
+| Attachment and Relationship Dynamics | 4 | 4 of 139 |
+| Cultural Differences and Values | 4 | 4 of 139 |
+| Visual perception and processing mechanisms | 3 | 3 of 139 |
+| Mindfulness and Compassion Interventions | 3 | 3 of 139 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -158,7 +160,7 @@
 | **Cross-cultural friendliness** | *(pending)* |
 | **Non-Western epistemology openness** | *(pending)* |
 | **Diversity topic receptiveness** | *(pending)* |
-| **Dominant theoretical tradition** | Broad psychology synthesis across subfields — emotions/moral (196 articles), cultural differences (181), cognitive abilities (140), social psychology (108), child/animal learning (103) per OpenAlex |
+| **Dominant theoretical tradition** | Broad psychology synthesis across subfields — emotions/moral (196), cultural differences (181), cognitive abilities (140), social psychology (108), child/animal learning (103) per OpenAlex (topic counts over all years, not recent articles) |
 
 ### Framing Requirements
 
@@ -277,3 +279,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |

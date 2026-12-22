@@ -17,11 +17,11 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | Wiley |
+| **Publisher** | Oxford University Press, for the Society for Research in Child Development ([source](https://academic.oup.com/chidev), read 2026-12-22); earlier Wiley |
 | **ISSN (Print)** | 0009-3920 |
 | **ISSN (Online)** | 1467-8624 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-8624 |
+| **URL** | https://academic.oup.com/chidev |
 | **Author / Submission Guidelines** | https://www.srcd.org/publications/journals/srcd-generative-artificial-intelligence-ai-policy |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +39,9 @@
 | **h-index** | 549 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.32 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 顯示「% immediately rejected last year」欄位為 n/a(編輯未揭露)。SRCD 官方頁面文字提及桌拒(desk rejection)是常見結果之一,Associate Editors 有權對不具競爭力的稿件桌拒,但未提供比例數字。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | SciRev shows the "% immediately rejected last year" field as n/a (not disclosed by the editors). Text on the official SRCD page mentions that desk rejection is one of the common outcomes and that Associate Editors have the right to desk reject uncompetitive manuscripts, but gives no proportion. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [37/657] (心理学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [37/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(7 reviews, query-time 2026-07): 第一輪評審平均 3.2 個月;總處理時間(至接受)平均 6.4 個月。中文論壇(LetPub/知乎綜合說法)描述審稿週期約 3-9 個月不等,但未附具體個案投稿經歷(LetPub 該期刊經驗分享欄位為空,僅有「共1條」佔位但無實際內容)。SRCD 官方宣稱目標為 60 天內做出決定,與 SciRev 實測數據(3.2個月≈96天)有落差,故不採信官方宣稱數字作為經驗事實。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 6.4 months in total (SciRev, n=7). Detail: SciRev (7 reviews, query-time 2026-07): first-round review averages 3.2 months; total handling time (to acceptance) averages 6.4 months. Chinese forums (combined accounts from LetPub/知乎) describe a review cycle ranging from about 3-9 months, but attach no specific individual submission experiences (LetPub's experience-sharing field for this journal is empty, with only a "共1条" (1 entry in total) placeholder and no actual content). SRCD officially states a target of making a decision within 60 days, which differs from the SciRev measured data (3.2 months ≈ 96 days), so the official figure is not taken as empirical fact. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | SRCD 政策(適用於旗下所有期刊含 Child Development,非期刊專屬但為出版單位官方政策)。作者可用生成式 AI 起草文稿、生成圖像、協助非母語英語寫作,但須在 methods/materials 揭露使用方式,並將完整 AI 輸出作為補充材料提交;作者對 AI 產生的錯誤、偏見或不實負全責。AI 不得列為作者(依循 COPE)。審稿人被明文禁止在同行評審中使用 AI 工具(保密與著作權考量)。拼字/文法檢查、文獻管理、抄襲檢測工具豁免揭露。政策每年檢討。 |
+| **Summary** | SRCD policy (applies to all its journals including Child Development; not journal-specific but the official policy of the publishing body). Authors may use generative AI to draft text, generate images and assist non-native English writing, but must disclose how it was used in methods/materials and submit the complete AI output as supplementary material; authors are fully responsible for errors, bias or falsehoods produced by AI. AI may not be listed as an author (following COPE). Reviewers are explicitly prohibited from using AI tools in peer review (confidentiality and copyright). Spelling/grammar checks, reference management and plagiarism detection tools are exempt from disclosure. The policy is reviewed annually. |
 | **Source URL** | https://www.srcd.org/publications/journals/srcd-generative-artificial-intelligence-ai-policy |
 
 ### Preprint Policy
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 旗艦期刊(SRCD),刊登 empirical articles, brief reports, registered reports, commentaries, reviews,涵蓋兒童發展全領域研究(認知、社會情緒、語言、神經發展等),強調全球化與方法多元。近期(2025-2026)徵稿方向包括:COVID-19 對兒童發展軌跡長期影響特刊(僅收 empirical 量化/質性/混合方法,不收文獻回顧或概念性論文,歡迎 brief reports 與 multi-data papers)、以及「From Lab to Life: 拓展早期兒童發展研究影響力」特刊(著重研究成果的實務落地與影響力擴散)。
+**Current positioning (what the journal accepts now):** Flagship journal (SRCD), publishing empirical articles, brief reports, registered reports, commentaries and reviews, covering research across the whole field of child development (cognitive, socioemotional, language, neurodevelopment, etc.), stressing globalisation and methodological diversity. Recent (2025-2026) call directions include: a special issue on the long-term effects of COVID-19 on children's developmental trajectories (empirical quantitative/qualitative/mixed methods only, no literature reviews or conceptual papers; brief reports and multi-data papers welcome), and a special issue "From Lab to Life: expanding the impact of early child development research" (emphasising putting research findings into practice and spreading their impact).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative, qualitative, mixed methods, longitudinal, cross-sectional, registered reports, brief reports, multi-data papers
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投特刊需先送 Letter of Intent(信函意向書)獲邀請後才能投全文;COVID特刊明確排除純文獻回顧/概念性論文。
+- **Framing requirement noted by AI research:** To submit to a special issue, a Letter of Intent must be sent first, and the full text may be submitted only after an invitation; the COVID special issue explicitly excludes pure literature reviews/conceptual papers.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -260,3 +260,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; publisher corrected (Oxford University Press, before that Wiley). | @Zaious (AI-assisted) |

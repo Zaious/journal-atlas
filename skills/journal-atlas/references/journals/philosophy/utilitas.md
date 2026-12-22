@@ -4,10 +4,12 @@
 
 # Utilitas
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+> **Publication status:** Not open to submissions — the journal has paused new submissions between editorial teams, in a notice of 30 June 2026 that gives no reopening date ([source](https://www.cambridge.org/core/journals/utilitas), read 2026-12-22).
 
 ---
 
@@ -39,9 +41,9 @@
 | **h-index** | 63 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.50 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 無法量化。唯一背景訊號:哲學期刊普遍拒稿率極高(常態<10%,見Daily Nous「Insanely Low Acceptance Rates of Philosophy Journals」),但此為產業通論非Utilitas專屬數字,不可套用為期刊具體數值。另有2026-06-30 Daily Nous報導證實Utilitas近年投稿量上升、審稿積壓嚴重、正暫停收件——這是唯一具體、期刊專屬的第一手時效訊號,建議寫入positioning而非虛構的量化acceptance number。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Cannot be quantified. The only background signal: rejection rates at philosophy journals are generally very high (typically <10%, see Daily Nous "Insanely Low Acceptance Rates of Philosophy Journals"), but this is a general statement about the field, not a figure specific to Utilitas, and should not be applied as a concrete value for the journal. In addition, a 2026-06-30 Daily Nous report confirms that Utilitas submissions have risen in recent years, the review backlog is severe, and it is suspending intake; this is the only concrete, journal-specific first-hand time-sensitive signal, and it is recommended to write it into positioning rather than a made-up quantitative acceptance number. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [51/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [51/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,12 +85,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | publisher層級(Cambridge University Press)政策,非Utilitas期刊專屬頁面。事實:AI/LLM不得列為作者;使用生成式AI須在稿件末尾、參考文獻前加註「Declaration of Generative AI and AI-assisted technologies in the writing process」聲明;使用不得違反原創性/抄襲政策,作者對內容準確性負全責。Utilitas期刊本身的author-instructions頁與peer-review-information頁均未提及AI政策,故判定為套用CUP出版社通用規範,非期刊客製化規則。 |
+| **Summary** | Publisher-level (Cambridge University Press) policy, not a Utilitas journal-specific page. Facts: AI/LLMs may not be listed as authors; use of generative AI requires a "Declaration of Generative AI and AI-assisted technologies in the writing process" statement at the end of the manuscript, before the references; use must not violate originality/plagiarism policy, and authors are responsible for the accuracy of the content. Neither Utilitas's own author-instructions page nor its peer-review-information page mentions an AI policy, so it is judged that CUP's general publisher rules apply, not journal-customised rules. |
 | **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許——CUP的green open access/preprint政策適用於旗下期刊(含Utilitas):作者可於任何線上典藏庫、任何時間、任何授權條款下發布preprint。此為CUP通用政策頁,非Utilitas專屬確認頁。
+> AI-research note (not broken down per-stage): Allowed; CUP's green open access/preprint policy applies to its journals (including Utilitas): authors may post a preprint in any online repository, at any time and under any licence terms. This is a CUP general policy page, not a Utilitas-specific confirmation page.
 > Source: https://www.cambridge.org/core/services/open-research/preprint-policy
 
 | Stage | Allowed? | Notes |
@@ -124,22 +126,18 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S197192246,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 137.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophical Ethics and Theory | 445 |
-| Political Philosophy and Ethics | 423 |
-| Free Will and Agency | 318 |
-| Political Theory and Influence | 186 |
-| War, Ethics, and Justification | 136 |
-| Psychology of Moral and Emotional Judgment | 124 |
-| Epistemology, Ethics, and Metaphysics | 120 |
-| Diverse Scientific and Economic Studies | 113 |
-| American Constitutional Law and Politics | 107 |
-| Ethics in medical practice | 94 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 81 | 81 of 137 |
+| Political Philosophy and Ethics | 13 | 13 of 137 |
+| Political Theory and Influence | 10 | 10 of 137 |
+| Environmental Philosophy and Ethics | 3 | 3 of 137 |
+| Ethics and bioethics in healthcare | 3 | 3 of 137 |
+| Publishing and Scholarly Communication | 2 | 2 of 137 |
 
 ### Orientation
 
@@ -149,9 +147,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 重要現況:Utilitas於2026-06-30宣布暫停新投稿(pausing submissions),因編輯團隊交接期間累積審稿積壓(backlog);原編輯Christopher Woodard(Nottingham)卸任,CUP正招募新編輯。暫停無明確結束日期。此為投稿決策的關鍵時效性事實。
+**Current positioning (what the journal accepts now):** Important current status: on 2026-06-30 Utilitas announced it was pausing new submissions (pausing submissions) because a review backlog built up during the editorial team handover; the former editor Christopher Woodard (Nottingham) has stepped down and CUP is recruiting a new editor. The pause has no definite end date. This is a key time-sensitive fact for submission decisions.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 分析哲學論證與概念分析 (analytical philosophical argumentation / conceptual analysis), 效益主義/後果論傳統的歷史與理論發展 (utilitarian/consequentialist thought, incl. Mill studies), 長期主義與未來倫理 (longtermism, population ethics, existential risk) — 2025-2026近期高頻主題, 跨學科倫理應用:政治理論、法理學、經濟學、知識史 (interdisciplinary: political theory, jurisprudence, economics, intellectual history), 書評與批判性書評 (book reviews, critical notices)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytical philosophical argumentation and conceptual analysis (analytical philosophical argumentation / conceptual analysis), history and theoretical development of the utilitarian/consequentialist tradition (utilitarian/consequentialist thought, incl. Mill studies), longtermism and future ethics (longtermism, population ethics, existential risk); a frequent recent topic in 2025-2026, interdisciplinary applications of ethics: political theory, jurisprudence, economics, intellectual history (interdisciplinary: political theory, jurisprudence, economics, intellectual history), book reviews and critical reviews (book reviews, critical notices)
 
 ---
 
@@ -167,7 +165,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 官方author-instructions頁明文:「優先考慮落在效益主義/後果論傳統之內、或與之對話的投稿」(submissions that fall within or engage with the consequentialist tradition in moral and political thought)。字數上限10,000字(含註),超過8,000字須達更高標準;Replies上限4,500字。
+- **Framing requirement noted by AI research:** The official author-instructions page states explicitly: priority is given to "submissions that fall within or engage with the consequentialist tradition in moral and political thought". The word limit is 10,000 words (including notes), and submissions over 8,000 words must meet a higher standard; the limit for Replies is 4,500 words.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -248,3 +246,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |

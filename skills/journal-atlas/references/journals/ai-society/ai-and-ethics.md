@@ -62,7 +62,7 @@
 |--------|--------|
 | **Schedule** | Continuous online publication with article numbers; the homepage of archive 2026-09-10 lists articles numbered 501 to 505 published on 7 to 9 September 2026. |
 | **Articles per year (approx.)** | Crossref journal-article records by first-online year: 2021 92; 2022 125; 2023 141; 2024 244; 2025 289; 2026 to 20 Nov 591 (total 1,482). Output more than doubled between 2023 and 2025 and 2026 is already double 2025. |
-| **Special issues?** | Yes: topical collections run alongside regular submissions. The homepage (archive 2026-09-10) lists two open calls: one on participatory AI co-design (deadline 7 October 2026) and one on AI ethics for children and adolescents (deadline 30 November 2026). Guest editors handle those papers and assign at least two referees; the Editors-in-Chief make the final decision (submission guidelines, archive 2025-12-05). |
+| **Special issues?** | Yes: topical collections run alongside regular submissions. The homepage (archive 2026-09-10) listed two calls, both with a passed deadline: one on participatory AI co-design (7 October 2026) and one on AI ethics for children and adolescents (30 November 2026). Guest editors handle those papers and assign at least two referees; the Editors-in-Chief make the final decision (submission guidelines, archive 2025-12-05). |
 
 ---
 
@@ -219,7 +219,7 @@
 | Gender | High | 35 of 684 (5.1%); the homepage overview lists "discrimination and unfairness with respect to race and gender" as examples of harm (archive 2026-09-10). |
 | Race / ethnicity / indigenous | High | 17 of 684 (2.5%); same overview sentence. |
 | Disability | Low | 5 of 684 (0.7%); no editorial statement found. |
-| Children and adolescents | High | 12 of 684 (1.8%); an open topical collection on AI ethics for children and adolescents closes 30 November 2026 (homepage, archive 2026-09-10). |
+| Children and adolescents | High | 12 of 684 (1.8%); a topical collection on AI ethics for children and adolescents closed on 30 November 2026 (homepage, archive 2026-09-10). |
 | Healthcare and bioethics | High | 107 of 684 (15.6%); a named topic on the aims page. |
 | Surveillance, privacy, data ethics | High | 93 of 684 (13.6%); a named topic on the aims page. |
 | Military and autonomous weapons | High | 19 of 684 (2.8%); the homepage overview names weaponization and the aims page names autonomous weapons. |
@@ -244,14 +244,6 @@
 | **Competing interests** | Required declaration; editorial-board members who are authors must declare it in the interface (guidelines, archive 2025-12-05). |
 
 ### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
 
 - year: 2026 | role: author | outcome: desk rejection, transfer | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/13_verification_preservation_infrastructure.html | notes: Paper 05 desk rejected 2026-03-18 (ID aa921b23-1944-4d71-a9bc-514237f53756); Paper 13 submitted 2026-05-18, later transferred to Postdigital Science and Education (PSE row dated 2026-07-03; no transfer date given) (same ID f0082e80-6520-4180-8dc6-7b4926b28e3b)
 
@@ -343,3 +335,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 2 submissions: Paper 05 desk rejected 2026-03-18; Paper 13 transferred to Postdigital Science and Education) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: Paper 13 transfer date corrected — 2026-05-18 is the submission date, no transfer date is given on the log (PSE row dated 2026-07-03); stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: template instructions removed; passed deadlines marked. | @Zaious (AI-assisted) |

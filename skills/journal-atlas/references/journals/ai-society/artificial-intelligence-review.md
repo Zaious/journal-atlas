@@ -40,7 +40,7 @@
 | **CiteScore** | 36.1 (June 2026, via LetPub) — JournalCompass, read 2026-12-16 | 2026-12-16 |
 | **Acceptance Rate** | 66% (LetPub community reports, n not stated) — via JournalCompass, citing LetPub, 2026-11-01. Crowdsourced, not a publisher figure. | 2026-12-16 |
 | **Desk Rejection Rate** | *(pending — no published figure found 2026-12-16)* | 2026-12-16 |
-| **Quartile (by field)** | Q1, Computer Science, Artificial Intelligence, rank 6/210 (June 2026 JCR release); CiteScore Q1 in Artificial Intelligence (7/570, 98th percentile) and in Linguistics and Language (1/1221, 99th percentile) — via JournalCompass, read 2026-12-16 | 2026-12-16 |
+| **Quartile (by field)** | CiteScore Q1 in Artificial Intelligence (7/570, 98th percentile) and in Linguistics and Language (1/1221, 99th percentile) — via JournalCompass, read 2026-12-16 | 2026-12-16 |
 
 ### Review Cycle Time
 
@@ -118,11 +118,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Include retrieval date.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S122814990,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,487.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-*(pending — no OpenAlex topic analysis was run for this entry 2026-12-16; the aims describe a forum for state-of-the-art research reports and critical evaluations of AI applications, techniques and algorithms, plus refereed survey and tutorial articles)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Metaheuristic Optimization Algorithms Research | 124 | 124 of 1487 |
+| Multi-Criteria Decision Making | 91 | 91 of 1487 |
+| Advanced Neural Network Applications | 45 | 45 of 1487 |
+| Rough Sets and Fuzzy Logic | 44 | 44 of 1487 |
+| Topic Modeling | 34 | 34 of 1487 |
+| Sentiment Analysis and Opinion Mining | 30 | 30 of 1487 |
+| AI in cancer detection | 25 | 25 of 1487 |
+| Privacy-Preserving Technologies in Data | 24 | 24 of 1487 |
+| Smart Agriculture and AI | 23 | 23 of 1487 |
+| Explainable Artificial Intelligence (XAI) | 23 | 23 of 1487 |
 
 ### Orientation
 
@@ -207,15 +218,7 @@ Double-anonymous peer review (via JournalCompass citing the publisher website, r
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 2/4 (one dated statement)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -223,14 +226,6 @@ raise the experiential score.
 | Undated | Editors (aims and scope) | Guidelines | Forum for researchers and application developers in AI, cognitive science and related disciplines; publishes state-of-the-art research reports and critical evaluations of applications, techniques and algorithms, plus refereed survey and tutorial articles, reviews and commentary on significant developments (stated stance only) | https://journalcompass.com/en/journals/artificial-intelligence-review-02692821.html (quoting the aims and scope, read 2026-12-16) | Current |
 
 ### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
 
 - year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/index.html | public: yes | submissions: 1 | verified: no | notes: Paper 26, "Linguistic Evaluability: Preserving Independent Judgment in Artificial Intelligence-Mediated Communication"; index-only, no individual paper page found, no submission ID or dates on the log; paper became the foundation for Paper 31
 
@@ -254,7 +249,6 @@ raise the experiential score.
 - Dated editorials or interviews by/with the Editor-in-Chief: none found. Only dated editorial item is the January 2024 fully-open-access announcement.
 - A standalone aims-and-scope page URL on link.springer.com was not returned by search, so no such URL is cited; the aims text is quoted via JournalCompass.
 - The 12-day first-decision figure is publisher-reported via JournalCompass and, per Springer Nature's own definition, counts desk rejections as first decisions — it is not a peer-review speed measure. The end-to-end picture is ~5–6.5 months (Crossref median 196 days; LetPub ~5.3 months; CrushSCI median 150 days on n = 7).
-- Impact-factor figures differ slightly by source vintage: publisher 18.8 (2025) vs LetPub 18.77; older secondary pages still show 13.9 (pre-2025 JCR). Use 18.8/18.77 with the stated sources.
 - Cross-language checks (小木虫 / 知乎 / fabiaoji): not run for this entry — the journal is a computer-science venue outside the APA Journal Survey's coverage; SciRev and the author's public log are the experiential sources used.
 
 ---
@@ -297,3 +291,4 @@ raise the experiential score.
 |------|--------|----|
 | 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times via JournalCompass (second-hand/Crossref-derived, labelled as such); first-hand report via public log (Frank C. Gahl, 1 submission, index-only). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | University of Illinois Press |
 | **ISSN (Print)** | 0002-9556 |
 | **ISSN (Online)** | 1939-8298 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | http://www.press.uillinois.edu/journals/ajp.html |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S206630335 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 209 | 2026-12-16 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.36 | 2026-12-15 |
 | **i10-index** | 3956 | 2026-12-16 |
 | **Total Works** | 12624 | 2026-12-15 |
@@ -50,18 +50,18 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 2530 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 45 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Subscription; no open access option stated on the journal page ([source](http://www.press.uillinois.edu/journals/ajp.html), read 2026-12-18) |
 | **APC (if OA chosen)** | No cost to submit; no APC stated on the journal page ([source](http://www.press.uillinois.edu/journals/ajp.html), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
-| **Word limit negotiability** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
+| **Word limit** | *(pending)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 250 words, followed by three to six keywords ([source](http://www.press.uillinois.edu/journals/ajp.html), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S206630335,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 217.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Academic and Historical Perspectives in Psychology | 976 |
-| Visual perception and processing mechanisms | 426 |
-| Color perception and design | 423 |
-| Memory Processes and Influences | 418 |
-| Neuroscience, Education and Cognitive Function | 269 |
-| Child and Animal Learning Development | 244 |
-| Visual and Cognitive Learning Processes | 234 |
-| Educational and Psychological Assessments | 232 |
-| Behavioral and Psychological Studies | 228 |
-| Neural and Behavioral Psychology Studies | 215 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Academic and Historical Perspectives in Psychology | 26 | 26 of 217 |
+| Decision-Making and Behavioral Economics | 14 | 14 of 217 |
+| Memory Processes and Influences | 14 | 14 of 217 |
+| Neurobiology of Language and Bilingualism | 13 | 13 of 217 |
+| Impact of Technology on Adolescents | 5 | 5 of 217 |
+| Creativity in Education and Neuroscience | 5 | 5 of 217 |
+| Face Recognition and Perception | 5 | 5 of 217 |
+| Neural and Behavioral Psychology Studies | 4 | 4 of 217 |
+| Sleep and related disorders | 4 | 4 of 217 |
+| Personality Traits and Psychology | 4 | 4 of 217 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -158,7 +158,7 @@
 | **Cross-cultural friendliness** | *(pending)* |
 | **Non-Western epistemology openness** | *(pending)* |
 | **Diversity topic receptiveness** | *(pending)* |
-| **Dominant theoretical tradition** | Traditional / classical experimental psychology — visual perception (426 articles), color perception (423), memory processes (418), academic/historical perspectives (976) per OpenAlex |
+| **Dominant theoretical tradition** | Traditional / classical experimental psychology — visual perception (426), color perception (423), memory processes (418), academic/historical perspectives (976) per OpenAlex (topic counts over all years, not recent articles) |
 
 ### Framing Requirements
 
@@ -232,7 +232,7 @@
 - SciRev (scirev.org/journal/american-journal-of-psychology/) — 0 reviews submitted, all metrics n/a
 - 小木虫 muchong.com — 搜尋『"American Journal of Psychology" 小木虫』未命中任何該論壇專文討論
 - 知乎 zhihu.com — 搜尋『"American Journal of Psychology" 知乎 投稿』僅命中該刊出現於SSCI期刊彙總清單、中科院分區問答頁，無具體投稿經驗分享文章
-- fabiaoji.com / hfabiao.com / fabiao.com.cn（中文期刊資訊鏡像站）— 僅提供影響因子、分區(中科院4區/JCR Q4)等制式資料，無審稿週期、拒稿率或投稿心得內容
+- fabiaoji.com / hfabiao.com / fabiao.com.cn（中文期刊資訊鏡像站）— 僅提供影響因子、分區(中科院4區)等制式資料，無審稿週期、拒稿率或投稿心得內容
 - Reddit r/AskAcademia — 搜尋『"American Journal of Psychology" reddit r/AskAcademia review』無任何結果
 
 ---
@@ -274,3 +274,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

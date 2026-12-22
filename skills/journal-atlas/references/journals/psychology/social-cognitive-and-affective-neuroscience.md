@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | University of Oxford |
 | **ISSN (Print)** | 1749-5016 |
 | **ISSN (Online)** | 1749-5024 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://academic.oup.com/scan |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S107213193 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 181 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.90 | 2026-12-15 |
 | **i10-index** | 1962 | 2026-12-16 |
 | **Total Works** | 2388 | 2026-12-15 |
@@ -53,15 +53,15 @@
 | **Time to first decision** | 18.5 days (median, submission to first decision, 2025) ([source](https://academic.oup.com/scan/pages/About), read 2026-12-18) | |
 | **Time to first review** | ~1.7 months (first round, AI-research/SciRev n=5) | Self-reported via SciRev; very small sample (n=5), not statistically representative — treat as indicative only |
 | **Time to acceptance (total)** | ~4.2 months (one case ~7.7 weeks) | Self-reported via SciRev (n=5); very small sample, not statistically representative — treat as indicative only |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 469 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 101 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -91,15 +91,15 @@
 |-------|----------|-------|
 | Pre-submission | Yes (per Oxford UP default) (Permitted on subject-specific preprint servers) | |
 | Under review | No updates | |
-| Post-acceptance (AAM) | Yes | Embargo: 12 (varies by journal — Oxford typical) months |
-| Version of Record | Restricted unless OA APC paid | |
+| Post-acceptance (AAM) | *(pending)* | The 12-month embargo noted earlier was the publisher's usual rule for subscription journals; this journal is fully open access (Open Access below) |
+| Version of Record | Yes | The journal is fully open access (Open Access below) |
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Fully open access ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 2,265 — third-party (DOAJ figure via PeerQuantis) ([source](https://peerquantis.org/journals/social-cognitive-and-affective-neuroscience), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +107,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Original research 5,000 words; reviews 10,000 words; editorials and letters to the editor 1,000 words ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 200 words, followed by up to six keywords ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -121,7 +121,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -140,9 +142,9 @@
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -264,3 +266,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); contradiction inside the entry settled. | @Zaious (AI-assisted) |

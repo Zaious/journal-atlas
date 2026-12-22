@@ -37,7 +37,7 @@
 | **i10-index** | 33865 (whole journal) | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.001 (OpenAlex proxy, not a JCR figure; whole journal) | 2026-05-13 (OpenAlex) |
 | **Total Works** | 55890 (OpenAlex, 2026-05-13); Crossref lists 53,940 DOIs for this ISSN (https://api.crossref.org/journals/1664-1078 , retrieved 2026-11-23) | 2026-12-16 (Crossref) |
-| **Impact Factor (JCR)** | Not recorded. The publisher's about page shows "3.8" with no year and no named source, so it cannot be treated as a JCR figure; the earlier entry's "2.6–4.2, ≈2.6" has no readable source and is marked unverified. | 2026-11-23 |
+| **Impact Factor (JCR)** | Not recorded. The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here; the publisher's about page may show it. | 2026-11-23 |
 | **CiteScore** | The about page shows "7" with no year (publisher-stated, Scopus-licensed, not independently checked) | 2026-11-23 |
 | **Acceptance Rate** | 37% in 2024, as stated on the publisher's about page (https://www.frontiersin.org/journals/psychology/about , read 2026-11-23); whole journal. | 2024 |
 | **Desk Rejection Rate** | No journal-specific figure found. SciRev lists an immediate-rejection decision time of 16 days but no rate (https://scirev.org/journal/frontiers-in-psychology/ ). The policies page says suspicious manuscripts may be rejected before peer review. | 2026-11-23 |
@@ -245,7 +245,7 @@ Counts are title-or-abstract keyword matches over the random sample of 1,090 abs
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **4/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **4/5**.
 
 **AI-research finding (policy):** Generative AI/LLMs permitted for writing and editing on condition of mandatory disclosure in the Acknowledgments (tool name/version/source); AI may NOT be listed as an author (cannot meet accountability criteria); authors remain fully responsible for factual accuracy of AI-generated text, citations, and figures. Not a ban and not fully open -> conditional gate. Publisher-wide policy that applies to this journal.
 
@@ -354,3 +354,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-11-23 | Verifier corrections: Independent-scholar row paraphrased from the live policies page (affiliation at the time the research was conducted; institutional email "preferable"), removing an inexact quotation | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |

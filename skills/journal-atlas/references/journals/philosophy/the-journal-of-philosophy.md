@@ -4,7 +4,7 @@
 
 # The Journal of Philosophy
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Extremely low-acceptance, high-desk-reject journal. 2024: 750 submissions, 398 desk rejections (53%) in avg 36 days, only 36 accepted (4.53% acceptance rate). H1 2025: 403 submissions, 192 desk rejections (48%) in avg 17 days; of papers sent to referees, rejection-with-comments avg 77 days, revise-and-resubmit avg 90 days; only 1 direct acceptance by 2025-07-01 (avg 61 days for that one case). By end of 2025 roughly ~25 papers accepted total across cohorts. Managing editor (Alyssa Timin) attributes faster desk-reject turnaround to more aggressive initial screening and pursuing multiple referees in parallel. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | 53% (2024, n=750) / 48% (H1 2025, n=403) — Daily Nous, sourced from journal's own posted stats | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [14/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [14/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S41650241,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 166.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 1028 |
-| Philosophy and Theoretical Science | 702 |
-| Diverse Scientific and Economic Studies | 590 |
-| Epistemology, Ethics, and Metaphysics | 571 |
-| Human auditory perception and evaluation | 533 |
-| Philosophical Ethics and Theory | 489 |
-| Philosophy and History of Science | 460 |
-| Philosophy, Science, and History | 427 |
-| American Sports and Literature | 378 |
-| Digital Humanities and Scholarship | 363 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 42 | 42 of 166 |
+| Philosophy and Theoretical Science | 32 | 32 of 166 |
+| Philosophical Ethics and Theory | 27 | 27 of 166 |
+| Logic, Reasoning, and Knowledge | 8 | 8 of 166 |
+| Syntax, Semantics, Linguistic Variation | 7 | 7 of 166 |
+| Political Philosophy and Ethics | 6 | 6 of 166 |
+| Free Will and Agency | 5 | 5 of 166 |
+| Philosophy of Biology and Scientific Explanation | 4 | 4 of 166 |
+| Quantum Mechanics and Applications | 3 | 3 of 166 |
+| Logic and Philosophy of Science | 3 | 3 of 166 |
 
 ### Orientation
 
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Journal is CLOSED to new submissions as of 2026-01-16, working through backlog; reopening announced for 2026-08-17.
+**Current positioning (what the journal accepts now):** The journal closed to new submissions on 2026-01-16 to work through its backlog. Its site gives 17 August 2026 as the reopening date, now past, and shows no later notice ([source](https://www.journalofphilosophy.org/memotoauthors.html), read 2026-12-22).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Analytic philosophy making a "sustained, original contribution" to an active debate
 
@@ -244,3 +244,4 @@ One first-hand Daily Nous commenter (2024) reported unusually responsive/proacti
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic; submission status corrected. | @Zaious (AI-assisted) |

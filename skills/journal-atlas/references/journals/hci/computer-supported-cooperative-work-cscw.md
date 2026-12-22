@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Springer Science+Business Media |
 | **ISSN (Print)** | 0925-9724 |
 | **ISSN (Online)** | 1573-7551 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://link.springer.com/journal/10606 |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S177586587 |
 
@@ -37,13 +37,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 115 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(no numeric rate found)* — aggregators describe it as high/easy: LetPub rates "平均录用比例：容易" (average acceptance ratio: easy); a separate Chinese ranking-guide aggregator states "录用比例很高，投稿比较容易，但影响因子不算高" (very high acceptance ratio, comparatively easy to get accepted, though IF is not high). Directional aggregator characterization only, not a publisher-disclosed or first-hand figure. | AI-research draft, signal quality 3/5, 2026-07-13 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.38 | 2026-12-15 |
 | **i10-index** | 616 | 2026-12-15 |
 | **Total Works** | 877 | 2026-12-16 |
@@ -54,16 +54,16 @@
 |-------|-------------|-------|
 | **Time to first decision** | 17 days (median, submission to first decision) ([source](https://link.springer.com/journal/10606), read 2026-12-18) | |
 | **Time to first review** | ~30.7 weeks (~7.1 months) per SciRev (small/undisclosed sample size; 1.0 avg review rounds, 2.0 reviewer reports per submission); LetPub separately reports avg review speed ">12周" (>12 weeks) | AI-research draft, signal quality 3/5 — approximate, figures from different aggregators broadly agree but are not first-hand accounts (2026-07-13) |
-| **Time to acceptance (total)** | ~5 months (review-to-acceptance cycle), per one Chinese ranking-guide aggregator summary | AI-research draft, signal quality 3/5 — single aggregator source, low confidence (2026-07-13) |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to acceptance (total)** | *(pending; the only figure found is shorter than the first review round above)* | One Chinese ranking-guide aggregator gives about 5 months for review to acceptance; single source, low confidence (2026-07-13) |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 175 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 28 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid (Springer Nature Open Choice) ([source](https://www.springer.com/journal/10606/submission-guidelines), read 2026-12-18) |
 | **APC (if OA chosen)** | GBP 2,390 / USD 3,390 / EUR 2,790 if open access is chosen (current APC for the journal) ([source](https://link.springer.com/journal/10606/how-to-publish-with-us), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
-| **Word limit negotiability** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
+| **Word limit** | *(pending)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 150 to 250 words ([source](https://www.springer.com/journal/10606/submission-guidelines), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S177586587,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 127.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Information Systems Theories and Implementation | 169 |
-| Usability and User Interface Design | 146 |
-| Innovative Human-Technology Interaction | 111 |
-| Team Dynamics and Performance | 77 |
-| Knowledge Management and Sharing | 72 |
-| Business Process Modeling and Analysis | 61 |
-| Personal Information Management and User Behavior | 58 |
-| Open Source Software Innovations | 57 |
-| Innovative Approaches in Technology and Social Development | 57 |
-| Semantic Web and Ontologies | 38 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Information Systems Theories and Implementation | 19 | 19 of 127 |
+| Innovative Human-Technology Interaction | 6 | 6 of 127 |
+| Social Media and Politics | 5 | 5 of 127 |
+| Augmented Reality Applications | 4 | 4 of 127 |
+| E-Government and Public Services | 4 | 4 of 127 |
+| Research Data Management Practices | 4 | 4 of 127 |
+| Digital Economy and Work Transformation | 4 | 4 of 127 |
+| Human-Automation Interaction and Safety | 3 | 3 of 127 |
+| Data Visualization and Analytics | 3 | 3 of 127 |
+| Privacy, Security, and Data Protection | 3 | 3 of 127 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -270,3 +270,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-19 | Added a link to the new ECSCW conference entry, whose journal-track papers are published here (batch 10). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; contradiction inside the entry settled. | @Zaious (AI-assisted) |

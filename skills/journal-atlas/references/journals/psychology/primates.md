@@ -4,7 +4,7 @@
 
 # Primates
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -19,7 +19,7 @@
 | **Venue type** | Journal |
 | **Publisher** | Springer Science+Business Media |
 | **ISSN (Print)** | 0032-8332 |
-| **ISSN (Online)** | 1016-7365 |
+| **ISSN (Online)** | 1610-7365 ([source](https://link.springer.com/journal/10329), read 2026-12-22) |
 | **Founded** | *(pending)* |
 | **URL** | http://www.springer.com/life+sciences/animal+sciences/journal/10329 |
 | **Author / Submission Guidelines** | https://www.springernature.com/gp/policies/editorial-policies (Springer Nature group-wide AI policy; journal-specific submission-guidelines page for Primates could not be fetched directly due to idp.springer.com auth-wall redirect — confirmed only via search snippet referencing it) |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [667/1091] (生物学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [667/1091] (Biology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 未找到 Primates 期刊專屬的 AI 政策頁面內容(link.springer.com/journal/10329/submission-guidelines 被 idp.springer.com 登入牆擋下,WebFetch 兩次嘗試皆被 303 重導向到需認證頁面)。僅能確認 Primates 適用 Springer Nature 集團通用政策:LLM 不得列為作者;使用 LLM 需在 Methods 段落(或替代段落)揭露;不允許生成式 AI 產生的圖像(除少數有合約授權的圖庫例外);LLM 可用於文法/可讀性層級的文字潤飾且不需揭露(即『AI-assisted copy editing』例外)。這是集團政策而非期刊自行加嚴或放寬的證據,故信號品質偏低。 |
+| **Summary** | No content from a journal-specific AI policy page for Primates was found (link.springer.com/journal/10329/submission-guidelines is blocked by the idp.springer.com login wall; both WebFetch attempts were 303 redirected to a page requiring authentication). It can only be confirmed that Primates is covered by the Springer Nature group's generic policy: LLMs may not be listed as authors; use of LLMs must be disclosed in the Methods section (or an alternative section); generative AI images are not allowed (except for a few contracted image library exceptions); LLMs may be used for grammar/readability-level text polishing without disclosure (the "AI-assisted copy editing" exception). This is a group policy, not evidence that the journal itself has tightened or loosened it, so signal quality is on the low side. |
 | **Source URL** | https://www.springernature.com/gp/policies/editorial-policies (Springer Nature group-wide AI policy; journal-specific submission-guidelines page for Primates could not be fetched directly due to idp.springer.com auth-wall redirect — confirmed only via search snippet referencing it) |
 
 ### Preprint Policy
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 根據 Springer 官方 Aims & Scope 頁面(透過搜尋擷取,非直接讀取全文):Primates 是最古老的英文靈長類學期刊(創刊 1957,原屬 Japan Monkey Centre,2024 年正式將所有權移交給 Primate Society of Japan),徵稿範圍涵蓋行為生物學基礎、社會生態、學習與認知、社會歷程、系統分類、演化、醫學等;歡迎與野生族群保育及圈養靈長類福祉相關的研究;若能清楚說明與靈長類學的關聯性,也接受非靈長類物種的研究。文類包含 Original Articles、Review Articles、News and Perspectives、Book Reviews。
+**Current positioning (what the journal accepts now):** According to Springer's official Aims & Scope page (retrieved via search, not a direct reading of the full text): Primates is the oldest English-language primatology journal (founded 1957, formerly belonging to the Japan Monkey Centre, with ownership formally transferred to the Primate Society of Japan in 2024); its scope covers the biological foundations of behaviour, socio-ecology, learning and cognition, social processes, systematics, evolution, medicine etc.; research related to conservation of wild populations and to captive primate welfare is welcome; research on non-primate species is also accepted if its relevance to primatology can be clearly explained. Article types include Original Articles, Review Articles, News and Perspectives, Book Reviews.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 行為學/生態學野外調查 (field ethology & socio-ecology), 認知與學習實驗研究, 系統分類與演化研究, 保育相關研究, 圈養靈長類福祉研究, 醫學相關靈長類研究, 非靈長類物種研究(需明確論證與靈長類學的關聯性)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** field ethology & socio-ecology, experimental research on cognition and learning, systematics and evolution research, conservation-related research, captive primate welfare research, medicine-related primate research, research on non-primate species (relevance to primatology must be clearly argued)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 未找到 2024-2026 具體 CFP 或特刊徵稿主題的第一手資料;僅有 2024 年『期刊所有權由 Japan Monkey Centre 移交 Primate Society of Japan』的編輯公告(Springer 官網文章),顯示期刊治理結構近期有變動,但未搜得這對徵稿方向的具體影響說明。
+- **Framing requirement noted by AI research:** No first-hand material on specific 2024-2026 CFPs or special issue call topics was found; there is only a 2024 editorial announcement that "journal ownership is transferred from the Japan Monkey Centre to the Primate Society of Japan" (article on the Springer official website), showing a recent change in the journal's governance structure, but no specific account of how this affects the direction of calls was found.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +261,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; online ISSN corrected (the old number fails its check digit). | @Zaious (AI-assisted) |

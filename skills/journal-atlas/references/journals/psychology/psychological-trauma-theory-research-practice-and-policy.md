@@ -39,9 +39,9 @@
 | **h-index** | 130 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.18 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 唯一具體案例:一篇稿件歷經 1.5 年、多輪大幅修改後最終被拒,審稿人形容編輯流程「嚴重失能」,並提及特刊客座編輯給予前後矛盾的指示(先要求淡化實證內容、後又批評缺乏實證基礎)。此為單一負面案例,非常態分布代表值。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The only specific case on SciRev: a manuscript was finally rejected after 1.5 years and multiple rounds of substantial revision; the reviewers described the editorial process as "嚴重失能" (severely dysfunctional) and mentioned that the special issue guest editor gave contradictory instructions (first asking for the empirical content to be toned down, then criticising the lack of an empirical basis). This is a single negative case, not a representative value of the normal distribution. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [177/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [177/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(n=2 則回報,樣本量極小):首輪平均回覆 5.6 個月,總審查時間平均 10.4 個月 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 10.4 months in total (SciRev, n=2). Detail: SciRev (n=2 reports, very small sample): first-round response average 5.6 months, total review time average 10.4 months | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 APA 全體期刊統一政策(非本刊獨立政策)。允許使用生成式 AI 於編輯、草稿、程式碼、資料分析、文獻資源生成等,但要求依用途在 Methods/Author Notes/Introduction 等不同章節揭露工具名稱與提示詞;AI 不得列名作者;作者對 AI 產出內容之正確性負全責。無總體禁令,但屬強制揭露閘門(非單純自由使用)。 |
+| **Summary** | This is APA's unified policy for all its journals (not an independent policy of this journal). Generative AI may be used for editing, drafting, code, data analysis, generating literature resources etc., but the tool name and prompts must be disclosed in different sections such as Methods/Author Notes/Introduction according to the use; AI may not be listed as an author; authors bear full responsibility for the correctness of AI output. No overall ban, but it is a mandatory disclosure gate (not simply free use). |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許(APA 期刊層級政策,非本刊獨有頁面明載):作者可於投稿前將稿件貼於如 PsyArXiv 等預印本平台,並須於 author note 附上預印本連結;接受後之已接受版本(accepted manuscript)亦可存放於個人網站、機構典藏、PsyArXiv 等。
+> AI-research note (not broken down per-stage): Allowed (APA journal-level policy, not stated on a page unique to this journal): authors may post the manuscript on preprint platforms such as PsyArXiv before submission, and must give the preprint link in the author note; the accepted manuscript after acceptance may also be deposited on a personal website, institutional repository, PsyArXiv etc.
 > Source: https://www.apa.org/pubs/journals/resources/publishing-policies
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以創傷心理學實證研究為主:治療成效(如 PTSD 治療、退伍軍人族群)、臨床工作者的替代性創傷/同情疲勞、PTSD 症狀學(如易怒)、評估與診斷、健康服務輸送、流行病學與風險因子、神經影像研究、創傷與文化能力等跨領域主題。
+**Current positioning (what the journal accepts now):** Mainly empirical research in trauma psychology: treatment effectiveness (e.g. PTSD treatment, veteran populations), vicarious trauma/compassion fatigue in clinicians, PTSD symptomatology (e.g. irritability), assessment and diagnosis, health service delivery, epidemiology and risk factors, neuroimaging research, cross-cutting topics such as trauma and cultural competence.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 實證量化研究, 神經影像研究, 流行病學/風險因子研究, 介入/治療成效研究, 群眾外包(crowdsourcing)方法論研究(特刊徵稿中)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** empirical quantitative research, neuroimaging research, epidemiology/risk factor research, intervention/treatment effectiveness research, crowdsourcing methodology research (special issue call open)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 強調跨領域(科學、理論、實務、政策)整合觀點;徵稿主題顯示編輯部目前特別歡迎「壓力/創傷/逆境與學術經驗」及「群眾外包創傷研究方法之樣本身分驗證」兩個特刊方向。
+- **Framing requirement noted by AI research:** Emphasises integrated cross-domain (science, theory, practice, policy) perspectives; call topics show that the editorial office currently particularly welcomes two special issue directions: "stress/trauma/adversity and academic experiences" and "participant identity verification in crowdsourced trauma research methods".
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -221,7 +221,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - 小木蟲 muchong.com — 站內搜尋(透過WebSearch)未取得任何本刊相關討論串,0 results
 - 知乎 zhihu — 搜尋未直接取得知乎內容,僅取得中文期刊資訊聚合站(好投稿/首發表等)之期刊基本指標頁,無投審稿經驗文
-- 好投稿 haotougao.com 本刊頁面 — 僅含 impact factor (figure not copied)、CiteScore(7.5)、分區(中科院三區、JCR Q2)等量化指標,查無審稿時間/接受率/審稿人評論
+- 好投稿 haotougao.com 本刊頁面 — 僅含 impact factor (figure not copied)、CiteScore(7.5)、分區(中科院三區)等量化指標,查無審稿時間/接受率/審稿人評論
 - Reddit r/AskAcademia — 搜尋未取得任何針對本刊的討論串,0 results
 
 ---
@@ -259,3 +259,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |

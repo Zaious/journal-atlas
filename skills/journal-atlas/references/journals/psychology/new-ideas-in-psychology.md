@@ -53,7 +53,7 @@
 |--------|--------|
 | **Schedule** | The earlier entry said "Quarterly"; no page read states a schedule, so that is not repeated as fact. The 2026-10-17 home snapshot lists latest articles dated January 2027. |
 | **Articles per year (approx.)** | Crossref records of type journal-article by published year: 2021: 61, 2022: 38, 2023: 56, 2024: 36, 2025: 48, 2026 (to 2026-11-23): 52; 291 in total. Source: https://api.crossref.org/journals/0732-118X/works?filter=from-pub-date:2021-01-01,until-pub-date:2026-11-23 , retrieved 2026-11-23. The count may include editorials and book reviews (all are typed journal-article). |
-| **Special issues?** | Yes. The home page (snapshot 2026-10-17) lists four special issues or article collections with deadlines between 2025-05-05 and 2026-03-30, and one open call, "Metaphor and Epistemic Injustice in Mental Illness", with a submission deadline of 15 November 2026 (the earlier entry gave 2026-08-15; the page now shows the later date, which had already passed on 2026-11-23). |
+| **Special issues?** | Yes. The home page (snapshot 2026-10-17) lists four special issues or article collections with deadlines between 2025-05-05 and 2026-03-30, and one later call, "Metaphor and Epistemic Injustice in Mental Illness", with a submission deadline of 15 November 2026 (the earlier entry gave 2026-08-15; the page now shows the later date, which had already passed on 2026-11-23). |
 
 ---
 
@@ -138,7 +138,7 @@
 | Educational Robotics and Engineering | 109 |
 | Action Observation and Synchronization | 96 |
 | Embodied and Extended Cognition | 90 |
-| Philosophy and History of Science | 76 |
+| Philosophy of Biology and Scientific Explanation | 76 |
 | Cultural Differences and Values | 76 |
 
 *(Top 10 shown. The earlier note about "33+ articles on self-state / dialogical self / process research themes" was not reproduced by the Crossref counts of this pass: "dialogical" appears in 1 of 291 titles plus available abstracts.)*
@@ -236,7 +236,7 @@ Counts are keyword matches over the 291 Crossref records (all titles; 59 abstrac
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 採 Elsevier 出版社通用政策(非期刊特化)。作者可在投稿前的寫作準備階段使用生成式 AI/AI 輔助工具,但僅限提升語言與可讀性,不得取代作者的批判思考與原創貢獻;必須在參考文獻前加註「Declaration of generative AI...」揭露聲明。AI 不得列為作者;不得直接把 AI 產出當作稿件正文。審稿人端另有更嚴格政策(禁止將稿件上傳至生成式 AI)。
 
@@ -342,3 +342,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-11-23 | Verifier corrections: editorial-board counts recounted per entry from the 2023-08-03 archive (United States 9, Turkey 2, one each in 12 other countries; Canada 5, Poland 2 unchanged) | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed; topic names updated to OpenAlex's current ones; passed deadlines marked. | @Zaious (AI-assisted) |

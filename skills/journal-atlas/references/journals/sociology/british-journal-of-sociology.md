@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | Not stated on the pages read. Crossref lists 29 journal-issue records dated 2021 to 2026, with dates in January, March, June, September and December of each year (https://api.crossref.org/journals/0007-1315/works, retrieved 2026-11-23); the Wiley home copies show "Volume 75, Issue 3 June 2024" and "Volume 76, Issue 2 March 2025". The record dates do not by themselves show a schedule |
 | **Articles per year (approx.)** | Crossref journal-article records by year, all item kinds including book reviews and issue information: 2021 105, 2022 72, 2023 87, 2024 102, 2025 131, 2026 118 (to 2026-11-16); 615 in total. OpenAlex types for 2021-2026 (641 works): 465 articles, 96 book reviews, 66 paratext, 6 reviews, 3 editorials (OpenAlex works API group_by type, retrieved 2026-11-23). The scaffold's earlier 1410 per year (OpenAlex total works divided by 5) was not a count of articles and is withdrawn |
-| **Special issues?** | Yes. The LSE page says the journal "publishes occasional special issues" and lists calls: "The New Sociology of Propaganda" (full manuscripts due 2026-10-30), "The precarity of work and life" and "Scholarship as Struggle" (commentaries of up to 2,500 words) (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23). The Wiley home copy dated 2024-06-20 listed a "Families and Wealth" special-issue call with full papers due 2024-11-15 (https://web.archive.org/web/20240620141646/https://onlinelibrary.wiley.com/journal/14684446) |
+| **Special issues?** | Yes. The LSE page says the journal "publishes occasional special issues" and lists calls: "The New Sociology of Propaganda" (full manuscripts due 2026-10-30, passed), "The precarity of work and life" and "Scholarship as Struggle" (commentaries of up to 2,500 words) (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23). The Wiley home copy dated 2024-06-20 listed a "Families and Wealth" special-issue call with full papers due 2024-11-15 (https://web.archive.org/web/20240620141646/https://onlinelibrary.wiley.com/journal/14684446) |
 
 ---
 
@@ -129,7 +129,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-11-23. The counts below are OpenAlex topic-assignment counts of unknown window; several exceed the 465 articles OpenAlex holds for 2021-2026 and a work can carry several topics, so they cannot be article counts. They are listed as received from the scaffold and are not used for any claim.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Topic-assignment count |
 |-------|--------------|
@@ -175,7 +177,7 @@
 - **Mandatory framing?** The stated aim is "original papers covering the entire span of sociological thought and research" and "high quality, peer-reviewed articles of the widest possible interest to a global general sociology audience"; the editor "is particularly keen to publish work on current developments in research and analysis" (guidelines copy dated 2022-08-02, https://web.archive.org/web/20220802160239/https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html).
 - **What kind of engagement?** The LSE page says the journal "features rigorous, original research that speaks to a general sociological audience" and has a tradition of work on "key social and political questions" (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23).
 - **Article type and length**: manuscripts of about 8,000 words including notes and bibliography; research notes and commentaries up to 2,500 words; commissioned book reviews (https://web.archive.org/web/20220802160239/https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html, copy dated 2022-08-02).
-- **Special-issue framing seen**: the "precarity of work and life" call asks how insecurity varies and invites "diverse methodological approaches" (qualitative or ethnographic, quantitative, mixed); the "New Sociology of Propaganda" call asks for abstracts of about 500 words to the guest editor by 2026-03-16, with full manuscripts due 2026-10-30 and standard peer review (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23).
+- **Special-issue framing seen**: the "precarity of work and life" call asks how insecurity varies and invites "diverse methodological approaches" (qualitative or ethnographic, quantitative, mixed); the "New Sociology of Propaganda" call asks for abstracts of about 500 words to the guest editor by 2026-03-16, with full manuscripts due 2026-10-30 (both passed) and standard peer review (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23).
 - **Consequences of ignoring it**: blank. No source states what happens to out-of-scope submissions, and no desk-rejection figure was found (SciRev: 2 reviews, https://scirev.org/journal/british-journal-of-sociology/). The guidelines say over-long papers "will be returned without review" and papers that appear to be early drafts will be returned and removed from assessment (copy dated 2022-08-02).
 
 ### Methodological Preferences
@@ -410,3 +412,4 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years); passed deadlines marked. | @Zaious (AI-assisted) |

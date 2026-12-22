@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | Continuous article publishing: the journal's update notice says it "innovated with continuous article publishing" (https://link.springer.com/journal/10539/updates, retrieved 2026-11-23), and the home page lists articles by article number within the year (https://link.springer.com/journal/10539) |
 | **Articles per year (approx.)** | Crossref returns 206 records dated 2021-11-23 to 2026-11-20 (2021: 4, 2022: 59, 2023: 48, 2024: 39, 2025: 28, 2026: 28 to 2026-11-20; https://api.crossref.org/works?filter=issn:0169-3867,from-pub-date:2021-11-23); all are typed journal-article, and the later years may be incomplete in Crossref |
-| **Special issues?** | Yes: the home page says the journal will consider special issues and also publishes target articles with commentaries, review essays and area reviews; authors are asked to contact the editor-in-chief before proposing a format other than a research article (https://link.springer.com/journal/10539). A call for papers on "Minimal cognition" is shown as open for submissions until 30 November 2026 (same page) |
+| **Special issues?** | Yes: the home page says the journal will consider special issues and also publishes target articles with commentaries, review essays and area reviews; authors are asked to contact the editor-in-chief before proposing a format other than a research article (https://link.springer.com/journal/10539). A call for papers on "Minimal cognition" was open for submissions until 30 November 2026 (same page), now passed |
 
 ---
 
@@ -178,7 +178,7 @@
 - **Mandatory framing?** Scope rule: the journal "aims to publish the best original work in philosophy of biology" (https://link.springer.com/journal/10539/aims-and-scope; retrieved 2026-11-23), with a readership across the sciences and humanities.
 - **What kind of engagement?** The aims page says manuscripts should "take into account the existing literature on the topic", and that submissions that do not "will not be published" (same page).
 - **Article type and length**: original research articles, 10,000 words or fewer on the guidelines page, usually 5,000 to 15,000 on the aims page (see Format).
-- **Special-issue framing seen**: a collection on minimal cognition, open for submissions until 30 November 2026, whose scope text opens "Research on minimal cognition seeks to identify the minimal organizational, functional, or normative conditions" (home page, https://link.springer.com/journal/10539); a first target-article collection is announced in the update notice (https://link.springer.com/journal/10539/updates).
+- **Special-issue framing seen**: a collection on minimal cognition, open for submissions until 30 November 2026 (passed), whose scope text opens "Research on minimal cognition seeks to identify the minimal organizational, functional, or normative conditions" (home page, https://link.springer.com/journal/10539); a first target-article collection is announced in the update notice (https://link.springer.com/journal/10539/updates).
 - **Consequences of ignoring it**: manuscripts that are not blinded are returned to the author (aims-and-scope page). No other sanction is stated.
 
 ### Methodological Preferences
@@ -342,3 +342,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; wording slips corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: passed deadlines marked. | @Zaious (AI-assisted) |

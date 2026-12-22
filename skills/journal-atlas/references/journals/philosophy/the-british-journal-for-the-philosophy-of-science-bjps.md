@@ -17,12 +17,12 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | Oxford University Press |
+| **Publisher** | University of Chicago Press ([Crossref](https://api.crossref.org/journals/0007-0882), read 2026-12-22); earlier Oxford University Press |
 | **ISSN (Print)** | 0007-0882 |
 | **ISSN (Online)** | 1464-3537 |
 | **Founded** | *(pending)* |
-| **URL** | http://bjps.oxfordjournals.org/ |
-| **Author / Submission Guidelines** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
+| **URL** | https://www.journals.uchicago.edu/toc/bjps/current |
+| **Author / Submission Guidelines** | https://www.thebsps.org/faq/faq-authors/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No numeric acceptance/rejection rate found on SciRev (marked 'n/a' on the page itself) or LetPub (LetPub shows a qualitative community label of acceptance likelihood as easy/favorable but explicitly states this is based on 0 shared author experience submissions on that platform, so not trustworthy first-hand data). The BSPS author FAQ states qualitatively that the journal 'desk reject[s] a lot of papers' without review reports, with desk-reject decisions typically issued around 14 days, and full review commitments nominally 4 weeks but often delayed by difficulty securing referees. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [15/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [15/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Triple-anonymous (triple-masked) peer review - author identity is unknown to both referees and handling editors, and vice versa. Confirmed independently on both the OUP journal page and the BSPS (society) author FAQ. |
+| **Type** | Triple-anonymous (triple-masked) peer review - author identity is unknown to both referees and handling editors, and vice versa. Stated in the BSPS (society) author FAQ. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,15 +80,15 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 2 |
-| **Summary** | No BJPS-specific AI policy page was found; the journal appears to fall under Oxford University Press's general (publisher-wide, not journal-specific) authors' AI-use policy. Per secondary summaries of that OUP policy: minor language/grammar-correction AI use does not require disclosure; any AI-generated content (text, data analysis, images) requires prior written permission from OUP plus a disclosure statement (tool/version, how used, validation steps); AI tools cannot be listed as an author. WebFetch could not directly confirm the policy text on the live OUP page (page returned only navigation/taxonomy, no policy prose), so this is sourced from WebSearch summaries citing that URL, not a verified direct read - treat as moderate-confidence, publisher-level (not BJPS-specific) inference. |
-| **Source URL** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
+| **Summary** | *(pending; the earlier text described the policy of the former publisher, Oxford University Press, and no longer applies)* |
+| **Source URL** | *(pending)* |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): No blanket ban on preprints. Per BSPS author FAQ: if a paper has already been posted to a preprint archive (e.g. PhilSci-Archive), authors are instructed to change the title and paraphrase the abstract before submitting to BJPS to preserve anonymity in triple-masked review; if accepted, the original title may be restored subject to editorial approval. No explicit statement found on PhilSci-Archive/arXiv self-archiving rights post-publication (copyright terms only found: authors may reuse their own work elsewhere provided the Journal is acknowledged as original publisher and OUP is notified in writing/advance).
+> AI-research note (not broken down per-stage): No blanket ban on preprints. Per BSPS author FAQ: if a paper has already been posted to a preprint archive (e.g. PhilSci-Archive), authors are instructed to change the title and paraphrase the abstract before submitting to BJPS to preserve anonymity in triple-masked review; if accepted, the original title may be restored subject to editorial approval. No statement was found on self-archiving after publication; the copyright terms noted earlier were those of the former publisher and are left out.
 > Source: https://www.thebsps.org/faq/faq-authors/
 
 | Stage | Allowed? | Notes |
@@ -130,14 +130,14 @@
 
 | Topic | Article Count |
 |-------|--------------|
-| Philosophy and History of Science | 1987 |
+| Philosophy of Biology and Scientific Explanation | 1987 |
 | Epistemology, Ethics, and Metaphysics | 1334 |
 | Philosophy and Theoretical Science | 1089 |
 | Quantum Mechanics and Applications | 493 |
 | Science and Climate Studies | 438 |
 | Evolution and Science Education | 225 |
 | Relativity and Gravitational Theory | 175 |
-| Philosophy, Science, and History | 169 |
+| Logic and Philosophy of Science | 169 |
 | Evolutionary Game Theory and Cooperation | 161 |
 | Classical Philosophy and Thought | 125 |
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** Manuscripts must be prepared for triple-anonymous review: no self-identifying citations, acknowledgements removed entirely, own prior work referred to in third person; strict 10,000-word limit including footnotes (OUP page) vs. a separately stated 24-page non-negotiable limit (BSPS FAQ) - the two source pages give different length rules, flagging a possible inconsistency between the society FAQ and the official OUP instructions that could not be reconciled.
+- **Framing requirement noted by AI research:** Manuscripts must be prepared for triple-anonymous review: no self-identifying citations, acknowledgements removed entirely, own prior work referred to in third person; 24-page non-negotiable limit (BSPS FAQ). The 10,000-word limit noted earlier came from the former publisher's page and is left out.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -247,3 +247,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; publisher corrected (it is no longer Oxford); rows that described the old publisher's rules set to pending; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

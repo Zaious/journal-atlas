@@ -39,9 +39,9 @@
 | **h-index** | 172 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.44 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev acceptance rate 欄位缺資料(n/a)。LetPub 使用者集體印象標記為「較易」，但此為聚合標籤非可逐一查證的具體數字，僅供參考不宜視為精確接受率。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The SciRev acceptance rate field has no data (n/a). The collective impression of LetPub users is tagged "relatively easy", but this is an aggregate label, not a specific figure that can be checked item by item; for reference only and should not be treated as a precise acceptance rate. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [218/758] (计算机科学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [218/758] (Computer Science); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(近期匯總,樣本極小,約2則評論): 第一輪審稿平均 19.3 週(約4.4個月)，平均需2輪審稿方有最終決定。小木虫單一案例(2015):投稿到接受約4個月(含一次大修)。LetPub使用者標籤:「較慢，6-12週」（此為集體印象標籤，與 SciRev 的4個月數字不完全一致，可能反映不同年代或不同子領域樣本，兩者並陳)。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: SciRev (recent summary, very small sample, about 2 reviews): first review round averages 19.3 weeks (about 4.4 months), and an average of 2 rounds is needed for a final decision. A single 小木虫 case (2015): about 4 months from submission to acceptance (including one major revision). LetPub user tag: "较慢，6-12週" (rather slow, 6-12 weeks) (this is a collective impression tag, not fully consistent with SciRev's 4-month figure, possibly reflecting samples from different years or subfields; both are shown). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-blind（推斷；審稿人匿名，作者身分審稿人可見） |
+| **Type** | single-blind (inferred; reviewers anonymous, author identity visible to reviewers) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 採用 Springer Nature 集團通用 AI 政策(非期刊專屬頁面,但適用):LLM 不符合作者資格,禁止列為作者;若使用 LLM 產生內容須於 Methods 章節(或適當位置)揭露;純粹用 LLM 做文字潤色/文法校對(AI-assisted copy editing)不需揭露;作者對聲明內容負全責。屬 Springer Nature 集團標準政策套用到本刊,非本刊獨有客製條款,故信心中等。 |
+| **Summary** | Uses the Springer Nature group's generic AI policy (not a journal-specific page, but applicable): LLMs do not meet authorship criteria and may not be listed as authors; if an LLM is used to generate content, this must be disclosed in the Methods section (or another suitable place); using an LLM purely for text polishing/grammar checking (AI-assisted copy editing) does not need disclosure; authors bear full responsibility for the content of statements. This is the Springer Nature group standard policy applied to this journal, not a clause customised for this journal, hence medium confidence. |
 | **Source URL** | https://link.springer.com/journal/10514/submission-guidelines |
 
 ### Preprint Policy
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025年出刊(如 Volume 49, Issue 2, 2025年6月)持續刊登：機器人操作(manipulation)、導航與路徑規劃、多機器人系統(multi-robot systems)協同規劃、人機互動(HRI)、機器人學習與適應(learning and adaptation)、自我校準與自我修復(self-calibration/self-repair)等主題，強調「非結構化世界中的自主性(autonomy)、適應(adaptation)、互動(interaction)、智能(intelligence)、操作(manipulation)、移動(mobility)」六大能力面向。期刊創刊於1994年，雙月刊。
+**Current positioning (what the journal accepts now):** Issues published in 2025 (e.g. Volume 49, Issue 2, June 2025) continue to publish topics such as robot manipulation, navigation and path planning, coordinated planning of multi-robot systems, human-robot interaction (HRI), robot learning and adaptation, and self-calibration/self-repair, stressing the six capability areas of autonomy, adaptation, interaction, intelligence, manipulation and mobility in unstructured worlds. The journal was founded in 1994 and is bimonthly.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 機器人操作(manipulation), 自主導航與路徑規劃(navigation/planning), 多機器人系統與協同(multi-robot systems), 人機互動(human-robot interaction), 機器人學習與適應(learning/adaptation, 含機器學習/強化學習應用於機器人), 自我校準與自我修復(self-calibration/self-repair), 移動性/移動機器人(mobility, locomotion)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** robot manipulation, autonomous navigation and path planning (navigation/planning), multi-robot systems and coordination, human-robot interaction, robot learning and adaptation (learning/adaptation, including machine learning/reinforcement learning applied to robots), self-calibration and self-repair, mobility/mobile robots (mobility, locomotion)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 官方 Aims & Scope 強調論文須聚焦「具一定自主能力之機器人系統的計算面向理論與應用」，並要求含實體機器人的效能數據(real-world robot performance data)，純模擬或純理論(無實機驗證)論文通常較不受歡迎(此為 aims&scope 慣例性推斷，未見近2年明確CFP逐字佐證，信心中等)。
+- **Framing requirement noted by AI research:** The official Aims & Scope stresses that papers must focus on computational theory and applications of robotic systems with some degree of autonomy, and requires real-world robot performance data from physical robots; purely simulated or purely theoretical papers (without real-robot validation) are usually less welcome (this is a conventional inference from the aims&scope; no verbatim support from an explicit CFP of the last 2 years was seen; medium confidence).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-SciRev 評分:審稿報告品質 4.0/5.0(較高)，整體處理評分 3.0/5.0，意見難度評為 4.0/5.0(偏嚴格/具挑戰性)；唯一近期評論原話大意為「審稿過程嚴謹但耗時很長」。小木虫案例作者形容審稿人給出「比較性回饋」且要求作者準備詳細的回覆信逐條回應實質批評，過程偏重方法嚴謹度與實證驗證完整度。
+SciRev ratings: review report quality 4.0/5.0 (fairly high), overall handling rating 3.0/5.0, difficulty of comments rated 4.0/5.0 (fairly strict/challenging); the gist of the only recent comment is that the review process was rigorous but took a long time. The author of a 小木虫 case described the reviewers as giving "比較性回饋" (comparative feedback) and requiring the author to prepare a detailed response letter answering substantive criticisms point by point, with the process weighted toward methodological rigour and completeness of empirical validation.
 
 ### Sensitive Topics
 
@@ -223,7 +223,7 @@ SciRev 評分:審稿報告品質 4.0/5.0(較高)，整體處理評分 3.0/5.0，
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com — 找到 1 則使用者投稿經驗（2015年案例：投稿→大修→接受約4個月，含具體時間軸與審稿風格描述，見 https://muchong.com/bbs/journal.php?view=detail&jid=1026）
-- 知乎 zhihu — 找到條目提及 ISSN、中科院三區、JCR Q2、影響因子約3、審稿週期約3個月 (https://zhuanlan.zhihu.com/p/506100760，內容摘要透過 WebSearch AI 取得，WebFetch 直接抓取被403拒絕，故僅間接引用)
+- 知乎 zhihu — 找到條目提及 ISSN、中科院三區、審稿週期約3個月 (https://zhuanlan.zhihu.com/p/506100760，內容摘要透過 WebSearch AI 取得，WebFetch 直接抓取被403拒絕，故僅間接引用)
 - LetPub letpub.com.cn — 找到使用者標籤化統計：審稿週期「較慢，6-12週」，接受難度「較易」(https://www.letpub.com.cn/index.php?journalid=1015&page=journalapp&view=detail)
 - fabiaoji — 搜尋主要命中的是 Robotics and Autonomous Systems（Elsevier姊妹刊，非本刊），未找到 Autonomous Robots 本刊的 fabiaoji 專頁內容，0 直接結果
 - Reddit r/AskAcademia — site:reddit.com 搜尋 0 相關結果，未發現任何討論串
@@ -263,3 +263,4 @@ SciRev 評分:審稿報告品質 4.0/5.0(較高)，整體處理評分 3.0/5.0，
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |

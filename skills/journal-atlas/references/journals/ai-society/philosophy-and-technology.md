@@ -62,7 +62,7 @@
 |--------|--------|
 | **Schedule** | Four issues per volume year with an occasional supplement: deposited volume and issue numbers show volume 39 issues 1 to 4 in 2026 and volume 38 issues 1 to 4 in 2025 (Crossref, retrieved 2026-11-23: https://api.crossref.org/journals/2210-5441). Articles carry running article numbers; the journal page of archive 2025-09-21 lists numbers 127 to 130 published between 17 and 20 September 2025. Wikipedia (secondary, via search result) calls it quarterly. |
 | **Articles per year (approx.)** | Crossref journal-article records by publication year after excluding 13 correction notices from the 797 deposited: 2021 54; 2022 103; 2023 84; 2024 139; 2025 180; 2026 to 23 Nov 224 (total 784). Output has risen steeply across the window. |
-| **Special issues?** | Yes: the aims page lists special issues with guest editors and "focused debates"; the collections page (archive 2026-08-25: https://web.archive.org/web/20260825002659/https://link.springer.com/journal/13347/collections) lists open collections with deadlines of 30 September 2026 and 1 December 2026 and an ongoing "Editorial Critical Perspectives" section, plus eight closed collections. |
+| **Special issues?** | Yes: the aims page lists special issues with guest editors and "focused debates"; the collections page (archive 2026-08-25: https://web.archive.org/web/20260825002659/https://link.springer.com/journal/13347/collections) listed collections with deadlines of 30 September 2026 and 1 December 2026 (both passed) and an ongoing "Editorial Critical Perspectives" section, plus eight closed collections. |
 
 ---
 
@@ -218,8 +218,8 @@
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Democracy / politics / power | High | An open collection on AI, persuasion and democratic backsliding (deadline 30 September 2026, collections page archive 2026-08-25) and a "politics and technology" associate-editor area; 92 of 430 records (21.4%) use democracy, political or power wording. |
-| Healthcare / medicine | High | An open collection on trust and adoption of medical AI (deadline 1 December 2026, same page); 48 of 430 (11.2%). |
+| Democracy / politics / power | High | A collection on AI, persuasion and democratic backsliding (deadline 30 September 2026, passed; collections page archive 2026-08-25) and a "politics and technology" associate-editor area; 92 of 430 records (21.4%) use democracy, political or power wording. |
+| Healthcare / medicine | High | A collection on trust and adoption of medical AI (deadline 1 December 2026, passed; same page); 48 of 430 (11.2%). |
 | Responsibility / accountability / moral agency | Medium | 59 of 430 (13.7%). |
 | Algorithmic bias / fairness / discrimination | Medium | 34 of 430 (7.9%). |
 | Privacy / surveillance | Medium | 27 of 430 (6.3%). |
@@ -246,15 +246,7 @@
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 4/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 4/4 (the editor's statements plus other corroboration)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -268,14 +260,6 @@ raise the experiential score.
 | Ongoing | Editors | Special issue CFP (deadline ongoing) | Open collection "Editorial Critical Perspectives": invitation-only forum for rapid interventions on emerging digital-society issues, from the editorial board and leading scholars; replies welcome; authors may contact the EIC | https://link.springer.com/journal/13347/collections (read 2026-12-16) | Current |
 
 ### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
 
 - year: 2026 | role: author | outcome: rejected | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/07_verification_architecture_of_institutions.html | public: yes | submissions: 4 | verified: no | also: https://frankgahl.com/research_portfolio/13_verification_preservation_infrastructure.html; https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html; https://frankgahl.com/research_portfolio/index.html | decisions: Paper 13 submitted 2026-03-29 (PHTE-D-26-00496), desk rejected 2026-04-23; Paper 07 submitted 2026-03-14 (PHTE-D-26-00403), desk rejected 2026-03-27; Paper 27 desk rejected, index-only, no ID or dates (became the foundation for Paper 33); Paper 16 submitted 2026-05-24 (PHTE-D-26-00892), rejected 2026-05-28
 
@@ -374,3 +358,4 @@ raise the experiential score.
 | 2026-12-16 | Added Editorial Statements (4/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: first-hand line corrected to 4 submissions (Paper 13 added, PHTE-D-26-00496, desk rejected 2026-04-23; Paper 27 added, index-only, desk rejected, became the foundation for Paper 33; the previously unattributed PHTE-D-26-00892 is identified as Paper 16, submitted 2026-05-24, rejected 2026-05-28); stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: template instructions removed; passed deadlines marked. | @Zaious (AI-assisted) |

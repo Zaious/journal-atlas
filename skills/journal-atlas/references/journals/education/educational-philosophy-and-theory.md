@@ -131,24 +131,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S117564099,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 553.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the first row (1866) exceeds the 696 records the journal has in the window.
-
-| Topic | Article Count |
-|-------|--------------|
-| Education, Philosophy, and Society | 1866 |
-| Educational Theory and Curriculum Studies | 533 |
-| Postmodernism in Literature and Education | 474 |
-| Critical and Liberation Pedagogy | 400 |
-| Educational theories and practices | 376 |
-| Pragmatism in Philosophy and Education | 282 |
-| Digital Education and Society | 281 |
-| Educational Philosophies and Pedagogies | 247 |
-| Education, Politics, and Culture Studies | 237 |
-| Posthumanist Ethics and Activism | 181 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Philosophy, and Society | 88 | 88 of 553 |
+| Critical and Liberation Pedagogy | 34 | 34 of 553 |
+| Digital Education and Society | 33 | 33 of 553 |
+| Higher Education Governance and Development | 17 | 17 of 553 |
+| Posthumanist Ethics and Activism | 17 | 17 of 553 |
+| Environmental and sustainability education | 17 | 17 of 553 |
+| Marxism and Critical Theory | 16 | 16 of 553 |
+| Postmodernism in Literature and Education | 11 | 11 of 553 |
+| University Challenges and Reforms | 10 | 10 of 553 |
+| Decolonial Thought and Epistemologies | 9 | 9 of 553 |
 
 ### Orientation
 
@@ -182,7 +180,7 @@
 - **Mandatory framing?** One scope condition is stated by the journal itself: 'manuscripts must be germane to the ongoing conversations and dialogues of educational philosophy', even when they come from other areas of educational research (live aims text, https://www.tandfonline.com/journals/rept20/about-this-journal, read in a real browser on 2026-11-24; the same wording is in the 2024-03-04 home-page copy https://web.archive.org/web/20240304155049/https://www.tandfonline.com/journals/rept20, the society's page https://pesa.org.au/our-publications/educational-philosophy-and-theory-epat, and the 2019 call https://pesa.org.au/images/docs/REPT_SI_CFP_template.pdf).
 - **What kind of engagement?** Engagement with educational-philosophy debate, not a named theoretical school. The 2024-03-04 aims text lists curriculum theory, educational administration, politics of education, educational history, educational policy and higher education as areas of applied educational research the journal has published, and encourages submissions from collateral areas in education, the arts and sciences and from professional educators.
 - **Article type and length**: original articles only in the live instructions, up to about 6000 words including references, an unstructured 200-word abstract and 3 to 4 keywords (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rept20, read in a real browser on 2026-11-24; same as the 2022-10-23 copy). The 2019 special-issue call lists short commentaries (600 words), research notes (1000) and full papers (6000). The live about page also says 'Collective Writing' articles undergo editor screening and carry published open responses (https://www.tandfonline.com/journals/rept20/about-this-journal).
-- **Special-issue framing seen**: the current call "Intelligence Beyond the Artificial" (guest editors affiliated with East China Normal University) asks what human capacities remain essential as AI spreads, invites essays and research-based analysis of about 6,000 words in APA style, with abstracts due 1 December 2026, notification by 31 December 2026 and full manuscripts due 1 May 2027 (https://callforpapers.taylorandfrancis.com/special_issues/intelligence-beyond-the-artificial/). Two earlier calls shown on the journal home copy of 2024-03-04: "South Korea as Method" and "Critical Times?" (see Epistemological section for the URL). A call on memory and autoethnographic inquiry in higher education: https://think.taylorandfrancis.com/special_issues/memory-meaning-and-autoethnographic-inquiry-as-epistemological-sources-sitting-with-the-crisis-of-higher-education/ (title and 6,000-word figure from a search summary; the page returned 404 on direct fetch).
+- **Special-issue framing seen**: the call "Intelligence Beyond the Artificial" (guest editors affiliated with East China Normal University) asks what human capacities remain essential as AI spreads, invites essays and research-based analysis of about 6,000 words in APA style, with abstracts due 1 December 2026 (passed), notification by 31 December 2026 and full manuscripts due 1 May 2027 (https://callforpapers.taylorandfrancis.com/special_issues/intelligence-beyond-the-artificial/). Two earlier calls shown on the journal home copy of 2024-03-04: "South Korea as Method" and "Critical Times?" (see Epistemological section for the URL). A call on memory and autoethnographic inquiry in higher education: https://think.taylorandfrancis.com/special_issues/memory-meaning-and-autoethnographic-inquiry-as-epistemological-sources-sitting-with-the-crisis-of-higher-education/ (title and 6,000-word figure from a search summary; the page returned 404 on direct fetch).
 - **Consequences of ignoring it**: Blank. No source states what happens to out-of-scope submissions, and no desk-rejection data exists (SciRev 0 reviews: https://scirev.org/journal/educational-philosophy-and-theory/).
 
 ### Methodological Preferences
@@ -357,3 +355,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 of 5 sampled pairs supported in a real browser, board count recounted and matching; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; passed deadlines marked. | @Zaious (AI-assisted) |

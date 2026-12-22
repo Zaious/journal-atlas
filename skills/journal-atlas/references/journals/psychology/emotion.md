@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | SciRev lists acceptance rate as not available (n/a) for this journal; a widely-repeated 77-80% rejection-rate figure appears on secondary/AI-aggregated pages (e.g. Grokipedia) but could not be traced to a primary APA or Scopus/JCR disclosure, so it is NOT included as a fact here. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [81/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [81/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev (2 self-reported reviews as of query date, 2026-07-13): first-round review ~2.7 months; total time to final decision ~8.9 months in the most recent report (one case reported an unusually long 15-month process with a 5-month second-revision round). LetPub (Chinese-author-facing aggregator) separately shows a crowd-tagged '8 weeks' average review speed but explicitly logs 0 written Chinese-author submission narratives ('同领域作者分享投稿经验：共0条'). These two numbers (2.7mo vs 8wk) are not reconcilable from available data and both rest on very thin samples — do not average them. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | SciRev (2 self-reported reviews as of query date, 2026-07-13): first-round review ~2.7 months; total time to final decision ~8.9 months in the most recent report (one case reported an unusually long 15-month process with a 5-month second-revision round). LetPub (Chinese-author-facing aggregator) separately shows a crowd-tagged '8 weeks' average review speed but explicitly logs 0 written Chinese-author submission narratives ('同领域作者分享投稿经验：共0条' (submission experiences shared by authors in the same field: 0 in total)). These two numbers (2.7mo vs 8wk) are not reconcilable from available data and both rest on very thin samples — do not average them. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** For the open 'Affect Dynamics Across Multiple Timescales' special issue (LOI due 2026-01-15, full manuscript due 2026-06-15, guest eds. Anthony D. Ong & Nilam Ram): papers must justify sampling frequency/duration relative to the hypothesized fast/slow process, show dynamic indices predict health beyond mean-level affect, separate within- from between-person effects, preregister and share code, and include a mandatory 500-750 word non-technical 'Conceptual Implications and Translational Value' section.
+- **Framing requirement noted by AI research:** For the 'Affect Dynamics Across Multiple Timescales' special issue, now closed (LOI due 2026-01-15, full manuscript due 2026-06-15, both passed; guest eds. Anthony D. Ong & Nilam Ram): papers must justify sampling frequency/duration relative to the hypothesized fast/slow process, show dynamic indices predict health beyond mean-level affect, separate within- from between-person effects, preregister and share code, and include a mandatory 500-750 word non-technical 'Conceptual Implications and Translational Value' section.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +261,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; passed deadlines marked. | @Zaious (AI-assisted) |

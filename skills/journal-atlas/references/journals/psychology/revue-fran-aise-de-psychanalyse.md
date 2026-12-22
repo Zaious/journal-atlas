@@ -137,7 +137,7 @@
 | Philosophy, Sociology, Political Theory | 628 |
 | Health, Medicine and Society | 585 |
 | Linguistics and Discourse Analysis | 359 |
-| French Urban and Social Studies | 292 |
+| French Territorial Governance | 292 |
 | Social Policies and Family | 236 |
 | Academic and Historical Perspectives in Psychology | 197 |
 
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Founded 1927, published under the Société psychanalytique de Paris (SPP), an IPA-affiliated society; flagship French-language psychoanalysis journal. 5 issues/year (4 quarterly + 1 congress special issue), each with a themed section (1/3-1/2 of an issue's original articles) built from a published 'argument', plus a dossier on a current clinical/societal issue, miscellaneous articles, and book/journal reviews. Current 2027-2028 CFP themes (checked 2026-07-13): 'De l'avenir d'une illusion' (deadline 2026-07-01), 'Transferts' (2026-09-01), 'Temps mêlés, temps démêlés' (2026-11-15), 'L'agir revisité' (2027-01-15), 'Mauvais parents' (2027-07-01).
+**Current positioning (what the journal accepts now):** Founded 1927, published under the Société psychanalytique de Paris (SPP), an IPA-affiliated society; flagship French-language psychoanalysis journal. 5 issues/year (4 quarterly + 1 congress special issue), each with a themed section (1/3-1/2 of an issue's original articles) built from a published 'argument', plus a dossier on a current clinical/societal issue, miscellaneous articles, and book/journal reviews. Current 2027-2028 CFP themes (checked 2026-07-13): 'De l'avenir d'une illusion' (deadline 2026-07-01, passed), 'Transferts' (2026-09-01, passed), 'Temps mêlés, temps démêlés' (2026-11-15, passed), 'L'agir revisité' (2027-01-15), 'Mauvais parents' (2027-07-01).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** clinical case discussion (psychoanalytic), metapsychological/theoretical essay, close reading of classical Freudian and post-Freudian texts, critical review of books/journals/cultural works
 
@@ -262,3 +262,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (length limit (characters), abstract limit, open access model (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones; passed deadlines marked. | @Zaious (AI-assisted) |
