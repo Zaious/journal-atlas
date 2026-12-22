@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: authors choose subscription or open access after acceptance (https://link.springer.com/journal/799/how-to-publish-with-us, read 2026-11-23). The home page says the journal has 108 open-access articles. OpenAlex open-access status of the 119 articles in the window: hybrid 67, closed 39, green 11, bronze 2 (OpenAlex works API, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | GBP 2190, USD 3090 or EUR 2490, subject to tax, fixed at the date of acceptance (https://link.springer.com/journal/799/how-to-publish-with-us, read 2026-11-23). OpenAlex lists USD 2990, an older figure (https://openalex.org/S110615584); the publisher page is used. Articles are published under CC BY-NC-ND or CC BY |
+| **APC (if OA chosen)** | GBP 2190, USD 3090 or EUR 2490, subject to tax, fixed at the date of acceptance (https://link.springer.com/journal/799/how-to-publish-with-us, read 2026-11-23). OpenAlex lists USD 2990, an older figure (https://openalex.org/S110615584); the publisher page is used. Articles are published under CC BY-NC-ND or CC BY; USD 3,190 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. The page says Springer Nature has agreements through which institutions can cover open-access costs and offers an institution look-up; no list read |
 
 ---
@@ -386,3 +386,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

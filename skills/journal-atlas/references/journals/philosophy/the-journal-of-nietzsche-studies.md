@@ -24,6 +24,7 @@
 | **URL** | https://www.psupress.org/journals/jnls_nietzsche.html |
 | **Author / Submission Guidelines** | https://www.psupress.org/journals/jnls_nietzsche.html |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.psupress.org/journals/jnls_nietzsche.html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -113,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | Suggested length 8,000 words including notes; longer works of exceptional quality are considered; submissions over 10,000 words (including notes) may be sent back ([source](https://philosophy.gsu.edu/jns/about/), read 2026-12-18) |
+| **Word limit** | Suggested length 8,000 words including notes; longer works of exceptional quality are considered; submissions over 10,000 words (including notes) may be sent back ([source](https://philosophy.gsu.edu/jns/about/), read 2026-12-18); the publisher's page gives a different limit, 30 pages ([source](https://www.psupress.org/journals/jnls_nietzsche.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 150–200 words, with 3–5 keywords ([source](https://philosophy.gsu.edu/jns/style-guide/), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -252,3 +253,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model (publisher-wide), time to decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | The second length limit, on the publisher's page, added; submission language added. | @Zaious (AI-assisted) |

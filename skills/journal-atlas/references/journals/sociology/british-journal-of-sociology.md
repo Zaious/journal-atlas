@@ -39,7 +39,7 @@
 | **5-Year IF** | Not stated (JCR is paywalled) | |
 | **h-index** | 207 (OpenAlex) | 2026-12-16 |
 | **CiteScore** | 5, as printed on the Wiley home page (https://web.archive.org/web/20250606130634/https://onlinelibrary.wiley.com/journal/14684446, copy dated 2025-06-06); 4.9 for 2022 on the Wiley metrics page (https://web.archive.org/web/20240109005013/https://onlinelibrary.wiley.com/journal/14684446/journal-metrics, copy dated 2024-01-09). Scopus figures as printed by the publisher | 2022 and a later year not printed |
-| **Acceptance Rate** | 27% on the Wiley home page, year not printed (copy dated 2025-06-06); 24% for 2022 ("0.24") on the Wiley metrics page (copy dated 2024-01-09). The two are different years of a publisher-reported metric; the page does not define how it is computed | 2022 and a later year not printed |
+| **Acceptance Rate** | 20% for 2025 ([source](https://onlinelibrary.wiley.com/journal/14684446/journal-metrics), read 2026-12-22). Older: 27% on the Wiley home page, year not printed (copy dated 2025-06-06); 24% for 2022 ("0.24") on the Wiley metrics page (copy dated 2024-01-09). The two are different years of a publisher-reported metric; the page does not define how it is computed | 2025 |
 | **Desk Rejection Rate** | Blank. No journal-reported figure found. SciRev lists 2 reviews, one of them an immediate rejection, and a 39-day decision time for immediate rejection with no stated n (https://scirev.org/journal/british-journal-of-sociology/, retrieved 2026-11-23) | |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev lists Sociology popularity quartile 62 (Q1), which is a SciRev popularity score, not a citation quartile | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.80 (OpenAlex proxy, not JCR) | 2026-12-15 |
@@ -50,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | 17 days from submission to first decision (Wiley home page, copy dated 2025-06-06, https://web.archive.org/web/20250606130634/https://onlinelibrary.wiley.com/journal/14684446); 42 for 2022 on the Wiley metrics page, with no unit printed (copy dated 2024-01-09). The editors say they aim for a 60-day average review time for articles sent out for review (LSE page, news item dated from the 2023-07-01 editor change, read 2026-11-23). The short figure probably includes desk rejections; the pages do not say | Publisher-reported; years differ |
+| **Time to first decision** | 25 days, median, for 2025 ([source](https://onlinelibrary.wiley.com/journal/14684446/journal-metrics), read 2026-12-22). Older: 17 days from submission to first decision (Wiley home page, copy dated 2025-06-06, https://web.archive.org/web/20250606130634/https://onlinelibrary.wiley.com/journal/14684446); 42 for 2022 on the Wiley metrics page, with no unit printed (copy dated 2024-01-09). The editors say they aim for a 60-day average review time for articles sent out for review (LSE page, news item dated from the 2023-07-01 editor change, read 2026-11-23). The short figure probably includes desk rejections; the pages do not say | Publisher-reported; years differ |
 | **Time to first review** | Blank. No separate figure found | |
 | **Time to acceptance (total)** | 225 for 2022 ("submission to acceptance", unit not printed, Wiley metrics page copy dated 2024-01-09, https://web.archive.org/web/20240109005013/https://onlinelibrary.wiley.com/journal/14684446/journal-metrics). SciRev has no handling-time figures for accepted manuscripts (2 reviews, https://scirev.org/journal/british-journal-of-sociology/) | Publisher-reported, 2022 |
 | **Time to publication (after acceptance)** | Blank. No figure found on the pages read | |
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid. OpenAlex open-access status of the 641 works dated 2021-2026 (all types): hybrid 337, closed 185, bronze 77, green 42 (OpenAlex works API group_by open_access.oa_status, retrieved 2026-11-23). The guidelines offer CC BY, CC BY-NC and CC BY-NC-ND licences "if the open access option is selected" (copy dated 2022-08-02) |
-| **APC (if OA chosen)** | The OpenAlex source record lists 3840 US dollars (https://openalex.org/S173252385, retrieved 2026-11-23); not confirmed on a Wiley page, so treat it as unverified. The guidelines copy dated 2022-08-02 mentions no submission fee or charge (searched for "fee", "charge" and "APC": 0 hits outside HTML comments) |
+| **APC (if OA chosen)** | USD 4,230 / GBP 3,160 / EUR 3,570 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14684446/homepage/fundedaccess), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. The Wiley home copy dated 2025-06-06 links "OA Advantages" and "fundedaccess" pages, which were not read |
 
 ---
@@ -247,7 +247,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal has adopted Wiley's "Expect" data-sharing policy: authors reporting original data are expected to archive it in a public repository where appropriate, must give a data availability statement, and are not required to share data to publish (guidelines copy dated 2022-08-02, https://web.archive.org/web/20220802160239/https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html) |
 | **OPSEC compatibility** | Double-blind: authors anonymise the manuscript and supply a separate title page (guidelines copy dated 2022-08-02). Preprint posting is allowed, yet the same page asks that submitted papers not appear on websites (see Preprint Policy) |
 | **AI use** | See AI Policy: Wiley guidance requires disclosure of AI use at submission (copy dated 2026-05-18); no journal-specific text found |
-| **Open access and cost** | Hybrid; no submission fee stated; APC unverified (OpenAlex lists 3840 dollars); see Open Access |
+| **Open access and cost** | Hybrid; no submission fee stated; APC USD 4,230; see Open Access |
 | **Authorship** | Authors must meet substantial-contribution, drafting and final-approval criteria and agree to be accountable; others go in the acknowledgments (guidelines copy dated 2022-08-02) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -368,11 +368,11 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 
 ### Soft Tax
 
-- **Time**: the publisher-reported first-decision figure is 17 days (home copy 2025-06-06) and 42 for 2022 (Review Cycle Time); submission to acceptance was 225 for 2022 (unit not printed). The editors aim at a 60-day average for papers sent out for review (LSE page). Figures differ by year and definition.
-- **Selectivity**: the publisher-reported acceptance rate is 27% (home copy 2025-06-06) and 24% for 2022 (Metrics). The definition is not printed.
+- **Time**: the publisher-reported first decision takes 25 days (median, 2025); older figures are 17 days (home copy 2025-06-06) and 42 for 2022 (Review Cycle Time); submission to acceptance was 225 for 2022 (unit not printed). The editors aim at a 60-day average for papers sent out for review (LSE page). Figures differ by year and definition.
+- **Selectivity**: the publisher-reported acceptance rate is 20% for 2025; older figures are 27% (home copy 2025-06-06) and 24% for 2022 (Metrics). The definition is not printed.
 - **Reviewer nomination**: three suggested assessors with positions and a justification each (Peer Review; 2022 copy).
 - **Preprint tension**: preprints are allowed, but the same page asks that the paper not be findable online (Preprint Policy), which a preprint would contradict.
-- **Open access cost**: the OpenAlex-listed APC is 3840 dollars, unverified (Open Access).
+- **Open access cost**: the APC is USD 4,230 (Open Access).
 
 ### Best Suited For
 
@@ -413,3 +413,4 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table labelled with its real period (all years); passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; time to first decision and acceptance rate updated to the 2025 figures. | @Zaious (AI-assisted) |

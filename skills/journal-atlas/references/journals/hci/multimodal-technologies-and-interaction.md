@@ -212,7 +212,7 @@
 - https://www.mdpi.com/journal/mti/special_issues/AI_People
 - https://www.mdpi.com/journal/mti/special_issues/Multimodal_Learning
 - https://www.mdpi.com/journal/mti/special_issues/deep_learning
-- https://www.mdpi.com/journal/mti/stats（出版社自報首次決定天數，透過WebSearch摘要取得，非直接一手截取，因mdpi.com反爬蟲機制阻擋WebFetch）
+- https://www.mdpi.com/journal/mti/stats (publisher's own figure: 23 days to the first decision; read 2026-12-22)
 - https://www.scirev.org/journal/multimodal-technologies-and-interaction/ — 0則使用者評論，審稿時長/桌拒率/接受率等欄位均顯示n/a
 
 **Fields no evidence was found for:**
@@ -270,3 +270,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Source line for the review time read on the page itself. | @Zaious (AI-assisted) |

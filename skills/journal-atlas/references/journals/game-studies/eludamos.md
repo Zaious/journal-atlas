@@ -40,7 +40,7 @@
 | **5-Year IF** | Not stated (JCR is paywalled) | |
 | **h-index** | 30 (OpenAlex, all years) | 2026-12-15 |
 | **CiteScore** | Not stated (Scopus, not read) | |
-| **Acceptance Rate** | Blank. No source: not on the pages read; no SciRev page exists (https://scirev.org/journal/eludamos/ returned HTTP 404, 2026-11-23) | 2026-11-23 |
+| **Acceptance Rate** | Blank. No source: not on the pages read; no SciRev page exists (HTTP 404, 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source; the review page says the editorial board decides whether an article is relevant before external review (https://septentrio.uit.no/index.php/eludamos/Review) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.62 (OpenAlex; proxy, not JCR) | 2026-12-15 |
@@ -211,7 +211,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Dominant tradition** | Advisory board of 21 entries with institution and country; masthead of 11 journal-editor entries (10 people plus an administrator account) and 8 section-editor entries that repeat names from the first list. No discipline labels are printed, so a discipline count is not possible | https://septentrio.uit.no/index.php/eludamos/Advisoryboard ; https://septentrio.uit.no/index.php/eludamos/about/editorialMasthead |
 | **Reviewer list size** | Blank. No public reviewer list was found on the pages read | https://septentrio.uit.no/index.php/eludamos/Review |
 | **Review model** | Double-blind, at least two independent experts (review page, read live 2026-11-23) | https://septentrio.uit.no/index.php/eludamos/Review |
-| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23) | https://scirev.org/journal/eludamos/ |
+| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23) | scirev.org |
 | **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 7 of 68 abstract-records and quantitative wording in 4, which is a publication fact, not a reviewer fact | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | The page reads as a Nordic and German critical-games-studies community: 6 of 10 named journal editors are at Norwegian institutions and 4 of 21 advisory-board members are in Germany | https://septentrio.uit.no/index.php/eludamos/about/editorialMasthead ; https://septentrio.uit.no/index.php/eludamos/Advisoryboard |
 
@@ -332,3 +332,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 not supported of 6 sampled pairs (a style guide wrongly recorded as not found, then read and used); wording slips corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

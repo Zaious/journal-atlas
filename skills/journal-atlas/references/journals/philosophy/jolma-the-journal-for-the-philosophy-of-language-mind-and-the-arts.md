@@ -188,6 +188,10 @@
 
 ### Practical Concerns
 
+| Concern | Detail |
+|---------|--------|
+| **Submission windows** | Papers are taken through one call at a time; the present call closes on 30 April 2027 ([source](https://edizionicafoscari.unive.it/en/edizioni4/riviste/the-journal-for-the-philosophy-of-language-mind-an/), read 2026-12-18) |
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -245,3 +249,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review (publisher-wide), word limit, abstract limit, open access model, APC (publisher-wide), review time (third-party), AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission dates. | @Zaious (AI-assisted) |

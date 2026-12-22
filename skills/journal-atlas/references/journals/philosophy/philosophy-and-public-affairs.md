@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | No journal-specific AI policy page for Philosophy & Public Affairs was found (its Wiley 'For Authors' page at onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html returned HTTP 402 on every fetch attempt, and no cross-source quoted P&PA-specific AI language). What is confirmed is Wiley's publisher-wide 2025 AI guidelines, which apply to Wiley journals absent a stricter journal override: generative AI may assist with language/grammar polishing, structural clarity, idea development, literature search, and code assistance; authors must disclose AI use transparently (in Methods/Acknowledgements) and remain fully accountable for content; AI tools cannot be listed as authors. This is a publisher default, NOT confirmed as P&PA-specific, hence low signal quality and leniency is an inference, not a measured fact. |
-| **Source URL** | https://newsroom.wiley.com/press-releases/press-release-details/2025/Wiley-Releases-AI-Guidelines-for-Authors/default.aspx |
+| **Has journal-specific AI policy?** | Yes ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
+| **Explicit permission gate?** | No gate: AI-written papers are refused, and a declaration is required |
+| **Leniency (1-5)** | 1 |
+| **Summary** | The journal prohibits AI-written content, meaning papers whose words are substantially written by AI. Light copy-editing with AI is acceptable. Authors must declare that they have not used AI to write the paper and describe how they used AI in the research; that second statement is printed with the paper, and detection software is used to check the first ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3140 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,810 / GBP 2,560 / EUR 3,180 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 12,000 words preferred; longer papers may be sent back without review ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 200 words ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -198,7 +198,6 @@
 - https://scirev.org/journal/philosophy-and-public-affairs/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific)**: The Wiley-hosted P&PA 'For Authors' page (onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html) returned HTTP 402 Payment Required on every fetch attempt and no search snippet quoted journal-specific AI language; only Wiley's publisher-wide 2025 AI guidelines could be confirmed, not confirmed as applied verbatim to this journal.
 - **preprint.allowed**: No public source (Wiley journal page inaccessible, no forum/blog discussion found) states P&PA's preprint-posting policy explicitly; left null rather than assuming standard Wiley green-OA defaults.
 - **experiential.reviewer_culture**: No first-hand SciRev reviews (0 on file), no muchong/zhihu results, no Reddit r/AskAcademia threads found discussing reviewer tone/culture at this journal specifically. Left null rather than inventing a generic 'rigorous but slow philosophy reviewers' narrative.
 - **positioning.accepts_now (recent article titles)**: Could not access the Wiley 'List of Issues' page (also behind the same 402 wall) to pull concrete 2024-2026 article titles; positioning is inferred from aims/scope statements and editorial-transition announcements rather than a sampled title list.
@@ -216,7 +215,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Papers substantially written by AI, or sent without the required declaration on AI (AI Policy).
 
 ### Soft Tax
 
@@ -244,3 +243,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own bar on AI-written papers added; word limit added; abstract limit added. | @Zaious (AI-assisted) |

@@ -68,13 +68,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous (single-anonymous stated as "anonymous review"; author identity withheld from reviewers) — two referees, Editor-in-Chief final decision with Associate Editor consultation |
+| **Type** | Double-anonymous ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/peer-review-information), read 2026-12-22). Two referees; the Editor-in-Chief decides in consultation with an Associate Editor |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.cambridge.org/core/journals/philosophy-of-science/information/peer-review-information/review-process
+> Source: https://www.cambridge.org/core/journals/philosophy-of-science/information/peer-review-information
 
 ### AI Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Publisher policy applies | Authors are sent to the Cambridge University Press preprint policy ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/journal-policies/publishing-ethics), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax; society members USD 2,925 / GBP 2,090 ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles at most 9,000 words, including abstract, footnotes, in-text citations, figures, tables and printed appendices ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 100 words ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -249,3 +249,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |

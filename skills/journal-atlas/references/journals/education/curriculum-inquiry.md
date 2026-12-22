@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Internal editorial screening first, then anonymous external peer review. The journal's own page says every submission is reviewed internally by the editorial team, which may send it for external review, ask for revisions first, or reject it, and that every published manuscript is anonymously peer reviewed by external experts; editors rely heavily on reviewers but are not bound by them (https://curriculum-inquiry.squarespace.com/editorial-review-process; retrieved 2026-11-23). The publisher's instructions (Wayback copy 2022-04-18, https://web.archive.org/web/20220418231644id_/https://www.tandfonline.com/action/authorSubmission?journalCode=rcui20&show=instructions&) call the review "double blind" by independent anonymous referees |
+| **Type** | Single anonymous, by one independent expert, after screening by the editor ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rcui20), read 2026-12-22). Internal editorial screening first, then anonymous external peer review. The journal's own page says every submission is reviewed internally by the editorial team, which may send it for external review, ask for revisions first, or reject it, and that every published manuscript is anonymously peer reviewed by external experts; editors rely heavily on reviewers but are not bound by them (https://curriculum-inquiry.squarespace.com/editorial-review-process; retrieved 2026-11-23). An older copy of the publisher's instructions (2022-04-18, https://web.archive.org/web/20220418231644id_/https://www.tandfonline.com/action/authorSubmission?journalCode=rcui20&show=instructions&) called it double blind |
 | **Transferable / Cascade?** | Blank. No source read |
 | **Reviewer reports published?** | Blank. No statement found in the pages read |
 | **Typical R+R rounds** | Blank. No source found. The journal's page lists "request that the author make revisions before being considered for peer review" as one possible editor outcome |
@@ -341,3 +341,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

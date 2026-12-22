@@ -98,8 +98,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription, with an open access option for a fee (Sage Choice) ([source](https://journals.sagepub.com/author-instructions/SEX), read 2026-12-22) |
-| **APC (if OA chosen)** | No fee on the subscription route (source 1). Open access price not verified: the price list could not be read. Third-party (OpenAlex, source 2): USD 3,910 ([source 1](https://journals.sagepub.com/author-instructions/SEX); [source 2](https://api.openalex.org/sources/issn:1363-4607), read 2026-12-22) |
+| **Model** | Hybrid: subscription, with an open access option for a fee (Sage Choice) ([source](https://journals.sagepub.com/author-instructions/SEX), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/SEX), read 2026-12-22) |
 
@@ -228,3 +228,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

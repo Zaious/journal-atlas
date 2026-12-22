@@ -39,7 +39,7 @@
 | **h-index** | 143 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.18 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Chinese compilation sites (学术之家/佩普学术 etc., not first-hand posts) mention an acceptance rate of about 14%, but it cannot be traced to a first-hand verifiable source, has low credibility, and is for reference only, not adopted as conclusive. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [243/1437] (Engineering & Technology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-anonymized (reviewers know author identity; authors anonymized to reviewers), minimum 2 independent reviewers |
+| **Type** | Single anonymized ([source](https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/publish/guide-for-authors), read 2026-12-22); at least two independent reviewers |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | This is Elsevier's generic publisher policy (not a page unique to this journal): at the writing stage generative AI / AI-assisted tools may be used, but only to improve language and readability; use must be disclosed in a separate statement at submission, and AI cannot replace the authors' critical thinking and final responsibility. Generative AI is prohibited altogether for images/figures/graphical abstracts (the journal's Guide for Authors page on ScienceDirect mentions this point, but WebFetch could not read the original page directly because of a 403; this point is relayed from a WebSearch summary). Reviewers may not use generative AI to assist review (Elsevier review policy page). No additional policy specific to this journal that is stricter or looser than the publisher's general rules was found. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
+| **Summary** | The guide says authors may use AI tools to support them in preparing a manuscript, not only for language, with a declaration of the use. Explanatory images made with AI are allowed in some cases; images that are primary research data are not ([source](https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/publish/guide-for-authors), read 2026-12-22). AI cannot replace the authors' own thinking and responsibility, and reviewers may not use generative AI for their review (Elsevier policy pages) |
+| **Source URL** | https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/publish/guide-for-authors |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes | In line with Elsevier's sharing policy ([source](https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/publish/guide-for-authors), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2630 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,510 / GBP 2,810 / EUR 3,200 excl. tax ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -215,7 +215,6 @@ First-hand SciRev review (only 1 piece of concrete written feedback, n=2 on the 
 
 **Fields deliberately left blank, and why:**
 - **peer_review.type (雙盲確認)**: 僅WebSearch摘要推論為single-anonymized，未能直接WebFetch ScienceDirect Guide for Authors原頁（403 Forbidden）逐字確認，未做二次交叉驗證
-- **ai_policy image/figure ban 原文**: ScienceDirect Guide for Authors頁403 Forbidden無法直接讀取，圖片AI禁令僅來自WebSearch二手摘要，未見原文逐字
 - **experiential.desk_reject_pct**: SciRev(n=2)未提供桌拒率欄位數字；中文論壇(小木虫/知乎/發表吧)搜尋僅得聚合站(LetPub/學術之家)頁面，未找到桌拒率相關一手貼文
 - **cross_language: 小木虫muchong.com 直接貼文**: 多次搜尋僅回傳LetPub、學術之家、爱科学等聚合站頁面，未能定位到muchong.com論壇原生討論串，可能該刊在小木虫討論量極低或未被索引到
 - **cross_language: 知乎 直接回答**: 搜尋僅回傳同一批聚合站連結，未見zhihu.com上的具體回答或討論串
@@ -267,3 +266,4 @@ First-hand SciRev review (only 1 piece of concrete written feedback, n=2 on the 
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; AI rule and review type corrected from the guide; an acceptance rate without a traceable source removed; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |

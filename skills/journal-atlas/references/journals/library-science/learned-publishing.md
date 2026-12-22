@@ -99,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully gold open access since 1 January 2025 ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
-| **APC (if OA chosen)** | An APC is charged on acceptance; the amount is pending (it was not on the pages read). No submission fee; ALPSP members get 10% off, and ALPSP covers the fee for members without funding ([source](https://www.alpsp.org/learned-publishing), read 2026-12-19) |
+| **Model** | Full OA: fully gold open access since 1 January 2025 ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 2,520 / GBP 2,090 / EUR 2,410 excl. tax ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx), read 2026-12-22). No submission fee; ALPSP members get 10% off, and ALPSP covers the fee for members without funding ([source](https://www.alpsp.org/learned-publishing), read 2026-12-19) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -227,3 +227,4 @@
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |

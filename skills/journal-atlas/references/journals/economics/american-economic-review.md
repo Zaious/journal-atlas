@@ -106,6 +106,8 @@
 | **APC (if OA chosen)** | No APC is described on the pages read. Fees are a submission fee and a per-page publication fee (see Format and Practical Concerns) |
 | **Gold OA offered?** | Blank. No gold or hybrid option described on the pages read; OpenAlex shows 3 hybrid works in the window |
 | **Read & Publish agreements** | Blank. No source read |
+| **Submission fee** | USD 200 for AEA members, USD 300 for non-members (high-income countries); USD 100 / 200 (middle-income); none (low-income). Half is refunded on rejection without review ([source](https://www.aeaweb.org/journals/aer/submissions), read 2026-12-22) |
+| **Page charge** | USD 15 per typeset page on acceptance ([source](https://www.aeaweb.org/journals/aer/submissions), read 2026-12-22) |
 
 ---
 
@@ -371,3 +373,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission fee added; page charge added. | @Zaious (AI-assisted) |

@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending; the earlier text described the policy of the former publisher, Oxford University Press, and no longer applies)* |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes ([source](https://www.thebsps.org/auxhyp/bjps-ai-policy/), read 2026-12-22) |
+| **Explicit permission gate?** | No gate: use is declared, no permission is asked for |
+| **Leniency (1-5)** | 2 |
+| **Summary** | The journal's own policy of October 2026: authors declare all AI use in thinking, research and writing, in a statement placed right after the abstract. Using AI for arguments, proofs, examples or summaries of the literature is strongly discouraged and makes desk rejection likely; so is using it to improve readability or organisation. AI is acceptable for early literature lists, for code behind formal models, and where AI is the topic. Referees and editors must not share manuscripts with AI ([source](https://www.thebsps.org/auxhyp/bjps-ai-policy/), read 2026-12-22) |
+| **Source URL** | https://www.thebsps.org/auxhyp/bjps-ai-policy/ |
 
 ### Preprint Policy
 
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 300 words ([source](https://www.journals.uchicago.edu/journals/bjps/instruct), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -201,7 +201,6 @@
 - https://www.thebsps.org/faq/faq-authors/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate / leniency**: No BJPS- or even OUP-journals-division-specific AI policy page could be directly verified (live fetch of the cited OUP URL returned only site navigation, not policy prose). Figure is a secondary-source inference from WebSearch snippets about OUP's general (books + journals) AI policy, not a first-hand confirmed journal-specific rule.
 - **experiential.desk_reject_pct**: SciRev shows 'n/a' for immediate-rejection decision time/rate; no forum or aggregator gave a numeric desk-reject percentage.
 - **experiential.reviewer_culture**: No first-hand discussion found on SciRev comments, muchong.com, zhihu, or Reddit r/AskAcademia describing reviewer tone/culture for this specific journal. muchong and zhihu searches returned only journal-directory/listing pages or unrelated generic posts (one zhihu result even returned a mismatched ISSN/submission-URL for a different journal, discarded as noise), and the Reddit search returned zero journal-specific threads.
 - **positioning.accepts_now (current TOC)**: Both journals.uchicago.edu and academic.oup.com current-issue/TOC pages returned 403/404 to WebFetch, so no direct 2025-2026 article-title sample was obtained; positioning relies on the About page's named thematic collections and general instructions instead of a fresh title scan.
@@ -249,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; publisher corrected (it is no longer Oxford); rows that described the old publisher's rules set to pending; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | The journal's own AI policy read and added; abstract limit added. | @Zaious (AI-assisted) |

@@ -81,9 +81,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Explicit permission gate?** | No gate: use is declared at submission |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide Elsevier policy (no Applied-Ergonomics-specific override found). Authors MAY use generative AI/AI-assisted tools only to improve language/readability, with human review of all output; AI tools must not be listed as author/co-author; use must be disclosed in a 'Declaration of Generative AI and AI-assisted technologies in the writing process' section. Reviewers/editors are NOT permitted to upload manuscripts into generative AI tools during peer review (confidentiality). Rated leniency 3 (permitted for language-polish only, not content generation) with a disclosure gate. |
+| **Summary** | The guide carries Elsevier's rule: authors may use AI tools to support them in preparing the manuscript, not only for language, but never in place of human thinking and only under human oversight. The use is declared at submission ([source](https://www.sciencedirect.com/journal/applied-ergonomics/publish/guide-for-authors), read 2026-12-22). AI tools cannot be authors, and reviewers and editors may not upload manuscripts to them (Elsevier policy pages) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
 
 ### Preprint Policy
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes | Anywhere at any time, under Elsevier's sharing policy ([source](https://www.sciencedirect.com/journal/applied-ergonomics/publish/guide-for-authors), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3400 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,400 / GBP 2,720 / EUR 3,100 excl. tax ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 3,000 to 5,000 words, excluding references, abstract, figures and tables ([source](https://www.sciencedirect.com/journal/applied-ergonomics/publish/guide-for-authors), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 100 to 150 words ([source](https://www.sciencedirect.com/journal/applied-ergonomics/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -267,3 +267,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added; AI rule corrected: use is not limited to language. | @Zaious (AI-assisted) |

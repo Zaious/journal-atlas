@@ -102,9 +102,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2630 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,040 / GBP 2,020 / EUR 2,520 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/forauthors.html), read 2026-12-22) |
 
 ---
 
@@ -113,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Papers of at most 8,000 words are preferred ([source](https://onlinelibrary.wiley.com/page/journal/14679973/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -250,3 +251,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; recorded that there is no submission fee. | @Zaious (AI-assisted) |

@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Publisher policy applies | Authors are sent to the Cambridge University Press preprint policy ([source](https://www.cambridge.org/core/journals/journal-of-symbolic-logic/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Limit in pages: mostly papers of up to 30 pages; longer papers are considered ([source](https://www.cambridge.org/core/journals/journal-of-symbolic-logic/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -249,3 +249,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, review time (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Word limit added; preprint rule added. | @Zaious (AI-assisted) |

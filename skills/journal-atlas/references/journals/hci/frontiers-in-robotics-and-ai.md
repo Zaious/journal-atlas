@@ -39,7 +39,7 @@
 | **h-index** | 114 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.93 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The only SciRev reviewer describes it as "Good process", with the interactive review system making revision approval quicker, but has concerns about the high APC (publication fee, about USD $2,125, per LetPub). One personal experience on 知乎 (an answer under a question on the positioning of robotics journals) describes: first draft completed within a month, six revisions with the supervisor, acceptance by the editor after two review rounds and three endorsements; reviewers were "嚴格但具建設性" (strict but constructive), technical discussion was detailed, and there was no unpleasant interaction outside the technical matters. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The only SciRev reviewer describes it as "Good process", with the interactive review system making revision approval quicker, but has concerns about the high APC (publication fee, about USD $2,125 at the time, per LetPub). One personal experience on 知乎 (an answer under a question on the positioning of robotics journals) describes: first draft completed within a month, six revisions with the supervisor, acceptance by the editor after two review rounds and three endorsements; reviewers were "嚴格但具建設性" (strict but constructive), technical discussion was detailed, and there was no unpleasant interaction outside the technical matters. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [361/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | 1900 USD |
+| **APC (if OA chosen)** | CHF 2,495 (A-type), CHF 2,000 (B-type), free (C-type) ([source](https://www.frontiersin.org/journals/robotics-and-ai/for-authors/publishing-fees), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -264,3 +264,4 @@ Only a single personal experience on 知乎 and a single SciRev review are avail
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

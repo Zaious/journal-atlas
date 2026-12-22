@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No journal-specific AI clause on the instruction page (checked 2026-11-23); the OUP journals-wide policy applies, and per that policy a journal's own guidance prevails if it differs |
+| **Has journal-specific AI policy?** | Yes ([source](https://academic.oup.com/jope/pages/general-instructions), read 2026-12-22) |
 | **Explicit permission gate?** | No prior-permission step in the OUP *journals* policy as read; disclosure is required |
-| **Leniency (1-5)** | 3 |
-| **Summary** | OUP journals policy (retrieved 2026-11-23): any generative-AI use must be disclosed, naming tool and version, how it was used and how the author directed and checked the output; disclosure goes in the cover letter and the Acknowledgements, plus Methods where AI was integral to the research; it is required at first submission and updated at each revision. Basic grammar correction and reference formatting are allowed without disclosure. Correction to the previous version of this entry: it cited the OUP *books* page, whose written-permission rule for AI-generated content is a books-division rule and was wrongly applied to this journal; leniency was 2 on that basis and is now 3. |
-| **Source URL** | https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors |
+| **Leniency (1-5)** | 2 |
+| **Summary** | The journal's own rule: generative AI may not be used to produce philosophical interpretations, arguments or scholarly judgments that are then presented as the author's own. AI for substantial editing, rewriting or reorganising is strongly discouraged and unlikely to be allowed; where it is proposed, its nature and extent must be disclosed. Translation by AI, also of quotations, must be disclosed and checked by the author ([source](https://academic.oup.com/jope/pages/general-instructions), read 2026-12-22). OUP journals policy (retrieved 2026-11-23): any generative-AI use must be disclosed, naming tool and version, how it was used and how the author directed and checked the output; disclosure goes in the cover letter and the Acknowledgements, plus Methods where AI was integral to the research; it is required at first submission and updated at each revision. Basic grammar correction and reference formatting are allowed without disclosure. |
+| **Source URL** | https://academic.oup.com/jope/pages/general-instructions ; https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors |
 
 ### Preprint Policy
 
@@ -101,8 +101,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Choice between an OA option (charged) and a standard licence (free, subscriber access); CC BY, CC BY-NC and CC BY-NC-ND offered (https://academic.oup.com/jope/pages/general-instructions, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | The instruction page states GBP 2,500 for 2023; the spine snapshot (2026-07-13) lists 3564 USD. The two are different years/sources and are kept side by side; no 2026 figure was read |
+| **Model** | Hybrid ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22). Choice between an OA option (charged) and a standard licence (free, subscriber access); CC BY, CC BY-NC and CC BY-NC-ND offered (https://academic.oup.com/jope/pages/general-instructions, retrieved 2026-11-23) |
+| **APC (if OA chosen)** | GBP 2,982 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Not stated on the instruction page; reduced rates or waivers for authors from qualifying developing countries are stated there |
 
 ---
@@ -231,7 +231,7 @@ Counts of articles mentioning each topic in titles/abstracts, 515 articles 2021-
 - Conflicts of interest must be declared both in the submission system and in a statement in the manuscript (https://academic.oup.com/jope/pages/general-instructions; the page is internally inconsistent on whether a statement is needed when there is nothing to declare).
 - Preprints: allowed and do not block submission; update the preprint status and DOI after acceptance (https://academic.oup.com/jope/pages/general-instructions).
 - OA and charges: OA charge GBP 2,500 stated for 2023, waivers for qualifying developing-country authors (https://academic.oup.com/jope/pages/general-instructions); standard licence is free.
-- AI: disclosure per OUP journals policy (URL in the AI Policy table).
+- AI: disclosure is required, and AI may not supply interpretations or arguments (AI Policy table).
 - Anonymisation: double-anonymised, so title page with author details must be separable from the manuscript (instruction page).
 - IRB/ethics-approval rule, data-availability statement, authorship criteria and independent-scholar rules: the instruction page states none of these (checked 2026-11-23).
 
@@ -313,3 +313,4 @@ Counts of articles mentioning each topic in titles/abstracts, 515 articles 2021-
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own AI rule added. | @Zaious (AI-assisted) |

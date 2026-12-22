@@ -9,6 +9,8 @@
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
+> **Publication status:** Paused — closed to submissions until 2027-01-18 (no new submissions from 18 December 2026 to 18 January 2027; the same notice also says the journal re-opens on 5 January) ([source](https://www.cambridge.org/core/journals/hypatia), read 2026-12-22).
+
 ---
 
 ## Identity
@@ -103,8 +105,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.cambridge.org/core/journals/hypatia/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax ([source](https://www.cambridge.org/core/journals/hypatia/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -251,3 +253,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; publication status added: closed to submissions until 2027-01-18. | @Zaious (AI-assisted) |

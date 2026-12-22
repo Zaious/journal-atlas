@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "Publishing model: Hybrid" on the journal home (archive 2026-04-24); after acceptance authors choose a subscription route (no APC) or open access (APC), under CC BY or CC BY-NC-ND (https://web.archive.org/web/20250926054600/https://link.springer.com/journal/11229/how-to-publish-with-us). |
-| **APC (if OA chosen)** | The page states the current APC as £2,290 GBP, $3,190 USD or €2,590 EUR, subject to VAT or local taxes, determined from the acceptance date (archive 2025-09-26). The OpenAlex-derived spine snapshot lists $2,990 USD, an older figure that differs. |
+| **APC (if OA chosen)** | USD 3,390 / GBP 2,390 / EUR 2,790 excl. tax ([source](https://link.springer.com/journal/11229/how-to-publish-with-us), read 2026-12-22); USD 3,590 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22). Set by the acceptance date |
 | **Read & Publish agreements** | The page says Springer Nature offers agreements enabling institutions to cover open-access costs and asks authors to check their institution; the list for this journal was not read. |
 
 ---
@@ -235,7 +235,7 @@
 | **Independent scholar friendliness** | Unaffiliated authors are handled explicitly: the journal records only their city and country of residence, not an e-mail address unless requested (guidelines, archive 2026-04-11). |
 | **Data transparency requirement** | Type 1 research data policy: depositing data in a public repository is encouraged, not required; for double-anonymous journals authors providing data to reviewers are strongly advised to blind authorship in the data (guidelines, archive 2026-04-11). |
 | **OPSEC compatibility** | Double-anonymous review: author names, affiliations and identifying information are removed from the text and files, acknowledgements go on the title page, and self-citation is in the third person; authors are expected to de-anonymise only after "accept but incomplete" (guidelines). Publisher preprint policy allows preprints but anonymity could be lost (see Preprint Policy). |
-| **Fees and OA** | Hybrid: no fee on the subscription route; open access carries an APC of £2,290, $3,190 or €2,590 (publishing-options page, archive 2025-09-26: https://web.archive.org/web/20250926054600/https://link.springer.com/journal/11229/how-to-publish-with-us). |
+| **Fees and OA** | Hybrid: no fee on the subscription route; open access carries an APC of USD 3,390 (see Open Access). |
 | **Competing interests** | A "Statements and Declarations" section with competing interests is required, and submissions without relevant declarations "will be returned as incomplete" (guidelines, archive 2026-04-11). |
 
 ### Editorial Statements
@@ -312,7 +312,7 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 - Length: no hard limit, but 15 to 30 printed pages is the stated rule of thumb (Format > Word limit).
 - Time: publisher dates for accepted papers show a median of 245 days from received to accepted (n=2,779), SciRev shows a first review round of 4.0 months and total handling of 5.5 months (n=6), and one reported desk rejection took about three months despite a stated four-day median (Review Cycle Time).
 - A "Statements and Declarations" section is mandatory, and LLM use must be documented in the Methods (Format; AI Policy).
-- Open access, if wanted or required by a funder, costs £2,290, $3,190 or €2,590 (Open Access > APC).
+- Open access, if wanted or required by a funder, costs USD 3,390 (Open Access > APC).
 - De-anonymisation step after "accept but incomplete" before final acceptance (Peer Review > Typical R+R rounds).
 
 ### Best Suited For
@@ -352,3 +352,4 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=326) and APA Blog 99%-with-comments figure accessed 2026-12-16; LetPub direct check 2026-12-16 (header 4 reviews, 1 visible report); experiential signal_quality 3/5 → 4/5 (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — APA n=326 plus SciRev n=6 plus multiple first-hand accounts; LetPub aggregates dropped in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 8 rows — undated journal-level AI note, 2016 editors' statement, guidelines exclusion list, aims-and-scope fit bar, 4 topical collections in progress with no deadline stated); updated ### AI Policy (journal-level AI note vs older guidelines text: conflict, unresolved; publisher rules written separately); added one Frank C. Gahl first-hand report line (2026, 2 submissions, both desk-rejected, public log, unverified) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

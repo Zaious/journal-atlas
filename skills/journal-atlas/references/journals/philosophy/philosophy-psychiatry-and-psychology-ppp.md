@@ -101,9 +101,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Primarily subscription; authors may choose open access after acceptance by telling the managing editor; no publication charge otherwise (Hopkins Press page, snapshot 2026-10-16) |
+| **Model** | Hybrid: primarily subscription; authors may choose open access after acceptance by telling the managing editor; no publication charge otherwise (Hopkins Press page, snapshot 2026-10-16) |
 | **APC (if OA chosen)** | USD 3,000 (same page, snapshot 2026-10-16) |
 | **Read & Publish agreements** | Not stated on the pages read |
+| **Submission fee** | None ([source](https://www.press.jhu.edu/journals/philosophy-psychiatry-psychology/author-guidelines), read 2026-12-22) |
 
 ---
 
@@ -322,3 +323,4 @@ Counts of records mentioning each topic in titles/abstracts among the 139 with a
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access model put first in its row; submission fee added. | @Zaious (AI-assisted) |

@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: OpenAlex open-access status of the 855 works dated 2021-2026: hybrid 492, closed 204, bronze 118, green 41 (https://api.openalex.org/works?filter=primary_location.source.issn:0022-2380,publication_year:2021-2026&group_by=open_access.oa_status, retrieved 2026-11-23). The Wiley guidelines copy (2023-12-09) says the author may publish under the standard copyright agreement or open access under a Creative Commons licence, and that the journal uses CC-BY, CC-BY-NC or CC-BY-NC-ND |
-| **APC (if OA chosen)** | Blank. The publisher's fee page was not read. OpenAlex's source record lists USD 4150, EUR 3470 and GBP 2780 (https://api.openalex.org/sources/S151705444, retrieved 2026-11-23); where OpenAlex took the figures from is not stated, so treat them as unverified. The 2023 guidelines copy says authors pay any applicable APC when signing the licence after acceptance |
+| **APC (if OA chosen)** | USD 4,580 / GBP 3,070 / EUR 3,830 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14676486/homepage/fundedaccess.html), read 2026-12-22). Payable when signing the licence after acceptance (guidelines, 2023 copy) |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -250,14 +250,14 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Journal-specific on reuse: authors using data they or their coauthors have already published must explain the new contribution and list every related article using the same dataset with similarities and differences; for widely used archival datasets only the most directly relevant prior work is cited (https://journalofmanagementstudies.ac.uk/publish/submit-to-jms/submit-journal-articles/, retrieved 2026-11-23). No open-data mandate found |
 | **OPSEC compatibility** | Each statement is attributed to the page that carries it (all read live 2026-11-23). The manuscript-preparation guidelines page (https://journalofmanagementstudies.ac.uk/publish/author-guidance/manuscript-preparation-guidelines/) supports two points only: author names stay out of the manuscript and go on a separate title page, and the text should avoid wording that suggests the authors' identities. "Double-blind" is stated on the review-process page (https://journalofmanagementstudies.ac.uk/publish/author-guidance/the-review-process/). The rule that people already familiar with the paper and the author's identity are "not eligible to act as reviewers", to be listed by the author, is on the journal-article submission page (https://journalofmanagementstudies.ac.uk/publish/submit-to-jms/submit-journal-articles/), in its cover-letter section. A preprint is allowed by publisher policy before submission (https://authors.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html) but the journal's stance on preprints is not stated |
 | **AI use** | Any AI use, including copy-editing and language, must be declared in the manuscript and the cover letter (https://journalofmanagementstudies.ac.uk/publish/author-guidance/manuscript-preparation-guidelines/) |
-| **Open access and cost** | Hybrid; APC not read (OpenAlex lists USD 4150 / EUR 3470 / GBP 2780, unverified); 492 of 855 works from 2021-2026 are hybrid open access in OpenAlex (https://api.openalex.org/works?filter=primary_location.source.issn:0022-2380,publication_year:2021-2026&group_by=open_access.oa_status) |
+| **Open access and cost** | Hybrid; APC USD 4,580; 492 of 855 works from 2021-2026 are hybrid open access in OpenAlex (https://api.openalex.org/works?filter=primary_location.source.issn:0022-2380,publication_year:2021-2026&group_by=open_access.oa_status) |
 | **Other submission rules** | Resubmission of a manuscript rejected by an editor is not considered unless the editor invites a completely revised manuscript (Wiley guidelines copy 2023-12-09, https://web.archive.org/web/20231209205314/https://onlinelibrary.wiley.com/page/journal/14676486/homepage/forauthors.html). The journal expects authors to review when asked (same copy). JMS Says authors must wait three years from acceptance before another proposal (live JMS Says page) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **signal_quality (0-5)**: overall 3. Per layer: Crossref keyword counts (methods, topics, voice) 3 (809 records, 78.5% with abstracts, counts are lower bounds; the denominator includes front matter without abstracts); OpenAlex metrics and country counts 4; publisher-wide policies 3 (Wiley AI and self-archiving pages read directly but undated); journal-specific policies and guidelines 4 for the live journal site (read directly 2026-11-23) and 3 for the Wayback copies of the Wiley pages (2023-2025); experiential layer 1 (SciRev n=2, self-selected, no calendar dates).
 
-**Per-subsection state (for the promotion gate)**: Epistemological, Framing, Methodological Preferences, Voice & Style, Reviewer Pool, Sensitive Topics and Practical Concerns rest on counts or journal text. Strong gaps: AI-policy table unread, ethics rules absent from the pages read, APC unread, preprint stance of the journal itself not stated, reviewer behaviour and review time beyond n=2 blank.
+**Per-subsection state (for the promotion gate)**: Epistemological, Framing, Methodological Preferences, Voice & Style, Reviewer Pool, Sensitive Topics and Practical Concerns rest on counts or journal text. Strong gaps: AI-policy table unread, ethics rules absent from the pages read, preprint stance of the journal itself not stated, reviewer behaviour and review time beyond n=2 blank.
 
 **Method.** Crossref records: `https://api.crossref.org/journals/0022-2380/works` (also via `works?filter=issn:0022-2380,from-pub-date:2021-01-01,until-pub-date:2026-11-23`, cursor paging, fields DOI, title, abstract, type, published, subject, author). 855 records: 809 of type journal-article (used) and 46 of type journal-issue (excluded); 635 of the 809 have abstracts. Abstract HTML tags were stripped. Each keyword was matched with a Python regular expression, case-insensitive, over title plus abstract, counting a record once; shares divide by 635. The two first-person expressions are the exception: they were run over the abstract text alone, not title plus abstract (recomputed 2026-11-23: 607 and 31 on abstracts alone; 607 and 39 on title plus abstract). Title-only counts run over all 809 titles. OpenAlex counts use group_by queries on `primary_location.source.issn:0022-2380,publication_year:2021-2026` (855 works), no key or email, single requests. The first-person expressions are case-sensitive: any first person `\b(?:I|[Mm]y|[Ww]e|[Oo]ur)\b`, singular `\b(?:I|[Mm]y)\b`. Board counts on the live site come from the HTML table rows of the Editorial Review Board and Strategic Advisory Board pages (last cell, Country, as printed) and from the Editors page's institution names; the Wiley copy's counts come from its list items (text after the last comma).
 
@@ -354,7 +354,7 @@ Africa* :: \bafrica\w*
 - Not read: the full text and Table 1 of the AI-policy editorial, the publisher's APC page, any Wiley ethics policy.
 - unreadable: LetPub was not checked for this journal.
 
-**Fields deliberately left blank, and why:** reviewer reports published; ethics-approval rule; independent-scholar rule; APC (not read); preprint stance of the journal; reviewer culture and competence (no first-hand source beyond SciRev n=2); JCR impact factor and quartile (paywalled, not stated).
+**Fields deliberately left blank, and why:** reviewer reports published; ethics-approval rule; independent-scholar rule; preprint stance of the journal; reviewer culture and competence (no first-hand source beyond SciRev n=2); JCR impact factor and quartile (paywalled, not stated).
 
 **Cross-language and forum checks performed:**
 - SciRev (English): 2 reviews read directly (https://scirev.org/reviews/journal-of-management-studies/); journal info fields empty.
@@ -383,7 +383,7 @@ Africa* :: \bafrica\w*
 - **Selectivity**: the publisher's box prints a 6% acceptance rate of unstated period (Metrics).
 - **Cover-letter work**: authors must reference specific JMS papers and list related articles on shared data (Format, Practical Concerns).
 - **Preprint uncertainty**: publisher policy allows preprints, but the journal pages do not say whether JMS treats one as prior publication (Preprint Policy).
-- **Open access cost**: gold open access carries an APC whose amount was not read (OpenAlex lists USD 4150 / EUR 3470 / GBP 2780, unverified; Open Access).
+- **Open access cost**: gold open access costs USD 4,580 (Open Access).
 
 ### Best Suited For
 
@@ -423,3 +423,4 @@ Africa* :: \bafrica\w*
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | APQ's public submission page (University of Illinois Press / Scholastica system) lists no dedicated generative AI use policy (whether for writing or reviewing). Searching Illinois Press journals and APA general guidance turned up no APQ-specific provision; the only AI-related content is two 2023 special issue calls on "AI ethics" and "whether AI can be a moral agent" (research topic calls, not submission policy). Leniency and permission gate are therefore both left blank; other publishers' (such as APA, UT Press) generic policies must not be substituted. |
-| **Source URL** | https://www.press.uillinois.edu/journals/?id=apq&tab=Submissions |
+| **Has journal-specific AI policy?** | Yes ([source](https://www.press.uillinois.edu/journals/?id=apq), read 2026-12-22) |
+| **Explicit permission gate?** | No gate: use is declared, no permission is asked for |
+| **Leniency (1-5)** | 3 |
+| **Summary** | Authors must disclose to the editors any use of generative AI, including for text, images, translation, text editing and bibliographies; they are solely accountable for the whole work, and AI tools cannot be listed as authors ([source](https://www.press.uillinois.edu/journals/?id=apq), read 2026-12-22) |
+| **Source URL** | https://www.press.uillinois.edu/journals/?id=apq |
 
 ### Preprint Policy
 
@@ -200,8 +200,6 @@
 - https://www.press.uillinois.edu/wordpress/call-for-papers-special-issues-of-american-philosophy-quarterly-on-ai/ (2023 CFP，截止日已過，僅作近年定位參考)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5**: 找不到 APQ 或 Illinois Press 針對該刊的公開 AI 使用政策頁面；不可用其他出版社通用政策替代填寫。
-- **ai_policy.gate**: 同上，無公開的允許/需揭露/禁止聲明可查證。
 - **experiential.desk_reject_pct**: SciRev 僅 1 筆評論、APA Survey 未拆分「桌拒」與「送外審後拒絕」，兩來源皆未提供明確的 desk-reject 百分比。
 - **experiential.reviewer_culture**: 跨語言查核（小木虫 muchong.com、fabiaoji、知乎、Reddit r/AskAcademia）均未找到針對 APQ 本刊（非同名天主教哲學季刊 American Catholic Philosophical Quarterly）的第一手審稿文化討論，故不編造敘事。
 
@@ -247,3 +245,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | The journal's own AI rule added. | @Zaious (AI-assisted) |

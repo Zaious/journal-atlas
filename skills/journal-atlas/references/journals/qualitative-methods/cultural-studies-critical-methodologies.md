@@ -94,7 +94,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: access is "Subscription" with optional open access via Sage Choice and Open Access agreements (mirror key-information box, 2026-11-23) |
-| **APC (if OA chosen)** | Not stated: the guidelines say only "See article processing charge information below" and no figure follows. The earlier entry's "Estimated $3,000-$3,910 USD" is unverified and not repeated as fact. |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Subscription submission cost** | None: "There are no fees payable to submit or publish in this journal" (mirror) |
 | **Read & Publish agreements** | Sage open access agreements exist; eligibility is decided by the corresponding author's affiliation at acceptance (mirror) |
 | **Source URL** | https://sage.cnpereading.com/storage/ext/submission-guidelines/page/author-instructions_CSC.html (Sage-hosted guidelines copy; the live page https://journals.sagepub.com/author-instructions/csc was not read) |
@@ -274,7 +274,7 @@ Overall `signal_quality` for this pass: **3/5**. Per layer: policy and format 3/
 - Sage author-instructions page (live): not fetched in this pass; read instead via (a) Wayback snapshot of 2022-09-30 (quarterly, "open-peer review", no word limit, APA 6th, abstract 150-250) and (b) the Sage-hosted copy https://sage.cnpereading.com/storage/ext/submission-guidelines/page/author-instructions_CSC.html (six issues a year, 8,000-word limit, abstract 150 words and 150-250 in different places, double- and single-anonymized in different places, APA Sixth Edition, AI-chatbot-authorship sentence). The copy is undated, so changes after it was captured are unseen.
 - Wayback copies read: journal home (2025-11-18), journal description (2021-04-16), editorial board (2021-04-24, newest found), Sage AI policy (2026-11-15), Sage humanities and social sciences ethics policy (2026-09-17).
 - SciRev (https://scirev.org/journal/cultural-studies-critical-methodologies/): page exists, popularity scores only; every journal-info and review field is "n/a".
-- Sage independent-researcher policy page: Cloudflare block, no archive copy found. Sage author archiving / APC pages: not read in this pass.
+- Sage independent-researcher policy page: Cloudflare block, no archive copy found. Sage author archiving page: not read in this pass.
 - OpenAlex: out of daily budget on 2026-11-23, so Metrics and Subject Density date from 2026-05 and the top-cited list and author-country counts could not be pulled; Crossref counts replace them. `topic_trend_scan.py` was not run (known broken).
 - Cross-language checks (小木虫, 知乎, fabiaoji, Reddit) were not repeated; the 2026-07-13 results above stand.
 
@@ -341,3 +341,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

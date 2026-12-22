@@ -68,13 +68,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single/double-anonymous per ACM Peer Review Policy (TSC-specific anonymity mode not separately confirmed) |
+| **Type** | Single-anonymous ([source](https://dl.acm.org/journal/tsc/author-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.acm.org/publications/policies/peer-review
+> Source: https://dl.acm.org/journal/tsc/author-guidelines
 
 ### AI Policy
 
@@ -271,3 +271,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

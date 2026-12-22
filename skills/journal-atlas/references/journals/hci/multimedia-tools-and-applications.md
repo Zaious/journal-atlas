@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-blind (as stated on the Springer journal page, ISSN 1380-7501 / e-ISSN 1573-7721; because the SpringerLink page currently requires a login cookie, this conclusion comes from a search engine summary rather than a direct screenshot) |
+| **Type** | Single-blind ([source](https://link.springer.com/journal/11042/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,9 +102,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/11042/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,290 / EUR 2,590 excl. tax ([source](https://link.springer.com/journal/11042/how-to-publish-with-us), read 2026-12-22); USD 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://link.springer.com/journal/11042/submission-guidelines), read 2026-12-22) |
 
 ---
 
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/11042/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -267,3 +268,4 @@ Only scattered, unsystematic descriptions: one case on the 小木虫 forum compl
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; abstract limit added; recorded that there is no submission fee. | @Zaious (AI-assisted) |

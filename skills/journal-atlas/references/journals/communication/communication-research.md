@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the guidelines state "Access: Subscription" and offer optional open access for a fee via the Sage Choice programme (guidelines copy 2025-05-28). OpenAlex open-access status of the 283 works dated 2021-01-01 to 2026-11-23: closed 141, hybrid 90, green 34, bronze 18 (https://api.openalex.org/works?filter=primary_location.source.id:S28604305,from_publication_date:2021-01-01,to_publication_date:2026-11-23&group_by=open_access.oa_status, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | 3900 USD as listed in the OpenAlex source record (https://api.openalex.org/sources/S28604305, apc_prices, retrieved 2026-11-23); the live guidelines page (read in a real browser 2026-11-24) names the Sage Choice programme for optional open access "for a fee" but prints no amount, so the figure is not confirmed on a Sage page (real browser also failed to give a number). The guidelines state there are no fees to submit or publish otherwise, that open access fees do not cover page or colour charges, and that colour figures appear in colour online at no cost (guidelines copy 2025-05-28) |
+| **APC (if OA chosen)** | USD 4,170 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route |
 | **Read & Publish agreements** | The guidelines say open access agreements may make publishing open access discounted or free, and that eligibility is decided by the corresponding author's affiliation at acceptance; the list of participating institutions was not read (guidelines copy 2025-05-28) |
 
 ---
@@ -245,7 +245,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Encouraged, not required: authors "are encouraged to" share data in a public repository and to include a data availability statement, and if data cannot be shared the statement should say why; the data availability statement itself is listed among the title page statements (guidelines copy 2025-05-28) |
 | **OPSEC compatibility** | Double-anonymized: a fully anonymized manuscript, identifying information on a separate title page that reviewers do not see, no author names in the file name, headers or footers (guidelines copy 2025-05-28, https://web.archive.org/web/20250528143554/https://journals.sagepub.com/author-instructions/crx). A preprint is allowed before submission (Preprint Policy, https://web.archive.org/web/20250706191632/https://us.sagepub.com/en-us/nam/journal-author-archiving-policies-and-re-use), which would expose identity; the guidelines ask authors to tell the editorial office about a posted preprint |
 | **AI use** | Disclose in the Methods or Acknowledgements, naming the model and purpose; AI cannot be an author (https://web.archive.org/web/20241213223927/https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai; guidelines copy 2025-05-28) |
-| **Open access and cost** | Hybrid; no fee to submit or publish otherwise; OpenAlex lists an APC of 3900 USD (not confirmed by the Sage page); 90 of 283 recent works are hybrid open access in OpenAlex (see Open Access) |
+| **Open access and cost** | Hybrid; no fee to submit or publish otherwise; the APC is USD 4,170; 90 of 283 recent works are hybrid open access in OpenAlex (see Open Access) |
 | **Third-party submissions** | Writing or editing assistance from a third party must be stated in the Acknowledgements and the cover letter; the editor may decline submissions made by a third party instead of the authors (guidelines copy 2025-05-28) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -260,7 +260,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - https://web.archive.org/web/20261016212743/https://journals.sagepub.com/home/crx (home, snapshot 2026-10-16)
 - https://web.archive.org/web/20241213223927/https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai (Sage generative AI policy, snapshot 2024-12-13)
 - https://web.archive.org/web/20250706191632/https://us.sagepub.com/en-us/nam/journal-author-archiving-policies-and-re-use (Sage author archiving and re-use, snapshot 2025-07-06)
-- https://web.archive.org/web/20250706191519/https://us.sagepub.com/en-us/nam/sage-choice (Sage Choice page, snapshot 2025-07-06; fetched, amount not read)
+- https://web.archive.org/web/20250706191519/https://us.sagepub.com/en-us/nam/sage-choice (Sage Choice page, snapshot 2025-07-06)
 - https://api.crossref.org/journals/0093-6502 and https://api.crossref.org/journals/0093-6502/works (283 journal-article records 2021-01 to 2026-11-23; sort by citations for the most-cited list)
 - https://api.openalex.org/works?filter=primary_location.source.id:S28604305 (group_by type, authorships.countries, open_access.oa_status) and https://api.openalex.org/sources/S28604305
 - https://jufo-rest.csc.fi/v1.1/kanava/53785 (Finnish JUFO record)
@@ -273,7 +273,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - Direct curl to https://journals.sagepub.com/author-instructions/crx, /description/crx and /editorial-board/crx: HTTP 403 on 3 tries each with a browser User-Agent and cookie jar (2026-11-23). Wayback `id_` copies were read instead (dates above).
 - Read in a real browser 2026-11-24: https://journals.sagepub.com/editorial-board/crx (166 current entries) and https://journals.sagepub.com/author-instructions/crx (page limit confirmed, 12,800-word wording gone; the collapsed sections were read from the page's hidden text, with no clicks).
 - Needs real-browser read: https://journals.sagepub.com/aims-scope/crx (aims copy is 2023-06-18)
-- Real browser also failed: no Sage page read prints the Sage Choice charge for this journal (the guidelines say only "for a fee"); the OpenAlex figure of 3900 USD stays unconfirmed.
 - LetPub: not queried in this pass; no LetPub figure recorded.
 - A third-party listing (xueshu.com, seen only as a search summary) reported 8 issues a year; secondary, unverified, not fetched, not counted.
 
@@ -305,7 +304,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: no turnaround figure is published; the single SciRev review records 4.0 months for a first round and 9.0 months in total for an accepted paper (Review Cycle Time, n=1, undated).
-- **Open access cost**: gold OA is paid through Sage Choice; OpenAlex lists 3900 USD, not confirmed by a Sage page (Open Access).
+- **Open access cost**: gold OA is paid through Sage Choice and costs USD 4,170 (Open Access).
 - **Reporting burden**: APA-style statistics with effect sizes, a recommended power analysis, confidence intervals for bootstrapping, a recommended correlation matrix online, and a title page of statements (Format, Practical Concerns).
 - **Preprint**: allowed before submission, but no updated preprint version while under review (Preprint Policy), and a posted preprint exposes identity under double-anonymized review.
 
@@ -347,3 +346,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

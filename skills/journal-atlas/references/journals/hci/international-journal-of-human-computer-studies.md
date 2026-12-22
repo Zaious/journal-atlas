@@ -48,7 +48,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | 25 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | *(pending — Elsevier typical 4-6 months)* | |
+| **Time to acceptance (total)** | *(pending)* | 4-6 months is typical at Elsevier, without a source for this journal |
 | **Time to publication (after acceptance)** | Rapid (online-first on ScienceDirect) | |
 
 ### Publication Frequency
@@ -276,3 +276,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | An unsourced publisher estimate moved out of the value cell. | @Zaious (AI-assisted) |

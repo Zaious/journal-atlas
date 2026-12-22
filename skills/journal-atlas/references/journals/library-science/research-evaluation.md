@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (optional open access for a fee) ([source](https://academic.oup.com/rev/pages/why-publish), read 2026-12-19) |
-| **APC (if OA chosen)** | The open access option carries a charge; the amount is given only through OUP's calculator tool, not on the journal's pages; no charge for the standard licence, and no page or colour charges ([source](https://academic.oup.com/rev/pages/General_Instructions), read 2026-12-19) |
+| **APC (if OA chosen)** | EUR 3,353 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22). No charge for the standard licence, and no page or colour charges ([source](https://academic.oup.com/rev/pages/General_Instructions), read 2026-12-19) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -227,3 +227,4 @@
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

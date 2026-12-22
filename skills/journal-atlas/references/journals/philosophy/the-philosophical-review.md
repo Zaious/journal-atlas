@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No set maximum; papers over 15,000 words, including abstract, references and footnotes, are discouraged ([source](https://read.dukeupress.edu/the-philosophical-review/pages/Submission_Guidelines), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | About 150 words ([source](https://read.dukeupress.edu/the-philosophical-review/pages/Submission_Guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -247,3 +247,4 @@ The sample is tiny (only 1 SciRev record); that author describes the referee com
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Word limit added; abstract limit added. | @Zaious (AI-assisted) |

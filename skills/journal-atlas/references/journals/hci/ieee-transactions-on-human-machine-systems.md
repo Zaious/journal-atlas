@@ -24,6 +24,7 @@
 | **URL** | https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037 |
 | **Author Guidelines** | https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/ |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-22) |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S2476799526 |
 
@@ -71,7 +72,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single and/or double anonymous peer review ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6221037), read 2026-12-18) |
+| **Type** | Single-anonymous, at least two independent reviewers ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per IEEE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -267,3 +268,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission language added; review type corrected. | @Zaious (AI-assisted) |

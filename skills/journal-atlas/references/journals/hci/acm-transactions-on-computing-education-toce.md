@@ -24,6 +24,7 @@
 | **URL** | https://dl.acm.org/journal/toce |
 | **Author / Submission Guidelines** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-22; other languages only where the content needs them) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -93,8 +94,8 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
-| Under review | *(pending)* | |
+| Pre-submission | Yes | May also be posted while the paper is under review ([source](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-22) |
+| Under review | Yes | [source](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-22 |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
 
@@ -267,3 +268,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (word limit, open access model, APC, time to first decision, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Preprint rule added; submission language added. | @Zaious (AI-assisted) |

@@ -101,7 +101,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Two routes: subscription-only (no author charge, copyright transfer) or gold open access under CC-BY on payment of a fee (https://www.imprint.co.uk/open-access/, retrieved 2026-11-23). A page lists open-access JCS articles, including Volume 33 issues 7-8 and 9-10 (https://www.imprint.co.uk/open-access-journal-of-consciousness-studies/) |
+| **Model** | Hybrid: two routes: subscription-only (no author charge, copyright transfer) or gold open access under CC-BY on payment of a fee (https://www.imprint.co.uk/open-access/, retrieved 2026-11-23). A page lists open-access JCS articles, including Volume 33 issues 7-8 and 9-10 (https://www.imprint.co.uk/open-access-journal-of-consciousness-studies/) |
 | **APC (if OA chosen)** | GBP 1,500, excluding VAT, one-off per article for JCS (https://www.imprint.co.uk/open-access/, retrieved 2026-11-23) |
 | **Read & Publish agreements** | Not stated on the pages read |
 
@@ -330,3 +330,4 @@ Counts of articles mentioning each topic in titles/abstracts, 310 articles with 
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |

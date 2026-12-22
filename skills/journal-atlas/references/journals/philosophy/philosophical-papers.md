@@ -69,13 +69,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Initial editor screening, then refereeing by usually two referees (journal-stated); double-blind — third-party (Articlo summary of the author instructions) ([journal](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions); [Articlo](https://www.getarticlo.com/journals/philosophical-papers), read 2026-12-18) |
+| **Type** | Double-blind ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22). Initial editor screening, then usually two referees ([journal page](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: *(pending)*
+> Source: https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20
 
 ### AI Policy
 
@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
+| **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22). Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -106,6 +106,7 @@
 | **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) |
 | **APC (if OA chosen)** | An Article Publishing Charge may be asked if open access is chosen; amount not stated on the journal page; USD 2,950 — third-party (JournalsFinder) ([journal](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions); [JournalsFinder](https://journalsfinder.com/journal/philosophical-papers), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22); no page charges either |
 
 ---
 
@@ -116,7 +117,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | No limit stated for original articles; unsolicited re-readings of 4,000–7,000 words; essays of 6,000–9,000 words as stated in the call for papers for the Essay Prize for Emerging Scholars from Africa ([journal](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions); [call for papers](https://callforpapers.taylorandfrancis.com/special_issues/philosophical-papers-essay-prize-for-emerging-scholars-from-africa/), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | No more than 200 words (100–200 words) — third-party (Articlo summary of the author instructions) ([source](https://www.getarticlo.com/journals/philosophical-papers), read 2026-12-18) |
+| **Abstract limit** | 100 to 200 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -253,3 +254,4 @@
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Review type now cited from the journal or publisher page; abstract limit now cited from the journal's own page; recorded that there is no submission fee; the journal's request for an AI statement added. | @Zaious (AI-assisted) |

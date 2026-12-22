@@ -209,7 +209,7 @@
 
 **Sources cited across this entry:**
 - https://eva-london.org/publications/
-- https://ewic.bcs.org/category/19269
+- https://ewic.bcs.org/ (series home; the category page used before no longer opens)
 - https://www.bcs.org/about-us/learned-publishing/electronic-workshops-in-computing-ewic/
 - https://www.bcs.org/media/9409/publishing-policy.pdf
 - https://www.scienceopen.com/hosted-document?doi=10.14236%2Fewic%2FEVA2025.0
@@ -266,3 +266,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status recorded from the publisher/source page. Key submission facts from publisher pages (status (proceedings series), open access model, APC), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

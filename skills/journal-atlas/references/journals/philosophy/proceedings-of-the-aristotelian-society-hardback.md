@@ -9,6 +9,8 @@
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
+> **Publication status:** Not open to submissions — the main papers are written by invitation; only discussion notes and replies, up to 2,000 words, may be sent in without one ([source](https://academic.oup.com/aristotelian/pages/General_Instructions), read 2026-12-22).
+
 ---
 
 ## Identity
@@ -249,3 +251,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publication status added: papers by invitation, discussion notes open. | @Zaious (AI-assisted) |

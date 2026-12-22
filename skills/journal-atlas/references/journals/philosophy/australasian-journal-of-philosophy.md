@@ -9,6 +9,8 @@
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
+> **Publication status:** Paused — closed to submissions until 2027-02-08 (the editorial office closes every year from early December to early February) ([source](https://www.tandfonline.com/journals/rajp20), read 2026-12-22).
+
 ---
 
 ## Identity
@@ -253,3 +255,4 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; an editor's characterisation by name removed, the reported fact kept; online ISSN corrected (the old number fails its check digit); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publication status added: closed to submissions until 2027-02-08. | @Zaious (AI-assisted) |

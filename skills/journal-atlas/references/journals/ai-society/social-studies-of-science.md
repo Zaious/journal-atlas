@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with optional open access through Sage Choice and Sage open-access agreements (guidelines, archive 2025-07-01). The guidelines state there are no fees to submit or publish. |
-| **APC (if OA chosen)** | Journal-specific amount not recorded. Sage's Sage Choice page says standard Sage Choice APCs range from 3,000 to 4,000 USD, with some titles higher or lower (archive 2025-07-06: https://web.archive.org/web/20250706191519/https://us.sagepub.com/en-us/nam/sage-choice). The spine has no APC for this title. |
+| **Model** | Hybrid: subscription journal with optional open access through Sage Choice and Sage open-access agreements (guidelines, archive 2025-07-01). The guidelines state there are no fees to submit or publish. |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Offered: eligibility is decided from the corresponding author's affiliation at acceptance (guidelines, archive 2025-07-01). |
 
 ---
@@ -244,7 +244,7 @@
 | **Independent scholar friendliness** | No affiliation requirement stated; the title page asks for the institution where the research was conducted. |
 | **Data transparency requirement** | A data availability statement is part of the required "Statements and Declarations" on the title page; Sage's research-data policy encourages deposit in a public repository, and if data cannot be shared the statement must say why. |
 | **OPSEC compatibility** | Double-anonymized; preprints are accepted for consideration but updated versions must not be posted during review (Preprint Policy above). |
-| **Fees and OA** | No fee to submit or publish; optional open access through Sage Choice at a Sage-set APC (standard range 3,000 to 4,000 USD on Sage's page, archive 2025-07-06) or via an institution's agreement. |
+| **Fees and OA** | No fee to submit or publish; optional open access through Sage Choice at USD 3,910 (see Open Access) or via an institution's agreement. |
 | **Competing interests** | A declaration of conflicting interest and a funding statement are required on the title page (guidelines, archive 2025-07-01). |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -304,7 +304,7 @@ Regexes used for every keyword count (case-insensitive, run on 2026-11-23 over t
 - A cover letter justifying fit with the journal is requested (Framing Requirements).
 - Time: no cycle-time figure is published by the journal or measurable in Crossref (Review Cycle Time), so turnaround cannot be planned from evidence.
 - The reference style is not determinable from the archived page (Format > Reference limit).
-- Open access is a paid option at a Sage-set fee in the 3,000 to 4,000 USD range for most Sage titles; the journal-specific figure was not found (Open Access).
+- Open access is a paid option at USD 3,910 (Open Access).
 
 ### Best Suited For
 
@@ -340,3 +340,4 @@ Regexes used for every keyword count (case-insensitive, run on 2026-11-23 over t
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

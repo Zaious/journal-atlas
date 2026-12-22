@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Partly. The guidelines (Wayback copy of 2025-07-11) say that if AI-powered tools are used in manuscript preparation, the submitting author is fully responsible for accuracy, presentation and appropriate citation of other scholars' work, and point to the Sage AI policy. The detailed rules are the publisher-wide Sage policy |
+| **Has journal-specific AI policy?** | Yes: the journal has its own guidance on AI for authors and reviewers ([source](https://journals.sagepub.com/page/asq/1.asq-guidance-for-ai-use-for-authors-and-reviewers), read 2026-12-22). The guidelines (Wayback copy of 2025-07-11) say that if AI-powered tools are used in manuscript preparation, the submitting author is fully responsible for accuracy, presentation and appropriate citation of other scholars' work, and point to the Sage AI policy. The detailed rules are the publisher-wide Sage policy |
 | **Explicit permission gate?** | No gate found. Sage policy (the live page https://us.sagepub.com/en-us/nam/artificial-intelligence-policy returned HTTP 403 on 2026-11-23, 5 tries; the text was read on the Wayback copy dated 2026-11-05, https://web.archive.org/web/20261105171425id_/https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy, which sorts AI use as "assistive (and no longer requiring disclosure), generative (requiring disclosure), and prohibitive"): assistive use such as language, grammar or structure suggestions needs no disclosure; generative use that produces content affecting methodology, analysis, results or conclusions must be disclosed on submission |
 | **Leniency (1-5)** | 3 (allowed; generative use needs disclosure, assistive use does not; same rubric as the Mind entry) |
-| **Summary** | Sage policy: disclosure required for generative uses such as literature compilation, translation, AI-generated code, visualisation, illustrations and reference compilation; authors verify all outputs and cite original sources rather than AI tools as primary sources; inappropriate use includes fabricated references, generated data, and AI interviews in place of participants; an editor who finds undisclosed inappropriate use can reject at any stage; reviewers may use AI to help write and format their reports but stay responsible, and must not breach confidentiality; editors must not use AI to generate decision letters or summaries of unpublished research |
-| **Source URL** | https://us.sagepub.com/en-us/nam/artificial-intelligence-policy ; https://web.archive.org/web/20250711084530/https://journals.sagepub.com/author-instructions/ASQ |
+| **Summary** | The journal asks authors to disclose AI use in the submission process; authors stay accountable for everything they submit and should check any claim or analysis AI helped with. Reviewers may use AI only to improve the wording of their own report, not to read, summarise or assess a manuscript ([source](https://journals.sagepub.com/page/asq/1.asq-guidance-for-ai-use-for-authors-and-reviewers), read 2026-12-22). Sage policy: disclosure required for generative uses such as literature compilation, translation, AI-generated code, visualisation, illustrations and reference compilation; authors verify all outputs and cite original sources rather than AI tools as primary sources; inappropriate use includes fabricated references, generated data, and AI interviews in place of participants; an editor who finds undisclosed inappropriate use can reject at any stage; reviewers may use AI to help write and format their reports but stay responsible, and must not breach confidentiality; editors must not use AI to generate decision letters or summaries of unpublished research |
+| **Source URL** | https://journals.sagepub.com/page/asq/1.asq-guidance-for-ai-use-for-authors-and-reviewers ; https://us.sagepub.com/en-us/nam/artificial-intelligence-policy ; https://web.archive.org/web/20250711084530/https://journals.sagepub.com/author-instructions/ASQ |
 
 ### Preprint Policy
 
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (Sage Choice) by inference: OpenAlex open-access status of the 138 research articles dated 2021-11-23 to 2026-11-23: hybrid 62, closed 54, green 17, bronze 5 (OpenAlex works API, retrieved 2026-11-23). The Sage open-access page describes the hybrid route as publishing open access in subscription journals for a processing charge (https://us.sagepub.com/en-us/nam/open-access-at-sage, read 2026-11-23). The journal's own pages read do not describe an open-access route |
-| **APC (if OA chosen)** | Blank. No APC amount found for this journal on the pages read |
+| **APC (if OA chosen)** | USD 4,170 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Gold OA offered?** | Evidence of hybrid open-access articles (62 of 138, above); the route is not described in the guidelines copy read |
 | **Read & Publish agreements** | Blank. The Sage page says institutions may have agreements; no list read |
 
@@ -243,8 +243,8 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Independent scholar friendliness** | Sage states it welcomes submissions from independent researchers, does not discriminate by affiliation status, and may ask for underlying data, funding documentation or ethics approvals (https://www.sagepub.com/journals/publication-ethics-policies/policy-on-submissions-from-independent-researchers, read 2026-11-23). ASQ asks that each author's affiliation be where the research was conducted (guidelines, Wayback copy of 2025-07-11) |
 | **Data transparency requirement** | Required: all authors must explain how they will share information on their data and methods in a way suited to their data and methods, and the plan must be implemented before acceptance (Data and Methods Transparency Policy PDF above; guidelines, Wayback copy of 2025-07-11). Sage's general data policy is at https://www.sagepub.com/journals/publication-ethics-policies/research-data-sharing-policies |
 | **OPSEC compatibility** | Blind review with a separate title page; authors should take precautions to preserve blinding, remove working papers from public websites where possible, and avoid excessive self-citation (guidelines). The cover letter must list people who have seen the paper and any overlapping submissions (same page) |
-| **AI use** | Submitting author fully responsible; Sage policy requires disclosure of generative uses (https://us.sagepub.com/en-us/nam/artificial-intelligence-policy) |
-| **Open access and cost** | Hybrid evidence in OpenAlex (62 of 138 articles); APC amount not found (see Open Access) |
+| **AI use** | Use is disclosed at submission and the submitting author is fully responsible (the journal's own guidance, see AI Policy); Sage policy requires disclosure of generative uses (https://us.sagepub.com/en-us/nam/artificial-intelligence-policy) |
+| **Open access and cost** | Hybrid evidence in OpenAlex (62 of 138 articles); the APC is USD 4,170 (see Open Access) |
 | **Prior publication and resubmission** | A paper under review elsewhere cannot be submitted; related papers must be disclosed; a rejected manuscript should not be resubmitted, even revised, unless the decision letter explicitly invites it (guidelines, Wayback copy of 2025-07-11; FAQ PDF). ASQ cannot give pre-review feedback, including on fit (FAQ PDF) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -324,7 +324,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Fields deliberately left blank, and why:**
 - Time to acceptance, time to publication, reviewer culture, reviewer competence variance, single versus double blind: no source on the pages read (one SciRev entry only).
-- APC amount, read-and-publish agreements, transfer policy, reviewer-report publication, special issues, IRB rule: not found on the pages read.
+- Read-and-publish agreements, transfer policy, reviewer-report publication, special issues, IRB rule: not found on the pages read.
 - Impact factor, quartile: paywalled, not stated by policy.
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports beyond the one SciRev entry):**
@@ -393,3 +393,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; the journal's own AI guidance added. | @Zaious (AI-assisted) |

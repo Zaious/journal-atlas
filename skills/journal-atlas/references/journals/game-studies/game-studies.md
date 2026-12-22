@@ -53,7 +53,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Blank. No figure on the pages read; no SciRev page (https://scirev.org/journal/game-studies/ returned HTTP 404, 2026-11-23). The guidelines say the editors "set a deadline for you to do some re-writing if necessary" without a time | |
+| **Time to first decision** | Blank. No figure on the pages read; no SciRev page (HTTP 404, 2026-11-23). The guidelines say the editors "set a deadline for you to do some re-writing if necessary" without a time | |
 | **Time to first review** | Blank. No figure found | |
 | **Time to acceptance (total)** | Blank. No figure found | |
 | **Time to publication (after acceptance)** | Blank. The guidelines say accepted papers "go through a process of proof editing"; no time figure | |
@@ -216,7 +216,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Dominant tradition** | Editorial board copy of 2025-05-23: 8 entries = 3 editors (Editor-in-Chief, Managing Editor and Deputy Editor-in-Chief, Editorial Assistant) and 5 advisory editors; the page prints positions and institutions, not discipline labels, so no discipline count is possible | https://web.archive.org/web/20250523074433id_/https://gamestudies.org/2501/ed_board |
 | **Reviewer list size** | 212 names with institutions on the "Board of reviewers" page copy of 2025-06-19 (counted from the page text; a name without a comma-separated institution would be missed) | https://web.archive.org/web/20250619052330id_/https://gamestudies.org/2501/board |
 | **Review model** | Double-blind by the board of reviewers (guidelines copy 2025-12-04) | https://web.archive.org/web/20251204211103id_/https://gamestudies.org/2501/submission_guidelines |
-| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23); the 2015 editorial says it recorded "extremely few complaints about review quality" in the editor's words | https://scirev.org/journal/game-studies/ ; https://web.archive.org/web/20260115172922id_/https://gamestudies.org/1501/articles/editorial |
+| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23); the 2015 editorial says it recorded "extremely few complaints about review quality" in the editor's words | scirev.org ; https://web.archive.org/web/20260115172922id_/https://gamestudies.org/1501/articles/editorial |
 | **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; titles with quantitative wording are 1 of 98 and with qualitative wording 0, which is a publication fact from titles, not a reviewer fact | Title counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | Board of reviewers includes many Nordic institutions by name (Tampere University, University of Bergen, IT University of Copenhagen and University of Jyväskylä among them) alongside North American, British and Australian ones; no count by country was taken | https://web.archive.org/web/20250619052330id_/https://gamestudies.org/2501/board |
 
@@ -253,7 +253,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Sources cited across this entry:**
 - Wayback copies of gamestudies.org pages fetched with `curl --compressed` and the `id_` route: about (2026-01-02), submission_guidelines (2025-12-04), ed_board (2025-05-23), board of reviewers (2025-06-19), archive (2026-04-22), issue 15.1 editorial (2026-01-15); each URL given where used. The live site refused every connection (curl returned no HTTP status on 5 tries each for the home and 2501/about pages and on 3 tries each for the 1501 editorial, the 2601/about page and /submission_guidelines; WebFetch reported a refused connection).
-- https://jufo-rest.csc.fi/v1.1/kanava/56455 ; https://scirev.org/journal/game-studies/ (HTTP 404)
+- https://jufo-rest.csc.fi/v1.1/kanava/56455 ; SciRev has no page for the journal (HTTP 404)
 - Local spine (OpenAlex snapshot 2026-07-13): rows inconsistent, not used (see Metrics)
 
 **Method notes:** the archive page copy of 2026-04-22 holds an alphabetical author index whose entries read: author names, "title", "Game Studies, Volume V, issue I" and a URI. Entries of volume 21 issue 1 onward were parsed with a regular expression: 108 items in 18 issues. Item type was read from the URI: a path containing "cfp" or "call" is a call for papers, "editorial" an editorial, "review" a review, anything else an article (98 articles). Titles of the 98 articles were counted with the regexes below (Python re, IGNORECASE). Share = hits / 98. Broad patterns over-count: G19 matches "player" in any sense, G20 matches "design", G14 matches "labour" and "politic-" stems, G22 matches "history" and "archive" in any sense. The window here (May 2021 to February 2026) differs from the 2021-11-23 start used in the other entries of this directory.
@@ -336,3 +336,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (live site still unreachable: real browser also failed, connection timed out; no facts changed) | @Zaious |
 | 2026-11-24 | Corrections after independent verification (History topic count 4 to 5; reopening claim dropped, 2026-04-18 guidelines copy cited; board countries printed for only some entries) | @Zaious |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed; banner added: closed to unsolicited submissions; submission status corrected. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

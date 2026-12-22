@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: a standard licence or an open access licence ([source](https://academic.oup.com/JDH/pages/General_Instructions), read 2026-12-18) |
-| **APC (if OA chosen)** | GBP 2,741 — third-party (OpenAlex figure via JournalCompass); OUP's journal pages state no amount ([source](https://journalcompass.com/en/journals/journal-of-design-history-09524649.html), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,993 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -261,3 +261,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

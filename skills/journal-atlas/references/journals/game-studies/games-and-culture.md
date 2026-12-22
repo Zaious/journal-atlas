@@ -40,7 +40,7 @@
 | **5-Year IF** | Not stated (JCR is paywalled) | |
 | **h-index** | 104 (OpenAlex, all years) | 2026-12-15 |
 | **CiteScore** | Not stated (Scopus, not read) | |
-| **Acceptance Rate** | Blank. No source: not on the pages read; SciRev's journal page has no editor-provided figure (https://scirev.org/journal/games-and-culture/, retrieved 2026-11-23) | 2026-11-23 |
+| **Acceptance Rate** | 4.5% ([source](https://journals.sagepub.com/description/GAC), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | Blank. No journal figure; SciRev gives no immediate-rejection time (n/a) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.16 (OpenAlex; proxy, not JCR) | 2026-12-15 |
@@ -51,7 +51,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Publisher target: "initial review within three months of receipt" (instructions copy 2025-08-02, https://web.archive.org/web/20250802191833id_/https://journals.sagepub.com/author-instructions/GAC ). Self-reported SciRev, n = 3 reviews: mean first review round 4.2 months; the three entries show first rounds of 7.3, 21.7 and 26.0 weeks (https://scirev.org/journal/games-and-culture/ and https://scirev.org/reviews/games-and-culture/, retrieved 2026-11-23) | A target, not a measured median; SciRev is self-reported with n = 3 |
+| **Time to first decision** | 2 days, median, as printed by the publisher; this must include quick editorial decisions ([source](https://journals.sagepub.com/description/GAC), read 2026-12-22). Publisher target: "initial review within three months of receipt" (instructions copy 2025-08-02, https://web.archive.org/web/20250802191833id_/https://journals.sagepub.com/author-instructions/GAC ). Self-reported SciRev, n = 3 reviews: mean first review round 4.2 months; the three entries show first rounds of 7.3, 21.7 and 26.0 weeks (https://scirev.org/journal/games-and-culture/ and https://scirev.org/reviews/games-and-culture/, retrieved 2026-11-23) | Publisher figure; SciRev is self-reported with n = 3 |
 | **Time to first review** | Blank. No separate figure found | |
 | **Time to acceptance (total)** | SciRev, n = 3: mean total handling time of accepted manuscripts 5.1 months; individual entries 15.1, 23.7 and 28.0 weeks, all three accepted (https://scirev.org/reviews/games-and-culture/, retrieved 2026-11-23) | n = 3, self-reported |
 | **Time to publication (after acceptance)** | Blank. No source read | |
@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal ("Access: Subscription") with optional open access via SAGE Choice and agreements (instructions copy 2025-08-02) |
-| **APC (if OA chosen)** | Amount not on the pages read. "There are no fees payable to submit or publish in this journal"; open access is "for a fee" (instructions copy) |
+| **Model** | Hybrid: subscription journal ("Access: Subscription") with optional open access via SAGE Choice and agreements (instructions copy 2025-08-02) |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route |
 | **Gold OA offered?** | Optional (see Model) |
 | **Read & Publish agreements** | SAGE open access agreements exist and eligibility is decided by the corresponding author's affiliation at acceptance (instructions copy); the participating-institution list was not read |
 
@@ -240,7 +240,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | A data availability statement is required on the Title Page; authors who cannot share data say why (instructions copy) |
 | **OPSEC compatibility** | Double-anonymised: names, funders, committees and acknowledgments on the Title Page only; no author names in file names or headers; preprints accepted and the preprint DOI entered at submission (instructions copy 2025-08-02, https://web.archive.org/web/20250802191833id_/https://journals.sagepub.com/author-instructions/GAC) |
 | **AI use** | Chatbots may not be listed as authors; the disclosure rules sit on the unread SAGE policy page (see AI Policy) |
-| **Open access and cost** | No fees to submit or publish; optional open access for a fee, amount not read (see Open Access) |
+| **Open access and cost** | No fees to submit or publish; optional open access for USD 3,910 (see Open Access) |
 | **Funding and permissions** | A funding statement is required even if none, a declaration of conflicting interest is required, and permissions for reproduced material must be supplied (instructions copy 2025-08-02) |
 | **Prior and parallel publication** | The manuscript must be original work; SAGE's prior-publication guidance is linked from the preprint paragraph (instructions copy) |
 
@@ -269,12 +269,11 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Unreadable pages (never filled from memory):**
 - Read in a real browser 2026-11-23 (curl got 403): https://journals.sagepub.com/author-instructions/GAC , https://journals.sagepub.com/editorial-board/GAC , https://journals.sagepub.com/aims-scope/GAC , https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy , https://www.sagepub.com/author-archiving-and-re-use-msg
-- Still not read: https://www.sagepub.com/open-access-agreements-msg (institution list) and the open-access fee amount
+- Still not read: https://www.sagepub.com/open-access-agreements-msg (institution list)
 - The OpenAlex scaffold was not used (no OpenAlex request in this pass); OpenAlex ID, i10-index and OpenAlex topic counts are therefore not recorded.
 
 **Fields deliberately left blank, and why:**
-- Acceptance rate, desk rejection rate, abbreviation, time to first review, transfer and cascade, reviewer reports published, reviewer list: no source on the pages read.
-- APC amount: not on the pages read.
+- Desk rejection rate, abbreviation, time to first review, transfer and cascade, reviewer reports published, reviewer list: no source on the pages read.
 - Reviewer culture, competence variance, quantitative mindset bias: only SciRev n = 3 exists.
 - Author countries: Crossref has no country field.
 - Impact factor and quartile: paywalled, not stated by policy.
@@ -301,7 +300,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: a three-month initial-review target against SciRev's 4.2-month first-round mean with n = 3 (Review Cycle Time); the two are not reconciled.
-- **Cost**: no submission or publication fee; optional open access carries a fee whose amount was not read (Open Access).
+- **Cost**: no submission or publication fee; optional open access costs USD 3,910 (Open Access).
 - **Reference budget**: references count inside the 8000 words, which cuts the room for a long literature section (Format).
 
 ### Best Suited For
@@ -314,7 +313,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 - Papers needing more than about 8800 words including references: the limit counts references (Format).
 - Technical game-AI or engineering papers: AI or machine-learning wording is 6 of 319 abstract-records (1.9%, G10), so the evidence base here is thin (Orientation).
-- Authors who need a fixed decision time or acceptance rate: neither is published (Review Cycle Time, Metrics).
+- Authors who need a fixed decision time: only a median of 2 days to first decision is published, and none for reviewed papers (Review Cycle Time).
 
 ### Rejection Fallback Chain
 
@@ -339,3 +338,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; the board and SciRev rows corrected afterwards, board figures read in a real browser; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; acceptance rate and median time to first decision added; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

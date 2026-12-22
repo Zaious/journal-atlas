@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with optional open access via Sage Choice and Open Access agreements, "discounted or free of charge depending on the agreement" (QHR guidelines section 6.3, snapshot 2025-08-07) |
-| **APC (if OA chosen)** | Not stated on the pages read; no amount recorded |
+| **Model** | Hybrid: subscription journal with optional open access via Sage Choice and Open Access agreements, "discounted or free of charge depending on the agreement" (QHR guidelines section 6.3, snapshot 2025-08-07) |
+| **APC (if OA chosen)** | USD 4,710 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Exist through Sage's institutional Open Access agreements; the list is on a separate Sage page that was not read |
 
 ---
@@ -323,7 +323,7 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 **Unreadable or blank:**
 - Live Sage pages: the editorial-board page returned HTTP 403 to automated fetch; the guidelines and home pages were read only as archive snapshots, so policies may have changed.
 - Current editorial board: not obtainable; the 2021 snapshot is dated.
-- APC amount, special issues, journal-specific embargo: not stated on pages read.
+- Special issues, journal-specific embargo: not stated on pages read.
 - OpenAlex `works` keyword counts and OpenAlex top-cited list: the free daily budget was exhausted; Crossref replaced them.
 - JCR impact factor: not stated; the journal's pages show differing figures between snapshots.
 - Reviewer culture: no first-hand source.
@@ -394,3 +394,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

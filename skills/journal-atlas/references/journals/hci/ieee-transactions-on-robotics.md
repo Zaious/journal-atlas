@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes ([source](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/), read 2026-12-22) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | IEEE/IEEE-RAS policy (common to all IEEE journals, confirmed as applicable by the official T-RO Information for Authors page): use of generative AI to assist writing/figures/code is allowed, but the name of the AI system and the scope of use must be disclosed in the Acknowledgment; pure grammar polishing/editing may go undisclosed (disclosure still recommended). Prohibited: listing AI as an author, using AI to fabricate/falsify data or figures, and reviewers processing manuscripts under review on public AI platforms (a serious breach of confidentiality that the IEEE RAS publication ethics committee will investigate and act on). Authors remain fully responsible for AI output (in line with the COPE position). |
-| **Source URL** | https://www.ieee-ras.org/publications/guidelines-for-generative-ai-usage/ |
+| **Summary** | The journal's page says the Editorial Board rejects, without review, articles with an insufficient contribution by the authors because of the use of AI tools ([source](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/), read 2026-12-22). IEEE/IEEE-RAS policy (common to all IEEE journals, confirmed as applicable by the official T-RO Information for Authors page): use of generative AI to assist writing/figures/code is allowed, but the name of the AI system and the scope of use must be disclosed in the Acknowledgment; pure grammar polishing/editing may go undisclosed (disclosure still recommended). Prohibited: listing AI as an author, using AI to fabricate/falsify data or figures, and reviewers processing manuscripts under review on public AI platforms (a serious breach of confidentiality that the IEEE RAS publication ethics committee will investigate and act on). Authors remain fully responsible for AI output (in line with the COPE position). |
+| **Source URL** | https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/ ; https://www.ieee-ras.org/publications/guidelines-for-generative-ai-usage/ |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Limit in pages: a first submission should be at most 18 pages ([source](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -263,3 +263,4 @@ SciRev shows a review report quality rating of 4.5/5.0, review comment difficult
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own AI rule added; word limit added. | @Zaious (AI-assisted) |

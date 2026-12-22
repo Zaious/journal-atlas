@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | EUR 2,700 on the publisher's 2027 list ([source](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -242,3 +242,4 @@ The scholar Diego Machuca noted in a comment on the Endoxa blog that Apeiron's r
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

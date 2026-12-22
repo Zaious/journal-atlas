@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ("Publishing model: Hybrid" on the journal home page; the page counts 446 open access articles in the journal, https://link.springer.com/journal/11406, retrieved 2026-11-23). OpenAlex open-access status of the 758 works dated 2021-2026: closed 373, hybrid 295, green 65, bronze 25. Crossref carries a Creative Commons licence URL on 294 of 760 journal articles |
-| **APC (if OA chosen)** | GBP 2390 / USD 3290 / EUR 2690 for articles accepted at the time of retrieval, subject to VAT or local taxes (https://link.springer.com/journal/11406/how-to-publish-with-us, retrieved 2026-11-23). OpenAlex lists a different, older price (USD 3190), so the journal page is used |
+| **APC (if OA chosen)** | GBP 2390 / USD 3290 / EUR 2690 for articles accepted at the time of retrieval, subject to VAT or local taxes (https://link.springer.com/journal/11406/how-to-publish-with-us, retrieved 2026-11-23). OpenAlex lists a different, older price (USD 3190), so the journal page is used; USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -354,3 +354,4 @@ Evidence for this score: the 2023 inaugural editorial, the 2022 outgoing-editor 
 | 2026-12-16 | Revision per Claude review on PR #24: restored the journal guidelines page's AI template wording (read 2026-12-16) beside current publisher guidance, marked conflict, unresolved; corrected the "Philosophy and Contemporary Art" CFP row — guest editors Elisa Caldarola and Elsa Saliba, invited contributors Costello, Kulvicki, Irvin, Terrone (philevents 154269); Has-policy label set to No (journal page carries only the publisher's template text) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

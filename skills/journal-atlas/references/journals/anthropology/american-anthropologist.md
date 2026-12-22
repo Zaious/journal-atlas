@@ -244,6 +244,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **AI use** | Allowed with disclosure under Wiley's policy; AI cannot be an author (https://authorservices.wiley.com/ethics-guidelines/index.html, retrieved 2026-11-23); see AI Policy |
 | **Open access and cost** | No author fee on the subscription route; OnlineOpen is an optional paid route (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23); APC USD 3750 per Wiley's price list (https://authorservices.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx, updated 12 October 2026, read 2026-11-23) |
 | **Platform change** | All new manuscripts since 15 April 2025 go through the Wiley Research Exchange platform; earlier submissions stay in ScholarOne (https://www.americananthropologist.org/how-to-submit, retrieved 2026-11-23) |
+| **Article types not taken** | Proposals for special sections and Vital Topics Forums are not accepted at present; research articles are open ([source](https://www.americananthropologist.org/how-to-submit), read 2026-12-22) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -341,3 +342,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (Wiley journal home and metrics: acceptance rate, median decision, acceptance and publication times, CiteScore; Wiley author-guidelines page is a stub) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |

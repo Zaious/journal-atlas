@@ -100,8 +100,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access: free online access to all research publications ([source](https://www.frontiersin.org/journals/computer-science/sections/human-media-interaction/about), read 2026-12-18) |
-| **APC** | CHF 1,795 for A-type articles (including Original Research); CHF 1,440 for B-type articles; free for C-type articles (corrections, editorials) ([source](https://www.frontiersin.org/journals/computer-science/sections/human-media-interaction/for-authors/publishing-fees), read 2026-12-18) |
+| **Model** | Full OA: fully open access: free online access to all research publications ([source](https://www.frontiersin.org/journals/computer-science/sections/human-media-interaction/about), read 2026-12-18) |
+| **APC** | CHF 1,795 (A-type), CHF 1,440 (B-type), free (C-type) ([source](https://www.frontiersin.org/journals/computer-science/for-authors/publishing-fees), read 2026-12-22) |
 | **Subscription submission cost** | N/A — fully OA |
 | **Currency note** | Invoices in CHF; exchange rate risk for authors |
 | **Waiver / Discount** | Low/middle-income country waivers via World Bank classification; institutional partnerships |
@@ -285,3 +285,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |

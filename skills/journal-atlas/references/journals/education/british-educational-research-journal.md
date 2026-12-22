@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (subscription with optional open access). Evidence: the society says no fee is charged for publishing in BERJ other than optional open access charges and colour (https://www.bera.ac.uk/publication/british-education-research-journal; retrieved 2026-11-23), and the guidelines say authors who choose open access are charged a fee (Wayback copy 2024-02-01) |
-| **APC (if OA chosen)** | Blank. The live guidelines say authors who choose open access are charged a fee and point to the journal's Open Access page for the APC (https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/forauthors.html, read 2026-11-24); that page was not read |
+| **APC (if OA chosen)** | USD 4,120 / GBP 2,730 / EUR 3,450 excl. tax ([source](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/fundedaccess.html), read 2026-12-22) |
 | **Gold OA offered?** | Yes, per the two statements above |
 | **Read & Publish agreements** | Blank. The guidelines point to Wiley's author compliance tool and funder agreement pages, which were not read |
 
@@ -245,7 +245,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The live guidelines list a data availability statement among the statements and say the journal expects supporting data to be deposited in a public archive where possible (https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/forauthors.html, read 2026-11-24); the 2024-02-01 copy added that a data archiving statement is required on all papers, with the dataset cited in the Methods and exceptions for legal or ethical reasons if the editors are told at submission |
 | **OPSEC compatibility** | Double-blind: the manuscript must carry no names, affiliations or acknowledgements, and own work is cited in the third person (2024-02-01 copy). Preprints may be posted at any time per the same page, which can reveal identity to reviewers |
 | **AI use** | Disclosure required by the publisher; AI cannot be an author (https://www.wiley.com/en-us/publish/article/ai-guidelines/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid; no submission fee per the society, with optional open access and colour charges (https://www.bera.ac.uk/publication/british-education-research-journal); APC amount not read |
+| **Open access and cost** | Hybrid; no submission fee per the society, with optional open access and colour charges (https://www.bera.ac.uk/publication/british-education-research-journal); the APC is USD 4,120 |
 | **Originality screening** | Papers are routinely screened with iThenticate before being considered for peer review (2024-02-01 copy) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -278,7 +278,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, reviewer culture, reviewer competence variance, quantitative bias: no first-hand source beyond four SciRev reviews; a LetPub page for the title was not located by search.
-- APC: the Open Access page was not read.
 - Impact factor, quartile: paywalled, not stated by policy. OpenAlex topic table: added on 2026-11-25 from one works-API request (see Subject Density).
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
@@ -305,7 +304,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: editors aim for a first decision within 12 weeks (Review Cycle Time); SciRev, n=4, reports 4.0 months total handling for accepted manuscripts and 66 days for an immediate rejection. Both are small-n.
-- **Open access cost**: green deposit of the accepted manuscript is subject to an 18-month embargo for this journal (Preprint Policy); gold open access carries an APC whose amount was not read (Open Access).
+- **Open access cost**: green deposit of the accepted manuscript is subject to an 18-month embargo for this journal (Preprint Policy); gold open access costs USD 4,120 (Open Access).
 - **Structure and extras**: a Key Insights box on invited revision, two manuscript files and a separate title page add preparation work (Format).
 
 ### Best Suited For
@@ -343,3 +342,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Live Wiley pages read in a real browser: guidelines (word range, abstract, double-blind and preprint rules unchanged; a journal-specific AI paragraph and an AI Use Declaration Statement now present), metrics page (2025 acceptance 11%, first decision median 7 days, acceptance median 154 days, CiteScore 5.2 as labelled) and board page (75 = 6 + 1 + 66 + 1 + 1, was 26 names in the 2024-02-28 copy); 'unreadable' statements replaced; Clarivate figures on the metrics page not recorded | AI-assisted (maintainer-directed) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

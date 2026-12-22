@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Only for one article type: the page for Res Phil Shorts (essays of up to 3,000 words) asks authors not to send AI generated or assisted work ([archived copy](https://web.archive.org/web/20250413114606/https://resphilosophica.org/submissions/styled/) of 2025-04-13, read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No public AI use policy page was found on the Res Philosophica official site (resphilosophica.org / pdcnet.org) or from the parent body Philosophy Documentation Center; the submission notes (the instructions, what-to-expect and styled pages were all checked) do not mention any generative AI clause. |
-| **Source URL** | *(pending)* |
+| **Summary** | Res Phil Shorts: AI generated or assisted work is not wanted ([archived copy](https://web.archive.org/web/20250413114606/https://resphilosophica.org/submissions/styled/) of 2025-04-13, read 2026-12-22). No AI rule for full articles was found on the journal's instruction pages |
+| **Source URL** | https://web.archive.org/web/20250413114606/https://resphilosophica.org/submissions/styled/ |
 
 ### Preprint Policy
 
@@ -105,6 +105,7 @@
 | **Model** | Subscription, with an optional open access publication agreement under a CC BY-NC-ND licence ([source](https://www.pdcnet.org/resphilosophica/Submission-Guidelines), read 2026-12-18) |
 | **APC (if OA chosen)** | An open access publishing fee sustains the open access option; amount not stated (contact the editorial team) ([source](https://www.pdcnet.org/resphilosophica/Submission-Guidelines), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.pdcnet.org/resphilosophica/Submission-Guidelines), read 2026-12-22) |
 
 ---
 
@@ -200,7 +201,7 @@
 - https://www.resphilosophica.org/statistics/ (官方統計頁，一手數據)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5 / gate**: 官網三個投稿指南頁面（submissions/instructions、submissions/what-to-expect、submissions/styled）及母機構 Philosophy Documentation Center 官網均未見任何 AI/生成式 AI 使用政策條款，非拒絕列出，而是政策本身查無公開文本，故留白避免臆測
+- **ai_policy (leniency, gate)**: the instruction pages have no AI rule for full articles; the only AI sentence found is in the call for the short essays (see AI Policy), so these two fields stay blank.
 - **experiential.reviewer_culture**: SciRev 上該刊 0 筆使用者評論；小木虫、知乎、fabiaoji、Reddit r/AskAcademia 均查無第一手審稿人風格/態度討論，無具體來源可支撐任何主觀敘述，故留白
 - **experiential.desk_reject_pct（主刊）**: 官方統計頁僅提供『含 desk reject 之平均決定天數』，未單獨拆分 desk-reject 比例數字；能查到的 68% 數字屬 Res Phil Shorts 欄目而非主刊論文，兩者投稿池不同不可套用，故主刊欄位留白
 
@@ -247,3 +248,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule for the short essays added; recorded that there is no submission fee. | @Zaious (AI-assisted) |

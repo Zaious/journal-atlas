@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0740-2007 |
 | **ISSN (Online)** | 2154-4689 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.ancientphilosophy.com/ |
+| **URL** | https://www.pdcnet.org/ancientphil/ancient-philosophy |
 | **Author / Submission Guidelines** | https://www.pdcnet.org/ancientphil/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -239,3 +239,4 @@ Only a single anonymous commenter states that "reports are, in my experience, al
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Home page that no longer opens replaced by the publisher's journal page. | @Zaious (AI-assisted) |

@@ -39,7 +39,7 @@
 | **h-index** | 142 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.78 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The acceptance/rejection percentage fields on the SciRev page show n/a (not provided) | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 22% ([source](https://jme.bmj.com/pages/about), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [82/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -247,3 +247,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Acceptance rate added. | @Zaious (AI-assisted) |

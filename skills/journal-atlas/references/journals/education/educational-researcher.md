@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with some open-access articles: the 2026-10-16 home snapshot labels recent articles "Open Access" or "Restricted access", and a recent Crossref record carries a CC BY 4.0 licence (DOI 10.3102/0013189x251336178, https://api.crossref.org/journals/0013-189X/works, retrieved 2026-11-23). The guidelines send authors to Sage's open-access and green-archiving pages. Not listed in DOAJ (spine). |
-| **APC (if OA chosen)** | not read: the Sage fee page was not reachable; the guideline print states no amount. A search-engine summary said the Sage page states no fee to submit or publish; that is secondary and unverified. |
+| **Model** | Hybrid: subscription journal with some open-access articles: the 2026-10-16 home snapshot labels recent articles "Open Access" or "Restricted access", and a recent Crossref record carries a CC BY 4.0 licence (DOI 10.3102/0013189x251336178, https://api.crossref.org/journals/0013-189X/works, retrieved 2026-11-23). The guidelines send authors to Sage's open-access and green-archiving pages. Not listed in DOAJ (spine). |
+| **APC (if OA chosen)** | USD 3,640 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | not read |
 
 ---
@@ -240,8 +240,9 @@
 | **Independent scholar friendliness** | not stated; the title page asks for each author's affiliation, but no rule excludes unaffiliated authors. |
 | **Data transparency requirement** | Each publicly available dataset used must be referenced with title, author, date and a persistent identifier such as a DOI, handle or URN (guidelines print, archive 2024-12-05); no mandatory data-sharing statement is stated. |
 | **OPSEC compatibility** | Anonymised review requires the main file to contain no identifying information, a clean document-properties author field, and "Author, [year]" for unpublished self-citations; whether a public preprint is tolerated during review is not stated (see Preprint Policy). |
-| **Fees and OA** | Subscription journal with optional open access; no author fee amount read (see Open Access). Acceptance rate 9.8% in 2025 and 8.3% in 2024 (AERA pages). |
+| **Fees and OA** | Subscription journal with optional open access; USD 3,640 for the open access option (see Open Access). Acceptance rate 9.8% in 2025 and 8.3% in 2024 (AERA pages). |
 | **Competing interests** | not stated on the guideline print. |
+| **Article types not taken** | Special issue proposals are not accepted, says a notice of the 2024 to 2026 editorial team, whose term ended on 1 July 2026; articles are open ([source](https://journals.sagepub.com/author-instructions/EDR), read 2026-12-22) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -267,7 +268,7 @@
 **Fields deliberately left blank, and why:**
 - **Time to first decision (journal-published), time to first review, time to acceptance, time to publication:** no page read states them and Crossref carries no received or accepted dates for this publisher.
 - **Desk-rejection rate:** AERA publishes only total rejected counts.
-- **Transferable or cascade, R+R rounds, reviewer anonymity toward authors, reviewer-report publication, preprint rules, APC amount, IRB and competing-interest rules:** not stated on the pages read.
+- **Transferable or cascade, R+R rounds, reviewer anonymity toward authors, reviewer-report publication, preprint rules, IRB and competing-interest rules:** not stated on the pages read.
 - **Impact factor, CiteScore, quartile:** paywalled.
 - **Founding year:** not stated on the pages read; only the earliest Crossref record date (1972) is recorded.
 
@@ -334,3 +335,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; article types not taken at present; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

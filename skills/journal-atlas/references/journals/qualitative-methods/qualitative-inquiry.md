@@ -37,7 +37,7 @@
 | **Total Citations** | 108,853 | 2026-05 (OpenAlex) |
 | **Total Works** | 2871 (OpenAlex, 2026-05); Crossref lists 2,852 DOIs for the ISSN on 2026-11-23 (https://api.crossref.org/journals/1077-8004 ) | 2026-12-16 2026-05 / 2026-11-23 |
 | **CiteScore** | Not collected (Scopus-licensed) | 2026-11-23 |
-| **Acceptance Rate** | No figure found. SciRev's journal-info fields are all "n/a" (https://scirev.org/journal/qualitative-inquiry/ , page dated January 2026, retrieved 2026-11-23). | 2026-11-23 |
+| **Acceptance Rate** | 9.6% ([source](https://journals.sagepub.com/description/QIX), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | No figure found (same SciRev page: "Immediately rejected last year: n/a"). The guidelines say only that out-of-scope or unsuitable manuscripts may be desk rejected without peer review. | 2026-11-23 |
 | **Quartile (by field)** | Not recorded. SCImago was not read in this pass. | 2026-11-23 |
 
@@ -45,7 +45,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | No figure found | No Sage page read states one (home page snapshot 2026-10-17 carries none); SciRev "Duration first review round: n/a" (https://scirev.org/journal/qualitative-inquiry/ ). |
+| **Time to first decision** | 3 days, median ([source](https://journals.sagepub.com/description/QIX), read 2026-12-22) | SciRev has no figure (https://scirev.org/journal/qualitative-inquiry/) |
 | **Time to first review** | No figure found | Searched 2026-11-23. |
 | **Time to acceptance (total)** | No figure found | SciRev "Tot. handling time acc. manuscripts: n/a"; the 2026-07-13 pass found "No reviews have yet been submitted" on SciRev and "unavailable" review-cycle fields on Chinese aggregator pages (see AI-Research Notes). |
 | **Time to publication (after acceptance)** | No figure found | The guidelines say OnlineFirst publication happens without waiting for an issue and "usually significantly reduces" lead time (guidelines mirror, below). |
@@ -96,7 +96,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: access is "Subscription" with optional open access via Sage Choice and Open Access agreements (mirror key-information box, 2026-11-23) |
-| **APC (if OA chosen)** | Not stated on the guidelines text read. The earlier entry's "Estimated $3,000-$3,910 USD" is unverified and not repeated as fact. |
+| **APC (if OA chosen)** | USD 4,170 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Subscription submission cost** | None: "There are no fees payable to submit or publish in this journal" (mirror) |
 | **Read & Publish agreements** | Sage open access agreements exist; eligibility is decided by the corresponding author's affiliation at acceptance (mirror) |
 | **Source URL** | https://sage.cnpereading.com/storage/ext/submission-guidelines/page/author-instructions_QIX.html (Sage-hosted guidelines copy; the live page https://journals.sagepub.com/author-instructions/qix was not read) |
@@ -269,7 +269,7 @@ Overall `signal_quality` for this pass: **3/5**. Per layer: policy and format 3/
 - Sage author-instructions page (live): not fetched in this pass; read via the Sage-hosted copy https://sage.cnpereading.com/storage/ext/submission-guidelines/page/author-instructions_QIX.html (8,000-word limit, 100-150-word abstract, double-anonymized, APA reference style, preprints accepted). A Wayback fetch of the Sage page of 2023-04-15 failed (corrupt response) and was not retried.
 - Wayback copies read: journal home (2026-10-17), journal description (2022-01-21), editorial board (2023-05-05, newest found), Sage AI policy (2026-11-15), Sage humanities and social sciences ethics policy (2026-09-17).
 - SciRev (https://scirev.org/journal/qualitative-inquiry/): page exists, popularity scores only; every journal-info and review field is "n/a".
-- Sage independent-researcher policy page: Cloudflare block, no archive copy found. Sage author archiving / APC pages: not read in this pass.
+- Sage independent-researcher policy page: Cloudflare block, no archive copy found. Sage author archiving page: not read in this pass.
 - OpenAlex: out of daily budget on 2026-11-23, so Metrics and Subject Density date from 2026-05 and top-cited lists and author-country counts were not pulled; Crossref counts replace them. `topic_trend_scan.py` was not run (known broken).
 - Cross-language checks (小木虫, 知乎, 学术之家, Reddit) were not repeated; the 2026-07-13 results above stand.
 
@@ -291,7 +291,7 @@ Each line names the recorded fact it rests on.
 
 ### Soft Tax
 
-Length: the 8,000-word ceiling includes notes and references, so references reduce the main text one for one (Format > Word limit); abstract is capped at 100-150 words (Format). Framing: the scope asks for methodological development rather than a method used, so a paper written as an empirical report would need recasting (Framing Requirements; Orientation: 96 of 633 abstracts name theory or concepts). Cycle time is unknown: no time to decision, rounds or acceptance rate could be sourced (Metrics > Review Cycle Time).
+Length: the 8,000-word ceiling includes notes and references, so references reduce the main text one for one (Format > Word limit); abstract is capped at 100-150 words (Format). Framing: the scope asks for methodological development rather than a method used, so a paper written as an empirical report would need recasting (Framing Requirements; Orientation: 96 of 633 abstracts name theory or concepts). The publisher gives a median of 3 days to first decision and an acceptance rate of 9.6%; rounds and time to acceptance could not be sourced (Metrics > Review Cycle Time).
 
 ### Best Suited For
 
@@ -339,3 +339,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; acceptance rate and median time to first decision added. | @Zaious (AI-assisted) |

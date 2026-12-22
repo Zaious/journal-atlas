@@ -188,6 +188,10 @@
 
 ### Practical Concerns
 
+| Concern | Detail |
+|---------|--------|
+| **Submission windows** | One deadline a year, for conference papers by members; the 2026 deadline of 30 April has passed and no call for 2027 was found ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-22) |
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -247,3 +251,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract limit (call for papers), open access model, decision date), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission dates. | @Zaious (AI-assisted) |

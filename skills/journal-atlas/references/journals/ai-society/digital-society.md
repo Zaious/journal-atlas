@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | "We strive to secure two peer reviewers for every submission"; where that is not possible, authors receive comments from the editors (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
+| **Type** | Double-blind for research papers ([source](https://link.springer.com/journal/44206), read 2026-12-22). "We strive to secure two peer reviewers for every submission"; where that is not possible, authors receive comments from the editors (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -79,7 +79,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No journal-specific wording found beyond the Springer text on the guidelines page (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
+| **Has journal-specific AI policy?** | Partly: the guidelines carry Springer's text, and add that reviewers may not analyse submitted manuscripts with AI tools ([source](https://link.springer.com/journal/44206/submission-guidelines), read 2026-12-22) |
 | **Explicit permission gate?** | No gate found |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | Guidelines page carries the Springer wording: large language models do not satisfy authorship criteria; LLM use should be documented in the Methods section, or in a suitable alternative part if there is none; "AI assisted copy editing" does not need to be declared (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15). The publisher page sorts uses by risk: extensive writing support is permitted with human oversight and disclosure; using an LLM to generate core research reasoning without disclosure is not permitted (https://link.springer.com/brands/springer/journal-policies, read 2026-12-15) |
@@ -109,9 +109,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Read on 2026-12-15: Brief Communication ("a concise perspective on a topic within the remit of DiSo", stating a point of view and pointing to the way forward); Commentary (only on papers published in the journal); Review Papers (https://link.springer.com/journal/44206/submission-guidelines). Other types not recorded here |
-| **Word limit** | Commentary: 4,000 words maximum, excluding references. Brief Communication: no limit stated (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
+| **Word limit** | Research papers average 8,000 words, references not counted; papers longer than 10,000 to 12,000 words are discouraged ([source](https://link.springer.com/journal/44206/submission-guidelines), read 2026-12-22). Commentary: 4,000 words maximum, excluding references. Brief Communication: no limit stated (https://link.springer.com/journal/44206/submission-guidelines, read 2026-12-15) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 200 words for research papers ([source](https://link.springer.com/journal/44206/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -254,3 +254,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | The rule on reviewers' use of AI added; review type now cited from the journal or publisher page; abstract limit added; word limit for research papers added. | @Zaious (AI-assisted) |

@@ -17,11 +17,11 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | University of California Press |
+| **Publisher** | University of Pennsylvania Press, since volume 27.3 (February 2024) ([source](https://www.pennpress.org/journals/journal/nova-religio/), read 2026-12-22); formerly University of California Press |
 | **ISSN (Print)** | 1092-6690 |
 | **ISSN (Online)** | 1541-8480 |
 | **Founded** | *(pending)* |
-| **URL** | https://online.ucpress.edu/nr |
+| **URL** | https://www.pennpress.org/journals/journal/nova-religio/ |
 | **Author / Submission Guidelines** | https://dhjhkxawhe8q4.cloudfront.net/penn-university-press/wp-content/uploads/sites/2/2026/03/17180726/NovaReligioStyleSheet-4March-bez.doc |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.pennpress.org/journals/journal/nova-religio/), read 2026-12-22) |
@@ -249,3 +249,4 @@
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher and home page corrected to the University of Pennsylvania Press. | @Zaious (AI-assisted) |

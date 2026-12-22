@@ -39,7 +39,7 @@
 | **5-Year IF** | Not stated (JCR is paywalled) | |
 | **h-index** | 307 (OpenAlex) | 2026-12-15 |
 | **CiteScore** | Not stated (Scopus not accessed) | |
-| **Acceptance Rate** | Blank. No journal-reported figure found on the pages read; SciRev's journal page leaves acceptance data empty (https://scirev.org/journal/organization-studies/) | 2026-11-23 |
+| **Acceptance Rate** | 5.5% ([source](https://journals.sagepub.com/description/OSS), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | No rate found. First-hand sample only: of 6 SciRev reviews for this journal, 5 are logged as immediate rejections (https://scirev.org/reviews/organization-studies/; n=6, self-selected submissions, so not a rate) | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.70 (OpenAlex proxy, not JCR) | 2026-12-16 |
@@ -50,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | No journal-stated figure found. SciRev, n=5 immediate-rejection reports: 7, 17, 21, 42 and 52 days (mean 27.8 days, computed from those five); one further SciRev report of a rejection after full review reports 18.0 weeks with 3 review reports (https://scirev.org/reviews/organization-studies/, retrieved 2026-11-23; self-selected, no calendar dates shown) | SciRev, n=6 |
+| **Time to first decision** | 10 days, median ([source](https://journals.sagepub.com/description/OSS), read 2026-12-22). SciRev, n=5 immediate-rejection reports: 7, 17, 21, 42 and 52 days (mean 27.8 days, computed from those five); one further SciRev report of a rejection after full review reports 18.0 weeks with 3 review reports (https://scirev.org/reviews/organization-studies/, retrieved 2026-11-23; self-selected, no calendar dates shown) | Publisher figure; SciRev, n=6 |
 | **Time to first review** | Blank. The only datum is the 18.0-week full-review report above (n=1) | |
 | **Time to acceptance (total)** | Blank. SciRev has no accepted-manuscript report for this journal (0 of 6 reviews are acceptances). Its journal page nevertheless prints "Tot. handling time acc. manuscripts 4.1 months" and the same 4.1 months for "Duration first review round" (https://scirev.org/journal/organization-studies/, read 2026-11-23); both match the single 18.0-week full-review report, which is a rejection, so 4.1 months is that one rejected manuscript's handling time under an "accepted manuscripts" label (n=1) and is not an acceptance time | |
 | **Time to publication (after acceptance)** | Blank. No source found | |
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription journal with optional open access via the Sage Choice programme (guidelines copy 2025-07-06). The guidelines list "Access: Subscription". OpenAlex open-access status of the 582 works dated 2021-2026: hybrid 285, closed 187, green 72, bronze 38 (https://api.openalex.org/works?filter=primary_location.source.issn:0170-8406,publication_year:2021-2026&group_by=open_access.oa_status, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | The journal pages say there are no fees to submit or publish except the optional open access fee, and that colour in print is charged separately. The amount is not on the pages read. OpenAlex's source record lists USD 3900 and GBP 2859 (https://api.openalex.org/sources/S28882882, retrieved 2026-11-23); where OpenAlex took these figures from is not stated, so treat them as unverified |
+| **APC (if OA chosen)** | USD 4,170 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route; colour in print is charged separately |
 | **Read & Publish agreements** | The guidelines say open access agreements exist, that eligibility is set by the corresponding author's affiliation matching an agreement at acceptance, and that the fee is then discounted or waived depending on the agreement. No list of agreements was read |
 
 ---
@@ -247,14 +247,14 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Encouraged, not mandated in the text read: authors are encouraged to share data in a public repository and include a data availability statement linking to it or explaining why sharing is impossible; the title page template lists a data availability statement (guidelines copy 2025-07-06) |
 | **OPSEC compatibility** | Double anonymized, with the manuscript fully anonymised and identifying information on a separate title page not sent to reviewers; the cover letter should name people who have seen the paper and colleagues with conflicts. A preprint is allowed before submission but must not be updated during review (guidelines copy 2025-07-06) |
 | **AI use** | AI cannot be an author; disclosure of model and purpose required under the publisher policy (archived 2024-05-30, https://web.archive.org/web/20240530222352/https://www.sagepub.com/en-us/nam/chatgpt-and-generative-ai) |
-| **Open access and cost** | Hybrid, no submission or page fee; optional open access fee via Sage Choice, amount not read (OpenAlex lists USD 3900 / GBP 2859, unverified). 285 of 582 works from 2021-2026 are hybrid open access in OpenAlex |
+| **Open access and cost** | Hybrid, no submission or page fee; optional open access via Sage Choice at USD 4,170. 285 of 582 works from 2021-2026 are hybrid open access in OpenAlex |
 | **Other submission rules** | Maximum three submissions at a time from one author; no resubmission of a rejected paper unless an editor invites it (guidelines copy 2025-07-06) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **signal_quality (0-5)**: overall 3. Per layer: Crossref keyword counts (methods, topics, voice) 3 (583 records, 68.3% with abstracts, counts are lower bounds); OpenAlex metrics and country counts 4; publisher-wide policies 3 (Wayback copies dated 2024); journal-specific policies and guidelines 3 (Wayback copies of the aims page 2024-04-07, board 2025-05-27, home 2025-08-05 and guidelines 2025-07-06 are the journal's own text but one to two years old; live pages unreadable); experiential layer 1 (SciRev n=6, self-selected, no calendar dates).
 
-**Per-subsection state (for the promotion gate)**: Epistemological, Methodological Preferences, Sensitive Topics, Reviewer Pool and Practical Concerns rest on counts or archived journal pages; Framing Requirements rests on the aims page copy; Voice & Style rests on abstract counts and archived guidelines but has no sample of article openings beyond abstracts. Reviewer behaviour, review time beyond n=6 and acceptance rate stay blank.
+**Per-subsection state (for the promotion gate)**: Epistemological, Methodological Preferences, Sensitive Topics, Reviewer Pool and Practical Concerns rest on counts or archived journal pages; Framing Requirements rests on the aims page copy; Voice & Style rests on abstract counts and archived guidelines but has no sample of article openings beyond abstracts. Reviewer behaviour, and review time beyond the publisher's median and n=6 stay blank.
 
 **Method.** Crossref records: `https://api.crossref.org/journals/0170-8406/works` (also via `works?filter=issn:0170-8406,from-pub-date:2021-01-01,until-pub-date:2026-11-23`, cursor paging, fields DOI, title, abstract, type, published, subject, author). 583 records, all of type journal-article, 398 with abstracts. Abstract HTML tags were stripped. Each keyword was matched with a Python regular expression, case-insensitive, over title plus abstract, counting a record once; shares divide by 398. Title-only counts run over all 583 titles. OpenAlex counts use group_by queries on `primary_location.source.issn:0170-8406,publication_year:2021-2026` (582 works), no key or email, single requests. The first-person expressions are case-sensitive: any first person `\b(?:I|[Mm]y|[Ww]e|[Oo]ur)\b`, singular `\b(?:I|[Mm]y)\b`.
 
@@ -333,7 +333,7 @@ Africa* :: \bafrica\w*
 - Sage Choice open access fee page and the EGOS pages on Organization Studies (aims, editors, submission) were not read; the EGOS home page was.
 - unreadable: LetPub (the search form returned a generic listing without this journal; no record read).
 
-**Fields deliberately left blank, and why:** acceptance rate and desk-rejection rate (no journal figure; SciRev n=6 only); time to acceptance and time to publication; reviewer culture and competence (no first-hand source beyond SciRev's single quality rating); independent-scholar rule; word-limit negotiability; Sage Choice fee (not read); JCR impact factor and quartile (paywalled, not stated).
+**Fields deliberately left blank, and why:** desk-rejection rate (no journal figure; SciRev n=6 only); time to acceptance and time to publication; reviewer culture and competence (no first-hand source beyond SciRev's single quality rating); independent-scholar rule; word-limit negotiability; JCR impact factor and quartile (paywalled, not stated).
 
 **Cross-language and forum checks performed:**
 - SciRev (English): 6 reviews read directly (https://scirev.org/reviews/organization-studies/); journal popularity data exist, acceptance and article-count fields empty.
@@ -361,7 +361,7 @@ Africa* :: \bafrica\w*
 
 - **Time**: the only turnaround data are SciRev's n=6 (immediate rejections after 7 to 52 days; one full-review rejection after 18.0 weeks); no time-to-acceptance exists (Review Cycle Time).
 - **Preprint constraint**: a preprint may not be updated while the manuscript is under review (Preprint Policy).
-- **Open access cost**: gold open access costs an APC whose amount was not read (OpenAlex lists USD 3900 / GBP 2859, unverified; Open Access).
+- **Open access cost**: gold open access costs USD 4,170 (Open Access).
 - **Length of theory framing**: because the journal demands an explicit theoretical contribution and positioning in conversations (Framing Requirements), a data-first paper carries the cost of writing that positioning even within the 13,000-word ceiling.
 
 ### Best Suited For
@@ -377,7 +377,7 @@ Africa* :: \bafrica\w*
 - Papers that draw on no empirical data in any form: conceptual articles are accepted on the pages read, but the aims page states a medium-term redirect of such manuscripts to Organization Theory, so they carry a stated risk rather than a bar (Format; Hard Blockers). Conceptual vocabulary appears in 23 of 398 abstract records (5.8%) (Methodological Preferences).
 - Primarily quantitative, survey-based or experimental work: 2.5% and 4.0% of abstract records (Methodological Preferences); the counts show these are uncommon here, not that they are rejected, and the aims copy accepts quantitative methods.
 - Literature reviews and meta-analyses: 0 of 398 abstract records (Methodological Preferences).
-- Anyone needing a verified turnaround or acceptance rate before choosing: none exists in the sources read (Metrics, Review Cycle Time).
+- Anyone needing a verified time to acceptance before choosing: only the median time to first decision is published (Review Cycle Time).
 
 ### Rejection Fallback Chain
 
@@ -402,3 +402,4 @@ Africa* :: \bafrica\w*
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; acceptance rate and median time to first decision added. | @Zaious (AI-assisted) |

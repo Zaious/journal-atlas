@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ("Publishing model: Hybrid" on https://link.springer.com/journal/10988 and https://link.springer.com/journal/10988/how-to-publish-with-us; retrieved 2026-11-23). The journal page counts 124 open access articles. OpenAlex open-access status of the 132 records, 2021-11-23 to 2026-11-23: hybrid 70, closed 45, green 17 |
-| **APC (if OA chosen)** | GBP 2290 / USD 3190 / EUR 2590, subject to VAT or local taxes; the amount is set by the date of acceptance; authors may choose the subscription route with no APC, both options offered after acceptance (https://link.springer.com/journal/10988/how-to-publish-with-us, retrieved 2026-11-23). No page charges are levied (guidelines page) |
+| **APC (if OA chosen)** | GBP 2290 / USD 3190 / EUR 2590, subject to VAT or local taxes; the amount is set by the date of acceptance; authors may choose the subscription route with no APC, both options offered after acceptance (https://link.springer.com/journal/10988/how-to-publish-with-us, retrieved 2026-11-23). No page charges are levied (guidelines page); USD 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Gold OA offered?** | Yes, under CC BY-NC-ND 4.0 or CC BY 4.0 (https://link.springer.com/journal/10988/how-to-publish-with-us) |
 | **Read & Publish agreements** | The page says Springer Nature has agreements under which institutions cover open access costs and points to an eligibility check; no list of institutions was read (https://link.springer.com/journal/10988/how-to-publish-with-us) |
 
@@ -343,3 +343,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (collection page and SI guidelines re-fetched and recorded instead of marked unread) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; pages recorded as unread were read afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

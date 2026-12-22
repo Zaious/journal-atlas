@@ -68,13 +68,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous review: all author information is removed before review ([source](https://kiej.georgetown.edu/submit-to-the-kiej/), read 2026-12-18) |
+| **Type** | Double anonymized ([source](https://www.press.jhu.edu/journals/kennedy-institute-ethics-journal/author-guidelines), read 2026-12-22). All author information is removed before review |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://kiej.scholasticahq.com/for-authors
+> Source: https://www.press.jhu.edu/journals/kennedy-institute-ethics-journal/author-guidelines
 
 ### AI Policy
 
@@ -105,6 +105,7 @@
 | **Model** | Subscription, with green and gold open access options (publisher-wide, Johns Hopkins University Press) ([source](https://press.jhu.edu/journals/journal-authors/open-access), read 2026-12-18) |
 | **APC (if OA chosen)** | Gold OA available for an article processing charge; amount not stated (publisher-wide) ([source](https://press.jhu.edu/journals/journal-authors/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.press.jhu.edu/journals/kennedy-institute-ethics-journal), read 2026-12-22) |
 
 ---
 
@@ -249,3 +250,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (average), abstract limit, open access model and APC (publisher-wide), time to first decision and acceptance rate (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Review type now cited from the journal or publisher page; recorded that there is no submission fee. | @Zaious (AI-assisted) |

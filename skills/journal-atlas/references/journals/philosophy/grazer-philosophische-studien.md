@@ -17,7 +17,7 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | Rodopi Publishers |
+| **Publisher** | Brill, part of De Gruyter Brill ([source](https://brill.com/view/journals/gps/gps-overview.xml), read 2026-12-22); formerly Rodopi |
 | **ISSN (Print)** | 0165-9227 |
 | **ISSN (Online)** | 1875-6735 |
 | **Founded** | *(pending)* |
@@ -104,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | EUR 2,700 on the publisher's 2027 list ([source](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -248,3 +248,4 @@
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; publisher corrected from Rodopi to Brill. | @Zaious (AI-assisted) |

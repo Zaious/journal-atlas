@@ -197,6 +197,10 @@
 
 ### Practical Concerns
 
+| Concern | Detail |
+|---------|--------|
+| **Article types not taken** | New special issue proposals are not accepted at present; research articles are open ([source](https://www.tandfonline.com/journals/hihc20), read 2026-12-18) |
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
@@ -272,3 +276,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |

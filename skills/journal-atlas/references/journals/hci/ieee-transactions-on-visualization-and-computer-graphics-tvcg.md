@@ -104,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -209,7 +209,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://muchong.com/html/201907/13552520.html
+- a 2019 thread on muchong.com (no longer opens on 2026-12-22, no archived copy)
 - https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/
 - https://scirev.org/journal/ieee-transactions-on-visualization-and-computer-graphics/
 - https://www.letpub.com/index.php?page=journalapp&view=detail&journalid=3427
@@ -222,7 +222,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org) - 英文期刊評論平台：取得首輪/總審查時間數字與少量審稿難度評分，樣本量小
-- 小木虫 muchong.com - 搜尋到相關討論串（如 https://muchong.com/html/201907/13552520.html），但頁面編碼亂碼導致內容無法可靠擷取，僅能確認討論串存在且主題相關；另一筆搜尋摘要提到『初審約8-12周，單盲評審，至少三位審稿人』但未能逐字核實原文
+- 小木虫 muchong.com - 搜尋到相關討論串（連結已失效），但頁面編碼亂碼導致內容無法可靠擷取，僅能確認討論串存在且主題相關；另一筆搜尋摘要提到『初審約8-12周，單盲評審，至少三位審稿人』但未能逐字核實原文
 - 知乎 zhihu.com - 搜尋到多篇介紹 TVCG 期刊地位/投稿經驗的文章（如 zhuanlan.zhihu.com/p/675240803, zhihu.com/question/331830587），但未逐篇 WebFetch 核實具體審稿週期/文化描述數字，故未採用其量化聲稱
 - Reddit r/AskAcademia - 0 results，搜尋未命中任何 TVCG 相關討論串
 - LetPub (中文期刊選擇平台) - 取得審稿週期(3個月)、約25%量級的競爭度指標、CiteScore、Gold OA比例等，未含具體審稿文化評論
@@ -266,3 +266,4 @@
 | 2026-12-19 | Added links to the new IEEE VIS and IEEE VR conference entries, whose papers are published here (batch 10). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; dead link to a forum thread removed. | @Zaious (AI-assisted) |

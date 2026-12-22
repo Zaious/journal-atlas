@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the guidelines call it "a subscription journal that offers an Open Access option", chosen after acceptance and subject to an APC unless a waiver applies (Wayback copy 2025-01-13). OpenAlex open-access status of the 416 articles in the window: hybrid 218, closed 115, bronze 53, green 30 (OpenAlex works API, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | USD 3310 as listed by OpenAlex (also EUR 2760, GBP 2210) (https://openalex.org/S4210197613, retrieved 2026-11-23). Secondary: Wiley's hybrid price list, linked from https://authorservices.wiley.com/author-resources/Journal-Authors/open-access/article-publication-charges/index.html, was not read |
+| **APC (if OA chosen)** | USD 3,650 / GBP 2,430 / EUR 3,040 excl. tax ([source](https://asistdl.onlinelibrary.wiley.com/hub/journal/23301643/homepage/fundedaccess), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. Wiley says institutional or funder accounts may cover all or part of an APC (same Wiley page); no list read |
 
 ---
@@ -244,7 +244,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Authors are expected to keep the data set or code used (the "data set of record") in case concerns arise, following COPE; the journal provides no hosting or curation; no deposit mandate is stated (Wayback copy 2025-01-13). Data citation in the reference list is requested |
 | **OPSEC compatibility** | Single-blind review means authors are known to referees and names go on the title page (Wayback copy 2025-01-13). Pre-submission preprints are allowed by the publisher (https://authorservices.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html), so no anonymity is expected |
 | **AI use** | Declare all generative AI use in the cover letter and methods; generative AI cannot create, modify or solely analyse data and cannot be an author or reviewer (Wayback copy 2025-01-13) |
-| **Open access and cost** | Hybrid; APC listed by OpenAlex at USD 3310; 218 of 416 recent articles are hybrid OA (see Open Access) |
+| **Open access and cost** | Hybrid; APC USD 3,650; 218 of 416 recent articles are hybrid OA (see Open Access) |
 | **Conflicts and funding** | Authors must name possible reviewers with whom they have relationships so that they are not chosen, and disclose funding names and sources (Wayback copy 2025-01-13) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -338,7 +338,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: SciRev (n=4) reports about 2.5 months for a first review round and 5.6 months total for accepted manuscripts (Review Cycle Time); the sample is too small to treat as typical, and no publisher figure was readable.
-- **Open access cost**: gold OA carries an APC, listed by OpenAlex at USD 3310 (Open Access); green deposit of the accepted version is subject to the publisher's embargo of 12 or 24 months depending on subject classification, not confirmed for this journal (Preprint Policy).
+- **Open access cost**: gold OA costs USD 3,650 (Open Access); green deposit of the accepted version is subject to the publisher's embargo of 12 or 24 months depending on subject classification, not confirmed for this journal (Preprint Policy).
 - **Cover letter, formatting and editing**: the guidelines copy encourages a cover letter, while the editor-in-chief's note says one is required (https://informationmatters.org/?p=27733; Framing Requirements); the guidelines say manuscripts not in APA style are returned for correction (Format); the note says poorly written manuscripts struggle in peer review and suggests a professional editor (Voice & Style).
 - **Editorial transition**: the editor-in-chief named on the society page differs from the 2025-08-11 board copy, so current practice may differ from the archived guidelines (Identity).
 
@@ -379,3 +379,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

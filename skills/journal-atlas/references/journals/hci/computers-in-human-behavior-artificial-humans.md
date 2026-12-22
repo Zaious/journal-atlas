@@ -104,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Gold open access: every one of the 387 OpenAlex records dated 2023-01-01 to 2026-11-23 has OpenAlex open-access status "gold" (OpenAlex works API, retrieved 2026-11-23); the DOAJ record lists the journal with open access since 2023 (https://doaj.org/api/search/journals/issn:2949-8821) |
-| **APC (if OA chosen)** | The live publisher home (read 2026-11-23) and the copy of 2025-08-25 both show a discounted APC of USD 810 excluding taxes for articles submitted by 2026-12-31, and a full APC of USD 1,620 (https://web.archive.org/web/20250825002333/https://www.sciencedirect.com/journal/computers-in-human-behavior-artificial-humans). The insights copy of 2024-06-03 showed the APC as free for submissions by 2024-12-31 against a standard fee of USD 1,500 (https://web.archive.org/web/20240603021434/https://www.sciencedirect.com/journal/computers-in-human-behavior-artificial-humans/about/insights). DOAJ lists a maximum of USD 810 and a waiver policy (https://doaj.org/api/search/journals/issn:2949-8821); the OpenAlex source record shows USD 1,540. These figures differ; the publisher's own page is given first |
+| **Model** | Full OA: gold open access: every one of the 387 OpenAlex records dated 2023-01-01 to 2026-11-23 has OpenAlex open-access status "gold" (OpenAlex works API, retrieved 2026-11-23); the DOAJ record lists the journal with open access since 2023 (https://doaj.org/api/search/journals/issn:2949-8821) |
+| **APC (if OA chosen)** | USD 1,620 / GBP 1,300 / EUR 1,480 excl. tax ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22). Discounted to USD 810 for articles submitted by 2026-12-31 (journal page, read 2026-11-23); DOAJ lists a waiver policy |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -272,7 +272,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - Impact factor and quartile: paywalled, not stated by policy.
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
-- SciRev: two guessed page paths for this title (https://scirev.org/journal/computers-in-human-behavior-artificial-humans/ and a variant with a trailing hyphen) returned HTTP 404, and a web search for "letpub OR scirev" with the journal title surfaced only the parent journal's SciRev page (https://scirev.org/journal/computers-in-human-behavior/), which is a different journal and is not used here.
+- SciRev: two guessed page paths for this title (the title in lower case, with and without a trailing hyphen) returned HTTP 404, and a web search for "letpub OR scirev" with the journal title surfaced only the parent journal's SciRev page (https://scirev.org/journal/computers-in-human-behavior/), which is a different journal and is not used here.
 - LetPub: the same search surfaced no LetPub page for this title; LetPub page ids are not guessable, so a direct check was not possible.
 - 小木虫 (muchong) and 知乎 (zhihu): search "小木虫 OR 知乎 Computers in Human Behavior Artificial Humans 期刊 投稿 审稿 周期 经验" returned no thread or post about this journal (only DOAJ, library records and the parent journal).
 - fabiaoji: not reached directly; no result surfaced in any search.
@@ -378,3 +378,4 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 342 artic
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; dead link replaced by plain text. | @Zaious (AI-assisted) |

@@ -95,7 +95,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access: as of 1 January 2026, ACM magazines are open access ([source](https://authors.acm.org/magazines/interactions-overview), read 2026-12-18) |
+| **Model** | Full OA: fully open access: as of 1 January 2026, ACM magazines are open access ([source](https://authors.acm.org/magazines/interactions-overview), read 2026-12-18) |
 | **APC (if OA chosen)** | None: magazine articles are published open access without APCs (publisher-wide, ACM magazines) ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Subscription submission cost** | $0 |
 | **Read & Publish agreements** | ACM Open institutional model |
@@ -264,3 +264,4 @@
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |

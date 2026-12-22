@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA since January 2024 (all articles OA; was hybrid before) — journal home page, read 2026-12-16 |
-| **APC (if OA chosen)** | £2,490.00 GBP / $3,390.00 USD / €2,790.00 EUR; price determined on the date the article is accepted (publisher funding-eligibility page, read 2026-12-16). Stale figures not used: $3,090 USD (paperguide.ai, hybrid-era figure); $4,055 (SCImago "estimated APC", a model estimate, not a listed fee). |
+| **APC (if OA chosen)** | £2,490.00 GBP / $3,390.00 USD / €2,790.00 EUR; price determined on the date the article is accepted (publisher funding-eligibility page, read 2026-12-16). Stale figures not used: $3,090 USD (paperguide.ai, hybrid-era figure); $4,055 (SCImago "estimated APC", a model estimate, not a listed fee); USD 3,490 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793606/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Springer Nature offers APC waivers and discounts for fully open access journals whose corresponding authors are based in low-income countries; institutional OA agreements can cover 100% of the APC (funding-eligibility page, read 2026-12-16) |
 
 ---
@@ -292,3 +292,4 @@ Double-anonymous peer review (via JournalCompass citing the publisher website, r
 | 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times via JournalCompass (second-hand/Crossref-derived, labelled as such); first-hand report via public log (Frank C. Gahl, 1 submission, index-only). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

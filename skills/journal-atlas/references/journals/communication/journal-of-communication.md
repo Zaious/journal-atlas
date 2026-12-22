@@ -106,7 +106,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "JoC is a hybrid open access journal" (publish-with-us copy 2025-04-23). OpenAlex open-access status of the 286 works dated 2021-01-01 to 2026-11-23: closed 161, hybrid 75, green 35, bronze 15 (https://api.openalex.org/works?filter=primary_location.source.id:S107737141,from_publication_date:2021-01-01,to_publication_date:2026-11-23&group_by=open_access.oa_status, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | 4235 USD as listed in the OpenAlex source record (https://api.openalex.org/sources/S107737141, apc_prices, retrieved 2026-11-23). The OUP charges page (https://academic.oup.com/journals/pages/open_access/charges) is an interactive form that did not render in curl, the archive or WebFetch, so the figure is not confirmed from the publisher. Real browser also failed to give the amount: the OUP charges page is a form that needs journal and article details entered, and form entry was outside the rules of this read. The guidelines (live page 2026-11-24, same text as the copy) say the licence is chosen after acceptance, and that authors may be eligible for a discount based on society membership; the discount size was not readable |
+| **APC (if OA chosen)** | USD 4,625 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | The guidelines say OUP has "a growing number" of Read and Publish agreements with institutions and consortia; no participant list was read (guidelines copy 2026-02-01) |
 
 ---
@@ -246,7 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | A Data Availability Statement is a requirement for published articles, under the heading "Data availability"; the journal "strongly encourages" making data available where ethically feasible; datasets must be cited with a persistent identifier; voluntary Open Science Badges (open materials, open data, preregistered) are offered (guidelines copy 2026-02-01, https://web.archive.org/web/20260201212514/https://academic.oup.com/joc/pages/general_instructions) |
 | **OPSEC compatibility** | Double-anonymous review: identifying information removed from main and supplemental documents, self-citation in the third person, preregistration free of author information; the title page is retained by the editors (guidelines copy 2026-02-01, https://web.archive.org/web/20260201212514/https://academic.oup.com/joc/pages/general_instructions). Author's Original Version may be posted anywhere before acceptance (OUP policy copy 2026-11-02, https://web.archive.org/web/20261102215712/https://academic.oup.com/pages/self_archiving_policy_b), which would expose identity; whether the journal treats a posted preprint as a problem for anonymity is not stated |
 | **AI use** | AI Use Declaration required on the title page; OUP journals disclosure policy applies (see AI Policy) |
-| **Open access and cost** | Hybrid; OpenAlex lists an APC of 4235 USD (not confirmed: the publisher's charge form could not be used); society-membership discount exists, amount unread (see Open Access) |
+| **Open access and cost** | Hybrid; the APC is USD 4,625; society-membership discount exists, amount unread (see Open Access) |
 | **Originality screening** | The guidelines state manuscripts "may also be screened" with third-party services for integrity issues such as image alteration and paper-mill activity (guidelines copy 2026-02-01, https://web.archive.org/web/20260201212514/https://academic.oup.com/joc/pages/general_instructions); a similarity-check service is not named |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -303,7 +303,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: the guidelines say decisions on initial submissions usually come within 90 days (Review Cycle Time); SciRev reports 2.2 months for a first round and 3.3 months for handling accepted manuscripts (n=2, anecdote).
-- **Open access cost**: gold OA is paid; OpenAlex lists 4235 USD, not confirmed by the publisher (Open Access). Green deposit of the accepted manuscript is subject to a 12-month embargo (Preprint Policy).
+- **Open access cost**: gold OA is paid and costs USD 4,625 (Open Access). Green deposit of the accepted manuscript is subject to a 12-month embargo (Preprint Policy).
 - **Reporting burden**: effect sizes expected, a data availability statement required, and an optional supplemental document with instruments and code is invited and may be requested at revision (Format, Practical Concerns).
 - **Preprint and anonymity**: posting a preprint is allowed by the publisher but would expose identity under double-anonymous review (Preprint Policy, OPSEC compatibility).
 
@@ -345,3 +345,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author guidelines: 8000-word limit, AI Use Declaration, IRB statement, submission cap; board; AI policy; 12-month embargo; APC still behind a form) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

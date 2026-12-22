@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | The first-hand text of the submission guidelines page clearly states double-blind (authors anonymous to reviewers); but a Daily Nous 2021 second-hand report puts this journal on a list of triple-anonymous journals (https://dailynous.com/2021/04/07/transitioning-a-journal-to-triple-anonymous-review/); the two sources' wording is inconsistent, and it could not be cross-confirmed which is the current (2026) actual practice. |
+| **Type** | Double-blind ([source](https://link.springer.com/journal/10670/submission-guidelines), read 2026-12-22). A 2021 second-hand list names the journal as triple-anonymous (https://dailynous.com/2021/04/07/transitioning-a-journal-to-triple-anonymous-review/) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2780 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10670/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,290 / GBP 2,390 / EUR 2,690 excl. tax ([source](https://link.springer.com/journal/10670/how-to-publish-with-us), read 2026-12-22); USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -252,3 +252,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

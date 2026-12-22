@@ -107,7 +107,7 @@ Comment Articles and Book Reviews are not peer reviewed and go by email to the E
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ("Publishing model: Hybrid" on https://link.springer.com/journal/42438). The author chooses after acceptance; open access articles carry CC BY-NC-ND or CC BY (https://link.springer.com/journal/42438/how-to-publish-with-us, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | The publisher page states the current APC as GBP 2390, USD 3290 or EUR 2690, plus VAT or local taxes where applicable, set by the date of acceptance (https://link.springer.com/journal/42438/how-to-publish-with-us, retrieved 2026-11-23). The spine's own figure (USD 2890) differs and is superseded by the page |
+| **APC (if OA chosen)** | The publisher page states the current APC as GBP 2390, USD 3290 or EUR 2690, plus VAT or local taxes where applicable, set by the date of acceptance (https://link.springer.com/journal/42438/how-to-publish-with-us, retrieved 2026-11-23). The spine's own figure (USD 2890) differs and is superseded by the page; USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | The page says Springer Nature agreements may let institutions cover the APC and links an eligibility check; no list of institutions was read (same URL) |
 
 ---
@@ -323,3 +323,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-18 | Removed the First-hand reports line: it records a transfer in followed by the author retiring the paper two days later, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

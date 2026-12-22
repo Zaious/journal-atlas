@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single and/or double anonymous, by a minimum of two independent reviewers ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=5165369), read 2026-12-18) |
+| **Type** | Single-anonymous unless the authors ask for double-anonymous; at least three independent reviewers (IEEE Computer Society page for all its journals) ([source](https://www.computer.org/publications/author-resources), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per IEEE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -110,7 +110,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | No word limit stated; regular papers 12 formatted pages for Transactions, including references and author biographies (IEEE Computer Society page-length policy; limit stated in pages) ([source](https://ieeecs-media.computer.org/assets/pdf/MOPC_policy.pdf), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 150–250 words — third-party (IEEE template guidance; no journal-specific limit found on the journal's pages) ([source](https://docshare.wps.com/template/introduction-preparation-of-papers-for-ieee-transactions-and-journals/189588/), read 2026-12-18) |
+| **Abstract limit** | 100 to 200 words for regular and special-issue papers, 50 for short papers (IEEE Computer Society page for all its journals) ([source](https://www.computer.org/publications/author-resources), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -272,3 +272,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Abstract limit now cited from the journal's own page; review type corrected. | @Zaious (AI-assisted) |

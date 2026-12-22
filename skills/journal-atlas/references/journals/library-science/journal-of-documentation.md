@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "a hybrid journal", subscription with an open-access option for all authors (home-page copy dated 2026-11-05). OpenAlex open-access status of the 532 articles in the window: closed 299, hybrid 119, green 113, bronze 1 (OpenAlex works API, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | Blank. OpenAlex lists no APC for this source (https://openalex.org/S10082577) and the publisher's price list was not read. The guidelines say the APC is shown on the publisher's price list or in the submission system, is paid after acceptance, and the gold route uses CC BY 4.0 |
+| **APC (if OA chosen)** | USD 4,351 / GBP 3,222 / EUR 3,710 excl. tax ([source](https://www.emeraldgrouppublishing.com/publish-with-us/publish-open-access/journal), read 2026-12-19). Paid after acceptance; the gold route uses CC BY 4.0 |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -245,7 +245,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The publisher is a signatory of the Transparency and Openness Promotion guidelines and encourages citing data and code with persistent identifiers; no deposit mandate is stated (guidelines copy dated 2026-08-15) |
 | **OPSEC compatibility** | Double anonymous review: no author names anywhere in the manuscript, including figures and captions; acknowledgements and biographies go in separate files; links to repositories can reveal identity (guidelines copy dated 2026-08-15). The preprint rule was not read, so the effect of a public preprint is unknown |
 | **AI use** | Disclose created or modified content and name the tool and version; generating new material with generative AI is not permitted (AI Policy) |
-| **Open access and cost** | Hybrid; no submission fee: the page says money is asked only for gold open access, after acceptance; APC amount not read (Open Access) |
+| **Open access and cost** | Hybrid; no submission fee: the page says money is asked only for gold open access, after acceptance; the APC is USD 4,351 (Open Access) |
 | **Conflicts and permissions** | Conflicts of interest are declared at submission; third-party permissions must be cleared before submission; Crossref Similarity Check may be used (guidelines copy dated 2026-08-15) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -299,7 +299,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Unreadable pages (never filled from memory):**
 - unreadable to curl (HTTP 403 on three tries each with a browser User-Agent and cookie jar): https://www.emerald.com/jd, https://www.emerald.com/jd/pages/author-guidelines, https://www.emerald.com/insight/publication/issn/0022-0418, https://www.emerald.com/insight/publication/issn/0022-0418/authors, https://www.emeraldgrouppublishing.com/journal/jd, https://www.emerald.com/jd/pages/editorial-team, https://www.emerald.com/jd/pages/about. The two Wayback copies named above were read instead.
 - Needs real-browser read: https://www.emeraldgrouppublishing.com/journal/jd (to confirm the live word limits, keyword limit, metrics and board; the two copies disagree)
-- Needs real-browser read: Emerald's APC price list and "choose your open access route" page (APC amount for this journal)
 - Needs real-browser read: Emerald's preprint policy and conference paper policy pages and the Publishing Ethics AI page (linked from the guidelines; not read)
 - Needs real-browser read: the yearly "Thank you to the reviewers" posts on the journal page (reviewer names; not counted)
 - Wayback copies of the guidelines-only subpages (author-guidelines, editorial-team, about, aims-and-scope, ethics under www.emerald.com/jd/pages/) were not found by the availability API.
@@ -307,7 +306,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Fields deliberately left blank, and why:**
 - Impact factor, quartile: paywalled, not stated by policy (the publisher's page prints impact-factor values; they are not recorded).
 - Desk-rejection percentage, time to total acceptance, reviewer culture, reviewer competence variance, quantitative bias: no first-hand source. SciRev shows 0 reviews.
-- APC amount, preprint policy by stage, special-issue calls beyond "none open", reviewer-list size: unread pages, listed above.
+- Preprint policy by stage, special-issue calls beyond "none open", reviewer-list size: unread pages, listed above.
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists, 0 reviews, popularity score only.
@@ -335,7 +334,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 - **Time**: the publisher reports 29.5 to 37 days to first decision and 47 to 50 days from acceptance to publication in two page copies (Review Cycle Time); no total-time or first-hand figure exists.
 - **Fit screening**: the editorial office may decline manuscripts on fit or language quality before review, and the publisher reports a 26.2% to 27.1% acceptance rate (Metrics; Framing Requirements).
-- **Open access cost**: gold OA carries an APC, amount not read; green deposit of the accepted manuscript has no embargo but stays private until publication (Open Access, Preprint Policy).
+- **Open access cost**: gold OA costs USD 4,351; green deposit of the accepted manuscript has no embargo but stays private until publication (Open Access, Preprint Policy).
 - **Sources disagree**: the two page copies differ on word limits, keyword limits and metrics (Format), so a submitter must confirm the live page.
 
 ### Best Suited For
@@ -374,3 +373,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

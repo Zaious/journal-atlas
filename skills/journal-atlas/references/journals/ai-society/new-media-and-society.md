@@ -82,11 +82,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No journal-specific text found; the guidelines say AI chatbots such as ChatGPT should not be listed as authors and point to the Sage policy on generative AI (archive 2025-06-12). |
+| **Has journal-specific AI policy?** | Yes ([source](https://journals.sagepub.com/author-instructions/NMS), read 2026-12-22) |
 | **Explicit permission gate?** | conditional — assistive use is free; generative use must be disclosed. |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Sage policy (archive 2024-12-13: https://web.archive.org/web/20241213223927/https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai): tools that only improve language, grammar or structure need no disclosure; tools that produce content such as text, references or images must be disclosed, naming the model and purpose in the methods or acknowledgements; submissions are not rejected for disclosed use, but undisclosed or inappropriate use can lead to rejection at any stage. The live policy page returned HTTP 403, so it may have changed. The leniency score is this atlas's own 1-5 convention. |
-| **Source URL** | https://web.archive.org/web/20241213223927/https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai |
+| **Summary** | The journal asks authors to say in the cover letter whether any content is AI-generated and in what capacity (for example ideas, data work, analysis, writing) ([source](https://journals.sagepub.com/author-instructions/NMS), read 2026-12-22). Sage policy (archive 2024-12-13: https://web.archive.org/web/20241213223927/https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai): tools that only improve language, grammar or structure need no disclosure; tools that produce content such as text, references or images must be disclosed, naming the model and purpose in the methods or acknowledgements; submissions are not rejected for disclosed use, but undisclosed or inappropriate use can lead to rejection at any stage. The live policy page returned HTTP 403, so it may have changed. The leniency score is this atlas's own 1-5 convention. |
+| **Source URL** | https://journals.sagepub.com/author-instructions/NMS ; https://web.archive.org/web/20241213223927/https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai |
 
 ### Preprint Policy
 
@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with optional open access ("Sage Choice") for a fee, and Open Access agreements under which authors can publish open access discounted or free depending on the corresponding author's institution at acceptance (guidelines, archive 2025-06-12). No fee is payable to submit or publish otherwise. |
-| **APC (if OA chosen)** | not stated on the pages read; the guidelines say open access fees do not cover page or colour charges. |
+| **Model** | Hybrid: subscription journal with optional open access ("Sage Choice") for a fee, and Open Access agreements under which authors can publish open access discounted or free depending on the corresponding author's institution at acceptance (guidelines, archive 2025-06-12). No fee is payable to submit or publish otherwise. |
+| **APC (if OA chosen)** | USD 4,170 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route |
 | **Read & Publish agreements** | Yes in principle: eligibility is determined by the corresponding author's affiliation matching an agreement at acceptance; which institutions are covered was not read. |
 
 ---
@@ -250,8 +250,9 @@
 | **Independent scholar friendliness** | not stated on the pages read; no affiliation requirement appears in the guidelines. |
 | **Data transparency requirement** | Sharing data in a public repository and a data availability statement are encouraged; where data cannot be shared the statement should say why (https://web.archive.org/web/20250612103223/https://journals.sagepub.com/author-instructions/NMS, archive 2025-06-12). |
 | **OPSEC compatibility** | The manuscript must be anonymised with identifying details on a separate title page and no author names in file names or headers; preprints are accepted but an updated version must not be posted during review (same guidelines, archive 2025-06-12: https://web.archive.org/web/20250612103223/https://journals.sagepub.com/author-instructions/NMS). |
-| **Fees and OA** | No fee to submit or publish; optional open access for a fee via Sage Choice or an institutional agreement; the amount is not stated on the page read (same guidelines, archive 2025-06-12). |
+| **Fees and OA** | No fee to submit or publish; optional open access for a fee via Sage Choice or an institutional agreement; the price is USD 4,170 (see Open Access). |
 | **Competing interests** | A "Declaration of conflicting interest" statement is required (https://web.archive.org/web/20250612103223/https://journals.sagepub.com/author-instructions/NMS, archive 2025-06-12). |
+| **Article types not taken** | Proposals for special issues are not accepted at present, and book reviews and review articles have ended; research articles are open ([source](https://journals.sagepub.com/author-instructions/NMS), read 2026-12-22) |
 
 ### First-hand reports
 
@@ -275,7 +276,7 @@
 - **First-decision median, acceptance rate, desk-rejection rate, transferability, reviewer-report publication, R+R rounds, time after acceptance:** not published; Crossref has no received or accepted dates for this publisher.
 - **Peer-review type:** the guidelines conflict (single anonymized versus fully anonymised) and no other page was read.
 - **Impact factor, CiteScore, quartile:** paywalled.
-- **Open access fee and issues per year:** not stated on the pages read.
+- **Issues per year:** not stated on the pages read.
 - **Supplementary-material rules, special collections:** not extracted from the leftover-template page.
 
 **Unreadable pages:** unreadable: https://journals.sagepub.com/home/nms live (HTTP 403 on 2026-11-23); unreadable: https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai live (HTTP 403 Cloudflare; archive copy of 2024-12-13 used); the Sage open access, archiving and publication-ethics pages linked from the guidelines were not read; live journal pages were not tried.
@@ -304,8 +305,8 @@
 
 - Review duration per SciRev averages a median of 11.7 weeks for the first round and 13.4 weeks in total for six users, with a 26.9-week maximum and one withdrawal after 97 days (n=7, self-reported) [Review Cycle Time].
 - The 150-word abstract limit is tighter than the 250-word maximum at Big Data & Society and the 150 to 250 band at AI and Ethics (their entries in this directory); measured median here is 147 words [Format; Voice & Style].
-- Open access costs a fee whose amount was not found [Open Access].
-- Generative-AI content has to be disclosed with model and purpose [AI Policy].
+- Open access costs USD 4,170 [Open Access].
+- AI-generated content has to be named in the cover letter, and disclosed with model and purpose [AI Policy].
 
 ### Best Suited For
 
@@ -340,3 +341,4 @@
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, under consideration since 2026-05-25) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Corrected the evidence banner, which still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; the journal's own AI rule added; article types not taken at present; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

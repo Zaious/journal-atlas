@@ -110,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research Articles, Reviews, Comments, Replications |
-| **Word limit** | No page or word limit stated on the journal's Preparing Your Article page; keeping the article under 20 pages is recommended — third-party (LetX) ([journal](https://ieeeaccess.ieee.org/authors/preparing-your-article/); [LetX](http://letx.app/learn/ieee-access-latex-template/), read 2026-12-18) |
+| **Word limit** | No fixed limit; submissions over 20 pages get an extra editorial check and may be returned for shortening or for a written reason ([source](https://ieeeaccess.ieee.org/authors/submission-guidelines/), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | One paragraph of 150–250 words — third-party (LetX) ([source](http://letx.app/learn/ieee-access-latex-template/), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -277,3 +277,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Page rule now cited from the journal's own page. | @Zaious (AI-assisted) |

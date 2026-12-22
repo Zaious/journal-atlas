@@ -258,7 +258,7 @@
 - https://web.archive.org/web/20220524093553/https://authorservices.taylorandfrancis.com/editorial-policies/preprints/
 - https://web.archive.org/web/20241127044606/https://www.tandfonline.com/journals/rics20/about-this-journal
 - https://api.crossref.org/journals/1369-118X
-- https://scirev.org/journal/information-communication-and-society/ (HTTP 404)
+- SciRev: no page for the journal (HTTP 404)
 
 **Fields deliberately left blank, and why:**
 - **Founded, transferable or cascade, R+R rounds, reviewer-report publication, APC amount, abstract-based first-person use, issue count:** not stated on the live pages read, or no abstracts exist in Crossref.
@@ -268,7 +268,7 @@
 **Unreadable pages:** the live instructions (https://www.tandfonline.com/action/authorSubmission?journalCode=rics20&page=instructions returned 403 to the earlier tool) and the about page were read in a real browser on 2026-11-24 and no longer count as unreadable; the 2022-01-20 archive copy is now only the older reading. Still not read: T&F's interactive open-access cost finder (it loads without results unless its form is used) and the sharing-your-work pages. No separate instructions-for-authors or editorial-board URL was needed, because the about page carries both.
 
 **Cross-language and experiential checks performed:**
-- SciRev: https://scirev.org/journal/information-communication-and-society/ and https://scirev.org/journal/information-communication-society/ both returned HTTP 404; 0 reviews located.
+- SciRev: two guessed addresses for the journal both returned HTTP 404; 0 reviews located.
 - LetPub: not located in the searches run; 0 results.
 - 小木虫 (muchong) and 知乎: search "Information, Communication & Society 期刊 投稿经验 审稿周期 letpub 小木虫 知乎" returned 0 posts about this journal; the results were a third-party indexing page and publisher pages.
 - fabiaoji: not reached by the searches run; 0 results.
@@ -326,3 +326,4 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 of 5 sampled pairs supported in a real browser, board count recounted and matching; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

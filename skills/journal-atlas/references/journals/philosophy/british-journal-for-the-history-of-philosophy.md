@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized/double-blind review; initial screening by the editor, then sent to two or more reviewers if passed; at least two positive reports are needed for publication |
+| **Type** | Double anonymous, by one independent expert, after a first check by the editor ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22). An earlier version of this entry said two or more reviewers and two positive reports; the page read now does not |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | The journal-specific Instructions for Authors page could not be fetched directly (403), so this is the Taylor & Francis group generic AI policy, presumed to apply to this journal (the T&F newsroom states it applies to all its journals; for any stricter rules at individual journals, that journal's Instructions for Authors must be checked). Policy points: generative AI is allowed for supporting uses such as language polishing, literature classification, programming assistance and LLM-enhanced literature search; listing AI as an author is prohibited; the full name of the tool used, its purpose and the reason must be disclosed in Methods or Acknowledgments; authors bear full responsibility for the originality and correctness of the content. No stricter additional rule for this journal was seen. |
+| **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22). The journal-specific Instructions for Authors page could not be fetched directly (403), so this is the Taylor & Francis group generic AI policy, presumed to apply to this journal (the T&F newsroom states it applies to all its journals; for any stricter rules at individual journals, that journal's Instructions for Authors must be checked). Policy points: generative AI is allowed for supporting uses such as language polishing, literature classification, programming assistance and LLM-enhanced literature search; listing AI as an author is prohibited; the full name of the tool used, its purpose and the reason must be disclosed in Methods or Acknowledgments; authors bear full responsibility for the originality and correctness of the content. No stricter additional rule for this journal was seen. |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -106,6 +106,7 @@
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22); no page charges either |
 
 ---
 
@@ -114,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Research articles at most 10,000 words, including references, footnotes and endnotes ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 200 words, unstructured ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -252,3 +253,4 @@ Only a single Daily Nous reader comment is available as first-hand support, noti
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Word limit added; abstract limit added; recorded that there is no submission fee; number of reviewers corrected to the journal's own page; the journal's request for an AI statement added. | @Zaious (AI-assisted) |

@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI/generative-AI use policy found on the journal's About, Submissions, or author-guidelines pages (ejpe.org/journal/about, ejpe.org/journal/about/submissions) as of 2026-07-13. Journal is an independent non-profit OA journal (not under a major publisher umbrella like Elsevier/Springer/Wiley), so there is no blanket publisher AI policy to fall back on either. |
-| **Source URL** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes ([source](https://ejpe.org/journal/about/submissions), read 2026-12-22) |
+| **Explicit permission gate?** | No gate: use beyond copy-editing is disclosed at submission |
+| **Leniency (1-5)** | 1 |
+| **Summary** | The journal does not consider manuscripts substantially written by AI. Any other use of AI beyond copy-editing must be disclosed at submission, naming the model and the purpose ([source](https://ejpe.org/journal/about/submissions), read 2026-12-22) |
+| **Source URL** | https://ejpe.org/journal/about/submissions |
 
 ### Preprint Policy
 
@@ -104,8 +104,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None: no submission fee and no publication fee ([source](https://www.ejpe.org/journal/about), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.ejpe.org/journal/about), read 2026-12-22) |
 
 ---
 
@@ -202,7 +203,6 @@
 - https://ejpe.org/journal/about/submissions (editorial screening before peer review)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (leniency, gate, summary)**: No AI/generative-AI policy page or statement found anywhere on ejpe.org; journal is independent (not under a major publisher's blanket AI policy).
 - **preprint.allowed**: No preprint policy stated on About or Submissions pages; not findable via search.
 - **experiential.desk_reject_pct**: No numeric desk-reject rate published by journal, SciRev, or any forum; SciRev page for this journal has zero submitted reviews.
 - **experiential.reviewer_culture**: Zero cross-language forum discussion found: 小木虫/muchong search returned no relevant results, 知乎 search returned no first-hand submission accounts, Reddit r/AskAcademia search returned no threads mentioning this journal by name. Niche low-volume philosophy-of-economics journal appears to have no public reviewer-experience footprint as of 2026-07-13.
@@ -221,7 +221,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts substantially written by AI are not considered (AI Policy).
 
 ### Soft Tax
 
@@ -249,3 +249,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; submission fee added; the journal's own AI rule added. | @Zaious (AI-assisted) |

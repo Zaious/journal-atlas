@@ -68,13 +68,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind; as described by the Chinese SCI submission experience compilation sites fabiao.com/gwyoo.com; could not be cross-confirmed against the original text of Springer's official submission guidelines page (blocked by a login wall), medium credibility |
+| **Type** | Double-blind ([source](https://link.springer.com/journal/13194/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.gwyoo.com/sci/773892.html
+> Source: https://link.springer.com/journal/13194/submission-guidelines
 
 ### AI Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2780 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/13194/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,290 / EUR 2,590 excl. tax ([source](https://link.springer.com/journal/13194/how-to-publish-with-us), read 2026-12-22); USD 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -249,3 +249,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

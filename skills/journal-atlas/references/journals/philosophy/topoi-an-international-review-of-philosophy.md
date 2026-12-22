@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind (per Springer's standard review procedure referenced in multiple Topoi calls for papers, e.g. special issue on Linguistic Derogation and Prevention) |
+| **Type** | Double-blind ([source](https://link.springer.com/journal/11245/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2990 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/11245/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,390 / GBP 2,490 / EUR 2,790 excl. tax ([source](https://link.springer.com/journal/11245/how-to-publish-with-us), read 2026-12-22); USD 3,490 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/11245/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -278,3 +278,4 @@ Evidence for this score: one substantial editorial read in full (Paglieri, "Refl
 | 2026-12-16 | Review fix on PR #24: the submission-guidelines page carries the Springer template (copy editing need not be declared), so the AI policy is no longer recorded as silent; Has-policy label aligned with the other Springer entries and the journal-vs-publisher copy-editing conflict marked unresolved | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; abstract limit added; review type now cited from the journal's own page. | @Zaious (AI-assisted) |

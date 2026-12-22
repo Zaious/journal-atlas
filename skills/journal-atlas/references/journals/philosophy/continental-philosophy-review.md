@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription publishing (no charge) or open access with an article processing charge, chosen after acceptance (https://link.springer.com/journal/11007/how-to-publish-with-us, Wayback snapshot 2025-12-04) |
-| **APC (if OA chosen)** | GBP 2,190 / USD 3,090 / EUR 2,490, subject to VAT, as stated for articles accepted from the snapshot date (same page). The spine's earlier figure of USD 2,790 is superseded by this page figure |
+| **APC (if OA chosen)** | GBP 2,190 / USD 3,090 / EUR 2,490, subject to VAT, as stated for articles accepted from the snapshot date (same page). The spine's earlier figure of USD 2,790 is superseded by this page figure; USD 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Springer Nature open-access agreements for institutions exist (same page); the list of participating institutions was not read |
 
 ---
@@ -326,3 +326,4 @@ Counts of articles mentioning each topic in titles/abstracts, 88 records with ab
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

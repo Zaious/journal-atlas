@@ -24,6 +24,7 @@
 | **URL** | https://www.tandfonline.com/toc/ncdn20/current |
 | **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncdn20 |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncdn20), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -83,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Taylor & Francis): generative AI tools must not be listed as authors; any use must be acknowledged in the article, giving the tool (name and version), how it was used and why. Taylor & Francis notes that some of its journals allow AI only for language improvement, so check the journal's own instructions. ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
+| **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncdn20), read 2026-12-22). Publisher-wide (Taylor & Francis): generative AI tools must not be listed as authors; any use must be acknowledged in the article, giving the tool (name and version), how it was used and why. Taylor & Francis notes that some of its journals allow AI only for language improvement, so check the journal's own instructions. ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -105,6 +106,7 @@
 | **Model** | Hybrid (Taylor & Francis Open Select): open access optional ([source](https://www.tandfonline.com/journals/ncdn20/about-this-journal), read 2026-12-18) |
 | **APC (if OA chosen)** | $4,320 if open access is chosen — third-party (JournalFees, from the Taylor & Francis price list, checked 2026-10-14) ([publisher page](https://www.tandfonline.com/journals/ncdn20/about-this-journal); [JournalFees](https://journalfees.com/prices/taylor-francis/), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncdn20), read 2026-12-22); no page charges either |
 
 ---
 
@@ -113,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | 6,500 words, inclusive of references, tables, captions, footnotes and endnotes — third-party (Articlo mirror of the T&F instructions) ([source](https://www.getarticlo.com/journals/codesign), read 2026-12-18) |
+| **Word limit** | A typical paper is at most 6,500 words, including tables, references, captions, footnotes, endnotes and image descriptions ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncdn20), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 200 words — third-party (Articlo mirror of the T&F instructions) ([source](https://www.getarticlo.com/journals/codesign), read 2026-12-18) |
+| **Abstract limit** | 200 words, unstructured ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncdn20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -210,7 +212,7 @@
 - https://desisnetwork.org/call-for-papers-codesign-journal-special-issue/
 - https://scirev.org/journal/codesign/
 - https://taylorandfrancis.com/our-policies/ai-policy/
-- https://www.fabiao.com.cn/sci/15710882/114.html
+- fabiao.com.cn, page for ISSN 1571-0882 (no longer opens on 2026-12-22, no archived copy)
 - https://www.tandfonline.com/doi/abs/10.1080/15710882.2025.2455612
 - https://www.tandfonline.com/doi/abs/10.1080/15710882.2025.2490899
 - https://www.tandfonline.com/doi/abs/10.1080/15710882.2025.2498575
@@ -271,3 +273,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC, time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Word limit now cited from the journal's own page; abstract limit now cited from the journal's own page; submission language added; recorded that there is no submission fee; the journal's request for an AI statement added; dead link to a third-party site removed. | @Zaious (AI-assisted) |

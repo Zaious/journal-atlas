@@ -24,7 +24,7 @@
 | **URL** | https://www.degruyterbrill.com/journal/key/kant/html |
 | **Author / Submission Guidelines** | https://www.degruyterbrill.com/publication/journal_key/KANT/downloadAsset/KANT_Style%20Manual_Kant_Studien_2026.pdf |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | German, English, French ([source](https://www.degruyter.com/publication/journal_key/KANT/downloadAsset/KANT_Hinweise%20f%C3%BCr%20Autoren_2023.pdf), read 2026-12-18; German is preferred; English and French manuscripts are not accepted from native German speakers, with possible exceptions for those working abroad) |
+| **Submission Languages** | German, English, French ([archived copy](https://web.archive.org/web/20240430024029/https://www.degruyter.com/publication/journal_key/KANT/downloadAsset/KANT_Hinweise%20f%C3%BCr%20Autoren_2023.pdf) of 2024-04-30, read 2026-12-22; German is preferred; English and French manuscripts are not accepted from native German speakers, with possible exceptions for those working abroad) |
 | **English Share of Research Articles** | 14 of 24 (58%), 2024–2025, counted from the journal's own contents pages; vols 115–116, section 'Abhandlungen'; with 'Berichte und Diskussionen' (introductions left out) 23 of 51 (45%) ([source](https://www.degruyterbrill.com/journal/key/kant/116/1/html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
@@ -115,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | Articles at most 10,000 words (approx. 74,000 characters); book reviews at most 2,000 words ([source](https://www.degruyter.com/publication/journal_key/KANT/downloadAsset/KANT_Hinweise%20f%C3%BCr%20Autoren_2023.pdf), read 2026-12-18) |
+| **Word limit** | Articles at most 10,000 words (about 74,000 characters), book reviews at most 2,000 words, as stated in the 2023 instructions ([archived copy](https://web.archive.org/web/20240430024029/https://www.degruyter.com/publication/journal_key/KANT/downloadAsset/KANT_Hinweise%20f%C3%BCr%20Autoren_2023.pdf) of 2024-04-30, read 2026-12-22); the 2026 style manual gives no word limit |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | English abstract required (with 4–5 keywords); length not stated ([source](https://www.degruyter.com/publication/journal_key/KANT/downloadAsset/KANT_Hinweise%20f%C3%BCr%20Autoren_2023.pdf), read 2026-12-18) |
+| **Abstract limit** | English abstract of 150 to 250 words with 4 to 6 keywords ([source](https://www.degruyterbrill.com/publication/journal_key/KANT/downloadAsset/KANT_Style%20Manual_Kant_Studien_2026.pdf), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -246,3 +246,4 @@
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Abstract length added from the 2026 style manual; word limit and languages now cited from an archived copy of the 2023 instructions. | @Zaious (AI-assisted) |

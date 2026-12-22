@@ -104,8 +104,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid in effect: the open access page describes a CC BY route and a standard IEEE copyright-form route (https://transactions.games/submit/open-access) |
-| **APC (if OA chosen)** | Blank. The page read gives no amount. Separate page charges: an optional charge of $110 per printed page and a mandatory over-length charge of $200 per page above 10 pages (full papers), 15 (survey), 6 (short) and 4 (letters), imposed by IEEE only "If the voluntary page charge is not honoured" (https://transactions.games/submit/submission-guidelines) |
-| **Gold OA offered?** | Yes through the CC BY route, amount not read |
+| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22). Page charges are separate: a voluntary USD 110 per printed page, and a mandatory USD 200 for each page over 10 (full papers), 15 (survey), 6 (short) or 4 (letters) ([source](https://transactions.games/submit/submission-guidelines), read 2026-12-22) |
+| **Gold OA offered?** | Yes, through the CC BY route, for USD 2,800 |
 | **Read & Publish agreements** | Blank. No source read |
 
 ---
@@ -224,7 +224,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
 | AI and large language models | High | 113 of 424 titles (26.7%); a special-issue page on Large Language Models and Games and a special issue on Responsible and Human-Centered AI in Games (https://transactions.games/ ); the most cited window record is a survey on LLMs and games (147 citations, https://doi.org/10.1109/tg.2024.3461510) |
-| Ethics in game AI | Mentioned | The Editor-in-Chief's editorial (undated on the page) names "Ethics in Game AI" among "current special issues" (https://transactions.games/about/editorial, re-read 2026-11-24). The page https://transactions.games/special-issue/special-issue-on-ethics-in-game-ai returned HTTP 404 on 2026-11-24, so no call or issue was read; this is a one-sentence editorial mention, not a scored receptiveness |
+| Ethics in game AI | Mentioned | The Editor-in-Chief's editorial (undated) names "Ethics in Game AI" among the current special issues (https://transactions.games/about/editorial, re-read 2026-11-24). Its call invited work on responsible AI in games and on how AI governance is applied to games; it was marked as ongoing in November 2025 ([archived copy](https://web.archive.org/web/20251113234751/https://www.transactions.games/special-issue/special-issue-on-ethics-in-game-ai) of 2025-11-13, read 2026-12-22), and the live page is gone, so whether it still takes papers is not known. Not a scored receptiveness |
 | Violence, toxicity, harassment | Rare | 3 of 424 titles (0.7%) |
 | Gambling and monetisation | Rare | 3 (0.7%) |
 | Gender, women, sexuality | Rare | 2 (0.5%) |
@@ -240,7 +240,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Dataset papers are welcomed and authors are told to host data on Zenodo, GitHub or Figshare; the submission system has a data-repository question (GitHub, Dryad or Other) (guidelines, read 2026-11-23); no mandatory data-sharing rule found |
 | **OPSEC compatibility** | Double-anonymous for submissions from 2025-01-01: no author names, affiliations, biographies or funding acknowledgments in the manuscript; anonymised repositories through https://anonymous.4open.science/ (https://transactions.games/submit/submission-guidelines); preprints allowed (see Preprint Policy) |
 | **AI use** | No journal-level AI-use text read (see AI Policy) |
-| **Open access and cost** | CC BY route exists, amount not read; optional page charge $110 per page and an over-length charge of $200 per page imposed if the voluntary charge is not honoured (see Open Access) |
+| **Open access and cost** | CC BY route at USD 2,800; optional page charge $110 per page and an over-length charge of $200 per page imposed if the voluntary charge is not honoured (see Open Access) |
 | **Funding and permissions** | Copyright transfer to IEEE with a signed form after acceptance, or the CC BY route (guidelines and open access page) |
 | **Prior and parallel publication** | Previously published conference papers and book chapters are not acceptable unless significantly enhanced; the cover letter must state the work is not under review elsewhere (guidelines) |
 
@@ -266,12 +266,11 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Unreadable pages (never filled from memory):**
 - Recovered in a real browser 2026-11-23: the IEEE Xplore about-journal page (https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=7782673; curl saw only page chrome), https://transactions.games/become-a-reviewer , and IEEE's submission and peer review policies (AI rule). https://cis.ieee.org/publications/ieee-transactions-on-games returned 404 earlier.
-- Still not read: https://transactions.games/get-involved , the Associate Editors section of https://www.transactions.games/about/editors for an exact count (not retried in the browser), and the open-access fee amount
+- Still not read: https://transactions.games/get-involved , the Associate Editors section of https://www.transactions.games/about/editors for an exact count (not retried in the browser)
 - The OpenAlex scaffold was not used (no OpenAlex request in this pass); OpenAlex ID, i10-index and OpenAlex topic counts are therefore not recorded.
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, review times, R+R rounds, transfer and cascade, reviewer reports published, reviewer list, issues per year: no source on the pages read.
-- APC amount: the pages read give page charges but no open access amount.
 - Review model: the journal's own pages conflict (see Peer Review).
 - Reviewer culture, competence variance, quantitative mindset bias: SciRev has no reviews.
 - Author countries and exact board counts by country: not printed.
@@ -335,3 +334,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; call of the special issue on ethics in game AI read in an archived copy; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

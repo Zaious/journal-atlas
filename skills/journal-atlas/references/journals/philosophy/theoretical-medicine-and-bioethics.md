@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 2 |
-| **Summary** | Adopts the Springer Nature group's general AI policy, not a journal-specific rule. Facts: (1) LLMs may not be listed as authors because they cannot bear accountability (stated in the journal's submission guidelines). (2) If an LLM is used to generate content, this must be clearly recorded in the Methods section (or a suitable alternative place) (stated in the journal's submission guidelines). (3) "AI-assisted copy editing" (improving readability/grammar/spelling) does not need to be declared; this is a group-wide exemption, not unique to this journal. (4) Generative AI images are not allowed in formal publications (stated SN group policy: 'SN does not allow the inclusion of generative AI images in our publications'). Overall moderately strict: assistive use is allowed but disclosure is required and images are banned. |
+| **Has journal-specific AI policy?** | Yes ([source](https://link.springer.com/journal/11017/submission-guidelines), read 2026-12-22) |
+| **Explicit permission gate?** | No gate: authors confirm that the manuscript was not generated with AI |
+| **Leniency (1-5)** | 1 |
+| **Summary** | With each submission authors must confirm that the manuscript was not generated with AI or large language models; submissions without the declarations are returned as incomplete. AI-assisted copy editing for readability and grammar is allowed and needs no declaration; other use of a language model is documented in the Methods section or another suitable part. Generative AI images are not allowed (Springer Nature policy) ([source](https://link.springer.com/journal/11017/submission-guidelines), read 2026-12-22) |
 | **Source URL** | https://link.springer.com/journal/11017/submission-guidelines; https://www.springernature.com/gp/policies/editorial-policies |
 
 ### Preprint Policy
@@ -225,7 +225,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts generated with AI: authors must confirm at submission that theirs was not (AI Policy).
 
 ### Soft Tax
 
@@ -253,3 +253,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC, time to first decision, acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | The required statement on AI added. | @Zaious (AI-assisted) |

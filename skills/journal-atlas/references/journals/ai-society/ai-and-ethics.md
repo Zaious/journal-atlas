@@ -52,7 +52,7 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Journal's own median: 4 days (homepage "Journal metrics", archive 2026-09-10) | Self-reported; the page does not say whether desk rejections are included |
-| **Time to first review** | not available: SciRev has no page for this journal (https://scirev.org/journal/ai-and-ethics/ returned HTTP 404 on 2026-11-23); no LetPub page was found | |
+| **Time to first review** | not available: SciRev has no page for this journal (HTTP 404 on 2026-11-23); no LetPub page was found | |
 | **Time to acceptance (total)** | Crossref publication-history dates, n=1,417 accepted articles (2021 to 20 Nov 2026) with both received and accepted dates: received to accepted median 98 days (interquartile range 60 to 138; range 0 to 549). By first-online year: 2021 median 70.5 days (n=84); 2022 90 (n=122); 2023 85 (n=132); 2024 104 (n=214); 2025 109 (n=283); 2026 100 (n=582). | https://api.crossref.org/journals/2730-5953 |
 | **Time to publication (after acceptance)** | Crossref dates, n=1,423: accepted to first online median 22 days (interquartile range 14 to 35; range 3 to 220). | Online publication date |
 
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: after acceptance the author chooses subscription publishing (no APC) or open access with an APC; open access articles are CC BY or CC BY-NC-ND 4.0 and authors keep copyright (How to publish with us, archive 2025-12-05). The homepage counts 695 open access articles (archive 2026-09-10). |
-| **APC (if OA chosen)** | The journal page lists £2,290 / $3,190 / €2,590 plus any VAT (archive 2025-12-05). The OpenAlex-derived spine shows 2,890 USD for the same journal, which differs from the journal's own USD figure; the journal page is the better source and may itself have changed since the archive date. https://web.archive.org/web/20251205041211/https://link.springer.com/journal/43681/how-to-publish-with-us |
+| **APC (if OA chosen)** | USD 3,290 / GBP 2,390 / EUR 2,690 excl. tax ([source](https://link.springer.com/journal/43681/how-to-publish-with-us), read 2026-12-22); USD 3,490 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | The page points to Springer Nature open access agreements with institutions and a funding-eligibility check; whether this journal is covered depends on the institution and was not checked. |
 
 ---
@@ -240,7 +240,7 @@
 | **Independent scholar friendliness** | Provision exists: for temporarily unaffiliated authors the journal records only city and country of residence, not an e-mail address, unless requested (https://web.archive.org/web/20251205033213/https://link.springer.com/journal/43681/submission-guidelines, archive 2025-12-05). |
 | **Data transparency requirement** | A data availability statement is required for all original research; sharing in a public repository is strongly encouraged (same page, following Springer Nature's research data policy; https://web.archive.org/web/20251205033213/https://link.springer.com/journal/43681/submission-guidelines). |
 | **OPSEC compatibility** | Double-blind with a separate title page; acknowledgements, funding and disclosures go on that page; self-citation that would reveal identity should be avoided (same page). Preprints are allowed during review under the Springer Nature policy (see Preprint Policy). |
-| **Fees and OA** | Hybrid: APC £2,290 / $3,190 / €2,590 for open access, or free subscription route; CC BY or CC BY-NC-ND (https://web.archive.org/web/20251205041211/https://link.springer.com/journal/43681/how-to-publish-with-us, snapshot 2025-12-05). |
+| **Fees and OA** | Hybrid: APC USD 3,290 for open access (see Open Access), or free subscription route; CC BY or CC BY-NC-ND. |
 | **Competing interests** | Required declaration; editorial-board members who are authors must declare it in the interface (guidelines, archive 2025-12-05). |
 
 ### First-hand reports
@@ -269,7 +269,7 @@
 - **Special-issue content and the "Ethics and disclosures" page:** no archive copy available for the latter; the topical-collection details were not read beyond the homepage listing.
 - **Autoethnography, design-based research, SEM method counts:** not searched.
 
-**Unreadable pages:** cookie-gated pages: https://link.springer.com/journal/43681/submission-guidelines (re-read live on 2026-11-23 with a cookie-aware client; archive 2025-12-05 used for the facts), https://link.springer.com/journal/43681/aims-and-scope and https://link.springer.com/journal/43681 (live pages redirect through a cookie handshake; not re-read live, archive copies used); unreadable: https://link.springer.com/journal/43681/ethics-and-disclosures, /editors and /editorial-policies (no archive snapshot returned by the Wayback availability API on 2026-11-23); https://scirev.org/journal/ai-and-ethics/ (HTTP 404).
+**Unreadable pages:** cookie-gated pages: https://link.springer.com/journal/43681/submission-guidelines (re-read live on 2026-11-23 with a cookie-aware client; archive 2025-12-05 used for the facts), https://link.springer.com/journal/43681/aims-and-scope and https://link.springer.com/journal/43681 (live pages redirect through a cookie handshake; not re-read live, archive copies used); unreadable: https://link.springer.com/journal/43681/ethics-and-disclosures, /editors and /editorial-policies (no archive snapshot returned by the Wayback availability API on 2026-11-23); SciRev has no page for the journal (HTTP 404).
 
 **Cross-language and experiential checks performed:**
 - SciRev: page for this journal returned 404 (also /reviews/ai-and-ethics/); 0 reviews.
@@ -296,7 +296,7 @@
 
 - Time to acceptance for accepted papers has a median of 98 days from received to accepted, with an interquartile range of 60 to 138 days; the journal's own median to first decision is 4 days [Review Cycle Time].
 - Volume and competition: output rose from 141 records in 2023 to 289 in 2025 and 591 so far in 2026 [Publication Frequency], so papers sit among many generative-AI and governance papers (126 of 684 abstracts mention generative AI or chatbots, 18.4%) [Sensitive Topics].
-- Open access costs £2,290 / $3,190 / €2,590 if chosen; the subscription route is free but not suitable where a funder requires immediate open access [Open Access].
+- Open access costs USD 3,290 if chosen; the subscription route is free but not suitable where a funder requires immediate open access [Open Access].
 - No stated word limit and no formal article-type list (the guidelines only mention Opinion, Review, Commentary, editorial, book-review and comment articles in passing), so length and format norms have to be inferred from recent articles [Format].
 
 ### Best Suited For
@@ -336,3 +336,4 @@
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 2 submissions: Paper 05 desk rejected 2026-03-18; Paper 13 transferred to Postdigital Science and Education) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: Paper 13 transfer date corrected — 2026-05-18 is the submission date, no transfer date is given on the log (PSE row dated 2026-07-03); stale 'no first-hand' text in the header now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; dead link replaced by plain text. | @Zaious (AI-assisted) |

@@ -102,7 +102,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: standard copyright agreement or OnlineOpen under CC BY, CC BY-NC or CC BY-NC-ND (guidelines, snapshot 2022-02-20). Crossref records dated 2024-01 onward carry 83 CC licences (54 CC BY, 23 CC BY-NC-ND, 6 CC BY-NC) next to 149 article records for 2024-2026 in my fetch (the licence facet counts all record types), https://api.crossref.org/works?filter=issn:0268-1064,from-pub-date:2024-01&rows=0&facet=license:*, retrieved 2026-11-23 |
-| **APC (if OA chosen)** | 3760 USD per the spine snapshot of 2026-07-13; the journal pages read do not state an APC, so this figure is not re-verified |
+| **APC (if OA chosen)** | USD 4,580 / GBP 3,070 / EUR 3,830 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680017/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | Not stated on the pages read |
 
 ---
@@ -236,7 +236,7 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 - Authorship and identifiers: all authors must have contributed substantially and agreed to the final version; ORCID is required (https://onlinelibrary.wiley.com/page/journal/14680017/homepage/forauthors.html).
 - Submission: via ScholarOne (mc.manuscriptcentral.com/mila); free-format submission accepted; the journal does not charge submission fees; a manuscript in poor English may be returned (https://onlinelibrary.wiley.com/page/journal/14680017/homepage/forauthors.html).
 - Preprints: allowed at any time, link the final article afterwards (same page).
-- OA and charges: hybrid with OnlineOpen; APC figure unverified (see Open Access table).
+- OA and charges: hybrid with OnlineOpen; APC USD 4,580 (see Open Access table).
 - AI: disclosure per Wiley policy (URL in the AI Policy table).
 - Anonymisation: all identifying information, including acknowledgements, goes on a separate page (same page).
 - Independent-scholar rules and fee waivers: not stated on the pages read.
@@ -256,7 +256,7 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 - https://apasurvey.philx.org/journals/683 (APA Journal Survey; self-reported)
 
 **Deliberately blank, and why:**
-- Abbreviation, society, transfer/cascade policy, reviewer-report publication, abstract word limit, figure/table limits, APC verification, read-and-publish: not stated on the pages that could be read.
+- Abbreviation, society, transfer/cascade policy, reviewer-report publication, abstract word limit, figure/table limits, read-and-publish: not stated on the pages that could be read.
 - Reviewer culture: no systematic first-hand account found; SciRev has one review (about handling time) and the APA survey has one submitter comment among its listed entries (see Reviewer Pool Characteristics).
 - Current (post-2022) author-guidelines text: the live Wiley page returns HTTP 403 and the newest archived copy is from 2022-02-20; the previously cited https://onlinelibrary.wiley.com/page/journal/14680017/homepage/forauthors.html content is consistent with it but could not be re-read live.
 - Wiley journal-metrics page (https://onlinelibrary.wiley.com/journal/14680017/journal-metrics) and the editor's "word from the editor" page: unreadable, no archived copy returned. The JCR impact factor shown on the Wiley homepage is deliberately not reproduced.
@@ -321,3 +321,4 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

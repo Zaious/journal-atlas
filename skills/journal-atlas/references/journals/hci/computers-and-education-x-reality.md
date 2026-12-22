@@ -81,9 +81,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Explicit permission gate?** | No gate: use is declared at submission |
 | **Leniency (1-5)** | 2 |
-| **Summary** | This is Elsevier's uniform publisher policy (not a clause customised for this journal; the Guide for Authors page applies the same rules; a direct fetch of that page got 403, so consistency of content was confirmed from search snapshots instead). Writing: allowed only for language polishing/readability improvement, prohibited for generating scientific content or replacing human judgment; at submission a 'Declaration of Generative AI and AI-assisted technologies in the writing process' statement must be added at the end of the main text, before the references; AI may not be listed as an author. Images: using generative AI to create or alter images/figures in the manuscript is prohibited (including enhancing, obscuring, adding or removing features); the only exception is where AI is part of the research method itself, in which case the tool name/version/manufacturer must be disclosed reproducibly in the methods; graphical abstracts likewise may not be AI-generated. Reviewer and editor level: current policy does not allow reviewers/editors to use generative AI tools (e.g. ChatGPT) during peer review and manuscript evaluation. leniency=2 (limited use allowed but for restricted purposes, mandatory disclosure, images almost completely banned; fairly strict but not a total ban). |
+| **Summary** | The guide carries Elsevier's rule: authors may use AI tools to support them in preparing the manuscript, not only for language, but never in place of human thinking and only under human oversight. The use is declared at submission ([source](https://www.sciencedirect.com/journal/computers-and-education-x-reality/publish/guide-for-authors), read 2026-12-22). AI tools cannot be authors, and reviewers and editors may not upload manuscripts to them (Elsevier policy pages) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
 
 ### Preprint Policy
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes | In line with Elsevier's sharing policy ([source](https://www.sciencedirect.com/journal/computers-and-education-x-reality/publish/guide-for-authors), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | USD 2,310 / GBP 1,850 / EUR 2,110 excl. tax ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/computers-and-education-x-reality/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -261,3 +261,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; abstract limit added; preprint rule added; AI rule corrected: use is not limited to language. | @Zaious (AI-assisted) |

@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 4120 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14678519/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 5,020 / GBP 3,330 / EUR 4,200 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14678519/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -250,3 +250,4 @@
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

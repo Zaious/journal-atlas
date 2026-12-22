@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ("Dao is a hybrid journal"; https://link.springer.com/journal/11712/how-to-publish-with-us, 2026-11-23). OpenAlex open-access status of the 321 records dated 2021-01-01 to 2026-11-23: closed 253, hybrid 39, green 23, bronze 5, diamond 1 (OpenAlex works API group_by=open_access.oa_status). The journal page says 54 open access articles in total (https://link.springer.com/journal/11712) |
-| **APC (if OA chosen)** | 2,390 GBP, 3,290 USD or 2,690 EUR, excluding VAT or local taxes; the price is fixed at the acceptance date, and the choice between open access and subscription is offered after acceptance (https://link.springer.com/journal/11712/how-to-publish-with-us, 2026-11-23). The scaffold's earlier 3190 USD came from OpenAlex and is superseded |
+| **APC (if OA chosen)** | 2,390 GBP, 3,290 USD or 2,690 EUR, excluding VAT or local taxes; the price is fixed at the acceptance date, and the choice between open access and subscription is offered after acceptance (https://link.springer.com/journal/11712/how-to-publish-with-us, 2026-11-23). The scaffold's earlier 3190 USD came from OpenAlex and is superseded; USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. The page links to Springer Nature agreements; whether this journal is covered was not read |
 
 ---
@@ -276,7 +276,7 @@ Open special issues as of 2026-12-16: none found — no calls-for-papers section
 
 **Unreadable pages (never filled from memory):**
 - unreadable live: https://phil.arts.cuhk.edu.hk/~Dao/oldsite/daosubmissions.htm and https://phil.arts.cuhk.edu.hk/~Dao/about.html (403 to the research tool); Wayback copies of 2017-05-03 and 2026-02-07 were read instead.
-- unreadable: https://link.springer.com/journal/11712/about and /editorial-policies and /how-to-publish-with-us/fees-and-funding (404); the fees text was found on /how-to-publish-with-us and the policies on the Springer Nature pages above.
+- unreadable: the pages /about and /editorial-policies of link.springer.com/journal/11712 and /how-to-publish-with-us/fees-and-funding (404); the fees text was found on /how-to-publish-with-us and the policies on the Springer Nature pages above.
 - The Springer "Submit your manuscript" system and the supplementary-information section details were not opened.
 
 **Fields deliberately left blank, and why:**
@@ -355,3 +355,4 @@ Open special issues as of 2026-12-16: none found — no calls-for-papers section
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 2/4 — one dated 2025-12-10 Fudan profile interview plus scope/procedure text; 0 open special issues found); rewrote ### AI Policy with the journal's old template text and the current publisher guidance listed separately (conflict, unresolved, on copy-editing disclosure); removed the stale "suitability normally within 2 months" statement — no longer on the live guidelines page (find for "month" returned 0 hits, 2026-12-16). No experiential score, overall signal_quality, or other PR #17 content changed | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added; dead link replaced by plain text. | @Zaious (AI-assisted) |

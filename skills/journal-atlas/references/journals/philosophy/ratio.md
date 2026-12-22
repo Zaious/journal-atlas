@@ -105,7 +105,7 @@ Further journal rules stated in the live guidelines (read 2026-11-24; the 2024-0
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the guidelines say "Ratio is a subscription journal that offers an open access option" chosen after acceptance and subject to an article publication charge unless a waiver applies. OpenAlex open-access status of the 229 works dated 2021-2026: hybrid 124, closed 78, green 15, bronze 11, gold 1 (https://api.openalex.org/works, retrieved 2026-11-23). Crossref carries a Creative Commons licence URL on 108 of 206 journal articles |
-| **APC (if OA chosen)** | USD 2900 as listed by OpenAlex (https://openalex.org/S108709262); not checked against Wiley's own APC list, which was not read. The live guidelines say OA is chosen after acceptance and is subject to an APC unless a waiver applies, and prints no amount (read 2026-11-24). The guidelines say the journal does not charge submission fees |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679329/homepage/fundedaccess.html), read 2026-12-22). Open access is chosen after acceptance; no submission fee (guidelines, read 2026-11-24) |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -242,7 +242,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal "encourages data sharing" and points to Wiley's data-sharing policy; a data availability statement is listed among the statements on the title page (guidelines copy 2024-09-22) |
 | **OPSEC compatibility** | Double-blind review with a separate title page (guidelines copy 2024-09-22). The journal does not accept articles previously published on preprint servers (same copy), so a preprint rules out submission here |
 | **AI use** | Disclosure required when AI contributes substantially; AI cannot be an author (https://www.wiley.com/en-us/publish/article/ai-guidelines/), retrieved 2026-11-23 |
-| **Open access and cost** | Hybrid; no submission fees; OA APC listed by OpenAlex as USD 2900, unverified against the publisher. 108 of 206 articles carry a Creative Commons licence URL in Crossref |
+| **Open access and cost** | Hybrid; no submission fees; APC USD 3,190. 108 of 206 articles carry a Creative Commons licence URL in Crossref |
 | **Resubmission limits** | One submission per author at a time, and none from an author published in the journal within the previous 18 months (guidelines copy 2024-09-22) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -266,7 +266,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - None among the journal's own pages as of 2026-11-24: the guidelines, metrics and board pages that returned 403 to curl on 2026-11-23 were read in a real browser (https://onlinelibrary.wiley.com/page/journal/14679329/homepage/forauthors.html, https://onlinelibrary.wiley.com/journal/14679329/journal-metrics, https://onlinelibrary.wiley.com/page/journal/14679329/homepage/editorialboard.html). A Cloudflare check showed on the first navigation and cleared by itself; nothing was clicked. None of the three pages prints a date. Excerpts: chrome2/ratio-pages.txt in the researcher's scratch folder.
 - not read: Wiley's APC list for this journal.
 
-**Fields deliberately left blank, and why:** desk rejection rate (no share published), abstract length limit (not stated on the live page), reviewer reports published, how referee recommendations are used, independent-scholar rule, reviewer list size, APC amount, impact factor and quartile (paywalled, not stated; the live metrics page prints Clarivate figures, which are not recorded).
+**Fields deliberately left blank, and why:** desk rejection rate (no share published), abstract length limit (not stated on the live page), reviewer reports published, how referee recommendations are used, independent-scholar rule, reviewer list size, impact factor and quartile (paywalled, not stated; the live metrics page prints Clarivate figures, which are not recorded).
 
 **Cross-language and forum checks performed:**
 - SciRev (English): page exists, 0 reviews (https://scirev.org/journal/ratio/).
@@ -296,7 +296,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Time**: the stated aim is a decision in two to three months, and the live metrics page gives a 2025 median of 15 days to first decision and 78 days to acceptance; survey respondents average 2.1 months to a response and 7.7 months to publication (Review Cycle Time).
 - **Competition**: publisher-reported acceptance rate 22% for 2025 (live metrics page, read 2026-11-24), older 20% (undated); survey respondents report 12.20% of 82 initial verdicts as acceptances (Metrics).
 - **Feedback**: papers returned by the editor go back without review or feedback, and the editor does not normally correspond after a rejection (Peer Review).
-- **Open access cost**: green deposit of the accepted version is delayed 24 months for humanities and social science journals under the publisher page (Preprint Policy); gold access lists an APC of USD 2900 per OpenAlex, unverified.
+- **Open access cost**: green deposit of the accepted version is delayed 24 months for humanities and social science journals under the publisher page (Preprint Policy); gold access costs USD 3,190.
 
 ### Best Suited For
 
@@ -335,3 +335,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

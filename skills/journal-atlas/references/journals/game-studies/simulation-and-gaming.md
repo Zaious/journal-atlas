@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal ("Access: Subscription") with optional open access via SAGE Choice and agreements (instructions copy 2025-08-12); the home page copy shows articles marked "Open Access" next to restricted ones |
-| **APC (if OA chosen)** | Amount not on the pages read. "There are no fees payable to submit or publish in this journal"; open access is "for a fee". Colour in print: $800 for the first colour image and $200 for each additional one; online colour is free (instructions copy) |
+| **Model** | Hybrid: subscription journal ("Access: Subscription") with optional open access via SAGE Choice and agreements (instructions copy 2025-08-12); the home page copy shows articles marked "Open Access" next to restricted ones |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route; colour in print costs $800 for the first image and $200 for each further one, online colour is free |
 | **Gold OA offered?** | Optional (see Model) |
 | **Read & Publish agreements** | SAGE open access agreements exist and eligibility is decided by the corresponding author's affiliation at acceptance (instructions copy); the participating-institution list was not read |
 
@@ -243,7 +243,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | A data availability statement is part of the Title Page declarations; authors who cannot share data say why (instructions copy) |
 | **OPSEC compatibility** | Double-anonymised: identifying information on the Title Page only; preprints accepted and the preprint DOI entered at submission (instructions copy 2025-08-12, https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG) |
 | **AI use** | Chatbots may not be listed as authors; under the SAGE AI policy (Wayback copy 2026-11-15, https://web.archive.org/web/20261115211059id_/https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy) assistive tools for language, grammar or structure need no disclosure, while generative uses that affect methods, analysis or results must be disclosed on submission, in the methods or acknowledgements (see AI Policy) |
-| **Open access and cost** | No fees to submit or publish; optional open access for a fee, amount not read; colour in print $800 plus $200 per additional image (see Open Access) |
+| **Open access and cost** | No fees to submit or publish; optional open access at USD 3,910; colour in print $800 plus $200 per additional image (see Open Access) |
 | **Funding and permissions** | A funding statement and a conflict-of-interest declaration are required; permissions for reproduced material must be supplied (instructions copy 2025-08-12) |
 | **Prior and parallel publication** | The manuscript must be original work; SAGE's prior-publication guidance is linked from the preprint paragraph (instructions copy) |
 
@@ -271,12 +271,11 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Unreadable pages (never filled from memory):**
 - Read in a real browser 2026-11-23 (curl got 403): https://journals.sagepub.com/author-instructions/SAG , https://journals.sagepub.com/editorial-board/SAG , https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy , https://www.sagepub.com/author-archiving-and-re-use-msg
-- Still not read: https://journals.sagepub.com/aims-scope/SAG , the linked manuscript-guidelines .docx (https://journals.sagepub.com/pb-assets/cmscontent/sag/SG%20Manuscript%20Submission%20Guidelines_2024-1738581514.docx), the open-access agreements list and the open-access fee amount
+- Still not read: https://journals.sagepub.com/aims-scope/SAG , the linked manuscript-guidelines .docx (https://journals.sagepub.com/pb-assets/cmscontent/sag/SG%20Manuscript%20Submission%20Guidelines_2024-1738581514.docx) and the open-access agreements list
 - The OpenAlex scaffold was not used (no OpenAlex request in this pass); OpenAlex ID, i10-index and OpenAlex topic counts are therefore not recorded.
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, review times, R+R rounds, transfer and cascade, reviewer reports published, reviewer list, special issues: no source on the pages read.
-- APC amount: not on the pages read.
 - Reviewer culture, competence variance, quantitative mindset bias: SciRev has no reviews.
 - Author countries: Crossref has no country field.
 - Impact factor and quartile: paywalled, not stated by policy.
@@ -302,7 +301,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **No timing information**: no publisher target and no SciRev entries exist, so planning a submission has no time anchor (Review Cycle Time).
-- **Cost**: no submission or publication fee; optional open access carries a fee whose amount was not read; print colour costs $800 plus $200 per extra image (Open Access).
+- **Cost**: no submission or publication fee; optional open access costs USD 3,910; print colour costs $800 plus $200 per extra image (Open Access).
 - **Structure**: the suggested Background, Intervention, Methods, Results, Discussion layout and the research-objective sentence add editing work for qualitative or theoretical papers (Format).
 
 ### Best Suited For
@@ -339,3 +338,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (AI-use row rewritten from the SAGE policy copy; real-browser board and archiving figures marked as not independently re-checked; 2022 board copy counts added) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; internal codes of the search patterns removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

@@ -24,6 +24,7 @@
 | **URL** | https://ixdea.org/ |
 | **Author / Submission Guidelines** | https://ixdea.org/authors-guidelines/ |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://ixdea.org/authors-guidelines/), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -266,3 +267,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission language added. | @Zaious (AI-assisted) |

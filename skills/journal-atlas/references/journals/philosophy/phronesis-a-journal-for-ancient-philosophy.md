@@ -17,7 +17,7 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | Brill |
+| **Publisher** | Brill, part of De Gruyter Brill ([price list](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
 | **ISSN (Print)** | 0031-8868 |
 | **ISSN (Online)** | 1568-5284 |
 | **Founded** | *(pending)* |
@@ -104,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | EUR 2,700 on the publisher's 2027 list ([source](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -117,7 +117,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 100 words, in English, with 2 to 6 keywords ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/PHRO.pdf), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -252,3 +252,4 @@ No first-hand narrative source found. Only available data point: Endoxa.blog 201
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; abstract limit added; publisher name updated. | @Zaious (AI-assisted) |

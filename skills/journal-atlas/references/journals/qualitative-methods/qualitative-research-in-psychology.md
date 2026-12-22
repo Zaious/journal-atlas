@@ -248,7 +248,7 @@ Counts are title-only keyword matches over 192 Crossref journal-article records,
 - https://taylorandfrancis.com/our-policies/ai-policy/
 - publisher-scope: https://www.tandfonline.com/journals/uqrp20/about-this-journal
 - recent-topics-search: IPA theme-naming / thematic-analysis vs IPA methodological debates (2025)
-- special-issue-CFP: https://think.taylorandfrancis.com/special_issues/interrogating-artificial-intelligence-in-qualitative-research-2/
+- special-issue-CFP: "Interrogating artificial intelligence in qualitative research" (Taylor & Francis call page, gone on 2026-12-22)
 
 **Fields no evidence was found for:**
 - **experiential.review_time_months**: SciRev 0 reviews;小木虫/知乎/fabiaoji/Reddit 皆 0 討論串;無 first-hand 公開來源
@@ -344,3 +344,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

@@ -23,6 +23,7 @@
 | **URL** | https://journals.plos.org/plosone/ |
 | **Author Guidelines** | https://journals.plos.org/plosone/s/submission-guidelines |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://journals.plos.org/plosone/s/submission-guidelines), read 2026-12-22) |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S202381698 |
 
@@ -90,7 +91,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* | |
+| Pre-submission | Yes | Encouraged ([source](https://journals.plos.org/plosone/s/submission-guidelines), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
 | Version of Record | *(pending)* | |
@@ -232,3 +233,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Preprint rule added; submission language added. | @Zaious (AI-assisted) |

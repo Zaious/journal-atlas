@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous reviewing: submissions must have authors' names and affiliations removed ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
+| **Type** | Double-blind ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22). Anonymous reviewing: submissions must have authors' names and affiliations removed ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
+| **Has journal-specific AI policy?** | Yes ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22) |
 | **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 3-4 |
-| **Summary** | Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Leniency (1-5)** | 3 |
+| **Summary** | The CSCW call for this journal track says that use of AI tools beyond a simple grammar check must be acknowledged and described in the text, and that relying on AI tools to generate the ideas in the manuscript is not allowed (call for 2024-2025) ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22). Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
+| **Source URL** | https://cscw.acm.org/2025/index.php/submit-papers/ ; https://www.acm.org/publications/policies/frequently-asked-questions |
 
 ### Preprint Policy
 
@@ -272,3 +272,4 @@
 | 2026-12-19 | Main entry for CSCW: the conference entry (conferences/hci/acm-cscw) is now a cross-reference to this one; added links to it and to the new MobileHCI entry (batch 10). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | The journal track's own AI rule added; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

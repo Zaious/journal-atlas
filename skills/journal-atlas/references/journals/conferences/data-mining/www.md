@@ -23,6 +23,7 @@
 | **URL** | https://www2026.thewebconf.org/ |
 | **Author / Submission Guidelines** | https://www2027.thewebconf.org/research-track-papers/ |
 | **Society / Association** | International World Wide Web Conferences Steering Committee (IW3C2) + ACM SIGWEB |
+| **Submission Languages** | English ([archived copy](https://web.archive.org/web/20261207034133/https://www2026.thewebconf.org/calls/research-tracks.html) of 2026-12-07, read 2026-12-22) |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
 ---
@@ -95,8 +96,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(varies; ACM Open Access ~$700-2500 per paper)* |
+| **Model** | Full OA (ACM) ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide rate, read on the UMAP 2027 page; this conference's own page gives no 2027 figure yet |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
 ---
@@ -270,3 +271,4 @@
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 1 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; submission language added. | @Zaious (AI-assisted) |

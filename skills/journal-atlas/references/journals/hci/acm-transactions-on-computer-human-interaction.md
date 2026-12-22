@@ -90,15 +90,15 @@
 | Pre-submission | Yes | ACM permits preprint posting on arXiv / institutional repositories |
 | Under review | Discouraged, not prohibited | ACM encourages authors to refrain from uploading new manuscript versions during the review period, but an existing preprint (e.g. on arXiv) does not need to be removed before or during submission, and no preferential treatment is given either way (per ACM Policy on Authorship / standard ACM journal author-guidelines wording) |
 | Post-acceptance (AAM) | Yes | ACM Open: rights retained by author |
-| Version of Record | Restricted unless ACM Open paid | |
+| Version of Record | Yes | Every article is open access ([source](https://dl.acm.org/journal/tochi/author-guidelines), read 2026-12-18) |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access: all ACM publications, including ACM journals, are 100% open access ([source](https://dl.acm.org/journal/tochi/author-guidelines), read 2026-12-18) |
+| **Model** | Full OA: fully open access: all ACM publications, including ACM journals, are 100% open access ([source](https://dl.acm.org/journal/tochi/author-guidelines), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 1,800 list price, USD 1,300 ACM/SIG member price (publisher-wide ACM open access list price for a journal article) ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
-| **Subscription submission cost** | $0 (no fees to submit or publish under subscription model) |
+| **Subscription submission cost** | None any more: there is no subscription route, since every article is open access; the APC applies unless the corresponding author's institution is in ACM Open ([source](https://dl.acm.org/journal/tochi/author-guidelines), read 2026-12-18) |
 | **Read & Publish agreements** | ACM Open institutional model — many institutions cover APC fully |
 
 ---
@@ -270,3 +270,4 @@
 | 2026-12-17 | Added first-hand report via public log (Brett Halperin, 1 submission, published; publication announcement only, no review process) | AI-assisted (maintainer-directed) |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-18 | Removed the First-hand reports line: it records a publication announcement only, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
+| 2026-12-22 | The subscription route and the restricted version of record removed, because every article is now open access. | @Zaious (AI-assisted) |

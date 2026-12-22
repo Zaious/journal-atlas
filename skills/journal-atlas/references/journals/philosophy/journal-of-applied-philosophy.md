@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | None on the guidelines page read (Wayback snapshot 2024-09-26; the snapshot may predate any later addition). The Wiley publisher-level policy applies |
-| **Explicit permission gate?** | No prior permission; disclosure rules depend on the kind of use |
-| **Leniency (1-5)** | 3 |
-| **Summary** | Wiley policy page (https://www.wiley.com/en-us/publish/article/ai-guidelines/, retrieved 2026-11-23, first 100,000 of 110,921 characters read): only humans can be authors; substantial drafting, translation or restructuring of arguments is disclosed in the Acknowledgments; AI used in research methodology is disclosed in Methods with tool, version, date and role; visuals in the caption; simple grammar, spelling or formatting help usually needs no disclosure. Prohibited: AI as author, altering evidential images, relying on AI in place of human oversight. Reviewers must not upload manuscripts to AI tools. Correction to the earlier version: it said disclosure goes in "Methods or Acknowledgements" and rested on a 2023 PDF read through search snippets; the current page distinguishes the three placements above |
-| **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
+| **Has journal-specific AI policy?** | Yes ([source](https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html), read 2026-12-22) |
+| **Explicit permission gate?** | No gate: generative AI beyond basic grammar check is refused |
+| **Leniency (1-5)** | 1 |
+| **Summary** | The journal does not consider or accept papers that use generative AI, which it describes as technologies that go beyond basic grammar check and review. Authors whose second language is English may use AI to help edit a final paper that they first wrote in English themselves; papers translated by AI into English are not considered. Any assistive AI used is disclosed in the first endnote ([source](https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html), read 2026-12-22) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: authors may choose open access and sign a Creative Commons agreement (CC BY, CC BY-NC or CC BY-NC-ND); otherwise they sign a copyright transfer (Wiley guidelines, snapshot 2024-09-26). The same page says accepted papers become the copyright of the Society for Applied Philosophy unless agreed otherwise |
-| **APC (if OA chosen)** | USD 3,610 (carried over from the earlier version of this entry, which took it from the spine snapshot of 2026-07-13; no Wiley page stating a current APC was read) |
+| **APC (if OA chosen)** | USD 4,390 / GBP 2,940 / EUR 3,640 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14685930/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | Not stated on the pages read |
 
 ---
@@ -240,7 +240,7 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 
 - Originality: submission implies the manuscript "has not been published, and is not under consideration, by any other journal" (https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html, Wayback snapshot 2024-09-26).
 - Anonymisation: strip identifying information from text, acknowledgements and file name; third-person self-citation (same page).
-- Copyright and OA: accepted papers become the Society's copyright unless otherwise agreed; hybrid OA with CC BY, CC BY-NC or CC BY-NC-ND (same page); spine APC figure USD 3,610 (Open Access table).
+- Copyright and OA: accepted papers become the Society's copyright unless otherwise agreed; hybrid OA with CC BY, CC BY-NC or CC BY-NC-ND (same page); APC USD 4,390 (Open Access table).
 - Preprints and self-archiving: governed by Wiley's publisher policy (submitted version any time; accepted version after a 12-24 month embargo, 24 months standard for humanities and social science): https://authorservices.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html (snapshot 2026-02-10).
 - AI: Wiley publisher policy (https://www.wiley.com/en-us/publish/article/ai-guidelines/, retrieved 2026-11-23).
 - Independent scholars: the Society's membership "is open to anyone interested in our aims, whether or not you hold a philosophical qualification" (https://www.appliedphil.org/journal-of-applied-philosophy/, snapshot 2026-05-20); the guidelines set no affiliation requirement. Language support: a third-party editing service offers a 15% discount to authors submitting to the journal, and the journal says using it does not guarantee publication (Wiley guidelines, snapshot 2024-09-26).
@@ -264,7 +264,7 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 **Deliberately blank, and why:**
 - Review time, acceptance and desk-rejection rates, reviewer culture: not published; SciRev has 0 reviews; the earlier "8-10 weeks" claim could not be found on any readable page and is marked unverified.
 - Transferability, R+R rounds, reviewer-report publication: not stated on the guidelines page.
-- Journal-specific embargo length, current APC: the journal's Wiley copyright and open-access pages were not readable (no snapshot found for the open-access page; the journal homepage returned HTTP 403).
+- Journal-specific embargo length: the journal's Wiley copyright and open-access pages were not readable (no snapshot found for the open-access page; the journal homepage returned HTTP 403).
 - Issues per year, special-issue calls: not stated on the pages read.
 - Impact factor and quartile: paywalled and not stated. A secondary Chinese aggregator (iikx.com) displays a JCR figure and quartile; it is unverified and not recorded here.
 - OpenAlex `works` keyword counts: the free daily budget was exhausted, so Crossref replaced them.
@@ -286,13 +286,14 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 - More than 8,000 words including notes: the stated limit has no negotiation route (Format table).
 - Work already published or under consideration elsewhere (Practical Concerns).
 - A file that is not in Word format (Format table).
+- Papers that use generative AI beyond basic grammar checking, or that AI translated into English (AI Policy).
 
 ### Soft Tax
 
 - Chicago note-and-bibliography style with endnotes and a 150-200 word abstract (Format, Voice & Style).
 - Timeline unknown: no decision time is stated and SciRev has 0 reviews; the earlier "8-10 weeks" claim is unverified (Review Cycle Time).
 - Self-archiving of the accepted version after an embargo of 12-24 months, 24 months being the stated humanities standard (Preprint Policy; publisher-level, journal-specific figure not read).
-- Open access, if wanted, carries a spine-listed charge of USD 3,610 (Open Access table).
+- Open access, if wanted, costs USD 4,390 (Open Access table).
 
 ### Best Suited For
 
@@ -331,3 +332,4 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; the journal's own bar on generative AI added. | @Zaious (AI-assisted) |

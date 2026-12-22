@@ -81,14 +81,14 @@
 | **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | *(see the PACM HCI — CSCW journal entry)* |
+| **Summary** | Text made with a large language model must be clearly marked where the tool did more than edit the authors' own text ([source](https://cscw.acm.org/2026/papers.html), read 2026-12-22); see also the PACM HCI — CSCW journal entry |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* | |
+| Pre-submission | Yes | No rule against posting on SSRN or arXiv before submission ([source](https://cscw.acm.org/2026/papers.html), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -97,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(see the PACM HCI — CSCW journal entry)* |
-| **APC (if OA chosen)** | *(see the PACM HCI — CSCW journal entry)* |
+| **Model** | Full OA (ACM) ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide conference rate, read on the UMAP 2027 page; full papers appear in PACM HCI, and no page read confirms the 2027 rate for it |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -110,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(see the PACM HCI — CSCW journal entry)* |
+| **Word limit** | 5,000 to 12,000 words expected; papers outside this range get additional scrutiny ([source](https://cscw.acm.org/2026/papers.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -275,3 +275,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-19 | Turned into a cross-reference (batch 10): the journal entry PACM HCI — CSCW (hci/acm-pacm-cscw) is the main entry. This page keeps the conference's deadlines and review cycle, rebuttal, dates and venue and links to the journal entry for review, acceptance, open access, AI policy and format; the review-cycle outcomes note stays in the journal entry, and the family-level text left in other cells is set pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; preprint rule added; the conference's own AI rule added. | @Zaious (AI-assisted) |

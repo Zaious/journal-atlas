@@ -103,7 +103,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full open access: all articles are free and permanently accessible on publication; CC BY 4.0 per DOAJ (retrieved 2026-11-23). |
+| **Model** | Full OA: full open access: all articles are free and permanently accessible on publication; CC BY 4.0 per DOAJ (retrieved 2026-11-23). |
 | **APC (if OA chosen)** | none: "The publication costs ... are covered by the journal", so authors pay no article-processing charge (Fees and funding page, https://web.archive.org/web/20251014175904/https://educationaltechnologyjournal.springeropen.com/submission-guidelines/fees-and-funding; DOAJ also records no APC and no other charges). |
 | **Read & Publish agreements** | Not applicable (no author charge). |
 
@@ -329,3 +329,4 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |

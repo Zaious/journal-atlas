@@ -88,7 +88,7 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): Allowed. It follows Wiley's standard Green OA policy for humanities and social sciences: authors may post the submitted version at any time (full citation of the journal article required); the accepted version may be self-archived after a 24-month embargo from formal online publication; the publisher's typeset PDF (Version of Record) may be shared only within private research groups, unless the article is Open Access. A Gold OA option is also offered, with an APC of about US$3,400.
+> AI-research note (not broken down per-stage): Allowed. It follows Wiley's standard Green OA policy for humanities and social sciences: authors may post the submitted version at any time (full citation of the journal article required); the accepted version may be self-archived after a 24-month embargo from formal online publication; the publisher's typeset PDF (Version of Record) may be shared only within private research groups, unless the article is Open Access. A Gold OA option is also offered, with an APC of USD 3,570.
 > Source: https://authorservices.wiley.com/author-resources/Journal-Authors/licensing-open-access/open-access/self-archiving.html
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2940 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14680378/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,570 / GBP 2,380 / EUR 2,930 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680378/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No strict limit; about 9,000 words is the norm, and papers over 12,000 words are rarely published ([source](https://onlinelibrary.wiley.com/page/journal/14680378/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -252,3 +252,4 @@ The only specific, attributable first-hand account comes from a reader letter on
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; the old price replaced where the entry repeats it; word limit added. | @Zaious (AI-assisted) |

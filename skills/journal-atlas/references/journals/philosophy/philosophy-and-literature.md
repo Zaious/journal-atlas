@@ -9,6 +9,8 @@
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
+> **Publication status:** Paused — closed to submissions until 2027-05-15 (a hiatus that began on 15 October 2026) ([source](https://www.press.jhu.edu/journals/philosophy-and-literature), read 2026-12-22).
+
 ---
 
 ## Identity
@@ -39,7 +41,7 @@
 | **h-index** | 43 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.04 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | A submission moratorium was in place from 2024/10/15 to 2025/8/31; the official explanation was to clear manuscripts that had been accepted but not published, and bring the wait from acceptance to publication back to within a year; this indirectly shows a large accumulation of manuscripts and a publication queue that had exceeded a year. This is an official publisher statement, not first-hand submitter experience. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [636/1193] (Literature); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
@@ -105,6 +107,7 @@
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.press.jhu.edu/journals/philosophy-and-literature/author-guidelines), read 2026-12-22) |
 
 ---
 
@@ -113,9 +116,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles 6,000 to 8,000 words; pieces for Notes and Fragments 1,500 to 4,000 words ([source](https://www.press.jhu.edu/journals/philosophy-and-literature), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 100 words; some sections have no abstract ([source](https://www.press.jhu.edu/journals/philosophy-and-literature), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -167,7 +170,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** Stresses conceptual clarity, humane depth and elegance of presentation; the selection criteria expressly exclude external considerations such as institutional prestige, academic titles and political/social/religious identity, looking only at the intellectual depth and writing quality of the paper itself. Format must follow the latest Chicago Manual of Style, using endnotes rather than footnotes and no Works Cited list, and an abstract of up to 100 words is recommended. Calls for submissions were suspended from 2024/10/15–2025/8/31 (resumed on 2025/9/1) to clear the backlog and shorten the time from acceptance to publication.
+- **Framing requirement noted by AI research:** Stresses conceptual clarity, humane depth and elegance of presentation; the selection criteria expressly exclude external considerations such as institutional prestige, academic titles and political/social/religious identity, looking only at the intellectual depth and writing quality of the paper itself. Format must follow the latest Chicago Manual of Style, using endnotes rather than footnotes and no Works Cited list, and an abstract of up to 100 words is recommended. Submissions were also suspended from 2024/10/15 to 2025/8/31 to clear the backlog of accepted papers, which had pushed the wait from acceptance to publication past a year.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -248,3 +251,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission fee added; text about the closure moved out of the acceptance-rate row; publication status added: closed to submissions until 2027-05-15; word limit added; abstract limit added. | @Zaious (AI-assisted) |

@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "Publishing model: Hybrid" (journal page, archive 2026-05-21), with Open Choice in which authors keep copyright and publish under a Creative Commons Attribution licence (submission guidelines, archive 2024-03-13). The journal page counts 220 open access articles in total. Crossref records for the window show a Creative Commons licence URL on 171 of 239 article records. |
-| **APC (if OA chosen)** | The Springer fee page for this journal was not readable (no archived copy found). OpenAlex snapshot 2026-07-13 via spine records 2990 USD; this figure was not checked against Springer and is unverified. |
+| **APC (if OA chosen)** | USD 3,390 / GBP 2,490 / EUR 2,790 excl. tax ([source](https://link.springer.com/journal/11023/how-to-publish-with-us), read 2026-12-22); USD 3,590 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | not stated on the pages read; no agreement list was read |
 
 ---
@@ -239,7 +239,7 @@
 | **Independent scholar friendliness** | The title-page rules say that for "(temporarily) unaffiliated" authors only city and country of residence are captured (guidelines, archive 2024-03-13); no affiliation requirement appears. |
 | **Data transparency requirement** | The journal "operates a type 1 research data policy": depositing supporting data in a public repository is encouraged, not required (guidelines, archive 2024-03-13). |
 | **OPSEC compatibility** | Double-blind review requires removing names, affiliations and identifying self-citation from the manuscript and files and using a separate title page (same page); Springer Nature allows preprints during review (https://www.springer.com/gp/editorial-policies/preprint-sharing), which can reveal authorship. |
-| **Fees and OA** | Hybrid; open access under Open Choice with a Creative Commons Attribution licence and author-retained copyright (guidelines, archive 2024-03-13); the journal's APC page was unreadable (see Open Access). |
+| **Fees and OA** | Hybrid; open access under Open Choice with a Creative Commons Attribution licence and author-retained copyright (guidelines, archive 2024-03-13); open access costs USD 3,390 (see Open Access). |
 | **Competing interests** | A conflict-of-interest policy applies and a declaration is required (ethics page; guidelines, archive 2024-03-13). |
 
 ### Editorial Statements
@@ -282,7 +282,6 @@
 - https://muchong.com/bbs/journal.php?view=detail&jid=5927
 
 **Fields deliberately left blank, and why:**
-- **APC amount:** the Springer fee page was not readable; the OpenAlex figure is recorded as unverified.
 - **Transferable or cascade, reviewer reports, R+R rounds, number of reviewers, word limit for research articles, word-limit negotiability, anonymisation file-by-file instructions beyond the general rule, post-acceptance preprint rule:** not stated on the pages read.
 - **Impact factor, CiteScore, quartile:** paywalled.
 - **Current special-issue calls:** the collections page copy (2025-09-29) was empty; the updates pages read are dated 2021 and 2024.
@@ -315,7 +314,7 @@
 - Time: publisher dates for accepted papers show a median of 221 days from received to accepted and 22 more days to first online publication (Review Cycle Time); the journal's own first-decision median is 45 days.
 - Documentation of any LLM use in the Methods (AI Policy), plus the Springer Nature disclosure rules for AI-assisted drafting.
 - Suggesting up to six independent reviewers in the submission system (Peer Review > Reviewer recommendations).
-- Open access, if wanted, depends on an APC not confirmed here (Open Access).
+- Open access, if wanted, costs USD 3,390 (Open Access).
 
 ### Best Suited For
 
@@ -354,3 +353,4 @@
 | 2026-12-16 | Added Editorial Statements (2/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); split the combined 2017 editor-letters row into two rows with individual DOIs — "Data Philanthropy and Individual Rights" 10.1007/s11023-017-9429-2 and "Cyber Conflicts and Political Power in Information Societies" 10.1007/s11023-017-9436-3; the DOI previously cited on that row, 10.1007/s11023-017-9450-5, is the "Trusting Digital Technologies Correctly" letter and is now cited on that row | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

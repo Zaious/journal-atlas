@@ -99,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription (hybrid): no fees to submit or publish; optional open access for a fee via Sage Choice or via Open Access agreements ([source](https://journals.sagepub.com/author-instructions/LIS), read 2026-12-19) |
-| **APC (if OA chosen)** | No fee for subscription publication; the Sage Choice open access fee is set per title in Sage's price list (the title-level amount is pending) ([source](https://www.sagepub.com/journals/information-for-authors/publishing-options/hybrid-open-access-sage-choice), read 2026-12-19) |
+| **Model** | Hybrid: subscription (hybrid): no fees to submit or publish; optional open access for a fee via Sage Choice or via Open Access agreements ([source](https://journals.sagepub.com/author-instructions/LIS), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -227,3 +227,4 @@
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |

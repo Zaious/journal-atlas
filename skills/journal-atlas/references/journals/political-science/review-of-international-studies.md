@@ -246,6 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Open access and cost** | Hybrid; APC GBP 2610 or USD 3655 (fees-and-pricing page, https://www.cambridge.org/core/journals/review-of-international-studies/information/author-instructions/fees-and-pricing) |
 | **Funding and permissions** | Funding and competing-interests declarations at the back of the manuscript; the corresponding author supplies an ORCID (submitting-your-materials page) |
 | **Prior publication** | A manuscript must not be under consideration, accepted or in press elsewhere unless all parties agree; a working paper or NGO report must be disclosed (preparing-your-materials page) |
+| **Article types not taken** | Unsolicited review articles are not accepted at present; research articles are open ([source](https://www.cambridge.org/core/journals/review-of-international-studies/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 
 ### First-hand reports
 
@@ -356,3 +357,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-17 | Added first-hand report via public log (Frank C. Gahl, 2 submissions of one paper, both rejected with comments); banner and signal note updated | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |

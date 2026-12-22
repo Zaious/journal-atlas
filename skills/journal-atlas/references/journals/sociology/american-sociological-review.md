@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid. OpenAlex open-access status of the 223 articles dated 2021 to 2026: closed 104, hybrid 77, green 26, bronze 16 (OpenAlex works API group_by open_access.oa_status, retrieved 2026-11-23). The Sage home page shows both "Open Access" and "Restricted access" labels on recent articles (https://web.archive.org/web/20260514121133/https://journals.sagepub.com/home/asr, copy dated 2026-05-14) |
-| **APC (if OA chosen)** | The OpenAlex source record lists 3900 US dollars (https://openalex.org/S157620343, retrieved 2026-11-23); not confirmed on a Sage page, so treat it as unverified. Authors also pay a 25 dollar non-refundable manuscript processing fee at submission, waived for ASA student members (guidelines, copy dated 2025-07-18) |
+| **APC (if OA chosen)** | USD 4,170 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). Authors also pay a USD 25 non-refundable processing fee at submission, waived for ASA student members (guidelines, copy of 2025-07-18) |
 | **Read & Publish agreements** | Blank. No list read. The editors' 2025 report says Sage provides journal access to scholars in the global South and that ASR waives submission fees for authors in low-income countries, and that this text is now in the online instructions (ASA page copy dated 2026-06-30); that instruction text is not in the 2025-07-18 guidelines copy |
 
 ---
@@ -246,7 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The guidelines say authors must adhere to the ASA data-sharing policy (share data "as a regular practice", with exceptions for proprietary agreements and for confidentiality that cannot be protected). The editors report that 28 percent of papers made data and code available in 2023, 47 percent in 2025 with a further 12 percent on request, and 82 percent of 2026 articles as of April provide data, code or interview schedules; they say they urge accepted authors to do this (editors' report, https://web.archive.org/web/20260630134016/https://www.asanet.org/publications/journals/annual-reports/, copy dated 2026-06-30) |
 | **OPSEC compatibility** | Authors upload an anonymised manuscript with no title page and a separate identifying title page (guidelines, copy dated 2025-07-18). The ASA policy allows the submitted version to be posted anywhere at any time, so a preprint is permitted although it can reveal authorship to reviewers (policy copy dated 2026-01-01) |
 | **AI use** | See AI Policy: Sage policy requires disclosure of generative content; no journal-specific text found |
-| **Open access and cost** | Hybrid; 25 dollar submission fee; APC unverified (OpenAlex lists 3900 dollars); see Open Access |
+| **Open access and cost** | Hybrid; 25 dollar submission fee; APC USD 4,170; see Open Access |
 | **Originality screening** | The guidelines name plagiarism under ASA ethics rules but describe no similarity-check step (searched for "similarity": 0 hits) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -386,7 +386,7 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 - Pure book reviews: the ASA page says the journal does not publish book reviews (Format).
 - Work in autoethnography or systematic review: 0 of 220 abstracts match either (Methodological Preferences). The counts show these forms are absent, not that they are rejected.
 - Authors who cannot anonymise: the journal requires an anonymised manuscript (Hard Blockers).
-- Anyone needing a confirmed APC: the amount (3900 dollars) is only an OpenAlex listing (Open Access).
+- Anyone who needs open access without an APC: it costs USD 4,170 (Open Access).
 
 ### Rejection Fallback Chain
 
@@ -411,3 +411,4 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

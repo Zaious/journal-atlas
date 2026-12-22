@@ -42,7 +42,7 @@
 | **5-Year IF** | Not stated (JCR is paywalled) | |
 | **h-index** | 21 (OpenAlex, all years) | 2026-12-15 |
 | **CiteScore** | Not stated (Scopus, not read) | |
-| **Acceptance Rate** | Blank. No source: not on the pages read; no SciRev page exists (https://scirev.org/journal/transactions-of-the-digital-games-research-association/ returned HTTP 404, 2026-11-23) | 2026-11-23 |
+| **Acceptance Rate** | Blank. No source: not on the pages read; no SciRev page exists (HTTP 404, 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.90 (OpenAlex; proxy, not JCR) | 2026-12-15 |
@@ -211,7 +211,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Dominant tradition** | The team page lists 4 roles: Editor-in-Chief, Copyeditor, Webmaster and Documentalist (1+1+1+1 = 4); no reviewers, no associate editors and no discipline labels | https://todigra.org/index.php/todigra/about/editorialTeam |
 | **Reviewer list size** | Blank. No public reviewer list was found on the pages read | https://todigra.org/index.php/todigra/about/editorialTeam |
 | **Review model** | Blank beyond "refereed" on the home page; no anonymisation rule found | https://todigra.org/index.php/todigra/index |
-| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23) | https://scirev.org/journal/transactions-of-the-digital-games-research-association/ |
+| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23) | scirev.org |
 | **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; quantitative or experiment wording appears in 0 of 42 records, which reflects what was published, not how review works | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | The Editor-in-Chief is at the Rochester Institute of Technology (United States) and the Documentalist at the University of Vic; the journal belongs to DiGRA | https://todigra.org/index.php/todigra/about/editorialTeam |
 
@@ -329,3 +329,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; a wrongly 'needs real-browser read' archive page was read and used afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: internal codes of the search patterns removed; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

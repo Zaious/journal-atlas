@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid — optional open access via the Sage Choice program (SAGE guidelines PDF, read 2026-12-16) |
-| **APC (if OA chosen)** | $3,650 USD / GBP 2,676 (OpenAlex figure, observed 2026-11-01, via JournalCompass). SAGE's own guidelines do NOT publish an amount ("Optional open access publishing is available for a fee via the Sage Choice program"). |
+| **APC (if OA chosen)** | USD 4,170 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | SAGE Open Access agreements: authors "can publish open access either discounted or free of charge depending on the agreement with Sage"; eligibility determined by the corresponding author's affiliation at acceptance (SAGE guidelines PDF, read 2026-12-16). No journal-specific waiver stated. |
 
 ---
@@ -250,7 +250,6 @@ Double-anonymised review; reviewers interact with the editor; no review informat
 - Acceptance rate: no figure found from the journal or LetPub/JournalCompass.
 - LetPub review-time figure: no LetPub page for this journal was retrievable (LetPub title search requires login); JournalCompass, which mirrors LetPub data, reports no LetPub review-time figure for this journal.
 - SciRev review-time figures (first review round duration, immediate-rejection time, total handling time, n of reports): the journal is listed on SciRev (popularity score only); no review statistics were retrievable.
-- APC amount on SAGE's own pages: SAGE states an open-access fee exists (Sage Choice) but publishes no amount for this journal; the only amount (USD 3,650 / GBP 2,676) comes from OpenAlex via JournalCompass.
 - Journal-specific APC waiver/discount policy: none stated beyond SAGE's general Open Access agreements.
 - Currently open special issue with a future deadline: none found as of 2026-12-16. The two 2025–26 calls found are closed; the HICSS-60 special issue is selection-only with no open deadline. Caveat: the SAGE journal homepage (journals.sagepub.com/home/ipo) could not be read in full — it returned only a stub page — so an open special collection listed only there cannot be ruled out.
 - Standalone IOS Press publisher-level AI policy page: none found; IOS Press AI rules appear journal-specific.
@@ -300,3 +299,4 @@ Double-anonymised review; reviewers interact with the editor; no review informat
 | 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times honestly blank (no numeric figure published); first-hand report via public log (Frank C. Gahl, 1 submission, desk rejected in 89 days with editorial note). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: APC rewritten as $3,650 USD / GBP 2,676 so fit_score.py::_extract_listed_apc reads it (source note kept); Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
