@@ -338,7 +338,7 @@ export default function Home() {
     try {
       await streamEvents(
         "/api/recommend",
-        { paper_description: text, clarifications: opts?.clarifications ?? null, skip_clarify: opts?.skipClarify ?? false },
+        { paper_description: text, clarifications: opts?.clarifications ?? null, skip_clarify: opts?.skipClarify ?? false, language: lang },
         m,
         (name, data) => {
           if (name === "stage") {
@@ -385,6 +385,7 @@ export default function Home() {
           paper_description: searched.current,
           recommendation: search.text,
           question,
+          language: lang,
           candidate_names: (search.candidates ?? []).map((c) => c.name),
           asked_so_far: asked,
         },
