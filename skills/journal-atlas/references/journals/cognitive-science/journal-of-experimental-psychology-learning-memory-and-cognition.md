@@ -59,7 +59,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(pending)* |
+| **Schedule** | 12 issues in 2025 (volume 51), counted from the issue numbers in Crossref ([source](https://api.crossref.org/journals/0278-7393/works?filter=from-pub-date:2024-06,until-pub-date:2026-02&select=volume,issue&rows=1000), read 2026-12-22) |
 | **Articles per year (approx.)** | 171 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Open call: Conflict adaptation across single-task and multi-tasking paradigms (deadline for initial submission 1 October 2027) ([source](https://www.apa.org/pubs/journals/xlm/conflict-adaptation.html), read 2026-12-19) |
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: APC open access is offered for all APA subscription-based journals (publisher-wide) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,500 (publisher-wide APA APC for subscription-based journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
-| **Read & Publish agreements** | *(pending)* |
+| **Read & Publish agreements** | Australia and New Zealand: under the CAUL agreement, corresponding authors at participating institutions pay nothing in APA's hybrid journals for articles accepted after 1 January 2027 — third-party (CAUL library guide; its title list was not opened) ([source](https://caul.libguides.com/read-and-publish/APA), read 2026-12-22). UK: the Jisc agreement listed this journal and ran to 31 July 2026; whether it was renewed was not found — third-party (offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
 
 ---
 
@@ -270,3 +270,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia. | AI-assisted (maintainer-directed) |

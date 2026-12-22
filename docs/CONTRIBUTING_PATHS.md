@@ -19,7 +19,7 @@ Everything else you can do: [README](../README.md#contributing--the-two-things-t
 > reviewed there.** <!--n:first_hand-->12<!--/n--> of
 > <!--n:total-->870<!--/n--> entries carry a first-hand report, and
 > <!--n:first_hand_public_log-->12<!--/n--> of these quote a submission log that
-> an author keeps in public. The <!--n:ai-->746<!--/n--> AI-Researched entries
+> an author keeps in public. The <!--n:ai-->747<!--/n--> AI-Researched entries
 > have policy and topic facts with sources and little about how a submission
 > goes. The <!--n:sourced-->114<!--/n--> Sourced entries cite more, but
 > were not checked by a person either.

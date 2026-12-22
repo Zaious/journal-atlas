@@ -19,7 +19,7 @@
 | **Publisher** | University of Chicago Press ([source](https://www.journals.uchicago.edu/journals/lq/policies), read 2026-12-19) |
 | **ISSN (Print)** | 0024-2519 (ISSN Portal record) ([source](https://portal.issn.org/resource/ISSN/0024-2519), read 2026-12-19) |
 | **ISSN (Online)** | 1549-652X (ISSN Portal record, key title "The library quarterly (Chicago, Ill. Online)") ([source](https://portal.issn.org/resource/ISSN/1549-652X), read 2026-12-19) |
-| **Founded** | *(pending)* |
+| **Founded** | 1931 — third-party (University of Illinois Library, 2018) ([source](https://www.library.illinois.edu/infosci/is-publications/is-scholarly-journals/the-library-quarterly/), read 2026-12-22) |
 | **URL** | https://www.journals.uchicago.edu/journals/lq |
 | **Author Guidelines** | https://www.journals.uchicago.edu/journals/lq/instruct |
 | **Society / Association** | *(pending)* |
@@ -58,7 +58,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(pending)* |
+| **Schedule** | Quarterly: four issues each in 2024 and 2025, counted from Crossref ([source](https://api.crossref.org/journals/0024-2519/works?filter=from-pub-date:2024-01,until-pub-date:2025-12&select=volume,issue,published&rows=300), read 2026-12-22) |
 | **Articles per year (approx.)** | 38 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
@@ -70,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double-blind — third-party (University of Illinois Library, 2018) ([source](https://www.library.illinois.edu/infosci/is-publications/is-scholarly-journals/the-library-quarterly/), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -109,7 +109,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
+| **Article types accepted** | Articles, essays, editorials and reviews — third-party (University of Illinois Library, 2018) ([source](https://www.library.illinois.edu/infosci/is-publications/is-scholarly-journals/the-library-quarterly/), read 2026-12-22) |
 | **Word limit** | No word limit; manuscripts of 25 to 35 double-spaced pages including preliminary pages, references, tables, figures and appendices (exceptions on request) ([source](https://www.journals.uchicago.edu/journals/lq/policies), read 2026-12-19) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
@@ -224,3 +224,4 @@
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Peer review type, article types and founding year from a university library profile (2018, labelled); schedule counted from Crossref. | AI-assisted (maintainer-directed) |

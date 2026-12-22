@@ -56,7 +56,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(pending)* |
+| **Schedule** | 4 issues in 2025 (volume 62), counted from the issue numbers in Crossref ([source](https://api.crossref.org/journals/0033-3204/works?filter=from-pub-date:2024-06,until-pub-date:2026-02&select=volume,issue&rows=1000), read 2026-12-22) |
 | **Articles per year (approx.)** | *(pending)* |
 | **Special issues?** | *(pending)* |
 
@@ -95,7 +95,7 @@
 |-------|----------|-------|
 | Pre-submission | *(see note above)* | |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | |
+| Post-acceptance (AAM) | Yes | No embargo, under APA's standard policy for all authors — third-party (Jisc and Chest offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
 | Version of Record | *(pending)* | |
 
 ### Open Access
@@ -104,7 +104,7 @@
 |--------|--------|
 | **Model** | Hybrid: open access offered (APA subscription journal) ([source](https://www.apa.org/pubs/journals/pst); [source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **APC (if OA chosen)** | $3,500 if open access is chosen (APA hybrid-journal APC) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
-| **Read & Publish agreements** | *(pending)* |
+| **Read & Publish agreements** | Australia and New Zealand: under the CAUL agreement, corresponding authors at participating institutions pay nothing in APA's hybrid journals for articles accepted after 1 January 2027 — third-party (CAUL library guide; its title list was not opened) ([source](https://caul.libguides.com/read-and-publish/APA), read 2026-12-22). UK: the Jisc agreement listed this journal and ran to 31 July 2026; whether it was renewed was not found — third-party (offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22) |
 
 ---
 
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; entry title without a working note; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit now cites the journal. | @Zaious (AI-assisted) |
+| 2026-12-22 | Filled from open pages, because apa.org refuses automated reading: issues per year counted from Crossref; open access agreements from the Australasian and UK library consortia; accepted-manuscript rule from the UK offer document (2024). | AI-assisted (maintainer-directed) |

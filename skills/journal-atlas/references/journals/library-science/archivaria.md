@@ -3,9 +3,9 @@
 
 # Archivaria
 
-> **Last verified**: 2026-12-19
+> **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
-> **Note**: Partial entry. Rows citing a page read on 2026-12-19 come from the publisher's page and the ISSN Portal (AI model directed by the maintainer); the journal's own site could not be read in this session, so every other row is OpenAlex auto-fill or pending.
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — key facts read from the journal's own style guide and its Érudit page on 2026-12-22 (the site archivaria.ca did not answer), with honest blanks; no first-hand reports and no research pass on reviewer culture. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -19,11 +19,13 @@
 | **Publisher** | Association of Canadian Archivists ([source](https://archivists.ca/publications/), read 2026-12-19) |
 | **ISSN (Print)** | 0318-6954 — third-party (ISSN Portal) ([source](https://portal.issn.org/resource/ISSN/0318-6954), read 2026-12-19) |
 | **ISSN (Online)** | 1923-6409 — third-party (ISSN Portal) ([source](https://portal.issn.org/resource/ISSN/1923-6409), read 2026-12-19) |
-| **Founded** | *(pending)* |
+| **Founded** | 1975, the year of the first issue in its online collection ([source](https://www.erudit.org/en/journals/archivaria/), read 2026-12-22) |
 | **URL** | https://archivaria.ca/ |
-| **Author Guidelines** | https://archivaria.ca/index.php/archivaria/about/submissions |
+| **Author Guidelines** | https://archivaria.github.io/style-guide/submitting/submission-procedures |
 | **Society / Association** | Association of Canadian Archivists ([source](https://archivists.ca/publications/), read 2026-12-19) |
 | **Editorial Board Location** | CA |
+| **Submission Languages** | English, French ([source](https://archivaria.github.io/style-guide/submitting/types-of-submissions), read 2026-12-22) |
+| **Stated scope** | Scholarly investigation of archives in Canada and internationally: the history, nature and theory of archives and their use ([source](https://www.erudit.org/en/journals/archivaria/), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S185286239 |
 
 ---
@@ -50,7 +52,7 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
-| **Time to first review** | *(pending)* | |
+| **Time to first review** | *(pending)* | Reviewers are asked to report within six weeks ([source](https://www.erudit.org/en/journals/archivaria/), read 2026-12-22) |
 | **Time to acceptance (total)** | *(pending)* | |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
@@ -60,7 +62,7 @@
 |--------|--------|
 | **Schedule** | Twice a year (publisher page) ([source](https://archivists.ca/publications/), read 2026-12-19) |
 | **Articles per year (approx.)** | 27 (OpenAlex, mean 2021-2025, read 2026-12-22) |
-| **Special issues?** | *(pending)* |
+| **Special issues?** | Occasionally: theme issues have appeared over the years ([source](https://www.erudit.org/en/journals/archivaria/), read 2026-12-22) |
 
 ---
 
@@ -70,10 +72,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double-blind ([source](https://archivaria.github.io/style-guide/submitting/types-of-submissions), read 2026-12-22); the general editor screens first, then at least two blind assessments, with a third reader when they differ sharply ([source](https://www.erudit.org/en/journals/archivaria/), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
-| **Typical R+R rounds** | *(pending)* |
+| **Typical R+R rounds** | At least one revision for every published submission, returned within six weeks; more specific changes may follow ([source](https://www.erudit.org/en/journals/archivaria/), read 2026-12-22) |
 | **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
@@ -93,13 +95,13 @@
 | Pre-submission | *(pending)* | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
-| Version of Record | *(pending)* | |
+| Version of Record | Yes | In an institutional repository or on a personal website once the issue is online ([source](https://www.erudit.org/en/journals/archivaria/), read 2026-12-22); the style guide asks the general editor's permission for any reproduction within one year of the author agreement ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-22) |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
+| **Model** | Delayed open access: the two most recent issues are for subscribers and association members, older issues are open ([source](https://www.erudit.org/en/journals/archivaria/), read 2026-12-22) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -109,13 +111,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
-| **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Article types accepted** | Articles; Studies in Documents; Counterpoint; Communications; book, exhibition and film reviews; letters to the editor; obituaries ([source](https://archivaria.github.io/style-guide/submitting/types-of-submissions), read 2026-12-22) |
+| **Word limit** | Typically at most 8,000 to 10,000 words with tables, footnotes and appendices; shorter pieces such as Studies in Documents 4,000 to 5,000 words ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-22) |
+| **Word limit negotiability** | Soft: the length of a manuscript that greatly exceeds this is critically reviewed ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-22) |
+| **Abstract limit** | 150 to 250 words, one paragraph ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
-| **Figure/Table limits** | *(pending)* |
+| **Figure/Table limits** | No number stated; authors obtain written permission for third-party images and submit an image checklist ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-22) |
 
 ---
 
@@ -144,7 +146,7 @@
 ## Soft Metadata
 
 > [!NOTE]
-> **Skeleton** — structural and policy rows only. No Soft Metadata exists for this journal yet; do not recommend on this entry alone.
+> **AI-Researched (2026-12-22)** — the key facts in this entry were read from the journal's own style guide, its Érudit page and its publisher's page and each cites its source; third-party figures are labelled as such, and fields with no public evidence are left `(pending)` rather than estimated. No research pass on reviewer culture was made for this journal, so the Soft Metadata below is pending. This entry's overall `signal_quality` is **1/5**. This is a *different* evidence basis than "Sourced" (deeper per-journal research, every claim cites a source) or "Estimated" (family-level estimate) — see [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
 ### Epistemological & Political Leanings
 
@@ -220,3 +222,4 @@
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). Skeleton, not AI-Researched: the journal's own site could not be read in this session, so fewer than 3 key facts are sourced. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Peer review, languages, article types, length, abstract, open access model and self-archiving filled from the journal's style guide and its Érudit page. Upgraded from Skeleton to AI-Researched: policies, format and scope now each cite the journal's own pages; reviewer culture stays pending. | AI-assisted (maintainer-directed) |

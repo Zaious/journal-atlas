@@ -99,8 +99,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA: all ACM journals are 100% open access; CC BY or CC BY-NC-ND, and authors keep their rights ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
-| **APC (if OA chosen)** | Not verified: an APC applies, with waivers and discounts, but the journal's Open Access page with the 2027 amount came back empty ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
-| **Read & Publish agreements** | *(pending)* |
+| **APC (if OA chosen)** | USD 1,800 standard rate for a journal article, survey articles included; USD 1,300 for ACM or SIG members; ACM announced introductory rates for 2026 — third-party (Zhejiang University Library, January 2026) ([source](https://lib.intl.zju.edu.cn/node/4338), read 2026-12-22). The journal's own page with the 2027 amount came back empty ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
+| **Read & Publish agreements** | ACM Open agreements cover the charge for corresponding authors at participating institutions; the one for Australia and New Zealand includes surveys and leaves out tutorials and review articles (2027) — third-party (CAUL library guide) ([source](https://caul.libguides.com/read-and-publish/ACM), read 2026-12-22) |
 | **Submission fee** | Not found on the venue's own pages ([source](https://dl.acm.org/journal/csur/author-guidelines), read 2026-12-22) |
 
 ---
@@ -228,3 +228,4 @@
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access fee and agreement coverage filled from library pages (Zhejiang University, January 2026; CAUL, for 2027), labelled third-party, because ACM's own page did not give the amount. | AI-assisted (maintainer-directed) |
