@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes: the journal states that it applies the rules set by Cairn ([source](https://site.bulletindepsychologie.net/index.php/presentation/), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | The journal applies the AI code of its platform, Cairn (version of October 2026): any AI use is declared in writing to the editors at submission, with the tool, its version, the kind of use and the sections, and is mentioned in the published article. AI cannot be an author; authors verify references that AI suggests; prohibited uses can lead to desk rejection ([source 1](https://site.bulletindepsychologie.net/index.php/presentation/); [source 2](https://apropos.cairn.info/en/publishers/services-journals/artificial-intelligence-code-practice), read 2026-12-23) |
+| **Source URL** | https://site.bulletindepsychologie.net/index.php/presentation/ |
 
 ### Preprint Policy
 
@@ -103,8 +103,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Subscription (paid subscription on Cairn) ([source](https://shs.cairn.info/revue/E_BUPSY/abonnement?lang=en), read 2026-12-18) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None: publication is free for authors ([source](https://site.bulletindepsychologie.net/index.php/presentation/), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://site.bulletindepsychologie.net/index.php/presentation/), read 2026-12-23) |
 
 ---
 
@@ -213,7 +214,7 @@
 - https://site.bulletindepsychologie.net/index.php/presentation/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy**: No AI/ChatGPT/generative-AI use policy found on the journal's own site (presentation or consignes/submission-guidelines pages), and no publisher-level policy exists because the journal is self-published/independent (not affiliated with Elsevier, Springer, etc.) rather than distributed under a large publisher's platform-wide AI policy. No forum or third-party discussion found either.
+- **ai_policy**: The first pass (2026-07-13) found no AI rule. The journal's presentation page now says that it applies Cairn's (read 2026-12-23); see AI Policy.
 - **preprint**: Submission guidelines require the work be original and submitted exclusively to this journal, but do not explicitly state a preprint-server policy (e.g. HAL, arXiv) one way or the other; no third-party confirmation found.
 - **experiential.reviewer_culture**: No first-hand reviewer/author accounts found on SciRev, 小木虫, 知乎, or Reddit -- journal is too small/niche and French-only to appear in any of the checked cross-language forums.
 
@@ -261,3 +262,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; AI rule. | @Zaious (AI-assisted) |

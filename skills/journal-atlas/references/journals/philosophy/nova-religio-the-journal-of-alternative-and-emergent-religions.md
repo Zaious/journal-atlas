@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://novareligio.scholasticahq.com/for-authors), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -251,3 +251,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publisher and home page corrected to the University of Pennsylvania Press. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

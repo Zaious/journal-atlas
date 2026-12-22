@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No gold open access option, so no APC; self-archiving is supported ([source](https://ajs.uchicago.edu/for-authors/further-guides-for-submission), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | USD 30 for new submissions; not charged to graduate students submitting as sole authors ([source](https://www.journals.uchicago.edu/journals/ajs/instruct), read 2026-12-22) |
 
@@ -237,3 +237,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

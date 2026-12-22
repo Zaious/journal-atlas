@@ -105,8 +105,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No fixed charge, but a donation is compulsory once an article is accepted, with no lower limit (from issue 68, 2026) ([source](https://ixdea.org/), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://ixdea.org/), read 2026-12-23) |
 
 ---
 
@@ -151,7 +152,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Gold/Diamond OA, no APC. Regular submissions always open alongside rotating special issues. Recent/upcoming special issues (2026-2027) center AI: N.68 'Participatory Design meets Artificial Intelligence' (current), N.69 'Sustainability and Innovation in Creative Industries and Design' (Summer 2026), N.70 'Democratic Technology Design' (Autumn 2026), N.71 'AI enhanced learning ecosystems' (Winter 2026), N.72 'From education to societal wellbeing for all' (Spring 2027). Recent article examples found: AI applied to social mapping of rural music festivals (issue 65), 'AIs @ School' perception study (issue 62), smart learning ecosystems research orientation study (issue 64), AI-and-education grand-challenges preface (issue 59).
+**Current positioning (what the journal accepts now):** Open access with no fixed charge, but a compulsory donation without a lower limit after acceptance (from issue 68, 2026). Regular submissions always open alongside rotating special issues. Recent/upcoming special issues (2026-2027) center AI: N.68 'Participatory Design meets Artificial Intelligence' (current), N.69 'Sustainability and Innovation in Creative Industries and Design' (Summer 2026), N.70 'Democratic Technology Design' (Autumn 2026), N.71 'AI enhanced learning ecosystems' (Winter 2026), N.72 'From education to societal wellbeing for all' (Spring 2027). Recent article examples found: AI applied to social mapping of rural music festivals (issue 65), 'AIs @ School' perception study (issue 62), smart learning ecosystems research orientation study (issue 64), AI-and-education grand-challenges preface (issue 59).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** participatory/co-design studies, qualitative and mixed-methods HCI research, educational technology / technology-enhanced learning studies, social mapping / computational social science applied to design contexts (e.g., ML on cultural/social data), policy and ethics analysis of AI in education/design (e.g., EU AI Act discussions), case studies and perception/survey studies on AI-in-education actors
 
@@ -269,3 +270,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission language added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; "no APC" corrected in the positioning text. | @Zaious (AI-assisted) |

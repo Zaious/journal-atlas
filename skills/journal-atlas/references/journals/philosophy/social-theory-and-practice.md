@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Subscription; authors may post a non-formatted version of the article as submitted to open access web sites ([source](https://www.pdcnet.org/pdc/bvdb.nsf/journaldetail?OpenForm&Seq=2&journal=pdc_soctheory&cat=rights), read 2026-12-18) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://www.pdcnet.org/soctheory/Submission-Guidelines), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -247,3 +247,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, review duration, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Subscription (member publication): free to Division of Clinical Psychology members via BPS Explore; no open-access option stated ([source](https://www.bps.org.uk/news/dcp-focus-march-2023), read 2026-12-18) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -265,3 +265,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (word limit (reflective articles), open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

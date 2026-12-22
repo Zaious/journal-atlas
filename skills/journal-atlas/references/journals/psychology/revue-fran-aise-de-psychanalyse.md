@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Subscription — third-party (Science AI Journal) ([source](https://scienceaijournal.com/journals/revue-fran-aise-de-psychanalyse-0035-2942), read 2026-12-18) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://www.rfpsy.fr/presentation/), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -264,3 +264,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (length limit (characters), abstract limit, open access model (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

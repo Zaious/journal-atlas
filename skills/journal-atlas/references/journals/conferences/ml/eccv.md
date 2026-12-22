@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read; accepted papers need an author registration (see Conference Specifics) ([source](https://eccv.ecva.net/Conferences/2026/Registration), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -194,7 +194,7 @@
 |---------|--------|
 | **Archival status** | Archival: Springer proceedings (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
 | **Dual submission** | Not allowed; reviewed workshop papers longer than four pages count as publications (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
-| **Author registration duty** | At least one author must register for the paper to be published (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
+| **Author registration duty** | At least one author must register for the paper to be published (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22); the registration must be a full one, not student or virtual, and covers up to two papers; USD 805 early and USD 1,045 later, VAT included (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/Registration), read 2026-12-23) |
 | **Attendance rule** | In person, by an author or an authorized delegate (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
 | **Submission limit per author** | *(pending)* |
 | **Reviewing duty for authors** | Authors join the reviewer pool automatically unless exempted; students below PhD level and newcomers to the field are exempt (ECCV 2026) ([source](https://eccv.ecva.net/Conferences/2026/SubmissionPolicies), read 2026-12-22) |
@@ -288,3 +288,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |

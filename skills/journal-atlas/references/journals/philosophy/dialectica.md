@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending; articles published up to 2024 are open access ([source](https://www.philosophie.ch/dialectica), read 2026-12-22), and the present model was not found)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://www.philosophie.ch/dialectica), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -247,3 +247,4 @@ SciRev respondents rated review-report quality 4.0/5 and rated the review commen
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: publisher corrected; submission status added; topic names updated to OpenAlex's current ones; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

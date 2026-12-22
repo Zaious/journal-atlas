@@ -79,10 +79,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | None found on the pages read ([source](https://ccs.ncl.edu.tw/files/file_pool/1/0Q142365072528902866/2074722a-df5f-458e-a0ac-3f385470ce33.pdf), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read state no rule on AI use ([source](https://ccs.ncl.edu.tw/files/file_pool/1/0Q142365072528902866/2074722a-df5f-458e-a0ac-3f385470ce33.pdf), read 2026-12-23) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://ccs.ncl.edu.tw/files/file_pool/1/0Q142365072528902866/2074722a-df5f-458e-a0ac-3f385470ce33.pdf), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 
@@ -218,3 +218,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts are pending; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |

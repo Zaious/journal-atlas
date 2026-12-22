@@ -77,11 +77,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | Not read: the journal's instructions could not be opened; the publisher's rule applies |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | Publisher-wide (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft. It may improve spelling, grammar and flow, and translate, if the authors check the result. A statement says whether and how generative AI was used, also when none was; AI cannot be an author ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-23) |
+| **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/ |
 
 ### Preprint Policy
 
@@ -224,3 +224,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): skeleton. Taylor & Francis, which publishes the journal, refused automated reading on 2026-12-22, so its pages were not used; the facts here come from the society's page and the official HSSRC list. The language of submission is not stated on the society's page. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: AI rule of the publisher. | @Zaious (AI-assisted) |

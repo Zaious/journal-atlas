@@ -78,11 +78,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | Not read: the conference's pages could not be opened; the publisher's rule applies |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | Publisher-wide (IEEE): the use of AI-generated content in an article must be disclosed in the acknowledgments section, with the AI system, the sections and the level of use ([source](https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/), read 2026-12-23) |
+| **Source URL** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
 
 ### Preprint Policy
 
@@ -289,3 +289,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Page limit, review model, rebuttal, dates, submission and attendance rules filled from the 2026 and 2027 calls as reproduced by the IEEE Security and Privacy calendar, because percom.org refuses automated reading; acceptance rate for 2017 from a listing site. No AI rule was found. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: AI rule of the publisher. | @Zaious (AI-assisted) |

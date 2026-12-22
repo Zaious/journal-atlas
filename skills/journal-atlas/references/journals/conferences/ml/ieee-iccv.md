@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Papers are made publicly available by the CVF two weeks before the conference (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/CallForPapers), read 2026-12-22) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read; accepted papers need an author registration (see Conference Specifics) ([source](https://iccv.thecvf.com/Conferences/2025/Pricing2), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -194,7 +194,7 @@
 |---------|--------|
 | **Archival status** | Archival (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/CallForPapers), read 2026-12-22) |
 | **Dual submission** | Not allowed: nothing with 20 percent or more overlap may be under review elsewhere; reviewed workshop papers longer than four pages count as publications (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
-| **Author registration duty** | At least one author must register and present (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
+| **Author registration duty** | At least one author must register and present (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22); one author registration covers up to three papers; early prices were USD 700 for IEEE/CVF members, USD 850 for others, USD 490 for student members and USD 590 for other students (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/Pricing2), read 2026-12-23) |
 | **Attendance rule** | At least one author presents the paper at the conference (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
 | **Submission limit per author** | 25 submissions per author (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines), read 2026-12-22) |
 | **Reviewing duty for authors** | All qualified authors must review unless they hold another role; late or highly irresponsible reviewing can get their own papers desk rejected (ICCV 2025) ([source](https://iccv.thecvf.com/Conferences/2025/Changes), read 2026-12-22) |
@@ -287,3 +287,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |

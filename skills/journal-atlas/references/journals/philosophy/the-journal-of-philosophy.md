@@ -103,8 +103,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None: no fee to be published ([source](https://www.journalofphilosophy.org/faqs.html), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.journalofphilosophy.org/faqs.html), read 2026-12-23) |
 
 ---
 
@@ -246,3 +247,4 @@ One first-hand Daily Nous commenter (2024) reported unusually responsive/proacti
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic; submission status corrected. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee. | @Zaious (AI-assisted) |

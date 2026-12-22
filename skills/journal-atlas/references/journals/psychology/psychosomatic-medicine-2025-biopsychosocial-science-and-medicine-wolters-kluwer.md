@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Open access available for a fee; corresponding authors who are SBSM members get 20% off ([source](https://thesbsm.org/sbsm-journal/), read 2026-12-18) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | Open access carries a fee, with 20% off for corresponding authors who are members of the society; the society's page gives no amount ([source](https://thesbsm.org/sbsm-journal/), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -268,3 +268,4 @@
 | 2026-12-18 | Status recorded from the publisher/source page. Key submission facts from publisher pages (status (renamed 2025), open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; entry title without a working note. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |
