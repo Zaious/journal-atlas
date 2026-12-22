@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No AI statement was seen in the journal's instructions or on its ethics page; the publisher's general pages were not read for this entry ([source 1](https://www.journals.uchicago.edu/journals/jpe/instruct); [source 2](https://www.journals.uchicago.edu/journals/jpe/ethics), read 2026-12-22) |
+| **Summary** | No AI statement was seen in the journal's instructions or on its ethics page ([source 1](https://www.journals.uchicago.edu/journals/jpe/instruct); [source 2](https://www.journals.uchicago.edu/journals/jpe/ethics), read 2026-12-22). Publisher-wide (University of Chicago Press), as quoted on another of its journals' pages: its view of authorship prohibits using AI tools "to perform core authorial functions such as writing or rewriting text and generating arguments"; under it, AI must not generate text ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -194,6 +194,7 @@
 
 ### Hard Blockers
 
+- AI tools used to write or rewrite text or to generate arguments: publisher-wide rule of the University of Chicago Press ([source](https://www.journals.uchicago.edu/journals/jop/instruct), read 2026-12-22)
 - A paper that cannot meet the data and code policy must ask for an exemption at first submission; later requests are not considered ([source](https://www.journals.uchicago.edu/journals/jpe/datapolicy), read 2026-12-22)
 - Comments must come with the correspondence with the original authors ([source](https://www.journals.uchicago.edu/journals/jpe/instruct), read 2026-12-22)
 
