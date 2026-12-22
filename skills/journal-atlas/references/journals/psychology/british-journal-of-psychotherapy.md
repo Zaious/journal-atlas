@@ -4,7 +4,8 @@
 
 # British Journal of Psychotherapy
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1752-0118 |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/17520118 |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/17520118/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [3568/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [3568/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind (依 WebSearch 摘要 Wiley for-authors 頁面資訊:作者需匿名手稿並另附含作者資訊之標題頁) |
+| **Type** | Double anonymous: authors send an anonymised manuscript and a separate title page ([source](https://onlinelibrary.wiley.com/page/journal/17520118/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 找不到 British Journal of Psychotherapy 期刊專屬 AI 政策頁(onlinelibrary.wiley.com 該刊 for-authors 頁與 Wiley 官方 Generative AI Policy PDF 皆回傳 402 無法直接讀取全文),故此欄位採用 Wiley 出版社層級的公開政策(經 WebSearch 摘要,非逐字複製):AI 工具不得列為作者或共同作者;若用於草擬手稿內容需在 Methods/Acknowledgements 揭露;僅用於拼字文法潤飾不需揭露;禁止用 AI 生成或篡改原始研究數據、圖像;作者需對內容正確性負全責。未找到 British Journal of Psychotherapy 是否有額外、更嚴格的期刊層級補充規定(該刊隸屬精神分析/心理治療領域,對臨床素材保密與逐字稿倫理疑慮較高,但未見對應 AI 政策文字)。leniency 定為 2(允許輔助性使用但門檻高、需揭露),因無法讀到期刊專屬頁,標記 gate 為 conditional 且 signal_quality 偏低。 |
+| **Summary** | No AI policy page specific to the British Journal of Psychotherapy was found (the journal's for-authors page on onlinelibrary.wiley.com and Wiley's official Generative AI Policy PDF both returned 402 and the full text could not be read directly), so this field uses Wiley's publisher-level public policy (via WebSearch summary, not copied word for word): AI tools may not be listed as authors or co-authors; use in drafting manuscript content must be disclosed in Methods/Acknowledgements; use only for spelling and grammar polishing needs no disclosure; using AI to generate or tamper with original research data or images is prohibited; authors are fully responsible for the correctness of the content. It was not found whether the British Journal of Psychotherapy has additional, stricter journal-level supplementary rules (the journal is in the psychoanalysis/psychotherapy field, where concerns about confidentiality of clinical material and ethics of verbatim transcripts are higher, but no corresponding AI policy text was seen). leniency is set to 2 (assistive use allowed but the threshold is high and disclosure required); because the journal-specific page could not be read, the gate is marked conditional and signal_quality is on the low side. |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3140 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/17520118/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,520 / GBP 2,360 / EUR 2,940 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/17520118/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 4,000 to 8,000 words, including the references and the abstract ([source](https://onlinelibrary.wiley.com/page/journal/17520118/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150-200 words ([source](https://onlinelibrary.wiley.com/page/journal/17520118/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 國際性精神分析/榮格分析取向期刊,聚焦臨床與理論工作(單一個案研究或多個案臨床片段的一般性討論)、密集與非密集治療工作、個人/團體/機構場域實務。自2006年起由British Association of Psychotherapists(現屬British Psychotherapy Foundation)與Wiley-Blackwell共同擁有出版,鼓勵私人執業與機構執業間的對話。
+**Current positioning (what the journal accepts now):** An international journal with a psychoanalytic/Jungian analytic orientation, focusing on clinical and theoretical work (single case studies or general discussion of clinical vignettes from several cases), intensive and non-intensive therapeutic work, and practice in individual/group/institutional settings. Since 2006 it has been jointly owned and published by the British Association of Psychotherapists (now part of the British Psychotherapy Foundation) and Wiley-Blackwell, encouraging dialogue between private practice and institutional practice.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 個案研究 (single case-study), 臨床案例集/多案例一般性討論 (clinical vignettes across several cases), 理論性論文 (theoretical papers), 機構/團體實務討論 (group and institutional practice)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** case studies (single case-study), clinical case collections/general discussion of multiple cases (clinical vignettes across several cases), theoretical papers, institutional/group practice discussion (group and institutional practice)
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 需置於精神分析/心理動力/榮格分析理論框架下,並常以詳細臨床案例(vignette)佐證論點;純量化實證心理治療研究非其核心取向。
+- **Framing requirement noted by AI research:** Must be placed within a psychoanalytic/psychodynamic/Jungian analytic theoretical framework, and often supports arguments with detailed clinical cases (vignettes); purely quantitative empirical psychotherapy research is not its core orientation.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +262,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,140 to USD 3,520; open access model filled; abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |

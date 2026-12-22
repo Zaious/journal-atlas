@@ -4,7 +4,8 @@
 
 # Journal of Anxiety Disorders
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,9 +40,9 @@
 | **h-index** | 214 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.33 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 與 LetPub 皆未提供可用的接受率/退稿率數字(SciRev 標示 n/a;LetPub 「平均錄用比例」欄位空白)。唯一質化留言(SciRev,近期一則)提到編輯很快找到領域相符的審稿人,審稿人整體專業且公允,即使該篇最終被拒,作者仍認為審稿意見有助於改稿。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Neither SciRev nor LetPub provides a usable acceptance/rejection rate figure (SciRev marks n/a; LetPub's "平均录用比例" (average acceptance ratio) field is blank). The only qualitative comment (SciRev, one recent entry) mentions that the editor quickly found reviewers matching the field and that the reviewers were overall professional and fair; even though that paper was finally rejected, the author still felt the review comments helped revise the manuscript. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [447/5603] (医学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [447/5603] (Medicine); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 首輪審查約 2.0 個月;獲刊稿件從投稿到接受總處理時間約 2.7 個月(平均約 1.7 輪審查)。中國學術論壇(LetPub)僅標示「平均審稿速度」欄位存在但未填具體數字,顯示中文圈使用者回報稀少或期刊未公布。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 2.7 months in total. Detail: First-round review about 2.0 months; total handling time from submission to acceptance for published manuscripts about 2.7 months (about 1.7 rounds of review on average). The Chinese academic forum (LetPub) only shows that an "平均审稿速度" (average review speed) field exists but with no figure filled in, showing that reports from Chinese-language users are rare or the journal has not published it. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 採用 Elsevier 出版社通用 AI 政策(非期刊獨有頁面,但顯示於本刊 Guide for Authors)。作者可用生成式 AI 工具輔助寫作,但僅限「支援性」用途,不得取代人類判斷,且作者需對內容(含 AI 可能捏造的參考文獻)負全責——屬「有條件允許」而非全開放。編輯與審稿人明確被禁止將未發表稿件上傳至生成式 AI 工具(保護稿件機密性),AI 僅可用於潤飾審稿報告語言或背景文獻檢索。因未見期刊獨有加嚴/放寬條款,判定為 Elsevier 標準政策沿用。 |
+| **Summary** | Adopts Elsevier's general publisher AI policy (not a journal-unique page, but displayed in this journal's Guide for Authors). Authors may use generative AI tools to assist writing, but only for "supportive" uses that do not replace human judgment, and authors are fully responsible for the content (including references AI may fabricate); this is "conditionally allowed" rather than fully open. Editors and reviewers are explicitly prohibited from uploading unpublished manuscripts to generative AI tools (protecting manuscript confidentiality); AI may only be used to polish the language of review reports or for background literature search. As no journal-unique tightening/relaxing clause was seen, it is judged that the standard Elsevier policy is carried over. |
 | **Source URL** | https://www.sciencedirect.com/journal/journal-of-anxiety-disorders/publish/guide-for-authors |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。可於任何時間、任何地點張貼 preprint(不視為重複發表),且本刊透過 SSRN 提供作者免費 preprint 張貼服務(Elsevier Open Science 措施之一)。建議接受後從 preprint 連結至正式發表版 DOI。
+> AI-research note (not broken down per-stage): Allowed. A preprint may be posted at any time and anywhere (not considered duplicate publication), and this journal provides authors a free preprint posting service through SSRN (one of Elsevier's Open Science measures). Linking from the preprint to the formally published version's DOI after acceptance is recommended.
 > Source: https://www.elsevier.com/about/policies-and-standards/sharing
 
 | Stage | Allowed? | Notes |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3980 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,990 / GBP 3,190 / EUR 3,640 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近年(2025-2026)可見與焦慮症相關之機器學習/AI 預測模型(如 CBT 治療反應預測、多模態 VR 資料辨識社交焦慮)、數位/遠距介入(App、網路型、VR 介入)之系統性回顧與統合分析等主題持續出現於相鄰高影響力期刊(JMIR、Frontiers 等),顯示此一跨領域主題受學界關注;但未能在本刊 ScienceDirect 頁面直接確認同類文章已刊出於 JAD 本身(受 403 阻擋,僅能透過二手引用確認 aims & scope 文字)。
+**Current positioning (what the journal accepts now):** In recent years (2025-2026), topics such as machine learning/AI prediction models related to anxiety disorders (such as CBT treatment response prediction, identifying social anxiety from multimodal VR data) and systematic reviews and meta-analyses of digital/remote interventions (app, web-based, VR interventions) keep appearing in neighbouring high-impact journals (JMIR, Frontiers, etc.), showing that this interdisciplinary topic is receiving academic attention; but it could not be confirmed directly on the journal's ScienceDirect page that similar articles have been published in JAD itself (blocked by 403; the aims & scope text could only be confirmed through secondhand citation).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 行為/認知/生理評估研究, 診斷與分類研究, 神經科學與遺傳學研究, 社會文化因素研究, 共病與機制研究, 流行病學研究, 心理社會與藥物治療試驗, 預防研究, 執行科學(implementation science), 理論建構, 政策相關研究
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** behavioural/cognitive/physiological assessment research, diagnosis and classification research, neuroscience and genetics research, research on sociocultural factors, comorbidity and mechanism research, epidemiological research, psychosocial and pharmacological treatment trials, prevention research, implementation science, theory building, policy-related research
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 官方 Aims & Scope 明確要求「translational」定位(銜接基礎科學-臨床研究-執行-政策),鼓勵跨領域整合(心理學/精神醫學/神經科學/遺傳學/社工/公衛)與多元文化/全球視角研究,而非單一學科技術驗證型論文。
+- **Framing requirement noted by AI research:** The official Aims & Scope explicitly requires a "translational" positioning (linking basic science, clinical research, implementation and policy), and encourages interdisciplinary integration (psychology/psychiatry/neuroscience/genetics/social work/public health) and multicultural/global perspective research, rather than single-discipline technical validation papers.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +262,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,980 to USD 3,990; open access model filled. | @Zaious (AI-assisted) |

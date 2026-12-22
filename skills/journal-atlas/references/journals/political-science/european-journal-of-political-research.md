@@ -4,7 +4,8 @@
 
 # European Journal of Political Research
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -104,7 +105,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access ("all articles are published as Gold Open Access under a Creative Commons licence"): https://www.cambridge.org/core/journals/european-journal-of-political-research/information/journal-policies/open-access-options (retrieved 2026-11-23). The journal home page announces that all articles accepted from Volume 65 (2026) onwards will be open access, and the news page carries the item "EJPR is flipping to open access" (https://www.cambridge.org/core/journals/european-journal-of-political-research). OpenAlex open-access status of the 610 works dated 2021-2026: hybrid 332, gold 147, closed 63, green 35, bronze 33 (OpenAlex works API group_by, retrieved 2026-11-23); the mix reflects the earlier hybrid period |
+| **Model** | Full OA: fully open access ("all articles are published as Gold Open Access under a Creative Commons licence"): https://www.cambridge.org/core/journals/european-journal-of-political-research/information/journal-policies/open-access-options (retrieved 2026-11-23). The journal home page announces that all articles accepted from Volume 65 (2026) onwards will be open access, and the news page carries the item "EJPR is flipping to open access" (https://www.cambridge.org/core/journals/european-journal-of-political-research). OpenAlex open-access status of the 610 works dated 2021-2026: hybrid 332, gold 147, closed 63, green 35, bronze 33 (OpenAlex works API group_by, retrieved 2026-11-23); the mix reflects the earlier hybrid period |
 | **APC (if OA chosen)** | GBP 2,610 or USD 3,655 (additional taxes may apply) (https://www.cambridge.org/core/journals/european-journal-of-political-research/information/author-instructions/fees-and-pricing; retrieved 2026-11-23). The scaffold carried no APC value |
 | **Gold OA offered?** | Yes, mandatory (the only route) |
 | **Read & Publish agreements** | Cambridge states agreements with institutions that in most cases cover the full cost; the Cambridge Open Equity Initiative funds authors from over 100 low- and middle-income countries; Research4Life support is possible; authors not covered can request a discount or full waiver after acceptance, and the editors and reviewers have no involvement in funding decisions (open-access-options page, retrieved 2026-11-23). No institution list was read |
@@ -372,3 +373,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |

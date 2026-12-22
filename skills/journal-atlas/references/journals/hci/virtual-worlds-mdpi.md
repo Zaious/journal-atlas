@@ -4,7 +4,8 @@
 
 # Virtual Worlds (MDPI)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 2813-2084 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://www.mdpi.com/journal/virtualworlds |
 | **Author / Submission Guidelines** | https://www.mdpi.com/about/announcements/5687 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -93,7 +94,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes | Papers posted as preprints are accepted ([source](https://www.mdpi.com/journal/virtualworlds/instructions), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | CHF 1,200 excl. tax ([source](https://www.mdpi.com/journal/virtualworlds/apc), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | About 200 words at most ([source](https://www.mdpi.com/journal/virtualworlds/instructions), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -266,3 +267,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |

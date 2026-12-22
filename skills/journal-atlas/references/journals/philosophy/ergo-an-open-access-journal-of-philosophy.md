@@ -4,7 +4,8 @@
 
 # Ergo: an Open Access Journal of Philosophy
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,9 +40,9 @@
 | **h-index** | 47 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.68 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 第三方指標網站 PJIP 標示 acceptance rate 9.06%、review speed 11 天，但方法論不透明、非期刊一手揭露，未直接採信為硬事實（見 blanks）。期刊一手資料僅揭露「送外審比例約 1/3」，未給出最終接受率數字。 | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | 約 2/3（期刊自述：約三分之二投稿在學門編輯內部審查階段即遭拒，未送外審） | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [272/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Acceptance Rate** | The third-party metrics site PJIP shows an acceptance rate of 9.06% and review speed of 11 days, but the methodology is opaque and it is not a first-hand disclosure by the journal, so it was not directly adopted as hard fact (see blanks). First-hand journal material only discloses that that about 1/3 are sent for external review, without giving a final acceptance rate figure. | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | About 2/3 (journal self-report: about two thirds of submissions are rejected at the area editor's internal review stage, without external review) | AI research |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [272/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 官方審稿政策：無外審逕拒約 2 週內；送外審者編輯需於 6 週內做出建議（決審流程本身約 1.5 個月）。但 DOAJ 統計「投稿到刊出」平均為 26 週（約 6 個月），且 Daily Nous 留言（2021 前後）有作者反映「已接受一年多仍未刊出」的出版排隊延遲。兩者不矛盾：審稿快，但接受後排版/出刊有 backlog。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: Official review policy: rejection without external review within about 2 weeks; for those sent to external review, editors must make a recommendation within 6 weeks (the decision process itself about 1.5 months). But DOAJ statistics give an average of 26 weeks (about 6 months) from submission to publication, and a Daily Nous comment (around 2021) has an author reporting a publication queue delay of accepted over a year ago and still not published. The two do not conflict: review is fast, but there is a backlog in typesetting/publication after acceptance. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Triple-anonymous（作者、審稿人、學門編輯彼此互盲；僅 managing editors 知悉所有身分）— 期刊官方 Peer Review Policy 頁面自述用詞；但 DOAJ 條目將其標記為 double-anonymous，兩處用詞不一致，並陳供參。 |
+| **Type** | Triple-anonymous (authors, reviewers and area editors are blind to one another; only managing editors know all identities); this is the wording of the journal's official Peer Review Policy page; but the DOAJ entry marks it as double-anonymous, the two wordings are inconsistent, both shown for reference. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 查無 Ergo 期刊或其出版平台 Michigan Publishing 針對生成式 AI／LLM 使用的公開政策頁面。搜尋範圍涵蓋期刊官網（新舊兩版）、投稿須知（quod.lib.umich.edu/e/ergo/submit）、Michigan Publishing 期刊服務頁、Sherpa-Romeo/PhilArchive 彙整頁、及 Academ-AI 生成式 AI 政策追蹤計畫，均未見 Ergo 專屬條款。誠實留白，不套用一般醫學/大型出版社的制式 AI 政策去推測。 |
+| **Summary** | No public policy page on the use of generative AI / LLMs was found for Ergo or its publishing platform Michigan Publishing. The search covered the journal's official site (new and old versions), submission instructions (quod.lib.umich.edu/e/ergo/submit), the Michigan Publishing journal services page, Sherpa-Romeo/PhilArchive compilation pages, and the Academ-AI generative AI policy tracking project; no Ergo-specific clause was seen in any. It is honestly left blank, without speculating by applying the stock AI policies of medical journals / large publishers. |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許 — 依 Sherpa-Romeo 政策（經 PhilArchive 彙整），Ergo 的 Publisher's PDF／post-print／pre-print 皆標記為「can」（綠燈，最寬鬆等級），作者可自由典藏於預印本平台
+> AI-research note (not broken down per-stage): Allowed; under the Sherpa-Romeo policy (compiled via PhilArchive), Ergo's Publisher's PDF / post-print / pre-print are all marked "can" (green light, the most lenient level), and authors may freely deposit on preprint platforms
 > Source: https://philarchive.org/journals.html
 
 | Stage | Allowed? | Notes |
@@ -135,7 +136,7 @@
 | Philosophical Ethics and Theory | 92 |
 | Free Will and Agency | 58 |
 | Political Philosophy and Ethics | 56 |
-| Philosophy and History of Science | 55 |
+| Philosophy of Biology and Scientific Explanation | 55 |
 | Feminist Epistemology and Gender Studies | 48 |
 | Psychology of Moral and Emotional Judgment | 46 |
 | War, Ethics, and Justification | 26 |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 官方 Volume 13 (2026) 目錄顯示實際收錄議題廣泛：康德/近代哲學史、動物溝通哲學、語言哲學（transformer 語境下的多義性）、後設倫理與規範倫理（愛情倫理、動物議題）、邏輯（metainferentialism）、社會語言與污名詞彙（'racist'／'autistic' 的貶義與再挪用）、演算法公平性作為證據（AI 倫理）、生醫倫理、人口倫理/長期主義式效益論（fission problem, value of the future）、性別哲學、道家形上學、阿垂西亞式規則權利論等。可見期刊持續收錄主流分析哲學各分支，並已納入 AI 倫理／演算法公平性等新興題材。
+**Current positioning (what the journal accepts now):** The official Volume 13 (2026) table of contents shows a broad range of published topics: Kant/history of modern philosophy, philosophy of animal communication, philosophy of language (polysemy in the context of transformers), metaethics and normative ethics (ethics of love, animal issues), logic (metainferentialism), social language and slurs (the pejorative use and reappropriation of 'racist'/'autistic'), algorithmic fairness as evidence (AI ethics), biomedical ethics, population ethics/longtermist consequentialism (fission problem, value of the future), philosophy of gender, Daoist metaphysics, a Raz-ian theory of rule rights, etc. The journal evidently continues to publish across the branches of mainstream analytic philosophy and has taken in emerging subjects such as AI ethics/algorithmic fairness.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** history of philosophy / 哲學史, analytic tradition / 分析傳統, continental tradition / 歐陸傳統, formal philosophy / 形式哲學, empirically informed philosophy / 經驗取向哲學, philosophy of language, ethics & metaethics, philosophy of AI / algorithmic fairness, population ethics / longtermism, social philosophy of race & slurs, aesthetics
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** history of philosophy, analytic tradition, continental tradition, formal philosophy, empirically informed philosophy, philosophy of language, ethics & metaethics, philosophy of AI / algorithmic fairness, population ethics / longtermism, social philosophy of race & slurs, aesthetics
 
 ---
 
@@ -180,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-Daily Nous「Notably Good Experiences with Philosophy Journals」貼文留言區多位哲學學者稱 Ergo 為「the model journal」，讚賞其分散式學門編輯制度（審稿人具備該領域專業）、狀態全透明儀表板、投稿流程精簡；亦有人指出 3 天內收到逕拒決定的實例。同一討論串亦有人抱怨接受後出刊排隊過久。LetPub（中文學術社群）評分 3.7/5（50 人評分），但『同領域作者分享投稿經驗』欄位為 0 條，顯示中文圈缺乏第一手投稿敘事。
+In the comments on the Daily Nous post "Notably Good Experiences with Philosophy Journals", several philosophers call Ergo "the model journal", praising its distributed area editor system (reviewers have expertise in the field), fully transparent status dashboard and streamlined submission process; others point to an instance of receiving a rejection decision within 3 days. In the same thread some also complain of a long publication queue after acceptance. LetPub (Chinese academic community) rating 3.7/5 (50 raters), but the "同领域作者分享投稿经验" (submission experiences shared by authors in the same field) field has 0 entries, showing a lack of first-hand submission accounts in the Chinese-language community.
 
 ### Sensitive Topics
 
@@ -248,3 +249,4 @@ Daily Nous「Notably Good Experiences with Philosophy Journals」貼文留言區
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

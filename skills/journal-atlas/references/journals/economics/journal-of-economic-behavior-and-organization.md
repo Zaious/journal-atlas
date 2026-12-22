@@ -4,7 +4,8 @@
 
 # Journal of Economic Behavior & Organization
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 2 partial of 6 sampled pairs, plus a truncated review list found outside the sample (rebuilt from the full page). No first-hand human reports; not human-verified.
@@ -128,22 +129,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23. The counts below are OpenAlex topic assignments (one work can carry several topics), so they exceed the number of works: Crossref lists 2534 journal-article records for 2021-2026 (https://api.crossref.org/works?filter=issn:0167-2681,from-pub-date:2021-01-01,until-pub-date:2026-11-23) and the top row below is larger. Do not read them as article counts.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S62201805,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,992.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Topic assignments (OpenAlex) |
-|-------|--------------|
-| Experimental Behavioral Economics Studies | 2983 |
-| Decision-Making and Behavioral Economics | 1839 |
-| Game Theory and Applications | 983 |
-| Game Theory and Voting Systems | 857 |
-| Economic Theory and Institutions | 845 |
-| Economic theories and models | 680 |
-| Merger and Competition Analysis | 516 |
-| Financial Markets and Investment Strategies | 430 |
-| Evolutionary Game Theory and Cooperation | 426 |
-| Auction Theory and Applications | 401 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Experimental Behavioral Economics Studies | 370 | 370 of 1992 |
+| Decision-Making and Behavioral Economics | 128 | 128 of 1992 |
+| Financial Markets and Investment Strategies | 53 | 53 of 1992 |
+| Game Theory and Applications | 45 | 45 of 1992 |
+| Financial Literacy, Pension, Retirement Analysis | 42 | 42 of 1992 |
+| Labor market dynamics and wage inequality | 40 | 40 of 1992 |
+| Game Theory and Voting Systems | 37 | 37 of 1992 |
+| Taxation and Compliance Studies | 35 | 35 of 1992 |
+| Culture, Economy, and Development Studies | 32 | 32 of 1992 |
+| Names, Identity, and Discrimination Research | 32 | 32 of 1992 |
 
 ### Orientation
 
@@ -330,7 +331,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### Best Suited For
 
-- Behavioural, experimental and institutional economics: OpenAlex topic assignments of 2983 (experimental behavioural economics) and 1839 (decision-making) and 98 laboratory-style titles of 2534 (Subject Density, Methodological Preferences).
+- Behavioural, experimental and institutional economics: all-years OpenAlex topic assignments of 2983 (experimental behavioural economics) and 1839 (decision-making) and 98 laboratory-style titles of 2534 (Subject Density, Methodological Preferences).
 - Work that links economics to another discipline: the aims text names nine disciplines it welcomes (Framing Requirements).
 - Papers with a laboratory experiment that bears on a theoretical dispute: stated in the aims text (Methodological Preferences).
 - Team papers: 2089 of 2463 Crossref records with author lists have two or more authors (84.8%) (Voice & Style).
@@ -364,3 +365,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (four ScienceDirect article pages: abstracts and highlights; first-person sample n=4) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

@@ -4,7 +4,8 @@
 
 # The Monist
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,8 +22,8 @@
 | **ISSN (Print)** | 0026-9662 |
 | **ISSN (Online)** | 2153-3601 |
 | **Founded** | *(pending)* |
-| **URL** | http://monist.oxfordjournals.org/ |
-| **Author / Submission Guidelines** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
+| **URL** | https://academic.oup.com/monist |
+| **Author / Submission Guidelines** | https://academic.oup.com/monist/pages/General_Instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +40,9 @@
 | **h-index** | 105 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.39 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | APA Journal Survey Project 記錄之接受率為 17.65%（17 份問卷樣本），略高於一般頂尖哲學期刊常見的「低於10%」水準，但樣本量小，僅供參考。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The acceptance rate recorded by the APA Journal Survey Project is 17.65% (sample of 17 questionnaires), slightly above the under-10% level common among top philosophy journals, but the sample is small and for reference only. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [74/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [74/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 平均首次回覆(response time) 3.8 個月；平均到出版(publication time) 6 個月 — 資料來源 APA Journal Survey Project，樣本數僅 17 份問卷，代表性有限。SciRev 平台上該刊查無任何審稿人回報（0 reviews），故 SciRev 本身無法提供交叉驗證。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: Average first response (response time) 3.8 months; average time to publication (publication time) 6 months — data source APA Journal Survey Project, sample of only 17 questionnaires, limited representativeness. No referee reports for this journal were found on the SciRev platform (0 reviews), so SciRev itself cannot provide cross-checking. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous (blind) peer review — 依 2026 年 Chomsky 特刊 CFP 頁面明載 submissions undergo anonymous peer review；未進一步指明 single- 或 double-blind。一般投稿頁 (General Instructions) 僅提及稿件經 screen 與 expert referees 審閱，未細述審稿制度。 |
+| **Type** | Anonymous (blind) peer review — the 2026 Chomsky special issue CFP page states that submissions undergo anonymous peer review; single- or double-blind is not further specified. The general submission page (General Instructions) only mentions that manuscripts are screened and reviewed by expert referees, without detailing the review system. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 此為 Oxford University Press 全出版社通用政策，非 The Monist 期刊專屬頁面（Monist 的 General Instructions 頁未提及 AI）。政策要點（依 WebSearch 摘要，非逐字引用）：生成式 AI 不得列為作者、不得承擔「主要著者責任」（產生論證、科學洞見、分析或結論）；若要在投稿中使用 AI 生成內容（含資料蒐集分析、圖表產製），須事先取得 OUP 書面許可（許可閘門=conditional）；允許不需許可的用途包括：圖片替代文字、文法拼字校對、翻譯核對、查核引用、產生摘要與關鍵詞、產生索引詞。作者對含 AI 生成內容的作品之準確性、完整性與原創性負全責。另一般說明頁提及 AI 使用需在投稿信與 Methods/Acknowledgements 中揭露。因為是出版社層級政策而非期刊客製化頁面，且未能直接 WebFetch 到原始頁面全文（頁面對自動抓取回傳導覽選單而非正文），故 signal_quality 定為 2。 |
+| **Summary** | This is Oxford University Press's publisher-wide general policy, not a page specific to the journal The Monist (The Monist's General Instructions page does not mention AI). Policy points (from a WebSearch summary, not verbatim quotation): generative AI may not be listed as an author or take primary authorship responsibility (producing arguments, scientific insights, analysis or conclusions); to use AI-generated content in a submission (including data collection and analysis, producing figures), written permission from OUP must be obtained in advance (permission gate=conditional); uses allowed without permission include: image alt text, grammar and spelling proofreading, translation checking, checking citations, generating abstracts and keywords, generating index terms. Authors bear full responsibility for the accuracy, completeness and originality of works containing AI-generated content. Another general guidance page mentions that AI use must be disclosed in the cover letter and Methods/Acknowledgements. Because this is publisher-level policy rather than a journal-tailored page, and the full text of the original page could not be retrieved directly with WebFetch (the page returns the navigation menu rather than the body to automated fetching), signal_quality is set to 2. |
 | **Source URL** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 未在 Monist 專屬頁面找到明文政策；OUP 通用 self-archiving 政策（非 Monist 專屬）允許作者將 Author's Original Version（preprint）隨時張貼於個人網站、機構或非營利典藏庫、商業平台或社群媒體，接受後須註明已被接受發表。此為出版社層級政策，未見 Monist 客製條款，故列為推論而非期刊確認事實。
+> AI-research note (not broken down per-stage): No explicit policy was found on a Monist-specific page; OUP's general self-archiving policy (not Monist-specific) allows authors to post the Author's Original Version (preprint) at any time on a personal website, in institutional or non-profit repositories, on commercial platforms or on social media, and after acceptance it must be noted that it has been accepted for publication. This is publisher-level policy; no tailored Monist clause was seen, so it is listed as inference rather than a fact confirmed by the journal.
 > Source: https://academic.oup.com/pages/self_archiving_policy_b
 
 | Stage | Allowed? | Notes |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3696 USD |
+| **Model** | Hybrid ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,408 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | 4,000 to 8,000 words suggested, notes included ([source](https://academic.oup.com/monist/pages/General_Instructions), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 120 words ([source](https://academic.oup.com/monist/pages/General_Instructions), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -131,12 +132,12 @@
 | Topic | Article Count |
 |-------|--------------|
 | Philosophy and Theoretical Science | 576 |
-| Philosophy, Science, and History | 512 |
+| Logic and Philosophy of Science | 512 |
 | Philosophical Ethics and Theory | 508 |
 | Theology and Philosophy of Evil | 405 |
 | Religious Studies and Spiritual Practices | 399 |
 | Classical Philosophy and Thought | 352 |
-| Philosophy and History of Science | 321 |
+| Philosophy of Biology and Scientific Explanation | 321 |
 | Epistemology, Ethics, and Metaphysics | 284 |
 | Academic and Historical Perspectives in Psychology | 193 |
 | Political Philosophy and Ethics | 186 |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 季刊主題式期刊（quarterly thematic issues），由各期 Advisory Editor 主編，多數內容為受邀稿加上該主題的公開徵稿（CFP）。近期/即將出版主題：2026年10月 Noam Chomsky 專刊（探討 Chomsky 對語言學、心理學、哲學之影響，特別歡迎與 Quine 的行為主義/不確定性/自然主義議題對話之稿件）；另有 Nietzsche 專刊、The Philosophy of Biodiversity 專刊等（依 CFP 頁面標題）。
+**Current positioning (what the journal accepts now):** A journal of quarterly thematic issues, each edited by an Advisory Editor, with most content being invited papers plus open calls for papers (CFP) on the theme. Recent/forthcoming themes: an October 2026 special issue on Noam Chomsky (exploring Chomsky's influence on linguistics, psychology and philosophy, especially welcoming manuscripts that engage Quine on behaviourism/indeterminacy/naturalism); also a special issue on Nietzsche, one on The Philosophy of Biodiversity, etc. (per CFP page titles).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 對特定哲學家(如 Chomsky, Nietzsche)立場的批判性或支持性哲學分析, 跨學科對話（語言學、心理學與哲學交叉）之哲學性論證, 歷史哲學人物比較研究（如與 Descartes, Wittgenstein, Quine 的對話）, 純理論/概念性哲學論文（一般哲學期刊慣例，未見量化實證方法）
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** critical or supportive philosophical analysis of the positions of particular philosophers (e.g. Chomsky, Nietzsche), philosophical argument in interdisciplinary dialogue (where linguistics, psychology and philosophy meet), comparative research on historical philosophical figures (e.g. dialogue with Descartes, Wittgenstein, Quine), purely theoretical/conceptual philosophy papers (the usual practice of general philosophy journals; no quantitative empirical methods seen)
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確扣連該期主題的哲學意涵（哲學相關性），例如 Chomsky 專刊要求論證其哲學位置的批判或支持性介入，而非單純語言學或心理學技術性論文。
+- **Framing requirement noted by AI research:** Submissions must clearly connect to the philosophical implications of the issue's theme (philosophical relevance); for example, the Chomsky special issue requires arguments that make a critical or supportive intervention on his philosophical positions, not purely technical linguistics or psychology papers.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,6 +188,10 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+| Concern | Detail |
+|---------|--------|
+| **Submissions** | Thematic issues only: commissioned papers, and submitted papers where the issue has a call for papers ([source](https://academic.oup.com/monist/pages/General_Instructions), read 2026-12-22) |
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
@@ -246,3 +251,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; how papers are taken; word limit added; abstract limit added. | @Zaious (AI-assisted) |

@@ -2,7 +2,8 @@
 
 # Phenomenology and the Cognitive Sciences
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 
 ---
@@ -138,7 +139,7 @@
 | Social Representations and Identity | 108 |
 | Psychology of Moral and Emotional Judgment | 92 |
 | Child and Animal Learning Development | 90 |
-| Philosophy and History of Science | 87 |
+| Philosophy of Biology and Scientific Explanation | 87 |
 | Emotions and Moral Behavior | 67 |
 
 *(Top 10 shown; full distribution via the OpenAlex API for ISSN 1568-7759.)*
@@ -232,7 +233,7 @@ Counts are keyword matches over the 513 Crossref records (251 with abstracts), 2
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 期刊提交指南頁面明列 AI 使用規則(引用 Springer Nature 集團政策,非該刊獨有制度):LLM 不得列為作者(因無法承擔問責);若用於內容生成/資料分析須在 Methods 或替代段落揭露;'AI-assisted copy editing'(僅文法/可讀性潤飾)不需揭露;AI 生成圖像原則禁止發表(僅少數例外,如圖像本身即研究對象且來源合法)。同源:Springer Nature 集團 AI 指引 https://group.springernature.com/gp/group/ai/ai-guidance-for-our-researchers-and-communities 亦述明審稿人不得將稿件上傳至生成式 AI 工具。
 
@@ -335,3 +336,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

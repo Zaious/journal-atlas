@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Springer Science+Business Media |
 | **ISSN (Print)** | 0147-5916 |
 | **ISSN (Online)** | 1573-2819 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.springer.com/journal/10608 |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://link.springer.com/journal/10608/submission-guidelines |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S47649111 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 206 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 24% — third-party (CountryOfPapers; year not stated) ([source](https://countryofpapers.com/journal/cognitive-therapy-and-research), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.23 | 2026-12-15 |
 | **i10-index** | 2342 | 2026-12-15 |
 | **Total Works** | 3229 | 2026-12-16 |
@@ -53,15 +53,15 @@
 | **Time to first decision** | 3 days (median, submission to first decision) ([source](https://link.springer.com/journal/10608), read 2026-12-18) | |
 | **Time to first review** | ~2.0 months (AI-research estimate) | SciRev n=2 sample only (scirev.org/journal/cognitive-therapy-and-research) — not statistically representative; average 2.0 review rounds per submission. |
 | **Time to acceptance (total)** | ~3.1 months (AI-research estimate) | SciRev n=2 sample only (scirev.org/journal/cognitive-therapy-and-research) — not statistically representative; total processing time including multiple review rounds. |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 633 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 102 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Blind review: the journal does only blind reviews ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
+| **Type** | Double anonymous ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Springer default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No (follows Springer Nature publisher default) |
-| **Explicit permission gate?** | No pre-approval required — disclosure is conditional on use type (content-affecting AI use must be disclosed; AI-assisted language polishing alone is exempt) |
-| **Leniency (1-5)** | 4 |
-| **Summary** | Journal's own: LLM use should be documented in the Methods section; AI-assisted copy editing does not need to be declared ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure only |
+| **Leniency (1-5)** | 3 |
+| **Summary** | Journal's own: authors must declare AI use in the research (Methods section), in preparing the manuscript (an AI Use Disclosure statement) and in visual content (caption), with the tool, its contribution and how the output was checked; if no AI was used, the statement must say so ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-22) |
 | **Source URL** | https://link.springer.com/journal/10608/submission-guidelines |
 ### Preprint Policy
 
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid (Springer Nature Open Choice) ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 4,090 — third-party (PeerQuantis, OpenAlex listed APC) ([source](https://peerquantis.org/journals/cognitive-therapy-and-research), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +107,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
-| **Word limit negotiability** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
+| **Word limit** | *(pending)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Structured, 150 to 250 words (another section of the same guidelines says preferably about 100–200 words) ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -121,7 +121,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -140,9 +142,9 @@
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -266,3 +268,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; the journal's own AI rule added. | @Zaious (AI-assisted) |

@@ -4,7 +4,8 @@
 
 # Computers & Education
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -43,7 +44,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read (guide of 2023-06-01, homepage of 2026-10-19). | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the guide says all submissions are first assessed by the editor, and papers that do not meet the guide's criteria are returned without review (https://web.archive.org/web/20230601095431/https://www.elsevier.com/journals/computers-and-education/0360-1315/guide-for-authors) | archive 2023-06-01 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [5/840] (教育学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [5/840] (Education); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 | **Retractions (Retraction Watch via Crossref)** | 3 records, reasons listed as plagiarism, thesis reuse and duplication | 2026-07-13 (spine) |
 
 ### Review Cycle Time
@@ -84,8 +85,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | The journal guide carries a section "Declaration of generative AI in scientific writing", which reproduces Elsevier's house policy; no C&E-specific variation was found. |
-| **Explicit permission gate?** | conditional — use in the writing process is allowed only to improve readability and language, with human oversight, and must be disclosed. |
-| **Leniency (1-5)** | 2 |
+| **Explicit permission gate?** | conditional — AI tools may be used to support preparing the manuscript, not only for language, with human oversight and a declaration; images that are primary research data are excluded ([source](https://www.sciencedirect.com/journal/computers-and-education/publish/guide-for-authors), read 2026-12-22) |
+| **Leniency (1-5)** | 3 (raised from 2 on 2026-12-22, because the guide no longer limits use to language and readability; same scale as the other Elsevier journals here) |
 | **Summary** | AI tools must not be listed as author or co-author. Authors disclose use in a statement placed before the References, using the prescribed wording (tool name, reason, and a statement that authors reviewed the output); basic grammar, spelling and reference checking is exempt. The rule covers the writing process only, not the use of AI to analyse data as part of the research. |
 | **Source URL** | https://web.archive.org/web/20230601095431/https://www.elsevier.com/journals/computers-and-education/0360-1315/guide-for-authors (archive 2023-06-01; the wording may have been updated since) |
 
@@ -119,7 +120,7 @@
 | **Article types accepted** | The guide names research papers on the pedagogical uses of digital technology and welcomes systematic reviews and meta-analyses with clear research questions, an analytic framework and conclusions tied to the aims (PRISMA guidance cited). It states that small-scale evaluations of specific software or systems in specialist domains, courses or single institutions are not published unless broader relevance is drawn out. A full list of article types was not found on the pages read. |
 | **Word limit** | No more than 8,000 words, excluding references and any appendices. |
 | **Word limit negotiability** | not stated on the pages read (no exception route found) |
-| **Abstract limit** | A concise, factual abstract is required; no word limit appears in the guide text read. Highlights are mandatory: 3 to 5 bullet points of at most 85 characters each, uploaded as a separate file. Keywords: maximum 5, chosen from a fixed list of 33 headings (for example "Cooperative/collaborative learning", "Gender studies", "Special needs education"). The submission form asks two questions of 200 characters each: the research question and how the paper advances the field. |
+| **Abstract limit** | No more than 250 words, concise and factual ([source](https://www.sciencedirect.com/journal/computers-and-education/publish/guide-for-authors), read 2026-12-22). Highlights are mandatory: 3 to 5 bullet points of at most 85 characters each, uploaded as a separate file. Keywords: maximum 5, chosen from a fixed list of 33 headings (for example "Cooperative/collaborative learning", "Gender studies", "Special needs education"). The submission form asks two questions of 200 characters each: the research question and how the paper advances the field. |
 | **Reference limit** | No numeric limit stated; style is APA 7th edition (author-year citations). |
 | **Supplementary material** | Allowed (applications, images, sound clips) and published as received; research data sharing is required where appropriate, and a data statement is required if data cannot be shared. |
 | **Figure/Table limits** | No count limit stated on the pages read; the checklist asks that figures and tables be supplied with captions and that colour use be flagged. |
@@ -286,7 +287,7 @@
 ### Soft Tax
 
 - Extra submission components: Highlights, two 200-character answers on the research question and advancement, controlled keywords (maximum 5), suggested referees (Format; Peer Review > Reviewer recommendations).
-- Generative-AI disclosure statement in a prescribed form, and use limited to readability and language in the writing process (AI Policy).
+- Generative-AI disclosure statement in a prescribed form, with human oversight of what the tools produce (AI Policy).
 - Time: the journal reports about 190 days from submission to acceptance in both archived copies (Review Cycle Time).
 - Open access costs USD 4,630 if chosen (Open Access).
 
@@ -321,3 +322,5 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Abstract limit of 250 words added and the AI permission row and its score corrected from the current guide. | @Zaious (AI-assisted) |

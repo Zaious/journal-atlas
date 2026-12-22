@@ -4,7 +4,8 @@
 
 # Ethics and Information Technology
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 11 supported and 1 partial of 12 sampled pairs over two independent rounds. No first-hand human reports; not human-verified.
@@ -43,7 +44,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal page reports a median of 20 days from submission to first decision (archive 2025-12-31: https://web.archive.org/web/20251231202232/https://link.springer.com/journal/10676) | archive 2025-12-31 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [81/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1; not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [81/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1; not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -247,15 +248,7 @@
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 2/4 (one dated statement)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -362,3 +355,4 @@ raise the experiential score.
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, withdrawn by author, index-only, see First-hand reports note) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-18 | Removed the First-hand reports line: it records a withdrawal by the author, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed. | @Zaious (AI-assisted) |

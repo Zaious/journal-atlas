@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier BV |
 | **ISSN (Print)** | 1053-8100 |
 | **ISSN (Online)** | 1090-2376 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/consciousness-and-cognition |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S75102731 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 190 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.39 | 2026-12-15 |
 | **i10-index** | 2459 | 2026-12-16 |
 | **Total Works** | 3754 | 2026-12-16 |
@@ -51,16 +51,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 1 day (submission to first decision; includes desk decisions) ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition), read 2026-12-18) | |
-| **Time to first review** | *(fill manually — SciRev does not separately distinguish reviewer-completion time from first-decision time)* | |
+| **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | ~1.9 months | SciRev aggregate total handling time for accepted manuscripts, n=3 (very small sample). Individual totals: 10.9, 8.5, 5.1 weeks (avg ≈ 8.17 weeks, consistent with aggregate). Avg ~1.7 review rounds, ~2.0 reports/round. Source: https://scirev.org/reviews/consciousness-and-cognition/ | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 746 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 116 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call; the latest listed collection is dated 30 September 2022 ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition), read 2026-12-18) |
 
 ---
@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (Elsevier article sharing policy permits preprints) | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | Recommended no updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 24 months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription (no publication fee) or open access ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,240 (excluding taxes) ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Articles typically up to 14,000 words, longer with a cover letter justifying the length and the editor's permission; review articles typically 4,000 words or longer ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/consciousness-and-cognition/publish/guide-for-authors), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S75102731,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 522.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural and Behavioral Psychology Studies | 954 |
-| Visual perception and processing mechanisms | 514 |
-| Neural dynamics and brain function | 453 |
-| Action Observation and Synchronization | 431 |
-| Memory Processes and Influences | 357 |
-| Psychology of Moral and Emotional Judgment | 307 |
-| Psychosomatic Disorders and Their Treatments | 300 |
-| Memory and Neural Mechanisms | 281 |
-| Multisensory perception and integration | 274 |
-| Face Recognition and Perception | 273 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Free Will and Agency | 63 | 63 of 522 |
+| Visual perception and processing mechanisms | 57 | 57 of 522 |
+| Memory Processes and Influences | 55 | 55 of 522 |
+| Philosophy and Theoretical Science | 37 | 37 of 522 |
+| Mind wandering and attention | 31 | 31 of 522 |
+| Neural and Behavioral Psychology Studies | 23 | 23 of 522 |
+| Face Recognition and Perception | 20 | 20 of 522 |
+| Multisensory perception and integration | 20 | 20 of 522 |
+| Sleep and Wakefulness Research | 17 | 17 of 522 |
+| Virtual Reality Applications and Impacts | 12 | 12 of 522 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -207,7 +207,7 @@
 
 **AI-research finding (positioning — what the journal accepts now):** Empirical articles and theoretical reviews taking a natural-science approach to consciousness, voluntary control, and self (per journal aims/scope). Current (2025) special issue call focuses on veridical vs. non-veridical conscious perception and underlying neural mechanisms/markers, including predictive coding, cognitive penetrability, and phenomenal overflow, and welcomes novel experimental designs distinguishing veridical vs. non-veridical experience.
 
-**AI-research finding (experiential):** No acceptance-rate or desk-reject figures found on SciRev, 科研通(ablesci), or ifabiao — those fields showed blank/"--" placeholders where user-submitted data would go. One Chinese aggregator note (via search snippet, unverified original source) mentioned the journal has slipped from JCR Tier 1 to Tier 2 in recent years and that editors reportedly give constructive feedback even on rejected manuscripts, but this could not be traced to a specific first-hand post to quote/verify. 
+**AI-research finding (experiential):** No acceptance-rate or desk-reject figures found on SciRev, 科研通(ablesci), or ifabiao — those fields showed blank/"--" placeholders where user-submitted data would go. One Chinese aggregator note (via search snippet, unverified original source) mentioned that editors reportedly give constructive feedback even on rejected manuscripts, but this could not be traced to a specific first-hand post to quote/verify. 
 
 **Sources cited in this pass:**
 - https://scirev.org/journal/consciousness-and-cognition/
@@ -227,7 +227,7 @@
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com: no dedicated thread located for this journal in this pass (search surfaced only the general submission subforum, not journal-specific posts) — 0 usable results
-- 知乎 zhihu.com: found one relevant question thread (zhihu.com/question/50893581) asking about journal tier/quartile, but WebFetch returned HTTP 403 and content could not be retrieved directly; a search-snippet paraphrase suggested the journal moved from JCR Tier 1 to Tier 2 and that editors give feedback even on rejections, but this is unverified/second-hand and not quoted as fact
+- 知乎 zhihu.com: found one relevant question thread (zhihu.com/question/50893581) asking about journal tier/quartile, but WebFetch returned HTTP 403 and content could not be retrieved directly; a search-snippet paraphrase suggested that editors give feedback even on rejections, but this is unverified/second-hand and not quoted as fact
 - 科研通 ablesci.com: journal page exists but the user-experience fields for review time and acceptance rate were explicitly blank (no submitted data) — 0 results
 - ifabiao.com (Chinese SCI aggregator, used in place of/alongside fabiaoji): journal page exists but '平均审稿速度' (avg review speed) field showed '--' i.e. no data — 0 results
 - Reddit r/AskAcademia: search did not surface any thread specifically discussing this journal — 0 results
@@ -272,3 +272,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: old tier wording removed; maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

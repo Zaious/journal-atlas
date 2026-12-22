@@ -4,7 +4,8 @@
 
 # Physiology & Behavior
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,8 +22,9 @@
 | **ISSN (Print)** | 0031-9384 |
 | **ISSN (Online)** | 1873-507X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.journals.elsevier.com/physiology-and-behavior/ |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier ; https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals ; https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process |
+| **URL** | https://www.sciencedirect.com/journal/physiology-and-behavior |
+| **Author / Submission Guidelines** | https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +41,9 @@
 | **h-index** | 280 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.10 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 多個中文二手來源（journalship.xljsci.com、letpub 摘要、zhihu）引用「官方網站」數據稱接受率約15%，但未能直接存取一手官方頁面驗證（letpub 因IP限流403，journalship 域名解析失敗，Elsevier guide-for-authors 頁面403），此數字為多方轉引、非一手確認，可信度中等。SciRev 頁面本身將 acceptance rate 標示為 n/a。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Several Chinese second-hand sources (journalship.xljsci.com, letpub summary, zhihu) cite "official website" data stating an acceptance rate of about 15%, but no first-hand official page could be accessed directly to verify it (letpub 403 due to IP rate limiting, journalship domain resolution failed, Elsevier guide-for-authors page 403); this figure is relayed by several parties, not confirmed first-hand, medium credibility. The SciRev page itself marks acceptance rate as n/a. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [2073/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [2073/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +51,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev 首輪平均 1.7 個月，總處理時間平均 2.2 個月，平均審查輪數 2.0 輪，平均每案審查報告 3.3 份（樣本僅 3 筆評論，統計力弱）。中文社群(zhihu/journalship)則提及官方數據投稿至接受平均 97 天(~3.2個月)，另一位審稿人分享案例為總計約4個月完成(含大修+二輪審查)。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 2.2 months in total (SciRev, n=3). Detail: SciRev first-round average 1.7 months, total handling time average 2.2 months, average review rounds 2.0, average review reports per case 3.3 (sample of only 3 reviews, weak statistical power). Chinese communities (zhihu/journalship) mention official data of an average 97 days (~3.2 months) from submission to acceptance; another case shared by a reviewer was completed in about 4 months in total (including major revision + second-round review). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,13 +70,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (reviewer identities hidden from authors; authors' identities known to reviewers), minimum two independent reviewers after initial editorial scope/quality screen. |
+| **Type** | Single-blind (reviewer identities hidden from authors; authors' identities known to reviewers), minimum two independent reviewers after initial editorial scope/quality screen ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://grokipedia.com/page/physiology_behavior (Grokipedia 彙整條目，非一手證據來源，信心中等；建議交叉查證期刊官方 guide-for-authors，但該頁面因 403 無法直接讀取)
+> Source: https://grokipedia.com/page/physiology_behavior (Grokipedia compiled entry, not a first-hand evidence source, medium confidence; cross-checking the journal's official guide-for-authors is suggested, but that page could not be read directly because of a 403)
 
 ### AI Policy
 
@@ -83,17 +85,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Elsevier 出版社通用政策套用於本刊（非期刊專屬客製條款）。作者可用 AI 工具輔助寫作（文獻整理、語言潤飾、產生流程圖/圖表、協助程式碼與資料分析），但不得用 AI 生成缺乏作者實質智識貢獻的內文段落、不得竄改研究資料、不得用 AI 生成或修改原始研究影像（顯微影像、western blot、病患掃描）。必須在投稿時於「Declaration of generative AI and AI-assisted technologies」聲明段落揭露使用情況（純文法/拼字檢查與身障輔助科技除外，免揭露）。編輯與審稿人則被禁止在同行評審與稿件評估過程中使用生成式AI（如ChatGPT），以保護作者研究內容機密性——此為 Elsevier 平台通用審稿政策，尚未見本刊專屬例外聲明。 |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier ; https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals ; https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process |
+| **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。Elsevier 通用分享政策允許作者於任何時間、任何平台張貼預印本，不視為重複發表；本刊另提供免費 SSRN 預印本張貼服務作為開放科學支持措施。
+> AI-research note (not broken down per-stage): Allowed. Elsevier's generic sharing policy allows authors to post preprints at any time and on any platform, and this is not treated as duplicate publication; this journal also offers a free SSRN preprint posting service as an open science support measure.
 > Source: https://www.elsevier.com/about/policies-and-standards/sharing ; https://www.elsevier.support/elsevier/answer/how-can-i-share-my-elsevier-article
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3170 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,530 / GBP 2,830 / EUR 3,220 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit read for research articles. Short Communications: 3,000 words and at most two figures or tables ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -133,7 +135,7 @@
 | Neuroendocrine regulation and behavior | 4009 |
 | Stress Responses and Cortisol | 3532 |
 | Regulation of Appetite and Obesity | 2760 |
-| Biochemical Analysis and Sensing Techniques | 2216 |
+| Taste Perception, Taste Receptors and Sweeteners | 2216 |
 | Olfactory and Sensory Function Studies | 1988 |
 | Neurotransmitter Receptor Influence on Behavior | 1798 |
 | Neuroscience and Neuropharmacology Research | 1612 |
@@ -149,9 +151,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 行為神經科學與生理機制交叉研究：行為神經內分泌學、精神神經免疫學、學習與記憶、攝食行為(ingestion)、味覺、社會行為、運動(與行為相關)、精神病理機制相關研究、以及以轉譯人類應用為目的的動物模式研究。明確排除：純藥理學研究（天然或合成化合物）、以提升人類表現為目的但非生理適應機制的研究、以及提升畜牧生產的研究。
+**Current positioning (what the journal accepts now):** Research at the intersection of behavioural neuroscience and physiological mechanisms: behavioural neuroendocrinology, psychoneuroimmunology, learning and memory, ingestion, taste, social behaviour, exercise (related to behaviour), research on mechanisms of psychopathology, and animal model research aimed at translation to human applications. Explicitly excluded: pure pharmacology research (natural or synthetic compounds), research aimed at enhancing human performance rather than at physiological adaptation mechanisms, and research to improve livestock production.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 行為神經內分泌學 behavioral neuroendocrinology, 精神神經免疫學 psychoneuroimmunology, 學習與記憶, 攝食/味覺行為, 社會行為, 運動生理與行為, 精神病理機制動物模式, 轉譯動物模式研究
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** behavioral neuroendocrinology, psychoneuroimmunology, learning and memory, ingestive/taste behaviour, social behaviour, exercise physiology and behaviour, animal models of psychopathology mechanisms, translational animal model research
 
 ---
 
@@ -167,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確呈現「生理變項 × 行為結果」的因果/機制連結；純行為描述或純生理機制而無交叉論證的稿件不符合範疇。
+- **Framing requirement noted by AI research:** Submissions must clearly present a causal/mechanistic link of "physiological variable × behavioural outcome"; manuscripts with purely behavioural description or purely physiological mechanism and no argument linking the two do not fit the scope.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +189,7 @@
 
 ### Reviewer Pool Characteristics
 
-中文社群（journalship、zhihu、letpub 標題摘要）多次形容本刊「對國人友好」「審稿高效」「審稿人專業」，但這些屬於行銷性摘要用語而非具體審稿人逐字回饋，且未能直接讀取原始論壇貼文全文核實（letpub 429限流、journalship DNS 失敗）。SciRev 唯一的量化面向：審稿意見「困難度」評分 4.3/5.0（標示為 difficult），品質評分 3.3/5.0——但僅基於 3 筆歷史評論，統計力極弱。
+Chinese communities (journalship, zhihu, letpub title summaries) repeatedly describe this journal as "對國人友好" (friendly to Chinese authors), "審稿高效" (efficient review) and "審稿人專業" (professional reviewers), but these are marketing-style summary phrases rather than verbatim feedback from specific reviewers, and the full original forum posts could not be read directly to verify them (letpub 429 rate limit, journalship DNS failure). SciRev's only quantitative aspects: review comment "difficulty" rated 4.3/5.0 (labelled difficult), quality rated 3.3/5.0 — but based on only 3 historical reviews, with very weak statistical power.
 
 ### Sensitive Topics
 
@@ -263,3 +265,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,170 to USD 3,530; open access model filled; peer review type checked and sourced; preprint rule filled; submission language added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

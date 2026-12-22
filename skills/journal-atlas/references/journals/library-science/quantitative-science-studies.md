@@ -4,7 +4,8 @@
 
 # Quantitative Science Studies
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. MIT Press pages (direct.mit.edu) returned HTTP 403 to curl live; the publisher pages were read as Wayback copies: submission guidelines (2026-07-30), editorial information (2026-03-10), and the MIT open-access, release-schedule and authors pages (2026-11-15). The scope statement and the MIT Press generative-AI policy text were not read. Crossref abstract coverage is 96.2% for the window. Distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -101,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access; all authors must agree to a Creative Commons Attribution (CC BY) licence (guidelines copy 2026-07-30) |
+| **Model** | Full OA: fully open access; all authors must agree to a Creative Commons Attribution (CC BY) licence (guidelines copy 2026-07-30) |
 | **APC (if OA chosen)** | No submission fee; an article processing charge applies only to accepted articles (guidelines copy). The MIT Press open-access page says APCs for articles and reviews are "$750 for members of the International Society for Scientometrics and Informetrics (ISSI) and $1200 for non-members"; a waiver programme funded by the Eugene Garfield Foundation exists (open-access page, Wayback copy 2026-11-15, https://web.archive.org/web/20261115144725id_/https://direct.mit.edu/journals/pages/open-access). The local spine, an OpenAlex snapshot, lists 800 USD, which matches neither figure and is treated as a stale spine value |
 | **Gold OA offered?** | Yes, the only route |
 | **Read & Publish agreements** | Blank. Not read |
@@ -330,3 +331,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (society, editorial board and country counts, APC amounts, schedule, AI-policy pointer, submission-site wording) | @Zaious |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
+| 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |

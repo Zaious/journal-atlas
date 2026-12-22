@@ -7,6 +7,8 @@
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 > **Venue type**: Journal
 
+> **Publication status:** Uncertain — the last issue from its publisher, NCTE, is December 2026 (78.2), and no publisher after it is named; new authors are sent to an interest form ([source](https://cccc.ncte.org/cccc/ccc), read 2026-12-22).
+
 ---
 
 ## Identity
@@ -118,7 +120,9 @@
 
 > Subject coverage per journal scope. Retrieved 2026-05-17.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -256,3 +260,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from rhetoric and composition / writing-studies family conventions (NCTE / 4Cs / CCCC norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Publication status added: future after the December 2026 issue is uncertain. | @Zaious (AI-assisted) |

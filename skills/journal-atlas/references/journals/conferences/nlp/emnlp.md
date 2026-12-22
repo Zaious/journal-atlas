@@ -21,7 +21,7 @@
 | **Series ID** | ISBN 979-8-89176-459-0 (EMNLP 2026 main proceedings) ([source](https://aclanthology.org/2026.emnlp-main.0.pdf), read 2026-12-19) |
 | **Founded** | 1996 |
 | **URL** | https://2026.emnlp.org/ |
-| **Author / Submission Guidelines** | https://2026.emnlp.org/calls/main_conference/ |
+| **Author / Submission Guidelines** | https://2026.emnlp.org/calls/main_conference_papers/ |
 | **Society / Association** | ACL SIGDAT |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -79,7 +79,7 @@
 | **Has journal-specific AI policy?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Explicit permission gate?** | *(pending — withdrawn 2026-08-15, see Summary)* |
 | **Leniency (1-5)** | *(pending — withdrawn 2026-08-15, see Summary)* |
-| **Summary** | ARR/ACL policy: generative AI tools do not qualify for authorship; their use for writing or coding, and its scope, must be disclosed in the Responsible NLP Checklist ([source](https://aclrollingreview.org/cfp), read 2026-12-19) |
+| **Summary** | ARR/ACL policy: generative AI tools do not qualify for authorship; their use for writing or coding, and its scope, must be disclosed in the Responsible NLP Checklist ([source](https://aclrollingreview.org/cfp), read 2026-12-19). EMNLP 2026 allows AI help with writing but does not accept papers made entirely by AI ([source](https://2026.emnlp.org/calls/main_conference_papers/), read 2026-12-22) |
 | **Source URL** | https://aclrollingreview.org/cfp |
 
 ### Preprint Policy
@@ -96,7 +96,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No per-paper open access charge stated on the pages read ([source](https://2026.emnlp.org/calls/main_conference_papers/), read 2026-12-19) |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
 ---
@@ -271,3 +271,5 @@
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the conference's own AI rule added. | @Zaious (AI-assisted) |

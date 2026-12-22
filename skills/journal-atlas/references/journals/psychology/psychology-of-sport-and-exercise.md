@@ -4,7 +4,8 @@
 
 # Psychology of Sport and Exercise
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1878-5476 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.journals.elsevier.com/psychology-of-sport-and-exercise |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Author / Submission Guidelines** | https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | LetPub crowd-sourced tag rates average acceptance ratio as '较易' (relatively easy) — this is a coarse categorical tag from aggregated Chinese-author self-reports, not a numeric acceptance rate; no numeric acceptance percentage found on any source. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [77/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [77/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev aggregate (n small): first review round 2.0 months; average 1.5 review rounds; total handling time to accepted manuscripts 5.9 months. Most recent individual submission logged: 11.3 weeks for first review phase. Cross-checked against Chinese aggregator consensus (xueshu.com/iikx.com/LetPub): '4-8周, 约9周' for first decision — roughly consistent with SciRev's ~2-month figure. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | SciRev aggregate (n small): first review round 2.0 months; average 1.5 review rounds; total handling time to accepted manuscripts 5.9 months. Most recent individual submission logged: 11.3 weeks for first review phase. Cross-checked against Chinese aggregator consensus (xueshu.com/iikx.com/LetPub): '4-8周, 约9周' (4-8 weeks, about 9 weeks) for first decision — roughly consistent with SciRev's ~2-month figure. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymous (single-blind) peer review, standard Elsevier model for this journal — could not independently re-confirm on the guide-for-authors page itself due to a 403 on direct fetch; inferred from Elsevier's standard practice for this journal family and third-party aggregator descriptions (no site explicitly stated 'double-blind' for PSE, which would be flagged if present). |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | Elsevier group-wide policy applies (journal-specific guide-for-authors page returned 403 on direct fetch, but WebSearch snippet of that same page corroborates). Generative AI/AI-assisted tools may NOT be used to create or alter images, except where AI is itself part of the research design/methods (e.g. biomedical imaging) — must then be disclosed in Methods with model name, version, manufacturer. Text-generation use by authors is allowed under Elsevier's general policy but must be disclosed; AI tools may NOT be listed as an author. Reviewers/editors are currently NOT permitted to upload manuscripts to generative AI tools during peer review (Elsevier is evaluating compliant AI tools, policy may change). This is Elsevier's standard cross-journal policy, not a Psychology of Sport and Exercise-specific variant — no PSE-specific AI clause found beyond this. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors |
 
 ### Preprint Policy
 
@@ -93,7 +94,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3550 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,850 / GBP 3,080 / EUR 3,510 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | About 30 pages (8,000 words), including references, tables and figures; longer papers must give a rationale in the cover letter; Short Communications at most 15 pages ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 250 words; Short Communications at most 150 words ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -222,7 +223,7 @@
 - **ai_policy.gate specificity**: Could not confirm a PSE-specific AI-use passage distinct from Elsevier's boilerplate because sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors returned HTTP 403 on direct WebFetch; relied on WebSearch snippet of the same URL plus Elsevier's group policy page as corroboration.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫/学术之家/爱科学/haofabiao aggregator search: no dedicated 小木虫论坛 forum thread found, but Chinese SCI-aggregator sites (xueshu.com, iikx.com, haofabiao.com) yielded consistent metadata: bimonthly, IF (figure not copied), JCR Q1, CAS 分区2, review speed '4-8周(约9周)', not on any warning list.
+- 小木虫/学术之家/爱科学/haofabiao aggregator search: no dedicated 小木虫论坛 forum thread found, but Chinese SCI-aggregator sites (xueshu.com, iikx.com, haofabiao.com) yielded consistent metadata: bimonthly, CAS 分区2, review speed '4-8周(约9周)', not on any warning list.
 - 知乎 (Zhihu): targeted search returned no direct Zhihu discussion thread specifically about this journal's review process; only the same Chinese aggregator sites resurfaced.
 - LetPub (fabiao/期刊投稿经验分享, closest Chinese analog to 小木虫 experience-sharing): journalid=7005 page fetched directly — crowd tag '偏慢,4-8周' for speed, '较易' (relatively easy) for average acceptance ratio; page states 6 peer experience-share comments exist but individual comment text was not rendered in the fetch, so no verbatim quotes captured; submission tracker showed 7 users 'considering' but 0 confirmed submitted/published at time of check.
 - Reddit r/AskAcademia: WebSearch for site-specific query returned 0 relevant results — no thread mentioning this journal by name.
@@ -262,3 +263,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,550 to USD 3,850; open access model filled; abstract limit filled; peer review type corrected; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

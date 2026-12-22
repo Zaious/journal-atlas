@@ -3,7 +3,8 @@
 
 # Journal of Academic Ethics
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-15
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. Rows citing a page read on 2026-12-15 come from the journal's own Springer pages (AI model directed by the maintainer); every other row is OpenAlex auto-fill or blank.
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
@@ -14,14 +15,14 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Publisher** | Springer Science+Business Media |
 | **ISSN (Print)** | 1570-1727 |
 | **ISSN (Online)** | 1572-8544 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.springer.com/journal/10805 |
 | **Author Guidelines** | https://link.springer.com/journal/10805/submission-guidelines |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S196414289 |
 
@@ -36,10 +37,10 @@
 | **Impact Factor** | See the [publisher's journal page](https://www.springer.com/journal/10805). The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here. | |
 | **5-Year IF** | See the [publisher's journal page](https://www.springer.com/journal/10805). The five-year Impact Factor is Clarivate (JCR) subscription data and is not copied here. | |
 | **h-index** | 65 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.31 | 2026-12-15 |
 | **i10-index** | 435 | 2026-12-15 |
 | **Total Works** | 823 | 2026-12-16 |
@@ -49,17 +50,17 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Median 2 days from submission to first decision (as displayed on https://link.springer.com/journal/10805, read 2026-12-15) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 164 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 64 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -70,10 +71,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-blind (https://link.springer.com/journal/10805/submission-guidelines, read 2026-12-15). The aims page says primary research or secondary analysis of primary research needs a minimum of two peer reviewers (https://link.springer.com/journal/10805/aims-and-scope). How opinion articles are reviewed is not stated |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -81,7 +82,7 @@
 |--------|--------|
 | **Has journal-specific AI policy?** | No (journal page carries only the publisher's template text) |
 | **Explicit permission gate?** | No gate found |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Journal page (https://link.springer.com/journal/10805/submission-guidelines, read 2026-12-15, re-confirmed 2026-12-16): LLMs do not satisfy authorship criteria; use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part); use of an LLM (or other AI tool) for "AI assisted copy editing" does not need to be declared, where that means AI-assisted improvements to human-generated texts for readability and style, grammar, spelling, punctuation and tone, excluding generative editorial work and autonomous content creation; human accountability for the final text is always required. Publisher's rules (Springer Nature, current as of 2026-12-16, undated): AI use is governed by risk level (Green/Amber/Red); LLMs do not meet authorship criteria and cannot be listed as authors; research use of generative AI is described in the Methods section with an AI Use Declaration at the end of the paper confirming author accountability; AI-assisted copy editing must be declared; drafting sections from author input is permitted with caution, verification and labelling, while AI writing results or discussion independently, generating claims or interpretations, or producing data or figures as if empirical is not permitted. Conflict, unresolved: the journal page says AI-assisted copy editing does not need to be declared; current publisher guidance says it must be declared. Publisher sources: https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research and https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 (both current as of 2026-12-16, undated). Note (not policy): the 2026 editorial's position that disclosure alone is "not enough" is an editorial position, not an enforceable rule; and the Kendall (2025) opinion article arguing for stricter disclosure (authors should supply LLM prompts and the generated text) is an author's opinion, not journal policy |
 | **Source URL** | https://link.springer.com/journal/10805/submission-guidelines ; https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research ; https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 ; https://link.springer.com/content/pdf/10.1007/s10805-026-09724-5.pdf |
 
@@ -90,9 +91,9 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Yes. Publisher policy: posting a preprint is not considered prior publication; authors disclose the preprint, its DOI and licence at submission (https://link.springer.com/brands/springer/journal-policies, read 2026-12-15) |  |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -100,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid (subscription with OA option) |
 | **APC (if OA chosen)** | GBP 2490 / USD 3390 / EUR 2790. Hybrid: authors may publish under the subscription model with no APC; the choice is offered after acceptance (https://link.springer.com/journal/10805/how-to-publish-with-us, read 2026-12-15) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -110,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Research articles; Opinion article, described as including "personal thoughts, beliefs, or feelings or a judgement or conclusion based on facts" and expected to offer novel insights and interpretations (https://link.springer.com/journal/10805/submission-guidelines, read 2026-12-15); book reviews. The aims page says the journal "publishes occasional opinion articles and book reviews" |
 | **Word limit** | Research articles 8,000 to 10,000 words including references. Opinion article: "The usual length of an opinion article is 2000 words"; whether references count is not stated (https://link.springer.com/journal/10805/submission-guidelines, read 2026-12-15) |
-| **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
+| **Abstract limit** | *(pending)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-15.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S196414289,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 292.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Academic integrity and plagiarism | 556 |
-| Ethics in Business and Education | 320 |
-| Qualitative Research Methods and Ethics | 93 |
-| Academic Freedom and Politics | 90 |
-| Ethics in Clinical Research | 88 |
-| Publishing and Scholarly Communication | 68 |
-| Legal Issues in Education | 60 |
-| Higher Education Governance and Development | 52 |
-| Artificial Intelligence in Education | 52 |
-| Academic Publishing and Open Access | 44 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Academic integrity and plagiarism | 167 | 167 of 292 |
+| Qualitative Research Methods and Ethics | 13 | 13 of 292 |
+| Ethics in Clinical Research | 11 | 11 of 292 |
+| Workplace Violence and Bullying | 8 | 8 of 292 |
+| Ethics in Business and Education | 7 | 7 of 292 |
+| Artificial Intelligence in Education | 7 | 7 of 292 |
+| Ethics in medical practice | 6 | 6 of 292 |
+| Publishing and Scholarly Communication | 6 | 6 of 292 |
+| Innovations in Medical Education | 5 | 5 of 292 |
+| Evaluation of Teaching Practices | 4 | 4 of 292 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -161,13 +162,13 @@
 | **Cross-cultural friendliness** | *(community estimate)* |
 | **Non-Western epistemology openness** | *(community estimate)* |
 | **Diversity topic receptiveness** | *(community estimate)* |
-| **Dominant theoretical tradition** | *(fill manually)* |
+| **Dominant theoretical tradition** | *(pending)* |
 
 ### Framing Requirements
 
-- **Mandatory framing?** *(fill manually)*
-- **If yes, what kind?** *(fill manually)*
-- **Consequences of ignoring it**: *(fill manually)*
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
 
@@ -190,7 +191,7 @@
 
 ### Reviewer Pool Characteristics
 
-*(fill manually — see CONTRIBUTING.md for Birmingham 2020 framework guidance)*
+*(pending)*
 
 | Aspect | Detail | Evidence |
 |--------|--------|----------|
@@ -217,15 +218,7 @@
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 3/4 (several statements, or one long interview)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -240,25 +233,25 @@ raise the experiential score.
 
 ### Hard Blockers
 
-*(fill manually)*
+*(pending)*
 
 ### Soft Tax
 
-*(fill manually)*
+*(pending)*
 
 ### Best Suited For
 
-*(fill manually)*
+*(pending)*
 
 ### Not Recommended For
 
-*(fill manually)*
+*(pending)*
 
 ### Rejection Fallback Chain
 
 | Rank | Journal | Why this fallback works |
 |------|---------|------------------------|
-| 1 | *(fill manually)* | *(fill manually)* |
+| 1 | *(pending)* | *(pending)* |
 | 2 | | |
 | 3 | | |
 
@@ -280,3 +273,4 @@ Experiential signal_quality 0/5 on the evidence checked 2026-12-16: zero first-h
 | 2026-12-16 | Pilot batch 1 bake-in: new dated community/experiential check section (2026-12-16) — experiential signal_quality 0/5 on the evidence checked; no overall signal_quality added (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — no community signal) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4 — 13 Feb 2026 editorial plus 2022 anniversary editorial); rewrote ### AI Policy as journal page silent, publisher policy only, with the caveat that the submission-guidelines page was not located via search; noted the 2026 editorial's "disclosure is not enough" position and the Kendall (2025) opinion article as not policy. EIC recorded as since c. 2021 only. No experiential score, overall signal_quality, or other PR #17 content changed | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: restored the journal guidelines page's AI template wording (read 2026-12-15, re-confirmed 2026-12-16) beside current Springer Nature guidance, marked conflict, unresolved; dropped the "guidelines page not located" caveat; Has-policy label set to No (journal page carries only the publisher's template text) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

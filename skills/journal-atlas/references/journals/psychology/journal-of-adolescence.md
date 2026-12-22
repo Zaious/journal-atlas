@@ -4,7 +4,8 @@
 
 # Journal of Adolescence
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1095-9254 |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/10959254 |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +40,9 @@
 | **h-index** | 239 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.29 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 與 LetPub 均未公開具體接受率數字(SciRev 頁面『% accepted last year』與『% immediately rejected last year』皆標示 n/a；LetPub『平均錄用比例』欄位僅顯示『網友分享經驗』但無實際數字)。SciRev 唯一質化回饋提到:編輯在拒稿時有說明具體原因與建設性批評,審稿流程被標記為『Excellent process』。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Neither SciRev nor LetPub publishes a specific acceptance rate figure (SciRev page '% accepted last year' and '% immediately rejected last year' are both marked n/a; LetPub's '平均录用比例' (average acceptance ratio) field only shows '网友分享经验' (experience shared by internet users) with no actual figure). The only qualitative feedback on SciRev mentions that the editor gave specific reasons and constructive criticism on rejection, and the review process was marked 'Excellent process'. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [133/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [133/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(僅 4 筆評論,樣本極小)：第一輪審稿約 1.9 個月；獲接受稿件之總處理時間約 2.8 個月；即拒(desk reject)決定約 6 天。LetPub(56 位使用者評分)：『Speed』細項評分 9.4/10(相對偏快),但未提供具體週數/月數數字。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 2.8 months in total (SciRev, n=4). Detail: SciRev (only 4 reviews, very small sample): first-round review about 1.9 months; total handling time for accepted manuscripts about 2.8 months; immediate rejection (desk reject) decision about 6 days. LetPub (ratings from 56 users): 'Speed' sub-score 9.4/10 (relatively fast), but no specific number of weeks/months given. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind |
+| **Type** | Double anonymous ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,17 +84,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 找不到 Journal of Adolescence 專屬 AI 政策頁；此刊 2022 年起由 Elsevier 轉至 Wiley 發行(ISSN 0140-1971 對應 Wiley 平台 journal 10959254),適用 Wiley 出版社通用政策。Wiley 政策：允許作者於投稿前使用生成式 AI/AI 輔助工具協助改善語言、文法、結構清晰度與文獻檢索,但不得取代人類原創思考；AI/LLM 不得列為作者或共同作者；使用須揭露(具體標註使用內容、工具名稱版本、用途範圍),通常揭露於 Methods 或 Acknowledgments。gate=conditional 表示允許使用但要求揭露聲明,非完全禁止或完全不限制。此為出版社層級政策,未見該期刊獨立加嚴或放寬版本，故 signal_quality 偏低。 |
+| **Summary** | No AI policy page specific to Journal of Adolescence was found; from 2022 the journal moved from Elsevier to Wiley (ISSN 0140-1971 corresponds to Wiley platform journal 10959254), and Wiley's general publisher policy applies. Wiley policy: authors may use generative AI/AI-assisted tools before submission to help improve language, grammar, structural clarity and literature search, but these may not replace original human thinking; AI/LLMs may not be listed as authors or co-authors; use must be disclosed (specifying what was used, tool name and version, and scope of use), usually in Methods or Acknowledgments. gate=conditional means use is allowed but a disclosure statement is required, neither a total ban nor unrestricted. This is a publisher-level policy, and no separately tightened or relaxed version for the journal was seen, so signal_quality is on the low side. |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（依 Wiley 通用 Preprint Policy）：作者可於投稿前或審稿期間將手稿張貼於非營利 preprint 伺服器,投稿前不需移除既有 preprint；未見 Journal of Adolescence 有偏離 Wiley 通用政策的獨立聲明。
+> AI-research note (not broken down per-stage): Allowed (under Wiley's general Preprint Policy): authors may post the manuscript on non-profit preprint servers before submission or during review, and need not remove an existing preprint before submission; no separate statement from Journal of Adolescence departing from Wiley's general policy was seen.
 > Source: https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3000 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/open-access), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,480 / GBP 2,670 / EUR 2,960 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/open-access), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Empirical articles: up to 5,000 words, excluding abstract, references, tables, figures and appendices (qualitative papers may need more: ask the editor); review articles up to 8,000 words; brief reports up to 3,000 words ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 200-250 words; structured for empirical articles, unstructured for reviews ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +151,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025 年出刊至 Volume 97；期刊為跨學科發展心理學刊物,聚焦青春期到成年階段的發展變化與生命轉銜議題。近期收錄方向包含：較少被研究的族群(under-studied populations)、發展歷程的脈絡差異(contextual variation)、以及具明確理論基礎與發展焦點的研究。
+**Current positioning (what the journal accepts now):** Published up to Volume 97 in 2025; the journal is an interdisciplinary developmental psychology publication focusing on developmental change and life transition issues from adolescence to adulthood. Recent directions include: under-studied populations, contextual variation in developmental processes (contextual variation), and research with a clear theoretical basis and developmental focus.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative (量化實證研究), qualitative (質性研究), mixed methods (混合方法), systematic review / integrative review (系統性回顧與整合性回顧), theoretical and methodological advance papers (理論與方法學進展論文)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative (quantitative empirical research), qualitative (qualitative research), mixed methods, systematic review / integrative review (systematic reviews and integrative reviews), theoretical and methodological advance papers
 
 ---
 
@@ -167,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿需具備清楚的『發展性』(developmental)框架與理論根基,單純橫斷面描述性研究較不受青睞；系統性回顧與方法學指引類文章亦受歡迎。
+- **Framing requirement noted by AI research:** Submissions need a clear 'developmental' (developmental) framework and theoretical grounding; purely cross-sectional descriptive research is less favoured; systematic reviews and methodological guidance articles are also welcome.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +264,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,000 to USD 3,480; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; word limit filled. | @Zaious (AI-assisted) |

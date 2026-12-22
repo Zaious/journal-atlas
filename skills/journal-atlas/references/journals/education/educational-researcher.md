@@ -4,7 +4,8 @@
 
 # Educational Researcher
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -43,7 +44,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | AERA publishes it: 9.8% in 2025 (604 manuscripts received, 59 accepted) and 8.3% in 2024 (688 received, 57 accepted). AERA says it counts over the calendar year, so accepted and rejected items were not necessarily received that year and the rate is "somewhat imprecise". https://www.aera.net/tabid/22227/mid/55753/default.aspx (2025) and https://www.aera.net/tabid/22226/mid/55752/default.aspx (2024), retrieved 2026-11-23 | 2024, 2025 |
 | **Desk Rejection Rate** | no desk-rejection figure is published; the AERA tables give only a total "rejected" count (545 in 2025; 631 in 2024) with no split between desk and post-review rejections (same pages). | 2025 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [29/840] (教育学); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [29/840] (Education); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -103,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with some open-access articles: the 2026-10-16 home snapshot labels recent articles "Open Access" or "Restricted access", and a recent Crossref record carries a CC BY 4.0 licence (DOI 10.3102/0013189x251336178, https://api.crossref.org/journals/0013-189X/works, retrieved 2026-11-23). The guidelines send authors to Sage's open-access and green-archiving pages. Not listed in DOAJ (spine). |
-| **APC (if OA chosen)** | not read: the Sage fee page was not reachable; the guideline print states no amount. A search-engine summary said the Sage page states no fee to submit or publish; that is secondary and unverified. |
+| **Model** | Hybrid: subscription journal with some open-access articles: the 2026-10-16 home snapshot labels recent articles "Open Access" or "Restricted access", and a recent Crossref record carries a CC BY 4.0 licence (DOI 10.3102/0013189x251336178, https://api.crossref.org/journals/0013-189X/works, retrieved 2026-11-23). The guidelines send authors to Sage's open-access and green-archiving pages. Not listed in DOAJ (spine). |
+| **APC (if OA chosen)** | USD 3,640 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | not read |
 
 ---
@@ -127,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine snapshot 2026-07-13). These are all-time topic-assignment counts for the source; a work can carry several topics, so the counts are not article counts and do not sum to the journal's output.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S55175622,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 311.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Teacher Education and Leadership Studies | 557 |
-| School Choice and Performance | 529 |
-| Educational Assessment and Improvement | 412 |
-| Diverse Scientific and Economic Studies | 389 |
-| Educational Robotics and Engineering | 341 |
-| Educator Training and Historical Pedagogy | 285 |
-| Human auditory perception and evaluation | 285 |
-| Evaluation and Performance Assessment | 278 |
-| Education Systems and Policy | 203 |
-| Critical Race Theory in Education | 201 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Critical Race Theory in Education | 37 | 37 of 311 |
+| School Choice and Performance | 26 | 26 of 311 |
+| Higher Education Research Studies | 20 | 20 of 311 |
+| Education Discipline and Inequality | 17 | 17 of 311 |
+| Teacher Education and Leadership Studies | 16 | 16 of 311 |
+| Education during COVID-19 pandemic | 15 | 15 of 311 |
+| Teacher Professional Development and Motivation | 14 | 14 of 311 |
+| Early Childhood Education and Development | 9 | 9 of 311 |
+| Multilingual Education and Policy | 7 | 7 of 311 |
+| Legal Issues in Education | 7 | 7 of 311 |
 
 ### Orientation
 
@@ -240,8 +241,9 @@
 | **Independent scholar friendliness** | not stated; the title page asks for each author's affiliation, but no rule excludes unaffiliated authors. |
 | **Data transparency requirement** | Each publicly available dataset used must be referenced with title, author, date and a persistent identifier such as a DOI, handle or URN (guidelines print, archive 2024-12-05); no mandatory data-sharing statement is stated. |
 | **OPSEC compatibility** | Anonymised review requires the main file to contain no identifying information, a clean document-properties author field, and "Author, [year]" for unpublished self-citations; whether a public preprint is tolerated during review is not stated (see Preprint Policy). |
-| **Fees and OA** | Subscription journal with optional open access; no author fee amount read (see Open Access). Acceptance rate 9.8% in 2025 and 8.3% in 2024 (AERA pages). |
+| **Fees and OA** | Subscription journal with optional open access; USD 3,640 for the open access option (see Open Access). Acceptance rate 9.8% in 2025 and 8.3% in 2024 (AERA pages). |
 | **Competing interests** | not stated on the guideline print. |
+| **Article types not taken** | Special issue proposals are not accepted, says a notice of the 2024 to 2026 editorial team, whose term ended on 1 July 2026; articles are open ([source](https://journals.sagepub.com/author-instructions/EDR), read 2026-12-22) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -267,7 +269,7 @@
 **Fields deliberately left blank, and why:**
 - **Time to first decision (journal-published), time to first review, time to acceptance, time to publication:** no page read states them and Crossref carries no received or accepted dates for this publisher.
 - **Desk-rejection rate:** AERA publishes only total rejected counts.
-- **Transferable or cascade, R+R rounds, reviewer anonymity toward authors, reviewer-report publication, preprint rules, APC amount, IRB and competing-interest rules:** not stated on the pages read.
+- **Transferable or cascade, R+R rounds, reviewer anonymity toward authors, reviewer-report publication, preprint rules, IRB and competing-interest rules:** not stated on the pages read.
 - **Impact factor, CiteScore, quartile:** paywalled.
 - **Founding year:** not stated on the pages read; only the earliest Crossref record date (1972) is recorded.
 
@@ -333,3 +335,5 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; article types not taken at present; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

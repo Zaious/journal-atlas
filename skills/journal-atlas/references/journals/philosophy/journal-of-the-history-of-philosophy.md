@@ -4,7 +4,8 @@
 
 # Journal of the History of Philosophy
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **4/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 0022-5053 |
 | **ISSN (Online)** | 1538-4586 |
 | **Founded** | *(pending)* |
-| **URL** | http://philosophy.wisc.edu/jhp/ |
+| **URL** | https://www.press.jhu.edu/journals/journal-history-philosophy |
 | **Author / Submission Guidelines** | https://jhp.wisc.edu/instructions-english.html |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, French, German ([source](https://jhp.wisc.edu/instructions-english.html), read 2026-12-22) |
@@ -40,9 +41,9 @@
 | **h-index** | 82 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.64 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 官方接受率2025-2026為4.2%(歷年區間2.9%-6.84%,近年呈下滑趨勢);SciRev僅1筆評分(5/5,標記為'Excellent process',結果為Accepted),樣本量過小不足以代表整體 | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | Endoxa部落格(2018,非正式調查,受訪作者樣本)估計至少1/3投稿在未送外審情況下即遭拒(通常一個月內);JHP官網公開統計(https://jhp.wisc.edu/submissions.html )顯示近年(2024-2026)最終接受率僅4.2%,投稿量356-363篇/年,但該頁未拆分「桌拒」與「外審後拒絕」的個別比例 | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [22/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Acceptance Rate** | The official acceptance rate for 2025-2026 is 4.2% (historical range 2.9%-6.84%, with a downward trend in recent years); SciRev has only 1 rating (5/5, marked 'Excellent process', outcome Accepted), too small a sample to represent the whole | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | The Endoxa blog (2018, informal survey, sample of responding authors) estimates that at least 1/3 of submissions are rejected without being sent for external review (usually within a month); public statistics on the JHP official site (https://jhp.wisc.edu/submissions.html ) show a final acceptance rate of only 4.2% in recent years (2024-2026), with 356-363 submissions/year, but that page does not break out the separate shares of desk rejection and rejection after external review | AI research |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [22/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -50,7 +51,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 官方統計(2025-2026):外審稿件從投稿到最終決定平均76天(約2.5個月);SciRev(n=1,2026):第一輪審查2.0個月,總體接受耗時2.0個月,平均1.0輪審查,2.0份審查報告 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Official statistics (2025-2026): externally reviewed manuscripts averaged 76 days (about 2.5 months) from submission to final decision; SciRev (n=1, 2026): first review round 2.0 months, total time to acceptance 2.0 months, average 1.0 review rounds, 2.0 referee reports | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -69,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind (稿件需自行去識別化 all direct/indirect author references removed; 未去識別化者退回修改) |
+| **Type** | double-blind (manuscripts must be de-identified by the author, all direct/indirect author references removed; those not de-identified are returned for revision) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -84,7 +85,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | no |
 | **Leniency (1-5)** | 1 |
-| **Summary** | JHP有期刊專屬(非僅出版社通用)AI政策,明確禁止生成式AI:投稿信與稿件中須聲明作品「非全部或部分由生成式AI產出」。此為期刊層級明文規定,非泛用出版社政策外推。出版社層級(Hopkins Press)另有通用生成式AI政策(2023-07 PDF, https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf ,404/403無法直接驗證全文,但WebSearch摘要顯示AI不得列為作者、不得接受實質由AI寫成的稿件),與JHP期刊頁的全面禁用聲明方向一致,可視為互相印證。 |
+| **Summary** | JHP has a journal-specific (not merely publisher-general) AI policy that expressly bans generative AI: the cover letter and manuscript must state that the work was not produced wholly or partly by generative AI. This is an explicit journal-level rule, not an extrapolation of general publisher policy. At publisher level (Hopkins Press) there is also a general generative AI policy (2023-07 PDF, https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf ; 404/403, so the full text could not be verified directly, but a WebSearch summary shows that AI may not be listed as an author and manuscripts substantively written by AI are not accepted), consistent in direction with the total ban stated on the JHP journal page, and the two can be seen as corroborating each other. |
 | **Source URL** | https://jhp.wisc.edu/instructions-english.html |
 
 ### Preprint Policy
@@ -106,6 +107,7 @@
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.press.jhu.edu/journals/journal-history-philosophy/author-guidelines), read 2026-12-22) |
 
 ---
 
@@ -114,7 +116,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 14,000 words ([source](https://jhp.wisc.edu/instructions-english.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -140,7 +142,7 @@
 | Medieval Philosophy and Theology | 321 |
 | History of Science and Medicine | 305 |
 | Historical, Religious, and Philosophical Studies | 245 |
-| Philosophy, Science, and History | 238 |
+| Logic and Philosophy of Science | 238 |
 
 ### Orientation
 
@@ -150,9 +152,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 純西方哲學史研究論文(考據/詮釋型),不接受泛哲學史理論或跨學科方法論文章。2026年7月號(64.3)實際刊登主題:亞里斯多德《歐台謨倫理學》友誼論、大阿爾伯特靈魂論、萊布尼茲彈性形上學、Anton Wilhelm Amo哲學計畫中的意圖、康德宗教文本詮釋、Berkeley意志論(檔案研究)、以及兩篇Malebranche/Lamy論辯的學術回應與反回應(reply/response format)。涵蓋古代、中世紀、近代早期至20世紀西方哲學傳統,亦收書評(本期11篇)。
+**Current positioning (what the journal accepts now):** Research papers purely in the history of Western philosophy (scholarly/interpretive); general theory of the history of philosophy or interdisciplinary methodology articles are not accepted. Topics actually published in the July 2026 issue (64.3): friendship in Aristotle's Eudemian Ethics, Albertus Magnus on the soul, Leibniz's metaphysics of elasticity, intention in the philosophical project of Anton Wilhelm Amo, interpretation of Kant's religion texts, Berkeley's theory of the will (archival research), and two scholarly replies and counter-replies on the Malebranche/Lamy debate (reply/response format). It covers Western philosophical traditions from ancient, medieval and early modern to the 20th century, and also includes book reviews (11 in this issue).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 歷史-哲學文本考據與詮釋 (historical-textual exegesis), 檔案研究 (archival/manuscript-based scholarship, 如Downey手稿研究), 學術論辯回應/反回應形式 (reply-response exchange between scholars), 跨傳統影響研究(如Arabic/Hebrew與拉丁哲學傳統互涉)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** historical-textual exegesis, archival/manuscript-based scholarship (e.g. research on the Downey manuscript), reply-response exchange between scholars, cross-traditional influence studies (e.g. interaction between Arabic/Hebrew and Latin philosophical traditions)
 
 ---
 
@@ -168,7 +170,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 須為嚴謹的哲學史考據/詮釋論文,採芝加哥格式;文長10,000-14,000字(articles)或4,000-6,000字(discussion notes);雙盲審故不可含作者可辨識資訊;需原創性聲明及不得一稿多投聲明。
+- **Framing requirement noted by AI research:** Must be a rigorous scholarly/interpretive paper in the history of philosophy, in Chicago style; length 10,000-14,000 words (articles) or 4,000-6,000 words (discussion notes); double-blind review, so no information identifying the author may be included; a statement of originality and a statement of no multiple submission are required.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -181,7 +183,7 @@
 
 ### Reviewer Pool Characteristics
 
-Endoxa部落格(2018年非正式調查)給予JHP整體編輯體驗評分4.71/5(受訪學者樣本中最高之一),並指出「作者不太介意桌拒,只要夠快、能讓他們立刻轉投下一家期刊」;該站同時指出JHP是少數公開自身投稿統計、透明度較高的期刊。此為單一部落格非正式調查,非大規模系統性數據
+The Endoxa blog (2018 informal survey) gives JHP an overall editorial experience score of 4.71/5 (one of the highest in the sample of responding scholars), and notes that authors do not much mind a desk reject as long as it is fast enough to let them submit to the next journal right away; the same site also notes that JHP is one of the few journals that publishes its own submission statistics and is relatively transparent. This is an informal survey by a single blog, not large-scale systematic data
 
 ### Sensitive Topics
 
@@ -248,3 +250,6 @@ Endoxa部落格(2018年非正式調查)給予JHP整體編輯體驗評分4.71/5(�
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 4/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission fee added; word limit added. | @Zaious (AI-assisted) |

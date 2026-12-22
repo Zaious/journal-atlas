@@ -4,7 +4,8 @@
 
 # American Journal of Primatology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 0275-2565 |
 | **ISSN (Online)** | 1098-2345 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1098-2345 |
+| **URL** | https://onlinelibrary.wiley.com/journal/10982345 |
 | **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/10982345/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | LetPub aggregate impression from the same 7 Chinese-author reports characterizes acceptance as '较易' (relatively easy), but this is a low-n, unverified crowd-sourced summary rating, not a stated acceptance-rate figure from the publisher. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [426/1091] (生物学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [426/1091] (Biology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 4330 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10982345/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,460 / GBP 2,980 / EUR 3,720 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10982345/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -262,3 +263,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,330 to USD 4,460; open access model filled. | @Zaious (AI-assisted) |

@@ -4,7 +4,8 @@
 
 # International Journal of Qualitative Studies in Education
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-24
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; blank metrics filled from an archived copy. No first-hand human reports; not human-verified.
@@ -231,7 +232,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 |--------|--------|----------|
 | **Dominant tradition** | Not observable. The live board lists 59 entries with institutions and no disciplines, so no tradition is counted; its titles include well-known qualitative and critical-theory scholars among the 33 editorial board members, but the page names no disciplines | https://www.tandfonline.com/journals/tqse20/about-this-journal (live, counted 2026-11-24); https://web.archive.org/web/20220813003656/https://www.tandfonline.com/action/journalInformation?show=editorialBoard&journalCode=tqse20& (2022-08-13 copy) |
 | **Reviewer list size** | 59 entries on the live board page (57 distinct names; country split under Epistemological & Political Leanings); the about page mentions external referees and an "internal review committee", so the board is not stated to be the referee pool. Older: 54 names on the 2022-08-13 copy | Live about page; https://www.tandfonline.com/journals/tqse20/about-this-journal |
-| **Review model** | Editor screening or internal review committee, then single anonymous review by at least two referees | https://web.archive.org/web/20240425100215/https://www.tandfonline.com/action/authorSubmission?journalCode=tqse20&show=instructions&cookieSet=1 |
+| **Review model** | Editor screening or internal review committee, then review by at least two anonymous referees; double anonymous on the live instructions (Peer Review). The 2023 instructions said single anonymous | https://web.archive.org/web/20240425100215/https://www.tandfonline.com/action/authorSubmission?journalCode=tqse20&show=instructions&cookieSet=1 |
 | **Reviewer competence variance** | Blank. No first-hand report exists: SciRev 0 reviews, LetPub 0 reviews | https://scirev.org/reviews/international-journal-of-qualitative-studies-in-education/ ; https://www.letpub.com/journal-selector/journal/12101 |
 | **Quantitative mindset bias on qualitative work?** | Blank. No source. The journal is defined as qualitative, so the question applies mainly to papers using mixed or quantitative elements, for which 0 of 642 titles give a signal | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (author side)** | Author affiliations as a proxy, literal country names only: United States 155, Australia 15, United Kingdom 11, Canada 8 of 642 Crossref records with at least one affiliation string containing the name (lower bounds; 401 of 633 records name none of the searched countries; regexes under Cross-cultural friendliness) | Crossref records, retrieved 2026-11-23 |
@@ -365,3 +366,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: contradiction inside the entry settled. | @Zaious (AI-assisted) |

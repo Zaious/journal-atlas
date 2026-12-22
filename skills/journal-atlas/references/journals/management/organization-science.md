@@ -4,7 +4,8 @@
 
 # Organization Science
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription with a paid open-access option (INFORMS Open Option) per the author-portal page, Wayback copy of 2022-07-13 (https://web.archive.org/web/20220713202119/https://pubsonline.informs.org/authorportal/open-option ); the live page (read in a real browser 2026-11-24, https://pubsonline.informs.org/authorportal/open-option) says IOO fees "vary by journal", the invoice comes after acceptance and payment must be made before open-access publication, and it prints no amount, so the 2022 figure is not confirmed |
-| **APC (if OA chosen)** | A one-time publication fee of 3,000 US dollars on the 2022-07-13 copy of the page; chosen at submission or during revision, invoiced only if the paper is accepted, with a Creative Commons licence selected by the author (same page). Current amount: the live page prints none (see Model) |
+| **Model** | Hybrid: subscription with a paid open-access option (INFORMS Open Option) per the author-portal page, Wayback copy of 2022-07-13 (https://web.archive.org/web/20220713202119/https://pubsonline.informs.org/authorportal/open-option ); the live page (read in a real browser 2026-11-24, https://pubsonline.informs.org/authorportal/open-option) says IOO fees "vary by journal", the invoice comes after acceptance and payment must be made before open-access publication, and it prints no amount, so the 2022 figure is not confirmed |
+| **APC (if OA chosen)** | USD 3,450 for the INFORMS Open Option ([source](https://pubsonline.informs.org/page/orsc/submission-guidelines), read 2026-12-22). Invoiced only if the paper is accepted, with a Creative Commons licence chosen by the author (copy of 2022-07-13) |
 | **Gold OA offered?** | Yes per the same 2022 copy (INFORMS Open Option, per article) |
 | **Read & Publish agreements** | Blank. No agreement list read |
 
@@ -246,7 +247,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Required: authors certify compliance with the Data and Methods Transparency Policy by uploading a checklist (effective 2025-03-12), which covers code and data sharing, legitimate access to data, description of origins and distributions of quantitative data, and accurate description of methods and effect sizes (checklist PDF above; guidelines). The policy page itself (https://pubsonline.informs.org/page/orsc/data-and-methods-transparency) was not archived and is not summarised here |
 | **OPSEC compatibility** | Double-blind: authors remove names, institutions and acknowledgments, write self-references neutrally, and the cover letter is not seen by reviewers (guidelines). A working-paper posting is asked about in the submission form but not prohibited (see Preprint Policy) |
 | **AI use** | No primary policy text read (see AI Policy); the Editor-in-Chief reports desk rejection of nearly all primarily AI-written papers in 2025 (https://orgsci.substack.com/p/the-annual-report) |
-| **Open access and cost** | INFORMS Open Option, 3,000 US dollars on a 2022 copy of the page (https://web.archive.org/web/20220713202119/https://pubsonline.informs.org/authorportal/open-option); current amount unverified |
+| **Open access and cost** | INFORMS Open Option, USD 3,450 (see Open Access) |
 | **Conflict, reciprocity and appeals** | Authors confirm no conflicts with nominated reviewers or editors (advisor or advisee, same institution or coauthor within five years). Appeals are considered only for significant technical error or gross procedural unfairness, filed 4 to 8 weeks after the decision, and authors of an appealed paper cannot file other appeals for two years (guidelines, Wayback copy of 2026-03-08) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -360,7 +361,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Length**: under about 50 double-spaced pages all-inclusive, or the editor may desk reject with an option to resubmit shorter (Format).
 - **Time to print**: about 9 months from acceptance to an issue as of the 2025-02-05 report, though papers appear online within days (Review Cycle Time).
 - **Reciprocity and process steps**: ORCID iD for the submitting author, a transparency checklist upload, conflict confirmations (Format; Practical Concerns).
-- **Open access cost**: 3,000 US dollars on a 2022 copy of the Open Option page, amount unverified now (Open Access).
+- **Open access cost**: USD 3,450 for the INFORMS Open Option (Open Access).
 
 ### Best Suited For
 
@@ -398,3 +399,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (submission guidelines, board 425 entries, INFORMS AI wording, Open Option page) | @Zaious |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

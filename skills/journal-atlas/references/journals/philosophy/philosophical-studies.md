@@ -4,7 +4,8 @@
 
 # Philosophical Studies
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 0031-8116 |
 | **ISSN (Online)** | 1573-0883 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://link.springer.com/journal/11098 |
 | **Author / Submission Guidelines** | https://link.springer.com/journal/11098/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,7 +40,7 @@
 | **h-index** | 175 | 2026-12-15 (OpenAlex, ISSN 0031-8116) |
 | **2-Year Mean Citedness** | 1.76 | 2026-07-27 (OpenAlex, ISSN 0031-8116) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | APA Journal Survey Project 回報整體接受率 20.32%(n=748,含各階段結果,非純初審通過率)。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | APA Journal Survey Project reports an overall acceptance rate of 20.32% (n=748, including outcomes at all stages, not a pure initial review pass rate). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | *(pending)* | 2026-07-13 (spine) |
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 首輪決定平均約 4.2 個月(APA Journal Survey Project,n=748 筆投稿回報,2026-07 查詢);另一資料源 SciRev(僅 5 筆評論,樣本小)顯示首輪 18.7 週(≈4.3 個月)、整體流程 4.6 個月,與 APA 數據互相印證。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 4.6 months in total (SciRev, n=5). Detail: First-round decision averages about 4.2 months (APA Journal Survey Project, n=748 submission reports, queried 2026-07); another data source, SciRev (only 5 reviews, small sample), shows a first round of 18.7 weeks (≈4.3 months) and a total process of 4.6 months, corroborating the APA data. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind (雙盲審):作者需將姓名與單位另置獨立頁面,審稿人身分同樣對作者匿名。 |
+| **Type** | Double-blind: authors must put their names and affiliations on a separate page, and referees are likewise anonymous to authors. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,13 +84,13 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | no |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Springer Nature 出版社統一政策(套用於本刊 Submission Guidelines 頁面):LLM 不得列為作者(無法承擔責任);使用 LLM 需在 Methods 或適當章節揭露;唯獨「AI 輔助潤稿」(改善可讀性/文法/拼字/語氣,不含生成性編輯或自主內容創作)豁免揭露義務。無需事先申請許可(non-gated,揭露制而非許可制)。未見 Philosophical Studies 期刊層級的加嚴或放寬客製條款,即與 Springer 集團政策相同。 |
+| **Summary** | The publisher Springer Nature's unified policy (applied on this journal's Submission Guidelines page): an LLM may not be listed as an author (it cannot bear responsibility); use of an LLM must be disclosed in Methods or a suitable section; only AI-assisted copy editing (improving readability/grammar/spelling/tone, not including generative editing or autonomous content creation) is exempt from the disclosure duty. No prior permission is needed (non-gated; a disclosure system, not a permission system). No tailored journal-level clause of Philosophical Studies tightening or loosening it was seen, so it is the same as the Springer group policy. |
 | **Source URL** | https://link.springer.com/journal/11098/submission-guidelines |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。依 Springer Nature 通用政策,投稿前後皆可張貼 preprint,不視為重複發表;但需在投稿時或審稿期間揭露 preprint 之 DOI 與授權條款。
-> Source: https://support.springer.com/en/support/solutions/articles/6000258807-preprints
+> AI-research note (not broken down per-stage): Allowed. Under Springer Nature's general policy, preprints may be posted before or after submission and are not treated as duplicate publication; but the preprint DOI and licence terms must be disclosed at submission or during review.
+> Source: https://support.springernature.com/en/support/solutions/articles/6000258807-preprints
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/11098/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,290 / GBP 2,390 / EUR 2,690 excl. tax ([source](https://link.springer.com/journal/11098/how-to-publish-with-us), read 2026-12-22); USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/11098/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以分析哲學(analytic tradition)核心議題為主:知識論(Epistemology)、心靈哲學(Philosophy of mind)、語言哲學(Philosophy of language)、形上學(Metaphysics)與論證理論(Argument)。
+**Current positioning (what the journal accepts now):** Mainly core topics of the analytic tradition: Epistemology, Philosophy of mind, Philosophy of language, Metaphysics and argumentation theory (Argument).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 傳統分析哲學論證/概念分析, 應用形式技巧(formal techniques)處理哲學問題的論文, 實驗哲學方法(experimental methods),尤其在語言哲學/指稱研究領域漸受歡迎
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** traditional analytic philosophical argument/conceptual analysis, papers applying formal techniques to philosophical problems, experimental methods, increasingly popular especially in philosophy of language/reference research
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 強調清晰精確(clarity and precision)處理具重要性的哲學議題;需嚴格分析論證寫法,非泛論式或純歷史詮釋取向。
+- **Framing requirement noted by AI research:** Stresses treating important philosophical issues with clarity and precision; requires rigorous analytic argumentative writing, not a general-discussion or purely historical-interpretive approach.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -180,7 +181,7 @@
 
 ### Reviewer Pool Characteristics
 
-Philosophers' Cocoon 部落格(2025-05)有兩則匿名留言:一位稱「過去一年 Phil Studies 和 Australasian 這類原本很快的期刊變慢很多」;另一位(2025-05-13)稱「最近在 Philosophical Studies 有不好的經驗,身邊的人也這樣說」。屬少量匿名軼事,非系統性資料,僅供參考不宜過度推論。
+The Philosophers' Cocoon blog (2025-05) has two anonymous comments: one says that over the past year journals that used to be fast, such as Phil Studies and Australasian, have become much slower; another (2025-05-13) reports a bad recent experience with Philosophical Studies and says people around them say the same. These are a few anonymous anecdotes, not systematic data; for reference only, and should not be over-interpreted.
 
 ### Sensitive Topics
 
@@ -248,3 +249,6 @@ Philosophers' Cocoon 部落格(2025-05)有兩則匿名留言:一位稱「過去�
 | 2026-07-27 | Corrected Identity + Metrics: the entry was keyed to ISSN 0554-0739 (Philosophy Documentation Center), a different record from the Springer journal its own submission-guidelines URL points at. All OpenAlex-derived metrics were therefore drawn from the wrong source — the 2-year mean citedness read 0.00, which is impossible for this journal. Now keyed to 0031-8116 / 1573-0883 with h-index 84->156 and citedness 0.00->1.76. Found by scripts/spine/detect_defunct.py. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; abstract limit added. | @Zaious (AI-assisted) |

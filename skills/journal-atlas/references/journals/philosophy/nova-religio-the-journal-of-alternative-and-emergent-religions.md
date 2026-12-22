@@ -4,7 +4,8 @@
 
 # Nova Religio: The Journal of Alternative and Emergent Religions
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -17,11 +18,11 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | University of California Press |
+| **Publisher** | University of Pennsylvania Press, since volume 27.3 (February 2024) ([source](https://www.pennpress.org/journals/journal/nova-religio/), read 2026-12-22); formerly University of California Press |
 | **ISSN (Print)** | 1092-6690 |
 | **ISSN (Online)** | 1541-8480 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.ucpressjournals.com/journal.asp?j=nr |
+| **URL** | https://www.pennpress.org/journals/journal/nova-religio/ |
 | **Author / Submission Guidelines** | https://dhjhkxawhe8q4.cloudfront.net/penn-university-press/wp-content/uploads/sites/2/2026/03/17180726/NovaReligioStyleSheet-4March-bez.doc |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.pennpress.org/journals/journal/nova-religio/), read 2026-12-22) |
@@ -42,7 +43,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [235/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [235/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -125,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S978343507,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 213.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Religious Studies and Spiritual Practices | 684 |
-| Religion and Society Interactions | 547 |
-| Religious Tourism and Spaces | 256 |
-| Mormonism, Religion, and History | 237 |
-| Media, Religion, Digital Communication | 235 |
-| Religion, Society, and Development | 205 |
-| American Constitutional Law and Politics | 195 |
-| Diverse Scientific and Economic Studies | 111 |
-| Folklore, Mythology, and Literature Studies | 109 |
-| Human auditory perception and evaluation | 100 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Religious Studies and Spiritual Practices | 101 | 101 of 213 |
+| Religion and Society Interactions | 13 | 13 of 213 |
+| Mormonism, Religion, and History | 9 | 9 of 213 |
+| Caribbean and African Literature and Culture | 7 | 7 of 213 |
+| Study and Philosophy of Religion | 7 | 7 of 213 |
+| Pentecostalism and Christianity Studies | 7 | 7 of 213 |
+| Chinese history and philosophy | 4 | 4 of 213 |
+| Race, History, and American Society | 4 | 4 of 213 |
+| Indian and Buddhist Studies | 3 | 3 of 213 |
+| Religious Tourism and Spaces | 3 | 3 of 213 |
 
 ### Orientation
 
@@ -247,3 +248,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher and home page corrected to the University of Pennsylvania Press. | @Zaious (AI-assisted) |

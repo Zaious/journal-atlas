@@ -4,7 +4,8 @@
 
 # International Journal of Mobile Human Computer Interaction (IJMHCI)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1942-3918 |
 | **Founded** | *(pending)* |
 | **URL** | http://www.igi-global.com/Gateway/ContentOwned/Issues.aspx?TitleId=1126&AccessType=InfoSci |
-| **Author / Submission Guidelines** | https://www.igi-global.com/publish/contributor-resources/open-access-journal-editorial-policy/ (also referenced: https://www.igi-global.com/newsroom/archive/don-let-write-your-credibility/6649/) |
+| **Author / Submission Guidelines** | https://www.igi-global.com/publish/contributor-resources/journal-guidelines-for-submission/?titleid=334186 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | USD 2,150 ([source](https://www.igi-global.com/journal/international-journal-mobile-human-computer/1126), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At least 5,000 words; no maximum found ([source](https://www.igi-global.com/publish/contributor-resources/journal-guidelines-for-submission/?titleid=334186), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 100 to 150 words ([source](https://www.igi-global.com/publish/contributor-resources/journal-guidelines-for-submission/?titleid=334186), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -262,3 +263,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; word limit added; abstract limit added. | @Zaious (AI-assisted) |

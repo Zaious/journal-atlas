@@ -4,7 +4,8 @@
 
 # Acta Psychologica
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,9 +40,9 @@
 | **h-index** | 202 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.91 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 無官方接受率數據。發表記(fabiaoji)一位使用者自述4次投稿中2次被接受,並形容「錄用率不高」;知乎案例提及曾有一篇稿件因邀請20位外部審稿人均拒絕審查而被拒(非學術品質問題,而是找不到審稿人)。這些僅為個別使用者的一手經驗,非統計代表值。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | No official acceptance rate data. One user of 发表记 (fabiaoji) self-reports that 2 of 4 submissions were accepted and describes it as "录用率不高" (the acceptance rate is not high); a case on 知乎 mentions that one manuscript was once rejected because all 20 invited external reviewers declined to review it (not an issue of academic quality, but that no reviewers could be found). These are only individual users' first-hand experiences, not statistically representative values. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [223/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [223/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 資料分歧,列出多筆:SciRev(僅4筆評論)平均首輪回覆2.4個月、總處理時間4.6個月、平均1.3輪;另一組 SciRev/期刊聚合站數字為「首輪15.4週(~3.5個月)」與「發表週期36週(~8.3個月)」;中文論壇(發表記 fabiaoji)使用者回報投稿到拒稿約3個月、投稿到接受約8個月,亦有使用者稱首輪審查「6個月到1年」;知乎案例:10月投稿、隔年3月收到小修、4月修回後1週內接受。各來源口徑(首輪/總時長/發表)不一致,僅供參考範圍,非單一權威數字。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 4.6 months in total (SciRev, n=4). Detail: The data diverge; several are listed: SciRev (only 4 reviews) shows an average first-round response of 2.4 months, total handling time of 4.6 months and an average of 1.3 rounds; another set of SciRev/journal aggregator figures is "first round 15.4 weeks (~3.5 months)" and "publication cycle 36 weeks (~8.3 months)"; users of a Chinese forum (发表记 fabiaoji) report about 3 months from submission to rejection and about 8 months from submission to acceptance, and some users say first-round review takes "6个月到1年" (6 months to 1 year); a case on 知乎: submitted in October, minor revision received in March of the following year, accepted within 1 week after the revision was returned in April. The sources measure different things (first round/total duration/publication) and are inconsistent; read them as a range. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (double-blind) peer review |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/acta-psychologica/publish/guide-for-authors), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,17 +84,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 採用 Elsevier 集團通用政策(非期刊獨有客製):寫作階段可用生成式 AI 輔助(整理文獻、潤色語言等),但 AI 產出不得直接作為手稿正文,須在參考文獻前以獨立聲明段落揭露工具名稱與用途;基礎文法/拼字檢查免揭露。AI 不得列為作者,人類作者對內容負全責。期刊層級的加嚴僅見於圖像/圖表製作與 Graphical Abstract:Acta Psychologica 明確禁止用生成式 AI 產生或修改投稿圖像(此為 guide-for-authors 頁面搜尋摘要所見的期刊特有加嚴點,原始頁面因 403 無法直接驗證全文,信心中等)。整體對「文字」的允許度屬中等寬容(3/5:非全禁、非全開放,強制揭露),故 gate 標記為 conditional。 |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier ; https://www.sciencedirect.com/journal/acta-psychologica/publish/guide-for-authors (search snippet only, direct fetch returned HTTP 403) |
+| **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/acta-psychologica/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/acta-psychologica/publish/guide-for-authors |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許(依 Elsevier 集團通則):作者可於投稿前後任何時間在 preprint server 張貼預印本,須標示為 'preprint'/未經同行評審。但 Elsevier 政策明文提醒:採用 double-anonymized 審查的期刊可能有不同的預印本規範,需查該刊 Guide for Authors 確認,而 Acta Psychologica 的 Guide for Authors 頁面本次抓取為 HTTP 403,故期刊專屬條款(是否有例外)未能第一手核實。
+> AI-research note (not broken down per-stage): Allowed (under Elsevier group general rules): authors may post a preprint on a preprint server at any time before or after submission, and it must be labelled as a 'preprint'/not peer reviewed. However, Elsevier policy explicitly cautions that journals using double-anonymized review may have different preprint rules, to be confirmed in the journal's Guide for Authors, and the Acta Psychologica Guide for Authors page returned HTTP 403 on this fetch, so the journal-specific terms (whether there are exceptions) could not be verified first-hand.
 > Source: https://www.elsevier.com/about/policies-and-standards/sharing ; https://v2.sherpa.ac.uk/id/publication/1725 (fetch blocked 403, not directly verified)
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/acta-psychologica/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | 1500 USD |
+| **Model** | Full OA ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 2,650 / GBP 2,120 / EUR 2,420 excl. tax ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/acta-psychologica/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -124,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S180067919,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 2,552.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural and Behavioral Psychology Studies | 1296 |
-| Visual perception and processing mechanisms | 919 |
-| Motor Control and Adaptation | 556 |
-| Action Observation and Synchronization | 537 |
-| Multisensory perception and integration | 528 |
-| Decision-Making and Behavioral Economics | 471 |
-| Human auditory perception and evaluation | 418 |
-| Child and Animal Learning Development | 403 |
-| Diverse Scientific and Economic Studies | 400 |
-| Memory Processes and Influences | 377 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 92 | 92 of 2552 |
+| Impact of Technology on Adolescents | 84 | 84 of 2552 |
+| EFL/ESL Teaching and Learning | 67 | 67 of 2552 |
+| Neural and Behavioral Psychology Studies | 59 | 59 of 2552 |
+| Technology Adoption and User Behaviour | 55 | 55 of 2552 |
+| Personality Traits and Psychology | 51 | 51 of 2552 |
+| Psychological Well-being and Life Satisfaction | 38 | 38 of 2552 |
+| Social and Intergroup Psychology | 36 | 36 of 2552 |
+| Memory Processes and Influences | 36 | 36 of 2552 |
+| Face Recognition and Perception | 36 | 36 of 2552 |
 
 ### Orientation
 
@@ -149,7 +150,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以實驗心理學(experimental psychology)為核心,大宗文章圍繞知覺、注意力、語言、記憶、認知/情緒控制、數字與動作認知(numerical & motor cognition)。收稿範圍另涵蓋臨床與健康心理、個別差異、工商心理、語言心理、生命全期發展、心理學與科技、教育心理、運動心理、社會心理等主題,強調結合神經科學與統計方法的跨學科實證研究(需有量化分析支持)。
+**Current positioning (what the journal accepts now):** With experimental psychology at its core, the bulk of articles centre on perception, attention, language, memory, cognitive/emotional control, and numerical and motor cognition (numerical & motor cognition). The scope also covers clinical and health psychology, individual differences, industrial and organisational psychology, psychology of language, lifespan development, psychology and technology, educational psychology, sport psychology, social psychology and other topics, with emphasis on interdisciplinary empirical research combining neuroscience and statistical methods (quantitative analysis support required).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative/experimental behavioral studies, cognitive & neuroscience-informed methods, review articles, special-issue thematic collections (e.g. Complex Dynamic Systems Theory approaches to language learning, AI's psychological impact in organizations, joint-action computational/empirical approaches)
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿被期待是實證研究(empirical, quantitative),單純理論思辨或無數據支持的稿件較不受歡迎;徵稿版(special issue)顯示期刊也接受應用/新興主題,只要框架落在認知/行為的實證研究內。
+- **Framing requirement noted by AI research:** Submissions are expected to be empirical research (empirical, quantitative); purely theoretical speculation or manuscripts without data support are less welcome; special issue calls show the journal also accepts applied/emerging topics, as long as the framing falls within empirical research on cognition/behaviour.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +188,7 @@
 
 ### Reviewer Pool Characteristics
 
-SciRev 量化指標:manuscript handling 整體評分3.8/5(「Very good process」),審稿報告品質3.5/5,審稿意見難度4.0/5(被形容為「difficult/嚴格」)。中文論壇(fabiaoji)使用者評語兩極:有人稱「編輯很負責」「編輯回覆特別快,基本隔天回」,但也有人反映「編輯決策不一致(相似稿件待遇不同)」及審稿人難尋導致流程延宕。Reddit r/AskAcademia 搜尋(site:reddit.com Acta Psychologica 及一般查詢)未撈到任何相關討論串,誠實記為0筆結果。
+SciRev quantitative indicators: overall manuscript handling rating 3.8/5 ("Very good process"), review report quality 3.5/5, difficulty of review comments 4.0/5 (described as "difficult/嚴格" (strict)). User comments on a Chinese forum (fabiaoji) are polarised: some say "编辑很负责" (the editor is very responsible) and "编辑回复特别快,基本隔天回" (the editor replies very fast, basically the next day), but others report "编辑决策不一致(相似稿件待遇不同)" (inconsistent editorial decisions; similar manuscripts treated differently) and process delays because reviewers were hard to find. A Reddit r/AskAcademia search (site:reddit.com Acta Psychologica and general queries) turned up no relevant discussion threads; honestly recorded as 0 results.
 
 ### Sensitive Topics
 
@@ -262,3 +263,5 @@ SciRev 量化指標:manuscript handling 整體評分3.8/5(「Very good process�
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,500 to USD 2,650; open access model sourced; abstract limit filled; peer review type checked and sourced; preprint rule filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

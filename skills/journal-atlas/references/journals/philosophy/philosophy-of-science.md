@@ -4,7 +4,8 @@
 
 # Philosophy of Science
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1539-767X |
 | **Founded** | *(pending)* |
 | **URL** | https://www.cambridge.org/core/journals/philosophy-of-science |
-| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/philosophy-of-science/information/journal-policies/publishing-ethics |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [107/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [107/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev 樣本(筆數少,疑僅1-2則評論): 第一輪審查平均約3.5個月,總處理時間約6.9個月,平均審查輪次1.8輪;但其中一則具體評論指出「7個月才收到初審決定,修改後再等9個月收到第二次審查意見,最終被拒且未附理由」。官方頁面聲稱「自2009年4月起,通常在投稿後兩個月內給出初步決定」——與 SciRev 使用者實際經驗數字明顯不一致,兩者併陳,不取單一數字為定論。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 6.9 months in total (SciRev). Detail: SciRev sample (few entries, apparently only 1-2 reviews): first review round about 3.5 months on average, total handling time about 6.9 months, average 1.8 review rounds; but one specific review states that the initial decision arrived after 7 months, the second-round comments came another 9 months after revision, and the paper was finally rejected with no reason given. The official page claims that since April 2009 a preliminary decision is usually given within two months of submission; this clearly disagrees with the figures from actual SciRev users' experience. Both are given, and no single number is taken as settled. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,13 +69,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous (single-anonymous stated as "anonymous review"; author identity withheld from reviewers) — two referees, Editor-in-Chief final decision with Associate Editor consultation |
+| **Type** | Double-anonymous ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/peer-review-information), read 2026-12-22). Two referees; the Editor-in-Chief decides in consultation with an Associate Editor |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.cambridge.org/core/journals/philosophy-of-science/information/peer-review-information/review-process
+> Source: https://www.cambridge.org/core/journals/philosophy-of-science/information/peer-review-information
 
 ### AI Policy
 
@@ -83,17 +84,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 適用 Cambridge University Press 通用 AI 倫理政策(非該刊獨有頁面,而是連結至 CUP 出版倫理頁): 生成式 AI(如 ChatGPT)不得列為作者;文字/圖像/資料分析若使用 AI 工具須在致謝(Acknowledgements)中揭露,並說明工具版本、使用日期、使用方式與所做修改;AI 產出內容不得違反 CUP 查重/抄襲政策。未見該刊獨有的加嚴或放寬條款,故判定為 CUP 標準政策套用(非期刊客製)。leniency=2 因為方向是「揭露即可用」但要求相當具體嚴格(需詳述版本/日期/修改內容),偏保守。 |
+| **Summary** | Cambridge University Press's general AI ethics policy applies (not a page of the journal's own; it links to CUP's publishing ethics page): generative AI (such as ChatGPT) may not be listed as an author; if AI tools are used for text/images/data analysis this must be disclosed in the Acknowledgements, stating the tool version, date of use, how it was used and what changes were made; AI output must not breach CUP's duplication/plagiarism policy. No clause of the journal's own tightening or loosening it was seen, so it is judged to be CUP's standard policy applied (not tailored to the journal). leniency=2 because the direction is usable with disclosure, but the requirements are quite specific and strict (version/date/changes must be detailed), on the conservative side. |
 | **Source URL** | https://www.cambridge.org/core/journals/philosophy-of-science/information/journal-policies/publishing-ethics |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。作者可於個人網站、機構典藏庫或 PhilSci-Archive 等領域典藏庫存放預印本,包括投稿前即可公開,不視為重複發表;接受版本亦可綠色開放取用典藏。
-> Source: https://philsci.org/editorial_policies.php
+> AI-research note (not broken down per-stage): Allowed. Authors may deposit preprints on a personal website, in an institutional repository or in subject repositories such as PhilSci-Archive, including making them public before submission; this is not treated as duplicate publication; the accepted version may also be archived under green open access.
+> Source: https://web.archive.org/web/20260611030804/https://www.philsci.org/editorial_policies.php
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Publisher policy applies | Authors are sent to the Cambridge University Press preprint policy ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/journal-policies/publishing-ethics), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax; society members USD 2,925 / GBP 2,090 ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles at most 9,000 words, including abstract, footnotes, in-text citations, figures, tables and printed appendices ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 100 words ([source](https://www.cambridge.org/core/journals/philosophy-of-science/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -124,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S147691735,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 541.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and History of Science | 2804 |
-| Diverse Scientific and Economic Studies | 643 |
-| Quantum Mechanics and Applications | 640 |
-| Philosophy and Theoretical Science | 617 |
-| Epistemology, Ethics, and Metaphysics | 571 |
-| Science and Climate Studies | 420 |
-| Legal case studies and regulations | 418 |
-| Philosophy, Science, and History | 412 |
-| Evolutionary Game Theory and Cooperation | 320 |
-| History of Science and Medicine | 285 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy of Biology and Scientific Explanation | 226 | 226 of 541 |
+| Epistemology, Ethics, and Metaphysics | 48 | 48 of 541 |
+| Philosophy and Theoretical Science | 22 | 22 of 541 |
+| Relativity and Gravitational Theory | 16 | 16 of 541 |
+| Feminist Epistemology and Gender Studies | 16 | 16 of 541 |
+| Logic and Philosophy of Science | 16 | 16 of 541 |
+| Quantum Mechanics and Applications | 7 | 7 of 541 |
+| Bayesian Modeling and Causal Inference | 7 | 7 of 541 |
+| Research, Science, and Academia | 7 | 7 of 541 |
+| Meta-analysis and systematic reviews | 5 | 5 of 541 |
 
 ### Orientation
 
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2026年4月號(Vol.93 Issue 2)實際刊登主題涵蓋:動物醫療行為的哲學定義、認知神經科學中的表徵內容、思想實驗作為科學推理示例、科學史中的「人類計算員」認知角色、科學建制中的公眾/在地知識參與、科學社群的評價多樣性及其對研究結果的影響、物理學中自然類的發現、幾何約定論與空間維度、理論德性作為認知目標、比例量測的比較取向、多元政策建議模型。整體呈現:一般科學哲學(broadly construed)+ 特定科學哲學(生物、物理、認知科學)並重,近期明顯偏重「包容性知識論」(納入外行/在地觀點)與科學史取徑。
+**Current positioning (what the journal accepts now):** Topics actually published in the April 2026 issue (Vol.93 Issue 2) cover: the philosophical definition of animal medical behaviour, representational content in cognitive neuroscience, thought experiments as exemplars of scientific reasoning, the cognitive role of human computers in the history of science, public/local knowledge participation in scientific institutions, the diversity of evaluation in scientific communities and its effect on research results, the discovery of natural kinds in physics, geometric conventionalism and spatial dimensions, theoretical virtues as cognitive goals, a comparative approach to ratio measurement, and models of pluralist policy advice. Overall: general philosophy of science (broadly construed) and philosophy of particular sciences (biology, physics, cognitive science) carry equal weight, with a clear recent emphasis on inclusive epistemology (bringing in lay/local viewpoints) and history-of-science approaches.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 一般科學哲學理論分析 (philosophy of science broadly construed), 特定科學之哲學 (philosophy of a particular science: 生物、物理、認知科學等), 科學史取徑的哲學分析, 思想實驗與概念分析, 科學政策/科學建制的規範性討論, 討論筆記 (discussion notes,篇幅較短)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** general theoretical analysis (philosophy of science broadly construed), philosophy of a particular science (biology, physics, cognitive science etc.), philosophical analysis with a history-of-science approach, thought experiments and conceptual analysis, normative discussion of science policy/scientific institutions, discussion notes (shorter in length)
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 須明確在論文中「推進(advance)」該領域既有討論,並需承認/回應該主題既有文獻;稿件須匿名化以利盲審。
+- **Framing requirement noted by AI research:** The paper must clearly advance the existing discussion in the field, and needs to acknowledge/respond to the existing literature on the topic; manuscripts must be anonymised to allow blind review.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -193,7 +194,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://philsci.org/editorial_policies.php
+- https://web.archive.org/web/20260611030804/https://www.philsci.org/editorial_policies.php
 - https://scirev.org/journal/philosophy-of-science/
 - https://www.cambridge.org/core/journals/philosophy-of-science/information/journal-policies/publishing-ethics
 - https://www.cambridge.org/core/journals/philosophy-of-science/information/peer-review-information/review-process
@@ -247,3 +248,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |

@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Nature Portfolio |
 | **ISSN (Print)** | 1087-0156 |
 | **ISSN (Online)** | 1546-1696 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.nature.com/nbt |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.nature.com/nbt/submission-guidelines |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S106963461 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 671 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 20.40 | 2026-12-15 |
 | **i10-index** | 7506 | 2026-12-16 |
 | **Total Works** | 20290 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 4 days (median, submission to first editorial decision) ([source](https://www.nature.com/nbt/journal-impact), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 3879 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 437 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Open for submissions: Next-Generation Digital Twins for Drug Discovery; Sensing Technologies for Crop Health and Growth (collections) ([source](https://www.nature.com/nbt/collections), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized peer review offered: authors who choose it remain anonymous to the reviewers throughout ([source](https://www.nature.com/nbt/submission-guidelines/dapr), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (Springer Nature): the use of generative AI tools should be declared in the manuscript ([source](https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144), read 2026-12-19) |
 | **Source URL** | https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144 |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription with an open access option; non-primary content can only be published through the subscription route ([source](https://www.nature.com/nbt/content), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 12,850 / EUR 10,850 / GBP 9,390 (Springer Nature hybrid journals list 2026; APCs correct as of April 2026) ([Springer Nature open-research journals page](https://www.springernature.com/gp/open-research/journals-books/journals); [2026 hybrid journals list](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27820862/data/v3), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles focused on biotechnology applications and translation |
 | **Word limit** | Article main text up to 3,000 words, excluding abstract, Methods, references and figure legends ([source](https://www.nature.com/nbt/content), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Article abstract up to 150 words, unreferenced ([source](https://www.nature.com/nbt/content), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S106963461,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,397.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Biotechnology and Related Fields | 2928 |
-| Science, Research, and Medicine | 1878 |
-| CRISPR and Genetic Engineering | 1870 |
-| Biomedical Ethics and Regulation | 1169 |
-| RNA and protein synthesis mechanisms | 775 |
-| Monoclonal and Polyclonal Antibodies Research | 700 |
-| Genetically Modified Organisms Research | 618 |
-| RNA Interference and Gene Delivery | 552 |
-| Advanced biosensing and bioanalysis techniques | 546 |
-| Biomedical and Engineering Education | 521 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| CRISPR and Genetic Engineering | 178 | 178 of 1397 |
+| Single-cell and spatial transcriptomics | 135 | 135 of 1397 |
+| Genomics and Phylogenetic Studies | 60 | 60 of 1397 |
+| Advanced Fluorescence Microscopy Techniques | 43 | 43 of 1397 |
+| Genomics and Chromatin Dynamics | 34 | 34 of 1397 |
+| RNA Interference and Gene Delivery | 30 | 30 of 1397 |
+| Biotechnology and Related Fields | 30 | 30 of 1397 |
+| Intellectual Property and Patents | 29 | 29 of 1397 |
+| CAR-T cell therapy research | 28 | 28 of 1397 |
+| Protein Structure and Dynamics | 27 | 27 of 1397 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -241,3 +241,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

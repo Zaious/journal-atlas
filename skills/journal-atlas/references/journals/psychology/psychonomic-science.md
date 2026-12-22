@@ -87,7 +87,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 無法適用:Psychonomic Science(ISSN 0033-3131 印刷版)是已停刊期刊,1964-1972 年間由 Psychonomic Society, Inc. 出版,共 26 卷、200 期、5155 篇文章,現僅存於 Internet Archive 作歷史典藏。該刊不再接受投稿,故無現行 AI 使用政策可查。 |
+| **Summary** | Not applicable: Psychonomic Science (ISSN 0033-3131, print) is a discontinued journal, published by Psychonomic Society, Inc. from 1964-1972, totalling 26 volumes, 200 issues, 5155 articles, now existing only in the Internet Archive as a historical collection. The journal no longer accepts submissions, so there is no current AI use policy to look up. |
 | **Source URL** | https://portal.issn.org/resource/ISSN/0033-3131 |
 
 ### Preprint Policy
@@ -249,3 +249,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 0/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (ceased) recorded from the Psychonomic Society page. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

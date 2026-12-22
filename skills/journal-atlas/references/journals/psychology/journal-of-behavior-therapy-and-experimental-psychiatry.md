@@ -4,7 +4,8 @@
 
 # Journal of Behavior Therapy and Experimental Psychiatry
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1873-7943 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.journals.elsevier.com/journal-of-behavior-therapy-and-experimental-psychiatry |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Author / Submission Guidelines** | https://www.sciencedirect.com/journal/journal-of-behavior-therapy-and-experimental-psychiatry/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [2557/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [2557/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Elsevier 標準單盲同行評審(推定;未能直接驗證期刊 guide-for-authors 頁面上是否明確標註,因該頁回傳 HTTP 403) |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/journal-of-behavior-therapy-and-experimental-psychiatry/publish/guide-for-authors), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,17 +84,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此期刊未見獨立於 Elsevier 集團政策之特有 AI 規則(期刊本身 guide-for-authors 頁面回傳 403,無法直接驗證是否有加註)。適用 Elsevier 通用政策:作者可使用生成式 AI 輔助文字潤飾、結構整理、文獻綜整,但須在稿件中揭露(「Declaration of generative AI and AI-assisted technologies」聲明),不得用於捏造/竄改數據或研究影像,不得列 AI 為作者。編輯與審稿人被禁止將未發表稿件上傳至生成式 AI 工具,僅能用於潤飾審稿意見文字或背景文獻搜尋。政策標示為集團層級,且明言「依期刊而異,如有疑問請洽期刊」,故本則資訊屬集團預設值而非期刊特有確認。leniency 給 3 分(允許但需揭露、有明確使用邊界),非完全禁止亦非全開放。 |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/journal-of-behavior-therapy-and-experimental-psychiatry/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/journal-of-behavior-therapy-and-experimental-psychiatry/publish/guide-for-authors |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許(依 Elsevier 一般文章分享政策,將手稿貼於 preprint server 不視為重複發表;可引用尚未正式發表但屬關鍵進展的 preprint)
+> AI-research note (not broken down per-stage): Allowed (under Elsevier's general article sharing policy, posting the manuscript on a preprint server is not considered duplicate publication; preprints that are not yet formally published but represent key developments may be cited)
 > Source: https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/journal-of-behavior-therapy-and-experimental-psychiatry/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3120 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,610 / GBP 2,890 / EUR 3,290 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Regular manuscripts: not more than 5,500 words (15-20 pages) of body text ([source](https://www.sciencedirect.com/journal/journal-of-behavior-therapy-and-experimental-psychiatry/publish/guide-for-authors), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/journal-of-behavior-therapy-and-experimental-psychiatry/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以(準)實驗性研究測試心理病理學相關之心理學取向處置為主軸,特別關注焦慮症、社交焦慮、暴露治療機制;近期徵稿方向包含「獎賞機制於心理病理發展/維持/治療中的角色」特刊,以及紀念前主編 Adam S. Radomsky 之特刊
+**Current positioning (what the journal accepts now):** The main line is testing psychology-oriented treatments related to psychopathology through (quasi-)experimental research, with particular attention to anxiety disorders, social anxiety and the mechanisms of exposure therapy; recent call directions include a special issue on "the role of reward mechanisms in the development/maintenance/treatment of psychopathology" and a special issue in memory of former editor-in-chief Adam S. Radomsky
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 實驗心理學方法(quasi-experimental), 暴露治療機制研究, 焦慮/社交焦慮相關介入研究, 獎賞機制與心理病理關聯研究(特刊)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** experimental psychology methods (quasi-experimental), research on mechanisms of exposure therapy, intervention research related to anxiety/social anxiety, research on the association between reward mechanisms and psychopathology (special issue)
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 需具實驗或準實驗設計(experimental/quasi-experimental tests),單純臨床病例報告或非實驗性描述性研究較不符合徵稿主軸
+- **Framing requirement noted by AI research:** Requires experimental or quasi-experimental designs (experimental/quasi-experimental tests); pure clinical case reports or non-experimental descriptive research fit the main line of the call less well
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +263,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,120 to USD 3,610; open access model filled; peer review type corrected; abstract limit filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

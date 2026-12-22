@@ -22,7 +22,8 @@
 | **ISSN (Online)** | 1940-0896 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/vgnt20/current |
-| **Author / Submission Guidelines** | https://taylorandfrancis.com/our-policies/ai-policy/ (page returned 403 to direct fetch; content reconstructed via search-engine summary of publisher policy) |
+| **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 40% (Taylor & Francis journal page) ([source](https://www.tandfonline.com/journals/vgnt20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [340/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [340/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,13 +69,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) review |
+| **Type** | Single anonymous, by one independent reviewer, after an editor has checked that the paper is suitable ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.tandfonline.com/journals/vgnt20/about-this-journal (經搜尋引擎摘要取得,直接 WebFetch 遭 403)
+> Source: https://www.tandfonline.com/journals/vgnt20/about-this-journal (obtained via search engine summary; direct WebFetch got 403)
 
 ### AI Policy
 
@@ -88,8 +89,8 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許(出版社通則):作者可將原始手稿(Author's Original Manuscript)張貼於非營利用途的 preprint server,不視為重複發表,不影響本刊審稿資格。此為 Taylor & Francis 出版社通則,未查到 JGP 專屬的更嚴格或更寬鬆規定。
-> Source: https://editorresources.taylorandfrancis.com/policies/preprints/ (經搜尋引擎摘要取得)
+> AI-research note (not broken down per-stage): Allowed (publisher general rule): authors may post the original manuscript (Author's Original Manuscript) on a non-profit-use preprint server; this is not treated as duplicate publication and does not affect eligibility for review at this journal. This is a Taylor & Francis publisher general rule; no stricter or looser JGP-specific rule was found.
+> Source: https://editorresources.taylorandfrancis.com/policies/preprints/ (obtained via search engine summary)
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -104,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select): open access optional ([source](https://www.tandfonline.com/journals/vgnt20/about-this-journal), read 2026-12-18) |
 | **APC (if OA chosen)** | $3,940 if open access is chosen — third-party (JournalFees, from the Taylor & Francis price list, checked 2026-10-14); no APC if you do not publish open access ([publisher page](https://www.tandfonline.com/journals/vgnt20/about-this-journal); [JournalFees](https://journalfees.com/prices/taylor-francis/), read 2026-12-18) |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Not more than 35 pages (limit stated in pages) ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 250 words — third-party (Articlo) ([source](https://www.getarticlo.com/journals/the-journal-of-genetic-psychology), read 2026-12-18) |
+| **Abstract limit** | Unstructured, 250 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +151,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 本刊採 life-span 取向,收稿橫跨嬰幼兒、兒童、青少年、成人到老年發展心理學。近期(2025-2026)可見文章例:'When Risks Accumulate: General Cumulative Risk Amplifies the Adverse Impact of Specific Risk on Problematic Online Behaviors Among Chinese Adolescents'(2026-06,線上行為/累積風險,中國青少年樣本)、'Understanding the Disgust-Anger Confusion: Developmental Evidence from Children's Emotion Recognition'(情緒辨識發展研究)。官方 Aims & Scope 明確歡迎:教育心理學(須具發展性質)、跨文化心理學(須有助於理解人類發展的全球比較脈絡)、應用型/描述性/質性研究(偶爾收)、複製與精修研究(以 brief report 形式投稿)。基因/生物因子與環境交互作用的研究受鼓勵但非必要條件。未查到 2025-2026 現行的專屬徵稿特刊(special issue CFP)。
+**Current positioning (what the journal accepts now):** This journal takes a life-span approach, with submissions spanning infant, child, adolescent, adult and ageing developmental psychology. Examples of recent (2025-2026) visible articles: 'When Risks Accumulate: General Cumulative Risk Amplifies the Adverse Impact of Specific Risk on Problematic Online Behaviors Among Chinese Adolescents' (2026-06, online behaviour/cumulative risk, Chinese adolescent sample), 'Understanding the Disgust-Anger Confusion: Developmental Evidence from Children's Emotion Recognition' (emotion recognition development research). The official Aims & Scope explicitly welcomes: educational psychology (must be developmental in nature), cross-cultural psychology (must help understand the global comparative context of human development), applied/descriptive/qualitative research (accepted occasionally), and replication and refinement studies (submitted as brief reports). Research on interactions between genetic/biological factors and environment is encouraged but not a requirement. No current 2025-2026 journal-specific special issue CFP was found.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 縱貫/發展性量化研究(life-span,含嬰幼兒至老年), 跨文化比較研究(需連結至人類發展理論), 教育心理學研究(需具發展性質), 基因-環境交互作用/氣質-生物因子研究(鼓勵但非必要), 應用型、描述性、質性研究(偶爾收錄), 複製與精修研究(以 Brief Report 形式)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** longitudinal/developmental quantitative research (life-span, including infancy to old age), cross-cultural comparative research (must connect to human development theory), educational psychology research (must be developmental in nature), gene-environment interaction/temperament-biological factor research (encouraged but not required), applied, descriptive, qualitative research (occasionally published), replication and refinement studies (as Brief Report)
 
 ---
 
@@ -167,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 跨文化研究需明確論證其對『人類發展的全球比較理解』有貢獻,而非單純描述性跨國差異;應用/質性/複製研究需以 brief report 形式投稿並非常態欄目,占比低。
+- **Framing requirement noted by AI research:** Cross-cultural research must clearly argue its contribution to "global comparative understanding of human development", not merely describe cross-national differences; applied/qualitative/replication research must be submitted as a brief report, is not a regular column and makes up a low share.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +264,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (abstract limit (third-party), open access model, APC (third-party), time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type corrected; abstract limit now cites the journal; submission fee added; submission language added; word limit filled. | @Zaious (AI-assisted) |

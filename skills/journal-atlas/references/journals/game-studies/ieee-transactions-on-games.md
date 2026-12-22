@@ -4,7 +4,8 @@
 
 # IEEE Transactions on Games
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The journal runs its own site (https://transactions.games/), which answered curl with HTTP 200 and was read live on 2026-11-23; IEEE Xplore and IEEE Computational Intelligence Society pages are script-driven or absent and gave nothing usable. Crossref carries no abstracts for this journal, so counts are over titles only and are lower bounds. OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -104,8 +105,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid in effect: the open access page describes a CC BY route and a standard IEEE copyright-form route (https://transactions.games/submit/open-access) |
-| **APC (if OA chosen)** | Blank. The page read gives no amount. Separate page charges: an optional charge of $110 per printed page and a mandatory over-length charge of $200 per page above 10 pages (full papers), 15 (survey), 6 (short) and 4 (letters), imposed by IEEE only "If the voluntary page charge is not honoured" (https://transactions.games/submit/submission-guidelines) |
-| **Gold OA offered?** | Yes through the CC BY route, amount not read |
+| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22). Page charges are separate: a voluntary USD 110 per printed page, and a mandatory USD 200 for each page over 10 (full papers), 15 (survey), 6 (short) or 4 (letters) ([source](https://transactions.games/submit/submission-guidelines), read 2026-12-22) |
+| **Gold OA offered?** | Yes, through the CC BY route, for USD 2,800 |
 | **Read & Publish agreements** | Blank. No source read |
 
 ---
@@ -129,28 +130,28 @@
 
 ## Subject Density
 
-> There is no OpenAlex scaffold for this entry. The table below counts keyword themes in Crossref record titles (the 424 records with author lists; regexes G8, G10, G17 and G19 to G21 in AI-Research Notes), not OpenAlex topics; one title can carry several themes. Crossref carries no abstracts for this journal.
+> There is no OpenAlex scaffold for this entry. The table below counts keyword themes in Crossref record titles (search patterns in AI-Research Notes), not OpenAlex topics; one title can carry several themes. Crossref carries no abstracts for this journal.
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count |
 |-------|--------------|
-| Artificial intelligence, machine learning, procedural content generation (G10) | 113 |
-| Learning, education, gamification, serious games, training (G17) | 107 |
-| Players or player experience (G19) | 34 |
-| Design, designers or mechanics (G20) | 19 |
-| Review, survey or meta-analysis wording (G8) | 12 |
-| Simulation (G21) | 9 |
+| Artificial intelligence, machine learning, procedural content generation | 113 |
+| Learning, education, gamification, serious games, training | 107 |
+| Players or player experience | 34 |
+| Design, designers or mechanics | 19 |
+| Review, survey or meta-analysis wording | 12 |
+| Simulation (wording in titles or abstracts) | 9 |
 
 ### Orientation
 
-> Counts below are word-boundary regex matches (case-insensitive) over the titles of Crossref journal-article records dated 2021-11-23 to 2026-11-23: 497 records, of which 424 have an author list (front matter excluded); 0 records carry an abstract, so counts are lower bounds. Denominator for shares: 424. Regexes are G1 to G22 in AI-Research Notes. Retrieved 2026-11-23.
+> Counts below are word-boundary regex matches (case-insensitive) over the titles of Crossref journal-article records dated 2021-11-23 to 2026-11-23: 497 records, of which 424 have an author list (front matter excluded); 0 records carry an abstract, so counts are lower bounds. Denominator for shares: 424. The search patterns are in AI-Research Notes. Retrieved 2026-11-23.
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | Technical and applied by title wording: AI, machine-learning or procedural-generation wording 113 of 424 titles (26.7%, G10); theoretical or conceptual wording 1 (0.2%, G6). The scope text welcomes "all scientific, technical, and engineering aspects of games" (https://transactions.games/, read 2026-11-23) |
-| **Quantitative vs. Qualitative** | Quantitative, survey or statistical wording 9 titles (2.1%, G1) and experiment or user-study wording 7 (1.7%, G2) against interview or qualitative wording 2 (0.5%, G3); titles seldom name a method, so these are very low lower bounds |
-| **Cross-disciplinary openness** | The Editor-in-Chief's editorial (undated on the page) lists artificial intelligence, human-computer interaction, psychology, education and health as the disciplines games research spans (https://transactions.games/about/editorial); education and serious-games wording appears in 107 of 424 titles (25.2%, G17) |
+| **Empirical vs. Theoretical** | Technical and applied by title wording: AI, machine-learning or procedural-generation wording 113 of 424 titles (26.7%); theoretical or conceptual wording 1 (0.2%). The scope text welcomes "all scientific, technical, and engineering aspects of games" (https://transactions.games/, read 2026-11-23) |
+| **Quantitative vs. Qualitative** | Quantitative, survey or statistical wording 9 titles (2.1%) and experiment or user-study wording 7 (1.7%) against interview or qualitative wording 2 (0.5%); titles seldom name a method, so these are very low lower bounds |
+| **Cross-disciplinary openness** | The Editor-in-Chief's editorial (undated on the page) lists artificial intelligence, human-computer interaction, psychology, education and health as the disciplines games research spans (https://transactions.games/about/editorial); education and serious-games wording appears in 107 of 424 titles (25.2%) |
 
 ---
 
@@ -167,31 +168,31 @@
 |-----------|------------|
 | **Cross-cultural friendliness** | Author countries were not counted: Crossref records carry no country field and OpenAlex was not used. Institutions named in the part of https://www.transactions.games/about/editors that was read include ones in Brazil, Denmark, Germany, Austria, Italy, Iceland, Spain, the Netherlands, Canada, Finland, Malta, India, Taiwan and China, and Ulster University (UK), alongside the USA; this shows spread but is not a count |
 | **Editorial-board geography** | Not recounted by country: the board page prints a country for only some entries. Role counts from the page: 1 Editor-in-Chief, 6 Strategic Advisors, an Associate Editors section with 193 text lines in three-line entries (name, topics, institution) whose exact entry count was not taken because some entries lack a line, and 4 administrative roles (https://www.transactions.games/about/editors, read 2026-11-23) |
-| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 0 of 424 titles (G12); no editorial statement on the topic was found on the pages read (https://transactions.games/about/editorial) |
-| **Diversity topic receptiveness** | Gender, women or sexuality wording in 2 of 424 titles (0.5%, G11); race or ethnicity wording 0 (G12). The Editor-in-Chief's editorial (undated on the page) speaks of "a thriving and inclusive community" as a goal for authors and reviewers (https://transactions.games/about/editorial) |
+| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 0 of 424 titles; no editorial statement on the topic was found on the pages read (https://transactions.games/about/editorial) |
+| **Diversity topic receptiveness** | Gender, women or sexuality wording in 2 of 424 titles (0.5%); race or ethnicity wording 0. The Editor-in-Chief's editorial (undated on the page) speaks of "a thriving and inclusive community" as a goal for authors and reviewers (https://transactions.games/about/editorial) |
 | **Dominant theoretical tradition** | Engineering and computational. Most-cited records of the window in Crossref (citation counts as of 2026-11-23): Large Language Models and Games: A Survey and Roadmap (147; https://doi.org/10.1109/tg.2024.3461510), Win Prediction in Multiplayer Esports (80; https://doi.org/10.1109/tg.2019.2948469), Generating Role-Playing Game Quests With GPT Language Models (71; https://doi.org/10.1109/tg.2022.3228480), Real-Time Prediction of Simulator Sickness in Virtual Reality Games (59; https://doi.org/10.1109/tg.2022.3178539), Creating Pro-Level AI for a Real-Time Fighting Game Using Deep Reinforcement Learning (58; https://doi.org/10.1109/tg.2021.3049539). The journal states no political position on the pages read |
 
 ### Framing Requirements
 
 - **Mandatory framing?** Scope rule: the journal welcomes work on "all scientific, technical, and engineering aspects of games" and its guidelines ask for "mature work that is original" (https://transactions.games/ and https://transactions.games/submit/submission-guidelines, read 2026-11-23).
-- **What kind of engagement?** Technical contributions to game technologies, design and evaluation; the Editor-in-Chief's editorial (undated on the page) aims to make the journal "the central hub for this interdisciplinary field" (https://transactions.games/about/editorial). 113 of 424 titles (26.7%) carry AI, machine-learning or procedural-generation wording (G10).
+- **What kind of engagement?** Technical contributions to game technologies, design and evaluation; the Editor-in-Chief's editorial (undated on the page) aims to make the journal "the central hub for this interdisciplinary field" (https://transactions.games/about/editorial). 113 of 424 titles (26.7%) carry AI, machine-learning or procedural-generation wording.
 - **Article type and length**: five types measured in pages: full 10 to 14, short 6 to 8, survey 15 to 20, letter 4, immersive 6 to 14 (see Format).
 - **Special-issue framing seen**: five special-issue pages are linked from the home page (https://transactions.games/ ), including Large Language Models and Games and Open Game Data for Games for Impact.
 - **Consequences of ignoring it**: over-length papers incur a $200 per page charge above the limit only if the voluntary page charge is not honoured; conference papers and book chapters already published are not acceptable unless significantly enhanced (guidelines, read 2026-11-23).
 
 ### Methodological Preferences
 
-> Counts: regex matches over the titles of Crossref records dated 2021-11-23 to 2026-11-23; 424 records with author lists; shares use 424 as the denominator. Titles seldom name a method, so these are very low lower bounds, and Crossref has no abstracts for this journal. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in titles, not how a reviewer would judge it. The schema's rows fit an engineering journal only partly; added rows say so. Regexes are G1 to G10 in AI-Research Notes.
+> Counts: regex matches over the titles of Crossref records dated 2021-11-23 to 2026-11-23; 424 records with author lists; shares use 424 as the denominator. Titles seldom name a method, so these are very low lower bounds, and Crossref has no abstracts for this journal. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in titles, not how a reviewer would judge it. The schema's rows fit an engineering journal only partly; added rows say so. The search patterns are in AI-Research Notes.
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 2 | Quantitative, survey or statistical wording 9 of 424 titles (2.1%, G1); experiment, intervention or user-study wording 7 (1.7%, G2) |
-| Qualitative interviews | 1 | Interview, focus-group or "qualitative" wording 2 of 424 (0.5%, G3) |
-| Autoethnography | 0 | 0 of 424 (G5) |
-| Theoretical / Conceptual | 1 | 1 of 424 (0.2%, G6) |
-| Mixed methods | 1 | 1 of 424 (0.2%, G7) |
-| Meta-analysis | 2 | Review, survey or meta-analysis wording 12 of 424 (2.8%, G8); "survey papers" are a listed article type of 15 to 20 pages (guidelines, https://transactions.games/submit/submission-guidelines) |
-| Computational and machine-learning methods (added row) | 3 | AI, machine-learning, reinforcement-learning, neural or procedural-generation wording 113 of 424 titles (26.7%, G10); the Editor-in-Chief's editorial (undated on the page) names game AI, procedural generation and game analytics as current content (https://transactions.games/about/editorial) |
+| Quantitative experimental | 2 | Quantitative, survey or statistical wording 9 of 424 titles (2.1%); experiment, intervention or user-study wording 7 (1.7%) |
+| Qualitative interviews | 1 | Interview, focus-group or "qualitative" wording 2 of 424 (0.5%) |
+| Autoethnography | 0 | 0 of 424 |
+| Theoretical / Conceptual | 1 | 1 of 424 (0.2%) |
+| Mixed methods | 1 | 1 of 424 (0.2%) |
+| Meta-analysis | 2 | Review, survey or meta-analysis wording 12 of 424 (2.8%); "survey papers" are a listed article type of 15 to 20 pages (guidelines, https://transactions.games/submit/submission-guidelines) |
+| Computational and machine-learning methods (added row) | 3 | AI, machine-learning, reinforcement-learning, neural or procedural-generation wording 113 of 424 titles (26.7%); the Editor-in-Chief's editorial (undated on the page) names game AI, procedural generation and game analytics as current content (https://transactions.games/about/editorial) |
 | Replication, datasets and null results (added row) | Not scored | The guidelines welcome dataset and benchmark, instrumentation, replication and negative-result papers (https://transactions.games/submit/submission-guidelines); titles were not searched for them |
 
 ### Voice & Style
@@ -214,7 +215,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Reviewer list size** | Blank. No public reviewer list found; the become-a-reviewer page (https://transactions.games/become-a-reviewer, read in a real browser 2026-11-23) says the journal is looking to expand its reviewer board and asks volunteers to fill in a form | https://transactions.games/submit/reviewer-resources |
 | **Review model** | Conflicting statements: double-anonymous from 2025-01-01 (home page and guidelines), "double-blind" (guidelines), single-blind with at least two reviewers (reviewer-resources page), "single and/or double anonymous" (Xplore about page, read 2026-11-23); unverified | https://transactions.games/submit/submission-guidelines ; https://transactions.games/submit/reviewer-resources |
 | **Reviewer competence variance** | Blank. SciRev has 0 reviews for this journal | https://scirev.org/journal/ieee-transactions-on-games/ |
-| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 2 of 424 titles (G3), so qualitative work is rare here, which is a publication fact, not a reviewer fact | Crossref counts, see Methodological Preferences |
+| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 2 of 424 titles, so qualitative work is rare here, which is a publication fact, not a reviewer fact | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | The Editor-in-Chief's editorial (undated on the page) plans collaboration with the conferences IEEE CoG, CHI PLAY, AIIDE, Serious Play, the International Joint Conference on Serious Games and Foundations of Digital Games | https://transactions.games/about/editorial |
 
 ### Sensitive Topics
@@ -223,12 +224,12 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| AI and large language models | High | G10 113 of 424 titles (26.7%); a special-issue page on Large Language Models and Games and a special issue on Responsible and Human-Centered AI in Games (https://transactions.games/ ); the most cited window record is a survey on LLMs and games (147 citations, https://doi.org/10.1109/tg.2024.3461510) |
-| Ethics in game AI | Mentioned | The Editor-in-Chief's editorial (undated on the page) names "Ethics in Game AI" among "current special issues" (https://transactions.games/about/editorial, re-read 2026-11-24). The page https://transactions.games/special-issue/special-issue-on-ethics-in-game-ai returned HTTP 404 on 2026-11-24, so no call or issue was read; this is a one-sentence editorial mention, not a scored receptiveness |
-| Violence, toxicity, harassment | Rare | G13 3 of 424 titles (0.7%) |
-| Gambling and monetisation | Rare | G15 3 (0.7%) |
-| Gender, women, sexuality | Rare | G11 2 (0.5%) |
-| Esports and streaming | Present | G16 4 (0.9%); https://doi.org/10.1109/tg.2019.2948469 (esports win prediction, 80 citations) |
+| AI and large language models | High | 113 of 424 titles (26.7%); a special-issue page on Large Language Models and Games and a special issue on Responsible and Human-Centered AI in Games (https://transactions.games/ ); the most cited window record is a survey on LLMs and games (147 citations, https://doi.org/10.1109/tg.2024.3461510) |
+| Ethics in game AI | Mentioned | The Editor-in-Chief's editorial (undated) names "Ethics in Game AI" among the current special issues (https://transactions.games/about/editorial, re-read 2026-11-24). Its call invited work on responsible AI in games and on how AI governance is applied to games; it was marked as ongoing in November 2025 ([archived copy](https://web.archive.org/web/20251113234751/https://www.transactions.games/special-issue/special-issue-on-ethics-in-game-ai) of 2025-11-13, read 2026-12-22), and the live page is gone, so whether it still takes papers is not known. Not a scored receptiveness |
+| Violence, toxicity, harassment | Rare | 3 of 424 titles (0.7%) |
+| Gambling and monetisation | Rare | 3 (0.7%) |
+| Gender, women, sexuality | Rare | 2 (0.5%) |
+| Esports and streaming | Present | 4 (0.9%); https://doi.org/10.1109/tg.2019.2948469 (esports win prediction, 80 citations) |
 
 ### Practical Concerns
 
@@ -240,7 +241,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Dataset papers are welcomed and authors are told to host data on Zenodo, GitHub or Figshare; the submission system has a data-repository question (GitHub, Dryad or Other) (guidelines, read 2026-11-23); no mandatory data-sharing rule found |
 | **OPSEC compatibility** | Double-anonymous for submissions from 2025-01-01: no author names, affiliations, biographies or funding acknowledgments in the manuscript; anonymised repositories through https://anonymous.4open.science/ (https://transactions.games/submit/submission-guidelines); preprints allowed (see Preprint Policy) |
 | **AI use** | No journal-level AI-use text read (see AI Policy) |
-| **Open access and cost** | CC BY route exists, amount not read; optional page charge $110 per page and an over-length charge of $200 per page imposed if the voluntary charge is not honoured (see Open Access) |
+| **Open access and cost** | CC BY route at USD 2,800; optional page charge $110 per page and an over-length charge of $200 per page imposed if the voluntary charge is not honoured (see Open Access) |
 | **Funding and permissions** | Copyright transfer to IEEE with a signed form after acceptance, or the CC BY route (guidelines and open access page) |
 | **Prior and parallel publication** | Previously published conference papers and book chapters are not acceptable unless significantly enhanced; the cover letter must state the work is not under review elsewhere (guidelines) |
 
@@ -266,12 +267,11 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Unreadable pages (never filled from memory):**
 - Recovered in a real browser 2026-11-23: the IEEE Xplore about-journal page (https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=7782673; curl saw only page chrome), https://transactions.games/become-a-reviewer , and IEEE's submission and peer review policies (AI rule). https://cis.ieee.org/publications/ieee-transactions-on-games returned 404 earlier.
-- Still not read: https://transactions.games/get-involved , the Associate Editors section of https://www.transactions.games/about/editors for an exact count (not retried in the browser), and the open-access fee amount
+- Still not read: https://transactions.games/get-involved , the Associate Editors section of https://www.transactions.games/about/editors for an exact count (not retried in the browser)
 - The OpenAlex scaffold was not used (no OpenAlex request in this pass); OpenAlex ID, i10-index and OpenAlex topic counts are therefore not recorded.
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, review times, R+R rounds, transfer and cascade, reviewer reports published, reviewer list, issues per year: no source on the pages read.
-- APC amount: the pages read give page charges but no open access amount.
 - Review model: the journal's own pages conflict (see Peer Review).
 - Reviewer culture, competence variance, quantitative mindset bias: SciRev has no reviews.
 - Author countries and exact board counts by country: not printed.
@@ -334,3 +334,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (3-month decision goal and 6-month revision window filled; $200 charge condition stated; Ethics in game AI downgraded, dead URL dropped; topic table order) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; call of the special issue on ethics in game AI read in an archived copy; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

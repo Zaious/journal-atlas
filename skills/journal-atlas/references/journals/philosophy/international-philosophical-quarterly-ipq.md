@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0019-0365 |
 | **ISSN (Online)** | 2153-8077 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/ipq |
-| **Author / Submission Guidelines** | *(pending)* |
+| **URL** | https://www.pdcnet.org/ipq |
+| **Author / Submission Guidelines** | https://www.pdcnet.org/ipq/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 57.14% — third-party (APA Journal Survey, author reports, n=14) ([source](https://apasurvey.philx.org/?direction=desc&order=acceptance_rate), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [439/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [439/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S53902421,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 151.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 358 |
-| Theology and Philosophy of Evil | 260 |
-| Philosophical Ethics and Theory | 243 |
-| Phenomenology and Existential Philosophy | 234 |
-| Diverse Scientific and Economic Studies | 234 |
-| Human auditory perception and evaluation | 219 |
-| Medieval Philosophy and Theology | 215 |
-| Philosophy, Ethics, and Existentialism | 186 |
-| Educational Robotics and Engineering | 182 |
-| Medieval and Classical Philosophy | 166 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Phenomenology and Existential Philosophy | 15 | 15 of 151 |
+| Philosophical Ethics and Theory | 14 | 14 of 151 |
+| Medieval Philosophy and Theology | 14 | 14 of 151 |
+| Kantian Philosophy and Modern Interpretations | 11 | 11 of 151 |
+| Classical Philosophy and Thought | 10 | 10 of 151 |
+| Epistemology, Ethics, and Metaphysics | 10 | 10 of 151 |
+| Seventeenth-Century Political and Philosophical Thought | 6 | 6 of 151 |
+| Philosophy and Theoretical Science | 4 | 4 of 151 |
+| Chinese history and philosophy | 4 | 4 of 151 |
+| Study and Philosophy of Religion | 4 | 4 of 151 |
 
 ### Orientation
 
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** IPQ 持續刊登範圍廣泛的西方哲學論文,包含歷史哲學研究(如中世紀/近代哲學史)與當代形上學、知識論、倫理學及跨傳統(含非西方)哲學討論。2025 年線上文章實例:Simone Guidi, 'Marin Cureau de La Chambre's Theory of Extension and Its Scholastic Background' (IPQ 65(1):67-90, 2025)——顯示歷史文本考據/學術史類論文持續被接受。
+**Current positioning (what the journal accepts now):** IPQ continues to publish a wide range of Western philosophy papers, including research in the history of philosophy (e.g. medieval/modern history of philosophy) and discussion in contemporary metaphysics, epistemology, ethics and cross-traditional (including non-Western) philosophy. A 2025 online article example: Simone Guidi, 'Marin Cureau de La Chambre's Theory of Extension and Its Scholastic Background' (IPQ 65(1):67-90, 2025), showing that historical textual scholarship/intellectual history papers continue to be accepted.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 歷史哲學研究/文本考據(historical studies), 當代形上學, 當代哲學議題的哲學性討論(contemporary issues), 跨傳統哲學(西方、東方、非洲哲學比較)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** research in the history of philosophy/textual scholarship (historical studies), contemporary metaphysics, philosophical discussion of contemporary issues, cross-traditional philosophy (comparison of Western, Eastern and African philosophy)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 官方定位聲明:期刊立場為『theistic and personalist humanism(有神論與人格主義人文主義)的一般傳統,但不限學派或哲學取向』——暗示歡迎多元學派投稿,但編輯部與 Fordham University(耶穌會大學)及比利時 Université de Namur 合作編輯,帶有天主教/士林哲學傳統背景,對特定框架(如宗教哲學、士林哲學、形上學)可能較友善,但無法從查得資料證實對投稿有強制框架要求。
+- **Framing requirement noted by AI research:** Official positioning statement: the journal stands in the general tradition of theistic and personalist humanism, but is not limited to any school or philosophical orientation; this implies that submissions from diverse schools are welcome, but the editorial office edits in cooperation with Fordham University (a Jesuit university) and Université de Namur in Belgium, with a background in the Catholic/Scholastic philosophy tradition, and may be friendlier to certain frameworks (e.g. philosophy of religion, Scholastic philosophy, metaphysics), but the material found cannot confirm any mandatory framing requirement for submissions.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -247,3 +247,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, time to first decision and acceptance rate (third-party), AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

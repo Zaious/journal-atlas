@@ -4,7 +4,8 @@
 
 # Frontiers in Human Neuroscience
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,8 +22,8 @@
 | **ISSN (Print)** | 1662-5161 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://www.frontiersin.org/human_neuroscience |
-| **Author / Submission Guidelines** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics |
+| **URL** | https://www.frontiersin.org/journals/human-neuroscience |
+| **Author / Submission Guidelines** | https://www.frontiersin.org/journals/human-neuroscience/for-authors/author-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No numeric acceptance/rejection rate was found on SciRev (marked n/a on the journal's own SciRev page) or in the Chinese-language forum aggregators consulted. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [2264/5603] (医学); JUFO (Finland): level 0; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [2264/5603] (Medicine); JUFO (Finland): level 0; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | 2950 USD |
+| **Model** | Full OA ([source](https://www.frontiersin.org/journals/human-neuroscience/for-authors/publishing-fees), read 2026-12-22) |
+| **APC (if OA chosen)** | CHF 3,250 (A-type), CHF 2,600 (B-type), free (C-type) ([source](https://www.frontiersin.org/journals/human-neuroscience/for-authors/publishing-fees), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -260,3 +261,6 @@ SciRev respondents rate reviewer-comment difficulty 3.7/5 ('difficult') and revi
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,950 to CHF 3,250; open access model sourced. | @Zaious (AI-assisted) |

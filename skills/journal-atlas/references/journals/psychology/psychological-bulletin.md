@@ -4,7 +4,8 @@
 
 # Psychological Bulletin
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 0033-2909 |
 | **ISSN (Online)** | 1939-1455 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/journals/bul/index.aspx |
+| **URL** | https://www.apa.org/pubs/journals/bul |
 | **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No first-hand quantitative acceptance-rate data found. One Chinese paid-editing-service marketing page (LetPub) characterizes acceptance as "很难" (very difficult) and review cycle for invited pieces as "周期不定" (undefined/variable) — this is promotional copy from a manuscript-editing vendor, not a first-hand author report, so treated as very low-confidence color rather than a fact. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [8/657] (心理学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [8/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Masked (single-blind) peer review — reviewer identities withheld from authors by default; author identities also withheld from reviewers, revealed to reviewers post-decision only upon author request/permission. Accepts both invited and unsolicited comprehensive review/meta-analysis submissions (no prior editorial invitation required to submit). |
+| **Type** | Double masked: author identities are withheld from the reviewers and shown after the final decision only on request and with the authors' permission. Takes both invited and unsolicited reviews and meta-analyses ([archived copy of 2025-11-28](https://web.archive.org/web/20251128134928/https://www.apa.org/pubs/journals/bul), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -93,7 +94,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([archived copy of 2025-11-28](https://web.archive.org/web/20251128134928/https://www.apa.org/pubs/journals/bul), read 2026-12-22) | Also working papers, white papers and dissertations in public online archives |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 for the open access option (APA price for all its subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words, on a separate page ([archived copy of 2025-11-28](https://web.archive.org/web/20251128134928/https://www.apa.org/pubs/journals/bul), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -263,3 +264,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; peer review type corrected; abstract limit filled; preprint rule filled. | @Zaious (AI-assisted) |

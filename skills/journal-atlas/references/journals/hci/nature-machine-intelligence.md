@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Nature Portfolio |
 | **ISSN (Print)** | Not stated: the journal gives only an electronic ISSN ([source](https://www.nature.com/natmachintell/journal-information), read 2026-12-18) |
 | **ISSN (Online)** | 2522-5839 ([source](https://www.nature.com/natmachintell/journal-information), read 2026-12-18) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.nature.com/natmachintell/ |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.nature.com/natmachintell/submission-guidelines |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S2912241403 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 191 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 36.45 | 2026-12-16 |
 | **i10-index** | 963 | 2026-12-16 |
 | **Total Works** | 1346 | 2026-12-16 |
@@ -50,17 +50,17 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 10 days (median, submission to first editorial decision) ([source](https://www.nature.com/natmachintell/journal-impact), read 2026-12-18) | |
-| **Time to first review** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | ~3.5 months (mean) | SciRev, n=4 reviews only — very small sample; low confidence |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 246 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 178 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -71,10 +71,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Reviewers are not identified to the authors, except at the reviewer's request; a double-anonymized option is available ([source](https://www.nature.com/natmachintell/submission-guidelines/editorial-process), read 2026-12-18) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
@@ -91,9 +91,9 @@
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
 | Pre-submission | Allowed | Encouraged — may post to arXiv, bioRxiv, or other recognized preprint platforms before submission; not considered prior publication; does not affect subsequent submission to NMI |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription, or gold open access with an article processing charge ([source](https://www.nature.com/natmachintell/submission-guidelines/publishing-options), read 2026-12-18) |
 | **APC (if OA chosen)** | GBP 9,390 / USD 12,850 / EUR 10,850 for gold open access ([source](https://www.nature.com/natmachintell/submission-guidelines/publishing-options), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles on AI/ML applications across disciplines |
 | **Word limit** | Articles: main text up to 3,500 words, excluding abstract, Methods, references and figure legends ([source](https://www.nature.com/natmachintell/content), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Articles: up to 150 words, unreferenced ([source](https://www.nature.com/natmachintell/content), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2912241403,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 715.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Machine Learning in Materials Science | 126 |
-| Computational Drug Discovery Methods | 112 |
-| Artificial Intelligence in Healthcare and Education | 100 |
-| Ethics and Social Impacts of AI | 88 |
-| Protein Structure and Dynamics | 80 |
-| Explainable Artificial Intelligence (XAI) | 78 |
-| Cell Image Analysis Techniques | 74 |
-| Advanced Memory and Neural Computing | 48 |
-| Machine Learning in Bioinformatics | 47 |
-| Neural Networks and Applications | 45 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Computational Drug Discovery Methods | 80 | 80 of 715 |
+| Ethics and Social Impacts of AI | 50 | 50 of 715 |
+| Artificial Intelligence in Healthcare and Education | 24 | 24 of 715 |
+| Explainable Artificial Intelligence (XAI) | 24 | 24 of 715 |
+| Single-cell and spatial transcriptomics | 23 | 23 of 715 |
+| Protein Structure and Dynamics | 21 | 21 of 715 |
+| Machine Learning in Materials Science | 20 | 20 of 715 |
+| Model Reduction and Neural Networks | 17 | 17 of 715 |
+| vaccines and immunoinformatics approaches | 17 | 17 of 715 |
+| Machine Learning in Bioinformatics | 15 | 15 of 715 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -268,3 +268,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

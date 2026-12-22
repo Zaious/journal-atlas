@@ -2,7 +2,8 @@
 
 # Computers in Human Behavior
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 
 ---
@@ -113,7 +114,7 @@ Source for this section: guide for authors, https://www.sciencedirect.com/journa
 | **Article types accepted** | Original theoretical works, research reports, literature reviews, software reviews, announcements; book reviews by invitation only |
 | **Word limit** | Not stated: "There are no strict formatting requirements" for the initial submission, which may be a single Word or PDF file |
 | **Word limit negotiability** | Not applicable, since no limit is stated |
-| **Abstract limit** | Concise and factual, no more than 250 words; at most 6 keywords; highlights are mandatory (3-5 bullets, each at most 125 characters including spaces); a graphical abstract is optional |
+| **Abstract limit** | Concise and factual, no more than 250 words; 1 to 7 keywords; highlights are mandatory (3-5 bullets, each at most 85 characters); a graphical abstract is optional ([source](https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | No limit stated; APA 7 (Publication Manual, Seventh Edition) |
 | **Supplementary material** | Accepted; videos and other supplementary material should be included at initial submission |
 | **Figure/Table limits** | No numeric limit; figures and tables may be embedded in the text with captions |
@@ -199,8 +200,8 @@ Scoring rule (this pass's own convention): hits divided by the 2,097 records (ti
 
 ### Voice & Style
 
-- Style (https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors, Wayback snapshot 2024-03-19): APA 7 citations and references; abstract at most 250 words, factual, standalone, without references where possible; at most 6 keywords with American spelling.
-- Highlights are mandatory: 3-5 bullets of at most 125 characters each, in a separate editable file (https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors, snapshot 2024-03-19).
+- Style (https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors, Wayback snapshot 2024-03-19): APA 7 citations and references; abstract at most 250 words, factual, standalone, without references where possible; 1 to 7 keywords (current guide; at most 6 in the 2024 copy) with American spelling.
+- Highlights are mandatory: 3-5 bullets of at most 85 characters each (current guide; 125 in the 2024 copy), in a separate editable file (https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors, snapshot 2024-03-19).
 - Structure: "no strict formatting requirements" but the manuscript must contain Abstract, Keywords, Introduction, Materials and Methods, Results, Conclusions, artwork and tables with captions (https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors, snapshot 2024-03-19).
 - Language: American or British English accepted, not a mixture (https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors, snapshot 2024-03-19); inclusive-language and sex/gender reporting guidance are in the same guide (https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors, snapshot 2024-03-19).
 - First-person use: not determinable. Crossref holds no abstracts for this journal (0 of 2,097), the guide states no rule, and article pages returned no readable text, so no sample of openings was taken. The earlier "1 — strict third-person" rating is unsupported and removed.
@@ -260,7 +261,7 @@ Counts of Crossref titles mentioning each topic among 2,097 records, 2021-2026 (
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 此為 Elsevier 出版社通用政策，非 CHB 期刊專屬頁面（guide-for-authors 頁被 403 擋下，無法確認是否有加碼條款）。核心事實：AI/AI輔助工具可用於文獻整理、內容組織、語言潤飾，但「實質性」使用須揭露（純文法/拼字檢查免揭露）；禁止將AI列為作者；AI不得用於生成或修改圖片（研究方法本身涉及AI者除外）；作者對內容正確性負全責。因為是允許＋揭露義務的中間態，非全禁也非完全開放，故 leniency 定為 3。(2026-11-23: the guide for authors was read via an archive snapshot and does contain a journal-page AI section, limiting writing-process use to readability and language.)
 
@@ -376,3 +377,5 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Highlight length and number of keywords updated to the current guide. | @Zaious (AI-assisted) |

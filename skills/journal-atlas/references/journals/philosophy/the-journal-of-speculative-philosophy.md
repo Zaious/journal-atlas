@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1527-9383 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.psupress.org/journals/jnls_jsp.html |
-| **Author / Submission Guidelines** | *(pending)* |
+| **Author / Submission Guidelines** | https://www.psupress.org/Journals/SubmissionGuidelines/SpeculativePhilosophy.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [371/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [371/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -134,7 +134,7 @@
 | Philosophy, Ethics, and Existentialism | 177 |
 | Critical Theory and Philosophy | 135 |
 | Phenomenology and Existential Philosophy | 128 |
-| Philosophy, Science, and History | 107 |
+| Logic and Philosophy of Science | 107 |
 | Political Philosophy and Ethics | 102 |
 | Philosophical Ethics and Theory | 79 |
 | Hannah Arendt's Political Philosophy | 77 |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 同上
+**Current positioning (what the journal accepts now):** Same as above
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 歐陸-美式哲學比較/對話 (Continental-American dialogue), 歷史哲學文本的當代詮釋 (historical/interpretive essay), 後結構主義/解構閱讀 (Deleuze, Derrida 等), 現象學與存在哲學 (SPEP 年度專輯), 藝術、宗教、文學的哲學性討論, 書評 (book review)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Continental-American comparison/dialogue (Continental-American dialogue), contemporary interpretation of texts in the history of philosophy (historical/interpretive essay), poststructuralist/deconstructive reading (Deleuze, Derrida etc.), phenomenology and existential philosophy (SPEP annual issue), philosophical discussion of art, religion and literature, book review
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 須為系統性或詮釋性的哲學論文（systematic and interpretive essays on basic philosophical questions），非窄義純哲學的藝術/宗教/文學討論也可，但仍要求哲學意涵框架；摘要上限 200 字，稿件需存為 .docx（非 PDF）。
+- **Framing requirement noted by AI research:** Must be systematic and interpretive essays on basic philosophical questions; discussions of art/religion/literature that are not narrowly pure philosophy are also acceptable, but a framework of philosophical implications is still required; abstract up to 200 words, manuscripts must be saved as .docx (not PDF).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -246,3 +246,5 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model (publisher-wide), time to final decision, AI policy (publisher-wide); journal URL updated to the publisher page), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

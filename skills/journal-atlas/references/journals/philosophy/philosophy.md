@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:0031-8191), retrieved 2026-12-22).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S69970347,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 170.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 2312 |
-| Philosophical Ethics and Theory | 2027 |
-| Philosophy and Theoretical Science | 1387 |
-| Logic and Philosophy of Science | 1191 |
-| Philosophy and Historical Thought | 1071 |
-| Phenomenology and Existential Philosophy | 672 |
-| Ethics, Aesthetics, and Art | 665 |
-| Classical Philosophy and Thought | 650 |
-| Study and Philosophy of Religion | 596 |
-| Philosophical Thought and Analysis | 493 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 34 | 34 of 170 |
+| Epistemology, Ethics, and Metaphysics | 20 | 20 of 170 |
+| Phenomenology and Existential Philosophy | 7 | 7 of 170 |
+| Political Philosophy and Ethics | 6 | 6 of 170 |
+| Philosophy and Theoretical Science | 5 | 5 of 170 |
+| Classical Philosophy and Thought | 5 | 5 of 170 |
+| Free Will and Agency | 4 | 4 of 170 |
+| Emotions and Moral Behavior | 4 | 4 of 170 |
+| Pragmatism in Philosophy and Education | 2 | 2 of 170 |
+| Seventeenth-Century Political and Philosophical Thought | 2 | 2 of 170 |
 
 ### Orientation
 
@@ -225,3 +225,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

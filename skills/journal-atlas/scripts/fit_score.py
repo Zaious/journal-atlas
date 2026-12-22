@@ -321,6 +321,9 @@ def publication_status(content: str, today: Optional[date] = None) -> tuple[Opti
     paused = re.match(r"paused\s*[—:-]+\s*(.+)", text, re.I)
     if paused:
         return PAUSED, re.sub(r"\s*\(\[[^\]]+\]\([^)]+\)[^)]*\)|\*", "", paused.group(1)).strip()
+    uncertain = re.match(r"uncertain\W+(.+)", text, re.I)
+    if uncertain:
+        return DORMANT, "its future is uncertain: " + re.sub(r"\s*\(\[[^\]]+\]\([^)]+\)[^)]*\)|\*", "", uncertain.group(1)).strip()
     if not re.match(r"appears to have ceased", text, re.I):
         return DORMANT, DORMANT_NOTE
     after = re.search(r"live submission target\*\*\.\s*(.*?)\s*(?:If this is an OpenAlex|$)", text)
@@ -896,7 +899,7 @@ _AI_TEXT_LIMITED = re.compile(
     r"(?:papers|content|manuscripts)\W+(?:entirely |primarily |purely )?'?generated (?:by|using|with)'? (?:AI|an AI)[^.;]{0,60}not accepted|"
     r"(?:purely|entirely|primarily) (?:AI-)?generated|does not accept manuscripts primarily generated|"
     r"(?:without|not) (?:rigorous|proper) revision|without rigorous|unrevised AI|raw AI output|"
-    r"substitutive AI writing|write entire manuscripts|writing a first draft|"
+    r"may not be used to draft papers[^.;]{0,80}from a prompt|substantial portions of (?:the )?text|substitutive AI writing|write entire manuscripts|writing a first draft|"
     r"generating (?:primary manuscript text|manuscript sections)|AI-generated text[^.;]{0,60}not allowed unless|"
     r"text produced by AI[^.;]{0,120}unless|to write the literature review|"
     r"writing (?:the )?results or (?:discussion|interpretations)|"

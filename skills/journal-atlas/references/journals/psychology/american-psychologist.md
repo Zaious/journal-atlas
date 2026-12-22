@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0003-066X |
 | **ISSN (Online)** | 1935-990X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/journals/amp/index.aspx |
+| **URL** | https://www.apa.org/pubs/journals/amp |
 | **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 69% rejection rate in 2023, which by the report's own conversion is about 31% acceptance (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [15/657] (心理学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [15/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 4 |
-| **Summary** | APA的AI政策適用於旗下所有期刊（非American Psychologist專屬）。允許作者使用生成式AI於：編輯潤稿、文獻回顧輔助、程式碼撰寫/精修、資料分析與視覺化、草稿撰寫、圖表製作，但一律需在對應章節（方法、作者註、結果等）揭露並可附上prompt。AI不得列為作者。編輯與審稿人被禁止將投稿內容輸入生成式AI工具（保密考量）。屬「揭露即可、無需事前申請許可」的門檻（故gate標記為conditional=需揭露但非禁止）。 |
+| **Summary** | APA's AI policy applies to all its journals (not specific to American Psychologist). Authors are allowed to use generative AI for: editing and polishing, literature review assistance, writing/refining code, data analysis and visualisation, drafting and figure/table production, but all of these must be disclosed in the corresponding section (methods, author note, results, etc.), and the prompts may be attached. AI may not be listed as an author. Editors and reviewers are prohibited from entering submission content into generative AI tools (confidentiality). The threshold is "disclosure is enough; no prior permission needed" (so the gate is marked conditional = disclosure required but not prohibited). |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。作者可在論文獲接受後，將接受版本張貼於PsyArXiv（APA指定的preprint平台）、個人網站、機構典藏庫、Reference Manager及學術社群網站。若投稿前已在PsyArXiv等平台張貼preprint，須在Author Note註明連結。此為APA集團層級preprint政策，非American Psychologist專屬頁面確認。
+> AI-research note (not broken down per-stage): Allowed. After a paper is accepted, authors may post the accepted version on PsyArXiv (APA's designated preprint platform), personal websites, institutional repositories, Reference Manager and scholarly social networks. If a preprint was posted on PsyArXiv or a similar platform before submission, a link must be given in the Author Note. This is an APA group-level preprint policy, not confirmed on an American Psychologist-specific page.
 > Source: https://www.apa.org/pubs/journals/resources/publishing-policies
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** American Psychologist為APA旗艦期刊（創刊1946），刊登具全國/國際重要性、廣泛興趣的高影響力論文，涵蓋心理學科學、實務、教育與政策三大領域，文風要求「所有心理學家與一般大眾皆可讀懂」。近期（2025年5-6月號）曾出版「Practicing Decolonial and Liberation Psychologies」專刊，顯示期刊也接受批判/去殖民心理學取向的論文。撰稿當下（2026-07-13）查詢APA官方Calls for Papers頁面，未見American Psychologist有進行中的專刊徵稿。
+**Current positioning (what the journal accepts now):** American Psychologist is APA's flagship journal (founded 1946), publishing high-impact papers of national/international importance and broad interest, covering the three areas of psychological science, practice, and education and policy; its style requires writing that "all psychologists and the general public can understand". Recently (May-June 2025 issue) it published a special issue on "Practicing Decolonial and Liberation Psychologies", showing the journal also accepts papers with a critical/decolonial psychology approach. At the time of writing (2026-07-13), a check of APA's official Calls for Papers page showed no open special issue call for American Psychologist.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 實證研究報告 (empirical reports), 統合分析 (meta-analyses), 學術性回顧文章 (scholarly reviews), 跨領域/政策取向論文
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** empirical reports, meta-analyses, scholarly reviews, interdisciplinary/policy-oriented papers
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 需以廣泛讀者（含非心理學專業之大眾）可理解之方式撰寫，強調議題之全國性或國際性重要意義，而非窄領域技術性研究。
+- **Framing requirement noted by AI research:** Must be written so that a broad readership (including the non-psychologist public) can understand it, stressing the national or international significance of the issue rather than narrow technical research.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -266,3 +266,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

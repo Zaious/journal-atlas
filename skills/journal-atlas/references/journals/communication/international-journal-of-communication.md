@@ -4,7 +4,8 @@
 
 # International Journal of Communication
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; a wrongly recorded 'no editorial board' was corrected from the live page afterwards. No first-hand human reports; not human-verified.
@@ -101,7 +102,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access; authors release articles under CC BY-NC-ND 4.0 (https://ijoc.org/index.php/ijoc/about/submissions, retrieved 2026-11-23) |
+| **Model** | Full OA: fully open access; authors release articles under CC BY-NC-ND 4.0 (https://ijoc.org/index.php/ijoc/about/submissions, retrieved 2026-11-23) |
 | **APC (if OA chosen)** | No fee for submission or registration. At acceptance, an overage fee of $30 per 250 words over 9,000 words may apply, plus possible international wire fees; $60 for each proof beyond three and $10 per line change (https://ijoc.org/index.php/ijoc/about, "Author Fees") |
 | **Gold OA offered?** | Yes, the only route |
 | **Read & Publish agreements** | Not applicable on the pages read |
@@ -323,3 +324,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; a wrongly recorded 'no editorial board' was corrected from the live page afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
+| 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |

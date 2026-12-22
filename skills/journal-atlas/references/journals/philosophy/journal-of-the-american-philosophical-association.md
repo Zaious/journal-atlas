@@ -4,7 +4,8 @@
 
 # Journal of the American Philosophical Association
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -106,7 +107,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access (Gold OA, every article under a Creative Commons licence). Source: https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/journal-policies/open-access-options, retrieved 2026-11-23. The publisher's metrics page counts 16 OA articles of 19 published in 2024 (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/about-this-journal/journal-metrics); that count conflicts with "fully open access" and was not reconciled. OpenAlex labels the 199 articles hybrid 151, green 20, closed 19, bronze 9, which also conflicts with the publisher's statement; the publisher's pages are used |
+| **Model** | Full OA: fully open access (Gold OA, every article under a Creative Commons licence). Source: https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/journal-policies/open-access-options, retrieved 2026-11-23. The publisher's metrics page counts 16 OA articles of 19 published in 2024 (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/about-this-journal/journal-metrics); that count conflicts with "fully open access" and was not reconciled. OpenAlex labels the 199 articles hybrid 151, green 20, closed 19, bronze 9, which also conflicts with the publisher's statement; the publisher's pages are used |
 | **APC (if OA chosen)** | GBP 2610 or USD 3655, additional taxes may apply (https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/information/author-instructions/fees-and-pricing), retrieved 2026-11-23. The journal states that no author will face a financial barrier to publication |
 | **Read & Publish agreements** | Cambridge open access agreements cover the full cost in most cases for eligible institutions, checked at publication; the Cambridge Open Equity Initiative funds authors from over 100 low- and middle-income countries; Research4Life support; any corresponding author of a research article not otherwise covered can request a discount or full APC waiver after acceptance, and the editor, board and reviewers have no involvement in funding decisions (open-access-options page above) |
 
@@ -348,3 +349,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1051-3558 |
 | **ISSN (Online)** | 2153-8441 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/acpq |
+| **URL** | https://www.pdcnet.org/acpq |
 | **Author / Submission Guidelines** | https://cas.stthomas.edu/_media-library/_documents/philosophy/acpq-article-submission-guidelines.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Approximately 10–15% in recent years (journal-stated) ([source](https://www.pdcnet.org/acpq/Submission-Guidelines), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [456/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [456/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025年實際刊出/徵稿主題：(1) Vol. 99 No. 2 (Spring 2025) 為 Distributism（分配主義經濟哲學）專刊，客座編輯 Patrick Toner；(2) Vol. 99 Issue 3 (Summer 2025) 刊登 Matthew Wennemann〈Indeterminate Dimensions and Aquinas's Change of Mind〉，屬多瑪斯哲學／形上學；(3) 現正徵稿中的專刊主題為 Wonder（驚奇），客座編輯 Kevin M. Kambo，滾動審稿自 2026-09-29 起，截稿 2027-04-01（來源：PhilEvents CFP 條目標題，WebFetch 該頁被 403 阻擋，僅取得搜尋摘要，未能讀取全文細節，故 framing_required 留白）；(4) 歷史上每四期會有一期聚焦單一西方哲學家專題，近年曾以 Max Scheler、Gabriel Marcel、Edith Stein 為主題（來源：Wikipedia 條目，二手整理，非一手查核）。
+**Current positioning (what the journal accepts now):** Topics actually published/called for in 2025: (1) Vol. 99 No. 2 (Spring 2025) is a special issue on Distributism (distributist economic philosophy), guest editor Patrick Toner; (2) Vol. 99 Issue 3 (Summer 2025) carries Matthew Wennemann, "Indeterminate Dimensions and Aquinas's Change of Mind", which is Thomistic philosophy/metaphysics; (3) the special issue currently calling for papers has the theme Wonder, guest editor Kevin M. Kambo, rolling review from 2026-09-29, deadline 2027-04-01 (source: PhilEvents CFP entry title; WebFetch of that page was blocked with 403, only a search summary was obtained and the full details could not be read, so framing_required is left blank); (4) historically one issue in every four focuses on a single Western philosopher, with recent themes including Max Scheler, Gabriel Marcel and Edith Stein (source: Wikipedia entry, second-hand compilation, not first-hand checking).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Thomistic / 多瑪斯學派, Analytical / 分析哲學, Phenomenological / 現象學, Historical（哲學史）, 其他方法（期刊聲明不排他）
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Thomistic, Analytical / analytic philosophy, Phenomenological, Historical (history of philosophy), other approaches (the journal states it is not exclusive)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 傾向與天主教思想傳統相關之選題／思想家；幾乎每期至少一篇論多瑪斯．阿奎那；中世紀哲學、宗教哲學、哲學神學代表性高，但期刊聲明不限定單一學派。
+- **Framing requirement noted by AI research:** Leans toward topics/thinkers related to the Catholic intellectual tradition; almost every issue has at least one article on Thomas Aquinas; medieval philosophy, philosophy of religion and philosophical theology are strongly represented, but the journal states it is not limited to a single school.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -249,3 +249,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (preferred length), abstract limit, open access model, time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

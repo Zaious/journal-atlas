@@ -4,7 +4,8 @@
 
 # The Psychological Record
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **1/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 2163-3452 |
 | **Founded** | *(pending)* |
 | **URL** | https://link.springer.com/journal/40732 |
-| **Author / Submission Guidelines** | https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 (publisher-level Springer Nature policy; no Psychological-Record-specific AI policy page was independently accessible) |
+| **Author / Submission Guidelines** | https://link.springer.com/journal/40732/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [474/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [474/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Likely single-blind (Springer's stated journal-wide default per general Springer editorial-policy pages), not independently confirmed on a Psychological-Record-specific page — treat as inferred, not verified. |
+| **Type** | Double blind ([source](https://link.springer.com/journal/40732/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure only |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is the general Springer Nature publisher policy (link.springer.com pages for this specific journal returned login-walled redirects, so a journal-specific AI policy page could not be directly confirmed — treat as publisher default applied to this journal). Facts per Springer's public AI policy: (1) LLMs/generative AI tools cannot be listed as authors — authorship requires accountability an AI cannot bear. (2) Any use of an LLM in preparing the manuscript must be disclosed (documented in the Methods section, or a suitable alternative section if no Methods section exists, per general Springer text; a related Springer Nature journal update page phrases it as 'declared in the Introduction or Acknowledgements'). (3) AI-assisted copyediting for grammar/style/readability does NOT need to be declared. (4) AI-generated images cannot be included in publications. (5) Peer reviewers must transparently declare in their review report if they used an AI tool to help evaluate the manuscript. (6) Springer states a 'zero tolerance' stance on deliberate, non-transparent misuse of generative AI. Leniency scored 3 (moderate/conditional) because AI assistance is permitted with mandatory disclosure, not banned outright, but authorship and undisclosed use are hard-blocked -- hence gate = conditional (disclosure required, not a blanket ban or blanket allowance). |
-| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 (publisher-level Springer Nature policy; no Psychological-Record-specific AI policy page was independently accessible) |
+| **Summary** | Journal's own: LLMs and other generative AI tools may not be listed as authors; their use in preparing the manuscript must be declared in the manuscript and in the cover letter, with the tool and the purpose; small language improvements need no disclosure; the central ideas, analyses and claims must come from the human authors ([source](https://link.springer.com/journal/40732/submission-guidelines), read 2026-12-22). Publisher-wide (Springer Nature, reading of 2026-07-13): AI-generated images are not accepted |
+| **Source URL** | https://link.springer.com/journal/40732/submission-guidelines |
 
 ### Preprint Policy
 
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2780 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/40732/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,090 / GBP 2,190 / EUR 2,490 excl. tax if open access is chosen ([source](https://link.springer.com/journal/40732/how-to-publish-with-us), read 2026-12-22); USD 3,290 / GBP 2,290 / EUR 2,590 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit read for full articles. Brief Communications: at most 2,500 words, counting abstract, text, tables and figures ([source](https://link.springer.com/journal/40732/submission-guidelines), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/40732/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -270,3 +271,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,780 to USD 3,090; open access model filled; peer review type corrected; abstract limit filled; word limit filled; the journal's own AI rule added. | @Zaious (AI-assisted) |

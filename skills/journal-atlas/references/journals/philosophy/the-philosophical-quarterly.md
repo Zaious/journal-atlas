@@ -4,7 +4,8 @@
 
 # The Philosophical Quarterly
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1467-9213 |
 | **Founded** | *(pending)* |
 | **URL** | https://academic.oup.com/pq |
-| **Author / Submission Guidelines** | https://academic.oup.com/pages/for-authors/books/author-use-of-artificial-intelligence |
+| **Author / Submission Guidelines** | https://academic.oup.com/pq/pages/General_Instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +40,9 @@
 | **h-index** | 127 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.49 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 未提供可用的接受率/拒絕率數字(該欄位標示 Not available)。有一則 SciRev 評論指出:「審稿人給出非常正面的意見,但編輯仍決定拒稿(顯然只是不合她的口味)。這種情況在該刊發生過不只一次,讓我不想再幫他們審稿——如果編輯反正會推翻審稿人的建議,那審稿意義何在?」(SciRev,單一評論者觀點,非普遍結論,原文為引述其大意非逐字抄錄) | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | SciRev provides no usable acceptance/rejection rate figures (the field is marked Not available). One SciRev comment says that the referee gave very positive comments but the editor still decided to reject (apparently just not to her taste), that this had happened at the journal more than once, and that it made the commenter not want to referee for them again: if the editor will overturn the referees' advice anyway, what is the point of reviewing? (SciRev, a single commenter's view, not a general conclusion; this reports the gist, not a verbatim copy) | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [32/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [32/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(6筆評價):平均總審稿時間 3.9 個月;立即拒絕(desk reject)平均 15 天(約0.5個月)。期刊官方自述目標為「90%投稿在3個月內處理完畢」(Why Submit頁,屬期刊自我宣稱非第三方驗證)。另有 Daily Nous 留言分享個案:初次投稿約2個月拿到審稿意見,修改後再約2個月收到最終決定(單一個案,非統計數據)。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | SciRev (6 ratings): average total review time 3.9 months; immediate rejection (desk reject) averages 15 days (about 0.5 months). The journal's own stated target is that 90% of submissions are processed within 3 months (Why Submit page; the journal's self-claim, not third-party verified). There is also a case shared in a Daily Nous comment: referee comments arrived about 2 months after the first submission, and the final decision about 2 months after revision (a single case, not statistics). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Triple-anonymous (依 Why Submit 頁);期刊本身 Author Guidelines 頁描述為「anonymous/blind」— 審稿人與作者互不識對方身分,編輯直到最終決定後才知作者身分,僅 Journal Manager 例外 |
+| **Type** | Triple-anonymous (per the Why Submit page); the journal's own Author Guidelines page describes it as anonymous/blind — referees and authors do not know each other's identity, and editors learn the author's identity only after the final decision, with only the Journal Manager excepted |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 找不到 The Philosophical Quarterly 期刊專屬 AI 政策頁面；適用的是 OUP 出版社層級通用政策(非期刊客製)。事實(非逐字):Gen AI 不可列為作者、不可承擔「產出論證/科學洞見/寫作分析/下結論」等主要作者職責;若使用需在投稿時揭露並取得 OUP 書面許可,作者對內容準確性與原創性負全責。因為找不到 PQ 自己的 author guidelines 頁面提及 AI(該頁只講字數、格式、匿名審查等,未提 AI/LLM 用語),故標記為「找不到期刊專屬政策」,寬容度評分依 OUP 通用政策(偏保守,需揭露+許可)估為 2/5,信度僅 2(政策頁泛用、非期刊客製)。 |
+| **Summary** | No AI policy page specific to The Philosophical Quarterly was found; what applies is OUP's publisher-level general policy (not journal-tailored). Facts (not verbatim): Gen AI may not be listed as an author or take on primary authorship duties such as producing arguments/scientific insights, writing analysis or drawing conclusions; if used, it must be disclosed at submission and written permission obtained from OUP, and authors bear full responsibility for the accuracy and originality of the content. Because no mention of AI was found on PQ's own author guidelines page (that page covers only word count, format, anonymous review etc., with no AI/LLM wording), it is marked as no journal-specific policy found; leniency is estimated from OUP's general policy (on the conservative side, disclosure + permission required) as 2/5, and confidence is only 2 (general policy page, not journal-tailored). |
 | **Source URL** | https://academic.oup.com/pages/for-authors/books/author-use-of-artificial-intelligence |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許;作者可將 Author's Original Version(預印本)透過各管道釋出,不影響投稿資格;若接受出刊,需依 OUP Author Self-Archiving 政策更新預印本狀態與 DOI(此為 OUP 通用自存政策,PQ 自身 Author Guidelines 頁未特別著墨預印本細節,僅要求投稿內容須為原創、未曾整體或大部分已發表)
+> AI-research note (not broken down per-stage): Allowed; authors may release the Author's Original Version (preprint) through various channels without affecting eligibility to submit; if accepted for publication, the preprint's status and DOI must be updated per the OUP Author Self-Archiving policy (this is OUP's general self-archiving policy; PQ's own Author Guidelines page does not dwell on preprint details and only requires that submitted content be original and not previously published in whole or in large part)
 > Source: https://academic.oup.com/journals/pages/access_purchase/rights_and_permissions/self_archiving_policy
 
 | Stage | Allowed? | Notes |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3547 USD |
+| **Model** | Hybrid ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | GBP 3,481 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles at most 10,000 words, discussions at most 4,000, both including footnotes and references ([source](https://academic.oup.com/pq/pages/General_Instructions), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Up to 150 words, with 5 to 8 keywords ([source](https://academic.oup.com/pq/pages/General_Instructions), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -135,11 +136,11 @@
 | Philosophical Ethics and Theory | 1220 |
 | Classical Philosophy and Thought | 902 |
 | Political Philosophy and Ethics | 569 |
-| Philosophy and History of Science | 446 |
+| Philosophy of Biology and Scientific Explanation | 446 |
 | Free Will and Agency | 373 |
 | Theology and Philosophy of Evil | 333 |
 | Wittgensteinian philosophy and applications | 328 |
-| Philosophy, Science, and History | 263 |
+| Logic and Philosophy of Science | 263 |
 
 ### Orientation
 
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 涵蓋「所有哲學領域,重視具廣泛哲學興趣的作品」而非狹窄專業辯論(期刊自述)。近期(Vol.76, 2026 Issues 1-3)實際刊出主題橫跨:形上學/心靈哲學(超驗觀念論與決定論、Everettian量子力學、種族形上學)、知識論/邏輯(數學鉸鏈、嚴格有限主義、確定性原則、歸納問題)、倫理學/美學(羞恥情感、道德知覺、憤怒與行動理由、傷害的基線理論)、哲學方法論(探究態度、探究的規則與目標)。另有進行中徵稿:David K. Lewis 形上學專題(截稿2026/06/30)、不確定性哲學專題(預計2025年底出審稿結果、2026出刊)。
+**Current positioning (what the journal accepts now):** Covers all areas of philosophy, valuing work of broad philosophical interest, rather than narrow specialist debates (the journal's own statement). Topics actually published recently (Vol.76, 2026 Issues 1-3) span: metaphysics/philosophy of mind (transcendental idealism and determinism, Everettian quantum mechanics, the metaphysics of race), epistemology/logic (mathematical hinges, strict finitism, certainty principles, the problem of induction), ethics/aesthetics (the emotion of shame, moral perception, anger and reasons for action, baseline theories of harm) and philosophical methodology (inquiring attitudes, the norms and aims of inquiry). There are also ongoing calls: a metaphysics special topic on David K. Lewis (deadline 2026/06/30) and a special topic on the philosophy of uncertainty (review results expected at the end of 2025, publication in 2026).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Research articles 研究論文, Discussion pieces 討論短文(回應既有論文), Book reviews 書評(針對重要哲學著作), Special Issues 專題徵稿(如 Lewis 專題、不確定性哲學專題), Virtual Issues 主題回顧(如倫理學、關係哲學、社會哲學)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Research articles, Discussion pieces (short pieces responding to existing papers), Book reviews (of important philosophical works), Special Issues with calls for papers (e.g. the Lewis topic, the philosophy of uncertainty topic), Virtual Issues with thematic retrospectives (e.g. ethics, relational philosophy, social philosophy)
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 偏好具「重大哲學問題」廣泛意義的論述,避免過度技術性/窄眾的專業辯論;篇幅上限研究論文10,000字、討論類文章4,000字(含註腳與參考文獻)
+- **Framing requirement noted by AI research:** Prefers discussion of broad significance on major philosophical questions, avoiding overly technical/niche specialist debates; length limit 10,000 words for research papers and 4,000 words for discussion articles (including footnotes and references)
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -247,3 +248,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added. | @Zaious (AI-assisted) |

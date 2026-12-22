@@ -4,7 +4,8 @@
 
 # Philosophers' Imprint
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 1533-628X |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://www.philosophersimprint.org/ |
+| **URL** | https://journals.publishing.umich.edu/phimp/ |
 | **Author / Submission Guidelines** | https://journals.publishing.umich.edu/phimp/submissions/ (indexed text retrieved via search cache; direct fetch blocked by Anubis bot-check) |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, French ([source](https://journals.publishing.umich.edu/phimp/submissions/), read 2026-12-22; primarily English) |
@@ -42,7 +43,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | APA Journal Survey Project: overall acceptance rate 7.80%; initial-verdict breakdown 1.61% accept / 89.25% reject / 9.14% revise-and-resubmit; of R&Rs, 74.19% eventually accepted. Average reviewers per paper 1.5; 31.72% of submissions received substantive comments. Journal's own stated backlog (per submissions page text) is 'over a year.' | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | Not stated as an explicit percentage anywhere. APA Journal Survey Project data shows many rejection responses clustering at 0.1-0.7 months, consistent with a substantial desk-reject share, but the source itself does not report a computed desk-reject percentage — treat as an inference, not a confirmed figure. | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [19/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [19/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -106,6 +107,7 @@
 | **Model** | Full OA |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None required; the journal asks for a donation of USD 25 with each submission ([source](https://journals.publishing.umich.edu/phimp/site/about/), read 2026-12-22) |
 
 ---
 
@@ -133,7 +135,7 @@
 |-------|--------------|
 | Intellectual Property Law | 52 |
 | Epistemology, Ethics, and Metaphysics | 28 |
-| Philosophy and History of Science | 18 |
+| Philosophy of Biology and Scientific Explanation | 18 |
 | Political Philosophy and Ethics | 17 |
 | Philosophy and Theoretical Science | 16 |
 | Psychology of Moral and Emotional Judgment | 16 |
@@ -248,3 +250,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission fee added. | @Zaious (AI-assisted) |

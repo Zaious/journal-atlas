@@ -4,7 +4,8 @@
 
 # Postdigital Science and Education
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -63,7 +64,7 @@
 |--------|--------|
 | **Schedule** | Volume 8, issue 3 was the latest issue on 2026-11-23 (September 2026), which implies at least three issues in 2026; issues per year are not stated on the pages read (https://link.springer.com/journal/42438) |
 | **Articles per year (approx.)** | Crossref journal-article DOIs by publication year: 2021 = 77, 2022 = 102, 2023 = 57, 2024 = 84, 2025 = 82, 2026 = 116 (to 2026-11-21); 518 in total (https://api.crossref.org/journals/2524-485X/works?filter=from-pub-date:2021-01-01, retrieved 2026-11-23). The publisher page states 275 open access articles in total |
-| **Special issues?** | Yes. Open calls on https://link.springer.com/journal/42438 (2026-11-23): "The Editors' Dilemma" (ongoing), "Postdigital Learning Design for Human Flourishing in Higher Education" (deadline 15 December 2026) and "Postdigital Dialogues" (ongoing); the updates list also names a special issue on designing for literacy in a postdigital world |
+| **Special issues?** | Yes. Open calls on https://link.springer.com/journal/42438 (2026-11-23): "The Editors' Dilemma" (ongoing), "Postdigital Learning Design for Human Flourishing in Higher Education" (deadline 15 December 2026, passed) and "Postdigital Dialogues" (ongoing); the updates list also names a special issue on designing for literacy in a postdigital world |
 
 ---
 
@@ -107,7 +108,7 @@ Comment Articles and Book Reviews are not peer reviewed and go by email to the E
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ("Publishing model: Hybrid" on https://link.springer.com/journal/42438). The author chooses after acceptance; open access articles carry CC BY-NC-ND or CC BY (https://link.springer.com/journal/42438/how-to-publish-with-us, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | The publisher page states the current APC as GBP 2390, USD 3290 or EUR 2690, plus VAT or local taxes where applicable, set by the date of acceptance (https://link.springer.com/journal/42438/how-to-publish-with-us, retrieved 2026-11-23). The spine's own figure (USD 2890) differs and is superseded by the page |
+| **APC (if OA chosen)** | The publisher page states the current APC as GBP 2390, USD 3290 or EUR 2690, plus VAT or local taxes where applicable, set by the date of acceptance (https://link.springer.com/journal/42438/how-to-publish-with-us, retrieved 2026-11-23). The spine's own figure (USD 2890) differs and is superseded by the page; USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | The page says Springer Nature agreements may let institutions cover the APC and links an eligibility check; no list of institutions was read (same URL) |
 
 ---
@@ -175,7 +176,7 @@ Comment Articles and Book Reviews are not peer reviewed and go by email to the E
 - **Mandatory framing?** Yes, stated by the journal: it "explores education and research in and for the postdigital age" and is "particularly interested in the nature of postdigital being and knowledge", with a stated list of themes (postdigital rights, collaboration, labour, teaching and learning, well-being). Source: https://link.springer.com/journal/42438/aims-and-scope, retrieved 2026-11-23
 - **If yes, what kind?** The overview says the journal focuses "equally on theory and practice" and aims to build community among researchers, authors and students (https://link.springer.com/journal/42438). Research Articles are judged on "significance, originality, content, style, clarity, and relevance to Postdigital Science and Education" (submission guidelines, https://link.springer.com/journal/42438/submission-guidelines). Of 518 records, "postdigital" is in 202 titles (39.0%) (Crossref).
 - **Consequences of ignoring it**: The guidelines tell authors to discuss manuscripts with the Editor-in-Chief at any stage; no source states what happens to out-of-scope submissions. SciRev holds 1 review and none of it concerns rejection (https://scirev.org/journal/postdigital-science-and-education/).
-- **Current calls seen**: "Postdigital Learning Design for Human Flourishing in Higher Education" (open, deadline 15 December 2026), "The Editors' Dilemma" and "Postdigital Dialogues" (ongoing), and a collective-article call on English education and the postdigital turn, all on https://link.springer.com/journal/42438 (retrieved 2026-11-23).
+- **Current calls seen**: "Postdigital Learning Design for Human Flourishing in Higher Education" (deadline 15 December 2026, passed), "The Editors' Dilemma" and "Postdigital Dialogues" (ongoing), and a collective-article call on English education and the postdigital turn, all on https://link.springer.com/journal/42438 (retrieved 2026-11-23).
 
 ### Methodological Preferences
 
@@ -322,3 +323,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, transferred in 2026-07-03, retired 2026-07-05) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Corrected two notes that still said there were no first-hand reports | AI-assisted (maintainer-directed) |
 | 2026-12-18 | Removed the First-hand reports line: it records a transfer in followed by the author retiring the paper two days later, which says nothing about how this venue handles submissions (rule from 2026-12-18: a report goes in only if it informs venue choice) | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0163-4275 |
 | **ISSN (Online)** | 2153-7895 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/enviroethics |
+| **URL** | https://www.pdcnet.org/enviroethics |
 | **Author / Submission Guidelines** | https://www.pdcnet.org/enviroethics/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [128/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [128/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -124,22 +124,20 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S87438066,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 158.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Religion, Ecology, and Ethics | 423 |
-| Environmental Philosophy and Ethics | 345 |
-| Climate Change and Geoengineering | 228 |
-| Diverse Scientific and Economic Studies | 140 |
-| Human auditory perception and evaluation | 128 |
-| Earthquake and Disaster Impact Studies | 115 |
-| Geographies of human-animal interactions | 101 |
-| American Environmental and Regional History | 70 |
-| Ecocriticism and Environmental Literature | 63 |
-| Environmental and Cultural Studies in Latin America and Beyond | 60 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Environmental Philosophy and Ethics | 93 | 93 of 158 |
+| Animal Law and Welfare | 7 | 7 of 158 |
+| Political Philosophy and Ethics | 6 | 6 of 158 |
+| Religion, Ecology, and Ethics | 6 | 6 of 158 |
+| Ecocriticism and Environmental Literature | 4 | 4 of 158 |
+| Philosophical Ethics and Theory | 3 | 3 of 158 |
+| Climate Change Policy and Economics | 3 | 3 of 158 |
+| American Environmental and Regional History | 2 | 2 of 158 |
 
 ### Orientation
 
@@ -248,3 +246,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

@@ -22,7 +22,8 @@
 | **ISSN (Online)** | 1943-2836 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/ujgp20/current |
-| **Author / Submission Guidelines** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 31% (Taylor & Francis journal page) ([source](https://www.tandfonline.com/journals/ujgp20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [462/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [462/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double anonymous, by two independent referees ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 無此期刊專屬 AI 政策頁可查（tandfonline 期刊頁 403 無法直接抓取），僅能引用出版社 Taylor & Francis 集團層級通用政策：GenAI/LLM 不得列為作者或共同作者；作者需在文中揭露所用工具全名；允許用於構思發想、語言潤飾、文獻分類、輔助程式撰寫等；禁止用 AI 生成或篡改研究數據、圖表、影像。政策明確提示「部分期刊可能比集團政策更嚴格，需查該刊 Instructions for Authors」，但本刊該頁面無法存取以核實是否有加嚴條款，故 leniency 評為集團預設值、非本刊實測確認。 |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20 |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 推定允許（依 Taylor & Francis 集團通用政策：可將稿件前置版本存於非營利性 preprint 伺服器，且已告知期刊者不視為重複發表），但未找到本刊專屬頁面明確重申此政策，故為集團層級推定而非本刊實測確認。
+> AI-research note (not broken down per-stage): Presumed allowed (under Taylor & Francis's group general policy: a preliminary version of the manuscript may be kept on a non-profit preprint server, and it is not considered duplicate publication if the journal has been informed), but no journal-specific page explicitly restating this policy was found, so this is a group-level inference, not confirmed for this journal.
 > Source: https://editorresources.taylorandfrancis.com/policies/preprints/
 
 | Stage | Allowed? | Notes |
@@ -104,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select): open access optional ([source](https://agpa.org/publications/international-journal-of-group-psychotherapy/), read 2026-12-18) |
 | **APC (if OA chosen)** | Charged only if you choose open access; the journal page points to the T&F APC finder for the amount ([source](https://agpa.org/publications/international-journal-of-group-psychotherapy/), read 2026-12-18) |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +117,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | Research Articles 25 pages; Brief Reports 10 pages — third-party (Scraiber, from the official guidelines; limit stated in pages) ([source](https://scraiber.com/journals/international-journal-of-group-psychotherapy), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 125 words maximum — third-party (Articlo and Scraiber, from the official guidelines) ([source](https://www.getarticlo.com/journals/international-journal-of-group-psychotherapy), read 2026-12-18) |
+| **Abstract limit** | 125 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +151,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025年出版文章顯示：團體心理治療理論與實務模式、系統性回顧、及跨領域主題（如攻擊性/內化厭女與療癒、Mattering 概念）、特定治療方案的隨機對照試驗（如 Psychodrama 團體治療用於摳皮症的貝葉斯分析 RCT）。期刊正逢創刊75週年，強調銜接既有團體理論與當代治療模式的臨床導向文章。
+**Current positioning (what the journal accepts now):** Articles published in 2025 show: group psychotherapy theory and practice models, systematic reviews, and interdisciplinary topics (such as aggression/internalised misogyny and healing, the concept of Mattering), and randomised controlled trials of specific treatment programmes (such as a Bayesian-analysis RCT of Psychodrama group therapy for skin-picking disorder). The journal is marking its 75th anniversary and emphasises clinically oriented articles that connect established group theory with contemporary treatment models.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 原創實證研究（含RCT，如貝葉斯分析）, 個人學術敘事探討關鍵實務議題, 臨床與研究文獻的系統性回顧, 跨領域學術研究（連結教育學、社會心理學、工業組織心理學、領導學）, 書籍與影片評論
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** original empirical research (including RCTs, such as Bayesian analysis), personal scholarly narratives exploring key practice issues, systematic reviews of clinical and research literature, interdisciplinary scholarship (linking education, social psychology, industrial and organisational psychology, leadership studies), book and film reviews
 
 ---
 
@@ -167,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 強調臨床導向（clinically-focused）並需與既有團體治療理論建立連結；特別歡迎聚焦歷史上代表性不足或邊緣化族群的團體介入調適研究。
+- **Framing requirement noted by AI research:** Emphasises a clinical orientation (clinically-focused) and requires a connection with established group therapy theory; research on adapting group interventions for historically under-represented or marginalised groups is especially welcome.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -263,3 +265,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit and abstract limit (third-party), open access model, APC, time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type filled; abstract limit now cites the journal; submission fee added; submission language added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

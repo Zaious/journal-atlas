@@ -4,7 +4,8 @@
 
 # Computers in Human Behavior: Artificial Humans
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 contradicted of 6 sampled pairs (a false 'unreadable' claim, corrected), then 5 of 5 pairs from the corrected content. No first-hand human reports; not human-verified.
@@ -104,8 +105,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Gold open access: every one of the 387 OpenAlex records dated 2023-01-01 to 2026-11-23 has OpenAlex open-access status "gold" (OpenAlex works API, retrieved 2026-11-23); the DOAJ record lists the journal with open access since 2023 (https://doaj.org/api/search/journals/issn:2949-8821) |
-| **APC (if OA chosen)** | The live publisher home (read 2026-11-23) and the copy of 2025-08-25 both show a discounted APC of USD 810 excluding taxes for articles submitted by 2026-12-31, and a full APC of USD 1,620 (https://web.archive.org/web/20250825002333/https://www.sciencedirect.com/journal/computers-in-human-behavior-artificial-humans). The insights copy of 2024-06-03 showed the APC as free for submissions by 2024-12-31 against a standard fee of USD 1,500 (https://web.archive.org/web/20240603021434/https://www.sciencedirect.com/journal/computers-in-human-behavior-artificial-humans/about/insights). DOAJ lists a maximum of USD 810 and a waiver policy (https://doaj.org/api/search/journals/issn:2949-8821); the OpenAlex source record shows USD 1,540. These figures differ; the publisher's own page is given first |
+| **Model** | Full OA: gold open access: every one of the 387 OpenAlex records dated 2023-01-01 to 2026-11-23 has OpenAlex open-access status "gold" (OpenAlex works API, retrieved 2026-11-23); the DOAJ record lists the journal with open access since 2023 (https://doaj.org/api/search/journals/issn:2949-8821) |
+| **APC (if OA chosen)** | USD 1,620 / GBP 1,300 / EUR 1,480 excl. tax ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22). Discounted to USD 810 for articles submitted by 2026-12-31 (journal page, read 2026-11-23); DOAJ lists a waiver policy |
 | **Read & Publish agreements** | Blank. No list read |
 
 ---
@@ -129,24 +130,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4387287529,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 211.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics. The journal began in 2023, so "last 5 years" covers its whole life (387 records through 2026-11-23). Counts are as given by the import script's source query on 2026-11-23.
-
-| Topic | Article Count |
-|-------|--------------|
-| Social Robot Interaction and HRI | 199 |
-| AI in Service Interactions | 114 |
-| Ethics and Social Impacts of AI | 101 |
-| Artificial Intelligence in Education | 44 |
-| Human-Automation Interaction and Safety | 42 |
-| Artificial Intelligence in Healthcare and Education | 32 |
-| Innovative Human-Technology Interaction | 30 |
-| Technology Adoption and User Behaviour | 28 |
-| Digital Mental Health Interventions | 25 |
-| Speech and dialogue systems | 25 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Robot Interaction and HRI | 70 | 70 of 211 |
+| Ethics and Social Impacts of AI | 23 | 23 of 211 |
+| Human-Automation Interaction and Safety | 10 | 10 of 211 |
+| Digital Mental Health Interventions | 10 | 10 of 211 |
+| Artificial Intelligence in Education | 10 | 10 of 211 |
+| AI in Service Interactions | 8 | 8 of 211 |
+| Technology Adoption and User Behaviour | 7 | 7 of 211 |
+| Artificial Intelligence in Healthcare and Education | 6 | 6 of 211 |
+| Digital Marketing and Social Media | 4 | 4 of 211 |
+| Digital literacy in education | 4 | 4 of 211 |
 
 ### Orientation
 
@@ -274,7 +273,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - Impact factor and quartile: paywalled, not stated by policy.
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
-- SciRev: two guessed page paths for this title (https://scirev.org/journal/computers-in-human-behavior-artificial-humans/ and a variant with a trailing hyphen) returned HTTP 404, and a web search for "letpub OR scirev" with the journal title surfaced only the parent journal's SciRev page (https://scirev.org/journal/computers-in-human-behavior/), which is a different journal and is not used here.
+- SciRev: two guessed page paths for this title (the title in lower case, with and without a trailing hyphen) returned HTTP 404, and a web search for "letpub OR scirev" with the journal title surfaced only the parent journal's SciRev page (https://scirev.org/journal/computers-in-human-behavior/), which is a different journal and is not used here.
 - LetPub: the same search surfaced no LetPub page for this title; LetPub page ids are not guessable, so a direct check was not possible.
 - 小木虫 (muchong) and 知乎 (zhihu): search "小木虫 OR 知乎 Computers in Human Behavior Artificial Humans 期刊 投稿 审稿 周期 经验" returned no thread or post about this journal (only DOAJ, library records and the parent journal).
 - fabiaoji: not reached directly; no result surfaced in any search.
@@ -379,3 +378,5 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 342 artic
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 contradicted of 6 sampled pairs (a false 'unreadable' claim, corrected), then 5 of 5 pairs from the corrected content; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; dead link replaced by plain text. | @Zaious (AI-assisted) |

@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: no cost to submit or publish unless the open access option is chosen on acceptance ([guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) |
-| **APC (if OA chosen)** | Optional open access for a fee via the Sage Choice program; the current author instructions give no amount; the submission guidelines PDF gives USD 1,500 ([author instructions](https://journals.sagepub.com/author-instructions/HFS); [guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-human-factors_-sage-journals.pdf?sfvrsn=36d00aa3_9), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,640 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Subscription submission cost** | $0 |
 | **Read & Publish agreements** | Available through participating institutions |
 
@@ -268,3 +268,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

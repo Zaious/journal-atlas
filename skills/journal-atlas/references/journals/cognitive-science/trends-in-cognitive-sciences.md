@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier BV |
 | **ISSN (Print)** | 1364-6613 |
 | **ISSN (Online)** | 1879-307X |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/trends-in-cognitive-sciences |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.cell.com/trends/cognitive-sciences/authors |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S192051125 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 500 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(Not meaningfully quantifiable as a percentage — TiCS operates primarily via editorial commissioning of review/opinion essays rather than open competitive submission, per convergent community sources (科研通/LetPub/知乎); no quantitative acceptance-rate figure found)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 14.66 | 2026-12-16 |
 | **i10-index** | 2761 | 2026-12-16 |
 | **Total Works** | 4366 | 2026-12-16 |
@@ -50,17 +50,17 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
+| **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(Low-confidence community estimates only: ~4.6 weeks per SciRev, but only 2 reviews on file — very small sample; separately, 科研通/LetPub/小木虫 users describe review speed as "slow, 6-12 weeks". No publisher-verified figure.)* | |
 | **Time to acceptance (total)** | *(Low-confidence community estimate: SciRev cites a median of roughly 6-10 months from submission to acceptance, based on only 2 reviews — not independently verified.)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 862 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 163 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated special-issue call; articles are generally commissioned by the Editor ([source](https://www.cell.com/trends/cognitive-sciences/authors), read 2026-12-18) |
 
 ---
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: supports open access ([source](https://www.sciencedirect.com/journal/trends-in-cognitive-sciences), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 7,030 (excluding taxes) ([source](https://www.sciencedirect.com/journal/trends-in-cognitive-sciences), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Reviews: 4,000 words (excluding boxes, tables, figure legends, abstract, references) ([source](https://www.cell.com/trends/cognitive-sciences/authors), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Reviews: 100–120 words, without reference citations ([source](https://www.cell.com/trends/cognitive-sciences/authors), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S192051125,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 776.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural dynamics and brain function | 816 |
-| Neural and Behavioral Psychology Studies | 570 |
-| Memory and Neural Mechanisms | 489 |
-| Child and Animal Learning Development | 452 |
-| Visual perception and processing mechanisms | 436 |
-| Action Observation and Synchronization | 346 |
-| Functional Brain Connectivity Studies | 330 |
-| Diverse Scientific and Economic Studies | 318 |
-| Face Recognition and Perception | 286 |
-| Multisensory perception and integration | 214 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Neural and Behavioral Psychology Studies | 42 | 42 of 776 |
+| Visual perception and processing mechanisms | 37 | 37 of 776 |
+| Memory and Neural Mechanisms | 34 | 34 of 776 |
+| Neural dynamics and brain function | 28 | 28 of 776 |
+| Child and Animal Learning Development | 28 | 28 of 776 |
+| Philosophy and Theoretical Science | 27 | 27 of 776 |
+| Decision-Making and Behavioral Economics | 22 | 22 of 776 |
+| Memory Processes and Influences | 21 | 21 of 776 |
+| Functional Brain Connectivity Studies | 19 | 19 of 776 |
+| Social and Intergroup Psychology | 18 | 18 of 776 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -198,6 +198,8 @@
 | BDSM / Sex tech | *(pending)* | |
 
 ### Practical Concerns
+
+**What can be submitted:** articles are generally commissioned by the editor; authors may suggest an article with a presubmission inquiry ([source](https://www.cell.com/trends/cognitive-sciences/authors), read 2026-12-19).
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
@@ -272,3 +274,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: a line on what the journal takes now added. | @Zaious (AI-assisted) |

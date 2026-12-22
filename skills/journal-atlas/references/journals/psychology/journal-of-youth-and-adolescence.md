@@ -4,7 +4,8 @@
 
 # Journal of Youth and Adolescence
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -39,9 +40,9 @@
 | **h-index** | 263 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 4.41 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 官方未公開接受率/拒絕率數字(SciRev 標註 n/a)。編輯有裁量權決定稿件是否送外審(即存在桌拒機制),但無具體百分比公開。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | No official acceptance/rejection rate figure is published (SciRev shows n/a). Editors have discretion over whether a manuscript is sent for external review (i.e. a desk rejection mechanism exists), but no specific percentage is public. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [39/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [39/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(6筆評論,樣本量小): 平均總審查時間 1.1 個月、平均 2.0 輪審查、第一輪審查耗時 0.9 個月;另有審稿人回報「即刻拒稿」耗時約1天。但知乎文章(zhuanlan.zhihu.com/p/623476909,標題提及「初次審核僅1天」)因 403 無法直接驗證內容細節,僅採用其標題作為旁證,未計入正式數字。另有中國研究者社群(知乎 p/565113167, p/564356961 心理學/精神病學 SSCI 期刊彙整文)提及「審稿週期約 2-4 個月」,與 SciRev 之 1.1 個月存在落差,可能反映不同稿件命運(桌拒 vs 進入外審)分布不同。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | SciRev (6 reviews, small sample): average total review time 1.1 months, average 2.0 review rounds, first review round took 0.9 months; some reviewers also report that an "immediate rejection" took about 1 day. However, a 知乎 article (zhuanlan.zhihu.com/p/623476909, whose title mentions "初次審核僅1天" (initial review only 1 day)) returned 403, so its content details could not be verified directly; only its title is used as corroboration and it is not counted in the formal figures. In addition, Chinese researcher communities (知乎 p/565113167, p/564356961, compilation posts on psychology/psychiatry SSCI journals) mention a "審稿週期約 2-4 個月" (review cycle of about 2-4 months), which differs from SciRev's 1.1 months and may reflect a different distribution of manuscript fates (desk rejection vs going to external review). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind (雙盲審查) |
+| **Type** | double-blind |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 無 JYA 專屬 AI 政策頁,套用 Springer Nature 通用政策:LLM/生成式AI不得列名作者(無法承擔究責);寫作中使用LLM須在 Methods 或對應段落揭露(單純 AI 輔助潤稿例外,可不揭露於正文但須告知於 cover letter);投稿系統/審稿人不得將稿件上傳至生成式AI工具;生成式AI產出的圖像不得用於出版品。屬於'有條件允許+強制揭露'而非全面禁止,但也非開放歡迎,故 leniency 定為 2(偏嚴,允許輔助性使用但門檻高、揭露義務重)。未找到 JYA 期刊層級的加嚴或放寬版本,判定為純套用出版社預設政策。 |
+| **Summary** | No JYA-specific AI policy page; the Springer Nature generic policy is applied: LLMs/generative AI may not be listed as authors (cannot bear accountability); use of LLMs in writing must be disclosed in Methods or a corresponding section (simple AI-assisted copy editing is an exception, which need not be disclosed in the body but must be stated in the cover letter); the submission system/reviewers must not upload manuscripts to generative AI tools; images produced by generative AI may not be used in publications. It is "conditionally allowed + mandatory disclosure" rather than a total ban, but not openly welcoming either, so leniency is set at 2 (on the strict side; assistive use allowed but with a high threshold and heavy disclosure duties). No stricter or looser journal-level version for JYA was found; judged to be purely the publisher's default policy. |
 | **Source URL** | https://www.springernature.com/gp/policies/editorial-policies |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許 (Springer Nature 通用政策鼓勵 preprint 分享,支援引用與開放授權;未見 JYA 專屬限制條款)
+> AI-research note (not broken down per-stage): Allowed (the Springer Nature generic policy encourages preprint sharing and supports citation and open licensing; no JYA-specific restrictive clause seen)
 > Source: https://www.springernature.com/gp/policies/editorial-policies
 
 | Stage | Allowed? | Notes |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3690 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10964/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,990 / GBP 2,690 / EUR 3,090 excl. tax if open access is chosen ([source](https://link.springer.com/journal/10964/how-to-publish-with-us), read 2026-12-22); USD 4,190 / GBP 2,890 / EUR 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以量化、縱貫式(longitudinal/multi-wave/daily-diary)、跨文化比較、身分認同、心理健康(孤獨感/內化症狀)、家庭與同儕影響、正向青少年發展(positive youth development)、風險行為等主題的實證研究為主流,2025-2026 近期文章多為多波次追蹤設計與組間/組內(between-/within-person)分析。
+**Current positioning (what the journal accepts now):** Mainly empirical research that is quantitative, longitudinal (longitudinal/multi-wave/daily-diary) and cross-culturally comparative, on topics such as identity, mental health (loneliness/internalising symptoms), family and peer influence, positive youth development and risk behaviour; recent 2025-2026 articles are mostly multi-wave follow-up designs and between-/within-person analyses.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 量化分析 (quantitative analyses), 理論性論文 (theoretical papers), 系統性回顧/整合文獻 (comprehensive review articles), 縱貫/多波次追蹤設計 (longitudinal, multi-wave, daily-diary), 跨文化/跨群體比較研究
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative analyses, theoretical papers, comprehensive review articles, longitudinal, multi-wave, daily-diary designs, cross-cultural/cross-group comparison research
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 手稿須明確處理其發現對社會如何正式(法律/政策/規範)或非正式(家長/同儕/社會制度)回應青少年期的意涵(policy/practice implications),即使研究設計本身未以政策為導向。
+- **Framing requirement noted by AI research:** Manuscripts must explicitly address what their findings imply for how society responds to adolescence, formally (law/policy/norms) or informally (parents/peers/social institutions) (policy/practice implications), even if the research design itself is not policy-oriented.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -263,3 +264,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,690 to USD 3,990; open access model filled. | @Zaious (AI-assisted) |

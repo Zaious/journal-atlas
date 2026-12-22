@@ -4,7 +4,8 @@
 
 # IEEE Transactions on Robotics
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1941-0468 |
 | **Founded** | *(pending)* |
 | **URL** | https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8860 |
-| **Author / Submission Guidelines** | https://www.ieee-ras.org/publications/guidelines-for-generative-ai-usage/ |
+| **Author / Submission Guidelines** | https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +40,9 @@
 | **h-index** | 257 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 7.53 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 未提供接受率數字(n/a)。LetPub 中文頁面以質性描述『較易』形容錄取,但未附數據來源方法論,可信度低,與小木虫『錄取難度高』的說法互相矛盾,故不採信任一方為定論,僅並陳。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | SciRev provides no acceptance rate figure (n/a). The LetPub Chinese page describes acceptance qualitatively as "较易" (fairly easy), but gives no data source or methodology, has low credibility, and contradicts the 小木虫 statement "录取难度高" (acceptance is difficult), so neither is taken as conclusive; both are only shown. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [32/758] (计算机科学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [32/758] (Computer Science); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 官方資料分歧:SciRev(4 筆評論)顯示第一輪平均 2.7 個月、總處理時間(至接受)平均 5.3 個月、平均 1.8 輪審查;最近一筆個案為第一輪 9.8 週(結果 accepted, 評為 excellent)。LetPub 中國作者統計顯示平均審稿週期 6.0 個月。小木虫論壇使用者(cuiminyue, 2000+ 篇經驗發文)稱『審稿速度比同類期刊快,但錄取難度高』,未給出具體數字。兩來源量級相近(約 3-6 個月),但樣本數極小(SciRev 僅 4 筆),應視為粗略區間而非精確值。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 5.3 months in total (SciRev). Detail: Official data diverge: SciRev (4 reviews) shows a first round averaging 2.7 months, total handling time (to acceptance) averaging 5.3 months, and an average of 1.8 review rounds; the most recent case had a first round of 9.8 weeks (result accepted, rated excellent). LetPub statistics from Chinese authors show an average review cycle of 6.0 months. A 小木虫 forum user (cuiminyue, 2000+ experience posts) says "审稿速度比同类期刊快,但录取难度高" (review is faster than at comparable journals, but acceptance is difficult), without giving specific figures. The two sources are of similar magnitude (about 3-6 months), but the sample is very small (only 4 on SciRev), so this should be treated as a rough range rather than a precise value. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous (雙盲) — IEEE RAS 於 2025-02-01 起對所有 fully-sponsored 期刊(含 T-RO)實施;投稿 PDF 須移除作者資訊,審稿人與作者互不知悉身分。 |
+| **Type** | Double-anonymous (double-blind); IEEE RAS has applied this to all fully-sponsored journals (including T-RO) since 2025-02-01; author information must be removed from the submission PDF, and reviewers and authors do not know each other's identity. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,15 +81,15 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes ([source](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/), read 2026-12-22) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | IEEE/IEEE-RAS 政策(全體 IEEE 期刊通用,T-RO 官方 Information for Authors 頁面確認適用):允許使用生成式 AI 協助寫作/圖表/程式碼,但須在 Acknowledgment 揭露所用 AI 系統名稱與使用範圍;單純文法潤飾/編輯可免揭露(仍建議揭露)。禁止:AI 列名為作者、用 AI 捏造/竄改數據或圖表、審稿人用公開 AI 平台處理在審稿件內容(嚴重違反保密,IEEE RAS 出版倫理委員會會查處)。作者對 AI 產出內容仍負全責(比照 COPE 立場)。 |
-| **Source URL** | https://www.ieee-ras.org/publications/guidelines-for-generative-ai-usage/ |
+| **Summary** | The journal's page says the Editorial Board rejects, without review, articles with an insufficient contribution by the authors because of the use of AI tools ([source](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/), read 2026-12-22). IEEE/IEEE-RAS policy (common to all IEEE journals, confirmed as applicable by the official T-RO Information for Authors page): use of generative AI to assist writing/figures/code is allowed, but the name of the AI system and the scope of use must be disclosed in the Acknowledgment; pure grammar polishing/editing may go undisclosed (disclosure still recommended). Prohibited: listing AI as an author, using AI to fabricate/falsify data or figures, and reviewers processing manuscripts under review on public AI platforms (a serious breach of confidentiality that the IEEE RAS publication ethics committee will investigate and act on). Authors remain fully responsible for AI output (in line with the COPE position). |
+| **Source URL** | https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/ ; https://www.ieee-ras.org/publications/guidelines-for-generative-ai-usage/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。作者可將 preprint 放在個人網站、任職機構伺服器,或 arXiv/TechRxiv 等 IEEE 認可之非營利 preprint server。一旦論文被接受,須以接受版本(含版權聲明)取代原 preprint。
+> AI-research note (not broken down per-stage): Allowed. Authors may place a preprint on a personal website, their institution's server, or an IEEE-recognised not-for-profit preprint server such as arXiv/TechRxiv. Once the paper is accepted, the original preprint must be replaced with the accepted version (including the copyright notice).
 > Source: https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/
 
 | Stage | Allowed? | Notes |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Limit in pages: a first submission should be at most 18 pages ([source](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025-2026 年實際刊出的主題涵蓋:連續體機器人(continuum robots)狀態估計、纜索驅動並聯機器人(cable-driven parallel robots)線上重構、機器人學習/多模態示範的生成式模型綜述(deep generative models for robot learning)、輪椅使用者意圖之擴散模型估計、雷射-視覺輻射場重建(LiDAR-visual radiance field / NeRF-類)、仿生緩衝關節設計、拋擲動力學建模、可微分物理挖掘機器人、下肢義肢雙層優化控制、仿生視覺伺服框架、可微分軌跡優化策略、模組化多旋翼系統。整體呈現「理論+演算法+實驗驗證」並重,深度學習/可微分方法與傳統機構/控制理論並存。
+**Current positioning (what the journal accepts now):** Topics actually published in 2025-2026 include: state estimation for continuum robots, online reconfiguration of cable-driven parallel robots, a survey of generative models for robot learning/multimodal demonstrations (deep generative models for robot learning), diffusion-model estimation of wheelchair users' intent, LiDAR-visual radiance field reconstruction (LiDAR-visual radiance field / NeRF-type), bio-inspired cushioning joint design, throwing dynamics modelling, differentiable-physics excavation robots, bilevel optimisation control of lower-limb prostheses, a bio-inspired visual servoing framework, differentiable trajectory optimisation strategies, and modular multirotor systems. Overall it gives equal weight to "theory+algorithms+experimental validation", with deep learning/differentiable methods alongside traditional mechanism/control theory.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** learning-based control / imitation learning, diffusion / generative models for robot learning, SLAM 與視覺-光達融合建圖 (radiance field reconstruction), cable-driven / continuum / soft robotics 機構設計與建模, legged & wheeled mobility, human-robot interaction, 義肢與穿戴式機器人控制 (wearable robotics, prosthesis control), visual servoing, 多機器人/模組化系統設計
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** learning-based control / imitation learning, diffusion / generative models for robot learning, SLAM and visual-LiDAR fusion mapping (radiance field reconstruction), mechanism design and modelling of cable-driven / continuum / soft robotics, legged & wheeled mobility, human-robot interaction, control of prosthetic and wearable robots (wearable robotics, prosthesis control), visual servoing, multi-robot/modular system design
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 官方 Scope 明確要求:須為 robotics 領域之 major advance(重大進展),接受 theory、design、實驗研究、分析、演算法、整合與應用案例之任意組合;純軟體/演算法論文若無機器人硬體或具體機器人應用情境,較不符合此刊定位。
+- **Framing requirement noted by AI research:** The official Scope explicitly requires: the work must be a major advance in the robotics field, and any combination of theory, design, experimental studies, analysis, algorithms, integration and application case studies is accepted; purely software/algorithm papers without robot hardware or a concrete robot application setting fit this journal's positioning less well.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +188,7 @@
 
 ### Reviewer Pool Characteristics
 
-SciRev 顯示審稿報告品質評分 4.5/5.0、審稿意見難度評分 4.0/5.0(偏難)、整體稿件處理評分 4.0/5.0,平均每篇收到 2.8 份審稿報告。小木虫使用者評論指出該刊要求嚴謹、審稿人常要求大量補充實驗與理論證明(未附原文引用,屬使用者摘述)。
+SciRev shows a review report quality rating of 4.5/5.0, review comment difficulty rating of 4.0/5.0 (on the hard side), and overall manuscript handling rating of 4.0/5.0, with an average of 2.8 review reports received per paper. 小木虫 user comments note that the journal's requirements are rigorous and reviewers often ask for extensive additional experiments and theoretical proofs (no original quotation attached; this is a user's summary).
 
 ### Sensitive Topics
 
@@ -261,3 +262,6 @@ SciRev 顯示審稿報告品質評分 4.5/5.0、審稿意見難度評分 4.0/5.0
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own AI rule added; word limit added. | @Zaious (AI-assisted) |

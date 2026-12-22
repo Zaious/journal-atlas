@@ -4,7 +4,8 @@
 
 # International Journal of Environmental Research and Public Health (IJERPH)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 1660-4601 |
 | **ISSN (Online)** | 1661-7827 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.mdpi.com/journal/ijerph/ |
+| **URL** | https://www.mdpi.com/journal/ijerph |
 | **Author / Submission Guidelines** | https://www.mdpi.com/about/announcements/5687 (via cross-source summary; direct fetch 403'd) and https://libguides.iou.edu.gm/c.php?g=1482669&p=11059956 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (standard MDPI external peer review, minimum two independent reviewers per manuscript); could not directly confirm IJERPH-specific wording since mdpi.com/journal/ijerph/about and /ethics returned HTTP 403 on fetch - inferred from general MDPI peer-review process description surfaced via WebSearch, not read first-hand on an IJERPH-specific page. |
+| **Type** | Single anonymized: reviewers know who the authors are ([source](https://www.mdpi.com/journal/ijerph/instructions), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | 2707 USD |
+| **Model** | Full OA ([source](https://www.mdpi.com/journal/ijerph/apc), read 2026-12-22) |
+| **APC (if OA chosen)** | CHF 2,500 excl. tax ([source](https://www.mdpi.com/journal/ijerph/apc), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -265,3 +266,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,707 to CHF 2,500; open access model sourced; peer review type checked and sourced. | @Zaious (AI-assisted) |

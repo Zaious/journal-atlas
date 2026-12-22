@@ -4,7 +4,8 @@
 
 # Minerva
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; wording slips corrected afterwards. No first-hand human reports; not human-verified.
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (home page: "Publishing model: Hybrid"; https://link.springer.com/journal/11024); the home page counts 232 open access articles |
-| **APC (if OA chosen)** | GBP 2390, USD 3290 or EUR 2690, plus taxes where they apply, set at the date of acceptance (https://link.springer.com/journal/11024/how-to-publish-with-us, retrieved 2026-11-23). Authors may instead choose the subscription route at no charge |
+| **APC (if OA chosen)** | GBP 2390, USD 3290 or EUR 2690, plus taxes where they apply, set at the date of acceptance (https://link.springer.com/journal/11024/how-to-publish-with-us, retrieved 2026-11-23). Authors may instead choose the subscription route at no charge; USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Gold OA offered?** | Yes (page above) |
 | **Read & Publish agreements** | Springer Nature offers institutional agreements that can cover the charge; whether a given institution is covered is checked through the page's institution selector (same page) |
 
@@ -340,3 +341,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; wording slips corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

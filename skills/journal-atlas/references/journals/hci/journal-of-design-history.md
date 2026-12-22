@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: a standard licence or an open access licence ([source](https://academic.oup.com/JDH/pages/General_Instructions), read 2026-12-18) |
-| **APC (if OA chosen)** | GBP 2,741 — third-party (OpenAlex figure via JournalCompass); OUP's journal pages state no amount ([source](https://journalcompass.com/en/journals/journal-of-design-history-09524649.html), read 2026-12-18) |
+| **APC (if OA chosen)** | GBP 2,993 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S191448683,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 156.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Fashion and Cultural Textiles | 585 |
-| Crafts, Textile, and Design | 389 |
-| Art, Politics, and Modernism | 338 |
-| Architecture, Design, and Social History | 284 |
-| Cultural Industries and Urban Development | 279 |
-| Historical Art and Culture Studies | 149 |
-| Architecture, Modernity, and Design | 142 |
-| Visual Culture and Art Theory | 122 |
-| Art History and Market Analysis | 91 |
-| Human auditory perception and evaluation | 79 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Architecture, Modernity, and Design | 42 | 42 of 156 |
+| Architecture, Design, and Social History | 19 | 19 of 156 |
+| Fashion and Cultural Textiles | 17 | 17 of 156 |
+| Graphic Design and Typography | 10 | 10 of 156 |
+| Crafts, Textile, and Design | 8 | 8 of 156 |
+| Business History, Advertising and Commercial Ephemera | 6 | 6 of 156 |
+| Japanese History and Culture | 5 | 5 of 156 |
+| Religious Studies and Spiritual Practices | 5 | 5 of 156 |
+| Art, Technology, and Culture | 3 | 3 of 156 |
+| Libraries and Information Services | 3 | 3 of 156 |
 
 ### Orientation
 
@@ -260,3 +260,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from HCI magazine + design-research family conventions (IEEE Pervasive / Interactions / Design Studies / Design Issues norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

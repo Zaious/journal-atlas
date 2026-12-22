@@ -4,7 +4,8 @@
 
 # Journal of the American Psychoanalytic Association (JAPA)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,8 +22,8 @@
 | **ISSN (Print)** | 0003-0651 |
 | **ISSN (Online)** | 1941-2460 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.sagepub.com/home/apa |
-| **Author / Submission Guidelines** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **URL** | https://journals.sagepub.com/home/apa |
+| **Author / Submission Guidelines** | https://journals.sagepub.com/author-instructions/APA |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +40,9 @@
 | **h-index** | 111 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.24 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Editors state they 'strive to come to a decision about a manuscript within twelve weeks of submission' but note full peer review may extend beyond that window; reviewers are given roughly 6 weeks to complete review. These are publisher-stated targets, not first-hand author-reported outcomes. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 56.5% (no year stated) ([source](https://journals.sagepub.com/description/APA), read 2026-12-22). Other notes: Editors state they 'strive to come to a decision about a manuscript within twelve weeks of submission' but note full peer review may extend beyond that window; reviewers are given roughly 6 weeks to complete review. These are publisher-stated targets, not first-hand author-reported outcomes. | 2026-12-22 (rate); AI research (other notes) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [108/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [108/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (double-blind), 3+ reviewers per manuscript |
+| **Type** | Double-anonymized (double-blind), 3+ reviewers per manuscript ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | 未找到 JAPA 期刊專屬 AI 政策頁面；僅能引用出版商 SAGE 的通用 AI 政策(適用於旗下所有期刊,除非該刊另有聲明)。SAGE 區分「輔助型 AI」(文法/語言潤飾,免揭露) 與「生成型 AI」(產生內容、影響方法論/分析/結論者,投稿時須揭露);不允許 AI 掛名作者、不允許 AI 從事同儕審查工作、禁止用 AI 生成造假數據或引用。中等寬容度 (3/5):允許用途廣泛但要求揭露且明確列出禁止用途,非全面禁止亦非完全開放。JAPA 期刊自身的 Submission Guidelines PDF (sagepub.com/docs/...) 未包含期刊專屬 AI 政策文字,故本欄位是出版商層級推定,非期刊專屬一手來源。 |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: a bar on AI-written text, not a permission rule |
+| **Leniency (1-5)** | 2 |
+| **Summary** | Journal's own: AI must not generate text or other content that needs original, creative, analytical or critical thought, and the journal does not publish AI-generated content, though it may invite authors to resubmit that part in their own words; LLMs may be used solely to improve the readability and language of text that the author has already written; tools that take ownership of the material are prohibited; authors must disclose whether and how AI was used, and attest to these rules on submission; AI cannot be an author ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22) |
+| **Source URL** | https://journals.sagepub.com/author-instructions/APA |
 
 ### Preprint Policy
 
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original Papers: not more than 11,000 words ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Original Papers: one paragraph, not more than 200 words ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -236,7 +237,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Text written by AI: LLMs may only improve the language of text the author has already written ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22)
 
 ### Soft Tax
 
@@ -263,3 +264,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; abstract limit filled; peer review type checked and sourced; word limit filled; the journal's own AI rule added; acceptance rate added. | @Zaious (AI-assisted) |

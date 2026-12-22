@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1369-4154 |
 | **ISSN (Online)** | 2044-2394 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/action/displayJournal?jid=KRV |
-| **Author / Submission Guidelines** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **URL** | https://www.cambridge.org/core/journals/kantian-review |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/kantian-review/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.cambridge.org/core/journals/kantian-review/information/author-instructions/preparing-your-materials), read 2026-12-18) |
 | **Editorial Board Location** | *(pending)* |
@@ -42,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 66.67% — third-party (APA Journal Survey, author reports, n=3) ([source](https://apasurvey.philx.org/?direction=desc&minimum_survey_count=1&order=average_editor_experience&page=2), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [55/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [55/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -89,12 +89,12 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): Yes (publisher-wide Cambridge policy) — 允許在任何時間、以任何授權方式於任何線上典藏庫分享投稿前版本(preprint),張貼 preprint 不算「重複發表」,不影響投稿 Kantian Review 資格;未見 Kantian Review 專屬額外限制頁面。
+> AI-research note (not broken down per-stage): Yes (publisher-wide Cambridge policy) — the pre-submission version (preprint) may be shared at any time, under any licence, in any online repository; posting a preprint does not count as duplicate publication and does not affect eligibility to submit to Kantian Review; no additional restriction page specific to Kantian Review was seen.
 > Source: https://www.cambridge.org/core/services/open-research/preprint-policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Publisher policy applies | Authors are sent to the Cambridge University Press preprint policy ([source](https://www.cambridge.org/core/journals/kantian-review/information/journal-policies/publishing-ethics), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -150,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2026年3月最新一期(Vol. 31, Issue 1)實際收錄主題涵蓋:康德真理概念、超驗論證的邏輯結構、永久和平與道德哲學、道德範例如何運作、康德的臆測式歷史方法論、想像力與審美判斷的自發性、康德「心」(heart)概念的發展、康德對因紐特人老年自殺習俗的倫理立場分析,另有 Jürgen Habermas 紀念文與 NAKS Wilfrid Sellars 青年學者獎得獎論文。可見期刊持續接受純文本詮釋型論文,也接受將康德文本連結到當代倫理/政治/生死議題(如因紐特案例)的應用型論文。
+**Current positioning (what the journal accepts now):** Topics actually included in the latest issue, March 2026 (Vol. 31, Issue 1), cover: Kant's concept of truth, the logical structure of transcendental arguments, perpetual peace and moral philosophy, how moral examples work, Kant's methodology of conjectural history, imagination and the spontaneity of aesthetic judgement, the development of Kant's concept of the heart, and an analysis of Kant's ethical position on the Inuit custom of suicide in old age, plus a memorial piece for Jürgen Habermas and the winning paper of the NAKS Wilfrid Sellars prize for young scholars. This shows that the journal continues to accept purely textual interpretive papers and also applied papers connecting Kant's texts to contemporary ethical/political/life-and-death questions (such as the Inuit case).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 康德文本的原創詮釋(textual/exegetical), 康德思想史脈絡與發展研究(historical-developmental), 當代哲學辯論中對康德立場的系統性重構與辯護/批判(systematic engagement), 跨領域應用(如康德倫理學應用於生死議題、AI等當代案例), Author Meets Critic 形式的書評對談, Review Article 長篇書評
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** original textual/exegetical interpretation of Kant, historical-developmental research on the context and development of Kant's thought, systematic engagement that reconstructs and defends/criticises Kant's positions in contemporary philosophical debates, cross-field applications (e.g. applying Kantian ethics to life-and-death questions, AI and other contemporary cases), Author Meets Critic book discussions, long Review Article book reviews
 
 ---
 
@@ -168,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 文章需明確扣連康德文本、其歷史脈絡,或康德思想對當代哲學辯論的影響——不接受泛哲學投稿,必須是「Kant-centred」的論證框架。字數規定 6,000–10,000 字(含註釋與參考文獻),摘要 100 字。
+- **Framing requirement noted by AI research:** Articles need to connect clearly to Kant's texts, their historical context, or the influence of Kant's thought on contemporary philosophical debates; general philosophy submissions are not accepted, and the argument must be framed as Kant-centred. Word limit 6,000–10,000 words (including notes and references), abstract 100 words.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -249,3 +249,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, time to first decision, acceptance rate (third-party), AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Preprint rule added. | @Zaious (AI-assisted) |

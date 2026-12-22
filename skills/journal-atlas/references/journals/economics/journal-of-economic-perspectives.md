@@ -4,7 +4,8 @@
 
 # Journal of Economic Perspectives
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; counting-flag statement corrected afterwards. No first-hand human reports; not human-verified.
@@ -128,22 +129,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23. The counts below are OpenAlex topic assignments (one work can carry several topics), so they can exceed the number of works; the same source has 282 works dated 2021-2026 (https://api.openalex.org/works?filter=primary_location.source.id:S72880728,publication_year:2021-2026). Do not read them as article counts.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S72880728,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 217.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Topic assignments (OpenAlex) |
-|-------|--------------|
-| Economic Theory and Policy | 252 |
-| Monetary Policy and Economic Impact | 244 |
-| Economic Theory and Institutions | 226 |
-| Labor market dynamics and wage inequality | 192 |
-| Economic theories and models | 130 |
-| Economic Growth and Productivity | 129 |
-| Economic and Fiscal Studies | 118 |
-| Merger and Competition Analysis | 109 |
-| Decision-Making and Behavioral Economics | 104 |
-| Global trade and economics | 103 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Labor market dynamics and wage inequality | 14 | 14 of 217 |
+| Monetary Policy and Economic Impact | 12 | 12 of 217 |
+| Economic and Fiscal Studies | 7 | 7 of 217 |
+| Economic Growth and Productivity | 6 | 6 of 217 |
+| Advanced Causal Inference Techniques | 6 | 6 of 217 |
+| Migration and Labor Dynamics | 5 | 5 of 217 |
+| Income, Poverty, and Inequality | 5 | 5 of 217 |
+| Gender, Labor, and Family Dynamics | 5 | 5 of 217 |
+| Global trade and economics | 4 | 4 of 217 |
+| Health disparities and outcomes | 4 | 4 of 217 |
 
 ### Orientation
 
@@ -360,3 +361,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (2026 Report of the Editor: page and article counts, no acceptance or timing figure) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

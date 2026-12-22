@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Massachusetts Medical Society |
 | **ISSN (Print)** | 0028-4793 |
 | **ISSN (Online)** | 1533-4406 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.nejm.org/ |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.nejm.org/author-center/new-manuscripts |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S62468778 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 1594 | 2026-12-16 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 5% of original research submissions are published ([source](https://www.nejm.org/about-nejm/about-nejm), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 31.40 | 2026-12-16 |
 | **i10-index** | 44668 | 2026-12-16 |
 | **Total Works** | 191441 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Rapid Review track: an initial decision typically within two weeks; no overall figure stated ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 38049 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 1,067 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call found ([source](https://www.nejm.org/), read 2026-12-19) |
 
 ---
@@ -71,29 +71,29 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | At least two peer reviewers per submission; most published research manuscripts undergo at least one statistical review; anonymity not stated on the journal's pages ([source](https://www.nejm.org/media-center/publication-process), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
-| **Summary** | Authors must disclose at submission whether AI-assisted technologies were used to produce the work (ICMJE policy adopted by NEJM); AI tools cannot be authors ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
-| **Source URL** | https://www.nejm.org/about-nejm/editorial-policies |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
+| **Leniency (1-5)** | 3 |
+| **Summary** | Journal's own: generative AI may not create, alter, add, remove or fabricate visual content within scientific or medical images ([source](https://www.nejm.org/author-center/new-manuscripts), read 2026-12-22). Authors must disclose at submission whether AI-assisted technologies were used to produce the work; AI tools cannot be authors ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
+| **Source URL** | https://www.nejm.org/author-center/new-manuscripts |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | Yes ([source](https://www.nejm.org/author-center/new-manuscripts), read 2026-12-22) | On a nonprofit preprint server |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Subscription; articles of global and public health importance are free to all readers on publication ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
 | **APC (if OA chosen)** | None: NEJM does not charge authors any submission or publication fees ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Original Articles, Brief Reports, Special Articles, Reviews, Perspectives, Editorials |
 | **Word limit** | Original Article: at most 2,700 words, introduction through conclusion or discussion ([source](https://www.nejm.org/author-center/article-types), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words, four labelled paragraphs (Background, Methods, Results, Conclusions) ([source](https://www.nejm.org/author-center/new-manuscripts), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S62468778,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 3,610.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Diverse Scientific and Economic Studies | 9485 |
-| Human auditory perception and evaluation | 8261 |
-| Medical History and Innovations | 5810 |
-| Legal Cases and Commentary | 4952 |
-| Legal case studies and regulations | 4813 |
-| History of Medical Practice | 4545 |
-| Medical Imaging and Pathology Studies | 4092 |
-| Healthcare Policy and Management | 3936 |
-| Health and Medical Research Impacts | 3917 |
-| Health and Conflict Studies | 2662 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| SARS-CoV-2 and COVID-19 Research | 189 | 189 of 3610 |
+| Healthcare Policy and Management | 79 | 79 of 3610 |
+| Medical Case Reports and Studies | 68 | 68 of 3610 |
+| Pharmaceutical Economics and Policy | 37 | 37 of 3610 |
+| Vaccine Coverage and Hesitancy | 32 | 32 of 3610 |
+| COVID-19 Clinical Research Studies | 31 | 31 of 3610 |
+| Diversity and Career in Medicine | 30 | 30 of 3610 |
+| Reproductive Health and Contraception | 29 | 29 of 3610 |
+| Opioid Use Disorder Treatment | 28 | 28 of 3610 |
+| CAR-T cell therapy research | 28 | 28 of 3610 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -230,3 +230,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule filled; the journal's own AI rule added. | @Zaious (AI-assisted) |

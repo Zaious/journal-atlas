@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:2056-3051), retrieved 2026-12-22).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2764570952,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 800.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Social Media and Politics | 657 |
-| Media and Digital Communication | 418 |
-| Misinformation and Its Impacts | 300 |
-| Gender, Feminism, and Media | 278 |
-| News Media Framing and Political Communication | 153 |
-| Impact of Technology on Adolescents | 135 |
-| Ethics and Social Impacts of AI | 114 |
-| Communication and COVID-19 Impact | 97 |
-| Privacy, Security, and Data Protection | 90 |
-| Populism, Right-Wing Movements | 90 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social Media and Politics | 171 | 171 of 800 |
+| Misinformation and Its Impacts | 82 | 82 of 800 |
+| Gender, Feminism, and Media | 64 | 64 of 800 |
+| Media and Digital Communication | 40 | 40 of 800 |
+| Impact of Technology on Adolescents | 33 | 33 of 800 |
+| News Media Framing and Political Communication | 25 | 25 of 800 |
+| Digital Economy and Work Transformation | 23 | 23 of 800 |
+| Populism, Right-Wing Movements | 20 | 20 of 800 |
+| Hate Speech and Cyberbullying Detection | 19 | 19 of 800 |
+| Ethics and Social Impacts of AI | 18 | 18 of 800 |
 
 ### Orientation
 
@@ -224,3 +224,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -95,8 +95,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Full OA (ACM) ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide rate, read on the UMAP 2027 page; this conference's own page gives no 2027 figure yet |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -270,3 +270,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

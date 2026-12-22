@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Nature Portfolio |
 | **ISSN (Print)** | 0028-0836 |
 | **ISSN (Online)** | 1476-4687 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.nature.com/nature/ |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.nature.com/nature/for-authors |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S137773608 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 1984 | 2026-12-16 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 21.58 | 2026-12-15 |
 | **i10-index** | 117700 | 2026-12-16 |
 | **Total Works** | 449099 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 8 days (median, submission to first editorial decision, 2025) ([source](https://www.nature.com/nature/journal-impact), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 89694 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 4,223 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No collection marked open for submissions; the collections page lists published collections ([source](https://www.nature.com/nature/collections), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Reviewers anonymous: identities of reviewers are not released; manuscripts are typically sent to two or three reviewers (Nature Portfolio-wide policy) ([source](https://www.nature.com/nature-portfolio/editorial-policies/peer-review), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Nature Portfolio-wide policy: AI is treated as a supporting technology; scholarly judgement, accountability and responsibility always remain human ([source](https://www.nature.com/nature-portfolio/editorial-policies/ai), read 2026-12-19) |
 | **Source URL** | https://www.nature.com/nature-portfolio/editorial-policies/ai |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: primary research articles are published through the traditional subscription model or gold open access ([source](https://www.nature.com/nature/for-authors/publishing-options), read 2026-12-19) |
 | **APC (if OA chosen)** | £9,390 / $12,850 / €10,850 for gold open access (no year stated); no fee on the subscription route ([source](https://www.nature.com/nature/for-authors/publishing-options), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles, Letters, Reviews, Perspectives, Brief Communications |
 | **Word limit** | Articles: in print, physical-sciences papers do not normally exceed 6 pages on average, and biological, clinical and social-sciences papers 8 pages (stated in pages) ([source](https://www.nature.com/nature/for-authors/formatting-guide), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | A fully referenced summary paragraph, ideally at most 200 words ([source](https://www.nature.com/nature/for-authors/formatting-guide), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S137773608,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 16,197.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Science, Research, and Medicine | 16496 |
-| History and Developments in Astronomy | 11847 |
-| Human auditory perception and evaluation | 8294 |
-| Biotechnology and Related Fields | 7966 |
-| Astro and Planetary Science | 7796 |
-| History and advancements in chemistry | 7688 |
-| Geology and Paleoclimatology Research | 7141 |
-| History of Science and Natural History | 7009 |
-| Diverse Scientific and Economic Studies | 6407 |
-| Health and Medical Research Impacts | 6296 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| SARS-CoV-2 and COVID-19 Research | 425 | 425 of 16197 |
+| Research, Science, and Academia | 317 | 317 of 16197 |
+| Academic Publishing and Open Access | 175 | 175 of 16197 |
+| scientometrics and bibliometrics research | 152 | 152 of 16197 |
+| Doctoral Education Challenges and Solutions | 152 | 152 of 16197 |
+| Career Development and Diversity | 143 | 143 of 16197 |
+| Genomics and Chromatin Dynamics | 135 | 135 of 16197 |
+| Climate Change Policy and Economics | 129 | 129 of 16197 |
+| Stellar, planetary, and galactic studies | 128 | 128 of 16197 |
+| Single-cell and spatial transcriptomics | 126 | 126 of 16197 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -230,3 +230,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

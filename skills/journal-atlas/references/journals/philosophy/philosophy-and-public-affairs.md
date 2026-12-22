@@ -4,7 +4,8 @@
 
 # Philosophy & Public Affairs
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,8 +22,8 @@
 | **ISSN (Print)** | 0048-3915 |
 | **ISSN (Online)** | 1088-4963 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1088-4963 |
-| **Author / Submission Guidelines** | https://newsroom.wiley.com/press-releases/press-release-details/2025/Wiley-Releases-AI-Guidelines-for-Authors/default.aspx |
+| **URL** | https://onlinelibrary.wiley.com/journal/10884963 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | A secondary source (1985-vintage, only found via a search-engine summary, not independently fetched/verified) claims ~95% of submissions were rejected at initial editorial screening before reaching external review; average number of reviewers per surveyed paper is 1.4 per the APA Journal Surveys Project. The October 2024 editorial change (new EIC Jason Brennan et al.) reportedly involved reconsidering some previously-rejected manuscripts under the new team's editorial vision, per Daily Nous -- a one-time transitional policy, not standing practice. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | Overall acceptance rate 8.38% per APA Journal Surveys Project (167 surveys) -- i.e. ~91-92% overall rejection, not broken out by desk-reject vs. post-review rejection. A 2024 Crooked Timber blog-comment (commenter 'Harry', not journal staff, not verifiable as first-hand) separately claimed >95% rejection, said to be consistent with peer top philosophy journals (Mind, Nous, Ethics, J. Phil, Phil of Science). | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [2/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [2/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -80,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | No journal-specific AI policy page for Philosophy & Public Affairs was found (its Wiley 'For Authors' page at onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html returned HTTP 402 on every fetch attempt, and no cross-source quoted P&PA-specific AI language). What is confirmed is Wiley's publisher-wide 2025 AI guidelines, which apply to Wiley journals absent a stricter journal override: generative AI may assist with language/grammar polishing, structural clarity, idea development, literature search, and code assistance; authors must disclose AI use transparently (in Methods/Acknowledgements) and remain fully accountable for content; AI tools cannot be listed as authors. This is a publisher default, NOT confirmed as P&PA-specific, hence low signal quality and leniency is an inference, not a measured fact. |
-| **Source URL** | https://newsroom.wiley.com/press-releases/press-release-details/2025/Wiley-Releases-AI-Guidelines-for-Authors/default.aspx |
+| **Has journal-specific AI policy?** | Yes ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
+| **Explicit permission gate?** | No gate: AI-written papers are refused, and a declaration is required |
+| **Leniency (1-5)** | 1 |
+| **Summary** | The journal prohibits AI-written content, meaning papers whose words are substantially written by AI. Light copy-editing with AI is acceptable. Authors must declare that they have not used AI to write the paper and describe how they used AI in the research; that second statement is printed with the paper, and detection software is used to check the first ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3140 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,810 / GBP 2,560 / EUR 3,180 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 12,000 words preferred; longer papers may be sent back without review ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 200 words ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -124,22 +125,19 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S15279844,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 93.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Political Philosophy and Ethics | 277 |
-| Human auditory perception and evaluation | 190 |
-| Legal case studies and regulations | 123 |
-| Legal Cases and Commentary | 115 |
-| Free Will and Agency | 94 |
-| Philosophical Ethics and Theory | 93 |
-| Diverse Scientific and Economic Studies | 90 |
-| War, Ethics, and Justification | 74 |
-| Educational Robotics and Engineering | 60 |
-| Epistemology, Ethics, and Metaphysics | 50 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Political Philosophy and Ethics | 24 | 24 of 93 |
+| Philosophical Ethics and Theory | 21 | 21 of 93 |
+| Political Theory and Democracy | 6 | 6 of 93 |
+| Ethics and Social Impacts of AI | 3 | 3 of 93 |
+| War, Ethics, and Justification | 3 | 3 of 93 |
+| Epistemology, Ethics, and Metaphysics | 2 | 2 of 93 |
+| Ethics and bioethics in healthcare | 2 | 2 of 93 |
 
 ### Orientation
 
@@ -201,7 +199,6 @@
 - https://scirev.org/journal/philosophy-and-public-affairs/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific)**: The Wiley-hosted P&PA 'For Authors' page (onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html) returned HTTP 402 Payment Required on every fetch attempt and no search snippet quoted journal-specific AI language; only Wiley's publisher-wide 2025 AI guidelines could be confirmed, not confirmed as applied verbatim to this journal.
 - **preprint.allowed**: No public source (Wiley journal page inaccessible, no forum/blog discussion found) states P&PA's preprint-posting policy explicitly; left null rather than assuming standard Wiley green-OA defaults.
 - **experiential.reviewer_culture**: No first-hand SciRev reviews (0 on file), no muchong/zhihu results, no Reddit r/AskAcademia threads found discussing reviewer tone/culture at this journal specifically. Left null rather than inventing a generic 'rigorous but slow philosophy reviewers' narrative.
 - **positioning.accepts_now (recent article titles)**: Could not access the Wiley 'List of Issues' page (also behind the same 402 wall) to pull concrete 2024-2026 article titles; positioning is inferred from aims/scope statements and editorial-transition announcements rather than a sampled title list.
@@ -219,7 +216,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Papers substantially written by AI, or sent without the required declaration on AI (AI Policy).
 
 ### Soft Tax
 
@@ -245,3 +242,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own bar on AI-written papers added; word limit added; abstract limit added. | @Zaious (AI-assisted) |

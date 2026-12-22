@@ -4,7 +4,8 @@
 
 # Analytic Philosophy
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 2153-960X |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/2153960X |
-| **Author / Submission Guidelines** | https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/wiley-ai-guidelines |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/2153960X/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +40,9 @@
 | **h-index** | 38 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.41 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 整體接受率約 24%（樣本數 25 份投稿調查），平均審稿人數 1.3 人/篇 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Overall acceptance rate about 24% (sample of 25 submission survey responses), average number of reviewers 1.3 per paper | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [213/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [213/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | ~3.8 個月 (平均回覆時間) / ~3.9 個月 (平均出版時間) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: ~3.8 months (average reply time) / ~3.9 months (average publication time) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 找不到 Analytic Philosophy 期刊專屬 AI 政策頁（onlinelibrary.wiley.com 與 wiley.com 對 WebFetch 一律回 402/403，無法直讀原始頁）。以下為 Wiley 出版社通用政策，經二手彙整站（Enago）交叉引用，非期刊專屬確認：允許作者使用生成式 AI 輔助寫作，但須在 Methods/Acknowledgements 揭露具體用途；AI 不得列名作者（依 COPE 立場）；禁止用生成式 AI 捏造或竄改研究數據/結果；文法/拼字校對工具豁免揭露。未能確認此期刊是否有比 Wiley 通用政策更嚴格或寬鬆的專屬條款。 |
+| **Summary** | No Analytic Philosophy journal-specific AI policy page was found (onlinelibrary.wiley.com and wiley.com consistently returned 402/403 to WebFetch, so the original pages could not be read directly). The following is Wiley's generic publisher policy, cross-referenced through a second-hand compilation site (Enago), not journal-specific confirmation: authors are allowed to use generative AI to assist writing, but must disclose the specific use in Methods/Acknowledgements; AI may not be listed as an author (following the COPE position); using generative AI to fabricate or falsify research data/results is prohibited; grammar/spelling check tools are exempt from disclosure. It could not be confirmed whether this journal has a specific clause stricter or looser than the Wiley generic policy. |
 | **Source URL** | https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/wiley-ai-guidelines |
 
 ### Preprint Policy
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2630 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/2153960X/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,640 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/2153960X/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -133,10 +134,10 @@
 | Philosophy and Theoretical Science | 278 |
 | Epistemology, Ethics, and Metaphysics | 270 |
 | Philosophical Ethics and Theory | 103 |
-| Philosophy and History of Science | 69 |
+| Philosophy of Biology and Scientific Explanation | 69 |
 | Free Will and Agency | 65 |
 | Psychology of Moral and Emotional Judgment | 40 |
-| Philosophy, Science, and History | 29 |
+| Logic and Philosophy of Science | 29 |
 | Political Philosophy and Ethics | 28 |
 | Classical Philosophy and Thought | 28 |
 | Theology and Philosophy of Evil | 22 |
@@ -149,7 +150,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 全領域分析哲學(all areas of philosophy)之原創研究論文、書籍研討會(book symposia)、評論性文章(critical notices)、討論類短文(discussions)。近期(2025-2026, Vol.66)已發表作者包含 Sherrilyn Roush, Kenny Easwaran, Andrew Sneddon, Thorsten Sander 等，顯示涵蓋知識論、機率哲學、行動理論等主流分析哲學子領域；因原始目錄頁對 WebFetch 回 402，未能取得完整篇名與摘要逐一核實主題分布，也未發現近期 special issue CFP。
+**Current positioning (what the journal accepts now):** Original research papers in all areas of philosophy (analytic philosophy across the board), book symposia, critical notices, and short discussions. Authors published recently (2025-2026, Vol.66) include Sherrilyn Roush, Kenny Easwaran, Andrew Sneddon, Thorsten Sander and others, showing coverage of mainstream analytic subfields such as epistemology, philosophy of probability and action theory; because the original table of contents page returned 402 to WebFetch, full titles and abstracts could not be obtained to check the topic distribution item by item, and no recent special issue CFP was found.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** research articles, book symposia, critical notices, discussions/short philosophical pieces
 
@@ -247,3 +248,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

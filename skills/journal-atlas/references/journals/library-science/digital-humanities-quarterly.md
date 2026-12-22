@@ -19,7 +19,7 @@
 | **Publisher** | Alliance of Digital Humanities Organizations (ADHO) and the Association for Computers and the Humanities (ACH) ([source](https://dhq.digitalhumanities.org/submissions/index.html), read 2026-12-19) |
 | **ISSN (Print)** | None: an entirely digital journal ([source](https://dhq.digitalhumanities.org/submissions/index.html), read 2026-12-19) |
 | **ISSN (Online)** | 1938-4122 ([source](https://dhq.digitalhumanities.org/submissions/index.html), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://dhq.digitalhumanities.org/ |
 | **Author Guidelines** | https://dhq.digitalhumanities.org/submissions/index.html |
 | **Society / Association** | Alliance of Digital Humanities Organizations (ADHO); Association for Computers and the Humanities (ACH) ([source](https://dhq.digitalhumanities.org/submissions/index.html), read 2026-12-19) |
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 47 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Regular-issue articles, accepted/submitted: 0.15 for 2024 and 0.18 for 2023; 0.37 cumulative 2005–2025 (statistics updated 10 July 2026) ([source](https://dhq.digitalhumanities.org/submissions/statistics.html), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.24 | 2026-12-19 |
 | **i10-index** | 267 | 2026-12-19 |
 | **Total Works** | 871 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Initial editorial screening possibly up to 3 months, then external peer review typically 2–4 months (stated expectations, not measured medians) ([source](https://dhq.digitalhumanities.org/submissions/index.html), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 174 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 61 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open special-issue call: the only call shown (AI and DH pedagogy) had abstracts due 1 August 2026; regular submissions are taken at quarterly deadlines (15 January, 15 April, 15 July, 15 October) ([calls](https://dhq.digitalhumanities.org/submissions/cfps.html); [submissions](https://dhq.digitalhumanities.org/submissions/index.html), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-blind ("blind but not double-blind"); authors may anonymize if they choose; number of reviewers not stated ([source](https://dhq.digitalhumanities.org/submissions/peerReviewing.html), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Follows COPE guidance: AI cannot be an author; AI may not generate submission content (except thematically relevant, disclosed use); hallucinated citations lead to a decline; substantive AI use must be acknowledged in the article body ([source](https://dhq.digitalhumanities.org/submissions/ai_policies.html), read 2026-12-19) |
 | **Source URL** | https://dhq.digitalhumanities.org/submissions/ai_policies.html |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Diamond open access; CC BY-ND by default (authors may choose a more permissive licence); authors retain copyright ([source](https://dhq.digitalhumanities.org/submissions/publication_terms.html), read 2026-12-19) |
 | **APC (if OA chosen)** | No APC: no submission or processing charges of any kind ([source](https://dhq.digitalhumanities.org/submissions/publication_terms.html), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No word limit: submissions may be of any length ([source](https://dhq.digitalhumanities.org/submissions/index.html), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S166472302,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 276.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Digital Humanities and Scholarship | 749 |
-| Cultural Insights and Digital Impacts | 124 |
-| Computational and Text Analysis Methods | 107 |
-| Digital and Traditional Archives Management | 98 |
-| Library Services and Librarianship | 75 |
-| Art, Technology, and Culture | 74 |
-| Interdisciplinary Studies: Technology, Society, and Humanities | 70 |
-| Publishing and Scholarly Communication | 64 |
-| Classical Studies and Philology | 48 |
-| Literary Theory and Cultural Hermeneutics | 43 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Digital Humanities and Scholarship | 184 | 184 of 276 |
+| Ethics and Social Impacts of AI | 9 | 9 of 276 |
+| Digital and Traditional Archives Management | 8 | 8 of 276 |
+| Handwritten Text Recognition Techniques | 5 | 5 of 276 |
+| Colonialism, slavery, and trade | 5 | 5 of 276 |
+| Natural Language Processing Techniques | 3 | 3 of 276 |
+| Semantic Web and Ontologies | 3 | 3 of 276 |
+| Authorship Attribution and Profiling | 3 | 3 of 276 |
+| Radio, Podcasts, and Digital Media | 3 | 3 of 276 |
+| Teaching and Learning Programming | 2 | 2 of 276 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -190,6 +190,10 @@
 
 ### Practical Concerns
 
+| Concern | Detail |
+|---------|--------|
+| **Submission windows** | Deadlines on 15 January, 15 April, 15 July and 15 October; the next one is 15 January 2027 ([source](https://dhq.digitalhumanities.org/submissions/index.html), read 2026-12-19) |
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
@@ -226,3 +230,5 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission dates. | @Zaious (AI-assisted) |

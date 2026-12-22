@@ -4,7 +4,8 @@
 
 # Science, Technology, & Human Values
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 9 supported and 2 partial of 11 sampled pairs over two independent rounds. No first-hand human reports; not human-verified.
@@ -43,7 +44,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published. The guidelines say manuscripts "may be desk rejected" without peer review if out of scope or otherwise unsuitable (archive 2025-08-06). | archive 2025-08-06 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [347/2039] (社会学); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [347/2039] (Sociology); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -103,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with optional open access through Sage Choice and Sage open-access agreements (guidelines, archive 2025-08-06). The guidelines state there are no fees to submit or publish. |
-| **APC (if OA chosen)** | Journal-specific amount not recorded. Sage's Sage Choice page says standard Sage Choice APCs range from 3,000 to 4,000 USD, with some titles higher or lower (archive 2025-07-06: https://web.archive.org/web/20250706191519/https://us.sagepub.com/en-us/nam/sage-choice). The spine has no APC for this title. |
+| **Model** | Hybrid: subscription journal with optional open access through Sage Choice and Sage open-access agreements (guidelines, archive 2025-08-06). The guidelines state there are no fees to submit or publish. |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Offered: eligibility is decided from the corresponding author's affiliation at acceptance (guidelines, archive 2025-08-06). |
 
 ---
@@ -240,7 +241,7 @@
 | **Independent scholar friendliness** | No affiliation requirement stated; the title page asks for the institution where the research was conducted. The description page invites scholars "from a range of career stages and disciplinary backgrounds" (archive 2023-03-13). |
 | **Data transparency requirement** | A data availability statement is part of the required "Statements and Declarations" on the title page; Sage's research-data policy encourages deposit in a public repository, and if data cannot be shared the statement must say why. |
 | **OPSEC compatibility** | Double-anonymized; preprints are accepted for consideration but updated versions must not be posted during review (Preprint Policy above). |
-| **Fees and OA** | No fee to submit or publish; optional open access through Sage Choice at a Sage-set APC (standard range 3,000 to 4,000 USD on Sage's page, archive 2025-07-06) or via an institution's agreement. |
+| **Fees and OA** | No fee to submit or publish; optional open access through Sage Choice at USD 3,910 (see Open Access) or via an institution's agreement. |
 | **Competing interests** | A declaration of conflicting interest and a funding statement are required on the title page (guidelines, archive 2025-08-06). |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -262,7 +263,7 @@
 
 **Fields deliberately left blank, and why:**
 - **Impact factor, CiteScore, quartile:** paywalled; the journal pages show an impact factor but it is not copied here.
-- **Transferable or cascade, word limit for Commentaries, word-limit negotiability, journal-specific APC amount:** not stated on the pages read.
+- **Transferable or cascade, word limit for Commentaries, word-limit negotiability:** not stated on the pages read.
 - **Measured review times:** Crossref holds no received or accepted dates for this journal.
 - **Reviewer culture and desk-rejection rate:** no first-hand source found.
 
@@ -293,7 +294,7 @@
 - Chicago 16th-edition author-date style and endnotes, which differs from APA-style journals (Format > Reference limit).
 - Time: the guidelines give about one month for the editorial read and up to 6 months of review; SciRev n=2 reports 5.3 months total for accepted manuscripts (Review Cycle Time).
 - No measured cycle-time data exists in Crossref, so planning rests on the journal's own statement and two reports (Review Cycle Time).
-- Open access is a paid option at a Sage-set fee in the 3,000 to 4,000 USD range for most Sage titles; the journal-specific figure was not found (Open Access).
+- Open access is a paid option at USD 3,910 (Open Access).
 
 ### Best Suited For
 
@@ -328,3 +329,5 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 9 supported and 2 partial of 11 sampled pairs over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

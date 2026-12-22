@@ -4,7 +4,8 @@
 
 # Behavioral Sciences (MDPI)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 2076-328X |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://www.mdpi.com/journal/behavsci |
+| **URL** | https://www.mdpi.com/journal/behavsci |
 | **Author / Submission Guidelines** | https://www.mdpi.com/about/announcements/5687 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +40,9 @@
 | **h-index** | 123 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.35 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 小木蟲案例：一位投稿者2022年底投稿,7天內收到初審(desk)拒稿；另一案例投稿次日進入審稿流程，40天後收到修改意見(4位審稿人,意見積極,主要問題為參考文獻格式)。知乎/LetPub頁面提及該刊為JCR二區、中科院SSCI三區,2019年進SSCI,發文量從每年200篇以內於2022年激增至500+篇(反映刊物擴刊/接受量上升)。版面費(APC)小木蟲估計約人民幣1-2萬元,但未見官方確切數字來源核實。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 小木蟲 cases: one submitter who submitted at the end of 2022 received a desk rejection within 7 days; in another case the submission entered review the next day and revision comments arrived 40 days later (4 reviewers, positive comments, the main problem being reference format). 知乎/LetPub pages mention that the journal is in 中科院 SSCI Zone 3, entered SSCI in 2019, and its output surged from under 200 articles a year to 500+ in 2022 (reflecting journal expansion/higher acceptance volume). The article processing charge (APC) is estimated on 小木蟲 at about RMB 10,000-20,000, but no official exact figure was seen to verify it. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [221/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [221/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 官方發布(2026上半年中位數)：首次決定約27.7天,錄用到出版約3.9天(出版社自報數據)。中文社群(小木蟲/知乎)報告分歧：知乎某頁面稱首次決定平均約28.7天、錄用後2.8天發表；另一則稱平均審核週期約2個月；小木蟲個案分享則有7天初審拒稿、也有投稿次日進審、40天收到含4位審稿人意見的案例。整體約1-2個月量級,但個案差異大。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: Official release (median for the first half of 2026): first decision about 27.7 days, acceptance to publication about 3.9 days (publisher's self-reported data). Chinese community (小木蟲/知乎) reports diverge: one 知乎 page says first decision averages about 28.7 days and publication 2.8 days after acceptance; another says the average review cycle is about 2 months; individual accounts on 小木蟲 include a desk rejection after 7 days, and also a case that entered review the day after submission and received comments from 4 reviewers in 40 days. Overall on the order of 1-2 months, but individual cases differ widely. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 MDPI 出版社層級通用政策，非 Behavioral Sciences 期刊專屬頁面(該刊 Instructions for Authors 頁因 403 無法直接抓取,以出版社公告推定適用)。事實：LLM/GenAI 不得列為作者；若用於生成文字、資料、圖表、研究設計、資料蒐集/分析/詮釋，投稿時須聲明,並在 Acknowledgments 揭露工具、在 Materials and Methods 詳述用法；基礎語言潤飾(文法/標點/格式)免揭露。允許使用但要求透明揭露＝有條件閘卡(conditional gate)，非全面禁止亦非完全開放,故列 3/5。 |
+| **Summary** | This is MDPI's general publisher-level policy, not a page specific to the journal Behavioral Sciences (the journal's Instructions for Authors page could not be fetched directly because of a 403, so applicability is presumed from the publisher announcement). Facts: LLMs/GenAI may not be listed as authors; if used to generate text, data, figures or study design, or for data collection/analysis/interpretation, this must be declared at submission, with the tool disclosed in Acknowledgments and the use detailed in Materials and Methods; basic language polishing (grammar/punctuation/formatting) is exempt from disclosure. Use is allowed but transparent disclosure is required = a conditional gate, neither a total ban nor fully open, hence rated 3/5. |
 | **Source URL** | https://www.mdpi.com/about/announcements/5687 |
 
 ### Preprint Policy
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | 1515 USD |
+| **Model** | Full OA ([source](https://www.mdpi.com/journal/behavsci/apc), read 2026-12-22) |
+| **APC (if OA chosen)** | CHF 2,400 excl. tax ([source](https://www.mdpi.com/journal/behavsci/apc), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 刊物定位為精神病學、神經科學、心理學、認知與行為科學、行為生物學的原創研究、系統性文獻回顧、簡短通訊。近期(2024-2026)可見多個與 Generative AI 相關的 Special Issue 徵稿：'Transforming Student Learning Engagement Through Generative Artificial Intelligence (GenAI)'(截止 2026-09-30)、'AI-Based Assessment and Learning Analytics'(截止 2026-10-16)、'Artificial Intelligence and Students' Mental Health'(截止 2026-11-30)，顯示該刊目前積極徵求 AI 與教育/心理健康交叉主題稿件。另檢索到已刊出文章例如探討'Generative AI 使用中的道德脫離(moral disengagement)與問題性使用'的研究，顯示刊物本身也發表以 GenAI 使用者行為為研究對象(而非僅工具使用)的論文。
+**Current positioning (what the journal accepts now):** The journal is positioned for original research, systematic literature reviews and short communications in psychiatry, neuroscience, psychology, cognitive and behavioural science and behavioural biology. Recently (2024-2026) several Generative AI-related Special Issue calls can be seen: 'Transforming Student Learning Engagement Through Generative Artificial Intelligence (GenAI)' (deadline 2026-09-30, passed), 'AI-Based Assessment and Learning Analytics' (deadline 2026-10-16, passed), 'Artificial Intelligence and Students' Mental Health' (deadline 2026-11-30, passed), showing that the journal was soliciting manuscripts in 2026 where AI meets education/mental health. Published articles were also found, for example a study of "moral disengagement and problematic use in Generative AI use", showing the journal itself also publishes papers that take GenAI user behaviour as the research object (not only tool use).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative empirical (survey/量表研究), systematic review / meta-analysis, short communication, GenAI-as-research-subject studies (行為/心理視角下的 AI 使用研究)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative empirical (survey/scale research), systematic review / meta-analysis, short communication, GenAI-as-research-subject studies (research on AI use from a behavioural/psychological perspective)
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿若涉及 GenAI 使用需同時滿足：(a) 研究內容置於心理/行為科學實證研究框架(非純技術性 AI 論文)，(b) 若研究方法本身使用 GenAI 工具，須依 MDPI 揭露規範在 Acknowledgments/Methods 交代。
+- **Framing requirement noted by AI research:** A submission involving GenAI use must satisfy both: (a) the research is placed in an empirical psychology/behavioural science framework (not a purely technical AI paper), and (b) if the research method itself uses GenAI tools, this must be stated in Acknowledgments/Methods under MDPI's disclosure rules.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -264,3 +265,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data); passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,515 to CHF 2,400; open access model sourced. | @Zaious (AI-assisted) |

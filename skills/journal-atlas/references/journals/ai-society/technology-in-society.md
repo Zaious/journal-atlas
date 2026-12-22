@@ -4,7 +4,8 @@
 
 # Technology in Society
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-24
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 1 partial of 5 sampled pairs in a real browser; board count and one wording corrected afterwards. First-hand reports: see First-hand reports section; not human-verified.
@@ -43,7 +44,7 @@
 | **CiteScore** | not stated (Scopus is not read; the journal page shows a figure that is not copied here) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal page reports 9 days from submission to first decision (see Review Cycle Time; live page https://www.sciencedirect.com/journal/technology-in-society, read in a real browser on 2026-11-24, same figure as the archive of 2026-10-19) | 2026-11-24 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [50/1025] (管理学), flagged top journal in the spine; JUFO (Finland): level 1; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [50/1025] (Management), flagged top journal in the spine; JUFO (Finland): level 1; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -247,14 +248,6 @@ Live guide, read in a real browser on 2026-11-24 (https://www.sciencedirect.com/
 
 ### First-hand reports
 
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
-
 - year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/15_systemic_risk_breakdown_evaluation.html | notes: Paper 11 submitted 2026-04-10 (TECHIS-D-26-02486), desk rejected 2026-04-17; Paper 15 submitted 2026-05-11 (TECHIS-D-26-03383), desk rejected 2026-05-20
 - year: 2025 | role: author | outcome: desk rejection | reporter: Yue Liu | via: public log https://yueliusd.substack.com/p/response-to-technology-in-society | public: yes | submissions: 1 | verified: no | notes: scope-based desk rejection, manuscript TECHIS-D-25-05905; rejection letter dated 2025-08-22 (date header on the quoted letter in the post); no submission date given, so no duration; the author has published responses disputing rejections at several journals, establishes that scope desk-rejection happens, not how often or how fast
 
@@ -351,3 +344,4 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, desk rejected 2026-04-17) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added second first-hand report via public log (Yue Liu, 1 submission, scope-based desk rejection, manuscript TECHIS-D-25-05905, no dates so no duration) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: Gahl line corrected to 2 submissions (Paper 15 added, TECHIS-D-26-03383, desk rejected 2026-05-20); Yue Liu line corrected (rejection letter dated 2025-08-22; editor name dropped; wording changed); stale 'no first-hand' text in the header, signal_quality line and reviewer-culture bullet now points to First-hand reports | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed. | @Zaious (AI-assisted) |

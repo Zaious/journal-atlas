@@ -4,7 +4,8 @@
 
 # Simulation & Gaming
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The publisher (SAGE) answered curl with HTTP 403, so the journal home was read as a Wayback copy; the author instructions, editorial board and SAGE's AI and archiving policies were then read live in a real browser on 2026-11-23. Counts are Crossref-based and OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -103,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal ("Access: Subscription") with optional open access via SAGE Choice and agreements (instructions copy 2025-08-12); the home page copy shows articles marked "Open Access" next to restricted ones |
-| **APC (if OA chosen)** | Amount not on the pages read. "There are no fees payable to submit or publish in this journal"; open access is "for a fee". Colour in print: $800 for the first colour image and $200 for each additional one; online colour is free (instructions copy) |
+| **Model** | Hybrid: subscription journal ("Access: Subscription") with optional open access via SAGE Choice and agreements (instructions copy 2025-08-12); the home page copy shows articles marked "Open Access" next to restricted ones |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route; colour in print costs $800 for the first image and $200 for each further one, online colour is free |
 | **Gold OA offered?** | Optional (see Model) |
 | **Read & Publish agreements** | SAGE open access agreements exist and eligibility is decided by the corresponding author's affiliation at acceptance (instructions copy); the participating-institution list was not read |
 
@@ -129,29 +130,30 @@
 
 ## Subject Density
 
-> There is no OpenAlex scaffold for this entry. The table below counts keyword themes in Crossref title-plus-abstract text (regexes G17 to G21 in AI-Research Notes), not OpenAlex topics; one record can carry several themes.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S112620617,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 177.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Learning, education, gamification, serious games, training (G17) | 143 |
-| Simulation (G21) | 91 |
-| Design, designers or mechanics (G20) | 85 |
-| Players or player experience (G19) | 66 |
-| Artificial intelligence or machine learning (G10) | 12 |
-| Addiction, well-being, mental health (G18) | 12 |
-| Gender, women, sexuality (G11) | 11 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Educational Games and Gamification | 70 | 70 of 177 |
+| Simulation-Based Education in Healthcare | 27 | 27 of 177 |
+| Digital Games and Media | 26 | 26 of 177 |
+| Virtual Reality Applications and Impacts | 8 | 8 of 177 |
+| Innovative Teaching Methodologies in Social Sciences | 8 | 8 of 177 |
+| Team Dynamics and Performance | 3 | 3 of 177 |
+| Surgical Simulation and Training | 2 | 2 of 177 |
+| Gambling Behavior and Treatments | 2 | 2 of 177 |
 
 ### Orientation
 
-> Counts below are word-boundary regex matches (case-insensitive) over title plus abstract of Crossref journal-article records dated 2021-11-23 to 2026-11-23: 220 records, 187 with an abstract (85.0%), so counts are lower bounds. Denominator for shares: 187. Regexes are G1 to G22 in AI-Research Notes. Retrieved 2026-11-23.
+> Counts below are word-boundary regex matches (case-insensitive) over title plus abstract of Crossref journal-article records dated 2021-11-23 to 2026-11-23: 220 records, 187 with an abstract (85.0%), so counts are lower bounds. Denominator for shares: 187. The search patterns are in AI-Research Notes. Retrieved 2026-11-23.
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | Empirical predominates: quantitative, survey or statistical wording 79 of 187 (42.2%, G1); experiment or intervention wording 30 (16.0%, G2); theoretical or conceptual wording 27 (14.4%, G6). The instructions say the journal "encourages original research" (instructions copy 2025-08-12, https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG ) |
-| **Quantitative vs. Qualitative** | Both are common, quantitative more so: G1 79 (42.2%) against interview or qualitative wording G3 50 (26.7%); mixed methods G7 10 (5.3%) |
-| **Cross-disciplinary openness** | Education and training settings dominate: G17 143 (76.5%) and 89 record titles; simulation wording G21 91 (48.7%). The home page copy describes simulation and gaming methods "used in education, training, consultation, and research" (https://web.archive.org/web/20261016143441id_/https://journals.sagepub.com/home/sag ). SciRev lists the journal under Computer Science Applications (https://scirev.org/journal/simulation-and-gaming/) |
+| **Empirical vs. Theoretical** | Empirical predominates: quantitative, survey or statistical wording 79 of 187 (42.2%); experiment or intervention wording 30 (16.0%); theoretical or conceptual wording 27 (14.4%). The instructions say the journal "encourages original research" (instructions copy 2025-08-12, https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG ) |
+| **Quantitative vs. Qualitative** | Both are common, quantitative more so: quantitative or survey wording 79 (42.2%) against interview or qualitative wording 50 (26.7%); mixed methods 10 (5.3%) |
+| **Cross-disciplinary openness** | Education and training settings dominate: 143 (76.5%) and 89 record titles; simulation wording 91 (48.7%). The home page copy describes simulation and gaming methods "used in education, training, consultation, and research" (https://web.archive.org/web/20261016143441id_/https://journals.sagepub.com/home/sag ). SciRev lists the journal under Computer Science Applications (https://scirev.org/journal/simulation-and-gaming/) |
 
 ---
 
@@ -168,32 +170,32 @@
 |-----------|------------|
 | **Cross-cultural friendliness** | Author countries were not counted: Crossref records carry no country field and OpenAlex was not used. The home page copy calls it "An International Journal of Theory, Practice and Research" (https://web.archive.org/web/20261016143441id_/https://journals.sagepub.com/home/sag ); board geography below |
 | **Editorial-board geography** | Live board read in a real browser 2026-11-23 (https://journals.sagepub.com/editorial-board/SAG ): 43 entries (2 co-editors + 41 associate editors), all with a printed country, no advisory board listed; USA 8, Netherlands 5, Japan 4, Italy 3, Germany 3, Israel 3, Spain 2, UK 2, France 2, and one each in India, Switzerland, Hungary, Austria, Australia, Canada, Russia, New Zealand, Turkey, Poland and China (8+5+4+3+3+3+2+2+2+11 = 43; the printed spellings "United States" and "The Netherlands" are merged with USA and Netherlands; one co-editor lists two Japanese universities and counts once). The 43 entries and all counts here were read in a real browser 2026-11-23 and not independently re-checked. The newest curl-readable copy, Wayback 2022-02-15 (https://web.archive.org/web/20220215075712id_/https://journals.sagepub.com/editorial-board/SAG), had 51 entries (2+1+34+14) with USA 17, Netherlands 11 and Japan 3, recounted from that copy on 2026-11-24 |
-| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 1 of 187 abstract-records (0.5%, G12); no editorial statement on the topic was found on the pages read (https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG ) |
-| **Diversity topic receptiveness** | Gender, women, feminist or queer wording 11 of 187 (5.9%, G11); race or ethnicity wording 1 (0.5%, G12); SAGE's diversity and inclusion pledge is linked from the instructions copy |
+| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 1 of 187 abstract-records (0.5%); no editorial statement on the topic was found on the pages read (https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG ) |
+| **Diversity topic receptiveness** | Gender, women, feminist or queer wording 11 of 187 (5.9%); race or ethnicity wording 1 (0.5%); SAGE's diversity and inclusion pledge is linked from the instructions copy |
 | **Dominant theoretical tradition** | Applied, education-and-training oriented. Most-cited records of the window in Crossref (citation counts as of 2026-11-23): Therapeutic Use of Role-Playing Game (RPG) in Mental Health: A Scoping Review (61; https://doi.org/10.1177/10468781211073720), Modern Technologies and Gamification in Historical Education (50; https://doi.org/10.1177/10468781221075965), Effects of Gamification on Motivations of Elementary School Students (38; https://doi.org/10.1177/10468781241237389), Association between Clinical Simulation Design Features and Novice Healthcare Professionals' outcomes (37; https://doi.org/10.1177/10468781221120599), Integrating Biofeedback and Artificial Intelligence into eXtended Reality Training Scenarios (34; https://doi.org/10.1177/10468781241236688). The journal states no political position on the pages read |
 
 ### Framing Requirements
 
 - **Mandatory framing?** Scope rule: the journal covers "simulation/gaming methodologies used in education, training, consultation, and research" (home page copy 2026-10-16, https://web.archive.org/web/20261016143441id_/https://journals.sagepub.com/home/sag). The instructions say a manuscript outside scope "will not be reviewed" (instructions copy 2025-08-12, https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG).
-- **What kind of engagement?** Practice-facing: "simulations ready to use" must be research-based and "not simply descriptive or a sales pitch" for a commercial game, with a usage guide in an appendix (instructions copy); 143 of 187 abstract-records (76.5%) carry learning, education, gamification or training wording (G17).
+- **What kind of engagement?** Practice-facing: "simulations ready to use" must be research-based and "not simply descriptive or a sales pitch" for a commercial game, with a usage guide in an appendix (instructions copy); 143 of 187 abstract-records (76.5%) carry learning, education, gamification or training wording.
 - **Article type and length**: research articles 7000 words, short reports 3000, theoretical and ready-to-use articles 5000, all excluding references (see Format).
 - **Special-issue framing seen**: none read; the home page copy lists no call (home page copy 2026-10-16).
 - **Consequences of ignoring it**: manuscripts that do not follow the guidelines are returned for amendment before peer review, and out-of-scope manuscripts may be desk rejected (instructions copy 2025-08-12).
 
 ### Methodological Preferences
 
-> Counts: regex matches over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23; 187 of 220 records have an abstract; shares use 187 as the denominator. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in abstracts, not how a reviewer would judge it. Regexes are G1 to G9 in AI-Research Notes.
+> Counts: regex matches over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23; 187 of 220 records have an abstract; shares use 187 as the denominator. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in abstracts, not how a reviewer would judge it. The search patterns are in AI-Research Notes.
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 3 | Quantitative, survey or statistical wording 79 of 187 (42.2%, G1); experiment, intervention or user-study wording 30 (16.0%, G2); the count is large but the scale stops at 3 without an editorial statement |
-| Qualitative interviews | 3 | Interview, focus-group, thematic, grounded-theory or "qualitative" wording 50 (26.7%, G3) |
-| Autoethnography | 1 | 1 of 187 (0.5%, G5) |
-| Theoretical / Conceptual | 3 | Theoretical, conceptual, philosophical or ontological wording 27 (14.4%, G6); "theoretical articles" are a listed article type of 5000 words (instructions copy) |
-| Mixed methods | 3 | 10 of 187 (5.3%, G7) |
-| Meta-analysis | 4 | Review, scoping or meta-analysis wording 14 (7.5%, G8); the instructions state that systematic reviews and meta-analyses are "encouraged over literature reviews" (instructions copy 2025-08-12, https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG) |
-| Ethnography (added row) | 1 | 1 of 187 (0.5%, G4) |
-| Textual, discourse and content analysis (added row) | 3 | G9 16 (8.6%) |
+| Quantitative experimental | 3 | Quantitative, survey or statistical wording 79 of 187 (42.2%); experiment, intervention or user-study wording 30 (16.0%); the count is large but the scale stops at 3 without an editorial statement |
+| Qualitative interviews | 3 | Interview, focus-group, thematic, grounded-theory or "qualitative" wording 50 (26.7%) |
+| Autoethnography | 1 | 1 of 187 (0.5%) |
+| Theoretical / Conceptual | 3 | Theoretical, conceptual, philosophical or ontological wording 27 (14.4%); "theoretical articles" are a listed article type of 5000 words (instructions copy) |
+| Mixed methods | 3 | 10 of 187 (5.3%) |
+| Meta-analysis | 4 | Review, scoping or meta-analysis wording 14 (7.5%); the instructions state that systematic reviews and meta-analyses are "encouraged over literature reviews" (instructions copy 2025-08-12, https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG) |
+| Ethnography (added row) | 1 | 1 of 187 (0.5%) |
+| Textual, discourse and content analysis (added row) | 3 | 16 (8.6%) |
 
 ### Voice & Style
 
@@ -215,7 +217,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Reviewer list size** | Blank. No public reviewer list was found on the pages read | https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG |
 | **Review model** | Double-anonymised; two independent reviews required for Revise or Accept (instructions copy 2025-08-12) | https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG |
 | **Reviewer competence variance** | Blank. SciRev has 0 reviews for this journal | https://scirev.org/journal/simulation-and-gaming/ |
-| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 50 of 187 abstract-records (G3), so qualitative work is common here, which cannot show how reviewers treat it | Crossref counts, see Methodological Preferences |
+| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 50 of 187 abstract-records, so qualitative work is common here, which cannot show how reviewers treat it | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | Live board: USA 8, Netherlands 5 and Japan 4 of 43 entries; 20 countries in all (read in a real browser 2026-11-23; not independently re-checked). The 2022-02-15 Wayback copy of 51 entries had USA 17, Netherlands 11 and Japan 3 | https://journals.sagepub.com/editorial-board/SAG ; https://web.archive.org/web/20220215075712id_/https://journals.sagepub.com/editorial-board/SAG |
 
 ### Sensitive Topics
@@ -224,13 +226,13 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Mental health, therapy and well-being | Regularly published | G18 12 of 187 (6.4%); the most-cited window record is a scoping review of role-playing games in mental health (61 citations, https://doi.org/10.1177/10468781211073720) |
-| AI and machine learning | Regularly published | G10 12 (6.4%); 8 record titles; https://doi.org/10.1177/10468781241236688 (biofeedback and AI in XR training, 34 citations) |
-| Gender, women, sexuality | Present | G11 11 (5.9%) |
-| Race, ethnicity, colonialism | Rare | G12 1 (0.5%) |
-| Violence, toxicity, harassment | Rare | G13 3 (1.6%) |
-| Politics, ideology, labour | Rare | G14 7 (3.7%) |
-| Gambling and monetisation | Rare | G15 1 (0.5%) |
+| Mental health, therapy and well-being | Regularly published | 12 of 187 (6.4%); the most-cited window record is a scoping review of role-playing games in mental health (61 citations, https://doi.org/10.1177/10468781211073720) |
+| AI and machine learning | Regularly published | 12 (6.4%); 8 record titles; https://doi.org/10.1177/10468781241236688 (biofeedback and AI in XR training, 34 citations) |
+| Gender, women, sexuality | Present | 11 (5.9%) |
+| Race, ethnicity, colonialism | Rare | 1 (0.5%) |
+| Violence, toxicity, harassment | Rare | 3 (1.6%) |
+| Politics, ideology, labour | Rare | 7 (3.7%) |
+| Gambling and monetisation | Rare | 1 (0.5%) |
 
 ### Practical Concerns
 
@@ -242,7 +244,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | A data availability statement is part of the Title Page declarations; authors who cannot share data say why (instructions copy) |
 | **OPSEC compatibility** | Double-anonymised: identifying information on the Title Page only; preprints accepted and the preprint DOI entered at submission (instructions copy 2025-08-12, https://web.archive.org/web/20250812102547id_/https://journals.sagepub.com/author-instructions/SAG) |
 | **AI use** | Chatbots may not be listed as authors; under the SAGE AI policy (Wayback copy 2026-11-15, https://web.archive.org/web/20261115211059id_/https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy) assistive tools for language, grammar or structure need no disclosure, while generative uses that affect methods, analysis or results must be disclosed on submission, in the methods or acknowledgements (see AI Policy) |
-| **Open access and cost** | No fees to submit or publish; optional open access for a fee, amount not read; colour in print $800 plus $200 per additional image (see Open Access) |
+| **Open access and cost** | No fees to submit or publish; optional open access at USD 3,910; colour in print $800 plus $200 per additional image (see Open Access) |
 | **Funding and permissions** | A funding statement and a conflict-of-interest declaration are required; permissions for reproduced material must be supplied (instructions copy 2025-08-12) |
 | **Prior and parallel publication** | The manuscript must be original work; SAGE's prior-publication guidance is linked from the preprint paragraph (instructions copy) |
 
@@ -270,12 +272,11 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Unreadable pages (never filled from memory):**
 - Read in a real browser 2026-11-23 (curl got 403): https://journals.sagepub.com/author-instructions/SAG , https://journals.sagepub.com/editorial-board/SAG , https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy , https://www.sagepub.com/author-archiving-and-re-use-msg
-- Still not read: https://journals.sagepub.com/aims-scope/SAG , the linked manuscript-guidelines .docx (https://journals.sagepub.com/pb-assets/cmscontent/sag/SG%20Manuscript%20Submission%20Guidelines_2024-1738581514.docx), the open-access agreements list and the open-access fee amount
+- Still not read: https://journals.sagepub.com/aims-scope/SAG , the linked manuscript-guidelines .docx (https://journals.sagepub.com/pb-assets/cmscontent/sag/SG%20Manuscript%20Submission%20Guidelines_2024-1738581514.docx) and the open-access agreements list
 - The OpenAlex scaffold was not used (no OpenAlex request in this pass); OpenAlex ID, i10-index and OpenAlex topic counts are therefore not recorded.
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, review times, R+R rounds, transfer and cascade, reviewer reports published, reviewer list, special issues: no source on the pages read.
-- APC amount: not on the pages read.
 - Reviewer culture, competence variance, quantitative mindset bias: SciRev has no reviews.
 - Author countries: Crossref has no country field.
 - Impact factor and quartile: paywalled, not stated by policy.
@@ -301,7 +302,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **No timing information**: no publisher target and no SciRev entries exist, so planning a submission has no time anchor (Review Cycle Time).
-- **Cost**: no submission or publication fee; optional open access carries a fee whose amount was not read; print colour costs $800 plus $200 per extra image (Open Access).
+- **Cost**: no submission or publication fee; optional open access costs USD 3,910; print colour costs $800 plus $200 per extra image (Open Access).
 - **Structure**: the suggested Background, Intervention, Methods, Results, Discussion layout and the research-objective sentence add editing work for qualitative or theoretical papers (Format).
 
 ### Best Suited For
@@ -337,3 +338,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author instructions, editorial board, SAGE AI and archiving policies) | @Zaious |
 | 2026-11-24 | Corrections after independent verification (AI-use row rewritten from the SAGE policy copy; real-browser board and archiving figures marked as not independently re-checked; 2022 board copy counts added) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; internal codes of the search patterns removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

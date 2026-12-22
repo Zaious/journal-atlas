@@ -65,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double anonymized ([source](https://www.tandfonline.com/journals/ccpq20), read 2026-12-18) |
+| **Type** | The journal's pages disagree: its instructions say single anonymous, by one independent reviewer ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ccpq20), read 2026-12-22); its home page says double anonymized ([source](https://www.tandfonline.com/journals/ccpq20), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -118,7 +118,9 @@
 
 > Subject coverage per journal scope. Retrieved 2026-05-17.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -259,3 +261,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |

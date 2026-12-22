@@ -20,7 +20,7 @@
 | **ISSN (Online)** | 2050-084X |
 | **Founded** | 2012 |
 | **URL** | https://elifesciences.org/ |
-| **Author / Submission Guidelines** | https://elifesciences.org/author-guide |
+| **Author / Submission Guidelines** | https://elifesciences.org/submit-your-research |
 | **Society / Association** | Independent non-profit (HHMI / Max Planck / Wellcome co-founders) |
 | **Editorial Board Location** | Cambridge, UK + remote |
 
@@ -94,7 +94,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access, publishing open access since 2013 (DOAJ record) ([source](https://doaj.org/toc/2050-084X), read 2026-12-19) |
+| **Model** | Full OA, publishing open access since 2013 (DOAJ record) ([source](https://doaj.org/toc/2050-084X), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 3,750 for submissions from 1 July 2026, charged when eLife commits to peer review ([source](https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S1336409049,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 8,423.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural dynamics and brain function | 2768 |
-| Neuroscience and Neuropharmacology Research | 2085 |
-| Neurobiology and Insect Physiology Research | 1611 |
-| RNA Research and Splicing | 1490 |
-| RNA and protein synthesis mechanisms | 1279 |
-| Memory and Neural Mechanisms | 1173 |
-| RNA modifications and cancer | 1131 |
-| Genomics and Chromatin Dynamics | 1108 |
-| Cellular transport and secretion | 985 |
-| Genetics, Aging, and Longevity in Model Organisms | 947 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Neurobiology and Insect Physiology Research | 228 | 228 of 8423 |
+| Memory and Neural Mechanisms | 214 | 214 of 8423 |
+| Neuroscience and Neuropharmacology Research | 209 | 209 of 8423 |
+| Neural dynamics and brain function | 195 | 195 of 8423 |
+| Developmental Biology and Gene Regulation | 173 | 173 of 8423 |
+| Genomics and Chromatin Dynamics | 165 | 165 of 8423 |
+| Visual perception and processing mechanisms | 152 | 152 of 8423 |
+| Microtubule and mitosis dynamics | 120 | 120 of 8423 |
+| Bacterial Genetics and Biotechnology | 108 | 108 of 8423 |
+| Cellular transport and secretion | 108 | 108 of 8423 |
 
 ### Orientation
 
@@ -225,3 +225,6 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from biology OA family conventions adapted for eLife's Reviewed Preprints model (2023+ public-review framing). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA". | @Zaious (AI-assisted) |

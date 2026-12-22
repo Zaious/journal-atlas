@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0024-5836 |
 | **ISSN (Online)** | 2295-5836 |
 | **Founded** | *(pending)* |
-| **URL** | http://poj.peeters-leuven.be/content.php?url=journal&journal_code=LEA |
+| **URL** | https://poj.peeters-leuven.be/content.php?url=journal&journal_code=LEA |
 | **Author / Submission Guidelines** | https://logiqueetanalyse.be/submissions.html |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, French, German, Dutch ([source](http://poj.peeters-leuven.be/content.php?url=journal&journal_code=LEA), read 2026-12-18) |
@@ -136,12 +136,12 @@
 | Philosophy and Theoretical Science | 37 |
 | Advanced Algebra and Logic | 37 |
 | Logic, programming, and type systems | 21 |
-| Philosophy and History of Science | 19 |
+| Philosophy of Biology and Scientific Explanation | 19 |
 | Classical Philosophy and Thought | 19 |
 | Epistemology, Ethics, and Metaphysics | 19 |
 | Semantic Web and Ontologies | 14 |
 | History and Theory of Mathematics | 10 |
-| Philosophy, Science, and History | 9 |
+| Logic and Philosophy of Science | 9 |
 
 ### Orientation
 
@@ -252,3 +252,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract, open access model, APC, time to first decision and acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

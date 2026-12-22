@@ -4,7 +4,8 @@
 
 # Virtual Reality
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | LetPub's crowd-sourced Chinese-author panel rates average acceptance ratio as 'Easy' (易), with a note the journal has 'not been flagged as a warning/predatory list' in recent years. A separate Chinese aggregator (gwyoo.com) states the journal has 'very high requirements for innovation and academic rigor' — in some tension with LetPub's 'Easy' label. Reported as-is without reconciling, since neither is a primary first-hand account with a specific manuscript. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [125/758] (计算机科学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [125/758] (Computer Science); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | 2890 USD |
+| **APC (if OA chosen)** | USD 3,090 / GBP 2,190 / EUR 2,490 excl. tax ([source](https://link.springer.com/journal/10055/how-to-publish-with-us), read 2026-12-22); USD 3,190 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793606/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -217,7 +218,7 @@
 
 **Fields deliberately left blank, and why:**
 - **desk_reject_pct**: SciRev page for this journal explicitly states 'No reviews have yet been submitted for this journal' (0 first-hand reviews); no Chinese or English forum post gave a numeric desk-reject rate.
-- **reviewer_culture**: No first-hand forum post (小木虫/知乎/Reddit r/AskAcademia) describing actual reviewer tone, comment style, or revision-round count was found. Zhihu surfaced two article titles that looked possibly relevant ('Springer旗下綜合類期刊！國人友好...1個月可錄', '影響因子為4+，中科院3區，國人發文佔比較高') but WebFetch was blocked with HTTP 403 both times and journal identity could not be confirmed from title alone, so these were excluded rather than guessed at. 小木虫 (muchong.com) targeted search returned no on-site thread, only third-party mirrors of LetPub/gwyoo data. Reddit r/AskAcademia search returned zero relevant threads.
+- **reviewer_culture**: No first-hand forum post (小木虫/知乎/Reddit r/AskAcademia) describing actual reviewer tone, comment style, or revision-round count was found. Zhihu surfaced two article titles that looked possibly relevant ('Springer旗下綜合類期刊！國人友好...1個月可錄', '中科院3區，國人發文佔比較高' (shortened)) but WebFetch was blocked with HTTP 403 both times and journal identity could not be confirmed from title alone, so these were excluded rather than guessed at. 小木虫 (muchong.com) targeted search returned no on-site thread, only third-party mirrors of LetPub/gwyoo data. Reddit r/AskAcademia search returned zero relevant threads.
 - **ai_policy journal-specific override**: The journal's own Ethics & Disclosures page (link.springer.com/journal/10055/ethics-and-disclosures) sits behind an idp.springer.com login/cookie redirect that could not be resolved to confirmed content this session, so it is unconfirmed whether Virtual Reality adds any journal-specific AI clause beyond the generic Springer Nature policy; treated as generic-only and scored down accordingly.
 
 **Cross-language checks performed (mandatory per methodology):**
@@ -263,3 +264,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

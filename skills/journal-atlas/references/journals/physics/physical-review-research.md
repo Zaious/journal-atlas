@@ -94,7 +94,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access (gold): all articles freely available to readers anywhere ([source](https://journals.aps.org/prresearch/about), read 2026-12-19) |
+| **Model** | Full OA (gold): all articles freely available to readers anywhere ([source](https://journals.aps.org/prresearch/about), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 2,910 (2026 APC) ([source](https://journals.aps.org/authors/apcs), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope statement. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210240247,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 6,727.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Quantum Information and Cryptography | 1941 |
-| Topological Materials and Phenomena | 1366 |
-| Quantum many-body systems | 1315 |
-| Quantum Computing Algorithms and Architecture | 1215 |
-| Quantum and electron transport phenomena | 1205 |
-| Cold Atom Physics and Bose-Einstein Condensates | 1191 |
-| Physics of Superconductivity and Magnetism | 989 |
-| Quantum Mechanics and Applications | 718 |
-| Advanced Condensed Matter Physics | 649 |
-| Advanced Thermodynamics and Statistical Mechanics | 635 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Quantum Computing Algorithms and Architecture | 558 | 558 of 6727 |
+| Quantum Information and Cryptography | 468 | 468 of 6727 |
+| Quantum many-body systems | 446 | 446 of 6727 |
+| Topological Materials and Phenomena | 440 | 440 of 6727 |
+| Cold Atom Physics and Bose-Einstein Condensates | 421 | 421 of 6727 |
+| Advanced Thermodynamics and Statistical Mechanics | 278 | 278 of 6727 |
+| Physics of Superconductivity and Magnetism | 228 | 228 of 6727 |
+| Advanced Condensed Matter Physics | 206 | 206 of 6727 |
+| Quantum and electron transport phenomena | 188 | 188 of 6727 |
+| Quantum Mechanics and Non-Hermitian Physics | 182 | 182 of 6727 |
 
 ### Orientation
 
@@ -225,3 +225,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from American Physical Society OA generalist conventions (PRR editorial culture + APS-family norms). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA". | @Zaious (AI-assisted) |

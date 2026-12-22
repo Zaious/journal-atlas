@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Association for Computing Machinery |
 | **ISSN (Print)** | 2160-6455 |
 | **ISSN (Online)** | 2160-6463 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://dl.acm.org/journal/tiis |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://dl.acm.org/journal/tiis/author-guidelines |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S4210173818 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 71 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 12.55 | 2026-12-15 |
 | **i10-index** | 309 | 2026-12-16 |
 | **Total Works** | 439 | 2026-12-15 |
@@ -50,18 +50,18 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | *(fill manually)* | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 92 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 31 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (ACM permits arXiv / institutional repositories) | |
+| Pre-submission | Yes ([source](https://dl.acm.org/journal/tiis/author-guidelines), read 2026-12-22) | |
 | Under review | Not prohibited, but discouraged | Since the 2025-07-01 double-anonymous review policy took effect, authors are 'encouraged to refrain from' posting submitted-version preprints to arXiv or other public forums during the active review period, to preserve reviewer anonymity/blinding. |
 | Post-acceptance (AAM) | Yes | Embargo: 0 (no embargo — ACM permits AAM) months |
 | Version of Record | Restricted unless ACM Open paid | |
@@ -97,9 +97,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access: publisher-wide (ACM), all ACM publications are published fully open access as of 1 January 2026, through ACM Open, an APC or a waiver ([source](https://authors.acm.org/open-access/initiatives-services-authors-site), read 2026-12-18) |
+| **Model** | Full OA: publisher-wide (ACM), all ACM publications are published fully open access as of 1 January 2026, through ACM Open, an APC or a waiver ([source](https://authors.acm.org/open-access/initiatives-services-authors-site), read 2026-12-18) |
 | **APC (if OA chosen)** | Publisher-wide (ACM) list pricing for journal articles: USD 1,800, or USD 1,300 with an ACM / SIG member, for articles processed after 1 January 2027 ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
-| **Word limit** | *(fill manually)* |
-| **Word limit negotiability** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
+| **Word limit** | *(pending)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Normally 150–250 words ([source](https://dl.acm.org/journal/tiis/author-guidelines), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210173818,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 149.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Data Visualization and Analytics | 64 |
-| Explainable Artificial Intelligence (XAI) | 52 |
-| Ethics and Social Impacts of AI | 43 |
-| Recommender Systems and Techniques | 40 |
-| Social Robot Interaction and HRI | 36 |
-| Gaze Tracking and Assistive Technology | 28 |
-| Speech and dialogue systems | 28 |
-| AI in Service Interactions | 28 |
-| Topic Modeling | 27 |
-| Human-Automation Interaction and Safety | 22 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Explainable Artificial Intelligence (XAI) | 29 | 29 of 149 |
+| Data Visualization and Analytics | 22 | 22 of 149 |
+| Recommender Systems and Techniques | 12 | 12 of 149 |
+| Social Robot Interaction and HRI | 10 | 10 of 149 |
+| Human-Automation Interaction and Safety | 6 | 6 of 149 |
+| Ethics and Social Impacts of AI | 6 | 6 of 149 |
+| Innovative Human-Technology Interaction | 5 | 5 of 149 |
+| Usability and User Interface Design | 4 | 4 of 149 |
+| Software Engineering Research | 3 | 3 of 149 |
+| Digital Mental Health Interventions | 3 | 3 of 149 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -269,3 +269,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; preprint rule sourced. | @Zaious (AI-assisted) |

@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Wiley |
 | **ISSN (Print)** | 0021-9029 |
 | **ISSN (Online)** | 1559-1816 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1559-1816 |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Founded** | *(pending)* |
+| **URL** | https://onlinelibrary.wiley.com/journal/15591816 |
+| **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S161350934 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 239 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 8% (journal page; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/15591816), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.20 | 2026-12-15 |
 | **i10-index** | 4013 | 2026-12-16 |
 | **Total Works** | 5100 | 2026-12-16 |
@@ -53,15 +53,15 @@
 | **Time to first decision** | 5 days (median, submission to first decision; no year stated on the page) ([source](https://onlinelibrary.wiley.com/journal/15591816), read 2026-12-18) | |
 | **Time to first review** | ~4.6 months (avg, first review round) | *(AI-research/SciRev community survey, n=5 user-reported reviews — small sample, low confidence)* |
 | **Time to acceptance (total)** | ~5.3 months (avg, accepted manuscripts) | *(AI-research/SciRev community survey, n=5 user-reported reviews — small sample, low confidence)* |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1147 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 86 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -98,8 +98,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or OnlineOpen under a Creative Commons licence ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,150 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **APC (if OA chosen)** | USD 3,940 / GBP 2,630 / EUR 3,310 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/fundedaccess.html), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +107,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No word limit stated; free format submission ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | No more than 250 words ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -121,7 +121,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -140,9 +142,9 @@
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -223,7 +225,7 @@
 
 **Cross-language checks performed:**
 - SciRev (scirev.org): 抓到具體數字 — n=5 reviews, 第一輪審稿4.6個月, 總處理5.3個月, 品質評分2.8/5, 整體體驗2.2/5, 難度3.7/5
-- 小木虫/fabiaoji/letpub (letpub.com.cn): 找到期刊基本資料(IF (figure not copied), JCR Q3, 中科院心理學3區)但『平均審稿速度』『平均錄用比例』欄位使用者未填寫任何數字 — 0 條具體審稿經驗分享
+- 小木虫/fabiaoji/letpub (letpub.com.cn): 找到期刊基本資料(中科院心理學3區)但『平均審稿速度』『平均錄用比例』欄位使用者未填寫任何數字 — 0 條具體審稿經驗分享
 - 知乎 (zhihu.com): 搜尋到疑似相關文章(SSCI期刊清單、好發期刊清單)但兩篇候選文章 zhuanlan.zhihu.com/p/245047433 與 p/372192664 皆回傳 HTTP 403,無法確認是否提及本刊或讀取內容 — 0 可用結果
 - Reddit r/AskAcademia: 站內搜尋「Journal of Applied Social Psychology」review 無任何結果 — 0 results
 - PTT: 未搜尋(此刊非台灣本地/中文社群常見討論主題,且已有小木虫/知乎管道涵蓋中文圈,判斷邊際效益低,故未執行)
@@ -267,3 +269,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,940. | @Zaious (AI-assisted) |

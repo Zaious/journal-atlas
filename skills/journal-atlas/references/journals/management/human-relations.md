@@ -4,7 +4,8 @@
 
 # Human Relations
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported, then 4 supported and 1 partial of 5 pairs from the corrected content; wrongly 'unreadable' pages found outside the sample were read and used. No first-hand human reports; not human-verified.
@@ -50,7 +51,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | No journal-stated figure found: the statistics page (live 2026-11-23 and copy 2026-04-14) says it lists "indicators of our recent editorial performance" but shows only journal quality lists, impact factor, article usage and the acceptance rate, and no decision-time figure. SciRev, n=2: an immediate rejection after 7 days, and a rejection after a first round of 5.9 weeks with 3 review reports (https://scirev.org/reviews/human-relations/, retrieved 2026-11-23; self-selected, no calendar dates) | SciRev, n=2 |
+| **Time to first decision** | 11 days, median ([source](https://journals.sagepub.com/description/HUM), read 2026-12-22). SciRev, n=2: an immediate rejection after 7 days, and a rejection after a first round of 5.9 weeks with 3 review reports (https://scirev.org/reviews/human-relations/, retrieved 2026-11-23; self-selected, no calendar dates) | Publisher figure; SciRev, n=2 |
 | **Time to first review** | Blank. The only datum is the 5.9-week report above (n=1) | |
 | **Time to acceptance (total)** | Blank. SciRev has no accepted-manuscript report for this journal (0 of 2 reviews are acceptances) | |
 | **Time to publication (after acceptance)** | Blank. No source found | |
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid. OpenAlex open-access status of the 385 works dated 2021-2026: hybrid 195, closed 117, green 54, bronze 19 (https://api.openalex.org/works?filter=primary_location.source.issn:0018-7267,publication_year:2021-2026&group_by=open_access.oa_status, retrieved 2026-11-23); the publisher's journal home copy (2025-07-16, https://web.archive.org/web/20250716011831/https://journals.sagepub.com/home/hum) tags individual articles "Open Access" or "Restricted access" |
-| **APC (if OA chosen)** | Blank. The publisher's fee page was not read. OpenAlex's source record lists USD 3900 and GBP 2859 (https://api.openalex.org/sources/S61446109, retrieved 2026-11-23); where OpenAlex took the figures from is not stated, so treat them as unverified |
+| **APC (if OA chosen)** | USD 4,170 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. No source read |
 
 ---
@@ -127,24 +128,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis, retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S61446109,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 313.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts from the scaffold, not article counts: a work can carry several topics, so the first row (1064) is a count of assignments across the source's works; OpenAlex lists 385 works for 2021-2026, and the scaffold's own window was not re-derived.
-
-| Topic | Article Count |
-|-------|--------------|
-| Job Satisfaction and Organizational Behavior | 1064 |
-| Management and Organizational Studies | 1035 |
-| Management Theory and Practice | 563 |
-| Social and Intergroup Psychology | 515 |
-| Team Dynamics and Performance | 457 |
-| Social Power and Status Dynamics | 349 |
-| Employee Performance and Management | 334 |
-| Leadership and Management in Organizations | 248 |
-| Employment, Labor, and Gender Studies | 248 |
-| Work-Family Balance Challenges | 239 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Job Satisfaction and Organizational Behavior | 43 | 43 of 313 |
+| Management and Organizational Studies | 34 | 34 of 313 |
+| Work-Family Balance Challenges | 16 | 16 of 313 |
+| Gender Diversity and Inequality | 15 | 15 of 313 |
+| Corporate Social Responsibility and Sustainability | 15 | 15 of 313 |
+| Team Dynamics and Performance | 8 | 8 of 313 |
+| Employment, Labor, and Gender Studies | 8 | 8 of 313 |
+| Entrepreneurship Studies and Influences | 7 | 7 of 313 |
+| Digital Economy and Work Transformation | 7 | 7 of 313 |
+| Ethics in Business and Education | 5 | 5 of 313 |
 
 ### Orientation
 
@@ -249,14 +248,14 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Journal-specific: if a dataset has produced other papers, the submission must include those manuscripts and a data transparency matrix listing the variables, or for qualitative work the quotations and observations, used in each and their overlap, updated when papers under review elsewhere progress; violation is grounds for rejection (live policies page, 2026-11-23, https://www.humanrelationsjournal.org/journal/our-policies/; same text in the 2025-05-03 copy). The PDF (https://www.humanrelationsjournal.org/wp-content/uploads/2026/01/Human-Relations-How-to-prepare-your-submission-Jan-2026-1.pdf) repeats a table of commonality for shared datasets (section 3) |
 | **OPSEC compatibility** | Double-blind with strict anonymisation: no author names, no acknowledgements, third-person citation of own work, no external links to supplementary material, and no "Author, year" placeholders (PDF section 2 and 7). Prior online publication is barred except institutional repository and conference proceedings (PDF section 3), and a preprint server is not named either way (https://www.humanrelationsjournal.org/wp-content/uploads/2026/01/Human-Relations-How-to-prepare-your-submission-Jan-2026-1.pdf) |
 | **AI use** | Live policies page (2026-11-23): AI use only for copy editing or proofing, declared at submission and in the cover letter (not in the manuscript), statement requested if accepted, unacknowledged use is grounds for rejection or retraction (https://www.humanrelationsjournal.org/journal/our-policies/). The 2025-05-03 copy had a different rule (cover letter and methods section, no AI-generated datasets) |
-| **Open access and cost** | Hybrid; APC not read (OpenAlex lists USD 3900 / GBP 2859, unverified); 195 of 385 works from 2021-2026 are hybrid open access in OpenAlex |
+| **Open access and cost** | Hybrid; APC USD 4,170; 195 of 385 works from 2021-2026 are hybrid open access in OpenAlex |
 | **Other** | The journal does not publish book reviews; translations of articles only through Sage-supported services at the requester's cost (live policies page, 2026-11-23; same in the 2025-05-03 copy) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **signal_quality (0-5)**: overall 3. Per layer: Crossref keyword counts (methods, topics, voice) 4 (388 records, 87.6% with abstracts, counts are lower bounds); OpenAlex metrics and country counts 4; publisher-wide policies 3 (Wayback copies dated 2024); journal-specific policies and guidelines 4 for the PDF (read directly, version January 2026) and 3 for the Wayback copies of the journal site (2025-05 to 2026-10); experiential layer 1 (SciRev n=2, self-selected, no calendar dates).
 
-**Per-subsection state (for the promotion gate)**: all seven subsections rest on counts or archived journal text. Reviewer behaviour, review time beyond n=2, reviewer-recommendation rules, ethics approval rules, independent-scholar rules and the APC stay blank. The journal-reported 3% acceptance (2025 live; 2023 in the older copy) and "about half desk rejected" statements are the strongest experiential facts and are single statements from the journal.
+**Per-subsection state (for the promotion gate)**: all seven subsections rest on counts or archived journal text. Reviewer behaviour, review time beyond n=2, reviewer-recommendation rules, ethics approval rules, and independent-scholar rules stay blank. The journal-reported 3% acceptance (2025 live; 2023 in the older copy) and "about half desk rejected" statements are the strongest experiential facts and are single statements from the journal.
 
 **Method.** Crossref records: `https://api.crossref.org/journals/0018-7267/works` (also via `works?filter=issn:0018-7267,from-pub-date:2021-01-01,until-pub-date:2026-11-23`, cursor paging, fields DOI, title, abstract, type, published, subject, author). 388 records, all of type journal-article, 340 with abstracts. Abstract HTML tags were stripped. Each keyword was matched with a Python regular expression, case-insensitive, over title plus abstract, counting a record once; shares divide by 340. The two first-person expressions are the exception: they were run over the abstract text alone, not title plus abstract (recomputed 2026-11-23: 316 and 21 on abstracts alone; 318 and 31 on title plus abstract). Title-only counts run over all 388 titles. OpenAlex counts use group_by queries on `primary_location.source.issn:0018-7267,publication_year:2021-2026` (385 works), no key or email, single requests. The first-person expressions are case-sensitive: any first person `\b(?:I|[Mm]y|[Ww]e|[Oo]ur)\b`, singular `\b(?:I|[Mm]y)\b`. The editorial-board counts come from the HTML table rows of the Wayback copy of the publisher's board page (class "ed-board-member" and its affiliation cell), taking the text after the last comma of each affiliation as the country as printed.
 
@@ -355,7 +354,7 @@ Africa* :: \bafrica\w*
 - Not read: Sage Choice fee page, publisher ethics policy, the guidance editorial https://doi.org/10.1177/00187267221148440.
 - LetPub: not checked for this journal (an attempt for another journal in this batch returned no usable record).
 
-**Fields deliberately left blank, and why:** time to acceptance and publication; reviewer reports published; R+R rounds; reviewer recommendations; ethics-approval rule; independent-scholar rule; APC (not read); word-limit negotiability; reviewer culture and competence (no first-hand source beyond SciRev n=2); JCR impact factor and quartile (paywalled, not stated).
+**Fields deliberately left blank, and why:** time to acceptance and publication; reviewer reports published; R+R rounds; reviewer recommendations; ethics-approval rule; independent-scholar rule; word-limit negotiability; reviewer culture and competence (no first-hand source beyond SciRev n=2); JCR impact factor and quartile (paywalled, not stated).
 
 **Cross-language and forum checks performed:**
 - SciRev (English): 2 reviews read directly (https://scirev.org/reviews/human-relations/); journal info fields empty.
@@ -375,17 +374,17 @@ Africa* :: \bafrica\w*
 - **Review papers**: submitted through the regular route they are desk rejected automatically; they go through the annual special-issue call (Format; guidelines copy 2026-10-03).
 - **Length and format**: 13,000 words including abstract and references; manuscripts that exceed it or are formatted incorrectly are sent back (Format).
 - **Resubmission and volume limits**: no resubmission after rejection unless the action editor invites it; at most two single-authored manuscripts per 12 months, six months apart (Format).
-- **AI**: AI-generated datasets are refused; every AI use must be in the cover letter and methods, and undisclosed use is grounds for rejection or retraction (AI Policy).
+- **AI**: AI may be used only for copy editing or proofing; it must be declared at submission and in the cover letter, and not in the manuscript; unacknowledged use is grounds for rejection or retraction ([source](https://www.humanrelationsjournal.org/journal/our-policies/), read 2026-12-22).
 - **Anonymisation**: the manuscript must be anonymised with no acknowledgements and third-person self-citation (Peer Review, Format).
 - **Shared datasets**: a data transparency matrix and the related manuscripts must be submitted; violation is grounds for rejection (Practical Concerns).
 
 ### Soft Tax
 
 - **Selectivity**: the journal states it desk rejects about half of submissions and accepted 3% of 1,587 submissions in 2025 (live statistics page, 2026-11-23; 3% of 1,415 in 2023 in the older copy) (Metrics). Time is therefore spent mostly on first-stage fit.
-- **Time**: the only turnaround data are SciRev's n=2 (immediate rejection after 7 days; one full-review rejection after 5.9 weeks); no time-to-acceptance exists (Review Cycle Time).
+- **Time**: the publisher gives a median of 11 days to first decision; beyond that there is only SciRev's n=2 (immediate rejection after 7 days; one full-review rejection after 5.9 weeks); no time-to-acceptance exists (Review Cycle Time).
 - **Cover-letter work**: authors must say which journal papers they build on and, for shared data, supply overlap tables (Framing Requirements, Format).
 - **Prior online posting**: online publication of an earlier version is barred except institutional repository and conference proceedings, and the policy text read does not say whether a preprint server counts (Preprint Policy).
-- **Open access cost**: gold open access carries an APC whose amount was not read (OpenAlex lists USD 3900 / GBP 2859, unverified; Open Access).
+- **Open access cost**: gold open access costs USD 4,170 (Open Access).
 
 ### Best Suited For
 
@@ -401,7 +400,7 @@ Africa* :: \bafrica\w*
 - Student-only simulation studies as the sole basis, which the guidelines say cannot support a paper (Framing Requirements).
 - Anyone planning book reviews: the journal does not publish them (Format, policies copy 2025-05-03).
 - Authors needing a verified turnaround figure before choosing: none exists beyond SciRev n=2 (Review Cycle Time).
-- Authors unwilling to disclose AI use in two places (AI Policy).
+- Authors who used AI for more than copy editing or proofing, or who will not declare it at submission and in the cover letter (AI Policy).
 
 ### Rejection Fallback Chain
 
@@ -424,3 +423,5 @@ Africa* :: \bafrica\w*
 | 2026-11-23 | Correction after independent check: the journal site is readable live (HTTP 200), not 403; acceptance rate updated to the live 2025 figure (3% of 1,587; 2023 figure kept as older); AI policy, submission-limit and governance facts updated from the live pages; first-person counts stated as abstract-only; fourth permitted use (book authored or edited by you) itemised | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported, then 4 supported and 1 partial of 5 pairs from the corrected content; wrongly 'unreadable' pages found outside the sample were read and used; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; AI rule in Hard Blockers corrected to the current policy page; median time to first decision added. | @Zaious (AI-assisted) |

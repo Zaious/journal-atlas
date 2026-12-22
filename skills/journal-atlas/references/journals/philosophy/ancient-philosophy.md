@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0740-2007 |
 | **ISSN (Online)** | 2154-4689 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.ancientphilosophy.com/ |
+| **URL** | https://www.pdcnet.org/ancientphil/ancient-philosophy |
 | **Author / Submission Guidelines** | https://www.pdcnet.org/ancientphil/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 約 4.5–4.8 個月平均決審時間 (Endoxa blog 彙整之作者自陳問卷，2011年起累計 22–28 筆回報；區間內個別經驗差異很大，曾有作者反映需主動追問編輯才收到回覆) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Average time to final decision about 4.5–4.8 months (author self-report survey compiled by the Endoxa blog, 22–28 reports accumulated since 2011; individual experiences within the range differ widely, and some authors reported having to chase the editor before getting a reply) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -88,7 +88,7 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許：工作論文集 (working-paper series) 發表不視為『已發表』，可先行公開草稿；SHERPA/RoMEO 將此刊列為 green 自我典藏政策
+> AI-research note (not broken down per-stage): Allowed: publication in a working-paper series is not treated as previously published, so drafts may be made public first; SHERPA/RoMEO lists this journal as having a green self-archiving policy
 > Source: https://scholarship.shu.edu/ancientphil/policies.html
 
 | Stage | Allowed? | Notes |
@@ -124,22 +124,13 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S146017412,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 130.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Classical Philosophy and Thought | 1292 |
-| Classical Antiquity Studies | 295 |
-| Historical, Religious, and Philosophical Studies | 273 |
-| Medieval and Classical Philosophy | 177 |
-| Diverse Historical and Scientific Studies | 82 |
-| History of Science and Medicine | 77 |
-| Philosophical Ethics and Theory | 63 |
-| Ethics in medical practice | 53 |
-| Byzantine Studies and History | 48 |
-| Biblical Studies and Interpretation | 42 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Classical Philosophy and Thought | 126 | 126 of 130 |
 
 ### Orientation
 
@@ -151,7 +142,7 @@
 
 **Current positioning (what the journal accepts now):** *(pending)*
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 古希臘與羅馬哲學之文本/文獻學研究 (textual-philological), 古希臘與羅馬科學史研究, 書評 (book reviews), 傳統歷史-哲學論證式論文 (historical-philosophical argumentation)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** textual-philological study of ancient Greek and Roman philosophy, research on the history of ancient Greek and Roman science, book reviews, traditional historical-philosophical argumentation
 
 ---
 
@@ -180,7 +171,7 @@
 
 ### Reviewer Pool Characteristics
 
-僅有單一匿名留言者表示『報告品質一直都很好』(reports are, in my experience, always good)，樣本數為 1，不足以構成群體性結論；SciRev 官方頁面本身查詢失敗 (403)，無法取得平台聚合數據。
+Only a single anonymous commenter states that "reports are, in my experience, always good", a sample of 1, not enough for a group-level conclusion; the query of the SciRev official page itself failed (403), so platform aggregate data could not be obtained.
 
 ### Sensitive Topics
 
@@ -247,3 +238,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Home page that no longer opens replaced by the publisher's journal page. | @Zaious (AI-assisted) |

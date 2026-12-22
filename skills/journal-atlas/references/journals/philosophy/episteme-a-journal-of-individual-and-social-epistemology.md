@@ -4,7 +4,8 @@
 
 # Episteme: A Journal of Individual and Social Epistemology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1750-0117 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.cambridge.org/core/journals/episteme |
-| **Author / Submission Guidelines** | https://www.cambridge.org/core/services/publishing-ethics/authorship-and-contributorship-journals |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/episteme/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
@@ -42,7 +43,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [38/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [38/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -94,7 +95,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Publisher policy applies | Authors are sent to the Cambridge University Press preprint policy ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -103,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Full OA ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -114,7 +115,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 12,000 words, including notes and references ([source](https://www.cambridge.org/core/journals/episteme/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -125,22 +126,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S116734912,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 310.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 681 |
-| Philosophy and Theoretical Science | 214 |
-| Feminist Epistemology and Gender Studies | 208 |
-| Political Philosophy and Ethics | 154 |
-| Psychology of Moral and Emotional Judgment | 150 |
-| Philosophy and History of Science | 124 |
-| Free Will and Agency | 122 |
-| Diverse Scientific and Economic Studies | 103 |
-| Misinformation and Its Impacts | 99 |
-| Legal case studies and regulations | 63 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 195 | 195 of 310 |
+| Feminist Epistemology and Gender Studies | 30 | 30 of 310 |
+| Philosophical Ethics and Theory | 12 | 12 of 310 |
+| Misinformation and Its Impacts | 9 | 9 of 310 |
+| Political Theory and Democracy | 6 | 6 of 310 |
+| Education, Philosophy, and Society | 3 | 3 of 310 |
+| Decision-Making and Behavioral Economics | 2 | 2 of 310 |
+| Philosophy of Biology and Scientific Explanation | 2 | 2 of 310 |
+| Free Will and Agency | 2 | 2 of 310 |
+| Logic and Philosophy of Science | 2 | 2 of 310 |
 
 ### Orientation
 
@@ -192,14 +193,6 @@
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
 
 - year: 2026 | role: author | outcome: reviewer rejected; under review | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/06_verification_as_an_epistemic_practice.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/14_uncertainty_limits_of_explanation.html | notes: Paper 06 under review since 2026-03-12 (EPI-2026-0076); Paper 14 reviewer rejected 2026-04-16 (EPI-2026-0092, not a desk rejection); Paper 24 not included — no individual paper page found, index-only, and its title ('Verification as an Epistemic Practice: Toward a Philosophical Account of Independent Knowledge Evaluation') extends Paper 06's ('Verification as an Epistemic Practice'), so it is probably the same manuscript
 
@@ -261,3 +254,6 @@
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 2 submissions: Paper 06 under review since 2026-03-12; Paper 14 reviewer rejected 2026-04-16; Paper 24 not included, index-only) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: Paper 24 exclusion reason corrected — not 'index-only' (index-only rows are counted elsewhere), but its title extends Paper 06's, so it is probably the same manuscript | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; preprint rule added. | @Zaious (AI-assisted) |

@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope statement. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2729999759,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 446.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Topic Modeling | 705 |
-| Natural Language Processing Techniques | 609 |
-| Multimodal Machine Learning Applications | 177 |
-| Text Readability and Simplification | 107 |
-| Speech and dialogue systems | 89 |
-| Advanced Text Analysis Techniques | 63 |
-| Speech Recognition and Synthesis | 55 |
-| Sentiment Analysis and Opinion Mining | 38 |
-| Text and Document Classification Technologies | 35 |
-| Explainable Artificial Intelligence (XAI) | 34 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Topic Modeling | 147 | 147 of 446 |
+| Natural Language Processing Techniques | 93 | 93 of 446 |
+| Speech and dialogue systems | 25 | 25 of 446 |
+| Domain Adaptation and Few-Shot Learning | 14 | 14 of 446 |
+| Speech Recognition and Synthesis | 13 | 13 of 446 |
+| Multimodal Machine Learning Applications | 13 | 13 of 446 |
+| Explainable Artificial Intelligence (XAI) | 13 | 13 of 446 |
+| Adversarial Robustness in Machine Learning | 11 | 11 of 446 |
+| Sentiment Analysis and Opinion Mining | 10 | 10 of 446 |
+| Ethics and Social Impacts of AI | 8 | 8 of 446 |
 
 ### Orientation
 
@@ -259,3 +259,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from ACL community conventions (TACL editorial norms + ACL/EMNLP/NAACL review culture in journal format). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

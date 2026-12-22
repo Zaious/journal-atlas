@@ -4,7 +4,8 @@
 
 # Language
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly 'unreadable' editorial was read and counts were recomputed afterwards. No first-hand human reports; not human-verified.
@@ -20,8 +21,8 @@
 | **Publisher** | Cambridge University Press, on behalf of the Linguistic Society of America, which owns the journal (https://www.cambridge.org/core/journals/language/information/about-this-journal; Crossref publisher string "Cambridge University Press", https://api.crossref.org/journals/0097-8507; retrieved 2026-11-23). The Editors' Report for volume 101 says the journal was self-published by the Society until the end of 2025 and that Cambridge University Press took over publication operations on 1 January 2026 (https://doi.org/10.1017/S0097850726000123) |
 | **ISSN (Print)** | 0097-8507 |
 | **ISSN (Online)** | 1535-0665 (both ISSNs confirmed as one journal titled "Language" in Crossref, https://api.crossref.org/journals/0097-8507 and https://api.crossref.org/journals/1535-0665, retrieved 2026-11-23) |
-| **Founded** | Volume 1 in 1925: the journal's list of past editors starts with a 1925-1939 term (https://www.cambridge.org/core/journals/language/information/about-this-journal/editorial-board) and Crossref holds 38 DOIs dated 1925 (https://api.crossref.org/journals/0097-8507). The Society itself describes itself as founded in 1924 (https://www.linguisticsociety.org/content/language-submission-guidelines, retrieved 2026-11-23). The volume 101 report calls volume 101 the first of the journal's second century (https://doi.org/10.1017/S0097850726000123) |
-| **URL** | https://www.cambridge.org/core/journals/language ; society page https://www.linguisticsociety.org/lsa-publications/language |
+| **Founded** | Volume 1 in 1925: the journal's list of past editors starts with a 1925-1939 term (https://www.cambridge.org/core/journals/language/information/about-this-journal/editorial-board) and Crossref holds 38 DOIs dated 1925 (https://api.crossref.org/journals/0097-8507). The Society itself describes itself as founded in 1924 (https://www.lsadc.org, read 2026-12-22). The volume 101 report calls volume 101 the first of the journal's second century (https://doi.org/10.1017/S0097850726000123) |
+| **URL** | https://www.cambridge.org/core/journals/language ; society page https://www.lsadc.org/language |
 | **Author Guidelines** | https://www.cambridge.org/core/journals/language/information/author-instructions (subpages: preparing-your-materials, submitting-your-materials, fees-and-pricing), read with curl on 2026-11-23 |
 | **Society / Association** | Linguistic Society of America (LSA); the journal is described as its flagship journal (https://www.cambridge.org/core/journals/language, retrieved 2026-11-23) |
 | **Editorial Board Location** | OpenAlex source country code: US (https://openalex.org/S176347361). Live board page (https://www.cambridge.org/core/journals/language/information/about-this-journal/editorial-board, retrieved 2026-11-23): Editor Shelome Gooden (University of Pittsburgh) and Co-Editor Michael Putnam (Pennsylvania State University), both USA; per-country recount of all 24 entries in Reviewer Pool Characteristics |
@@ -103,7 +104,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Wholly gold open access for articles accepted from volume 102 (2026); the journal home page and the LSA page both say so (https://www.cambridge.org/core/journals/language and https://www.linguisticsociety.org/lsa-publications/language, retrieved 2026-11-23). OpenAlex open-access status of the 239 records typed article, 2021-11-23 to 2026-11-23: closed 135, bronze 49, green 31, hybrid 24 (OpenAlex works API, retrieved 2026-11-23), consistent with the earlier subscription era |
+| **Model** | Full OA: wholly gold open access for articles accepted from volume 102 (2026); the journal home page and the LSA page both say so (https://www.cambridge.org/core/journals/language and https://www.lsadc.org/language, read 2026-12-22). OpenAlex open-access status of the 239 records typed article, 2021-11-23 to 2026-11-23: closed 135, bronze 49, green 31, hybrid 24 (OpenAlex works API, retrieved 2026-11-23), consistent with the earlier subscription era |
 | **APC (if OA chosen)** | GBP 2610 or USD 3655 per article; LSA members as corresponding author GBP 2220 or USD 3105 (15% discount); additional taxes may apply (https://www.cambridge.org/core/journals/language/information/author-instructions/fees-and-pricing, retrieved 2026-11-23). Funding routes (https://www.cambridge.org/core/journals/language/information/journal-policies/open-access-options): institutional agreements with Cambridge, the Cambridge Open Equity Initiative for authors from over 100 low- and middle-income countries, Research4Life, third-party funding, or an APC discount or waiver requested after acceptance and decided by Cambridge, not by the editors. Book reviews, commentaries and rejoinders carry no APC (author-instructions page, https://www.cambridge.org/core/journals/language/information/author-instructions) |
 | **Gold OA offered?** | Yes, and it is the only route since 2026 (same pages) |
 | **Read & Publish agreements** | The page says authors at institutions with an open access agreement with Cambridge are covered in most cases and points to an eligibility checker; no list of institutions was read (https://www.cambridge.org/core/journals/language/information/journal-policies/open-access-options) |
@@ -257,7 +258,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - https://www.cambridge.org/core/journals/language and its information subpages: about-this-journal, editorial-board, journal-metrics, author-instructions, preparing-your-materials, submitting-your-materials, fees-and-pricing, publication-process-after-acceptance, peer-review-information/review-process, peer-review-information/instructions-for-peer-reviewers, journal-policies/open-access-options, journal-policies/research-transparency (all retrieved 2026-11-23)
 - https://doi.org/10.1017/S0097850726000123 (The Editors' Report, Language 102(2), June 2026, open access; submission counts, decision times, volume 101 contents, referee list)
 - https://doi.org/10.1353/lan.2021.0016 (Coetzee and Beavers, 2021 editorial; the 4-page PDF was downloaded with curl and read in full)
-- https://www.linguisticsociety.org/lsa-publications/language and https://www.linguisticsociety.org/content/language-submission-guidelines
+- https://www.lsadc.org/language and https://www.lsadc.org (the society's new domain)
 - https://api.crossref.org/journals/0097-8507 and https://api.crossref.org/journals/1535-0665
 - https://api.crossref.org/journals/0097-8507/works (filter from-pub-date:2021-11-23,until-pub-date:2026-11-23, cursor paging, no e-mail parameter; keyword, first-person and authorship counts)
 - https://api.openalex.org/works (not independently re-run; filter primary_location.source.id:S176347361, 2021-11-23 to 2026-11-23; paged with page=, no key, no email; group_by=primary_topic.id for topics)
@@ -352,3 +353,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; a wrongly 'unreadable' editorial was read and counts were recomputed afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Open access model put first in its row; links of the Linguistic Society moved to its new domain. | @Zaious (AI-assisted) |

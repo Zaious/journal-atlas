@@ -4,7 +4,8 @@
 
 # Journal of Communication
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs). No first-hand human reports; not human-verified.
@@ -106,7 +107,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "JoC is a hybrid open access journal" (publish-with-us copy 2025-04-23). OpenAlex open-access status of the 286 works dated 2021-01-01 to 2026-11-23: closed 161, hybrid 75, green 35, bronze 15 (https://api.openalex.org/works?filter=primary_location.source.id:S107737141,from_publication_date:2021-01-01,to_publication_date:2026-11-23&group_by=open_access.oa_status, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | 4235 USD as listed in the OpenAlex source record (https://api.openalex.org/sources/S107737141, apc_prices, retrieved 2026-11-23). The OUP charges page (https://academic.oup.com/journals/pages/open_access/charges) is an interactive form that did not render in curl, the archive or WebFetch, so the figure is not confirmed from the publisher. Real browser also failed to give the amount: the OUP charges page is a form that needs journal and article details entered, and form entry was outside the rules of this read. The guidelines (live page 2026-11-24, same text as the copy) say the licence is chosen after acceptance, and that authors may be eligible for a discount based on society membership; the discount size was not readable |
+| **APC (if OA chosen)** | USD 4,625 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | The guidelines say OUP has "a growing number" of Read and Publish agreements with institutions and consortia; no participant list was read (guidelines copy 2026-02-01) |
 
 ---
@@ -130,24 +131,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S107737141,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 231.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts from the source record (https://api.openalex.org/sources/S107737141), not article counts: a work can carry several topics, and the first row (1670) exceeds the 286 works the journal has in 2021-2026, so the figures cannot be five-year counts. They probably span the full archive of 4787 works; the period is not verified.
-
-| Topic | Article Count |
-|-------|--------------|
-| News Media Framing and Political Communication | 1670 |
-| Interpersonal and Organizational Communication | 560 |
-| Journalism and Media Studies | 505 |
-| Media and Digital Communication | 485 |
-| Media Influence and Politics | 474 |
-| Media Influence and Health | 400 |
-| Mediatization and Communication for Social Change | 339 |
-| Rhetoric and Communication Studies | 277 |
-| Social Media and Politics | 199 |
-| Social and Intergroup Psychology | 174 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 30 | 30 of 231 |
+| Misinformation and Its Impacts | 21 | 21 of 231 |
+| Media Influence and Health | 18 | 18 of 231 |
+| Social Media and Politics | 11 | 11 of 231 |
+| Academic Publishing and Open Access | 8 | 8 of 231 |
+| Attachment and Relationship Dynamics | 7 | 7 of 231 |
+| Media Influence and Politics | 5 | 5 of 231 |
+| Media and Digital Communication | 5 | 5 of 231 |
+| scientometrics and bibliometrics research | 4 | 4 of 231 |
+| Impact of Technology on Adolescents | 4 | 4 of 231 |
 
 ### Orientation
 
@@ -248,7 +247,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | A Data Availability Statement is a requirement for published articles, under the heading "Data availability"; the journal "strongly encourages" making data available where ethically feasible; datasets must be cited with a persistent identifier; voluntary Open Science Badges (open materials, open data, preregistered) are offered (guidelines copy 2026-02-01, https://web.archive.org/web/20260201212514/https://academic.oup.com/joc/pages/general_instructions) |
 | **OPSEC compatibility** | Double-anonymous review: identifying information removed from main and supplemental documents, self-citation in the third person, preregistration free of author information; the title page is retained by the editors (guidelines copy 2026-02-01, https://web.archive.org/web/20260201212514/https://academic.oup.com/joc/pages/general_instructions). Author's Original Version may be posted anywhere before acceptance (OUP policy copy 2026-11-02, https://web.archive.org/web/20261102215712/https://academic.oup.com/pages/self_archiving_policy_b), which would expose identity; whether the journal treats a posted preprint as a problem for anonymity is not stated |
 | **AI use** | AI Use Declaration required on the title page; OUP journals disclosure policy applies (see AI Policy) |
-| **Open access and cost** | Hybrid; OpenAlex lists an APC of 4235 USD (not confirmed: the publisher's charge form could not be used); society-membership discount exists, amount unread (see Open Access) |
+| **Open access and cost** | Hybrid; the APC is USD 4,625; society-membership discount exists, amount unread (see Open Access) |
 | **Originality screening** | The guidelines state manuscripts "may also be screened" with third-party services for integrity issues such as image alteration and paper-mill activity (guidelines copy 2026-02-01, https://web.archive.org/web/20260201212514/https://academic.oup.com/joc/pages/general_instructions); a similarity-check service is not named |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -305,7 +304,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: the guidelines say decisions on initial submissions usually come within 90 days (Review Cycle Time); SciRev reports 2.2 months for a first round and 3.3 months for handling accepted manuscripts (n=2, anecdote).
-- **Open access cost**: gold OA is paid; OpenAlex lists 4235 USD, not confirmed by the publisher (Open Access). Green deposit of the accepted manuscript is subject to a 12-month embargo (Preprint Policy).
+- **Open access cost**: gold OA is paid and costs USD 4,625 (Open Access). Green deposit of the accepted manuscript is subject to a 12-month embargo (Preprint Policy).
 - **Reporting burden**: effect sizes expected, a data availability statement required, and an optional supplemental document with instruments and code is invited and may be requested at revision (Format, Practical Concerns).
 - **Preprint and anonymity**: posting a preprint is allowed by the publisher but would expose identity under double-anonymous review (Preprint Policy, OPSEC compatibility).
 
@@ -346,3 +345,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author guidelines: 8000-word limit, AI Use Declaration, IRB statement, submission cap; board; AI policy; 12-month embargo; APC still behind a form) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

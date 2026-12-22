@@ -94,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access since 1 January 2024 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 4,850 / GBP 3,700 / EUR 4,120 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18) |
+| **Model** | Full OA since 1 January 2024 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,850 / GBP 3,700 / EUR 4,120 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18). Perspectives and Short Reports: USD 2,425; Practice and Policy: USD 1,213; Letters to the Editor and replies: free ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-22) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S108427512,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 10,030.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Dementia and Cognitive Impairment Research | 24256 |
-| Alzheimer's disease research and treatments | 17081 |
-| Functional Brain Connectivity Studies | 4052 |
-| Neurological Disease Mechanisms and Treatments | 3625 |
-| Cholinesterase and Neurodegenerative Diseases | 3349 |
-| Advanced Neuroimaging Techniques and Applications | 2981 |
-| Neuroinflammation and Neurodegeneration Mechanisms | 2632 |
-| Health, Environment, Cognitive Aging | 2387 |
-| Neurological Disorders and Treatments | 1493 |
-| Advanced MRI Techniques and Applications | 1457 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Dementia and Cognitive Impairment Research | 4979 | 4979 of 10030 |
+| Alzheimer's disease research and treatments | 2039 | 2039 of 10030 |
+| Neuroinflammation and Neurodegeneration Mechanisms | 197 | 197 of 10030 |
+| Ethics in Clinical Research | 115 | 115 of 10030 |
+| Parkinson's Disease Mechanisms and Treatments | 104 | 104 of 10030 |
+| Functional Brain Connectivity Studies | 91 | 91 of 10030 |
+| Cerebrovascular and genetic disorders | 82 | 82 of 10030 |
+| Down syndrome and intellectual disability research | 78 | 78 of 10030 |
+| Sleep and related disorders | 63 | 63 of 10030 |
+| Amyotrophic Lateral Sclerosis Research | 63 | 63 of 10030 |
 
 ### Orientation
 
@@ -263,3 +263,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; open access fees of the cheaper article types added. | @Zaious (AI-assisted) |

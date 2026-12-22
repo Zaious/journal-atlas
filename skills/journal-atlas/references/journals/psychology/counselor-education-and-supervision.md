@@ -4,7 +4,8 @@
 
 # Counselor Education and Supervision
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [376/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [376/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -80,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure only |
 | **Leniency (1-5)** | 3 |
-| **Summary** | AI use is permitted but must be disclosed. ACES Online journal-update page states Wiley's Research Exchange platform runs a mandatory pre-check before manuscripts reach the CE&S editorial office, screening for plagiarism and possible AI use; authors must disclose any AI use "in accordance with journal and APA expectations, including safeguards taken." This is journal-specific confirmation layered on Wiley's general (publisher-wide, not CE&S-specific) generative-AI authorship policy, which bans listing AI as an author and requires disclosure of substantive generative-AI use with tool name/version and purpose (source: Wiley Generative AI Policy PDF, https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf). No CE&S-specific numeric threshold or outright ban found, hence leniency scored mid-range (conditional/disclosure-based, not open, not banned). |
-| **Source URL** | https://acesonline.net/counselor-education-and-supervision-journal-update/ |
+| **Summary** | Journal's own: all authors must transparently disclose the use of AI and AI-assisted technologies ([source](https://onlinelibrary.wiley.com/page/journal/15566978/homepage/forauthors.html), read 2026-12-22). The association's update page adds that a pre-check on Wiley's platform screens manuscripts for plagiarism and possible AI use before they reach the editors ([source](https://acesonline.net/counselor-education-and-supervision-journal-update/)). Publisher-wide (Wiley): AI cannot be an author |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/15566978/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2630 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15566978/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,690 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15566978/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -265,3 +266,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,630 to USD 3,190; open access model filled; the journal's own AI rule added. | @Zaious (AI-assisted) |

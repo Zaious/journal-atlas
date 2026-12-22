@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0305-0009 |
 | **ISSN (Online)** | 1469-7602 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/jcl |
+| **URL** | https://www.cambridge.org/core/journals/journal-of-child-language |
 | **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [141/1193] (文学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [141/1193] (Literature); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous review by two reviewers ([source](http://assets.cambridge.org/JCL/JCL_ifc.pdf), read 2026-12-18) |
+| **Type** | Double anonymous; two reviewers ([source](https://www.cambridge.org/core/journals/journal-of-child-language/information/peer-review-information), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Cambridge University Press 通用 AI 政策套用於本刊(非期刊專屬條款)。核心:AI/LLM 工具不得列為作者(不符合當責要求);若使用 AI 生成文字/圖像,或用於分析/萃取資料洞見,須揭露(於致謝、方法或圖說中),須註明工具名稱、版本、使用日期、存取方式與使用範圍說明。屬「有條件允許」(gate=conditional):可用但須揭露,不禁止使用本身。leniency 給 3(中性):非全面禁止,但要求嚴格揭露且不得用於生成可影響原創性判斷之核心內容。 |
+| **Summary** | This is Cambridge University Press's general AI policy applied to this journal (not a journal-specific clause). Core: AI/LLM tools may not be listed as authors (they do not meet accountability requirements); if AI is used to generate text/images, or to analyse/extract data insights, it must be disclosed (in acknowledgments, methods or figure captions), stating the tool name, version, date of use, means of access and scope of use. This is "conditionally allowed" (gate=conditional): usable but must be disclosed; use itself is not prohibited. leniency is given 3 (neutral): not a total ban, but strict disclosure is required, and it may not be used to generate core content that could affect judgments of originality. |
 | **Source URL** | https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許——作者可於個人網站、機構典藏庫或預印本典藏庫(如公開分享的預印本)發表預印本,不視為重複發表/優先發表,但須依循 Cambridge University Press 之 Preprint Policy 進行版本管理(如接受後更新為出版版本之連結/替換)。
+> AI-research note (not broken down per-stage): Allowed; authors may post preprints on personal websites, institutional repositories or preprint archives (such as publicly shared preprints), which is not considered duplicate/prior publication, but version management must follow Cambridge University Press's Preprint Policy (such as updating to a link to/replacement with the published version after acceptance).
 > Source: https://www.cambridge.org/core/journals/journal-of-child-language/information/author-instructions/preparing-your-materials
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以量化實證研究為主(Research Articles、較短的 Brief Research Reports、偶有 Review Articles)。研究須包含定量資料分析;個案研究設計須提出充分理由(quantitative-lite/純質性個案不易被接受,除非有強力論證)。
+**Current positioning (what the journal accepts now):** Mainly quantitative empirical research (Research Articles, shorter Brief Research Reports, occasional Review Articles). Research must include quantitative data analysis; case study designs must give sufficient justification (quantitative-lite/purely qualitative cases are not readily accepted unless strongly argued).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 量化實證研究 (quantitative empirical studies), 語料庫/縱貫追蹤研究, 跨語言/跨文化兒童語言習得比較研究, 含理由充分的個案研究 (case studies with strong rationale), 短篇研究報告 (Brief Research Reports), 文獻回顧型論文 (Review Articles,較少見)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative empirical studies, corpus/longitudinal follow-up research, cross-linguistic/cross-cultural comparative research on child language acquisition, case studies with strong rationale, Brief Research Reports, review-type papers (Review Articles, less common)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 跨學科取向(心理學、語言學、認知科學、人類學交會);投稿須明確定位在兒童語言行為的科學研究,理論或原則性貢獻是評估重點,非僅描述性報告。
+- **Framing requirement noted by AI research:** Interdisciplinary orientation (where psychology, linguistics, cognitive science and anthropology meet); submissions must be clearly positioned as scientific research on children's language behaviour, and theoretical or principled contribution is a focus of assessment, not merely descriptive reporting.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +262,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced. | @Zaious (AI-assisted) |

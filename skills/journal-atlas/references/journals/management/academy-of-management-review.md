@@ -4,7 +4,8 @@
 
 # Academy of Management Review
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; board count and country tally corrected afterwards. No first-hand human reports; not human-verified.
@@ -128,24 +129,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S46763546,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 244.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the first row (1211) exceeds the 263 records the journal has in the 2021-11-23 to 2026-11-23 window. The scaffold's window is the source's "last 5 years" and was not recomputed.
-
-| Topic | Article Count |
-|-------|--------------|
-| Management and Organizational Studies | 1211 |
-| Management Theory and Practice | 768 |
-| Job Satisfaction and Organizational Behavior | 580 |
-| Innovation and Knowledge Management | 396 |
-| Leadership and Management in Organizations | 306 |
-| Business Strategies and Management Research | 231 |
-| Global and Cross-Cultural Management | 176 |
-| Management and Organizational Practices | 169 |
-| Human Resource and Talent Management | 166 |
-| Organizational Management and Change | 166 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Management and Organizational Studies | 45 | 45 of 244 |
+| Entrepreneurship Studies and Influences | 30 | 30 of 244 |
+| Business Strategies and Management Research | 12 | 12 of 244 |
+| Innovation and Knowledge Management | 10 | 10 of 244 |
+| Job Satisfaction and Organizational Behavior | 8 | 8 of 244 |
+| Artificial Intelligence Applications | 8 | 8 of 244 |
+| Team Dynamics and Performance | 7 | 7 of 244 |
+| Corporate Finance and Governance | 6 | 6 of 244 |
+| Gender Diversity and Inequality | 6 | 6 of 244 |
+| Academic Writing and Publishing | 6 | 6 of 244 |
 
 ### Orientation
 
@@ -397,3 +396,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; board count and country tally corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (journal home, current issue, calls-for-papers list; the /page/submit URL is a 404) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

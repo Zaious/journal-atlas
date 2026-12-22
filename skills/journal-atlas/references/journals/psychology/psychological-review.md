@@ -4,7 +4,8 @@
 
 # Psychological Review
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 0033-295X |
 | **ISSN (Online)** | 1939-1471 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/journals/rev/ |
+| **URL** | https://www.apa.org/pubs/journals/rev |
 | **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai; https://www.apa.org/pubs/journals/rev/submit |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +40,9 @@
 | **h-index** | 537 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 5.04 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 上「manuscripts received / acceptance rate / rejection rate」欄位標示為 n/a(編輯未提供);唯一顯示的近期評論評價「Very good process」,整體手稿處理評分3.5/5,審稿報告品質4.0/5(僅代表單一投稿者主觀經驗,非統計代表性數據)。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | On SciRev the "manuscripts received / acceptance rate / rejection rate" fields are marked n/a (not provided by the editors); the only recent review shown says "Very good process", overall manuscript handling rated 3.5/5, review report quality 4.0/5 (represents only a single submitter's subjective experience, not statistically representative data). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [24/657] (心理学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [24/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev 聚合數據(僅3筆評論,樣本量極小):平均首輪決定約2.3個月;平均總審稿時間約6.8個月(約29.6週);立即拒稿(immediate rejection)約41天。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 6.8 months in total (SciRev, n=3). Detail: SciRev aggregate data (only 3 reviews, very small sample): average first-round decision about 2.3 months; average total review time about 6.8 months (about 29.6 weeks); immediate rejection about 41 days. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Open (unmasked) review by default; masked/double-masked review available on author request (author must supply anonymized manuscript + identify names/affiliations only in cover letter) |
+| **Type** | Open (unmasked) review by default; masked/double-masked review available on author request (author must supply anonymized manuscript + identify names/affiliations only in cover letter) ([archived copy of 2026-10-12](https://web.archive.org/web/20261012044409/https://www.apa.org/pubs/journals/rev/submit), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | APA 全刊通用政策(適用 Psychological Review,submit 頁面明確引用):AI 不得列為作者;若使用生成式 AI 撰寫手稿內容,須在 Methods/作者說明中揭露並引用該 AI 工具;作者對 AI 產出內容之正確性負完全責任。編輯/審稿人不得將投稿內容輸入生成式 AI(保密考量)。無 Psychological Review 專屬(比全刊政策更嚴或更寬)的加註,故評為出版社統一政策、非期刊特化(leniency 給 3=中性允許+揭露門檻,而非完全禁止或完全開放)。 |
+| **Summary** | APA generic policy for all its journals (applies to Psychological Review; explicitly cited on the submit page): AI may not be listed as an author; if generative AI is used to write manuscript content, this must be disclosed in Methods/the author note and the AI tool cited; authors bear full responsibility for the correctness of AI output. Editors/reviewers may not input submitted content into generative AI (confidentiality). There is no addition specific to Psychological Review (stricter or looser than the all-journal policy), so it is rated a publisher unified policy, not journal-specialised (leniency given 3=neutral permission + disclosure threshold, rather than a total ban or fully open). |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai; https://www.apa.org/pubs/journals/rev/submit |
 
 ### Preprint Policy
@@ -93,7 +94,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([archived copy of 2026-10-12](https://web.archive.org/web/20261012044409/https://www.apa.org/pubs/journals/rev/submit), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 for the open access option (APA price for all its subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No upper limit; authors must justify a text longer than 15,000 words ([archived copy of 2026-12-19](https://web.archive.org/web/20261219092544/https://www.apa.org/pubs/journals/rev/), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words, on a separate page ([archived copy of 2026-10-12](https://web.archive.org/web/20261012044409/https://www.apa.org/pubs/journals/rev/submit), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 僅接受理論性貢獻(theoretical reviews、formal models、conceptual/理論分析),明確排除:純文獻綜述、方法/設計問題探討、單純實證發現報告。可接受「直接複製驗證(direct replications)」但須鑲嵌於新或強化的理論框架內。無字數上限,但超過15,000字需附正當理由說明(官方頁面數字;另一第三方轉述為25,000字,存在出入,以官方 apa.org 頁面為準)。2026年3月已刊出之近期文章例:'A Theory of Multiattribute Search and Choice'(Gluth, Deakin, & Rieskamp)為決策理論模型,與官方定位一致。未查得近期(2024-2026)特刊 CFP 之具體主題與截止日(calls-for-papers 頁面僅列出通用連結,無揭露內容)。
+**Current positioning (what the journal accepts now):** Accepts only theoretical contributions (theoretical reviews, formal models, conceptual/theoretical analyses), explicitly excluding: pure literature reviews, discussions of method/design issues, and reports of purely empirical findings. "Direct replications" are acceptable but must be embedded in a new or strengthened theoretical framework. No word limit, but more than 15,000 words requires justification (official page figure; another third-party relay says 25,000 words, a discrepancy; go by the official apa.org page). Example of a recent article published in March 2026: 'A Theory of Multiattribute Search and Choice' (Gluth, Deakin, & Rieskamp) is a decision theory model, consistent with the official positioning. No specific topics or deadlines of recent (2024-2026) special issue CFPs were found (the calls-for-papers page only lists generic links, with no content shown).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 形式化/數理模型(formal/mathematical models), 理論整合與系統性理論比較評估(systematic evaluation of competing theories), 概念分析(conceptual analysis), 理論性直接複製驗證(direct replication embedded in theory-testing), Theoretical Notes(短篇理論評論/對既有理論的批評與討論)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** formal/mathematical models, theoretical integration and systematic evaluation of competing theories, conceptual analysis, direct replication embedded in theory-testing, Theoretical Notes (short theoretical commentaries/critiques and discussions of existing theories)
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確框架為「理論貢獻」而非實證報告;若為複製驗證研究,須清楚說明其如何鑲嵌於理論建構或檢驗中,否則會被視為超出範疇。
+- **Framing requirement noted by AI research:** Submissions must be clearly framed as a "theoretical contribution" rather than an empirical report; for replication studies, how they are embedded in theory building or testing must be clearly explained, otherwise they will be regarded as out of scope.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +262,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; word limit filled. | @Zaious (AI-assisted) |

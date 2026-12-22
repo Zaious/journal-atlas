@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: a standard licence or an open access licence ([source](https://academic.oup.com/psychsocgerontology/pages/General_Instruction_2), read 2026-12-18) |
-| **APC (if OA chosen)** | EUR 2,500 for immediate open access — third-party (CountryOfPapers) ([source](https://countryofpapers.com/journal/journals-of-gerontology---series-b-psychological-sciences-and-social-sciences), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,813 excl. tax if open access is chosen ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22); 20% off for society members |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -118,7 +118,9 @@
 
 > Subject coverage per journal scope. Retrieved 2026-05-17.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -260,3 +262,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,813. | @Zaious (AI-assisted) |

@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0031-5621 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **URL** | https://onlinelibrary.wiley.com/journal/14680114 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -135,7 +135,7 @@
 | Philosophical Ethics and Theory | 292 |
 | Free Will and Agency | 212 |
 | Political Philosophy and Ethics | 178 |
-| Philosophy and History of Science | 157 |
+| Philosophy of Biology and Scientific Explanation | 157 |
 | Psychology of Moral and Emotional Judgment | 132 |
 | Classical Philosophy and Thought | 87 |
 | Theology and Philosophy of Evil | 87 |
@@ -249,3 +249,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC, initial review time, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |

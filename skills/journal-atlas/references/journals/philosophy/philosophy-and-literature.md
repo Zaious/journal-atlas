@@ -4,10 +4,13 @@
 
 # Philosophy and Literature
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+> **Publication status:** Paused — closed to submissions until 2027-05-15 (a hiatus that began on 15 October 2026) ([source](https://www.press.jhu.edu/journals/philosophy-and-literature), read 2026-12-22).
 
 ---
 
@@ -21,8 +24,8 @@
 | **ISSN (Print)** | 0190-0013 |
 | **ISSN (Online)** | 1086-329X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.press.jhu.edu/journals/philosophy_and_literature/ |
-| **Author / Submission Guidelines** | https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf |
+| **URL** | https://www.press.jhu.edu/journals/philosophy-and-literature/author-guidelines |
+| **Author / Submission Guidelines** | https://www.press.jhu.edu/journals/philosophy-and-literature/author-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +42,9 @@
 | **h-index** | 43 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.04 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 2024/10/15 至 2025/8/31 曾實施投稿暫停(moratorium),官方說法是為了消化已接受但未出版的稿件、將接受到出版的等候時間縮回一年以內——側面顯示稿件累積量大、出版排隊時間曾超過一年。此為出版社官方聲明,非第一手投稿者經驗。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | *(pending)* |  |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [636/1193] (文学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [636/1193] (Literature); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 編輯主導式審查(非傳統雙盲外審)——依期刊 Hopkins Press 頁面文字:所有投稿先由主編初閱,部分在此階段即退回;較多數進入第二階段由主編做更細緻審查,通常(但非必然)會諮詢編輯委員會成員或其他專家意見,最終由主編定奪。未見「double-blind」或正式外部審稿人制度的明確宣告。 |
+| **Type** | Editor-led review (not traditional double-blind external review) — per the text of the journal's Hopkins Press page: all submissions are first read by the editor-in-chief, and some are returned at this stage; the larger part go to a second stage of closer review by the editor-in-chief, who usually (but not necessarily) consults editorial board members or other experts, with the final decision made by the editor-in-chief. No clear statement of "double-blind" or a formal external referee system was seen. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +86,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 無法找到 Philosophy and Literature 期刊層級專屬 AI 政策頁面(WebFetch 被 press.jhu.edu 擋 403,僅能透過搜尋引擎摘要取得)。但出版社 Johns Hopkins University Press 有一份 2023 年發布、適用其旗下期刊的通用《Generative AI Policy for Authors》:AI/LLM 工具不得列為作者;不接受「實質上由 AI/LLM 撰寫」的稿件;作者須揭露使用 AI/LLM 的情形;作者對全文內容負完全責任。這是條件式允許(可用於潤色/輔助,但須揭露,不可實質代寫),對應 leniency 3。因無法確認此政策是否有 Philosophy and Literature 期刊專屬的加註或例外,證據強度中等。 |
+| **Summary** | No AI policy page specific to Philosophy and Literature at journal level could be found (WebFetch was blocked by press.jhu.edu with a 403; information could only be obtained from search engine summaries). But the publisher, Johns Hopkins University Press, has a general Generative AI Policy for Authors, issued in 2023, that applies to its journals: AI/LLM tools may not be listed as authors; manuscripts substantively written by AI/LLM are not accepted; authors must disclose their use of AI/LLM; authors bear full responsibility for the whole content. This is conditional permission (usable for polishing/assistance, but disclosure required and no substantive ghostwriting), corresponding to leniency 3. Because it could not be confirmed whether this policy has a note or exception specific to Philosophy and Literature, the strength of evidence is medium. |
 | **Source URL** | https://www.press.jhu.edu/sites/default/files/media/2023/07/Generative%20AI%20for%20Authors_final_0.pdf |
 
 ### Preprint Policy
@@ -105,6 +108,7 @@
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.press.jhu.edu/journals/philosophy-and-literature/author-guidelines), read 2026-12-22) |
 
 ---
 
@@ -113,9 +117,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Articles 6,000 to 8,000 words; pieces for Notes and Fragments 1,500 to 4,000 words ([source](https://www.press.jhu.edu/journals/philosophy-and-literature), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 100 words; some sections have no abstract ([source](https://www.press.jhu.edu/journals/philosophy-and-literature), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +153,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以英美分析/歐陸哲學與文學交會為主的傳統論文:文學文本的哲學詮釋(莎士比亞、梅爾維爾、喬伊斯、普魯斯特等)、美學理論、心靈/知識論議題與文學認知、詩與哲學交錯的創作(Notes and Fragments、In Focus 專欄)、書評。2025 年兩期(Vol.49 No.1 April, No.2 October)實際刊出篇目涵蓋:尼采《查拉圖斯特拉》悲劇性、梅爾維爾《書記員巴托比》與《騙子》的懷疑論、莎劇(Much Ado About Nothing, Macbeth)政治哲學與虛無主義、T.S. 艾略特/喬伊斯/亨利·詹姆斯的知識論式文學分析、翻譯與跨語言書寫(Steven Kellman)、閱讀虛構作品的知識論風險等。
+**Current positioning (what the journal accepts now):** Mainly traditional papers at the intersection of Anglo-American analytic/continental philosophy and literature: philosophical interpretation of literary texts (Shakespeare, Melville, Joyce, Proust etc.), aesthetic theory, questions of mind/epistemology and literary cognition, creative work interweaving poetry and philosophy (the Notes and Fragments and In Focus columns), and book reviews. The pieces actually published in the two 2025 issues (Vol.49 No.1 April, No.2 October) cover: the tragic in Nietzsche's Zarathustra, scepticism in Melville's Bartleby, the Scrivener and The Confidence-Man, political philosophy and nihilism in Shakespeare's plays (Much Ado About Nothing, Macbeth), epistemological literary analysis of T.S. Eliot/Joyce/Henry James, translation and translingual writing (Steven Kellman), the epistemic risks of reading fiction, and so on.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 文學文本的哲學詮釋(close reading + 概念分析), 美學與批評理論, 作者研究(單一經典作家的哲學面向,如 Melville, Joyce, Shakespeare, Nietzsche), 知識論/心靈哲學與文學認知交叉研究, 哲學性詩作與創作(Notes and Fragments 專欄), 書評/評論文章(Reviews)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** philosophical interpretation of literary texts (close reading + conceptual analysis), aesthetics and critical theory, author studies (the philosophical side of a single canonical writer, such as Melville, Joyce, Shakespeare, Nietzsche), research crossing epistemology/philosophy of mind and literary cognition, philosophical poetry and creative work (Notes and Fragments column), book reviews/review articles (Reviews)
 
 ---
 
@@ -167,7 +171,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 強調『概念清晰、人文深度、呈現優雅』(conceptual clarity, humane depth, elegance of presentation);評選標準明言排除機構聲望、學術頭銜、政治/社會/宗教身分等外部考量,僅看論文本身的智識深度與寫作品質。格式須依最新版 Chicago Manual of Style,使用endnotes而非footnotes,不用Works Cited清單,建議附100字以內摘要。2024/10/15–2025/8/31 期間曾暫停徵稿(已於2025/9/1恢復),以消化累積稿件、縮短接受到出版的時間。
+- **Framing requirement noted by AI research:** Stresses conceptual clarity, humane depth and elegance of presentation; the selection criteria expressly exclude external considerations such as institutional prestige, academic titles and political/social/religious identity, looking only at the intellectual depth and writing quality of the paper itself. Format must follow the latest Chicago Manual of Style, using endnotes rather than footnotes and no Works Cited list, and an abstract of up to 100 words is recommended. Submissions were also suspended from 2024/10/15 to 2025/8/31 to clear the backlog of accepted papers, which had pushed the wait from acceptance to publication past a year.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -246,3 +250,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission fee added; text about the closure moved out of the acceptance-rate row; publication status added: closed to submissions until 2027-05-15; word limit added; abstract limit added. | @Zaious (AI-assisted) |

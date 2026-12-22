@@ -20,7 +20,7 @@
 | **ISSN (Online)** | 2573-0142 |
 | **Founded** | 2017 |
 | **URL** | https://dl.acm.org/journal/pacmhci |
-| **Author / Submission Guidelines** | https://cscw.acm.org/2025/index.php/submissions/ |
+| **Author / Submission Guidelines** | https://cscw.acm.org/2025/index.php/submit-papers/ |
 | **Society / Association** | ACM SIGCHI / SIGMOD |
 | **Editorial Board Location** | International (rotating editors) |
 
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous reviewing: submissions must have authors' names and affiliations removed ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
+| **Type** | Double-blind ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22). Anonymous reviewing: submissions must have authors' names and affiliations removed ([source](https://dl.acm.org/journal/pacmhci/tracks/cscw), read 2026-12-18) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
+| **Has journal-specific AI policy?** | Yes ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22) |
 | **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 3-4 |
-| **Summary** | Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Leniency (1-5)** | 3 |
+| **Summary** | The CSCW call for this journal track says that use of AI tools beyond a simple grammar check must be acknowledged and described in the text, and that relying on AI tools to generate the ideas in the manuscript is not allowed (call for 2024-2025) ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22). Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
+| **Source URL** | https://cscw.acm.org/2025/index.php/submit-papers/ ; https://www.acm.org/publications/policies/frequently-asked-questions |
 
 ### Preprint Policy
 
@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope statement. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210183893,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 2,840.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovative Human-Technology Interaction | 661 |
-| Social Media and Politics | 400 |
-| Impact of Technology on Adolescents | 304 |
-| Virtual Reality Applications and Impacts | 282 |
-| Mobile Crowdsensing and Crowdsourcing | 257 |
-| Interactive and Immersive Displays | 256 |
-| Hate Speech and Cyberbullying Detection | 242 |
-| Ethics and Social Impacts of AI | 233 |
-| Privacy, Security, and Data Protection | 229 |
-| Digital Games and Media | 222 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 242 | 242 of 2840 |
+| Ethics and Social Impacts of AI | 156 | 156 of 2840 |
+| Interactive and Immersive Displays | 124 | 124 of 2840 |
+| Misinformation and Its Impacts | 112 | 112 of 2840 |
+| Privacy, Security, and Data Protection | 110 | 110 of 2840 |
+| Digital Games and Media | 98 | 98 of 2840 |
+| Virtual Reality Applications and Impacts | 93 | 93 of 2840 |
+| Social Robot Interaction and HRI | 83 | 83 of 2840 |
+| Usability and User Interface Design | 71 | 71 of 2840 |
+| Hate Speech and Cyberbullying Detection | 69 | 69 of 2840 |
 
 ### Orientation
 
@@ -270,3 +270,6 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-19 | Acceptance rate re-cited to the CSCW 2026 final-decisions blog post (was a third-party page); added the CSCW 2026 review-cycle outcomes note under Metrics (batch 7, shared with conferences/hci/acm-cscw). | AI-assisted (maintainer-directed) |
 | 2026-12-19 | Main entry for CSCW: the conference entry (conferences/hci/acm-cscw) is now a cross-reference to this one; added links to it and to the new MobileHCI entry (batch 10). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | The journal track's own AI rule added; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

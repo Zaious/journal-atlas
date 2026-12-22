@@ -4,7 +4,8 @@
 
 # Studies in Higher Education
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; pages wrongly recorded as unreadable were read and used afterwards. No first-hand human reports; not human-verified.
@@ -119,10 +120,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Empirical, theoretical and conceptual articles of significant originality, grounded in the higher education literature (aims text, home copy 2025-11-18). The aims list what is not published: studies not explicitly tied to the higher education literature; rapid or scoping reviews that synthesise prior research without novel arguments or theoretical insight; manuscripts on narrow questions in sub-specialties with little connection to broader debates; conceptual pieces without in-depth engagement with theoretical debates and without significantly novel arguments; policy reports and think pieces. The aims also say work on a more local or regional topic may fit a specialist journal better |
-| **Word limit** | "A typical paper for this journal should be no more than 7000 words", inclusive of tables, references, figure or table captions and endnotes; authors are asked to include a word count (archived instructions, 2022-12-20) |
+| **Word limit** | 8,000 words for a typical paper, inclusive of tables, references, figure or table captions and endnotes ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cshe20), read 2026-12-22); authors are asked to include a word count (archived instructions, 2022-12-20) |
 | **Word limit negotiability** | Blank. The instructions word the limit as a typical-paper ceiling; no statement on exceptions found |
 | **Abstract limit** | Unstructured abstract of 250 words (raised from 150, per the instructions); 5 to 6 keywords; optional graphical abstract (landscape 2:1) and optional video abstract (archived instructions) |
-| **Reference limit** | No separate cap found; references count inside the 7000 words. The reference style is linked ("this reference style") without being named in the page text, plus an EndNote style |
+| **Reference limit** | No separate cap found; references count inside the 8,000 words. The reference style is linked ("this reference style") without being named in the page text, plus an EndNote style |
 | **Supplementary material** | Supplemental material (video, dataset, fileset, sound file) is published online via Figshare (archived instructions) |
 | **Figure/Table limits** | No count limit found. Tables should present new information rather than repeat the text and be supplied as editable files; figure resolution requirements are given; colour is free online and charged in print (GBP 300 per figure, 2022 copy) |
 | **Style / submission format** | Any spelling style if consistent; Word or LaTeX (LaTeX as PDF plus source files), not PDF alone; Routledge Submission Portal; Crossref similarity screening during review and production; all authors give full name and affiliation on the cover page, affiliation being where the research was conducted; short biographical note per author (up to 200 words); the page lists a generic section order (introduction, materials and methods, results, discussion) as template text |
@@ -180,7 +181,7 @@
 
 - **Mandatory framing?** Yes, stated by the journal. Manuscripts are expected to be grounded in the higher education literature and to contribute to it through new empirical findings or novel insights (aims, archived home copy 2025-11-18, http://web.archive.org/web/20251118174302/https://www.tandfonline.com/journals/cshe20). The editors' first question is whether the article contributes to theoretical advancement or to improving policy and practice in higher education, and the second whether it will interest an international and diverse audience; the abstract is the main basis for that judgement (archived instructions 2022-12-20).
 - **What kind of engagement?** Theory-or-practice contribution tied to higher education scholarship; the aims name policy, institutional management and performance, teaching and learning, and higher education's contribution to society and the economy; comparative and cross-national work is "particularly welcomed" (same aims text).
-- **Article type and length**: up to about 7000 words including references, a 250-word abstract and 5-6 keywords (archived instructions).
+- **Article type and length**: up to about 8,000 words including references (current instructions), a 250-word abstract and 5-6 keywords (archived instructions).
 - **Special-issue framing seen**: two special issues a year with a global theme; the issue of volume 50, issue 10 (2025) was on competition dynamics in higher education systems in East Asia (archived home copy 2025-11-18); a 50th Anniversary Issue of 17 articles is announced for November 2026 (https://srhe.ac.uk/publications/studies-in-higher-education/).
 - **Consequences of ignoring it**: the aims list manuscript kinds the journal does not publish (see Format), say the rejection rate is higher than the editors would like, and tell authors with local or regional topics to consider specialist journals. SciRev reports include a desk rejection for being out of scope after 19 days and another, which the author calls subjective, after 13 days (https://scirev.org/reviews/studies-in-higher-education/); n = 2 reports of that kind, not a rate.
 
@@ -242,7 +243,7 @@ Regex list behind every share in this entry (all counts over the same 923 articl
 | Aspect | Detail |
 |--------|--------|
 | **First-person voice acceptance (0-5)** | Not scored; no first-person rule found in the archived instructions. Sample: 375 of 923 abstract-bearing articles (40.6%) contain I, my, we or our in the abstract (regex `\b(I|my|we|our)\b`, case-sensitive; plural "we" may be generic). Of the 10 most recently dated abstract-bearing articles (2026-11-06 to 2026-11-16), 2 contain it: https://doi.org/10.1080/03075079.2026.2757168 and https://doi.org/10.1080/03075079.2026.2756475; the other 8 do not (for example https://doi.org/10.1080/03075079.2026.2755374, https://doi.org/10.1080/03075079.2026.2764326). OpenAlex works API, retrieved 2026-11-23 |
-| **Expected density** | About 7000 words including references and captions; 250-word abstract (archived instructions, 2022-12-20). The editors say the abstract is the most important part of the submission because desk review rests on it (same copy) |
+| **Expected density** | About 8,000 words including references and captions (current instructions); 250-word abstract (archived instructions, 2022-12-20). The editors say the abstract is the most important part of the submission because desk review rests on it (same copy) |
 | **Writing style notes** | Any spelling style if consistent; reference style linked but not named in the page text; generic empirical section order listed as template text; short author biographies requested (archived instructions) |
 | **Authorship pattern** | Crossref author lists for 970 of the 978 journal-article records of 2021-01 to 2026-11-23 (https://api.crossref.org/works?filter=issn:0307-5079,from-pub-date:2021-01-01,until-pub-date:2026-11-23): 1 author 155 (16.0%), 2 authors 279, 3 authors 236, 4 or more 300 |
 
@@ -287,6 +288,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **AI use** | Disclosure statement required at publisher level; AI cannot be an author (https://taylorandfrancis.com/our-policies/ai-policy/, read live 2026-11-23). Journal-specific wording unknown |
 | **Open access and cost** | Hybrid (Open Select); no submission, publication or page charges for the non-OA route per the 2022 copy; OA APC not readable; SRHE members have reduced APCs per the 2022 copy; 423 of 936 recent articles are hybrid open access in OpenAlex |
 | **Resubmission after desk rejection** | The archived instructions say resubmitting the same manuscript after desk rejection is not an option |
+| **Year-end pause** | No editorial decisions from 21 December 2026 to 8 January 2027; submissions can still be sent ([source](https://www.tandfonline.com/journals/cshe20), read 2026-12-22) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -314,7 +316,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 - **Scope**: the aims say the journal does not publish studies not explicitly connected to the higher education literature, narrow sub-specialty questions without broader connection, policy reports and think pieces, and scoping or rapid reviews without novel arguments (Format; aims text, archived 2025-11-18).
 - **Conceptual work**: conceptual pieces without in-depth theoretical engagement and significantly novel arguments are excluded (Format; aims text).
-- **Length and abstract**: about 7000 words including references and a 250-word abstract per the archived instructions; the live page could not be read, so these may have changed (Format).
+- **Length and abstract**: about 8,000 words including references per the current instructions, and a 250-word abstract per the archived ones (Format).
 - **Resubmission**: the same manuscript cannot be resubmitted after a desk rejection (Peer Review; archived instructions).
 - **AI use**: undisclosed generative AI use breaches the publisher policy (AI Policy).
 
@@ -361,3 +363,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; pages wrongly recorded as unreadable were read and used afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Word limit corrected from 7,000 to 8,000; year-end pause in decisions. | @Zaious (AI-assisted) |

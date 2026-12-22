@@ -25,8 +25,8 @@
 | **ISSN (Print)** | 0955-6036 |
 | **ISSN (Online)** | 1472-1473 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
-| **Author / Submission Guidelines** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **URL** | https://www.cambridge.org/core/journals/bjpsych-bulletin |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/bjpsych-bulletin/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -72,7 +72,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Single anonymous (rule of the successor, BJPsych Bulletin) ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/peer-review-information/review-process), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -87,8 +87,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此 ISSN(0955-6036)所屬的期刊「Psychiatric Bulletin」已於 2014/2015 更名為 BJPsych Bulletin(現行 ISSN 2056-4694/2056-4708),不再以此刊名接受投稿,故無「期刊專屬」AI 政策可查。僅能引用其出版社 Cambridge University Press 的通用政策(2023年公告):允許使用生成式 AI 輔助寫作但須揭露,AI 不得列為作者。此為出版社層級規則,非本刊(甚至非現行 BJPsych Bulletin)專屬政策,故 signal_quality 刻意壓低。 |
-| **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **Summary** | AI and LLM tools may not be listed as an author on any work published by Cambridge; authors are accountable for any use of AI, which must not replace human critical thinking, judgement and oversight (rules of the successor, BJPsych Bulletin) ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/journal-policies/publishing-ethics), read 2026-12-22) |
+| **Source URL** | https://www.cambridge.org/core/journals/bjpsych-bulletin/information/journal-policies/publishing-ethics |
 
 ### Preprint Policy
 
@@ -97,7 +97,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Under the Cambridge University Press preprint policy ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/author-instructions/preparing-your-materials), read 2026-12-22) | Rule of the successor title |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -106,8 +106,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Full OA ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax; society members USD 2,740 / GBP 1,960 ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/author-instructions/fees-and-pricing), read 2026-12-22); price of the successor, BJPsych Bulletin |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -117,9 +117,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original Papers: recommended maximum of 3,500 words excluding references; Review Articles 5,000 words; Editorials 1,500 words (rules of the successor, BJPsych Bulletin) ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Original Papers: structured, 100-150 words; Review Articles: structured, up to 250-300 words (rules of the successor, BJPsych Bulletin) ([source](https://www.cambridge.org/core/journals/bjpsych-bulletin/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -153,7 +153,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 不適用 — 此刊名(Psychiatric Bulletin, ISSN 0955-6036)自2014/2015年後已不存在,現行後繼刊為 BJPsych Bulletin(ISSN 2056-4694)。查無 2024-2026 年以此 ISSN/刊名發表的文章,故無法依 AI-research 方法論(近期文章標題/主題)推斷現況接受範圍。
+**Current positioning (what the journal accepts now):** Not applicable — this title (Psychiatric Bulletin, ISSN 0955-6036) has not existed since 2014/2015; the current successor is BJPsych Bulletin (ISSN 2056-4694). No articles published under this ISSN/title in 2024-2026 were found, so the current scope of acceptance cannot be inferred by the AI-research method (recent article titles/topics).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** *(pending)*
 
@@ -247,3 +247,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (renamed BJPsych Bulletin, 2015) recorded from a Cambridge Core editorial. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,655; open access model filled; abstract limit filled; peer review type filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

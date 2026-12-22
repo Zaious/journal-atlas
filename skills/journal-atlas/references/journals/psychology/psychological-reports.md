@@ -4,7 +4,8 @@
 
 # Psychological Reports
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1558-691X |
 | **Founded** | *(pending)* |
 | **URL** | https://journals.sagepub.com/home/prx |
-| **Author / Submission Guidelines** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Author / Submission Guidelines** | https://journals.sagepub.com/author-instructions/PRX |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +40,9 @@
 | **h-index** | 189 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.44 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 投稿指南明言「文章必須在期刊範疇內且品質足夠,否則不予送審」，暗示會有範疇外文章的桌拒,但未見具體拒稿率數字 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The submission guidelines state that "articles must be within the journal's scope and of sufficient quality, otherwise they will not be sent for review", implying that out-of-scope articles are desk rejected, but no specific rejection rate figure was seen | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [398/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [398/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 無法從查詢時點的一手資料建立可靠的期刊層級平均值。SciRev上僅有極少數評論(1筆立即拒稿記錄,1天決定,評論內容為「我不知道為什麼！」,無實質內容);知乎「psychological reports?」問題下經搜尋引擎摘要顯示有使用者提及審稿週期約2個月、編輯回應快、審稿人意見詳細公正,另有摘要提及一名投稿人2月底投稿、5月初獲大修、8月中獲接受(約5-6個月);但因zhihu.com頁面本身回傳403無法直接抓取原文查證,以上僅為搜尋引擎摘要轉述,非一手逐字確認,可信度有限 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: A reliable journal-level average could not be established from first-hand material at the time of the query. SciRev has only a very few reviews (1 record of an immediate rejection, decided in 1 day, with the comment "我不知道為什麼！" (I don't know why!), no substantive content); under the 知乎 question "psychological reports?", search engine summaries show a user mentioning a review cycle of about 2 months, quick editorial replies and detailed, fair reviewer comments, and another summary mentions a submitter who submitted at the end of February, received a major revision in early May and was accepted in mid-August (about 5-6 months); but because the zhihu.com page itself returned 403 and the original could not be fetched to check, the above is only a relay of search engine summaries, not confirmed verbatim first-hand, with limited credibility | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double anonymized ([source](https://journals.sagepub.com/author-instructions/PRX), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,17 +84,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | SAGE 集團統一政策(非期刊專屬):AI 工具分三類——輔助性(改善語言/文法/結構)不需揭露;生成性(產生內容、直接影響方法論/分析/結果/結論)須於投稿時揭露供編輯評估;禁止性(捏造資料、取代人類研究參與者、未揭露生成內容當作原創發現)。SAGE明言「不會僅因揭露使用GenAI工具而拒稿」，但未揭露的不當使用可在出版流程任何階段導致拒稿。未見Psychological Reports期刊專屬加嚴或放寬條款。 |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Summary** | Journal's guidelines: AI chatbots such as ChatGPT should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/PRX), read 2026-12-22). Publisher-wide (SAGE, reading of 2026-07-13): AI tools fall into three classes — assistive (improving language/grammar/structure) need no disclosure; generative (producing content, directly affecting methodology/analysis/results/conclusions) must be disclosed at submission for editors to assess; prohibited (fabricating data, replacing human research participants, presenting undisclosed generated content as original findings). SAGE states that it "will not reject a manuscript solely because use of GenAI tools is disclosed", but undisclosed improper use can lead to rejection at any stage of the publication process |
+| **Source URL** | https://journals.sagepub.com/author-instructions/PRX |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): SAGE一般政策允許投稿前預印本張貼,但作者不得在同行評審期間於預印本伺服器上發布更新版本(此為SAGE通用政策頁面所述,非本刊專屬頁面明確聲明)
+> AI-research note (not broken down per-stage): SAGE's general policy allows preprint posting before submission, but authors may not release updated versions on the preprint server during peer review (this is stated on SAGE's generic policy page, not explicitly stated on a journal-specific page)
 > Source: https://journals.sagepub.com/author-instructions/prx
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/PRX), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/PRX), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +151,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 泛心理學一般性期刊(general psychology),涵蓋社會心理學、發展心理學、臨床心理學、人格與精神醫學等領域;偏好跨次領域皆感興趣、可讀性廣的實證/理論/思辨性文章,也接受簡短研究報告、案例研究、文獻回顧
+**Current positioning (what the journal accepts now):** A general psychology journal, covering fields such as social psychology, developmental psychology, clinical psychology, personality and psychiatry; favours empirical/theoretical/speculative articles of interest across subfields and widely readable, and also accepts brief research reports, case studies, literature reviews
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 實驗性研究 (experimental), 理論性文章 (theoretical), 思辨性文章 (speculative), 案例報告 (case reports), 文獻綜述 (literature reviews), 簡短研究報告
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** experimental, theoretical, speculative, case reports, literature reviews, brief research reports
 
 ---
 
@@ -167,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿指南明言:文章必須在期刊範疇內且品質足夠,否則不予送審(desk reject);未見特定研究方法或理論框架的強制要求
+- **Framing requirement noted by AI research:** The submission guidelines state: articles must be within the journal's scope and of sufficient quality, otherwise they are not sent for review (desk reject); no mandatory requirement for a particular research method or theoretical framework was seen
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +189,7 @@
 
 ### Reviewer Pool Characteristics
 
-根據知乎搜尋摘要(未能直接驗證原文),部分中國投稿者描述審稿人「認真、意見詳細且公正」，編輯對詢問回應較快；SciRev僅有的一則評論內容空洞(「我不知道為什麼！」)不構成有效文化描述
+According to 知乎 search summaries (the original could not be verified directly), some Chinese submitters describe reviewers as "認真、意見詳細且公正" (conscientious, with detailed and fair comments) and editors as fairly quick to answer queries; SciRev's only review is empty of content ("我不知道為什麼！" (I don't know why!)) and does not amount to a valid description of the culture
 
 ### Sensitive Topics
 
@@ -261,3 +263,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; home link corrected (the old address redirects to advertising sites). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; peer review type filled; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

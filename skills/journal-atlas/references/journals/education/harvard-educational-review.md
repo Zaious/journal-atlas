@@ -4,7 +4,7 @@
 
 # Harvard Educational Review
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported; a wrongly 'unreadable' page was read and used. No first-hand human reports; not human-verified.
@@ -248,7 +248,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **OPSEC compatibility** | Manuscripts must be anonymised in text and file name, with no title page; the AI-use disclosure is uploaded as a separate anonymised document; authors must remove the manuscript from public websites before submission, so a public preprint conflicts with the stated rule (guidelines page) |
 | **AI use** | Disclosure required for all uses; text production and data or image creation prohibited; details in the AI Policy table (https://www.harvardeducationalreview.org/page/guidelines-for-authors) |
 | **Open access and cost** | Subscription and online-only; no submission fee listed on the portal page read; open-access route and any fee not found (https://www.harvardeducationalreview.org/page/subscribe) |
-| **Submission windows** | Open calls for research, essays and Voices re-opened on 2025-11-01 (https://www.harvardeducationalreview.org/page/announcements). The invitation process is paused from 2026-06-04; the announcements page says it resumes 2027-01-11 while the guidelines page says 2026-10-05. Open-call submissions continue during the pause |
+| **Submission windows** | Open calls for research, essays and Voices re-opened on 2025-11-01 (https://www.harvardeducationalreview.org/page/announcements). The invitation process is paused from 2026-06-04 and resumes on 2027-01-11, the date on the announcements page (read 2026-12-22); the guidelines page still gives 2026-10-05, now past. Open-call submissions continue during the pause |
 | **Simultaneous submission** | Manuscripts must not be under consideration elsewhere or already published (guidelines page) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -274,7 +274,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Unreadable pages (never filled from memory):**
 - unreadable: https://www.hepg.org/her-home/home, /submissions, /about (HTTP 403 to the research tool; the journal now lives on harvardeducationalreview.org). A Wayback copy of the old home page (2023-06-09) was read only to find that the site has moved, and no policy fact is taken from it.
 - Correction 2026-11-23: https://hep.gse.harvard.edu/journals/about-harvard-educational-review/ (the Article Submission FAQ linked from the guidelines page) returned HTTP 403 to the fetch tool, but its Wayback copy captured 2026-08-31 (https://web.archive.org/web/20260831092228id_/https://hep.gse.harvard.edu/journals/about-harvard-educational-review/, HTTP 200) was read and is used above. It contains no acceptance rate, desk-rejection rate or submission volume. The live page was not re-read.
-- https://www.harvardeducationalreview.org/page/faq and /page/submissions returned 404.
+- The old FAQ and submissions pages on harvardeducationalreview.org returned 404.
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate (the FAQ copy gives neither), reviewer competence, quantitative bias: no first-hand or journal-stated source. A search-engine summary of an aggregator site gave an unsourced range of 10 to 15% acceptance; it is recorded here only as secondary and unverified and is not used anywhere above.
@@ -309,7 +309,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Time**: the journal's own pages give 12 to 16 weeks for stage one and as much again for stage two, or 6 to 10 plus about 12 weeks with a stated volume delay, or currently up to 14 weeks plus 12 on the FAQ page (Review Cycle Time). The stated figures differ, and no total is given; the FAQ also says publication typically follows acceptance by about 6 months.
 - **Feedback**: stage-one rejections receive no detailed comments (Peer Review), so a rejection may carry no usable guidance.
 - **Generalist register**: the guidelines require jargon-free writing for a generalist audience and encourage positionality statements (Framing Requirements; Voice & Style); work written for a specialist subfield needs rewriting for this register.
-- **Open submission windows**: invitations are paused and the two pages give different resumption dates (Practical Concerns); open-call submission continues.
+- **Open submission windows**: invitations are paused until 2027-01-11 (Practical Concerns); open-call submission continues.
 - **Access to the published version**: subscription, online-only; public posting of the full text is not allowed (Open Access; Preprint Policy).
 
 ### Best Suited For
@@ -349,3 +349,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; a wrongly 'unreadable' page was read and used; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
+| 2026-12-22 | Data audit: submission status corrected. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

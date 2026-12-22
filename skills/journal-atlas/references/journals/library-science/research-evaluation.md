@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Oxford University Press ([source](https://academic.oup.com/rev/pages/About), read 2026-12-19) |
 | **ISSN (Print)** | 0958-2029 ([source](https://academic.oup.com/rev/pages/About), read 2026-12-19) |
 | **ISSN (Online)** | 1471-5449 ([source](https://academic.oup.com/rev/pages/About), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://academic.oup.com/rev |
 | **Author Guidelines** | https://academic.oup.com/rev/pages/General_Instructions |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S16793705 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 99 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.09 | 2026-12-19 |
 | **i10-index** | 685 | 2026-12-19 |
 | **Total Works** | 1244 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 248 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 52 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call listed: the journal has no calls page, and its about, why-publish, author-guide and issue pages show no dated open call ([source](https://academic.oup.com/rev/pages/About), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized; typically three reviewers ([source](https://academic.oup.com/rev/pages/General_Instructions), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | AI tools cannot be authors; AI use must be disclosed in the cover letter and in the Methods or Acknowledgements ([source](https://academic.oup.com/rev/pages/General_Instructions), read 2026-12-19) |
 | **Source URL** | https://academic.oup.com/rev/pages/General_Instructions |
 
@@ -90,18 +90,18 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (optional open access for a fee) ([source](https://academic.oup.com/rev/pages/why-publish), read 2026-12-19) |
-| **APC (if OA chosen)** | The open access option carries a charge; the amount is given only through OUP's calculator tool, not on the journal's pages; no charge for the standard licence, and no page or colour charges ([source](https://academic.oup.com/rev/pages/General_Instructions), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **APC (if OA chosen)** | EUR 3,353 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22). No charge for the standard licence, and no page or colour charges ([source](https://academic.oup.com/rev/pages/General_Instructions), read 2026-12-19) |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Articles up to 8,000–10,000 words, counting text, tables, figures, references and acknowledgments but not the abstract ([source](https://academic.oup.com/rev/pages/General_Instructions), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 250 words ([source](https://academic.oup.com/rev/pages/General_Instructions), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S16793705,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 246.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| scientometrics and bibliometrics research | 995 |
-| Research, Science, and Academia | 730 |
-| Psychology Research and Bibliometrics | 246 |
-| Higher Education Governance and Development | 195 |
-| Web visibility and informetrics | 168 |
-| Evaluation and Performance Assessment | 162 |
-| Interdisciplinary Research and Collaboration | 133 |
-| Publishing and Scholarly Communication | 104 |
-| Innovation Policy and R&D | 97 |
-| Library Services and Librarianship | 61 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| scientometrics and bibliometrics research | 124 | 124 of 246 |
+| Research, Science, and Academia | 32 | 32 of 246 |
+| Higher Education Governance and Development | 17 | 17 of 246 |
+| Interdisciplinary Research and Collaboration | 17 | 17 of 246 |
+| Evaluation and Performance Assessment | 10 | 10 of 246 |
+| Publishing and Scholarly Communication | 7 | 7 of 246 |
+| Efficiency Analysis Using DEA | 4 | 4 of 246 |
+| Intellectual Property and Patents | 4 | 4 of 246 |
+| Academic integrity and plagiarism | 3 | 3 of 246 |
+| Innovation Policy and R&D | 3 | 3 of 246 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,5 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

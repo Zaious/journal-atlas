@@ -4,7 +4,8 @@
 
 # Philosophy & Social Criticism
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 supported, 1 partial and 1 unreadable of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -41,7 +42,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published by the journal. APA Journal Survey Project (self-reported submissions, 2009-2023, https://apasurvey.philx.org/journals/1221): 32 initial verdicts, of which 7 acceptances, 22 rejections, 2 revise-and-resubmit, 1 conditional acceptance; the page also shows an "overall acceptance rate" of 28.13%. Self-selected sample, mostly pre-2016 | 2026-11-23 |
 | **Desk Rejection Rate** | Not published by the journal. The SciRev page lists no figure (https://scirev.org/journal/philosophy-and-social-criticism/, 0 reviews, retrieved 2026-11-23) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [166/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [166/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -101,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with optional open access via the Sage Choice programme; Sage open-access agreements apply by corresponding author's affiliation (guidelines page, snapshot 2024-09-27) |
-| **APC (if OA chosen)** | Not read. The guidelines page states a fee exists for Sage Choice but gives no amount; there are no fees to submit or publish otherwise. Colour figures are free online |
+| **Model** | Hybrid: subscription journal with optional open access via the Sage Choice programme; Sage open-access agreements apply by corresponding author's affiliation (guidelines page, snapshot 2024-09-27) |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route; colour figures are free online |
 | **Read & Publish agreements** | Sage agreements exist and eligibility is decided by the corresponding author's affiliation at acceptance (same page); the participating-institution list was not read |
 
 ---
@@ -263,7 +264,7 @@ Counts of articles mentioning each topic in titles/abstracts, 498 records with a
 - JCR impact factor and quartile: paywalled; the Sage page shows JCR-derived numbers and they are not reproduced.
 - Acceptance rate, desk-rejection rate, time to first decision as a journal statement: not published; only the self-reported APA survey exists (above).
 - Reviewer culture: no first-hand source found.
-- APC amount, accepted-manuscript embargo terms, Read & Publish institution list: pages not read in this pass.
+- Accepted-manuscript embargo terms, Read & Publish institution list: pages not read in this pass.
 - Citation style: the guidelines snapshot lists several Sage styles side by side; none can be attributed to this journal.
 - Current editorial board: live page 403; only the 2022 snapshot was read.
 - OpenAlex `works` keyword counts: OpenAlex was out of daily budget; Crossref substituted.
@@ -325,3 +326,5 @@ Counts of articles mentioning each topic in titles/abstracts, 498 records with a
 | 2026-11-23 | Verifier corrections: aims wording "critical-historical point of view" reworded as the forum's perspective, not an author requirement; memorial-section claim re-cited to Crossref (DOI 10.1177/01914537251409786 and items dated 2025-12-24 and 2026-01-04) instead of the 403 current-issue page | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 supported, 1 partial and 1 unreadable of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

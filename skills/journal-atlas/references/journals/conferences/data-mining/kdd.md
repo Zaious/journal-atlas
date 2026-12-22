@@ -21,8 +21,9 @@
 | **Series ID** | ISBN 979-8-4007-2258-5 (KDD '26 proceedings, Vol. 1) ([source](https://dl.acm.org/doi/proceedings/10.1145/3770854), read 2026-12-19) |
 | **Founded** | 1995 |
 | **URL** | https://kdd.org/ |
-| **Author / Submission Guidelines** | https://kdd2026.kdd.org/call-for-papers/ |
+| **Author / Submission Guidelines** | https://kdd2027.kdd.org/research-track-call-for-papers/ |
 | **Society / Association** | ACM SIGKDD |
+| **Submission Languages** | English ([source](https://kdd2026.kdd.org/research-track-call-for-papers/), read 2026-12-22) |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
 ---
@@ -95,8 +96,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Full OA (ACM) ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://kdd2027.kdd.org/research-track-call-for-papers/), read 2026-12-19) |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
 ---
@@ -110,7 +111,7 @@
 | **Article types accepted** | Full papers, short papers, workshop papers, late-breaking work, doctoral consortium |
 | **Word limit** | *(stated in pages: see Conference Specifics > Submission Format > Page limit)* |
 | **Word limit negotiability** | Hard (conferences enforce page limits strictly) |
-| **Abstract limit** | *(per conference; typically 150-300 words)* |
+| **Abstract limit** | *(pending)* |
 | **Reference limit** | None (unlimited references) |
 | **Supplementary material** | Allowed |
 | **Figure/Table limits** | *(no formal limit, count toward page budget)* |
@@ -270,3 +271,5 @@
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; a template abstract length without a source removed; submission language added. | @Zaious (AI-assisted) |

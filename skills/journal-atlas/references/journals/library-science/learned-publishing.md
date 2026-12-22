@@ -14,12 +14,12 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Wiley, on behalf of the Association of Learned and Professional Society Publishers (ALPSP) ([source](https://onlinelibrary.wiley.com/journal/17414857), read 2026-12-19) |
 | **ISSN (Print)** | 0953-1513 ([source](https://onlinelibrary.wiley.com/journal/17414857), read 2026-12-19) |
 | **ISSN (Online)** | 1741-4857 ([source](https://onlinelibrary.wiley.com/journal/17414857), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/17414857 |
 | **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html |
 | **Society / Association** | Association of Learned and Professional Society Publishers (ALPSP) ([source](https://onlinelibrary.wiley.com/journal/17414857), read 2026-12-19) |
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 74 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 28% (2025) ([source](https://www.alpsp.org/learned-publishing), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.18 | 2026-12-19 |
 | **i10-index** | 597 | 2026-12-19 |
 | **Total Works** | 2580 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 46 days, submission to first decision (median; period not stated) ([source](https://onlinelibrary.wiley.com/journal/17414857), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 516 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 70 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call on the journal homepage or the society's journal page ([source](https://www.alpsp.org/learned-publishing), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymized; original articles are reviewed by at least 2 people; reviewers are encouraged, not required, to sign ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | AI-generated content (AIGC) tools cannot be authors; any use to develop a manuscript must be described in detail in the Methods or Acknowledgements ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html |
 
@@ -90,18 +90,18 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully gold open access since 1 January 2025 ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
-| **APC (if OA chosen)** | An APC is charged on acceptance; the amount is pending (it was not on the pages read). No submission fee; ALPSP members get 10% off, and ALPSP covers the fee for members without funding ([source](https://www.alpsp.org/learned-publishing), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Model** | Full OA: fully gold open access since 1 January 2025 ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 2,520 / GBP 2,090 / EUR 2,410 excl. tax ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-Open-Access.xlsx), read 2026-12-22). No submission fee; ALPSP members get 10% off, and ALPSP covers the fee for members without funding ([source](https://www.alpsp.org/learned-publishing), read 2026-12-19) |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Original articles 3,000–6,000 words ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Fewer than 200 words ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S29676049,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 317.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Publishing and Scholarly Communication | 2024 |
-| Library Services and Librarianship | 1077 |
-| Academic Publishing and Open Access | 894 |
-| Academic Writing and Publishing | 592 |
-| scientometrics and bibliometrics research | 413 |
-| Library Collection Development and Digital Resources | 172 |
-| Libraries, Manuscripts, and Books | 169 |
-| Intellectual Property Rights and Media | 139 |
-| Library Science and Information Systems | 120 |
-| Academic integrity and plagiarism | 115 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Publishing and Scholarly Communication | 144 | 144 of 317 |
+| scientometrics and bibliometrics research | 43 | 43 of 317 |
+| Academic Publishing and Open Access | 28 | 28 of 317 |
+| Academic integrity and plagiarism | 19 | 19 of 317 |
+| Academic Writing and Publishing | 14 | 14 of 317 |
+| Research Data Management Practices | 13 | 13 of 317 |
+| Library Science and Information Systems | 6 | 6 of 317 |
+| Meta-analysis and systematic reviews | 5 | 5 of 317 |
+| Discourse Analysis in Language Studies | 3 | 3 of 317 |
+| Library Collection Development and Digital Resources | 3 | 3 of 317 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,5 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |

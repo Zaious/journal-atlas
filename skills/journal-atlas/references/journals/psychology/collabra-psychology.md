@@ -2,7 +2,8 @@
 
 # Collabra: Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 
 ---
@@ -34,7 +35,7 @@
 | **i10-index** | 309 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.18 (OpenAlex proxy, not a JCR figure) | 2026-05-13 (OpenAlex) |
 | **Total Works** | 795 (OpenAlex, 2026-05-13); Crossref lists 784 DOIs for this ISSN (331 "current" + 453 "backfile") | 2026-12-15 (Crossref) |
-| **Impact Factor (JCR)** | Not recorded. The earlier entry said "~3.7 (Web of Science) — sources range 2.454–3.7"; JCR is paywalled and that figure has no readable source, so it is marked unverified, source unreadable. | 2026-11-23 |
+| **Impact Factor (JCR)** | Not recorded. The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here; the publisher's journal page may show it. | 2026-12-22 |
 | **CiteScore** | Not collected (Scopus-licensed; not retrieved in this pass) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev shows "n/a" for % accepted (https://scirev.org/journal/collabra/ , retrieved 2026-11-23) and the policy page gives none. | 2026-11-23 |
 | **Desk Rejection Rate** | No figure found. The policy page only says Action Editors may desk reject without external review (https://web.archive.org/web/20261111225926/https://online.ucpress.edu/collabra/pages/journalpolicies ). | 2026-11-23 |
@@ -94,8 +95,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access, CC BY. Flat APC; no subscription route (publication fees page, Wayback snapshot 2026-08-15). The earlier entry's "Diamond OA leaning" has no support: authors pay an APC. |
-| **Standard APC** | **$1,450 USD** (publication fees page above; DOAJ also lists 1,450 USD, record updated 2026-09-24: https://doaj.org/api/search/journals/issn%3A2474-7394 ) |
+| **Model** | Full OA, CC BY. Flat APC; no subscription route (publication fees page, Wayback snapshot 2026-08-15). The earlier entry's "Diamond OA leaning" has no support: authors pay an APC. |
+| **Standard APC** | **USD 1,450** until 31 December 2026; USD 1,494 from 1 January 2027 ([source](https://online.ucpress.edu/collabra/pages/publicationfees), read 2026-12-22); DOAJ also lists 1,450 USD, record updated 2026-09-24: https://doaj.org/api/search/journals/issn%3A2474-7394 |
 | **SIPS member discount** | $475 off for active SIPS members whose submissions are made "prior to July 1, 2026" (fees page snapshot of 2026-08-15). That date has passed on 2026-11-23; whether the discount was renewed was not checked. |
 | **UC system authors** | Fees waived for University of California faculty, staff and students who are corresponding authors (fees page). |
 | **Low/middle-income country discount** | 75% discount, applied automatically, for corresponding authors with a primary affiliation eligible for Research4Life Groups A and B (fees page). |
@@ -247,7 +248,7 @@ Counts are title-or-abstract keyword matches over 605 journal articles with abst
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 出版商 UC Press 統一 AI 政策(非期刊專屬):允許以生成式 AI 輔助可讀性、格式、風格與錯誤修正;但未經揭露不得用 AI 生成原創文字或圖像。凡以 AI 產出內容或處理資料,作者須告知編輯並在稿件中透明揭露。AI 不得列為作者,作者對全文負完全責任。屬「助理可、生成受限、揭露為門檻」的中等開放。
 
@@ -304,11 +305,11 @@ Each line names the recorded fact it rests on.
 - Manuscript not anonymised, or missing the required ethics statement or competing-interests declaration (Format > Anonymisation, Style).
 - Undisclosed AI-generated text, images or data processing (Policies > AI Policy).
 - Human-participant research without IRB or equivalent ethics approval (Practical Concerns > IRB).
-- No funds for the $1,450 APC and no waiver: waivers are requested at submission and not granted after acceptance, and accepted articles are not published until paid (Policies > Open Access).
+- No funds for the APC (USD 1,450; USD 1,494 from January 2027) and no waiver: waivers are requested at submission and not granted after acceptance, and accepted articles are not published until paid (Policies > Open Access).
 
 ### Soft Tax
 
-Transparency burden: mandatory data, code and materials deposit, a data accessibility statement and APA-style disclosure of exclusions, conditions and measures (Practical Concerns > Data transparency). Cost: APC of $1,450 unless waived, discounted or covered (Open Access). Review: 2.0 rounds and 1.0 month total from n=1 SciRev review, indicative at best (Review Cycle Time). For qualitative or purely theoretical work the count record is thin: "qualitative" in 25 and "theoretical or conceptual" in 96 of 605 abstracts (Orientation), so such a paper has fewer published precedents here; the journal's stated criterion is rigor, not method (Framing Requirements).
+Transparency burden: mandatory data, code and materials deposit, a data accessibility statement and APA-style disclosure of exclusions, conditions and measures (Practical Concerns > Data transparency). Cost: APC of USD 1,450 (USD 1,494 from January 2027) unless waived, discounted or covered (Open Access). Review: 2.0 rounds and 1.0 month total from n=1 SciRev review, indicative at best (Review Cycle Time). For qualitative or purely theoretical work the count record is thin: "qualitative" in 25 and "theoretical or conceptual" in 96 of 605 abstracts (Orientation), so such a paper has fewer published precedents here; the journal's stated criterion is rigor, not method (Framing Requirements).
 
 ### Best Suited For
 
@@ -352,3 +353,5 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-05-13 | OpenAlex enrichment: h-index 42, i10 213, 2yr_citedness 2.18, works_count 733; Top 5 topics filled. APC $975 confirmed via OpenAlex (matches SIPS member rate). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; 2027 publication fee added. | @Zaious (AI-assisted) |

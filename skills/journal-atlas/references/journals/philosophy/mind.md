@@ -4,7 +4,8 @@
 
 # Mind
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 0026-4423 |
 | **ISSN (Online)** | 1460-2113 |
 | **Founded** | *(pending)* |
-| **URL** | http://mind.oxfordjournals.org/ |
+| **URL** | https://academic.oup.com/mind |
 | **Author / Submission Guidelines** | https://academic.oup.com/mind/pages/General_Instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Editorial page confirms most papers are rejected without comment at the desk-reject stage before reaching external review; only a minority go to the typical two specialist reviewers. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | No numeric percentage found from any first-hand source. Mind's own instructions page states 'most submissions will be desk-rejected' out of roughly 900/year, but gives no percentage. SciRev shows 'n/a' for immediate-rejection rate (insufficient sample). One SEO/aggregator site (editage-style, not first-hand) claims a 13.2% acceptance rate and '42 days' review speed, but this figure could not be traced to any disclosed methodology or first-hand reviewer report, so it is flagged as low-confidence and NOT used as the primary figure. | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [10/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [10/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3313 USD |
+| **Model** | Hybrid ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | GBP 3,314 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -124,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S37480348,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 221.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 3760 |
-| Philosophical Ethics and Theory | 2086 |
-| Classical Philosophy and Thought | 1996 |
-| Wittgensteinian philosophy and applications | 1800 |
-| Epistemology, Ethics, and Metaphysics | 1336 |
-| Academic and Historical Perspectives in Psychology | 1140 |
-| Philosophy, Science, and History | 933 |
-| Nietzsche, Schopenhauer, and Hegel | 847 |
-| Diverse Scientific and Economic Studies | 840 |
-| Free Will and Agency | 741 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 65 | 65 of 221 |
+| Philosophical Ethics and Theory | 31 | 31 of 221 |
+| Philosophy and Theoretical Science | 30 | 30 of 221 |
+| Syntax, Semantics, Linguistic Variation | 9 | 9 of 221 |
+| Logic and Philosophy of Science | 7 | 7 of 221 |
+| Logic, Reasoning, and Knowledge | 6 | 6 of 221 |
+| Classical Philosophy and Thought | 6 | 6 of 221 |
+| Decision-Making and Behavioral Economics | 5 | 5 of 221 |
+| Philosophy of Biology and Scientific Explanation | 5 | 5 of 221 |
+| Kantian Philosophy and Modern Interpretations | 5 | 5 of 221 |
 
 ### Orientation
 
@@ -248,3 +249,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

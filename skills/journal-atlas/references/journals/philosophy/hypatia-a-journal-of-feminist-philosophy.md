@@ -4,10 +4,13 @@
 
 # Hypatia: A Journal of Feminist Philosophy
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+> **Publication status:** Paused — closed to submissions until 2027-01-18 (no new submissions from 18 December 2026 to 18 January 2027; the same notice also says the journal re-opens on 5 January) ([source](https://www.cambridge.org/core/journals/hypatia), read 2026-12-22).
 
 ---
 
@@ -40,9 +43,9 @@
 | **h-index** | 137 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.48 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 官方公布數字 (非社群回報)：一般投稿接受率 12%-15%；特刊接受率 24%-44%。初審 (editorial screening) 階段若判定不符合主題/品質/引用規範，需兩位編輯共識才會拒稿，且此階段拒稿通常不附詳細意見 (因編輯產能限制)。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Officially published figures (not community reports): acceptance rate 12%-15% for regular submissions; 24%-44% for special issues. If a submission is judged at initial review (editorial screening) not to meet the scope/quality/citation standards, rejection requires agreement between two editors, and rejections at this stage usually come without detailed comments (because of limited editorial capacity). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [131/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [131/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -50,7 +53,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 編委會官方揭露：初次決定約 12-13 週 (約 3 個月)；修改稿決定約 6-7 週；官方建議投稿後等待 16 週再詢問進度。此為期刊官網一手資料，非社群回報。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: Officially disclosed by the editorial board: initial decision about 12-13 weeks (about 3 months); decision on revised manuscripts about 6-7 weeks; the official advice is to wait 16 weeks after submission before asking about progress. This is first-hand information from the journal's official site, not community reports. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -84,12 +87,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Cambridge University Press 平台頁 (期刊層級套用出版社通用 AI 政策，非 Hypatia 專屬條款)。核心事實：AI 生成文字/圖像/資料分析 (generative use) 須揭露 (工具名稱、版本、使用日期、使用方式說明)；AI 工具不得列為作者；AI 使用須符合抄襲政策與引用規範；文責歸屬作者本人。次要用途 (拼字檢查、格式調整、少量措辭潤飾) 免揭露。未在 hypatiaphilosophy.org (期刊自有網站) 的 submission-guidelines 或 review-policy-practice 頁面上看到 Hypatia 編委會另訂的、比 CUP 通用政策更嚴格或更寬鬆的專屬規則——即此為出版社層級政策，非期刊客製。整體屬「有限度允許＋強制揭露」，故評 3/5 (中性寬容，非全面開放亦非禁止)。 |
+| **Summary** | This is a Cambridge University Press platform page (the publisher's general AI policy applied at journal level, not a Hypatia-specific clause). Core facts: AI-generated text/images/data analysis (generative use) must be disclosed (tool name, version, date of use, description of how it was used); AI tools may not be listed as authors; AI use must comply with plagiarism policy and citation norms; responsibility for the text rests with the author. Minor uses (spell checking, formatting, light wording polish) need no disclosure. On the submission-guidelines or review-policy-practice pages of hypatiaphilosophy.org (the journal's own website), no separate rule from the Hypatia editorial board that is stricter or looser than CUP's general policy was seen; that is, this is publisher-level policy, not tailored to the journal. Overall it amounts to limited permission plus mandatory disclosure, so it is rated 3/5 (neutral tolerance, neither fully open nor banned). |
 | **Source URL** | https://www.cambridge.org/core/journals/hypatia/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許 (支持 preprint 使用)，依循 Cambridge University Press 通用 preprint 政策，未見 Hypatia 專屬額外限制
+> AI-research note (not broken down per-stage): Allowed (preprint use is supported), following Cambridge University Press's general preprint policy; no additional Hypatia-specific restriction was seen
 > Source: https://www.cambridge.org/core/services/open-access-policies/open-access-journals/preprint-policy
 
 | Stage | Allowed? | Notes |
@@ -103,8 +106,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.cambridge.org/core/journals/hypatia/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax ([source](https://www.cambridge.org/core/journals/hypatia/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -125,22 +128,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S124984400,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 311.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Feminist Epistemology and Gender Studies | 510 |
-| Legal case studies and regulations | 470 |
-| Political Philosophy and Ethics | 467 |
-| Diverse Scientific and Economic Studies | 344 |
-| Legal Cases and Commentary | 330 |
-| Feminism, Gender, and Sexuality Studies | 251 |
-| Foucault, Power, and Ethics | 218 |
-| Simone de Beauvoir and Sartre | 208 |
-| Hannah Arendt's Political Philosophy | 196 |
-| Historical Gender and Feminism Studies | 193 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Feminist Epistemology and Gender Studies | 71 | 71 of 311 |
+| Gender and Feminist Studies | 31 | 31 of 311 |
+| Feminist Theory and Gender Studies | 26 | 26 of 311 |
+| Feminism, Gender, and Intersectionality | 24 | 24 of 311 |
+| Philosophical Ethics and Theory | 12 | 12 of 311 |
+| Simone de Beauvoir and Sartre | 7 | 7 of 311 |
+| Race, History, and American Society | 6 | 6 of 311 |
+| Historical Gender and Feminism Studies | 6 | 6 of 311 |
+| Posthumanist Ethics and Activism | 5 | 5 of 311 |
+| Ethics and bioethics in healthcare | 5 | 5 of 311 |
 
 ### Orientation
 
@@ -150,9 +153,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2026 春季號 (Vol 41, Issue 2) 實際刊登主題涵蓋：女性主義方法論與知識論、性別理論與排除問題、醫療倫理 (知情同意、遺憾)、具身經驗與詮釋學、男性氣質研究與線上厭女文化 (incel)、對壓迫的反抗倫理、Heidegger/Levinas 等哲學傳統的女性主義重讀、達利特女性主義的知識排除。整體呈現「跨傳統、重視親身經驗 (lived experience)、關注邊緣化聲音」的取向。
+**Current positioning (what the journal accepts now):** Topics actually published in the Spring 2026 issue (Vol 41, Issue 2) cover: feminist methodology and epistemology, gender theory and questions of exclusion, medical ethics (informed consent, regret), embodied experience and hermeneutics, masculinity studies and online misogynist culture (incel), the ethics of resistance to oppression, feminist rereadings of philosophical traditions such as Heidegger/Levinas, and the epistemic exclusion of Dalit feminism. Overall the orientation is across traditions, values lived experience and attends to marginalised voices.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 傳統哲學論證與文本詮釋 (Articles，正文上限 10,000 字), Musings — 較短、更個人化、聚焦時事議題的反思性文章 (上限 4,000 字，較不要求扎根於特定文獻), Review Essays (上限 2,500 字), Book Reviews (上限 1,500 字), 訪談 (Interviews，上限 10,000 字), 女性主義著作外語翻譯 (Feminism in Translation，上限 10,000 字), 經驗實證取向的哲學心理學跨界研究 (見 2026 特刊徵稿，歡迎 empirically informed 哲學家與帶有女性主義取向的心理學家)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** traditional philosophical argument and textual interpretation (Articles, main text up to 10,000 words), Musings — shorter, more personal reflective pieces focused on current issues (up to 4,000 words, with less requirement to be grounded in specific literature), Review Essays (up to 2,500 words), Book Reviews (up to 1,500 words), Interviews (up to 10,000 words), Feminism in Translation, i.e. translations of foreign-language feminist works (up to 10,000 words), empirically oriented cross-disciplinary research in philosophy and psychology (see the 2026 special issue call for papers, which welcomes empirically informed philosophers and psychologists with a feminist orientation)
 
 ---
 
@@ -168,7 +171,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須符合雙匿名審查格式 (作者資訊須完全匿蔽)；特刊徵稿明確要求「寫作風格須跨學科可讀 (accessible across relevant disciplines)，並著眼於理解具體的社會與政治現象」，不歡迎純技術性、不連結社會政治現實的哲學心理學論文。
+- **Framing requirement noted by AI research:** Submissions must follow the double-anonymous review format (author information must be fully concealed); the special issue call explicitly requires a writing style accessible across relevant disciplines that aims at understanding specific social and political phenomena, and does not welcome purely technical philosophy of psychology papers unconnected to social and political reality.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -250,3 +253,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; publication status added: closed to submissions until 2027-01-18. | @Zaious (AI-assisted) |

@@ -4,7 +4,8 @@
 
 # Sophia (International Journal of Philosophy and Traditions / Philosophy and Traditions)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 0038-1527 |
 | **ISSN (Online)** | 1873-930X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springerlink.com/content/120576/ |
+| **URL** | https://link.springer.com/journal/11841 |
 | **Author / Submission Guidelines** | https://link.springer.com/journal/11841/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +40,9 @@
 | **h-index** | 29 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.50 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | APA Journal Survey Project 統計錄取率 66.67%(N=12),平均審稿人數 2.3 人/稿。另,SciRev 平台上該刊「尚無任何審稿人提交評論」(0 reviews),故無法交叉驗證此錄取率與審稿時間數字。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | APA Journal Survey Project puts the acceptance rate at 66.67% (N=12), with 2.3 referees per manuscript on average. Separately, on the SciRev platform no referee has yet submitted a comment for this journal (0 reviews), so this acceptance rate and the review time figures cannot be cross-checked. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [300/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [300/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 首次回覆(response time)平均 6.6 個月;錄取後到出版(publication time)平均 2.5 個月(N=12 份調查回報,APA Journal Survey Project,無法確定各回報年份分布,可能含較舊資料) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: First response (response time) averages 6.6 months; acceptance to publication (publication time) averages 2.5 months (N=12 survey reports, APA Journal Survey Project; the year distribution of the reports cannot be determined, and older data may be included) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind (作者對審稿人匿名;需自行將稿件與 title page 分離匿名化) |
+| **Type** | double-blind (authors are anonymous to referees; authors must themselves separate the manuscript from the title page and anonymise it) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Springer Nature 集團標準政策(非 Sophia 獨有措辭),刊登於 Sophia 官方投稿頁「Title Page / Author information」段落。LLM(如 ChatGPT)不符合作者資格,不得列為作者。若僅用 AI 工具做「AI assisted copy editing」(潤飾可讀性,非生成內容)則免揭露;若用於生成實質內容則需在稿件中揭露使用情形與所用工具。頁面未提供 Sophia 專屬的加嚴或放寬條款,故判定為 Springer 集團通用政策套用於本刊,signal_quality 因此偏低(2)。 |
+| **Summary** | This is the Springer Nature group's standard policy (not wording unique to Sophia), published in the "Title Page / Author information" section of Sophia's official submission page. An LLM (such as ChatGPT) does not qualify for authorship and may not be listed as an author. Using AI tools only for "AI assisted copy editing" (polishing readability, not generating content) need not be disclosed; if used to generate substantive content, the use and the tool must be disclosed in the manuscript. The page gives no Sophia-specific clause tightening or loosening this, so it is judged to be the Springer group's general policy applied to this journal, and signal_quality is therefore low (2). |
 | **Source URL** | https://link.springer.com/journal/11841/submission-guidelines |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。採用 Springer Nature 2019 年統一政策:張貼於 preprint server、機構網站或作者個人網站不視為重複發表,不影響本刊審稿資格;但作者應在投稿時或審稿期間揭露 preprint 的 DOI 與授權條款。此為集團通用政策頁面所述,未見 Sophia 專屬變體。
+> AI-research note (not broken down per-stage): Allowed. It adopts Springer Nature's unified 2019 policy: posting on a preprint server, institutional website or the author's personal website is not treated as duplicate publication and does not affect eligibility for review at this journal; but authors should disclose the preprint DOI and licence terms at submission or during review. This is as stated on the group's general policy page; no Sophia-specific variant was seen.
 > Source: https://link.springer.com/brands/springer/journal-policies
 
 | Stage | Allowed? | Notes |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2780 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/11841/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,290 / EUR 2,590 excl. tax ([source](https://link.springer.com/journal/11841/how-to-publish-with-us), read 2026-12-22); USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2024-2026 年實際刊登內容顯示:比較哲學/跨文化宗教哲學為主軸,近期特刊包括「印度傳統中的神/神聖概念」(2024 Vol.63 Iss.3)、「Paul Ricoeur 比較詮釋新探」(2025 Vol.64 Iss.3)、「文化多樣性中的氣氛與呼吸」(2026 Vol.65 Iss.2)。整體維持分析與歐陸宗教哲學並重,亞洲/原住民觀點、女性主義與後殖民宗教哲學為特色。
+**Current positioning (what the journal accepts now):** Content actually published in 2024-2026 shows: comparative philosophy/cross-cultural philosophy of religion as the main line, with recent special issues including concepts of God/the divine in Indian traditions (2024 Vol.63 Iss.3), new explorations in Paul Ricoeur's comparative hermeneutics (2025 Vol.64 Iss.3), and atmosphere and breath in cultural diversity (2026 Vol.65 Iss.2). Overall it keeps equal weight on analytic and continental philosophy of religion, with Asian/indigenous viewpoints and feminist and postcolonial philosophy of religion as distinctive features.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 分析哲學進路的宗教哲學論證, 歐陸/現象學進路(如 Ricoeur 詮釋學), 非西方傳統比較研究(印度、亞洲、原住民宗教哲學), 女性主義與後殖民宗教哲學, 跨學科進路:結合自然科學/社會科學與倫理公共議題的宗教哲學討論
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic-approach philosophy of religion arguments, continental/phenomenological approaches (e.g. Ricoeur's hermeneutics), comparative research on non-Western traditions (Indian, Asian, indigenous philosophy of religion), feminist and postcolonial philosophy of religion, interdisciplinary approaches: philosophy of religion discussion combined with natural/social sciences and ethical public issues
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿需明確定位在「形上學與神學思考的交界」,且鼓勵跨文化/跨傳統比較框架而非單一傳統的內部論述;特刊常圍繞特定思想家或跨文化主題徵稿。
+- **Framing requirement noted by AI research:** Submissions need to be clearly positioned at the intersection of metaphysical and theological thinking, and a cross-cultural/cross-traditional comparative framework is encouraged rather than discussion internal to a single tradition; special issues often call for papers around a particular thinker or cross-cultural theme.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -248,3 +249,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

@@ -4,7 +4,8 @@
 
 # British Journal of Educational Technology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -43,7 +44,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on its author guidelines page (archive of 2024-11-26). | 2026-11-23 |
 | **Desk Rejection Rate** | The author guidelines state that about half of all submissions are rejected at the desk for scope, insufficient advance on existing knowledge, plagiarism, excessive length or poor English: https://web.archive.org/web/20241126212856/https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html | archive 2024-11-26 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [11/840] (教育学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [11/840] (Education); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 | **Retractions (Retraction Watch via Crossref)** | 2 records, reasons listed as plagiarism-related | 2026-07-13 (spine) |
 
 ### Review Cycle Time
@@ -104,8 +105,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with an open access option (hybrid). The guidelines describe OA for primary research articles, chosen after acceptance via Author Services; OpenAlex lists the journal as not fully OA and DOAJ membership as no (spine snapshot 2026-07-13). |
-| **APC (if OA chosen)** | 3860 USD — OpenAlex apc_usd field in the spine snapshot of 2026-07-13; the Wiley open access page was not read, so the current price is not confirmed. |
+| **Model** | Hybrid: subscription journal with an open access option (hybrid). The guidelines describe OA for primary research articles, chosen after acceptance via Author Services; OpenAlex lists the journal as not fully OA and DOAJ membership as no (spine snapshot 2026-07-13). |
+| **APC (if OA chosen)** | USD 4,680 / GBP 3,130 / EUR 3,930 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14678535/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | The guidelines say a number of funders and institutions have arrangements with Wiley to pay the fee directly; no list was read. |
 
 ---
@@ -238,7 +239,7 @@
 | **Independent scholar friendliness** | not stated on the pages read; the guidelines name no affiliation requirement, and the journal offers a Critical Friend programme and an English-editing referral (same page). |
 | **Data transparency requirement** | An open-data statement is required with a link to a repository in the final manuscript; exceptions are granted when authors explain legal or ethical restrictions (same page). |
 | **OPSEC compatibility** | Double-anonymous review requires a separate title page, third-person self-citation and no identifying system names; the guidelines warn that preprints may compromise anonymity (same page). |
-| **Fees and OA** | OpenAlex apc_usd 3860 for the OA option (spine, 2026-07-13); colour figures free (same page). |
+| **Fees and OA** | USD 4,680 for the open access option (see Open Access); colour figures free (same page). |
 | **Plagiarism screening** | All submissions are checked with iThenticate (same page). |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -262,7 +263,7 @@
 - **Reviewer reports published, R+R rounds, reviewer recommendations:** not stated on the archived guidelines.
 - **Impact factor, CiteScore, quartile:** paywalled.
 - **Special-section deadlines and word limit:** https://www.bera.ac.uk/?p=325 did not carry the call text when read; a search-engine summary mentions a 6,000-word special-section limit, recorded here only as secondary and unverified.
-- **Current APC and Read and Publish list:** the Wiley open access page was not read.
+- **Read and Publish list:** the Wiley open access page was not read.
 
 **Unreadable pages:** unreadable: https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html (403, used archive copy); unreadable: https://onlinelibrary.wiley.com/page/journal/14678535/homepage/forauthors.html (403); unreadable: https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/cfp-aligning-values (403); unreadable: https://edtechhub.org/2025/01/10/call-for-papers-the-british-journal-of-education-technology/ (403); live editorial-board page (no current copy reachable).
 
@@ -324,3 +325,5 @@
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

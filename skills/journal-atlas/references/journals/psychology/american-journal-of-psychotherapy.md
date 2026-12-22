@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 59% (publisher metrics, 2025) ([source](https://psychiatryonline.org/apt/apt_journal_metrics), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [228/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [228/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -80,15 +80,15 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (American Psychiatric Association): any generative-AI use must be fully identified in both the manuscript text and the cover letter, including the tool and its output; no generative-AI images; AI cannot be an author. ([source](https://psychiatryonline.org/ajp/ajp_ifora), read 2026-12-18) |
-| **Source URL** | https://psychiatryonline.org/ajp/ajp_ifora |
+| **Summary** | Journal's own instructions: AI may not be used to draft opinion pieces or letters to the editor, or in peer review; no images made with generative AI; AI cannot be an author; chatbots should not generate or format references; AI used in creating, revising or formatting content must be reported with tool, version, dates and purpose ([source](https://psychiatryonline.org/apt/psychotherapy_ifora), read 2026-12-22). Publisher-wide (American Psychiatric Association): AI use is also stated in the cover letter ([source](https://psychiatryonline.org/ajp/ajp_ifora), read 2026-12-18) |
+| **Source URL** | https://psychiatryonline.org/apt/psychotherapy_ifora |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許;預印本張貼不視為既有發表、不影響本刊審稿,投稿時需說明手稿與預印本版本差異並附連結
+> AI-research note (not broken down per-stage): Allowed; posting a preprint is not considered prior publication and does not affect review at this journal; at submission, the differences between the manuscript and the preprint version must be explained, with a link
 > Source: https://psychiatryonline.org/apt/psychotherapy_ifora
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025年後刊出主題涵蓋：心理治療與藥物治療整合、社區/初級照護場域心理社會介入成效、心理治療督導實務(含督導招募、督導安全性議題)、文化/種族/偏見對治療同盟的影響與修復策略、迷幻藥輔助治療、以流行文化(如Pixar《腦筋急轉彎》)作為DBT介入教材的案例報告、質性與混合方法心理社會治療報告。
+**Current positioning (what the journal accepts now):** Topics published since 2025 include: integration of psychotherapy and pharmacotherapy, effectiveness of psychosocial interventions in community/primary care settings, psychotherapy supervision practice (including supervisor recruitment and supervision safety issues), the effects of culture/race/bias on the therapeutic alliance and repair strategies, psychedelic-assisted therapy, case reports using popular culture (such as Pixar's Inside Out) as DBT intervention teaching material, and qualitative and mixed-methods psychosocial treatment reports.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 心理治療與精神藥理學整合研究, 常規臨床場域或重症精神疾病之心理社會介入成效研究, 質性與混合方法研究, 文化/種族/偏見與治療同盟相關研究, 案例報告與臨床實務指引, 督導實務相關論文
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** research integrating psychotherapy and psychopharmacology, effectiveness studies of psychosocial interventions in routine clinical settings or for severe mental illness, qualitative and mixed-methods research, research on culture/race/bias and the therapeutic alliance, case reports and clinical practice guidance, supervision practice papers
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿需明確服務於「推進心理治療理論、科學與臨床實務」之期刊宗旨；純技術/工程論文（如AI心理治療系統本身的技術實作）較少見於本刊，本刊AI相關文章多為臨床/倫理視角評論(如2023年刊出的AI心理治療評論文章)而非AI技術開發論文。
+- **Framing requirement noted by AI research:** Submissions must clearly serve the journal's aim of "advancing psychotherapy theory, science and clinical practice"; purely technical/engineering papers (such as the technical implementation of an AI psychotherapy system itself) are less often seen in this journal, and its AI-related articles are mostly commentaries from a clinical/ethical viewpoint (such as the AI psychotherapy commentary published in 2023) rather than AI technology development papers.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -263,3 +263,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit and abstract limit (third-party), open access model, time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal's own AI rule added. | @Zaious (AI-assisted) |

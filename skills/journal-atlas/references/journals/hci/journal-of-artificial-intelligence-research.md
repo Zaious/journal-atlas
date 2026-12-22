@@ -4,7 +4,8 @@
 
 # Journal of Artificial Intelligence Research
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -129,24 +130,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S139930977,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 558.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the sum of counts can exceed the 592 records the journal has in the 2021-11-23 to 2026-11-23 window. Counts are as given by the import script's source query on 2026-11-23.
-
-| Topic | Article Count |
-|-------|--------------|
-| Logic, Reasoning, and Knowledge | 497 |
-| AI-based Problem Solving and Planning | 440 |
-| Constraint Satisfaction and Optimization | 440 |
-| Multi-Agent Systems and Negotiation | 250 |
-| Reinforcement Learning in Robotics | 243 |
-| Advanced Graph Theory Research | 235 |
-| Game Theory and Voting Systems | 195 |
-| Bayesian Modeling and Causal Inference | 174 |
-| Natural Language Processing Techniques | 159 |
-| Robotic Path Planning Algorithms | 158 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Game Theory and Voting Systems | 49 | 49 of 558 |
+| Reinforcement Learning in Robotics | 48 | 48 of 558 |
+| Constraint Satisfaction and Optimization | 35 | 35 of 558 |
+| Ethics and Social Impacts of AI | 33 | 33 of 558 |
+| AI-based Problem Solving and Planning | 30 | 30 of 558 |
+| Logic, Reasoning, and Knowledge | 26 | 26 of 558 |
+| Explainable Artificial Intelligence (XAI) | 26 | 26 of 558 |
+| Multi-Agent Systems and Negotiation | 20 | 20 of 558 |
+| Topic Modeling | 18 | 18 of 558 |
+| Robotic Path Planning Algorithms | 16 | 16 of 558 |
 
 ### Orientation
 
@@ -374,3 +373,4 @@ structured_abstract       ^\s*Background[:.]   (case-sensitive; abstract only; `
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -4,7 +4,8 @@
 
 # Journal of Chinese Philosophy
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly 'unreadable' page and three misstatements found outside the sample were corrected. No first-hand human reports; not human-verified.
@@ -106,7 +107,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription journal with a "Brill Open" option, a non-exclusive open-access route under a Creative Commons licence for an article publication charge (instructions PDF, 2023-06-26). OpenAlex open-access status of the 152 records dated 2021-11-23 to 2026-11-23: closed 97, bronze 33, hybrid 14, green 8 (OpenAlex works API group_by=open_access.oa_status), retrieved 2026-11-23 |
-| **APC (if OA chosen)** | Brill's general price list gives for an article in a subscription journal 2,400 EUR, 2,100 GBP or 2,695 USD, for articles up to 35 pages and 15,000 words, excluding VAT, as guidelines (https://web.archive.org/web/20261112140027/https://brill.com/page/oa_pricing, copy 2026-11-12; the live page answered HTTP 202 with an empty body and a WAF challenge header on 2026-11-23). The journal-specific figure was not found. The scaffold's earlier 2500 USD came from the OpenAlex record that still lists Wiley and is not used |
+| **APC (if OA chosen)** | EUR 2,700 on the publisher's 2027 list ([source](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. Brill has a transformative-agreements page (https://brill.com/page/oa_general); no list read |
 | **Subscription price (context)** | Live journal page, read 2026-11-23, 2026 prices in the order shown there. Institutional: print only 1,082 EUR / 1,257 USD; print + online 1,147 EUR / 1,331 USD; online only 920 EUR / 1,068 USD. Individual: online only 307 EUR / 355 USD; print only 328 EUR / 379 USD. The amounts equal those of the 2026-10-17 copy; only the order of the institutional rows differs (the copy listed print + online first) |
 
@@ -132,24 +133,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis, retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S203071428,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 122.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts as scaffolded, not article counts: a work can carry several topics, and the first row (1778) exceeds three times the journal's 152 records in the 2021-11-23 to 2026-11-23 window, so the scaffold's "last 5 years" window cannot be trusted. Use the rank order only.
-
-| Topic | Article Count |
-|-------|--------------|
-| Chinese history and philosophy | 1778 |
-| Classical Philosophy and Thought | 441 |
-| Philosophy and Historical Thought | 440 |
-| Philosophical Ethics and Theory | 350 |
-| Indian and Buddhist Studies | 342 |
-| Study and Philosophy of Religion | 271 |
-| Epistemology, Ethics, and Metaphysics | 200 |
-| Philosophical Thought and Analysis | 144 |
-| Political Philosophy and Ethics | 137 |
-| Philosophy, Ethics, and Existentialism | 114 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Chinese history and philosophy | 48 | 48 of 122 |
+| Hermeneutics and Narrative Identity | 12 | 12 of 122 |
+| Indian and Buddhist Studies | 10 | 10 of 122 |
+| Philosophical Ethics and Theory | 7 | 7 of 122 |
+| Translation Studies and Practices | 5 | 5 of 122 |
+| Phenomenology and Existential Philosophy | 5 | 5 of 122 |
+| Feminist Epistemology and Gender Studies | 4 | 4 of 122 |
+| Classical Philosophy and Thought | 3 | 3 of 122 |
+| Political Philosophy and Ethics | 2 | 2 of 122 |
+| Epistemology, Ethics, and Metaphysics | 2 | 2 of 122 |
 
 ### Orientation
 
@@ -312,7 +311,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Citation format**: Chicago-style footnotes with full references and no in-text references (Format); a paper prepared in an author-date style has to be converted.
 - **Time**: no review-time figure exists (Review Cycle Time blanks), so turnaround cannot be planned from evidence.
 - **Editorial contact uncertainty**: the instructions name an editor-in-chief who is shown on the board page with dates ending in 2024 (Identity), so the current submission contact has to be confirmed with the publisher before sending.
-- **Open-access cost**: gold open access carries a general Brill price of 2,400 EUR; the journal-specific figure was not found (Open Access).
+- **Open-access cost**: gold open access costs EUR 2,700 on the publisher's 2027 list (Open Access).
 
 ### Best Suited For
 
@@ -351,3 +350,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

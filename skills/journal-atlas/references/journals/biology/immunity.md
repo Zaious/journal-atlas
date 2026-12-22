@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Cell Press |
 | **ISSN (Print)** | 1074-7613 |
 | **ISSN (Online)** | 1097-4180 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.cell.com/immunity/home |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.cell.com/immunity/authors |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S199671312 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 608 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 13% (Elsevier journal catalog figure; the catalog states no period) ([source](https://www.elsevier.com/products/journals?page=1&query=immunity&sortBy=relevance), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 25.32 | 2026-12-16 |
 | **i10-index** | 5545 | 2026-12-15 |
 | **Total Works** | 6804 | 2026-12-15 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 7 days (median, submission to first editorial decision) ([source](https://www.cell.com/immunity/home), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1354 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 242 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call found; the latest special issue, Tissue immunity and immune adaptation (30 July 2026), is a published collection ([source](https://www.sciencedirect.com/journal/immunity), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymous as the Cell Press standard; Immunity also offers double-anonymous peer review to authors who opt in ([source](https://www.cell.com/information-for-authors/after-you-submit), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | A declaration section is required for any paper in which generative AI and AI-assisted technologies were used in preparing the manuscript ([source](https://www.cell.com/immunity/information-for-authors/revise-manuscript), read 2026-12-19) |
 | **Source URL** | https://www.cell.com/immunity/information-for-authors/revise-manuscript |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | Yes ([archived copy of 2025-01-18](https://web.archive.org/web/20250118200142/https://www.cell.com/immunity/authors), read 2026-12-22) | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: authors may choose to publish open access by paying an article publishing charge ([source](https://www.cell.com/immunity/home), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 10,400 (no year stated) ([source](https://www.cell.com/immunity/home), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles, Reviews, Perspectives, Previews (Cell Press family) |
 | **Word limit** | Articles at most 7,000 words; Reports at most 4,000 words ([source](https://www.cell.com/pb-assets/journals/EM/MasterFFCs/IMMUNIFFC-1733346012920.pdf), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Summary: a single paragraph of 150 words or fewer ([source](https://www.cell.com/pb-assets/journals/EM/MasterFFCs/IMMUNIFFC-1733346012920.pdf), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S199671312,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,167.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Immune Cell Function and Interaction | 2893 |
-| T-cell and B-cell Immunology | 2476 |
-| Immunotherapy and Immune Responses | 1487 |
-| Immune Response and Inflammation | 768 |
-| IL-33, ST2, and ILC Pathways | 471 |
-| Immune cells in cancer | 463 |
-| interferon and immune responses | 393 |
-| CAR-T cell therapy research | 350 |
-| Monoclonal and Polyclonal Antibodies Research | 285 |
-| Inflammasome and immune disorders | 281 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| T-cell and B-cell Immunology | 222 | 222 of 1167 |
+| Cancer Immunotherapy and Biomarkers | 83 | 83 of 1167 |
+| Neuroinflammation and Neurodegeneration Mechanisms | 68 | 68 of 1167 |
+| SARS-CoV-2 and COVID-19 Research | 63 | 63 of 1167 |
+| IL-33, ST2, and ILC Pathways | 47 | 47 of 1167 |
+| interferon and immune responses | 46 | 46 of 1167 |
+| Immunotherapy and Immune Responses | 43 | 43 of 1167 |
+| Immune cells in cancer | 42 | 42 of 1167 |
+| Inflammasome and immune disorders | 33 | 33 of 1167 |
+| Gut microbiota and health | 32 | 32 of 1167 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -230,3 +230,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule filled. | @Zaious (AI-assisted) |

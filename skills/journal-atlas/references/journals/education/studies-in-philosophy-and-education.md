@@ -4,7 +4,8 @@
 
 # Studies in Philosophy and Education
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled claim-source pairs supported. No first-hand human reports; not human-verified.
@@ -95,7 +96,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | Springer Nature encourages preprints on servers of the author's choice; posting is not treated as prior publication |
 | Under review | Yes | The policy says preprints may be posted at any time during peer review; authors should disclose the preprint's DOI and licence on submission or later during consideration |
-| Post-acceptance (AAM) | Blank | The Springer self-archiving policy page tried (https://www.springernature.com/gp/open-science/policies/journal-policies/self-archiving-policy) returned 404, so the accepted-manuscript embargo was not read |
+| Post-acceptance (AAM) | Yes, with an embargo | On the author's own website at once; in a repository 12 months after publication (Springer Nature policy) ([source](https://www.springernature.com/gp/open-science/policies/journal-policies), read 2026-12-22) |
 | Version of Record | Blank | Not read. The "How to publish with us" page says only that subscription-route authors accept the journal's standard licensing terms, including an embargo period, without giving its length (https://link.springer.com/journal/11217/how-to-publish-with-us) |
 
 ### Open Access
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ("Publishing model: Hybrid" on https://link.springer.com/journal/11217; the same page counts 168 open-access articles). Open access is chosen after acceptance; the other route is subscription with no APC (https://link.springer.com/journal/11217/how-to-publish-with-us). Retrieved 2026-11-23 |
-| **APC (if OA chosen)** | The journal's own page lists GBP 2290 / USD 3190 / EUR 2590, subject to VAT or local taxes, priced from the acceptance date (https://link.springer.com/journal/11217/how-to-publish-with-us, retrieved 2026-11-23). The local spine snapshot of 2026-07-13 shows USD 2890, so the snapshot is out of date |
+| **APC (if OA chosen)** | The journal's own page lists GBP 2290 / USD 3190 / EUR 2590, subject to VAT or local taxes, priced from the acceptance date (https://link.springer.com/journal/11217/how-to-publish-with-us, retrieved 2026-11-23). The local spine snapshot of 2026-07-13 shows USD 2890, so the snapshot is out of date; USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. The page says Springer Nature institutional agreements exist and points to a lookup by institution; the list was not read |
 
 Open access licences offered: CC BY or CC BY-NC-ND 4.0 (same page).
@@ -195,7 +196,7 @@ Open access licences offered: CC BY or CC BY-NC-ND 4.0 (same page).
 
 | Aspect | Detail |
 |--------|--------|
-| **First-person voice acceptance (0-5)** | Not scored. Of the 106 Crossref abstracts in the window, 68 (64%) contain I, me, my, we or our (retrieved 2026-11-23; plural "we" may be generic rather than authorial). Newest abstracts read, for style: https://doi.org/10.1007/s11217-026-10118-9, https://doi.org/10.1007/s11217-026-10119-7, https://doi.org/10.1007/s11217-026-10111-1, https://doi.org/10.1007/s11217-026-10108-w. The guidelines state no rule on first person |
+| **First-person voice acceptance (0-5)** | Not scored. Of the 106 Crossref abstracts in the window, 68 (64%) contain I, me, my, we or our (retrieved 2026-11-23; plural "we" may be generic rather than authorial). Newest abstracts read, for style: https://doi.org/10.1007/s11217-026-10119-7, https://doi.org/10.1007/s11217-026-10111-1, https://doi.org/10.1007/s11217-026-10108-w. The guidelines state no rule on first person |
 | **Expected density** | The only stated figure is the 10,000-word ceiling including references; abstract 150 to 250 words (https://link.springer.com/journal/11217/submission-guidelines, 2026-11-23). No median length found |
 | **Writing style notes** | Author-date references, unnumbered headings, no more than three heading levels, footnotes not endnotes, submissions in Word or LaTeX (same guidelines page). Authorship pattern in the 364 Crossref records: 286 single-author (79%), 59 two authors, 11 three, 8 four or more (includes book-review items) |
 
@@ -257,13 +258,13 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - local spine row (OpenAlex snapshot 2026-07-13): `scripts/query_spine.py --issn 0039-3746`
 
 **Unreadable pages (never filled from memory):**
-- unreadable: https://www.springernature.com/gp/open-science/policies/journal-policies/self-archiving-policy (404), so accepted-manuscript sharing and embargo are blank
+- unreadable: https://www.springernature.com/gp/open-science/policies/journal-policies/self-archiving-policy (404), so the publisher's general policy page is cited instead
 - unreadable: https://en.wikipedia.org/wiki/Studies_in_Philosophy_and_Education (404), so the founding year is not stated
 - the Springer pages are served behind a cookie redirect; they were read with a cookie-handling HTTP client, and the aims, guidelines, editors and volumes pages returned HTTP 200
 
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, time to acceptance, reviewer culture, reviewer competence variance, quantitative bias: no first-hand or publisher source; SciRev shows 0 reviews and LetPub shows 0 reviews.
-- Accepted-manuscript embargo, transferable review, review-report publication, R+R rounds, word-limit negotiability: not stated on any page read.
+- Transferable review, review-report publication, R+R rounds, word-limit negotiability: not stated on any page read.
 - OpenAlex ID, i10-index: OpenAlex over its daily budget on 2026-11-23; no estimate given. OpenAlex topics: retrieved on 2026-11-25 (see Subject Density).
 - Impact factor, quartile: paywalled, not stated by policy.
 
@@ -292,7 +293,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: the publisher's median to first decision is 38 days (Review Cycle Time; period unstated). Total time to acceptance is unknown.
-- **Open access cost**: open access carries an APC of GBP 2290 / USD 3190 / EUR 2590 (Open Access); the subscription route is free. Embargo for sharing the accepted manuscript was not read (Preprint Policy).
+- **Open access cost**: open access carries an APC of GBP 2290 / USD 3190 / EUR 2590 (Open Access); the subscription route is free. The accepted manuscript may be put in a repository after 12 months (Preprint Policy).
 - **Anonymisation labour**: removing identifying material from text and files, and avoiding identifying self-citation (Peer Review).
 - **Data statement**: a data availability statement is required for original research (Practical Concerns).
 
@@ -331,3 +332,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Publisher's 2027 open access price added; dead link replaced by plain text; embargo for the accepted manuscript added. | @Zaious (AI-assisted) |

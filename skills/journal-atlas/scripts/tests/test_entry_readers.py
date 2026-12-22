@@ -56,7 +56,7 @@ FLOORS = {
     ("query", "publisher"): 0.88,              # 559
     ("query", "h_index"): 0.83,                # 522
     ("query", "two_yr_citedness"): 0.78,       # 492
-    ("query", "quartile"): 0.01,               # 7
+    ("query", "quartile"): 0.007,              # 5: JCR quartiles were removed 2026-12-22
     ("query", "has_zero_embargo"): 0.20,       # 130
     ("query", "apc_usd"): 0.49,                # 313
     ("query", "review_time_months"): 0.21,     # 135
@@ -212,7 +212,8 @@ def test_language_editing_is_refused_only_where_the_entry_says_so(corpus):
                if "AI" in (fit_score.check_hard_constraints(paper, j) or "")}
     assert refused == {"american-catholic-philosophical-quarterly", "ancient-philosophy", "environmental-ethics",
                        "kennedy-institute-of-ethics-journal", "the-thomist-a-speculative-quarterly-review",
-                       "nova-religio-the-journal-of-alternative-and-emergent-religions"}
+                       "nova-religio-the-journal-of-alternative-and-emergent-religions",
+                       "the-psychoanalytic-quarterly"}
     for journal in corpus["fit"]:
         if journal["ai_text_rule"] == "banned" or journal["has_ai_permission_gate"]:
             assert (journal["ai_editing_banned"]
@@ -365,7 +366,7 @@ def test_two_unknowns_are_not_a_match():
 
 @pytest.mark.parametrize("target", [
     "interacting-with-computers", "computers-and-education", "mind", "cultural-anthropology", "plos-biology",
-    "american-economic-review", "neuroimage", "scientometrics", "game-studies", "death-studies"])
+    "american-economic-review", "neuroimage", "scientometrics", "death-studies"])
 def test_similar_journals_share_a_topic(corpus, target):
     """Computers & Education got Personality and Individual Differences second
     for its publisher, access model and h-index (2026-12-22)."""

@@ -4,7 +4,8 @@
 
 # Journal for the Theory of Social Behaviour
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | 1468-5914 |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/14685914 |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/14685914/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/forauthors.html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
@@ -42,7 +43,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [205/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [205/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -84,17 +85,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Wiley 出版社通用政策（非 JTSB 期刊專屬頁面確認），期刊 forauthors 頁面直接讀取回傳 HTTP 402 無法確認是否有期刊層級加註條款。Wiley 通用政策：允許作者使用生成式 AI 輔助寫作，但須在 Methods/Acknowledgements 或揭露聲明中透明具體說明用途；AI 工具不得列為作者或共同作者（引用 COPE 立場）。屬「有條件允許＋強制揭露」，非全面禁止也非完全開放，故 gate=conditional，寬容度 3/5。 |
+| **Summary** | This is Wiley's general publisher policy (not confirmed on a JTSB journal-specific page); a direct read of the journal's forauthors page returned HTTP 402, so it could not be confirmed whether there are added journal-level clauses. Wiley's general policy: authors are allowed to use generative AI to assist writing, but must explain the use transparently and specifically in Methods/Acknowledgements or a disclosure statement; AI tools may not be listed as authors or co-authors (citing the COPE position). This is conditional permission plus mandatory disclosure, neither a total ban nor fully open, so gate=conditional, leniency 3/5. |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 屬 Wiley 標準版權合約下的 self-archiving：submitted/preprint 版本可隨時自存；accepted version 需經 embargo 後自存。JTSB 屬社會科學(SSH)期刊，Wiley SSH 標準 embargo 為出版後 24 個月（依 Wiley 通用規則推斷，非期刊頁面逐字確認，因該頁面 402 無法直接讀取原文）。
+> AI-research note (not broken down per-stage): Self-archiving under Wiley's standard copyright agreement: the submitted/preprint version may be self-archived at any time; the accepted version must go through an embargo before self-archiving. JTSB is a social science (SSH) journal, and the Wiley SSH standard embargo is 24 months after publication (inferred from Wiley's general rules, not confirmed verbatim on the journal page, because that page returned 402 and the original text could not be read directly).
 > Source: https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes | Papers posted as preprints are considered ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/forauthors.html), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -103,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3040 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,690 / GBP 2,500 / EUR 3,060 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -114,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original articles: 10,000 words (the table of article types gives the number without a unit) ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words in the table of article types; the preparation section of the same page says 100 to 200 words ([source](https://onlinelibrary.wiley.com/page/journal/14685914/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -134,12 +135,12 @@
 | Social Representations and Identity | 326 |
 | Critical Realism in Sociology | 229 |
 | Cultural Differences and Values | 204 |
-| Social and Cultural Dynamics | 200 |
+| Cultural Capital and Social Class | 200 |
 | Contemporary Sociological Theory and Practice | 142 |
 | Language, Discourse, Communication Strategies | 107 |
 | Emotions and Moral Behavior | 90 |
 | Academic and Historical Perspectives in Psychology | 87 |
-| Philosophy and History of Science | 81 |
+| Philosophy of Biology and Scientific Explanation | 81 |
 | Community Health and Development | 80 |
 
 ### Orientation
@@ -150,9 +151,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 純理論／概念性論文為主，明確拒絕以實證資料為主的稿件；近年也收錄與生成式 AI／社會表徵理論相關的理論性文章（例：Negura 2025, 'Simulated Sense-Making or Social Knowledge? Artificial Intelligence and the Boundaries of Representation'）。2025-2026 有活躍徵稿：'Norm Circles in Social Research' 特刊，全題目截稿 2026-01-11，歡迎跨學科、任何方法論取向的稿件。
+**Current positioning (what the journal accepts now):** Mainly pure theoretical/conceptual papers, expressly rejecting manuscripts based mainly on empirical data; in recent years it has also included theoretical articles related to generative AI/social representations theory (e.g. Negura 2025, 'Simulated Sense-Making or Social Knowledge? Artificial Intelligence and the Boundaries of Representation'). There is an active call for papers in 2025-2026: the 'Norm Circles in Social Research' special issue, full topic, deadline 2026-01-11, welcoming interdisciplinary manuscripts with any methodological approach.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 理論分析 (theoretical/conceptual analysis), 跨學科方法 (interdisciplinary approaches across psychology/sociology/philosophy/communication/management/anthropology), 特刊(norm circles)歡迎任何方法論取向的實徵應用案例作為理論概念的檢驗，但期刊主體仍偏好非純實證稿件
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** theoretical/conceptual analysis, interdisciplinary approaches across psychology/sociology/philosophy/communication/management/anthropology, the special issue (norm circles) welcomes empirical application cases of any methodological approach as tests of the theoretical concept, but the journal as a whole still prefers manuscripts that are not purely empirical
 
 ---
 
@@ -168,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 稿件須為理論性/概念性貢獻（非純實證研究），須具跨學科吸引力，須明確扣連社會行為理論的實質貢獻；不收純技術性或忽略情境化人類能動性(situated human agency)的稿件。特刊稿件須扣連 norm circles 概念與規範性(normativity)框架。
+- **Framing requirement noted by AI research:** Manuscripts must be theoretical/conceptual contributions (not purely empirical research), must have interdisciplinary appeal, and must clearly connect to a substantive contribution to theories of social behaviour; manuscripts that are purely technical or ignore situated human agency are not accepted. Special issue manuscripts must connect to the concept of norm circles and a framework of normativity.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -249,3 +250,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |

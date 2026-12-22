@@ -4,7 +4,8 @@
 
 # Computers & Education: X Reality
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,8 +22,8 @@
 | **ISSN (Print)** | 2949-6780 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
+| **URL** | https://www.sciencedirect.com/journal/computers-and-education-x-reality |
+| **Author / Submission Guidelines** | https://www.sciencedirect.com/journal/computers-and-education-x-reality/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -81,19 +82,19 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Explicit permission gate?** | No gate: use is declared at submission |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 此為 Elsevier 出版社統一政策（非本刊獨有客製條款，Guide for Authors 頁面套用同一套規則，直接 fetch 該頁遭 403，改以搜尋快照確認內容一致）。文字寫作：僅允許用於語言潤飾/可讀性改善，禁止用於生成科學內容或取代人類判斷；投稿時須在正文末、參考文獻前加入『Declaration of Generative AI and AI-assisted technologies in the writing process』聲明段落；AI 不得列為作者。圖像：禁止使用生成式AI創建或修改manuscript中的圖片/圖形（含美化、遮蔽、增刪特徵），唯一例外是AI屬於研究方法本身，須在方法段落可重現地揭露工具名稱/版本/廠商；graphical abstract 同樣禁止AI生成。審稿人與編輯層級：目前政策不允許審稿人/編輯在同行評審與稿件評估過程中使用生成式AI工具（如ChatGPT）。leniency=2（允許有限度使用但限定用途、強制揭露、圖像幾乎全面禁止，屬偏嚴格但非全面禁止）。 |
+| **Summary** | The guide carries Elsevier's rule: authors may use AI tools to support them in preparing the manuscript, not only for language, but never in place of human thinking and only under human oversight. The use is declared at submission ([source](https://www.sciencedirect.com/journal/computers-and-education-x-reality/publish/guide-for-authors), read 2026-12-22). AI tools cannot be authors, and reviewers and editors may not upload manuscripts to them (Elsevier policy pages) |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許：預印本張貼（含在Elsevier提供的SSRN免費預印本服務）不算作優先發表，屬Elsevier全出版社通用的article sharing / preprint政策，非本刊獨有規定。
+> AI-research note (not broken down per-stage): Allowed: posting a preprint (including on the free SSRN preprint service provided by Elsevier) does not count as prior publication; this is Elsevier's publisher-wide article sharing / preprint policy, not a rule specific to this journal.
 > Source: https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes | In line with Elsevier's sharing policy ([source](https://www.sciencedirect.com/journal/computers-and-education-x-reality/publish/guide-for-authors), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | USD 2,310 / GBP 1,850 / EUR 2,110 excl. tax ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words ([source](https://www.sciencedirect.com/journal/computers-and-education-x-reality/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,7 +150,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2026年（Vol.8, Vol.9）近期刊出文章顯示：VR/AR/MR/XR於教育情境的實證研究（empirical study）為主流，涵蓋語言教學、STEM/物理/計算思維、醫療與外科培訓模擬、職業/技職訓練、建築工程教育、文化資產、metaverse協作學習、AI整合式沉浸環境（如embodied AI機器人、AI驅動metaverse）、VR/AR authoring tools開發、文獻回顧/系統性回顧。整體高度聚焦「教育成效/學習結果」而非純技術展示。
+**Current positioning (what the journal accepts now):** Recently published articles in 2026 (Vol.8, Vol.9) show: empirical studies of VR/AR/MR/XR in educational settings are the mainstream, covering language teaching, STEM/physics/computational thinking, medical and surgical training simulation, vocational/technical training, architecture and engineering education, cultural heritage, metaverse collaborative learning, AI-integrated immersive environments (e.g. embodied AI robots, AI-driven metaverse), development of VR/AR authoring tools, and literature reviews/systematic reviews. Overall strongly focused on "educational effectiveness/learning outcomes" rather than pure technology demonstration.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** empirical/quantitative study (with learning outcome measures), systematic review / literature review, mixed-methods study, case study, design & development / authoring system papers (VR/AR/MR tools), SEM (structural equation modeling) analysis, AI-integrated immersive learning systems (embodied AI, gesture/ML recognition)
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確扣連教育/學習成效（learning outcomes, engagement, cognitive load, self-efficacy, computational thinking等）並置於沉浸式技術（VR/AR/MR/XR/metaverse）脈絡下；純技術論文（無教育情境或無實證/系統性評估）不符合期刊定位。
+- **Framing requirement noted by AI research:** Submissions must explicitly connect to education/learning outcomes (learning outcomes, engagement, cognitive load, self-efficacy, computational thinking etc.) and be set in an immersive technology (VR/AR/MR/XR/metaverse) context; purely technical papers (without an educational setting or without empirical/systematic evaluation) do not fit the journal's positioning.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -259,3 +260,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; abstract limit added; preprint rule added; AI rule corrected: use is not limited to language. | @Zaious (AI-assisted) |

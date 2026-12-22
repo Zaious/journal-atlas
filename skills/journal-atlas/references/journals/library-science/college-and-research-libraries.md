@@ -19,7 +19,7 @@
 | **Publisher** | Association of College & Research Libraries (ACRL), a division of the American Library Association ([source](https://www.ala.org/acrl/publications), read 2026-12-19) |
 | **ISSN (Print)** | 0010-0870 — third-party (ISSN Portal; the record's title line only, medium not shown) ([source](https://portal.issn.org/resource/ISSN/0010-0870), read 2026-12-19) |
 | **ISSN (Online)** | 2150-6701 — third-party (DOAJ) ([source](https://doaj.org/toc/2150-6701), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://crl.acrl.org/index.php/crl |
 | **Author Guidelines** | https://acrl.libguides.com/c.php?g=525633&p=3593291 |
 | **Society / Association** | Association of College & Research Libraries (ACRL), American Library Association ([source](https://www.ala.org/acrl/publications), read 2026-12-19) |
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 97 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.15 | 2026-12-19 |
 | **i10-index** | 1482 | 2026-12-19 |
 | **Total Works** | 7609 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | The review process takes ten to twelve weeks (undated author guide) ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1521 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 90 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -71,29 +71,29 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized; at least two reviewers for in-scope manuscripts ([source](https://acrl.libguides.com/CRLguide), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | *(pending)* |
-| **Source URL** | *(fill manually)* |
+| **Source URL** | *(pending)* |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Open access, CC BY-NC; authors retain copyright ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-19) |
 | **APC (if OA chosen)** | No APC and no submission charge ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | 3,000 to 6,000 words most suitable; longer works may be considered ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 75 to 100 words ([source](https://acrl.libguides.com/c.php?g=525633&p=3593291), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S100920005,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 246.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Services and Librarianship | 5854 |
-| Library Science and Information Literacy | 3594 |
-| Library Science and Administration | 2115 |
-| Library Collection Development and Digital Resources | 1552 |
-| Information Science, Archives and Information Policy | 1141 |
-| Web and Library Services | 1137 |
-| Libraries, Manuscripts, and Books | 1034 |
-| Library Science and Information Systems | 650 |
-| Digital and Traditional Archives Management | 623 |
-| Publishing and Scholarly Communication | 542 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Library Science and Information Literacy | 89 | 89 of 246 |
+| Library Services and Librarianship | 30 | 30 of 246 |
+| Library Science and Administration | 20 | 20 of 246 |
+| Publishing and Scholarly Communication | 17 | 17 of 246 |
+| Library Collection Development and Digital Resources | 14 | 14 of 246 |
+| scientometrics and bibliometrics research | 8 | 8 of 246 |
+| Web and Library Services | 8 | 8 of 246 |
+| Research Data Management Practices | 6 | 6 of 246 |
+| Meta-analysis and systematic reviews | 5 | 5 of 246 |
+| Digital and Traditional Archives Management | 5 | 5 of 246 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -4,7 +4,8 @@
 
 # The Philosophical Forum
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,8 +22,8 @@
 | **ISSN (Print)** | 0031-806X |
 | **ISSN (Online)** | 1467-9191 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-9191 |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **URL** | https://onlinelibrary.wiley.com/journal/14679191 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/14679191/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | ~20% overall acceptance rate; journal publishes ~4-5 articles per issue; ~80% of thematic/special-issue articles are solicited/invited rather than unsolicited submissions (same single source) | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | ~40% desk-rejected by internal editorial board before external review is assigned (same single source as above) | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [303/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [303/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2630 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14679191/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679191/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -124,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S86039488,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 97.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophical Ethics and Theory | 131 |
-| Epistemology, Ethics, and Metaphysics | 129 |
-| Philosophy and Theoretical Science | 128 |
-| Political Philosophy and Ethics | 96 |
-| Classical Philosophy and Thought | 85 |
-| Human auditory perception and evaluation | 84 |
-| Diverse Scientific and Economic Studies | 82 |
-| Pragmatism in Philosophy and Education | 63 |
-| Critical Theory and Philosophy | 43 |
-| Theology and Philosophy of Evil | 42 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 11 | 11 of 97 |
+| African cultural and philosophical studies | 9 | 9 of 97 |
+| Philosophical Ethics and Theory | 8 | 8 of 97 |
+| Chinese history and philosophy | 8 | 8 of 97 |
+| Political Philosophy and Ethics | 7 | 7 of 97 |
+| Philosophy and Theoretical Science | 5 | 5 of 97 |
+| Pragmatism in Philosophy and Education | 5 | 5 of 97 |
+| Neuroethics, Human Enhancement, Biomedical Innovations | 3 | 3 of 97 |
+| Study and Philosophy of Religion | 3 | 3 of 97 |
+| Phenomenology and Existential Philosophy | 2 | 2 of 97 |
 
 ### Orientation
 
@@ -244,3 +245,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

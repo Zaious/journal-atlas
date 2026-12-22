@@ -21,9 +21,10 @@
 | **ISSN (Print)** | 1946-6226 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://dl.acm.org/journal/toce |
 | **Author / Submission Guidelines** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-22; other languages only where the content needs them) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [112/840] (教育学); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [112/840] (Education); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -88,13 +89,13 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許且不受限——ACM 出版商層級政策明確賦予作者無限制張貼 preprint 至 arXiv 或類似非商業平台的權利，張貼 preprint 不視為「已發表」或衝突，無需申請例外。此為 ACM 全社出版政策，非可直接驗證的 TOCE 專屬頁面（該頁 403 無法讀取）。
+> AI-research note (not broken down per-stage): Allowed and unrestricted; ACM publisher-level policy explicitly gives authors the right to post preprints without restriction to arXiv or similar non-commercial platforms; posting a preprint is not treated as prior publication or a conflict, and no exemption needs to be requested. This is an ACM society-wide publishing policy, not a directly verifiable TOCE-specific page (that page returned 403 and could not be read).
 > Source: https://www.acm.org/publications/policies/roles-and-responsibilities
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
-| Under review | *(pending)* | |
+| Pre-submission | Yes | May also be posted while the paper is under review ([source](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-22) |
+| Under review | Yes | [source](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-22 |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
 
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** TOCE 收錄計算教育（computing education）各層面之高品質同行評審研究：CS/CE/軟體工程/資訊系統/IT/informatics 之學與教、正式（pre-K-12、大學、研究所）／非正式／專業學習情境、創新教學科技、理論進展、形成性與總結性評量工具、師資培育與專業發展、擴大計算領域參與之教育介入。近期（2024-2026）相關文獻與 CFP 顯示大量聚焦生成式 AI 對計算教育之衝擊（CS1 程式教學中的 GenAI 因應、學生使用生成式 AI 之實證研究、生成式 AI 之倫理與社會影響），另有 special issue 徵稿涉及「embodiment in computing education」（含生成式 AI／認知科學框架）。
+**Current positioning (what the journal accepts now):** TOCE publishes high-quality peer-reviewed research on all aspects of computing education: learning and teaching of CS/CE/software engineering/information systems/IT/informatics; formal (pre-K-12, university, graduate), informal and professional learning settings; innovative instructional technology; theoretical advances; formative and summative assessment instruments; teacher preparation and professional development; and educational interventions to broaden participation in computing. Recent (2024-2026) related literature and CFPs show a large focus on the impact of generative AI on computing education (responding to GenAI in CS1 programming teaching, empirical studies of students' use of generative AI, ethics and social impact of generative AI), and there is also a special issue call on "embodiment in computing education" (including generative AI and cognitive science frameworks).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 實證教育研究（quantitative/qualitative/mixed methods）, 系統性文獻回顧 (systematic literature review), 教學介入與課程設計研究, 評量工具開發與驗證, 生成式 AI 在計算教育中的應用與倫理研究, 縱向質性個案研究
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** empirical education research (quantitative/qualitative/mixed methods), systematic literature review, research on teaching interventions and curriculum design, assessment instrument development and validation, research on applications and ethics of generative AI in computing education, longitudinal qualitative case studies
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 須為計算教育研究脈絡下的實證或理論探討，非純技術性 CS 論文；生成式 AI 相關投稿需扣連教學/學習/評量/倫理面向，且引用文獻須可在 ACM DL 核實存在（因近期虛構引用問題被期刊特別強調）。
+- **Framing requirement noted by AI research:** Must be an empirical or theoretical inquiry in a computing education research context, not a purely technical CS paper; submissions on generative AI need to connect to teaching/learning/assessment/ethics, and cited references must be verifiable as existing in the ACM DL (stressed in particular by the journal because of recent fabricated-citation problems).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -265,3 +266,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit, open access model, APC, time to first decision, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Preprint rule added; submission language added. | @Zaious (AI-assisted) |

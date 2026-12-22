@@ -4,7 +4,8 @@
 
 # European Sociological Review
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; count scope corrected afterwards. No first-hand human reports; not human-verified.
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "a hybrid open-access journal and authors may choose to pay an open-access fee" (why-submit page, https://web.archive.org/web/20250702090408/https://academic.oup.com/esr/pages/why-submit, copy dated 2025-07-02). The guidelines say the licence is chosen after acceptance and that an open access charge is payable (copy dated 2025-09-18). OpenAlex open-access status counts were not obtained (budget exhausted) |
-| **APC (if OA chosen)** | The OpenAlex source record lists 5323 US dollars (https://openalex.org/S159327246, retrieved 2026-11-23); not confirmed on an OUP page, so treat it as unverified. The OUP charges page linked from the guidelines is a form that needs journal and article details entered; real browser also failed to give the amount (no forms in this read) |
+| **APC (if OA chosen)** | EUR 5,144 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Yes, in general: the guidelines say OUP has "a growing number of Read and Publish agreements" with institutions and consortia, and that changing the corresponding author to access Read and Publish funding is not permissible (copy dated 2025-09-18). The participating-institutions list was not read |
 
 ---
@@ -129,7 +130,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-11-23. The counts below are OpenAlex topic-assignment counts of unknown window; they were received from the scaffold and a work can carry several topics, so they are not article counts. They are not used for any claim.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Topic-assignment count |
 |-------|--------------|
@@ -245,7 +248,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | A Data Availability Statement is required for papers submitted on or after 2022-09-05. For submissions from 2025-01-01, a replication package (code and, where legal and ethical, data) is a condition of publication for statistical or computational work; it is due at conditional acceptance, but authors must say at first submission whether they meet the standard or claim an exemption; where data cannot be shared the statement must explain why and code is still required; qualitative researchers are not required to submit a package (https://web.archive.org/web/20250918094256/https://academic.oup.com/esr/pages/General_Instructions, copy dated 2025-09-18) |
 | **OPSEC compatibility** | Double-blind: names, contact details, acknowledgements and funding go on a separate title page and supplementary files must be anonymous (guidelines copy dated 2025-09-18). Posting the pre-submission version is allowed by OUP policy (copy dated 2026-11-02), which can reveal authorship |
 | **AI use** | See AI Policy: OUP requires disclosure of AI use in cover letter and Methods or Acknowledgements; no journal-specific text found |
-| **Open access and cost** | Hybrid; Read and Publish agreements exist; APC unverified (OpenAlex lists 5323 dollars); see Open Access |
+| **Open access and cost** | Hybrid; Read and Publish agreements exist; APC EUR 5,144; see Open Access |
 | **Authorship** | All listed authors must have contributed significantly and approved the final version; "ghost writing" is prohibited; author-order changes after submission need written approval of all authors; CRediT roles are encouraged (guidelines copy dated 2025-09-18) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -369,7 +372,7 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 - **Time**: SciRev authors report a 4.7-month first review round and 9.1 months total handling for accepted manuscripts (35 reviews, author-reported; Review Cycle Time). No journal-reported turnaround figure was found. After acceptance, the median to publication was 40 days in 2025 (publisher-reported).
 - **Scope screen**: the editors may decline to send papers for review that clearly do not meet standards or profile (Desk Rejection Rate row); no rate is published.
 - **Replication work**: preparing a documented replication package (code, readme, data version description) is an extra step for quantitative papers (Data transparency row).
-- **Open access cost**: the OpenAlex-listed APC is 5323 dollars, unverified; accepted manuscripts can be shared immediately only on a personal webpage, with repository deposit after a 12-month embargo (Open Access; Preprint Policy).
+- **Open access cost**: the APC is EUR 5,144; accepted manuscripts can be shared immediately only on a personal webpage, with repository deposit after a 12-month embargo (Open Access; Preprint Policy).
 - **Reviewer difficulty (author-reported)**: SciRev lists reviewer-comment difficulty 3.8 of 5 from 35 reviews (Reviewer Pool Characteristics).
 
 ### Best Suited For
@@ -410,3 +413,5 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; count scope corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (editorial board 39 entries, AI-use policy, embargo 12 months, live guidelines confirmed; APC still behind a form) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

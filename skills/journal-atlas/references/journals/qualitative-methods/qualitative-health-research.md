@@ -4,7 +4,8 @@
 
 # Qualitative Health Research
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
@@ -103,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with optional open access via Sage Choice and Open Access agreements, "discounted or free of charge depending on the agreement" (QHR guidelines section 6.3, snapshot 2025-08-07) |
-| **APC (if OA chosen)** | Not stated on the pages read; no amount recorded |
+| **Model** | Hybrid: subscription journal with optional open access via Sage Choice and Open Access agreements, "discounted or free of charge depending on the agreement" (QHR guidelines section 6.3, snapshot 2025-08-07) |
+| **APC (if OA chosen)** | USD 4,710 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Exist through Sage's institutional Open Access agreements; the list is on a separate Sage page that was not read |
 
 ---
@@ -129,7 +130,9 @@ Source for this section: https://journals.sagepub.com/author-instructions/qhr (W
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16. These are OpenAlex topic-assignment counts (a work can carry several topics), not counts of distinct articles.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -280,7 +283,7 @@ Counts of records mentioning each topic in titles/abstracts among the 902 with a
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** SAGE 出版社整體政策:LLM/生成式AI(如ChatGPT)可作為寫作生產力工具(構思結構、摘要、改寫、潤色),不得列為作者。QHR 期刊投稿須知進一步要求:凡使用生成式AI協助構思、研究設計、資料生成、分析協助或呈現研究發現等『構成質性研究要素』的活動,須在正文中明確標示,並在 Acknowledgements 中揭露所用技術名稱、存取時間與用途。允許使用範圍相對寬(涵蓋研究設計/分析輔助),但強制揭露,屬有條件開放而非全面禁止或無限制開放。(2026-11-23: confirmed against the guidelines snapshot; the rule also covers NVivo, ATLAS.ti and Quirkos.)
 
@@ -321,7 +324,7 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 **Unreadable or blank:**
 - Live Sage pages: the editorial-board page returned HTTP 403 to automated fetch; the guidelines and home pages were read only as archive snapshots, so policies may have changed.
 - Current editorial board: not obtainable; the 2021 snapshot is dated.
-- APC amount, special issues, journal-specific embargo: not stated on pages read.
+- Special issues, journal-specific embargo: not stated on pages read.
 - OpenAlex `works` keyword counts and OpenAlex top-cited list: the free daily budget was exhausted; Crossref replaced them.
 - JCR impact factor: not stated; the journal's pages show differing figures between snapshots.
 - Reviewer culture: no first-hand source.
@@ -391,3 +394,5 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed; topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

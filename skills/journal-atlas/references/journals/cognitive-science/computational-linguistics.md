@@ -15,15 +15,16 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Association for Computational Linguistics |
 | **ISSN (Print)** | 0891-2017 |
 | **ISSN (Online)** | 1530-9312 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://cljournal.org/index.php/cljournal |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://direct.mit.edu/coli/pages/submission-guidelines |
+| **Submission Languages** | English ([archived copy of 2024-08-15](https://web.archive.org/web/20240815181334/https://cljournal.org/submissions.html), read 2026-12-22) |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S155526855 |
 
@@ -35,13 +36,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 156 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 24% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/computational-linguistics), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 33.50 | 2026-12-16 |
 | **i10-index** | 668 | 2026-12-15 |
 | **Total Works** | 1310 | 2026-12-16 |
@@ -53,14 +54,14 @@
 | **Time to first decision** | 16.5 days (average time to first decision; 55.0 days excluding desk rejections) ([source](https://cljournal.org/index.php/cljournal), read 2026-12-18) | |
 | **Time to first review** | ~6.5 weeks (~1.5 months) | SciRev (n=1 review only) — anecdotal, extremely low sample size, not representative (AI-research signal_quality 1/5) |
 | **Time to acceptance (total)** | ~3 months (avg. 2 review rounds) | SciRev (n=1 review only) — anecdotal, extremely low sample size, not representative (AI-research signal_quality 1/5) |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 348 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 36 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call: the special-issue deadline was 11 December 2026 ([source](https://cljournal.org/index.php/cljournal), read 2026-12-18) |
 
 ---
@@ -97,9 +98,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access, free to read ([source](https://cljournal.org/index.php/cljournal/about), read 2026-12-18) |
+| **Model** | Full OA, free to read ([source](https://cljournal.org/index.php/cljournal/about), read 2026-12-18) |
 | **APC (if OA chosen)** | None: no submission, processing or publication fees ([source](https://cljournal.org/index.php/cljournal/about/submissions), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +108,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Long Papers typically up to 40 pages of main text; Short Papers typically up to 20 pages (final version up to 25) (stated in pages) ([source](https://cljournal.org/index.php/cljournal/about/submissions), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 150–250 words, per the journal's style guide (a page last modified 9 July 2013, now offline; archived copy of 14 May 2026); the current submissions page asks only for an abstract in English ([archived style guide](https://web.archive.org/web/20260514/https://www.cljournal.org/style_guide_general.html); [submissions page](https://cljournal.org/index.php/cljournal/about/submissions), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S155526855,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 169.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Natural Language Processing Techniques | 978 |
-| Topic Modeling | 583 |
-| Speech and dialogue systems | 288 |
-| Semantic Web and Ontologies | 158 |
-| Syntax, Semantics, Linguistic Variation | 113 |
-| Language, Metaphor, and Cognition | 98 |
-| Text Readability and Simplification | 87 |
-| Advanced Text Analysis Techniques | 72 |
-| Algorithms and Data Compression | 69 |
-| semigroups and automata theory | 65 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Natural Language Processing Techniques | 67 | 67 of 169 |
+| Topic Modeling | 38 | 38 of 169 |
+| Syntax, Semantics, Linguistic Variation | 9 | 9 of 169 |
+| Explainable Artificial Intelligence (XAI) | 8 | 8 of 169 |
+| Ethics and Social Impacts of AI | 6 | 6 of 169 |
+| Speech Recognition and Synthesis | 3 | 3 of 169 |
+| Authorship Attribution and Profiling | 3 | 3 of 169 |
+| Sentiment Analysis and Opinion Mining | 2 | 2 of 169 |
+| Language Development and Disorders | 2 | 2 of 169 |
+| Privacy-Preserving Technologies in Data | 2 | 2 of 169 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -269,3 +270,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; submission language added. | @Zaious (AI-assisted) |

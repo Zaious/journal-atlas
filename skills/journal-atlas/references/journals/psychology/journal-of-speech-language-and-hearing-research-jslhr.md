@@ -4,7 +4,8 @@
 
 # Journal of Speech, Language, and Hearing Research (JSLHR)
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 1092-4388 |
 | **ISSN (Online)** | 1558-9102 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://pubs.asha.org/journal/jslhr |
 | **Author / Submission Guidelines** | https://academy.pubs.asha.org/wp-content/uploads/JSLHR_Author_Instructions.pdf (p.9, 'Artificial Intelligence' section, Version 3.5, updated 10/29/2024) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [1035/5603] (医学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [1035/5603] (Medicine); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Editorial-board peer review model: editor-in-chief assigns a subject-matter editor, who assigns typically ≥2 editorial board members or ad hoc reviewers per round (2 rounds typical: original + revision). Default is single-anonymized (reviewers know author identity, authors do not know reviewers); double-anonymized review is available only if the author explicitly requests it at submission and removes identifying info themselves. |
+| **Type** | Editorial-board peer review model: editor-in-chief assigns a subject-matter editor, who assigns typically ≥2 editorial board members or ad hoc reviewers per round (2 rounds typical: original + revision). Default is single-anonymized (reviewers know author identity, authors do not know reviewers); double-anonymized review is available only if the author explicitly requests it at submission and removes identifying info themselves ([source](https://academy.pubs.asha.org/asha-journals-author-resource-center/what-to-expect-in-peer-review/), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://academy.pubs.asha.org/asha-journals-author-resource-center/open-access/), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 2,000 for the open access option ([source](https://academy.pubs.asha.org/asha-journals-author-resource-center/open-access/), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Research articles: suggested maximum of 40 manuscript pages, including citations, tables and figures (limit stated in pages); the same length is suggested for reviews and clinical focus articles ([source](https://academy.pubs.asha.org/asha-journals-author-resource-center/manuscript-preparation/manuscript-types/), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -207,7 +208,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://academy.pubs.asha.org/call-for-papers/ (JSLHR open CFP: Registered Reports on Validation of AI-Developed Clinical Tools, deadline 2027-04-15)
+- https://academy.pubs.asha.org/asha-journals-author-resource-center/calls-for-papers/ (JSLHR open CFP: Registered Reports on Validation of AI-Developed Clinical Tools, deadline 2027-04-15)
 - https://academy.pubs.asha.org/wp-content/uploads/JSLHR_Author_Instructions.pdf (Manuscript Types section, p.2-3)
 - https://academy.pubs.asha.org/wp-content/uploads/JSLHR_Author_Instructions.pdf (p.9, 'Artificial Intelligence' section, Version 3.5, updated 10/29/2024)
 - https://apa.letpub.com/index.php?page=journalapp&view=detail&journalid=8613
@@ -262,3 +263,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 2,000; open access model filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |

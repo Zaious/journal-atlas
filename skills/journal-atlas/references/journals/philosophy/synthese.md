@@ -4,7 +4,8 @@
 
 # Synthese
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 of 8 sampled pairs supported. No first-hand human reports; not human-verified.
@@ -43,7 +44,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | not published: SciRev's editor-provided fields (manuscripts received, share accepted) are "n/a" (https://scirev.org/journal/synthese/, January 2026 data), and no acceptance figure was found on the journal pages. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage found. The publisher's executive publisher stated that in 2024 the journal "invited more than 12,000 reviewers" and that almost 4,000 review reports were completed (Daily Nous update of 2025-05-01 quoting Springer Nature: https://dailynous.com/2025/04/25/a-mysterious-publication/); that is a reviewer-activity figure, not a rejection rate. | 2024 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [48/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ; Retraction Watch via spine: 1 retraction recorded (reason listed: error by journal or publisher) | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [48/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ; Retraction Watch via spine: 1 retraction recorded (reason listed: error by journal or publisher) | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -104,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "Publishing model: Hybrid" on the journal home (archive 2026-04-24); after acceptance authors choose a subscription route (no APC) or open access (APC), under CC BY or CC BY-NC-ND (https://web.archive.org/web/20250926054600/https://link.springer.com/journal/11229/how-to-publish-with-us). |
-| **APC (if OA chosen)** | The page states the current APC as £2,290 GBP, $3,190 USD or €2,590 EUR, subject to VAT or local taxes, determined from the acceptance date (archive 2025-09-26). The OpenAlex-derived spine snapshot lists $2,990 USD, an older figure that differs. |
+| **APC (if OA chosen)** | USD 3,390 / GBP 2,390 / EUR 2,790 excl. tax ([source](https://link.springer.com/journal/11229/how-to-publish-with-us), read 2026-12-22); USD 3,590 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22). Set by the acceptance date |
 | **Read & Publish agreements** | The page says Springer Nature offers agreements enabling institutions to cover open-access costs and asks authors to check their institution; the list for this journal was not read. |
 
 ---
@@ -133,14 +134,14 @@
 
 | Topic | Article Count |
 |-------|--------------|
-| Philosophy and History of Science | 2785 |
+| Philosophy of Biology and Scientific Explanation | 2785 |
 | Philosophy and Theoretical Science | 2691 |
 | Epistemology, Ethics, and Metaphysics | 2569 |
 | Logic, Reasoning, and Knowledge | 1043 |
 | Quantum Mechanics and Applications | 613 |
 | Embodied and Extended Cognition | 544 |
 | Psychology of Moral and Emotional Judgment | 522 |
-| Philosophy, Science, and History | 492 |
+| Logic and Philosophy of Science | 492 |
 | Free Will and Agency | 478 |
 | Philosophical Ethics and Theory | 474 |
 
@@ -235,20 +236,12 @@
 | **Independent scholar friendliness** | Unaffiliated authors are handled explicitly: the journal records only their city and country of residence, not an e-mail address unless requested (guidelines, archive 2026-04-11). |
 | **Data transparency requirement** | Type 1 research data policy: depositing data in a public repository is encouraged, not required; for double-anonymous journals authors providing data to reviewers are strongly advised to blind authorship in the data (guidelines, archive 2026-04-11). |
 | **OPSEC compatibility** | Double-anonymous review: author names, affiliations and identifying information are removed from the text and files, acknowledgements go on the title page, and self-citation is in the third person; authors are expected to de-anonymise only after "accept but incomplete" (guidelines). Publisher preprint policy allows preprints but anonymity could be lost (see Preprint Policy). |
-| **Fees and OA** | Hybrid: no fee on the subscription route; open access carries an APC of £2,290, $3,190 or €2,590 (publishing-options page, archive 2025-09-26: https://web.archive.org/web/20250926054600/https://link.springer.com/journal/11229/how-to-publish-with-us). |
+| **Fees and OA** | Hybrid: no fee on the subscription route; open access carries an APC of USD 3,390 (see Open Access). |
 | **Competing interests** | A "Statements and Declarations" section with competing interests is required, and submissions without relevant declarations "will be returned as incomplete" (guidelines, archive 2026-04-11). |
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 3/4 (several statements, or one long interview)
 
 Evidence for this score: the undated journal-level AI note on the home page, the 2016 editors' statement, the submission-guidelines exclusion list, the aims-and-scope fit bar, and 4 topical collections in progress.
 
@@ -264,14 +257,6 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 | not stated | Journal | Topical collection (deadline not stated) | Topical collection in progress "What philosophy can learn from AI: methodological insights from deep learning and Chinese philosophy" — no deadline given in the pilot source, so none is stated here | https://link.springer.com/journal/11229 (read 2026-12-16) | Current |
 
 ### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
 
 - year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html | public: yes | submissions: 2 | verified: no | also: https://frankgahl.com/research_portfolio/15_systemic_risk_breakdown_evaluation.html | submitted: Paper 16 2026-05-18 (SYNT-D-26-01934, desk rejected 2026-05-20); Paper 15 2026-05-22 (SYNT-D-26-01992, desk rejected, no decision date given in the log)
 
@@ -328,7 +313,7 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 - Length: no hard limit, but 15 to 30 printed pages is the stated rule of thumb (Format > Word limit).
 - Time: publisher dates for accepted papers show a median of 245 days from received to accepted (n=2,779), SciRev shows a first review round of 4.0 months and total handling of 5.5 months (n=6), and one reported desk rejection took about three months despite a stated four-day median (Review Cycle Time).
 - A "Statements and Declarations" section is mandatory, and LLM use must be documented in the Methods (Format; AI Policy).
-- Open access, if wanted or required by a funder, costs £2,290, $3,190 or €2,590 (Open Access > APC).
+- Open access, if wanted or required by a funder, costs USD 3,390 (Open Access > APC).
 - De-anonymisation step after "accept but incomplete" before final acceptance (Peer Review > Typical R+R rounds).
 
 ### Best Suited For
@@ -367,3 +352,5 @@ Evidence for this score: the undated journal-level AI note on the home page, the
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=326) and APA Blog 99%-with-comments figure accessed 2026-12-16; LetPub direct check 2026-12-16 (header 4 reviews, 1 visible report); experiential signal_quality 3/5 → 4/5 (re-scored 2026-12-16 against the repo signal_quality table; score confirmed — APA n=326 plus SciRev n=6 plus multiple first-hand accounts; LetPub aggregates dropped in revision 2) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 8 rows — undated journal-level AI note, 2016 editors' statement, guidelines exclusion list, aims-and-scope fit bar, 4 topical collections in progress with no deadline stated); updated ### AI Policy (journal-level AI note vs older guidelines text: conflict, unresolved; publisher rules written separately); added one Frank C. Gahl first-hand report line (2026, 2 submissions, both desk-rejected, public log, unverified) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

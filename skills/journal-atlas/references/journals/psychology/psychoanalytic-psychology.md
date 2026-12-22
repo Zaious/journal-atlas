@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0736-9735 |
 | **ISSN (Online)** | 1939-1331 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/journals/pap/ |
+| **URL** | https://www.apa.org/pubs/journals/pap |
 | **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 47% rejection rate in 2023 (APA 2023 journal operations report) ([source](https://www.apa.org/pubs/journals/features/2023-statistics.pdf), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [377/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [377/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | masked (double-blind) review for all submissions |
+| **Type** | Masked (double-blind) review for all submissions ([archived copy of 2025-09-23](https://web.archive.org/web/20250923003653/https://www.apa.org/pubs/journals/pap), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 APA 全社通用政策（非本刊獨有頁面）：作者使用生成式 AI 起草稿件時必須在 Methods/Introduction 揭露（含 prompt、工具、迭代次數），AI 不得列為作者；編輯與審稿人不得將稿件內容輸入生成式 AI（違反同儕評審保密）。未找到 Psychoanalytic Psychology 期刊專屬的 AI 政策頁，判定為 publisher-wide policy 套用到本刊，故 signal_quality 定 2。 |
+| **Summary** | This is APA's company-wide generic policy (not a page unique to this journal): authors who use generative AI to draft manuscripts must disclose it in Methods/Introduction (including prompt, tool, number of iterations), and AI may not be listed as an author; editors and reviewers may not input manuscript content into generative AI (breaches peer review confidentiality). No journal-specific AI policy page for Psychoanalytic Psychology was found; judged to be a publisher-wide policy applied to this journal, so signal_quality is set at 2. |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 適用 APA 通用 Internet Posting Guidelines：作者可將 accepted manuscript 貼於個人網站/機構典藏/PsyArXiv（APA 指定 preprint server）/ResearchGate 等，須附版權聲明與 DOI 連結；不可貼出 APA 排版版。投稿前已貼 PsyArXiv 的稿件須在 author note 註明連結。未見本刊獨有的 preprint 例外規定。
+> AI-research note (not broken down per-stage): APA's generic Internet Posting Guidelines apply: authors may post the accepted manuscript on a personal website/institutional repository/PsyArXiv (the APA-designated preprint server)/ResearchGate etc., with a copyright notice and DOI link; the APA typeset version may not be posted. Manuscripts posted to PsyArXiv before submission must note the link in the author note. No preprint exception unique to this journal was seen.
 > Source: https://www.apa.org/pubs/journals/resources/internet-posting-guidelines
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2024-2026 CFP 顯示徵稿方向聚焦「精神分析與心理學交會處引發的議題」——即用心理學研究方法檢驗/擴充精神分析理論,或將精神分析概念應用於心理現象與人格發展研究。
+**Current positioning (what the journal accepts now):** 2024-2026 CFPs show the call direction focusing on "issues arising at the intersection of psychoanalysis and psychology" — that is, using psychological research methods to test/extend psychoanalytic theory, or applying psychoanalytic concepts to research on psychological phenomena and personality development.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** clinical papers/case studies, quantitative empirical research, qualitative empirical research, mixed-methods research, literature reviews, original theoretical/conceptual papers, replication studies (含未成功複製), clinical notes, brief reports, commentary, book reviews
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** clinical papers/case studies, quantitative empirical research, qualitative empirical research, mixed-methods research, literature reviews, original theoretical/conceptual papers, replication studies (including unsuccessful replications), clinical notes, brief reports, commentary, book reviews
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確連結精神分析理論與心理學（研究方法或概念層面均可），單純臨床案例報告若無此橋接框架可能不符合期刊定位。
+- **Framing requirement noted by AI research:** Submissions must clearly connect psychoanalytic theory with psychology (at either the research method or the conceptual level); a purely clinical case report without this bridging framework may not fit the journal's positioning.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +261,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC, rejection rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced. | @Zaious (AI-assisted) |

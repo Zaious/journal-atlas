@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Taylor & Francis (Informa UK Limited; Routledge imprint) ([source](https://www.tandfonline.com/journals/wccq20), read 2026-12-19) |
 | **ISSN (Print)** | 0163-9374 ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=wccq20), read 2026-12-19) |
 | **ISSN (Online)** | 1544-4554 ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=wccq20), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/journals/wccq20 |
 | **Author Guidelines** | https://www.tandfonline.com/action/authorSubmission?journalCode=wccq20&page=instructions |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S202064188 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 47 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 41% (last full calendar year) ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=wccq20), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 1.56 | 2026-12-19 |
 | **i10-index** | 522 | 2026-12-19 |
 | **Total Works** | 2374 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 5 days (median, submission to first decision over the last six months, desk rejections included); 41 days to first post-review decision ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=wccq20), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 474 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 42 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Pedagogy, philosophy, and practice: Education for the cataloging and metadata information professions — manuscripts due 30 December 2026 (the 31 August 2026 abstract deadline has passed) ([source](https://callforpapers.taylorandfrancis.com/special_issues/pedagogy-philosophy-and-practice-education-for-the-cataloging-and-metadata-information-professions/), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymous; two independent reviewers after editor screening ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=wccq20&page=instructions), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | A statement must disclose whether and how generative AI was used in the research and manuscript preparation (Taylor & Francis publisher-wide guidance linked) ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=wccq20&page=instructions), read 2026-12-19) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?journalCode=wccq20&page=instructions |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=wccq20), read 2026-12-19) |
 | **APC (if OA chosen)** | The open access option carries an APC (amount through the Taylor & Francis APC finder, not stated on the page); no APC when not publishing open access ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=wccq20), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,38 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No word limit; approximately 15–35 double-spaced pages, including references and abstract ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=wccq20&page=instructions), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 100 words (unstructured) ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=wccq20&page=instructions), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S202064188,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 180.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Science and Information Systems | 2084 |
-| Library Services and Librarianship | 1594 |
-| Digital and Traditional Archives Management | 507 |
-| Web and Library Services | 349 |
-| Information Science, Archives and Information Policy | 261 |
-| Semantic Web and Ontologies | 194 |
-| Library Science and Information Literacy | 172 |
-| Lexicography and Language Studies | 151 |
-| Publishing and Scholarly Communication | 139 |
-| linguistics and terminology studies | 103 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Library Science and Information Systems | 158 | 158 of 180 |
+| Library Services and Librarianship | 4 | 4 of 180 |
+| Semantic Web and Ontologies | 3 | 3 of 180 |
+| Information Retrieval and Search Behavior | 3 | 3 of 180 |
+| Text and Document Classification Technologies | 2 | 2 of 180 |
+| Libraries, Manuscripts, and Books | 2 | 2 of 180 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +222,4 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

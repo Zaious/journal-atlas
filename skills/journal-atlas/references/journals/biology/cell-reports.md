@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope statement. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S169236886,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 7,341.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| RNA Research and Splicing | 1262 |
-| Neuroscience and Neuropharmacology Research | 1137 |
-| RNA modifications and cancer | 1100 |
-| Immune Cell Function and Interaction | 1087 |
-| Epigenetics and DNA Methylation | 972 |
-| Genomics and Chromatin Dynamics | 870 |
-| CRISPR and Genetic Engineering | 743 |
-| T-cell and B-cell Immunology | 740 |
-| Neural dynamics and brain function | 702 |
-| RNA and protein synthesis mechanisms | 648 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| T-cell and B-cell Immunology | 230 | 230 of 7341 |
+| Neuroscience and Neuropharmacology Research | 230 | 230 of 7341 |
+| SARS-CoV-2 and COVID-19 Research | 224 | 224 of 7341 |
+| Genomics and Chromatin Dynamics | 191 | 191 of 7341 |
+| Memory and Neural Mechanisms | 174 | 174 of 7341 |
+| DNA Repair Mechanisms | 129 | 129 of 7341 |
+| RNA Research and Splicing | 122 | 122 of 7341 |
+| Neurogenesis and neuroplasticity mechanisms | 119 | 119 of 7341 |
+| interferon and immune responses | 117 | 117 of 7341 |
+| Gut microbiota and health | 115 | 115 of 7341 |
 
 ### Orientation
 
@@ -227,3 +227,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from biology / OA molecular-biology family conventions (PLOS / Cell Press OA / OUP Bioinformatics norms). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

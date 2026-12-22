@@ -4,7 +4,8 @@
 
 # Review of Educational Research
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **4/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified.
@@ -43,7 +44,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | AERA publishes it: 7.2% in 2025 (773 manuscripts received, 56 accepted) and 5.4% in 2024 (808 received, 44 accepted). AERA says it counts over the calendar year, so accepted and rejected items were not necessarily received that year and the rate is "somewhat imprecise". https://www.aera.net/tabid/22227/mid/55753/default.aspx (2025) and https://www.aera.net/tabid/22226/mid/55752/default.aspx (2024), retrieved 2026-11-23 | 2024, 2025 |
 | **Desk Rejection Rate** | no desk-rejection figure is published; the AERA tables give only a total "rejected" count (717 in 2025; 764 in 2024) with no split between desk and post-review rejections (same pages). | 2025 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [2/840] (教育学); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [2/840] (Education); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -103,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with an optional gold open-access route: the guidelines say authors or funders can choose "Sage Choice" for immediate open access "subject to payment of a publication fee", and that review is unchanged (guidelines print, 2024-12-05). A 2025 Crossref record carries a CC BY-NC 4.0 licence (DOI 10.3102/00346543251363239, https://api.crossref.org/journals/0034-6543/works, retrieved 2026-11-23). AERA reports 19,452 institutional and 796 member and non-member subscriptions in 2025 (https://www.aera.net/tabid/22227/mid/55753/default.aspx). Not listed in DOAJ (spine). |
-| **APC (if OA chosen)** | not read: the Sage Choice fee page was not reached; the guideline print states no amount. |
+| **Model** | Hybrid: subscription journal with an optional gold open-access route: the guidelines say authors or funders can choose "Sage Choice" for immediate open access "subject to payment of a publication fee", and that review is unchanged (guidelines print, 2024-12-05). A 2025 Crossref record carries a CC BY-NC 4.0 licence (DOI 10.3102/00346543251363239, https://api.crossref.org/journals/0034-6543/works, retrieved 2026-11-23). AERA reports 19,452 institutional and 796 member and non-member subscriptions in 2025 (https://www.aera.net/tabid/22227/mid/55753/default.aspx). Not listed in DOAJ (spine). |
+| **APC (if OA chosen)** | USD 3,640 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | not read |
 
 ---
@@ -136,7 +137,7 @@
 | Teacher Education and Leadership Studies | 452 |
 | School Choice and Performance | 325 |
 | Early Childhood Education and Development | 274 |
-| Education Systems and Policy | 250 |
+| Apprenticeships and Vocational Education Systems | 250 |
 | Education and Critical Thinking Development | 235 |
 | Parental Involvement in Education | 213 |
 | Innovative Teaching and Learning Methods | 192 |
@@ -237,7 +238,7 @@
 | **Independent scholar friendliness** | not stated; a separate non-anonymised title page carries author notes, and no rule excludes unaffiliated authors. |
 | **Data transparency requirement** | Each publicly available dataset used must be referenced with title, author, date and a persistent identifier (guidelines print); references analysed but not cited in the text may go in a supplementary reference list; no data-sharing mandate is stated. |
 | **OPSEC compatibility** | Anonymised review: the main manuscript must contain no identifying information, the document-properties author field must be cleared, and limited-circulation self-citations are written as "Author" (guidelines print); whether a public preprint is tolerated during review is not stated (see Preprint Policy). |
-| **Fees and OA** | Subscription journal with optional "Sage Choice" gold open access for a fee (amount not read); acceptance rate 7.2% in 2025 and 5.4% in 2024 (AERA pages). |
+| **Fees and OA** | Subscription journal with optional "Sage Choice" gold open access at USD 3,640; acceptance rate 7.2% in 2025 and 5.4% in 2024 (AERA pages). |
 | **Competing interests** | not stated on the guideline print. |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -262,7 +263,7 @@
 **Fields deliberately left blank, and why:**
 - **Time to first decision (journal-published), time to first review, time to acceptance, time to publication:** no page read states them and Crossref carries no received or accepted dates for this publisher.
 - **Desk-rejection rate:** AERA publishes only total rejected counts.
-- **Transferable or cascade, R+R rounds, reviewer anonymity toward authors, reviewer-report publication, preprint rules, APC amount, IRB and competing-interest rules, special-issue procedure:** not stated on the pages read.
+- **Transferable or cascade, R+R rounds, reviewer anonymity toward authors, reviewer-report publication, preprint rules, IRB and competing-interest rules, special-issue procedure:** not stated on the pages read.
 - **Impact factor, CiteScore, quartile:** paywalled.
 - **Current editorial team:** the AERA roster read lists the 2022–2025 term; no current roster was found.
 
@@ -329,3 +330,5 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

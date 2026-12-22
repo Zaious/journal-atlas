@@ -4,7 +4,8 @@
 
 # American Economic Review
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 5 supported and 1 partial of 6 sampled pairs; counting-flag statement and one sentence corrected afterwards. No first-hand human reports; not human-verified.
@@ -106,6 +107,8 @@
 | **APC (if OA chosen)** | No APC is described on the pages read. Fees are a submission fee and a per-page publication fee (see Format and Practical Concerns) |
 | **Gold OA offered?** | Blank. No gold or hybrid option described on the pages read; OpenAlex shows 3 hybrid works in the window |
 | **Read & Publish agreements** | Blank. No source read |
+| **Submission fee** | USD 200 for AEA members, USD 300 for non-members (high-income countries); USD 100 / 200 (middle-income); none (low-income). Half is refunded on rejection without review ([source](https://www.aeaweb.org/journals/aer/submissions), read 2026-12-22) |
+| **Page charge** | USD 15 per typeset page on acceptance ([source](https://www.aeaweb.org/journals/aer/submissions), read 2026-12-22) |
 
 ---
 
@@ -128,22 +131,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23. The counts below are OpenAlex topic assignments (one work can carry several topics), so they can exceed the number of works; the same source has 680 works dated 2021-2026 (https://api.openalex.org/works?filter=primary_location.source.id:S23254222,publication_year:2021-2026). Do not read them as article counts.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S23254222,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 558.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Topic assignments (OpenAlex) |
-|-------|--------------|
-| Monetary Policy and Economic Impact | 1758 |
-| Economic theories and models | 1560 |
-| Economic Theory and Policy | 1301 |
-| Labor market dynamics and wage inequality | 1264 |
-| Merger and Competition Analysis | 904 |
-| Experimental Behavioral Economics Studies | 805 |
-| Global trade and economics | 798 |
-| Economic Growth and Productivity | 778 |
-| Decision-Making and Behavioral Economics | 720 |
-| Economic Theory and Institutions | 634 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Monetary Policy and Economic Impact | 36 | 36 of 558 |
+| Labor market dynamics and wage inequality | 36 | 36 of 558 |
+| Decision-Making and Behavioral Economics | 28 | 28 of 558 |
+| Game Theory and Applications | 25 | 25 of 558 |
+| Experimental Behavioral Economics Studies | 24 | 24 of 558 |
+| Game Theory and Voting Systems | 19 | 19 of 558 |
+| Auction Theory and Applications | 19 | 19 of 558 |
+| Merger and Competition Analysis | 15 | 15 of 558 |
+| Healthcare Policy and Management | 13 | 13 of 558 |
+| Advanced Causal Inference Techniques | 13 | 13 of 558 |
 
 ### Orientation
 
@@ -370,3 +373,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (2026 Report of the Editor: acceptance and summary-rejection counts, first-decision timing, submission-to-acceptance lag) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission fee added; page charge added. | @Zaious (AI-assisted) |

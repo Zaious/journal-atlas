@@ -37,7 +37,7 @@ def test_a_dormant_venue_stays_with_a_warning(path):
     assert fit_score.check_hard_constraints(fit_score.Paper(), journal) is None
     js = fit_score.JournalScore(path=path, name=journal["name"])
     js.set_publication_status(journal)
-    assert fit_score.DORMANT_NOTE in js.warnings
+    assert (journal["publication_status_note"] or fit_score.DORMANT_NOTE) in js.warnings
 
 
 def test_a_venue_closed_to_submissions_is_eliminated_with_the_reason():
@@ -67,6 +67,11 @@ def test_a_pause_for_some_manuscripts_only_keeps_the_venue_and_says_which():
     status, note = fit_score.publication_status(banner)
     assert status == fit_score.PAUSED
     assert note == "new English submissions, no reopening date given; French submissions are open."
+
+
+def test_an_uncertain_future_is_a_warning_with_its_own_reason():
+    banner = "> **Publication status:** Uncertain — the last issue is December 2026 ([source](https://x.org), read 2026-12-22)."
+    assert fit_score.publication_status(banner) == (fit_score.DORMANT, "its future is uncertain: the last issue is December 2026.")
 
 
 def test_no_banner_means_no_status():

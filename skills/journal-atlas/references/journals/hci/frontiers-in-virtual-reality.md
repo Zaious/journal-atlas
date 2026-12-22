@@ -4,7 +4,8 @@
 
 # Frontiers in Virtual Reality
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -22,7 +23,7 @@
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
 | **URL** | https://www.frontiersin.org/journals/virtual-reality# |
-| **Author / Submission Guidelines** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics |
+| **Author / Submission Guidelines** | https://www.frontiersin.org/journals/virtual-reality/for-authors/author-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [286/758] (计算机科学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [286/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-anonymized（審稿人身分對作者保密，作者身分對審稿人/編輯公開），屬 Frontiers 標準 collaborative interactive review，接受後公開 reviewer 與 handling editor 姓名 |
+| **Type** | single-anonymized (reviewer identity kept confidential from authors, author identity open to reviewers/editors), Frontiers' standard collaborative interactive review; names of reviewers and handling editor are made public after acceptance |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Frontiers 出版社統一政策，非期刊專屬頁面。政策允許使用生成式 AI 協助撰寫正文，但要求在 Acknowledgments 中揭露；AI 不得列為作者/共同作者；作者須自行查核 AI 產出內容（含引用、圖表）之事實正確性與抄襲疑慮。屬「有條件允許」（disclosure gate），非全面禁止也非完全開放。 |
+| **Summary** | This is Frontiers' uniform publisher policy, not a journal-specific page. The policy allows use of generative AI to help write the main text, but requires disclosure in Acknowledgments; AI may not be listed as author/co-author; authors must themselves verify the factual correctness and plagiarism concerns of AI output (including citations and figures). It is "conditionally allowed" (disclosure gate), neither a total ban nor fully open. |
 | **Source URL** | https://www.frontiersin.org/guidelines/policies-and-publication-ethics |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（出版社統一政策）。可於投稿前後張貼於 preprint 伺服器，但該伺服器不得限制作者完整著作權與再利用權；建議在 Acknowledgments 註明並於參考文獻列出完整引用。與 ChemRxiv/bioRxiv/medRxiv 有正式整合，未特別提及與 VR 領域相關 preprint 平台（如 arXiv）的專屬條款。
+> AI-research note (not broken down per-stage): Allowed (uniform publisher policy). May be posted on a preprint server before or after submission, but that server must not restrict the authors' full copyright and reuse rights; it is advised to note it in Acknowledgments and list the full citation in the references. There is formal integration with ChemRxiv/bioRxiv/medRxiv; no specific clause on preprint platforms relevant to the VR field (such as arXiv) is mentioned.
 > Source: https://www.frontiersin.org/guidelines/policies-and-publication-ethics
 
 | Stage | Allowed? | Notes |
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | 1900 USD |
+| **APC (if OA chosen)** | CHF 2,295 (A-type), CHF 1,840 (B-type), free (C-type) ([source](https://www.frontiersin.org/journals/virtual-reality/for-authors/publishing-fees), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以 2024-2026 期刊實際刊出文章觀察，主力領域為：VR/AR 醫療與復健應用（含 AI 輔助復健、癌症疼痛與心理照護、手術模擬）、人類行為與心理（存在感/presence、化身 avatar 保真度與共現、凝視與生理訊號、焦慮數位表型）、無障礙與包容設計（視障觸覺 VR、自閉症使用者互動）、技術創新（AR 維修指引、觸覺回饋、視聽回饋機制、導航中的視野最佳化）、教育與社會應用（虛擬校園導覽、生成式 AI 面試訓練、跨文化學習）。
+**Current positioning (what the journal accepts now):** Judging from articles actually published by the journal in 2024-2026, the main areas are: VR/AR medical and rehabilitation applications (including AI-assisted rehabilitation, cancer pain and psychological care, surgical simulation), human behaviour and psychology (presence, avatar fidelity and co-presence, gaze and physiological signals, digital phenotypes of anxiety), accessibility and inclusive design (haptic VR for visual impairment, interaction of autistic users), technical innovation (AR maintenance guidance, haptic feedback, audiovisual feedback mechanisms, field-of-view optimisation in navigation), and education and social applications (virtual campus tours, generative AI interview training, cross-cultural learning).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Original Research, Review / Systematic Review, Brief Research Report, Case Report, Technology and Code, 人因/使用者研究（含生理訊號、問卷、質性訪談）, 系統/技術開發論文（觸覺裝置、AR 導引系統等）
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Original Research, Review / Systematic Review, Brief Research Report, Case Report, Technology and Code, human factors/user research (including physiological signals, questionnaires, qualitative interviews), system/technology development papers (haptic devices, AR guidance systems, etc.)
 
 ---
 
@@ -260,3 +261,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

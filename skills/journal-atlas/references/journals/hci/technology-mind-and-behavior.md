@@ -4,7 +4,8 @@
 
 # Technology, Mind, and Behavior
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,7 +22,7 @@
 | **ISSN (Print)** | 2689-0208 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org |
+| **URL** | https://www.apa.org/pubs/journals/tmb |
 | **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,7 +40,7 @@
 | **h-index** | 35 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.39 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Retraction Watch (2026-06-16) 報導一篇探討生成式 AI 認知影響的論文於送審後爭議事件:該文 2025-12-07 投稿、2026-02-04 修訂、2026-02-10 接受(約2個月完成同儕審查),但事後被發現統計數字有數學上不可能之處、圖表標示與長條圖長度不符、且引用一篇不存在的文獻均未在審查中被抓出;該文亦缺少人體受試研究應有的 IRB 核准聲明,主編承認此為「疏漏」並表示已修改編輯流程以防再犯。此事件顯示至少在該案例中審查速度快但把關深度不足,惟這是單一被曝光的爭議案例,不能代表期刊常態品質。SciRev 上未查得該期刊之獨立審稿人評論資料(查無此期刊頁面)。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Retraction Watch (2026-06-16) reported a post-review controversy over a paper on the cognitive effects of generative AI: the paper was submitted 2025-12-07, revised 2026-02-04 and accepted 2026-02-10 (peer review completed in about 2 months), but was afterwards found to have mathematically impossible statistics, figure labels that did not match bar lengths, and a citation to a nonexistent work, none of which was caught in review; the paper also lacked the IRB approval statement required for human subjects research, and the editor-in-chief acknowledged this as an "oversight" and said the editorial process had been changed to prevent recurrence. This event shows that at least in this case review was fast but scrutiny insufficient; however, it is a single exposed controversy and cannot represent the journal's usual quality. No independent reviewer comment data for this journal was found on SciRev (no page for this journal found). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 同儕評審(peer-reviewed);官方頁面與期刊自身頁面均未明確標示為 double-blind 或 open review 制度,無法確認具體匿名層級 |
+| **Type** | peer-reviewed; neither the official page nor the journal's own page clearly states a double-blind or open review system, so the specific level of anonymity cannot be confirmed |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 4 |
-| **Summary** | 屬 APA 全社統一政策(非期刊自訂):允許使用生成式 AI 於文獻搜尋、翻譯/潤稿、程式碼與數據分析、內容草擬,但強制要求在 Methods/Author Note 揭露工具名稱、使用方式與程度,並需附軟體引用;作者需自行驗證 AI 產出之正確性;審稿人禁止將投稿內容輸入 AI 工具(保密考量);AI 不得列為作者。無正式「審批」關卡,採「揭露即可用」模式,故評為中高寬容度(4/5,非全開放因強制揭露與若干限制)。 |
+| **Summary** | This is an APA society-wide uniform policy (not set by the journal): use of generative AI is allowed for literature search, translation/editing, code and data analysis, and content drafting, but disclosure of the tool name, manner and extent of use in Methods/Author Note is mandatory, with a software citation; authors must themselves verify the correctness of AI output; reviewers are prohibited from entering submission content into AI tools (confidentiality); AI may not be listed as an author. There is no formal "approval" gate, it follows a "usable with disclosure" model, hence rated medium-high leniency (4/5, not fully open because of mandatory disclosure and some restrictions). |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 
 ### Preprint Policy
@@ -103,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | 1200 USD |
+| **APC (if OA chosen)** | USD 1,800 ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,7 +150,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 跨領域「心理學 x 科技」實證研究(基礎與應用),涵蓋高齡、教育、身心健康、休閒、職場等應用領域,以及科技人際互動的倫理/法律/社會/政策議題;同時接受統合分析(meta-analyses)與文獻回顧。
+**Current positioning (what the journal accepts now):** Interdisciplinary "psychology x technology" empirical research (basic and applied), covering applied areas such as ageing, education, physical and mental health, leisure and the workplace, as well as ethical/legal/social/policy issues of technology and interpersonal interaction; meta-analyses and literature reviews are also accepted.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative, qualitative, mixed methods, meta-analysis, literature review
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須遵循 APA Journal Article Reporting Standards (JARS) 以符合科學嚴謹度要求
+- **Framing requirement noted by AI research:** Submissions must follow the APA Journal Article Reporting Standards (JARS) to meet scientific rigour requirements
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +188,7 @@
 
 ### Reviewer Pool Characteristics
 
-創刊編輯 Danielle McNamara 於卸任社論(2026年冬季號,psycnet.apa.org/fulltext/2026-82028-001.pdf)中描述期刊自創立以來採「審查即指導(reviewing as mentorship)」文化,提供作者多輪修訂機會,審稿人多被形容為「極具思考、具建設性」——但此為期刊官方社論之自我敘述,非獨立第三方查證,應視為期刊立場宣傳而非客觀陳述。
+Founding editor Danielle McNamara, in her outgoing editorial (Winter 2026 issue, psycnet.apa.org/fulltext/2026-82028-001.pdf), describes the journal as having had a "reviewing as mentorship" culture since its founding, offering authors opportunities for multiple rounds of revision, with reviewers mostly described as extremely thoughtful and constructive; but this is the self-account of the journal's official editorial, not independent third-party verification, and should be treated as the journal's promotion of its own position rather than an objective statement.
 
 ### Sensitive Topics
 
@@ -261,3 +262,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

@@ -96,7 +96,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA: ACM-wide since 1 January 2026 ([source](https://www.acm.org/publications/openaccess), read 2026-12-22) |
-| **APC (if OA chosen)** | None through institutions in ACM Open; other authors pay an APC. The 2027 rate is not announced; the 2026 subsidised rate was USD 250 for ACM/SIG members and USD 350 for others ([source](https://facctconference.org/2027/authorguide.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 500 for ACM/SIG members, USD 750 for non-members (2027 subsidised rate); none when the corresponding author is at an ACM Open institution ([source](https://um.org/umap2027/proceedings-and-acm-open-policy/), read 2026-12-19). ACM-wide rate, read on the UMAP 2027 page; FAccT's own 2027 page still names only the 2026 rate of USD 250 / 350 |
 | **Read & Publish agreements** | *(pending)* |
 | **Registration duty** | At least one author of each accepted paper must register, attend and present ([source](https://facctconference.org/2027/cfp.html), read 2026-12-22) |
 
@@ -284,3 +284,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the conference's own pages and ACM's policy pages, each cited; edition facts are for FAccT 2027 unless a cell says 2026; topics from an OpenAlex record matched by name only; Soft Metadata and Strategic Notes left pending, except hard blockers the conference itself states. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

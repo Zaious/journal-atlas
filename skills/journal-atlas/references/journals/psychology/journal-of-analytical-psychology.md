@@ -4,7 +4,8 @@
 
 # Journal of Analytical Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -17,12 +18,12 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | Wiley |
+| **Publisher** | Sage from January 2027; Wiley until then. Submissions already go to Sage ([source](https://onlinelibrary.wiley.com/journal/14685922), read 2026-12-22) |
 | **ISSN (Print)** | 0021-8774 |
-| **ISSN (Online)** | 1465-5922 |
+| **ISSN (Online)** | 1468-5922 ([Crossref](https://api.crossref.org/journals/1468-5922), read 2026-12-22) |
 | **Founded** | *(pending)* |
-| **URL** | https://onlinelibrary.wiley.com/journal/14685922 |
-| **Author / Submission Guidelines** | https://thejap.org/resources/submit-an-article |
+| **URL** | https://journals.sagepub.com/home/PSA |
+| **Author / Submission Guidelines** | https://journals.sagepub.com/author-instructions/PSA |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [447/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [447/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,13 +69,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind (anonymized manuscript sent to two senior reviewers) |
+| **Type** | Double-anonymized, by at least two reviewers and an Associate or Assistant Editor ([source](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://thejap.org/resources/submit-an-article
+> Source: https://journals.sagepub.com/author-instructions/PSA
 
 ### AI Policy
 
@@ -83,17 +84,16 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional (disclosure required, not banned, not open) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal-hosted submission page (thejap.org) confirms authors must disclose AI use "when technologies have made a substantive contribution to the development, organization, or writing of the work" — this mirrors Wiley's generic publisher-wide Generative AI Guidelines for Authors (permitted for language/grammar/idea development/lit search/coding assistance with mandatory disclosure; prohibited for authorship credit, image/data fabrication, or unverified drafting of results/conclusions/abstracts). No JAP-specific AI policy page distinct from the Wiley boilerplate was found — the thejap.org text appears to restate Wiley's standard policy rather than add journal-specific restrictions. |
-| **Source URL** | https://thejap.org/resources/submit-an-article |
+| **Summary** | Journal's instructions at Sage: AI chatbots such as ChatGPT should not be listed as authors; Sage's policy on generative AI applies ([source](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22). The society's submission page asks authors to disclose AI use "when technologies have made a substantive contribution to the development, organization, or writing of the work" ([source](https://thejap.org/resources/submit-an-article)) |
+| **Source URL** | https://journals.sagepub.com/author-instructions/PSA |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): Yes, under Wiley's publisher-wide policy (no JAP-specific preprint page found): authors may self-archive/post the submitted preprint version at any time on non-commercial preprint servers, no need to remove before or during submission; accepted (peer-reviewed) version can be self-archived after embargo (Wiley standard: 24 months for SSH-classified journals, which JAP likely falls under as a psychoanalysis/humanities-adjacent journal, though this classification was not directly confirmed for JAP itself).
-> Source: https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html
+> The journal's rule changed with its publisher: Wiley's preprint policy allowed preprints; the instructions at Sage do not.
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | No ([source](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22) | The journal does not accept manuscripts that have been posted on preprint servers |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3140 USD |
+| **Model** | Hybrid ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no fees to submit or publish otherwise ([Sage](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,10 +113,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original articles: 8,000 words, not including abstract and references ([source](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
-| **Reference limit** | *(pending)* |
+| **Abstract limit** | Unstructured, up to 250 words ([source](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22) |
+| **Reference limit** | About 100 for original articles ([source](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 
@@ -217,7 +217,7 @@
 - **experiential.desk_reject_pct**: SciRev page for this journal has zero submitted reviews (all fields n/a); no forum or social discussion found.
 - **experiential.acceptance_note**: No first-hand author accounts found on SciRev, Reddit r/AskAcademia, 小木虫/muchong, 知乎/zhihu, or fabiaoji. This is a niche Jungian psychoanalysis journal with essentially no visible SCI-forum footprint (muchong/zhihu searches for the journal returned zero relevant hits — it is not commonly targeted by the Chinese SCI-submission community since it is not a mainstream indexed science journal).
 - **experiential.reviewer_culture**: No concrete first-hand source (forum post, SciRev comment, or social thread) describing reviewer tone/culture was found anywhere cross-language.
-- **preprint.allowed (journal-specific)**: No JAP-specific preprint policy page exists; answer relies on Wiley's generic publisher-wide preprint policy, and JAP's own SSH-vs-STM embargo classification (12 vs 24 months) was not explicitly confirmed on a JAP page.
+- **preprint.allowed (journal-specific)**: settled on 2026-12-22: the journal's instructions at Sage do not accept manuscripts posted as preprints.
 - **ai_policy (journal-specific delta from Wiley boilerplate)**: thejap.org's AI disclosure text appears to just restate Wiley's generic Generative AI Guidelines; no JAP-specific addendum (e.g., stricter ban for clinical-case narrative writing) was found despite the journal's heavy reliance on clinical case material where fabrication risk is high.
 
 **Cross-language checks performed (mandatory per methodology):**
@@ -234,7 +234,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- A manuscript that has been posted on a preprint server ([source](https://journals.sagepub.com/author-instructions/PSA), read 2026-12-22)
 
 ### Soft Tax
 
@@ -261,3 +261,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; online ISSN corrected (the old number fails its check digit). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal moves from Wiley to Sage in January 2027: publisher, links, review type, AI and preprint rules and limits now follow its instructions at Sage; manuscripts posted as preprints are not accepted; open access fee corrected from USD 3,140 to USD 3,910; open access model filled. | @Zaious (AI-assisted) |

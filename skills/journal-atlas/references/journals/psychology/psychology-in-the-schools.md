@@ -4,7 +4,8 @@
 
 # Psychology in the Schools
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-07-13
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
@@ -21,8 +22,8 @@
 | **ISSN (Print)** | 0033-3085 |
 | **ISSN (Online)** | 1520-6807 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1520-6807 |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **URL** | https://onlinelibrary.wiley.com/journal/15206807 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/15206807/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +40,9 @@
 | **h-index** | 173 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.29 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | One SciRev respondent described an 'excellent process' with highly valuable reviewer suggestions leading to acceptance. Separately, a fabiaoji contributor reported the journal does NOT allow resubmission of a previously rejected manuscript (a resubmission was rejected within 3 days once the system flagged the prior submission number) — this is a first-hand policy-relevant data point, not official Wiley policy language. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 14% (2025) ([source](https://onlinelibrary.wiley.com/journal/15206807/journal-metrics), read 2026-12-22). Other notes: One SciRev respondent described an 'excellent process' with highly valuable reviewer suggestions leading to acceptance. Separately, a fabiaoji contributor reported the journal does NOT allow resubmission of a previously rejected manuscript (a resubmission was rejected within 3 days once the system flagged the prior submission number) — this is a first-hand policy-relevant data point, not official Wiley policy language. | 2026-12-22 (rate); AI research (other notes) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [274/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [274/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind peer review (authors and reviewers identities concealed from each other); main text file must be de-identified. |
+| **Type** | Double-blind peer review (authors and reviewers identities concealed from each other); main text file must be de-identified ([source](https://onlinelibrary.wiley.com/page/journal/15206807/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal follows Wiley-wide generative AI policy (no journal-specific override found): GenAI/LLM tools (e.g. ChatGPT) cannot be listed as author/co-author; substantive use in manuscript preparation must be disclosed (tool name, version/access date, how used); authors retain full responsibility for accuracy of AI-assisted content; GenAI is NOT permitted for creating/manipulating images, figures, or original research data. No explicit statement found on AI use in peer review specifically for this journal. |
+| **Summary** | Journal follows Wiley-wide generative AI policy (no journal-specific override found): GenAI/LLM tools (e.g. ChatGPT) cannot be listed as author/co-author; substantive use in manuscript preparation must be disclosed (tool name, version/access date, how used); authors retain full responsibility for accuracy of AI-assisted content; GenAI may not create or alter original research data; AI-made or edited visuals are allowed when the figure caption says so ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18). No explicit statement found on AI use in peer review specifically for this journal. |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
@@ -93,7 +94,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/15206807/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3040 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15206807/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,590 / GBP 2,380 / EUR 2,970 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15206807/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 100-200 words ([source](https://onlinelibrary.wiley.com/page/journal/15206807/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -202,6 +203,8 @@ Very thin evidence. Fabiaoji contributor described reviewer feedback as mixed qu
 
 ### Practical Concerns
 
+**What can be submitted:** articles are open; new special issue proposals are not accepted at this time ([source](https://onlinelibrary.wiley.com/journal/15206807), read 2026-12-22).
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -264,3 +267,6 @@ Very thin evidence. Fabiaoji contributor described reviewer feedback as mixed qu
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,040 to USD 3,590; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; AI image rule corrected; acceptance rate added; a line on what the journal takes now added. | @Zaious (AI-assisted) |
