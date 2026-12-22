@@ -91,7 +91,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes ([archived copy of 2026-09-16](https://web.archive.org/web/20260916084447/https://www.apa.org/pubs/journals/psp/submit), read 2026-12-22) | |
 | Under review | No updates | |
-| Post-acceptance (AAM) | Yes | Embargo: 12 months |
+| Post-acceptance (AAM) | Yes | No embargo, under APA's standard policy for all authors — third-party (Jisc and Chest offer document, 2024) ([source](https://www.chest.ac.uk/media/4147/apa-oa-element-offer-document-2024-26-final.pdf), read 2026-12-22). This entry said 12 months before, without a source; confirm with the journal |
 | Version of Record | Restricted unless APA Open Access paid | |
 ### Open Access
 
