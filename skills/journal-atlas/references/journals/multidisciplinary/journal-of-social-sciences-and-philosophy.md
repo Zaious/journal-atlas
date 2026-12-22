@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous peer review; manuscripts must hold no identifying information ([source](https://www.rchss.sinica.edu.tw/jssp/pages/990), read 2026-12-22) |
+| **Type** | Double-blind peer review; manuscripts must hold no identifying information ([source 1](https://www.rchss.sinica.edu.tw/jssp/pages/990); [source 2](https://www.rchss.sinica.edu.tw/jssp/pages/1185), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |

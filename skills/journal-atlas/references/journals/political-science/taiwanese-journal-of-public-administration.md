@@ -67,7 +67,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous: the board screens, then two reviewers, a third if they disagree; commentaries and book reviews are not sent to double-anonymous review ([source 1](https://pa.nccu.edu.tw/PageDoc?fid=2497); [source 2](https://pa.nccu.edu.tw/PageDoc?fid=2496), read 2026-12-22) |
+| **Type** | Double-anonymous (雙向匿名) for research articles: the board screens, then two reviewers, a third if they disagree; commentaries and book reviews are not sent to double-anonymous review ([source 1](https://pa.nccu.edu.tw/PageDoc?fid=2497); [source 2](https://pa.nccu.edu.tw/PageDoc?fid=2496), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |

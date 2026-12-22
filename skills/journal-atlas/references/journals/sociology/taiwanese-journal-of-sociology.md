@@ -191,7 +191,7 @@
 
 ### Hard Blockers
 
-- Undeclared generative AI use, invented citations or invented data: rejection or withdrawal ([source](https://www.tjs.org.tw/page.php?menu_id=13&p_id=79), read 2026-12-22)
+- Citations or data invented with AI, or plagiarism: rejection or withdrawal; undeclared generative AI use: corrective measures ([source](https://www.tjs.org.tw/page.php?menu_id=13&p_id=79), read 2026-12-22)
 - Breaking the rules: no papers from that author for three to six years ([source](https://www.tjs.org.tw/page.php?menu_id=13&p_id=79), read 2026-12-22)
 
 ### Soft Tax

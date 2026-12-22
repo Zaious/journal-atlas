@@ -22,7 +22,7 @@
 | **URL** | http://wenti.nccu.edu.tw/ |
 | **Author Guidelines** | *(pending)*: the journal's own site (wenti.nccu.edu.tw) did not answer on 2026-12-22 |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | Chinese ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62f0039), read 2026-12-22; basis: all 80 articles of 2021–2025 are in Chinese; the journal's own site, wenti.nccu.edu.tw, did not answer, so its rule on English is not known) |
+| **Submission Languages** | Chinese, English ([source 1](https://www.airitilibrary.com/jnltitledo/05912539-n.pdf); [source 2](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62f0039), read 2026-12-22; basis: the style sheet has a rule for English manuscripts; all 80 articles of 2021–2025 are in Chinese; the journal's own site, wenti.nccu.edu.tw, did not answer) |
 | **English Share of Research Articles** | 0 of 80 (0%), 2021–2025, counted from the language label of each article on the journal's TOAJ contents pages ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62f0039), read 2026-12-22) |
 | **Regional Indexes** | TSSCI core journal, Tier 1 (2025 evaluation by the HSSRC, 國科會人文社會科學研究中心, valid 2026-01-01 to 2028-12-31) ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2025%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE.pdf), read 2026-12-22) |
 
@@ -111,7 +111,7 @@
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
-| **Reference limit** | APA style, 7th edition (style sheet at Airiti) ([source](https://www.airitilibrary.com/jnltitledo/05912539-n.pdf), read 2026-12-22) |
+| **Reference limit** | Chinese papers: the journal's own style sheet; English papers: APA style, 7th edition (style sheet at Airiti) ([source](https://www.airitilibrary.com/jnltitledo/05912539-n.pdf), read 2026-12-22) |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
 | **Data and preregistration** | *(pending)* |

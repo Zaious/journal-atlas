@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous: the board screens first, then two or more reviewers ([source](https://www.tpsr.tw/page/call-papers), read 2026-12-22) |
+| **Type** | Double-anonymous: the board screens first, then two or more reviewers ([source 1](https://www.tpsr.tw/page/call-papers); [source 2](https://www.tpsr.tw/page/publication-ethics-policies-and-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |

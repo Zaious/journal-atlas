@@ -19,7 +19,7 @@
 | **ISSN (Print)** | 1024-7297 ([source](https://www.airitilibrary.com/jnltitledo/10247297-r.pdf), read 2026-12-22) |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | https://www.ipress.tw/J0137 |
+| **URL** | https://www.ipress.tw/J0138 |
 | **Author Guidelines** | https://www.airitilibrary.com/jnltitledo/10247297-n.pdf |
 | **Society / Association** | 中華民國體育學會 ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2025%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE.pdf), read 2026-12-22) |
 | **Submission Languages** | Chinese, English ([source](https://www.airitilibrary.com/jnltitledo/10247297-n.pdf), read 2026-12-22; no issue was opened to count languages) |

@@ -67,7 +67,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous peer review (匿名同儕審查) for research articles, critical reviews and research notes; book reviews and forum pieces are decided by the editorial board ([source](https://www.ios.sinica.edu.tw/twSociologyNote.php), read 2026-12-22) |
+| **Type** | Double-anonymous peer review (雙向匿名) for research articles, critical reviews and research notes; book reviews and forum pieces are decided by the editorial board ([source 1](https://www.ios.sinica.edu.tw/twSociologyNote.php); [source 2](https://www.ios.sinica.edu.tw/twSociologyIntro.php), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |

@@ -77,7 +77,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | Announced, not yet in force: section XI of the guidelines says the rules will be set by the society's board and apply once published ([source](https://www.airitilibrary.com/jnltitledo/1027507x-n.pdf), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
 | **Summary** | *(pending)* |

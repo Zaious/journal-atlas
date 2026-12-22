@@ -24,7 +24,7 @@
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | Chinese, English ([source](https://www.rchss.sinica.edu.tw/societas/pages/1227), read 2026-12-22; the submission rules take both; the journal's about page gives the language of its works as Chinese) |
 | **English Share of Research Articles** | 0 of 8 (0%), nos. 83–84 (December 2025 and June 2026), all pieces, counted by opening each full text on the journal's site and reading its language ([source](https://www.rchss.sinica.edu.tw/societas/pages/276), read 2026-12-22) |
-| **Regional Indexes** | THCI core journal, Tier 1 (2025 evaluation by the HSSRC, 國科會人文社會科學研究中心, valid 2026-01-01 to 2028-12-31) ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2025%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE.pdf), read 2026-12-22) |
+| **Regional Indexes** | THCI and TSSCI core journal, Tier 1 (2025 evaluation by the HSSRC, 國科會人文社會科學研究中心, valid 2026-01-01 to 2028-12-31) ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2025%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE.pdf), read 2026-12-22) |
 | **Stated scope** | Political and social philosophy and related fields: critical discussion of public affairs that uses normative theory, with no set political position or school ([source](https://www.rchss.sinica.edu.tw/societas/pages/1227), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S4306549493 |
 
@@ -79,10 +79,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes, modelled on Elsevier's ([source](https://www.rchss.sinica.edu.tw/societas/pages/1198), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | AI may assist the writing under human control but may not replace the author's own judgement; use is disclosed with tool, purpose and extent of oversight, basic grammar, spelling and punctuation checks excepted; use in the research is described in the methods; AI cannot be an author; reviewers and editors may not upload manuscripts to AI tools ([source](https://www.rchss.sinica.edu.tw/societas/pages/1198), read 2026-12-22) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy

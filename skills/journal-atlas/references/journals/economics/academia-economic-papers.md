@@ -88,7 +88,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* |  |
+| Pre-submission | Allowed for electronic working papers | Abstracts, theses and electronically issued discussion papers do not count as published ([source](https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/pages/387), read 2026-12-22) |
 | Under review | *(pending)* |  |
 | Post-acceptance (AAM) | *(pending)* |  |
 | Version of Record | *(pending)* | Copyright passes to the Institute; authors keep the right to reprint the paper in a collection of their own and to use it in teaching ([source](https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/pages/385), read 2026-12-22) |
@@ -100,7 +100,7 @@
 | **Model** | Full OA: published on Taiwan Open Access Journals (TOAJ, 臺灣學術期刊開放取用平台), the national open access platform; no licence seen on the pages read ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b6360063), read 2026-12-22) |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
-| **Submission fee** | *(pending)* |
+| **Submission fee** | None ([source](https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/pages/387), read 2026-12-22) |
 
 ---
 

@@ -19,7 +19,7 @@
 | **ISSN (Print)** | *(pending)* |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | https://joemls.dils.tku.edu.tw/ |
+| **URL** | *(pending)*: joemls.dils.tku.edu.tw answered 404 on 2026-12-22 |
 | **Author Guidelines** | https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | Chinese, English ([source](https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf), read 2026-12-22; no issue was opened to count languages) |
@@ -88,7 +88,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Not accepted | Work already made public on the internet is not taken (Chinese rules, read by eye) ([source](https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf), read 2026-12-22) |
+| Pre-submission | Unclear; ask first | One rule refuses work already made public on the internet; another has papers rewritten from theses, conference papers, reports or preprints (預印本) say so on the first page (Chinese rules, read by eye) ([source](https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf), read 2026-12-22) |
 | Under review | *(pending)* |  |
 | Post-acceptance (AAM) | *(pending)* |  |
 | Version of Record | *(pending)* |  |
@@ -193,7 +193,7 @@
 
 ### Hard Blockers
 
-- Work already made public on the internet (Chinese rules, read by eye) ([source](https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf), read 2026-12-22)
+- Work already made public on the internet, though the same rules let papers rewritten from theses, conference papers, reports or preprints in if the first page says so; ask first (Chinese rules, read by eye) ([source](https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf), read 2026-12-22)
 
 ### Soft Tax
 

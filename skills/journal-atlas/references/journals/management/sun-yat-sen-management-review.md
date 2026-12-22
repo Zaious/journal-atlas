@@ -110,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research articles, research cases, short papers on new topics or methods ([source](https://mgtr.cm.nsysu.edu.tw/?p=SubmissionInstructions), read 2026-12-22) |
-| **Word limit** | Chinese up to 15,000 characters (字) with abstracts, references, appendices, tables and figures; English up to 40 pages with abstracts, without references, appendices, tables and figures. Qualitative studies may go somewhat over. Short papers: text of up to 12 pages ([source](https://mgtr.cm.nsysu.edu.tw/?p=SubmissionInstructions), read 2026-12-22) |
+| **Word limit** | Chinese up to 15,000 characters (字) with abstracts, references, appendices, tables and figures. English up to 40 pages; the journal's two pages disagree on whether references, appendices, tables and figures count, so plan for 40 pages with everything. Qualitative studies may go somewhat over. Short papers: text of up to 12 pages ([source 1](https://mgtr.cm.nsysu.edu.tw/?p=SubmissionInstructions); [source 2](https://mgtr.cm.nsysu.edu.tw/?p=CallforPapers), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |

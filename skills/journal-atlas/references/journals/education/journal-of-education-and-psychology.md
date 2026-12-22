@@ -135,7 +135,7 @@
 | Dimension | Assessment |
 |-----------|------------|
 | **Empirical vs. Theoretical** | *(pending)* |
-| **Quantitative vs. Qualitative** | *(pending)* |
+| **Quantitative vs. Qualitative** | Quantitative: the call asks for papers as quantitative studies (並以量化研究稿件投稿) ([source](https://educ.nccu.edu.tw/PageDoc?fid=12473), read 2026-12-22) |
 | **Cross-disciplinary openness** | *(pending)* |
 
 ---

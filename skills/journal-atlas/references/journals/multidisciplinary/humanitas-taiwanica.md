@@ -110,7 +110,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Original research articles; translations and book reviews only of important scholarly works, with commentary and notes ([source](https://homepage.ntu.edu.tw/~bcla/Submissions.pdf), read 2026-12-22) |
-| **Word limit** | Chinese 10,000–30,000 characters (字); English 3,000–8,000 words ([source](https://homepage.ntu.edu.tw/~bcla/Submissions.pdf), read 2026-12-22) |
+| **Word limit** | Chinese 10,000–30,000 characters (字) with notes and abstracts, without the bibliography; English 3,000–8,000 words ([source](https://homepage.ntu.edu.tw/~bcla/Submissions.pdf), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Chinese up to 300 characters (字); English up to 200 words ([source](https://homepage.ntu.edu.tw/~bcla/Submissions.pdf), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
