@@ -258,9 +258,9 @@ cited per-claim research, not a person's verification; see
 **First-hand reports: <!--n:first_hand-->12<!--/n--> of <!--n:total-->871<!--/n--> entries**, <!--n:first_hand_public_log-->12<!--/n--> of them with a report quoted from an author's own public submission log. The last column counts entries carrying a first-hand account of a submission or review: a line under `### First-hand reports`, marked `via: contributor` when the reporter wrote it here or `via: public log <URL>` when it is quoted from a log the author keeps in public, or one of the older markers `personal experience YYYY`, `contributed by @handle`, `confirmed by personal experience`. Nobody here has checked either kind; `python skills/journal-atlas/scripts/coverage_by_tier.py` prints the same count per tier.
 
 Four adjacent fields — psychology, philosophy, HCI, cognitive science — are
-**<!--n:core_pct-->51<!--/n-->% of the corpus (<!--n:core-->447<!--/n--> of <!--n:total-->871<!--/n-->)**. After them, library
-and information science (<!--n:entries_library_science-->35<!--/n-->), education (<!--n:entries_education-->38<!--/n-->) and AI and society
-(<!--n:entries_ai_society-->26<!--/n-->) have the most journals. Everything else is a thin, deliberately chosen sample of the
+**<!--n:core_pct-->51<!--/n-->% of the corpus (<!--n:core-->447<!--/n--> of <!--n:total-->871<!--/n-->)**. After them, organization
+and management (<!--n:entries_management-->48<!--/n-->), education (<!--n:entries_education-->38<!--/n-->), library and information science (<!--n:entries_library_science-->35<!--/n-->),
+linguistics (<!--n:entries_linguistics-->35<!--/n-->) and economics (<!--n:entries_economics-->34<!--/n-->) have the most journals. Everything else is a thin, deliberately chosen sample of the
 venues an author in those fields might reach toward: general-science and general-medicine
 journals, a few journals per social science, the major ML/NLP conferences. They are
 landmarks, not coverage.

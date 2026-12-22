@@ -248,8 +248,8 @@ Sourced + Estimated + AI-Researched，差額是 Skeleton（共 <!--n:skeleton-->
 **第一手報告：<!--n:total-->871<!--/n--> 筆中有 <!--n:first_hand-->12<!--/n--> 筆**，其中 <!--n:first_hand_public_log-->12<!--/n--> 筆引自作者本人公開的投稿紀錄。最後一欄計算的是含有投稿或審稿第一手敘述的條目：`### First-hand reports` 底下的一行，由當事人在這裡寫下的標 `via: contributor`，引自作者公開紀錄的標 `via: public log <網址>`；或較早的標記 `personal experience 年份`、`contributed by @帳號`、`confirmed by personal experience`。這裡沒有人核實過任何一種；`python skills/journal-atlas/scripts/coverage_by_tier.py` 會依分層印出同一個計數。
 
 四個彼此相鄰的領域 —— 心理學、哲學、HCI、認知科學 —— 佔了**語料庫的 <!--n:core_pct-->51<!--/n-->%
-（<!--n:total-->871<!--/n--> 筆中的 <!--n:core-->447<!--/n--> 筆）**。其次是圖書資訊學（<!--n:entries_library_science-->35<!--/n-->）、教育（<!--n:entries_education-->38<!--/n-->）與 AI 與社會
-（<!--n:entries_ai_society-->26<!--/n-->）。其餘都是刻意挑選的稀疏樣本，是上述領域的作者可能會考慮的去處：綜合型科學與
+（<!--n:total-->871<!--/n--> 筆中的 <!--n:core-->447<!--/n--> 筆）**。其次是組織與管理（<!--n:entries_management-->48<!--/n-->）、教育（<!--n:entries_education-->38<!--/n-->）、圖書資訊學（<!--n:entries_library_science-->35<!--/n-->）、
+語言學（<!--n:entries_linguistics-->35<!--/n-->）與經濟學（<!--n:entries_economics-->34<!--/n-->）。其餘都是刻意挑選的稀疏樣本，是上述領域的作者可能會考慮的去處：綜合型科學與
 綜合醫學期刊、各社會科學的少數幾種期刊、主要的 ML/NLP 會議。它們是地標，不是覆蓋。
 
 哪些領域很少或沒有、為什麼分佈長這樣、單篇 entry 有多完整，見 [docs/zh-Hant/COVERAGE.md](docs/zh-Hant/COVERAGE.md)。
