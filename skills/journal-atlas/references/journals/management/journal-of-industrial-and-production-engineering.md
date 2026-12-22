@@ -1,0 +1,217 @@
+<!-- schema: v1.3 -->
+
+# Journal of Industrial and Production Engineering (工業工程學刊)
+
+> **Last verified**: 2026-12-22
+> **Maintainer**: @Zaious
+> **Note**: Partial entry. Taylor & Francis, which publishes the journal, refused automated reading on 2026-12-22, so its pages were not used; the facts here come from the society's page and the official HSSRC list. The language of submission is not stated on the society's page.
+> **Topic table from**: OpenAlex Sources API (CC0)
+
+---
+
+## Identity
+
+| Field | Value |
+|-------|-------|
+| **Abbreviation** | JIPE ([source](https://www.ciie.org.tw/about1-c220a), read 2026-12-22) |
+| **Venue type** | Journal |
+| **Publisher** | Taylor & Francis, since the publishing rights passed to it in 2010 ([source](https://www.ciie.org.tw/about1-c220a), read 2026-12-22) |
+| **ISSN (Print)** | *(pending)* |
+| **ISSN (Online)** | *(pending)* |
+| **Founded** | *(pending)* |
+| **URL** | https://www.ciie.org.tw/about1-c220a |
+| **Author Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=TJCI |
+| **Society / Association** | Chinese Institute of Industrial Engineers (中國工業工程學會) ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2024%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE_11502.pdf), read 2026-12-22) |
+| **Submission Languages** | *(pending)* |
+| **Regional Indexes** | TSSCI core journal, Tier 1 (2024 evaluation by the HSSRC, 國科會人文社會科學研究中心, valid 2025-01-01 to 2027-12-31) ([source](https://www.hss.ntu.edu.tw/Files/WebPartsFile/960/2024%E5%B9%B4%E8%A9%95%E6%AF%94%E7%B5%90%E6%9E%9C%E6%9A%A8%E6%A0%B8%E5%BF%83%E6%9C%9F%E5%88%8A%E5%90%8D%E5%96%AE_11502.pdf), read 2026-12-22) |
+| **OpenAlex ID** | https://openalex.org/S2765018810 |
+
+---
+
+## Metrics
+
+> Citation metrics are left pending: how much of this journal OpenAlex holds was not checked, and a figure computed from a partial record would mislead.
+
+| Metric | Value | Date |
+|--------|-------|------|
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
+| **h-index** | *(pending)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
+
+### Review Cycle Time
+
+| Stage | Typical Time | Notes |
+|-------|-------------|-------|
+| **Time to first decision** | *(pending)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
+
+### Publication Frequency
+
+| Aspect | Detail |
+|--------|--------|
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | *(pending)* |
+| **Special issues?** | *(pending)* |
+
+---
+
+## Policies
+
+### Peer Review
+
+| Aspect | Detail |
+|--------|--------|
+| **Type** | *(pending)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
+
+### AI Policy
+
+| Aspect | Detail |
+|--------|--------|
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
+| **Summary** | *(pending)* |
+| **Source URL** | *(pending)* |
+
+### Preprint Policy
+
+| Stage | Allowed? | Notes |
+|-------|----------|-------|
+| Pre-submission | *(pending)* |  |
+| Under review | *(pending)* |  |
+| Post-acceptance (AAM) | *(pending)* |  |
+| Version of Record | *(pending)* |  |
+
+### Open Access
+
+| Aspect | Detail |
+|--------|--------|
+| **Model** | *(pending)* |
+| **APC (if OA chosen)** | *(pending)* |
+| **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | *(pending)* |
+
+---
+
+## Format
+
+| Aspect | Detail |
+|--------|--------|
+| **Article types accepted** | *(pending)* |
+| **Word limit** | *(pending)* |
+| **Word limit negotiability** | *(pending)* |
+| **Abstract limit** | *(pending)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
+| **Data and preregistration** | *(pending)* |
+
+---
+
+## Subject Density
+
+> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S2765018810,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+
+### Top Topics (last 5 years)
+
+| Topic | Article Count (2021–2025) |
+|-------|--------------|
+| *(pending)* | |
+
+### Orientation
+
+| Dimension | Assessment |
+|-----------|------------|
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
+
+---
+
+## Soft Metadata
+
+> [!NOTE]
+> **Skeleton** — structural and policy rows only. No Soft Metadata exists for this journal yet; do not recommend on this entry alone.
+
+### Epistemological & Political Leanings
+
+*(pending — This pipeline does not estimate subjective political/epistemological leanings without a specific public source; none was found. A future contributor with submission/review experience can fill this in via `/ja-validate`.)*
+
+### Framing Requirements
+
+- **Mandatory framing?** *(pending)*
+- **If yes, what kind?** *(pending)*
+- **Consequences of ignoring it**: *(pending)*
+
+### Methodological Preferences
+
+| Method | Receptiveness (0-5) | Evidence |
+|--------|---------------------|----------|
+| Quantitative experimental | *(pending)* |  |
+| Qualitative interviews | *(pending)* |  |
+| Autoethnography | *(pending)* |  |
+| Theoretical / Conceptual | *(pending)* |  |
+| Mixed methods | *(pending)* |  |
+| Meta-analysis | *(pending)* |  |
+
+### Voice & Style
+
+*(pending — no evidentiary basis collected)*
+
+### Reviewer Pool Characteristics
+
+*(pending — no per-journal source)*
+
+### Sensitive Topics
+
+| Topic Category | Receptiveness | Evidence |
+|----------------|---------------|----------|
+|  | *(pending)* | |
+
+### Practical Concerns
+
+*(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
+
+---
+
+## Strategic Notes
+
+> No per-journal source for these notes yet. They stay pending until a public source or someone with submission experience fills them in — see [CONTRIBUTING.md](../../../../../CONTRIBUTING.md).
+
+### Hard Blockers
+
+*(pending)*
+
+### Soft Tax
+
+*(pending)*
+
+### Best Suited For
+
+*(pending)*
+
+### Not Recommended For
+
+*(pending)*
+
+### Rejection Fallback Chain
+
+*(pending — no fallback-chain research performed)*
+
+---
+
+## Changelog
+
+| Date | Change | By |
+|------|--------|----|
+| 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): skeleton. Taylor & Francis, which publishes the journal, refused automated reading on 2026-12-22, so its pages were not used; the facts here come from the society's page and the official HSSRC list. The language of submission is not stated on the society's page. | AI-assisted (maintainer-directed) |

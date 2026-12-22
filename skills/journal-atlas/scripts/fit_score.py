@@ -924,6 +924,8 @@ _AI_TEXT_LIMITED = re.compile(
     r"substantially written by generative AI|text is mostly made by AI|"
     r"text, figures or images made by AI tools cannot be used without|"
     r"In the writing, AI may only improve|may not write the whole paper|"
+    r"may be used only for copyediting|allowed only for organising literature|should not be copied in full|"
+    r"should not copy generative AI output straight|AI text may not be taken over without|"
     r"text produced by AI[^.;]{0,120}unless|to write the literature review|"
     r"writing (?:the )?results or (?:discussion|interpretations)|"
     r"\b(?:only|solely) (?:to|for) (?:improv\w+|correct\w+|polish\w*) (?:the |their )?(?:language|readability|English)", re.IGNORECASE)
