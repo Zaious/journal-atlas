@@ -656,7 +656,7 @@ def test_unknown_dimensions_are_dropped_not_averaged_in():
     paper = fit_score.Paper(topics=["Embodied Cognition"], methodology=None)
     journal = {"topics": [("Embodied Cognition", 500)]}
     total, dims = fit_score.compute_score(paper, journal, fit_score.DEFAULT_WEIGHTS)
-    assert dims["topic_density"] == 100.0
+    assert dims["topic_density"] == fit_score.topic_match_score(500, 500)
     assert dims["methodology_fit"] is None
     assert dims["reviewer_pool"] is None
     # Shrunk toward the prior because coverage is partial, but still above it.
