@@ -211,6 +211,7 @@
 
 ### Hard Blockers
 
+- Publisher-wide (BMJ): work funded wholly or partly by the tobacco industry, or authors with personal financial ties to it; editors may make exceptions ([source](https://authors.bmj.com/policies/tobacco-policy/), read 2026-12-22)
 - Study protocols and pharmacovigilance studies ([source](https://qualitysafety.bmj.com/pages/authors), read 2026-12-22)
 - Studies of whether a drug, device or procedure works in itself ([source](https://qualitysafety.bmj.com/pages/authors), read 2026-12-22)
 

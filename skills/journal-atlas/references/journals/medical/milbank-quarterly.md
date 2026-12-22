@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with open access under CC BY, CC BY-NC or CC BY-NC-ND ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,650 / GBP 3,160 / EUR 3,880 excl. tax ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22); the journal's own page still says USD 3,800 ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,650 / GBP 3,160 / EUR 3,880 excl. tax ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-22); older prices still stand on milbank.org, USD 3,800 ([source](https://www.milbank.org/quarterly/for-authors/), read 2026-12-22), and in the guidelines on the Wiley site, USD 3,000 ([source](https://onlinelibrary.wiley.com/page/journal/14680009/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 

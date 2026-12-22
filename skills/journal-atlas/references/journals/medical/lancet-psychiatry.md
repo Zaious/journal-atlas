@@ -120,7 +120,7 @@
 | **Figure/Table limits** | Reviews 5–6 illustrations; Comment and Correspondence 1 ([source](https://www.thelancet.com/lanpsy/information-for-authors/article-types), read 2026-12-22) |
 | **Data, materials and code** | A data sharing statement is required in every research article, and 'undecided' is not an acceptable answer; trials that began enrolment from 1 January 2019 need a data sharing plan in the registration ([source](https://www.thelancet.com/lanpsy/information-for-authors/article-types), read 2026-12-22) |
 | **Trial and review registration** | All interventional trials must be registered in a WHO or ClinicalTrials.gov registry before the first participant is recruited; for observational studies it is encouraged ([source](https://www.thelancet.com/lanpsy/information-for-authors/article-types), read 2026-12-22) |
-| **Reporting rules** | CONSORT 2025 with the full protocol for trials, STROBE with the protocol for observational studies, PRISMA for systematic reviews, COREQ or SRQR for qualitative studies. A 'Research in context' panel is required in every research paper ([source](https://www.thelancet.com/lanpsy/information-for-authors/article-types), read 2026-12-22) |
+| **Reporting rules** | CONSORT 2025 with the full protocol for trials, STROBE with the protocol for observational studies, PRISMA for systematic reviews, COREQ or SRQR for qualitative studies. A 'Research in context' panel is required in every research paper. Correspondence: at most five authors ([source](https://www.thelancet.com/lanpsy/information-for-authors/article-types), read 2026-12-22) |
 
 ---
 

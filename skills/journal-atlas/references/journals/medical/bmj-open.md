@@ -119,7 +119,7 @@
 | **Supplementary material** | Accepted; raw data are better placed in a repository ([source](https://bmjopen.bmj.com/pages/authors), read 2026-12-22) |
 | **Figure/Table limits** | Up to eight figures and tables ([source](https://bmjopen.bmj.com/pages/authors), read 2026-12-22) |
 | **Data, materials and code** | Sharing strongly encouraged, and trial data must be available on reasonable request; a data availability statement is required ([source](https://bmjopen.bmj.com/pages/authors), read 2026-12-22) |
-| **Trial and review registration** | Prospective registration is mandatory for clinical trials and encouraged for all studies; PROSPERO is recommended for systematic reviews ([source](https://bmjopen.bmj.com/pages/authors), read 2026-12-22) |
+| **Trial and review registration** | Prospective registration is mandatory for clinical trials and encouraged for all studies; PROSPERO is recommended for systematic reviews; trials that began enrolment on or after 1 January 2019 need a data sharing plan in the registration ([source](https://bmjopen.bmj.com/pages/authors), read 2026-12-22) |
 | **Reporting rules** | Completed checklists are uploaded and published: CONSORT, SRQR or COREQ, STARD, STROBE, PRISMA, PRISMA-P, PRISMA-ScR, MOOSE, SPIRIT, TRIPOD, CHEERS and others. The original protocol is submitted as a supplementary file, and a patient and public involvement statement is required ([source](https://bmjopen.bmj.com/pages/authors), read 2026-12-22) |
 
 ---

@@ -110,7 +110,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | Research; Medical Education in Review; Cross-Cutting Edge; Focus on Research Methods; Medical Education Mythology; Really Good Stuff (short innovation report); When I Say; correspondence ([source](https://onlinelibrary.wiley.com/page/journal/13652923/homepage/forauthors.html), read 2026-12-22) |
+| **Article types accepted** | Research; Medical Education in Review; Cross-Cutting Edge; Focus on Research Methods; Medical Education Mythology; Really Good Stuff (short innovation report, at most four authors); When I Say; correspondence ([source](https://onlinelibrary.wiley.com/page/journal/13652923/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit** | Research and most papers 4,000 words; Medical Education in Review 5,000; Really Good Stuff 750; When I Say 1,000; correspondence 400 ([source](https://onlinelibrary.wiley.com/page/journal/13652923/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | Longer papers are accepted if the context warrants it ([source](https://onlinelibrary.wiley.com/page/journal/13652923/homepage/forauthors.html), read 2026-12-22) |
 | **Abstract limit** | Structured, at most 300 words; When I Say 150 words, unstructured ([source](https://onlinelibrary.wiley.com/page/journal/13652923/homepage/forauthors.html), read 2026-12-22) |

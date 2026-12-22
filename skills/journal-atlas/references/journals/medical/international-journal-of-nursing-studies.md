@@ -22,7 +22,7 @@
 | **URL** | https://www.sciencedirect.com/journal/international-journal-of-nursing-studies |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/international-journal-of-nursing-studies/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/international-journal-of-nursing-studies/publish/guide-for-authors), read 2026-12-22) |
 | **Stated scope** | Health care delivery, organisation, management, workforce, policy and research methods relevant to nursing, midwifery and related professions ([source](https://www.sciencedirect.com/journal/international-journal-of-nursing-studies/publish/guide-for-authors), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S56493663 |
 

@@ -211,6 +211,7 @@ Concise, without jargon, and understandable outside the specialty; an author sum
 
 ### Hard Blockers
 
+- Research costs or authors' salaries funded, wholly or partly, by a tobacco company ([source](https://journals.plos.org/plosmedicine/s/disclosure-of-funding-sources), read 2026-12-22)
 - Data withheld without a legal or ethical reason ([source](https://journals.plos.org/plosmedicine/s/data-availability), read 2026-12-22)
 
 ### Soft Tax

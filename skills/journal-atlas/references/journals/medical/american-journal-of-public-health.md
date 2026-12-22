@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | Monthly ([source](https://ajph.aphapublications.org/page/ajph/about.html), read 2026-12-22) |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | Five open calls for feature sections, with deadlines from 15 December 2026 to 15 March 2027 ([source](https://ajph.aphapublications.org/callforpapers), read 2026-12-22) |
+| **Special issues?** | Calls for feature sections: four with deadlines from 15 January to 15 March 2027; a fifth is still listed as open, but its deadline was 15 December 2026 ([source](https://ajph.aphapublications.org/callforpapers), read 2026-12-22) |
 
 ---
 

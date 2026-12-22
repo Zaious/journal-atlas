@@ -22,7 +22,7 @@
 | **URL** | https://link.springer.com/journal/12889 |
 | **Author Guidelines** | https://link.springer.com/journal/12889/submission-guidelines |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | English ([source](https://link.springer.com/journal/12889/submission-guidelines), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://link.springer.com/journal/12889/submission-guidelines), read 2026-12-22) |
 | **Stated scope** | Epidemiology of disease and all aspects of public health, with special attention to the social determinants of health, to environmental, behavioural and occupational correlates, and to the impact of policies and interventions ([source](https://link.springer.com/journal/12889/aims-and-scope), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S200437886 |
 

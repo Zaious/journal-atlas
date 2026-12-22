@@ -22,7 +22,7 @@
 | **URL** | https://www.sciencedirect.com/journal/social-science-and-medicine |
 | **Author Guidelines** | https://www.sciencedirect.com/journal/social-science-and-medicine/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/social-science-and-medicine/publish/guide-for-authors), read 2026-12-22) |
 | **Stated scope** | Social science research on health from anthropology, economics, epidemiology, geography, policy, psychology and sociology, of interest to an international general social science readership ([source](https://www.sciencedirect.com/journal/social-science-and-medicine/publish/guide-for-authors), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S106822843 |
 

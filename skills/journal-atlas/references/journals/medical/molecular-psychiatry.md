@@ -112,7 +112,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Article; immediate communication; review article; systematic review; perspective; correspondence; comment; matters arising; news (generally commissioned); expert review, guest editorial and image (by invitation only) ([source 1](https://www.nature.com/mp/authors-and-referees/preparation-of-articles); [source 2](https://www.nature.com/mp/journal-information), read 2026-12-22) |
-| **Word limit** | Article 4,000 words, without abstract and references; review, expert review and systematic review 6,000; perspective 4,000; news 2,000; comment 1,500; correspondence 1,000 ([source](https://www.nature.com/mp/authors-and-referees/preparation-of-articles), read 2026-12-22) |
+| **Word limit** | Article 5,000 words and immediate communication 4,000, both without abstract and references; review, expert review and systematic review 6,000; perspective 4,000; news 2,000; comment 1,500; correspondence and matters arising 1,000, or 1,200 without an image ([source](https://www.nature.com/mp/authors-and-referees/preparation-of-articles), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 150–250 words in one unstructured paragraph; structured only for systematic reviews ([source](https://www.nature.com/mp/authors-and-referees/preparation-of-articles), read 2026-12-22) |
 | **Reference limit** | Article and perspective 100; reviews 250 ([source](https://www.nature.com/mp/authors-and-referees/preparation-of-articles), read 2026-12-22) |

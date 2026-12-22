@@ -22,7 +22,7 @@
 | **URL** | https://link.springer.com/journal/13012 |
 | **Author Guidelines** | https://link.springer.com/journal/13012/submission-guidelines |
 | **Society / Association** | *(pending)* |
-| **Submission Languages** | English ([source](https://link.springer.com/journal/13012/submission-guidelines), read 2026-12-22) |
+| **Submission Languages** | *(pending)*: the guidelines name no language of submission ([source](https://link.springer.com/journal/13012/submission-guidelines), read 2026-12-22) |
 | **Stated scope** | Methods to promote the uptake of research findings into routine health care in clinical, organizational and policy settings, and the abandonment of interventions with little or no benefit ([source 1](https://link.springer.com/journal/13012/aims-and-scope); [source 2](https://link.springer.com/journal/13012/submission-guidelines), read 2026-12-22) |
 | **OpenAlex ID** | https://openalex.org/S76880069 |
 

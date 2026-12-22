@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA under CC BY, CC BY-NC-SA or CC BY-NC-ND ([source](https://www.cambridge.org/core/journals/psychological-medicine/information/journal-policies/open-access-options), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 / EUR 3,170 excl. tax ([source](https://www.cambridge.org/core/journals/psychological-medicine/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 / EUR 3,170 excl. tax ([source](https://www.cambridge.org/core/journals/psychological-medicine/information/author-instructions/fees-and-pricing), read 2026-12-22); the author instructions still carry a sentence that papers are published at no charge unless the author chooses open access ([source](https://www.cambridge.org/core/journals/psychological-medicine/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 | **Waiver / Discount** | Costs are covered for corresponding authors in over 100 low- and middle-income countries; any other author without funding can ask for a discount or full waiver after acceptance ([source](https://www.cambridge.org/core/journals/psychological-medicine/information/journal-policies/open-access-options), read 2026-12-22) |

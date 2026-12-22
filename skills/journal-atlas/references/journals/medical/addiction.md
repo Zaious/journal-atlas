@@ -38,7 +38,7 @@
 | **5-Year IF** | *(pending)* | |
 | **h-index** | 298 | 2026-12-22 |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 27% in 2025 ([source](https://onlinelibrary.wiley.com/journal/13600443/journal-metrics), read 2026-12-22) | 2026-12-22 |
+| **Acceptance Rate** | 21% in 2025 ([source](https://onlinelibrary.wiley.com/journal/13600443/journal-metrics), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* |  |
 | **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.74 | 2026-12-22 |
@@ -120,7 +120,7 @@
 | **Figure/Table limits** | *(pending)* |
 | **Data, materials and code** | Data sharing is expected, with a data availability statement ([source](https://onlinelibrary.wiley.com/page/journal/13600443/homepage/forauthors.html), read 2026-12-22) |
 | **Trial and review registration** | All randomised trials, including pilot trials, should be registered; pre-registering the analysis plan is encouraged, and the paper says whether it was done ([source](https://onlinelibrary.wiley.com/page/journal/13600443/homepage/forauthors.html), read 2026-12-22) |
-| **Reporting rules** | CONSORT checklist and flow diagram for trials; PRISMA for systematic reviews; STROBE, TREND or CHEERS where they fit ([source](https://onlinelibrary.wiley.com/page/journal/13600443/homepage/forauthors.html), read 2026-12-22) |
+| **Reporting rules** | CONSORT checklist and flow diagram for trials; PRISMA for systematic reviews; STROBE, TREND or CHEERS where they fit. A declaration of interests is required and names any direct or indirect support from the tobacco, alcohol, cannabis, pharmaceutical or gaming industries ([source](https://onlinelibrary.wiley.com/page/journal/13600443/homepage/forauthors.html), read 2026-12-22) |
 
 ---
 

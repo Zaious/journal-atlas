@@ -60,7 +60,7 @@
 |--------|--------|
 | **Schedule** | 9 regular issues a year, an annual monograph and occasional special issues ([source](https://onlinelibrary.wiley.com/page/journal/14679566/homepage/productinformation.html), read 2026-12-22) |
 | **Articles per year (approx.)** | *(pending)* |
-| **Special issues?** | Two calls for abstracts are listed, on chronic pain and on theories of care; the second closes on 29 January 2027 ([source](https://onlinelibrary.wiley.com/page/journal/14679566/call-for-papers), read 2026-12-22) |
+| **Special issues?** | Two calls for abstracts are listed: the one on chronic pain closed on 15 December 2026, the one on theories of care closes on 29 January 2027 ([source](https://onlinelibrary.wiley.com/page/journal/14679566/call-for-papers), read 2026-12-22) |
 
 ---
 

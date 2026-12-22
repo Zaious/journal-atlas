@@ -120,7 +120,7 @@
 | **Figure/Table limits** | Original investigation 5; brief report 3; research letter 2 ([source](https://jamanetwork.com/journals/jamapsychiatry/pages/instructions-for-authors), read 2026-12-22) |
 | **Data, materials and code** | A data sharing statement is required for all reports of research and published with the article ([source](https://jamanetwork.com/journals/jamapsychiatry/pages/instructions-for-authors), read 2026-12-22) |
 | **Trial and review registration** | All clinical trials must be registered in a public registry before submission, and before the first participant is enrolled for trials started after July 2005; the protocol is published with the paper ([source](https://jamanetwork.com/journals/jamapsychiatry/pages/instructions-for-authors), read 2026-12-22) |
-| **Reporting rules** | The EQUATOR guideline for the design is followed, such as CONSORT with flow diagram, PRISMA, STROBE, CHEERS, SRQR or COREQ ([source](https://jamanetwork.com/journals/jamapsychiatry/pages/instructions-for-authors), read 2026-12-22) |
+| **Reporting rules** | The EQUATOR guideline for the design is followed, such as CONSORT with flow diagram, PRISMA, STROBE, CHEERS, SRQR or COREQ. Author limits: viewpoint 4; letter, Neuroscience and Psychiatry, and Technology and Psychiatry 3 ([source](https://jamanetwork.com/journals/jamapsychiatry/pages/instructions-for-authors), read 2026-12-22) |
 
 ---
 
