@@ -1,0 +1,372 @@
+#!/usr/bin/env python3
+"""Validate the calls-for-papers data under data/calls-for-papers/.
+
+Checks calls.json, venue-candidates.json, sources.json and overrides.json
+against a closed schema and refuses what the dataset does not record:
+  - only known fields (an unknown field fails);
+  - no field for a person, a contact or the text of an announcement
+    (email, contact, organizers, editors, description, abstract, body, text...);
+  - no e-mail address and no "@name" handle in any value;
+  - a title or a note longer than the limit fails (it is text of the
+    announcement, not a title);
+  - kind, class, status, role, mode and listing take their listed values;
+  - dates are real dates; addresses are http(s);
+  - a record is "entry-call" exactly when it names an entry, and that entry
+    exists under skills/journal-atlas/references/journals/;
+  - every record has a source; no address belongs to two records; ids are unique;
+  - status is what the deadline gives on the file's own "as_of" date.
+
+Reported as warnings, never as failures, because they come about without
+anybody changing a file: calls marked open whose deadline has passed since
+"as_of", a file not refreshed for more than 35 days, and candidates that have
+an entry by now.
+
+    python skills/journal-atlas/scripts/validate_calls.py
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+from pathlib import Path
+
+SCRIPTS = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPTS))
+from cfp import match, model  # noqa: E402
+from cfp.sources import SOURCES  # noqa: E402
+
+REPO = SCRIPTS.parents[2]
+DATA = REPO / "data" / "calls-for-papers"
+JOURNALS = SCRIPTS.parent / "references" / "journals"
+
+MAX_TITLE = 300
+MAX_NOTE = 160
+STALE_DAYS = 35
+VENUE_RULES = {"marker", "title", "series", "override", "field", "journal-word", "issue-number"}
+SITE_STATUS = {"read", "refused", "failed"}
+FORBIDDEN = {"email", "e-mail", "mail", "contact", "contacts", "person", "people", "organizers", "organisers",
+             "editor", "editors", "chair", "chairs", "speaker", "speakers", "phone", "description", "abstract",
+             "body", "text", "details", "content", "html"}
+
+# field: required?
+CALL = {"id": True, "title": True, "kind": True, "class": True, "venue": True, "venue_rule": False,
+        "venue_name": True, "organizer": True, "series": True, "deadline": True, "previous_deadlines": False,
+        "extended": True, "status": True, "topics": True, "event": False, "official_url": True,
+        "sources": True, "note": False}
+SOURCE = {"site": True, "role": True, "url": True, "listing": True, "deadline": True, "first_seen": True,
+          "read": True, "venue_name": False}
+EVENT = {"start": False, "end": False, "city": False, "country": False, "mode": False}
+PREVIOUS = {"deadline": True, "replaced": True}
+CANDIDATE_CALL = {"call": True, "title": True, "deadline": True, "urls": True}
+SITE = {"site": True, "role": True, "home": True, "read": True, "status": True, "reason": False,
+        "listings": False, "lists": False}
+OVERRIDE = {"url": True, "why": True, "venue": False, "venue_name": False, "kind": False, "remove": False}
+
+
+# An e-mail address, or a handle ("@name" at the start of a word). An "@" that
+# stands for "at" in a title ("Graduate Conference @ UIUC", "PGSA@UTK") is neither.
+_ADDRESS = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+|(?:^|[\s(\[\"'])@\w{2,}")
+
+
+def _walk(value, path, errors):
+    if isinstance(value, dict):
+        for k, v in value.items():
+            if k.lower() in FORBIDDEN:
+                errors.append(f"{path}.{k}: field '{k}' is not recorded (no people, no contacts, no text of the announcement)")
+            _walk(v, f"{path}.{k}", errors)
+    elif isinstance(value, list):
+        for i, v in enumerate(value):
+            _walk(v, f"{path}[{i}]", errors)
+    elif isinstance(value, str) and _ADDRESS.search(value):
+        errors.append(f"{path}: value holds an e-mail address or a handle (no contacts)")
+
+
+def _fields(obj, spec, where, errors) -> bool:
+    if not isinstance(obj, dict):
+        errors.append(f"{where}: must be an object")
+        return False
+    for k in obj:
+        if k not in spec and k.lower() not in FORBIDDEN:
+            errors.append(f"{where}: unknown field '{k}'")
+    for k, required in spec.items():
+        if required and k not in obj:
+            errors.append(f"{where}: missing field '{k}'")
+    return True
+
+
+def _date(value, where, errors, optional=False) -> dt.date | None:
+    if value is None and optional:
+        return None
+    try:
+        if not isinstance(value, str) or len(value) != 10:
+            raise ValueError
+        return dt.date.fromisoformat(value)
+    except ValueError:
+        errors.append(f"{where}: must be a date, YYYY-MM-DD" + (" or null" if optional else ""))
+        return None
+
+
+def _url(value, where, errors, optional=False, https=False) -> None:
+    if value is None and optional:
+        return
+    ok = isinstance(value, str) and value.startswith(("https://",) if https else ("https://", "http://")) and " " not in value
+    if not ok:
+        errors.append(f"{where}: must be an {'https' if https else 'http(s)'} address" + (" or null" if optional else ""))
+
+
+def _name(value, where, errors, limit=MAX_TITLE) -> None:
+    if value is not None and (not isinstance(value, str) or not value.strip() or len(value) > limit):
+        errors.append(f"{where}: must be null or a string of at most {limit} characters")
+
+
+def entry_slugs(journals: Path) -> set[str]:
+    return {p.stem for p in journals.rglob("*.md") if p.name != "README.md"}
+
+
+def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], list[str]]:
+    errors: list[str] = []
+    warnings: list[str] = []
+    _walk(data, "$", errors)
+    if not _fields(data, {"generated": True, "as_of": True, "calls": True}, "$", errors):
+        return errors, warnings
+    as_of = _date(data.get("as_of"), "$.as_of", errors)
+    if as_of and as_of > today:
+        errors.append(f"$.as_of {as_of} is in the future")
+    if as_of and (today - as_of).days > STALE_DAYS:
+        warnings.append(f"calls read {as_of}, more than {STALE_DAYS} days ago: run collect_calls.py")
+    calls = data.get("calls")
+    if not isinstance(calls, list):
+        return errors + ["$.calls must be a list"], warnings
+
+    ids: set[str] = set()
+    urls: dict[str, str] = {}
+    passed = 0
+    for n, call in enumerate(calls):
+        where = f"$.calls[{n}]"
+        if not _fields(call, CALL, where, errors):
+            continue
+        where = f"{where} ({call.get('id')})"
+        if not isinstance(call.get("id"), str) or not call.get("id"):
+            errors.append(f"{where}: id must be a non-empty string")
+        elif call["id"] in ids:
+            errors.append(f"{where}: id is used twice")
+        ids.add(call.get("id"))
+        if not isinstance(call.get("title"), str) or not call["title"].strip():
+            errors.append(f"{where}: title must be a non-empty string")
+        elif len(call["title"]) > MAX_TITLE:
+            errors.append(f"{where}: title has {len(call['title'])} characters (limit {MAX_TITLE}): a title, not the announcement")
+        if "note" in call and (not isinstance(call["note"], str) or len(call["note"]) > MAX_NOTE):
+            errors.append(f"{where}: note must be one line of at most {MAX_NOTE} characters, in your own words")
+        for field, allowed in (("kind", model.KINDS), ("class", model.CLASSES), ("status", model.STATUSES)):
+            if call.get(field) not in allowed:
+                errors.append(f"{where}: {field} '{call.get(field)}' is not one of {list(allowed)}")
+        if not isinstance(call.get("extended"), bool):
+            errors.append(f"{where}: extended must be true or false")
+        for field in ("venue_name", "organizer", "series"):
+            _name(call.get(field), f"{where}.{field}", errors)
+        if not isinstance(call.get("topics"), list) or any(not isinstance(t, str) or not t or len(t) > 80 for t in call.get("topics", [])):
+            errors.append(f"{where}: topics must be a list of short strings")
+
+        venue = call.get("venue")
+        if (call.get("class") == "entry-call") != bool(venue):
+            errors.append(f"{where}: class is 'entry-call' exactly when venue names an entry")
+        if venue and venue not in slugs:
+            errors.append(f"{where}: venue '{venue}' has no entry (references/journals/**/{venue}.md)")
+        if "venue_rule" in call and call["venue_rule"] not in VENUE_RULES:
+            errors.append(f"{where}: venue_rule '{call['venue_rule']}' is not one of {sorted(VENUE_RULES)}")
+        if venue and "venue_rule" not in call:
+            errors.append(f"{where}: a linked call says by which rule (venue_rule)")
+
+        deadline = _date(call.get("deadline"), f"{where}.deadline", errors, optional=True)
+        if as_of and call.get("status") in model.STATUSES and call["status"] != model.status_of({"deadline": call.get("deadline") if deadline else None}, as_of):
+            errors.append(f"{where}: status '{call['status']}' does not follow from deadline {call.get('deadline')} on {as_of}")
+        if deadline and call.get("status") == "open" and deadline < today:
+            passed += 1
+        for k, item in enumerate(call.get("previous_deadlines", [])):
+            if _fields(item, PREVIOUS, f"{where}.previous_deadlines[{k}]", errors):
+                _date(item.get("deadline"), f"{where}.previous_deadlines[{k}].deadline", errors)
+                _date(item.get("replaced"), f"{where}.previous_deadlines[{k}].replaced", errors)
+        _url(call.get("official_url"), f"{where}.official_url", errors, optional=True)
+
+        if "event" in call and _fields(call["event"], EVENT, f"{where}.event", errors):
+            event = call["event"]
+            for field in ("start", "end"):
+                if field in event:
+                    _date(event[field], f"{where}.event.{field}", errors)
+            for field in ("city", "country"):
+                _name(event.get(field), f"{where}.event.{field}", errors, 80)
+            if "mode" in event and event["mode"] not in model.MODES:
+                errors.append(f"{where}.event.mode '{event['mode']}' is not one of {list(model.MODES)}")
+
+        sources = call.get("sources")
+        if not isinstance(sources, list) or not sources:
+            errors.append(f"{where}: a call has at least one source")
+            continue
+        for k, source in enumerate(sources):
+            at = f"{where}.sources[{k}]"
+            if not _fields(source, SOURCE, at, errors):
+                continue
+            if source.get("site") not in SOURCES:
+                errors.append(f"{at}: site '{source.get('site')}' has no parser in cfp/sources/")
+            if source.get("role") not in model.ROLES:
+                errors.append(f"{at}: role '{source.get('role')}' is not one of {list(model.ROLES)}")
+            if source.get("listing") not in model.LISTINGS:
+                errors.append(f"{at}: listing '{source.get('listing')}' is not one of {list(model.LISTINGS)}")
+            _url(source.get("url"), f"{at}.url", errors, https=True)
+            _date(source.get("deadline"), f"{at}.deadline", errors, optional=True)
+            first, read = (_date(source.get(f), f"{at}.{f}", errors) for f in ("first_seen", "read"))
+            if first and read and first > read:
+                errors.append(f"{at}: first_seen is after read")
+            if read and read > today:
+                errors.append(f"{at}: read {read} is in the future")
+            _name(source.get("venue_name"), f"{at}.venue_name", errors)
+            if isinstance(source.get("url"), str):
+                if source["url"] in urls and urls[source["url"]] != call.get("id"):
+                    errors.append(f"{at}: {source['url']} is also a source of {urls[source['url']]}: one call, one record")
+                urls[source["url"]] = call.get("id")
+    if passed:
+        warnings.append(f"{passed} calls are marked open and their deadline has passed since {as_of}: run collect_calls.py --no-read")
+    return errors, warnings
+
+
+def validate_candidates(data, slugs: set[str], call_ids: set[str]) -> tuple[list[str], list[str]]:
+    errors: list[str] = []
+    warnings: list[str] = []
+    _walk(data, "$", errors)
+    if not _fields(data, {"generated": True, "note": True, "journals": True, "conference_series": True}, "$", errors):
+        return errors, warnings
+    for section, spec in (("journals", {"name": True, "found_by": True, "calls": True}),
+                          ("conference_series", {"name": True, "calls": True})):
+        for n, item in enumerate(data.get(section) or []):
+            where = f"$.{section}[{n}]"
+            if not _fields(item, spec, where, errors):
+                continue
+            _name(item.get("name"), f"{where}.name", errors)
+            if "found_by" in spec and not set(item.get("found_by") or ["?"]) <= VENUE_RULES:
+                errors.append(f"{where}.found_by must name rules from {sorted(VENUE_RULES)}")
+            for k, ref in enumerate(item.get("calls") or []):
+                if _fields(ref, CANDIDATE_CALL, f"{where}.calls[{k}]", errors) and ref.get("call") not in call_ids:
+                    errors.append(f"{where}.calls[{k}]: '{ref.get('call')}' is not a call in calls.json")
+            if not item.get("calls"):
+                errors.append(f"{where}: a candidate names the calls it was read from")
+    return errors, warnings
+
+
+def validate_sites(data) -> list[str]:
+    errors: list[str] = []
+    _walk(data, "$", errors)
+    if not _fields(data, {"generated": True, "sources": True}, "$", errors):
+        return errors
+    for n, site in enumerate(data.get("sources") or []):
+        where = f"$.sources[{n}]"
+        if not _fields(site, SITE, where, errors):
+            continue
+        if site.get("site") not in SOURCES:
+            errors.append(f"{where}: site '{site.get('site')}' has no parser in cfp/sources/")
+        if site.get("status") not in SITE_STATUS:
+            errors.append(f"{where}: status '{site.get('status')}' is not one of {sorted(SITE_STATUS)}")
+        if site.get("status") != "read" and not site.get("reason"):
+            errors.append(f"{where}: a site that was not read says why (reason)")
+        _date(site.get("read"), f"{where}.read", errors)
+        _url(site.get("home"), f"{where}.home", errors, https=True)
+    return errors
+
+
+def validate_overrides(data, slugs: set[str]) -> list[str]:
+    errors: list[str] = []
+    _walk(data, "$", errors)
+    if not _fields(data, {"calls": False, "same_call": False}, "$", errors):
+        return errors
+    for n, item in enumerate(data.get("calls") or []):
+        where = f"$.calls[{n}]"
+        if not _fields(item, OVERRIDE, where, errors):
+            continue
+        _url(item.get("url"), f"{where}.url", errors, https=True)
+        if not isinstance(item.get("why"), str) or not item["why"].strip() or len(item["why"]) > 300:
+            errors.append(f"{where}: why must say, in at most 300 characters, what the correction rests on")
+        if item.get("venue") and item["venue"] not in slugs:
+            errors.append(f"{where}: venue '{item['venue']}' has no entry")
+        if "kind" in item and item["kind"] not in model.KINDS:
+            errors.append(f"{where}: kind '{item['kind']}' is not one of {list(model.KINDS)}")
+        _name(item.get("venue_name"), f"{where}.venue_name", errors)
+        if "remove" in item and item["remove"] is not True:
+            errors.append(f"{where}: remove is true or absent")
+    for n, group in enumerate(data.get("same_call") or []):
+        where = f"$.same_call[{n}]"
+        if _fields(group, {"urls": True, "why": True}, where, errors):
+            if not isinstance(group.get("urls"), list) or len(group["urls"]) < 2:
+                errors.append(f"{where}: urls must list two addresses or more")
+            for url in group.get("urls") or []:
+                _url(url, f"{where}.urls", errors, https=True)
+    return errors
+
+
+def validate(data_dir: Path = DATA, journals: Path = JOURNALS, today: dt.date | None = None) -> tuple[int, list[str]]:
+    """(number of failures, lines to print)."""
+    today = today or dt.date.today()
+    slugs = entry_slugs(journals)
+    lines: list[str] = []
+    failures = 0
+    loaded: dict[str, object] = {}
+    for name, required in (("calls.json", True), ("venue-candidates.json", True), ("sources.json", True), ("overrides.json", False)):
+        path = data_dir / name
+        if not path.is_file():
+            if required:
+                lines.append(f"FAIL {name}: missing; run collect_calls.py")
+                failures += 1
+            continue
+        try:
+            loaded[name] = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            lines.append(f"FAIL {name}: not valid JSON: {exc}")
+            failures += 1
+    results: dict[str, tuple[list[str], list[str]]] = {}
+    if "calls.json" in loaded:
+        results["calls.json"] = validate_calls(loaded["calls.json"], slugs, today)
+    if "venue-candidates.json" in loaded:
+        calls = loaded.get("calls.json")
+        call_list = calls.get("calls", []) if isinstance(calls, dict) and isinstance(calls.get("calls"), list) else []
+        call_ids = {c.get("id") for c in call_list if isinstance(c, dict)}
+        results["venue-candidates.json"] = validate_candidates(loaded["venue-candidates.json"], slugs, call_ids)
+    if "sources.json" in loaded:
+        results["sources.json"] = (validate_sites(loaded["sources.json"]), [])
+    if "overrides.json" in loaded:
+        results["overrides.json"] = (validate_overrides(loaded["overrides.json"], slugs), [])
+    for name, (errors, warnings) in results.items():
+        for e in errors:
+            lines.append(f"FAIL {name}: {e}")
+        for w in warnings:
+            lines.append(f"WARN {name}: {w}")
+        if not errors:
+            lines.append(f"OK   {name}")
+        failures += len(errors)
+    if "venue-candidates.json" in loaded and not results["venue-candidates.json"][0]:
+        have = {model.name_key(e.title) for e in match.load_entries(journals)}
+        now = [c["name"] for c in loaded["venue-candidates.json"]["journals"] if model.name_key(c["name"]) in have]
+        if now:
+            lines.append(f"WARN venue-candidates.json: {len(now)} candidates have an entry by now "
+                         f"({', '.join(now[:5])}): run collect_calls.py --no-read")
+    calls = loaded.get("calls.json")
+    if not failures and isinstance(calls, dict):
+        records = calls["calls"]
+        linked = sum(1 for c in records if c["class"] == "entry-call")
+        lines.append(f"{len(records)} calls ({linked} linked to an entry, {len(records) - linked} standalone), "
+                     f"{sum(1 for c in records if c['status'] == 'open')} open on {calls['as_of']}")
+    return failures, lines
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--dir", type=Path, default=DATA, help="the calls-for-papers directory")
+    ap.add_argument("--journals", type=Path, default=JOURNALS, help="the entries")
+    args = ap.parse_args()
+    failures, lines = validate(args.dir, args.journals)
+    for line in lines:
+        print(line)
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
