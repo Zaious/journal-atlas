@@ -183,7 +183,10 @@ agreed to that much and no more.
 5. **Show the draft once more before you save it**, as "In the report" beside
    "Your words", with every change since the first draft. The user confirms or
    corrects it. Leave out what their manuscript says, the names of reviewers
-   and editors, and anything else that identifies another person.
+   and editors, and anything else that identifies another person. The choice
+   that Conversational Rule 6 offers belongs to the interview, not to this
+   route: here a name stays out even when the user asks to keep it. Write "one
+   reviewer" or "the handling editor" and tell the user that you did.
 6. **Save and send as always**: [Output Persistence](#output-persistence-mandatory)
    and [Sending without GitHub](#sending-without-github) apply unchanged,
    with the explicit yes to the exact text shown.

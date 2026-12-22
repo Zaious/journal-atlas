@@ -509,11 +509,16 @@ nothing else:
   their sentence quoted beside each line, so that they can check each one.
 - A fact they did not state is not in the draft. Do not take it from the entry,
   from general knowledge or from a guess: "five months" is a duration, not
-  "slow". Ask for what the report line needs and still lacks (year, role,
+  "slow". Keep their own term for what happened and do not spell it out:
+  "desk-rejected" stays "desk-rejected", not "desk-rejected without peer
+  review". Ask for what the report line needs and still lacks (year, role,
   outcome, the name to publish it under, which may be `anonymous`), and leave
   the rest out.
 - Leave out what their manuscript says, its title and its topic in detail, the
   names of reviewers and editors, and anything that identifies another person.
+  A name stays out even when the user asks to keep it: write "one reviewer" or
+  "the handling editor", and tell them that a report from this route carries no
+  names.
 
 Then follow
 [Coming From a Recommendation, With a Draft](../journal-atlas-contribute/SKILL.md#coming-from-a-recommendation-with-a-draft)
