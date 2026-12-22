@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes, one rule of its own on references, beside the ACM policy |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (ACM Policy on Authorship): AI may be used to help write a submission, and ACM no longer requires disclosure of that writing help; AI used in conducting the research must be described in the methods; AI tools cannot be listed as authors. TOCE adds its own rule: authors must check that every reference exists, and a paper citing a non-existent reference is unsubmitted. ([ACM policy](https://www.acm.org/publications/policies/new-acm-policy-on-authorship); [TOCE guidelines](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
+| **Summary** | TOCE's own rule: authors must check that every reference exists, and a paper citing a non-existent reference is unsubmitted ([TOCE guidelines](https://dl.acm.org/journal/toce/author-guidelines), read 2026-12-18). Publisher-wide (ACM Policy on Authorship, changed by June 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; change [reported on 9 June 2026](https://recommender-systems.com/news/2026/06/09/acm-new-ai-policy-discussed/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -269,3 +269,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Preprint rule added; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

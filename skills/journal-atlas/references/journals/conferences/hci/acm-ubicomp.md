@@ -79,10 +79,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher-wide (ACM Policy on Authorship, which covers generative AI tools), as linked from the IMWUT journal page ([source](https://dl.acm.org/journal/imwut), read 2026-12-19) |
-| **Source URL** | https://dl.acm.org/journal/imwut |
+| **Summary** | The UbiComp/ISWC 2027 site had no AI rule on the page read ([source](https://www.ubicomp.org/ubicomp-iswc-2027/), read 2026-12-22), and the IMWUT author pages did not open to our reader. Publisher-wide (ACM Policy on Authorship, changed by June 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; change [reported on 9 June 2026](https://recommender-systems.com/news/2026/06/09/acm-new-ai-policy-discussed/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -283,3 +283,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
 | 2026-12-22 | Subject Density: Top Topics counted from 1,058 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

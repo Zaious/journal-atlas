@@ -75,11 +75,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
-| **Explicit permission gate?** | No — disclosure-based |
+| **Has journal-specific AI policy?** | No own rule found: the ACM policy applies |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | 3-4 |
-| **Summary** | Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Summary** | Publisher-wide (ACM Policy on Authorship, changed by June 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; change [reported on 9 June 2026](https://recommender-systems.com/news/2026/06/09/acm-new-ai-policy-discussed/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -193,7 +193,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** This is ACM's org-wide Policy on Authorship (not THRI-specific — THRI's author guidelines page links out to it). Fact: use of generative AI tools to create content (text, tables, graphs, code, data, citations) is permitted but must be fully disclosed, typically in the Acknowledgements section; generative AI tools cannot be listed as authors; basic word-processing/grammar tools are exempt from disclosure. No THRI-specific stricter or looser variant found in this search pass, so confidence is publisher-policy-level, not journal-verified.
+**AI-research finding (policy):** This is ACM's org-wide Policy on Authorship; no THRI-specific stricter or looser variant was found. The earlier ACM rule, that any AI-made content must be fully disclosed, was replaced by June 2026: AI help with writing needs no disclosure, AI used in the research must be described in the methods section (sources in the AI Policy table).
 
 **AI-research finding (positioning — what the journal accepts now):** Could not complete a systematic scan of 2024-2026 THRI article titles/ToCs or an active special-issue CFP within this pass beyond secondary search snippets (systematic reviews on trust assessments, social norms, human-robot teaming surveys, robotic vision for HRI collaboration surfaced incidentally). A dedicated pass through dl.acm.org/journal/thri recent issues and dl.acm.org/journal/thri/CFP-AI-HRI (existing AI-HRI special issue track) was not completed with full-text confirmation, so this is not a reliable accepts_now inference.
 
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

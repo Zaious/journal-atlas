@@ -76,10 +76,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes, in the NordiCHI 2026 guidelines ([source](https://sites.uwasa.fi/nordichi2026/submit/submission-guidelines/), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Generative AI use beyond editing must be clearly marked at submission; the ACM GenAI policy (September 2025) applies; unmarked use may lead to desk rejection (NordiCHI 2026) ([source](https://sites.uwasa.fi/nordichi2026/submit/submission-guidelines/), read 2026-12-19) |
+| **Summary** | NordiCHI 2026 guidelines, stricter than ACM today and written on the ACM policy of September 2025: generative AI use beyond editing the author's own text must be clearly marked at submission; papers that do not acknowledge it may be desk rejected ([source](https://sites.uwasa.fi/nordichi2026/submit/submission-guidelines/), read 2026-12-22). Publisher-wide (ACM Policy on Authorship, changed by June 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; change [reported on 9 June 2026](https://recommender-systems.com/news/2026/06/09/acm-new-ai-policy-discussed/); acm.org did not open to our reader) |
 | **Source URL** | https://sites.uwasa.fi/nordichi2026/submit/submission-guidelines/ |
 
 ### Preprint Policy
@@ -279,3 +279,4 @@
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Subject Density: Top Topics counted from 186 papers of the 2022 to 2024 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

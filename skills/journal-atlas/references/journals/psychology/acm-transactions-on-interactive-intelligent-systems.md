@@ -81,10 +81,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows ACM publisher default) |
-| **Explicit permission gate?** | No — disclosure-based |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Publisher-wide (ACM): ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
-| **Source URL** | https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Summary** | Publisher-wide (ACM Policy on Authorship, changed by June 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; change [reported on 9 June 2026](https://recommender-systems.com/news/2026/06/09/acm-new-ai-policy-discussed/); acm.org did not open to our reader) |
+| **Source URL** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
@@ -200,7 +200,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** ACM (publisher level, applies to TiiS): generative AI use to create content is allowed with mandatory disclosure; word-processing/grammar tools exempted from disclosure; AI cannot be an author; reviewers are separately barred from uploading confidential submissions to LLMs. No TiiS-journal-specific AI clause was found beyond this ACM-wide policy.
+**AI-research finding (policy):** The ACM-wide policy applies to TiiS; reviewers are separately barred from uploading confidential submissions to LLMs. No TiiS-specific AI clause was found. The earlier ACM rule, that any AI-made content must be fully disclosed, was replaced by June 2026: AI help with writing needs no disclosure, AI used in the research must be described in the methods section (sources in the AI Policy table).
 
 **AI-research finding (positioning — what the journal accepts now):** Human-AI interaction / interactive intelligent systems work that satisfies BOTH of TiiS's two defining criteria: 'Intelligence' (the system incorporates AI/ML/inference/language-vision understanding/recommendation/decision support) AND 'Interaction' (a human user can influence, interpret, or act on the system's behavior) — papers must clearly connect both sides, not just one.
 
@@ -272,3 +272,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; preprint rule sourced. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

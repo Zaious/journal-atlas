@@ -80,10 +80,10 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Yes ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22) |
-| **Explicit permission gate?** | No — disclosure-based |
+| **Explicit permission gate?** | No permission needed; the CSCW track asks for disclosure ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | The CSCW call for this journal track says that use of AI tools beyond a simple grammar check must be acknowledged and described in the text, and that relying on AI tools to generate the ideas in the manuscript is not allowed (call for 2024-2025) ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22). Publisher-wide (ACM): generative AI tools cannot be listed as authors on ACM works under any conditions; ACM no longer requires disclosure of AI used to assist with writing a submission ([source](https://www.acm.org/publications/policies/frequently-asked-questions), read 2026-12-18) |
-| **Source URL** | https://cscw.acm.org/2025/index.php/submit-papers/ ; https://www.acm.org/publications/policies/frequently-asked-questions |
+| **Summary** | The CSCW call for this journal track, stricter than ACM, says that use of AI tools beyond a simple grammar check must be acknowledged and described in the text, and that relying on AI tools to generate the ideas in the manuscript is not allowed (call for 2024-2025) ([source](https://cscw.acm.org/2025/index.php/submit-papers/), read 2026-12-22). Publisher-wide (ACM Policy on Authorship, changed by June 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; change [reported on 9 June 2026](https://recommender-systems.com/news/2026/06/09/acm-new-ai-policy-discussed/); acm.org did not open to our reader) |
+| **Source URL** | https://cscw.acm.org/2025/index.php/submit-papers/ ; https://www.acm.org/publications/policies/new-acm-policy-on-authorship (quoted at https://2027.sigcse-ts.acm.org/info/policies-ai) |
 
 ### Preprint Policy
 
@@ -199,7 +199,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** PACM HCI follows the ACM-wide 'Policy on Authorship' (version updated 2026-06), not a journal-specific policy. Core rules: generative AI tools must not be listed as authors; producing research content with generative AI (not pure word processing) must be disclosed, and authors are fully responsible for AI output (including plagiarism/fabrication). A web search summary indicates that after the 2026-06 update, AI use for 'purely assisting writing' (such as grammar polishing) no longer requires disclosure, and only AI use 'in the research itself' still does — but because the official ACM page returned 403, this update detail comes only from the web search summary and could not be verified verbatim against the original, medium confidence. The CSCW track additionally requires fully anonymized submissions (double-blind review).
+**AI-research finding (policy):** PACM HCI follows the ACM-wide Policy on Authorship; the CSCW track's own call asks for more (see AI Policy). The earlier ACM rule, that any AI-made content must be fully disclosed, was replaced by June 2026: AI help with writing needs no disclosure, AI used in the research must be described in the methods section (sources in the AI Policy table).
 
 **AI-research finding (positioning — what the journal accepts now):** PACM HCI is an umbrella journal, in practice the journal-format publication channel for several HCI sub-community conferences, with tracks that review and publish separately: CSCW (collaborative technology, social computing), EICS (interactive systems engineering), MobileHCI (mobile human-computer interaction), ISS (interactive surfaces/tabletops), CHI PLAY/GAMES (player experience, game design), etc. Each track has its own submission cycle and scope statement, and papers ultimately appear under both the sub-community conference and a PACM HCI journal volume and issue.
 
@@ -219,7 +219,7 @@
 **Fields no evidence was found for:**
 - **experiential.review_time_months**: the SciRev page for this journal shows 0 reviewer evaluations, with all processing time fields n/a; searches of Reddit r/AskAcademia, Zhihu (知乎), Muchong (小木虫) and fabiaoji found no first-hand thread on PACM HCI/CSCW review duration
 - **experiential.reviewer_culture**: no first-hand description of reviewer culture was found on any forum (Chinese or English); there are only official process pages describing the system design (such as two-round review and the senior AC system), not participants' subjective assessments, so it is not filled in, to avoid speculation
-- **ai_policy.summary (verbatim clause of the 2026-06 update)**: the official ACM policy page acm.org/publications/policies/new-acm-policy-on-authorship returned 403 to a direct page read, so the original could not be read directly to verify whether the 'writing assistance needs no disclosure' detail relayed by the web search summary is accurate; it can only be marked as an indirect source
+- **ai_policy.summary (2026 update of the ACM policy)**: acm.org returned 403, so the text is taken from ACM venues that quote it (see AI Policy); the exact day of the change is not known
 - **preprint.allowed (verbatim clause)**: same as above, the official ACM preprint policy page returned 403; there is only a web search summary relay, and the original was not directly verified
 
 **Cross-language checks performed:**
@@ -273,3 +273,4 @@
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | The journal track's own AI rule added; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |

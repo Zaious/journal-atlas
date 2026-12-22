@@ -79,9 +79,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | Points to the ACM authorship policy, with an own check on references ([source](https://2027.icer.acm.org/track/icer-2027-papers), read 2026-12-22) |
-| **Explicit permission gate?** | *(pending)* |
+| **Explicit permission gate?** | No permission needed; ACM itself asks no disclosure of AI help with writing ([quoted here](https://2027.sigcse-ts.acm.org/info/policies-ai), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Authors confirm at submission that they know the ACM policy on authorship, especially on the use of AI, and that the paper adheres to it. ICER 2027 pilots automated detection of AI-generated references: papers with hallucinated references are withdrawn and reported to ACM ([source](https://2027.icer.acm.org/track/icer-2027-papers), read 2026-12-22) |
+| **Summary** | Authors confirm at submission that they know the ACM policy on authorship, especially on the use of AI, and that the paper adheres to it. ICER 2027 pilots automated detection of AI-generated references: papers with hallucinated references are withdrawn and reported to ACM ([source](https://2027.icer.acm.org/track/icer-2027-papers), read 2026-12-22). Publisher-wide (ACM Policy on Authorship, changed by June 2026): AI help with writing no longer needs disclosure; AI used in the research itself must be described in detail in the methods section; AI tools cannot be listed as authors, and all named authors answer for the whole content (as quoted by [SIGCSE TS 2027](https://2027.sigcse-ts.acm.org/info/policies-ai) and [HRI 2027](https://humanrobotinteraction.org/2027/full-papers/), read 2026-12-22; change [reported on 9 June 2026](https://recommender-systems.com/news/2026/06/09/acm-new-ai-policy-discussed/); acm.org did not open to our reader) |
 | **Source URL** | https://2027.icer.acm.org/track/icer-2027-papers |
 
 ### Preprint Policy
@@ -287,3 +287,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
