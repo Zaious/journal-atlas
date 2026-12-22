@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 3105 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Collections: 17 with a submission deadline are listed, from 31 December 2026 to 27 August 2027 ([source](https://link.springer.com/journal/12889/collections), read 2026-12-22) |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S200437886), retrieved 2026-12-22): 36,994 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S200437886,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 15526.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Physical Activity and Health | 3316 |
-| Obesity, Physical Activity, Diet | 2961 |
-| HIV/AIDS Research and Interventions | 2578 |
-| Health disparities and outcomes | 2146 |
-| Substance Abuse Treatment and Outcomes | 1941 |
-| Global Maternal and Child Health | 1772 |
-| Smoking Behavior and Cessation | 1681 |
-| HIV, Drug Use, Sexual Risk | 1563 |
-| Vaccine Coverage and Hesitancy | 1480 |
-| Child Nutrition and Water Access | 1419 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Physical Activity and Health | 678 | 678 of 15526 |
+| HIV/AIDS Research and Interventions | 521 | 521 of 15526 |
+| Vaccine Coverage and Hesitancy | 484 | 484 of 15526 |
+| Smoking Behavior and Cessation | 388 | 388 of 15526 |
+| Obesity, Physical Activity, Diet | 330 | 330 of 15526 |
+| COVID-19 epidemiological studies | 327 | 327 of 15526 |
+| COVID-19 and Mental Health | 301 | 301 of 15526 |
+| Child Nutrition and Water Access | 267 | 267 of 15526 |
+| Health disparities and outcomes | 242 | 242 of 15526 |
+| Air Quality and Health Impacts | 229 | 229 of 15526 |
 
 ### Orientation
 

@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 67 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S60510972,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S60510972,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 334 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 194 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S60510972,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Employment, Labor, and Gender Studies | 47 |
+| Labor Movements and Unions | 31 |
+| Work-Family Balance Challenges | 26 |
+| Digital Economy and Work Transformation | 22 |
+| Management and Organizational Studies | 13 |
+| Migration and Labor Dynamics | 13 |
+| Gender, Labor, and Family Dynamics | 12 |
+| Labor market dynamics and wage inequality | 11 |
+| Disability Education and Employment | 10 |
+| Gender Diversity and Inequality | 9 |
 
 ### Orientation
 

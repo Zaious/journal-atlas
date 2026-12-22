@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 17 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S31619775), retrieved 2026-12-22): 349 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S31619775,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 83.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Semantic Web and Ontologies | 303 |
-| Biomedical Text Mining and Ontologies | 175 |
-| Library Science and Information Systems | 66 |
-| Logic, Reasoning, and Knowledge | 56 |
-| Multi-Agent Systems and Negotiation | 33 |
-| Philosophy and Theoretical Science | 24 |
-| linguistics and terminology studies | 24 |
-| Topic Modeling | 21 |
-| Philosophy of Biology and Scientific Explanation | 20 |
-| Model-Driven Software Engineering Techniques | 16 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Semantic Web and Ontologies | 60 | 60 of 83 |
+| linguistics and terminology studies | 4 | 4 of 83 |
+| Topic Modeling | 3 | 3 of 83 |
+| Philosophy and Theoretical Science | 2 | 2 of 83 |
+| Logic, Reasoning, and Knowledge | 2 | 2 of 83 |
+| Biomedical Text Mining and Ontologies | 2 | 2 of 83 |
+| Syntax, Semantics, Linguistic Variation | 1 | 1 of 83 |
+| Blockchain Technology Applications and Security | 1 | 1 of 83 |
+| Multi-Agent Systems and Negotiation | 1 | 1 of 83 |
+| Model-Driven Software Engineering Techniques | 1 | 1 of 83 |
 
 ### Orientation
 

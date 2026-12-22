@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S12410666,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 524.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Social and Intergroup Psychology | 2571 |
-| Cultural Differences and Values | 1298 |
-| Psychology of Moral and Emotional Judgment | 1089 |
-| Behavioral Health and Interventions | 918 |
-| Evolutionary Psychology and Human Behavior | 448 |
-| Decision-Making and Behavioral Economics | 413 |
-| Experimental Behavioral Economics Studies | 403 |
-| Death Anxiety and Social Exclusion | 301 |
-| Emotions and Moral Behavior | 276 |
-| Psychology of Social Influence | 259 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 182 | 182 of 524 |
+| Psychology of Moral and Emotional Judgment | 51 | 51 of 524 |
+| Decision-Making and Behavioral Economics | 26 | 26 of 524 |
+| Experimental Behavioral Economics Studies | 22 | 22 of 524 |
+| Face Recognition and Perception | 19 | 19 of 524 |
+| Misinformation and Its Impacts | 16 | 16 of 524 |
+| Death Anxiety and Social Exclusion | 16 | 16 of 524 |
+| Social Power and Status Dynamics | 14 | 14 of 524 |
+| Emotions and Moral Behavior | 9 | 9 of 524 |
+| Deception detection and forensic psychology | 8 | 8 of 524 |
 
 ### Orientation
 
@@ -274,6 +272,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

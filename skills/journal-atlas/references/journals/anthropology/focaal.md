@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 3 issues per year ([source](https://www.berghahnbooks.com/journals/focaal), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 26 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S28021636,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Theme sections of 40,000 words at most: 3 to 5 articles plus an introduction, after a proposal ([source](https://www.berghahnjournals.com/view/journals/focaal/focaal-overview.xml?tab_body=submit), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S28021636,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 130 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 55 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S28021636,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Anthropological Studies and Insights | 16 |
+| Political Economy and Marxism | 11 |
+| Housing, Finance, and Neoliberalism | 5 |
+| Sustainable Finance and Green Bonds | 4 |
+| Migration and Exile Studies | 4 |
+| Migration, Refugees, and Integration | 3 |
+| China's Socioeconomic Reforms and Governance | 3 |
+| Diaspora, migration, transnational identity | 3 |
+| Peacebuilding and International Security | 3 |
+| European and Russian Geopolitical Military Strategies | 3 |
 
 ### Orientation
 

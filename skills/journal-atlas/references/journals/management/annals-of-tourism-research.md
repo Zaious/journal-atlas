@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 167 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S51885707), read 2026-12-22) |
+| **Articles per year (approx.)** | 137 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, two curated collections with open dates: methods in tourism research, by 31 March 2027; AI for good, by 30 September 2027 ([source](https://www.sciencedirect.com/journal/annals-of-tourism-research/about/call-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guide links to online submission and announces no pause ([source](https://www.sciencedirect.com/journal/annals-of-tourism-research/publish/guide-for-authors), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S51885707,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S51885707,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 686.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Diverse Aspects of Tourism Research | 294 | 294 of 686 |
+| Forecasting Techniques and Applications | 22 | 22 of 686 |
+| Sharing Economy and Platforms | 20 | 20 of 686 |
+| AI in Service Interactions | 18 | 18 of 686 |
+| Digital Marketing and Social Media | 13 | 13 of 686 |
+| Aviation Industry Analysis and Trends | 12 | 12 of 686 |
+| Migration, Aging, and Tourism Studies | 12 | 12 of 686 |
+| Community-based Tourism Development and Sustainability | 12 | 12 of 686 |
+| Tourism, Volunteerism, and Development | 12 | 12 of 686 |
+| Cultural Identity and Heritage | 11 | 11 of 686 |
 
 ### Orientation
 

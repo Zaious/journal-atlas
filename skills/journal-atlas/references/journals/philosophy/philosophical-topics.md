@@ -61,7 +61,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 2 issues per year, sometimes 1 combined issue ([source 1](https://www.uapress.com/philosophical-topics-journal/); [source 2](https://philosophy.uark.edu/publications/), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 22 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Every issue has one topic and its own issue editors ([source](https://www.uapress.com/philosophical-topics-journal/), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S117069359), retrieved 2026-12-22): 1,017 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S117069359,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 110.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Epistemology, Ethics, and Metaphysics | 470 |
-| Philosophy and Theoretical Science | 367 |
-| Philosophical Ethics and Theory | 258 |
-| Phenomenology and Existential Philosophy | 162 |
-| Logic and Philosophy of Science | 154 |
-| Feminist Epistemology and Gender Studies | 108 |
-| Philosophy of Biology and Scientific Explanation | 98 |
-| Political Philosophy and Ethics | 79 |
-| Ethics, Aesthetics, and Art | 54 |
-| Wittgensteinian philosophy and applications | 50 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Epistemology, Ethics, and Metaphysics | 40 | 40 of 110 |
+| Pragmatism in Philosophy and Education | 13 | 13 of 110 |
+| Ethics, Aesthetics, and Art | 13 | 13 of 110 |
+| Feminist Epistemology and Gender Studies | 9 | 9 of 110 |
+| Philosophical Ethics and Theory | 5 | 5 of 110 |
+| Wittgensteinian philosophy and applications | 4 | 4 of 110 |
+| Misinformation and Its Impacts | 3 | 3 of 110 |
+| Phenomenology and Existential Philosophy | 3 | 3 of 110 |
+| Philosophy and Theoretical Science | 2 | 2 of 110 |
+| Logic and Philosophy of Science | 2 | 2 of 110 |
 
 ### Orientation
 

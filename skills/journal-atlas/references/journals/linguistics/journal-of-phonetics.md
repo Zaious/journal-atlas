@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 46 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S42504509), read 2026-12-22) |
+| **Articles per year (approx.)** | 44 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Themed issues are published; no open call is listed ([source 1](https://www.sciencedirect.com/journal/journal-of-phonetics/about/aims-and-scope); [source 2](https://www.sciencedirect.com/journal/journal-of-phonetics/about/call-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guide links to online submission and announces no pause ([source](https://www.sciencedirect.com/journal/journal-of-phonetics/publish/guide-for-authors), read 2026-12-22) |
 
@@ -125,13 +125,21 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S42504509,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S42504509,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 221.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Phonetics and Phonology Research | 204 | 204 of 221 |
+| Linguistic Variation and Morphology | 8 | 8 of 221 |
+| Speech Recognition and Synthesis | 2 | 2 of 221 |
+| Language, Discourse, Communication Strategies | 2 | 2 of 221 |
+| Statistical Methods and Bayesian Inference | 1 | 1 of 221 |
+| Language Development and Disorders | 1 | 1 of 221 |
+| Hearing Impairment and Communication | 1 | 1 of 221 |
+| Spanish Linguistics and Language Studies | 1 | 1 of 221 |
+| Stuttering Research and Treatment | 1 | 1 of 221 |
 
 ### Orientation
 

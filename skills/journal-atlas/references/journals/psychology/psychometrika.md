@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 5 issues a year ([source](https://www.cambridge.org/core/journals/psychometrika/information/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 60 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S186480540,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call: the special section on AI and diagnostic statistical models closed (proposals by 31 October 2025, invited manuscripts by 1 April 2026) ([source](https://www.cambridge.org/core/journals/psychometrika/announcements/call-for-papers/special-section-on-leveraging-ai-to-empower-development-and-application-of-diagnostic-statistical-models), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S186480540), retrieved 2026-12-22): 4,237 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 302 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 277 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S186480540,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Psychometric Methodologies and Testing | 3333 |
-| Statistical Methods and Applications | 1360 |
-| Statistical Methods and Bayesian Inference | 1076 |
-| Educational Assessment and Pedagogy | 742 |
-| Psychological Testing and Assessment | 643 |
-| Advanced Statistical Methods and Models | 339 |
-| Probability and Statistical Research | 321 |
-| Statistical Distribution Estimation and Applications | 313 |
-| Reliability and Agreement in Measurement | 283 |
-| Statistical and numerical algorithms | 255 |
+| Psychometric Methodologies and Testing | 198 |
+| Statistical Methods and Bayesian Inference | 27 |
+| Statistical Methods and Applications | 9 |
+| Mental Health Research Topics | 9 |
+| Statistical Methods and Inference | 8 |
+| Advanced Causal Inference Techniques | 8 |
+| Bayesian Methods and Mixture Models | 5 |
+| Reliability and Agreement in Measurement | 5 |
+| Bayesian Modeling and Causal Inference | 4 |
+| Survey Sampling and Estimation Techniques | 4 |
 
 ### Orientation
 

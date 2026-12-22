@@ -61,7 +61,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 7 issues per year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=fwep20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 71 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S179028992,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Selected on a competitive basis; full proposals at least two years before the planned publication. The pages differ on the number: two or three per year ([source 1](https://www.tandfonline.com/journals/fwep20/special-issues); [source 2](https://www.tandfonline.com/action/authorSubmission?journalCode=fwep20&page=instructions), read 2026-12-22) |
 
 ---
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S179028992,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 354 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 304 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S179028992,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Electoral Systems and Political Participation | 134 |
+| European Union Policy and Governance | 66 |
+| Populism, Right-Wing Movements | 47 |
+| Social Policy and Reform Studies | 14 |
+| Migration, Refugees, and Integration | 11 |
+| Gender Politics and Representation | 10 |
+| Labor Movements and Unions | 6 |
+| Policy Transfer and Learning | 6 |
+| Political Systems and Governance | 5 |
+| Political Theory and Democracy | 5 |
 
 ### Orientation
 

@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Continuous ([source](https://bmjopen.bmj.com/pages/about), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 4458 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Supplements are listed as an article type ([source](https://bmjopen.bmj.com/pages/authors), read 2026-12-22) |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S79054089), retrieved 2026-12-22): 47,330 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S79054089,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 22292.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Health Policy Implementation Science | 2359 |
-| Health Systems, Economic Evaluations, Quality of Life | 1421 |
-| Musculoskeletal pain and rehabilitation | 1281 |
-| Global Maternal and Child Health | 1277 |
-| Physical Activity and Health | 1247 |
-| HIV/AIDS Research and Interventions | 1085 |
-| Patient-Provider Communication in Healthcare | 1064 |
-| Substance Abuse Treatment and Outcomes | 1040 |
-| Primary Care and Health Outcomes | 1031 |
-| Mental Health Treatment and Access | 1027 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Health Policy Implementation Science | 353 | 353 of 22292 |
+| COVID-19 and Mental Health | 308 | 308 of 22292 |
+| COVID-19 Clinical Research Studies | 294 | 294 of 22292 |
+| Global Maternal and Child Health | 287 | 287 of 22292 |
+| HIV/AIDS Research and Interventions | 278 | 278 of 22292 |
+| Musculoskeletal pain and rehabilitation | 245 | 245 of 22292 |
+| Smoking Behavior and Cessation | 239 | 239 of 22292 |
+| Dementia and Cognitive Impairment Research | 235 | 235 of 22292 |
+| Palliative Care and End-of-Life Issues | 224 | 224 of 22292 |
+| Vaccine Coverage and Hesitancy | 223 | 223 of 22292 |
 
 ### Orientation
 

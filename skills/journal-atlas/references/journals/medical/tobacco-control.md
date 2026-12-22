@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Every two months ([source](https://tobaccocontrol.bmj.com/pages/about), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 190 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Supplements by proposal ([source](https://tobaccocontrol.bmj.com/pages/authors), read 2026-12-22) |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S149729710), retrieved 2026-12-22): 5,524 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S149729710,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 951.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Smoking Behavior and Cessation | 5368 |
-| Global Public Health Policies and Epidemiology | 4064 |
-| Substance Abuse Treatment and Outcomes | 1084 |
-| Public Health Policies and Education | 1039 |
-| Global Cancer Incidence and Screening | 277 |
-| Pharmaceutical industry and healthcare | 243 |
-| Behavioral Health and Interventions | 211 |
-| Economic and Fiscal Studies | 207 |
-| Chronic Obstructive Pulmonary Disease (COPD) Research | 175 |
-| School Health and Nursing Education | 171 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Smoking Behavior and Cessation | 831 | 831 of 951 |
+| Global Public Health Policies and Epidemiology | 101 | 101 of 951 |
+| Indigenous Health, Education, and Rights | 2 | 2 of 951 |
+| Taxation and Compliance Studies | 2 | 2 of 951 |
+| Pharmaceutical industry and healthcare | 2 | 2 of 951 |
+| Head and Neck Cancer Studies | 1 | 1 of 951 |
+| Environmental Toxicology and Ecotoxicology | 1 | 1 of 951 |
+| Global Cancer Incidence and Screening | 1 | 1 of 951 |
+| Microplastics and Plastic Pollution | 1 | 1 of 951 |
+| Economic and Environmental Valuation | 1 | 1 of 951 |
 
 ### Orientation
 

@@ -56,7 +56,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 11 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S161980722,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -120,13 +120,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S161980722,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 56 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 46 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S161980722,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Financial Markets and Investment Strategies | 11 |
+| Corporate Social Responsibility Reporting | 7 |
+| Banking stability, regulation, efficiency | 6 |
+| Corporate Finance and Governance | 5 |
+| Insurance and Financial Risk Management | 5 |
+| Auditing, Earnings Management, Governance | 4 |
+| Efficiency Analysis Using DEA | 2 |
+| Stock Market Forecasting Methods | 2 |
+| Credit Risk and Financial Regulations | 2 |
+| Corporate Taxation and Avoidance | 2 |
 
 ### Orientation
 

@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S117021518,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 279.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 1020 |
-| Behavioral and Psychological Studies | 695 |
-| Child and Adolescent Psychosocial and Emotional Development | 666 |
-| Obsessive-Compulsive Spectrum Disorders | 407 |
-| Psychotherapy Techniques and Applications | 314 |
-| Autism Spectrum Disorder Research | 294 |
-| Personality Disorders and Psychopathology | 248 |
-| Diverse Scientific and Economic Studies | 235 |
-| Human auditory perception and evaluation | 221 |
-| Psychosomatic Disorders and Their Treatments | 205 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 78 | 78 of 279 |
+| Obsessive-Compulsive Spectrum Disorders | 34 | 34 of 279 |
+| Posttraumatic Stress Disorder Research | 30 | 30 of 279 |
+| Schizophrenia research and treatment | 16 | 16 of 279 |
+| Eating Disorders and Behaviors | 11 | 11 of 279 |
+| Memory and Neural Mechanisms | 8 | 8 of 279 |
+| Virtual Reality Applications and Impacts | 8 | 8 of 279 |
+| Psychotherapy Techniques and Applications | 7 | 7 of 279 |
+| Neural and Behavioral Psychology Studies | 6 | 6 of 279 |
+| Personality Disorders and Psychopathology | 5 | 5 of 279 |
 
 ### Orientation
 

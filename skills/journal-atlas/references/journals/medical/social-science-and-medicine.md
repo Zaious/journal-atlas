@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 801 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, usually guest edited after a proposal; the Editor in Chief handles the peer review. One open call, on prevention, closes on 01 March 2027 ([source 1](https://www.sciencedirect.com/journal/social-science-and-medicine/publish/guide-for-authors); [source 2](https://www.sciencedirect.com/journal/social-science-and-medicine/about/call-for-papers), read 2026-12-22) |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S106822843), retrieved 2026-12-22): 23,751 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S106822843,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 4004.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Health disparities and outcomes | 3587 |
-| Public Health and Social Inequalities | 1455 |
-| Healthcare Systems and Reforms | 1275 |
-| Healthcare Policy and Management | 1100 |
-| Patient-Provider Communication in Healthcare | 1010 |
-| HIV/AIDS Research and Interventions | 951 |
-| Global Maternal and Child Health | 874 |
-| Ethics and bioethics in healthcare | 836 |
-| Gender, Health, and Social Inequality | 820 |
-| Mental Health Treatment and Access | 751 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Health disparities and outcomes | 233 | 233 of 4004 |
+| Vaccine Coverage and Hesitancy | 131 | 131 of 4004 |
+| LGBTQ Health, Identity, and Policy | 94 | 94 of 4004 |
+| Healthcare Systems and Reforms | 90 | 90 of 4004 |
+| Racial and Ethnic Identity Research | 77 | 77 of 4004 |
+| Migration, Health and Trauma | 72 | 72 of 4004 |
+| COVID-19 and Mental Health | 70 | 70 of 4004 |
+| Reproductive Health and Contraception | 62 | 62 of 4004 |
+| Health Systems, Economic Evaluations, Quality of Life | 60 | 60 of 4004 |
+| Patient-Provider Communication in Healthcare | 54 | 54 of 4004 |
 
 ### Orientation
 

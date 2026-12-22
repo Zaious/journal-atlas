@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 6 issues per year ([source](https://aaahq.org/Research/Journals/The-Accounting-Review), read 2026-12-22) |
-| **Articles per year (approx.)** | 112 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S160506855), read 2026-12-22) |
+| **Articles per year (approx.)** | 105 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)*: no call was found on the pages read ([source](https://aaahq.org/Research/Journals/The-Accounting-Review), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guide links to the submission site and announces no pause ([source](https://aaahq.org/Research/Journals/The-Accounting-Review/Guide-for-Authors), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S160506855,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S160506855,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 523.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Auditing, Earnings Management, Governance | 233 | 233 of 523 |
+| Corporate Finance and Governance | 50 | 50 of 523 |
+| Financial Markets and Investment Strategies | 39 | 39 of 523 |
+| Corporate Taxation and Avoidance | 31 | 31 of 523 |
+| Accounting and Organizational Management | 26 | 26 of 523 |
+| Banking stability, regulation, efficiency | 17 | 17 of 523 |
+| Corporate Social Responsibility Reporting | 10 | 10 of 523 |
+| Credit Risk and Financial Regulations | 7 | 7 of 523 |
+| Experimental Behavioral Economics Studies | 5 | 5 of 523 |
+| Gender Diversity and Inequality | 5 | 5 of 523 |
 
 ### Orientation
 

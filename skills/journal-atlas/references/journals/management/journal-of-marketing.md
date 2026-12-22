@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 66 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S142990027), read 2026-12-22) |
+| **Articles per year (approx.)** | 52 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, special issue articles are an article type ([source](https://journals.sagepub.com/author-instructions/jmx), read 2026-12-22); no open call with a date was found on the home page ([source](https://journals.sagepub.com/home/jmx), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/jmx), read 2026-12-22) |
 
@@ -128,13 +128,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S142990027,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S142990027,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 262.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Digital Marketing and Social Media | 41 | 41 of 262 |
+| Consumer Behavior in Brand Consumption and Identification | 24 | 24 of 262 |
+| Consumer Market Behavior and Pricing | 24 | 24 of 262 |
+| Decision-Making and Behavioral Economics | 9 | 9 of 262 |
+| Customer Service Quality and Loyalty | 8 | 8 of 262 |
+| AI in Service Interactions | 7 | 7 of 262 |
+| Digital Platforms and Economics | 6 | 6 of 262 |
+| Consumer Retail Behavior Studies | 6 | 6 of 262 |
+| Nonprofit Sector and Volunteering | 5 | 5 of 262 |
+| Marketing and Advertising Strategies | 5 | 5 of 262 |
 
 ### Orientation
 

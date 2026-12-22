@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 8 issues a year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=pcem20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 127 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S150535073,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call found on the journal's special-issues page; the publisher's list of calls cannot be searched by journal, so not fully verified ([source](https://www.tandfonline.com/journals/pcem20/special-issues), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S150535073), retrieved 2026-12-22): 3,397 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 633 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 358 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S150535073,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 1077 |
-| Neural and Behavioral Psychology Studies | 1048 |
-| Emotions and Moral Behavior | 676 |
-| Face Recognition and Perception | 510 |
-| Memory Processes and Influences | 501 |
-| Social and Intergroup Psychology | 314 |
-| Child and Adolescent Psychosocial and Emotional Development | 297 |
-| Memory and Neural Mechanisms | 235 |
-| Identity, Memory, and Therapy | 234 |
-| Decision-Making and Behavioral Economics | 204 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 67 |
+| Neural and Behavioral Psychology Studies | 63 |
+| Face Recognition and Perception | 58 |
+| Memory Processes and Influences | 57 |
+| Emotions and Moral Behavior | 27 |
+| Decision-Making and Behavioral Economics | 26 |
+| Social and Intergroup Psychology | 19 |
+| Psychology of Moral and Emotional Judgment | 15 |
+| Child and Adolescent Psychosocial and Emotional Development | 13 |
+| Psychological Well-being and Life Satisfaction | 13 |
 
 ### Orientation
 

@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 24 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S99767407,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S99767407,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 119 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 90 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S99767407,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| International Relations and Foreign Policy | 36 |
+| Nuclear Issues and Defense | 15 |
+| Political Conflict and Governance | 12 |
+| European and Russian Geopolitical Military Strategies | 7 |
+| Maritime Security and History | 6 |
+| COVID-19, Geopolitics, Technology, Migration | 4 |
+| Terrorism, Counterterrorism, and Political Violence | 3 |
+| Military Command and Control and Network-Centric Warfare | 3 |
+| World Wars: History, Literature, and Impact | 2 |
+| Cybersecurity and Cyber Warfare Studies | 2 |
 
 ### Orientation
 

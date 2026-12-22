@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S61703936,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 408.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Reading and Literacy Development | 1183 |
-| Education, Achievement, and Giftedness | 820 |
-| Education and Critical Thinking Development | 819 |
-| Early Childhood Education and Development | 812 |
-| Cognitive and developmental aspects of mathematical skills | 792 |
-| Educational and Psychological Assessments | 695 |
-| Innovative Teaching and Learning Methods | 676 |
-| Educational Strategies and Epistemologies | 566 |
-| Visual and Cognitive Learning Processes | 499 |
-| Cognitive Abilities and Testing | 471 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Achievement, and Giftedness | 84 | 84 of 408 |
+| Cognitive and developmental aspects of mathematical skills | 56 | 56 of 408 |
+| Reading and Literacy Development | 55 | 55 of 408 |
+| Visual and Cognitive Learning Processes | 18 | 18 of 408 |
+| Memory Processes and Influences | 15 | 15 of 408 |
+| Innovative Teaching and Learning Methods | 12 | 12 of 408 |
+| Writing and Handwriting Education | 11 | 11 of 408 |
+| Early Childhood Education and Development | 9 | 9 of 408 |
+| Science Education and Pedagogy | 8 | 8 of 408 |
+| Child and Adolescent Psychosocial and Emotional Development | 7 | 7 of 408 |
 
 ### Orientation
 
@@ -276,5 +274,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit filled; word limit filled. | @Zaious (AI-assisted) |

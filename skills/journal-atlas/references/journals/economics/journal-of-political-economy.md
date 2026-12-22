@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 12 issues per year ([source](https://www.journals.uchicago.edu/journals/jpe/about), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 108 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S95323914,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call listed; the page announces a forthcoming issue on child development with its papers already accepted ([source](https://www.journals.uchicago.edu/journals/jpe/special-issue), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S95323914,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 538 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 177 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S95323914,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Game Theory and Applications | 29 |
+| Monetary Policy and Economic Impact | 21 |
+| Labor market dynamics and wage inequality | 19 |
+| Global trade and economics | 17 |
+| Auction Theory and Applications | 17 |
+| Experimental Behavioral Economics Studies | 16 |
+| Economic theories and models | 16 |
+| Banking stability, regulation, efficiency | 14 |
+| Decision-Making and Behavioral Economics | 14 |
+| Merger and Competition Analysis | 14 |
 
 ### Orientation
 

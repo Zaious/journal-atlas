@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 35 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S103253184), read 2026-12-22) |
+| **Articles per year (approx.)** | 22 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call is shown on the home page or in the instructions ([source 1](https://academic.oup.com/ct); [source 2](https://academic.oup.com/ct/pages/general_instructions), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the instructions link to the submission site and announce no pause ([source](https://academic.oup.com/ct/pages/general_instructions), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S103253184,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S103253184,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 112.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 17 | 17 of 112 |
+| Misinformation and Its Impacts | 14 | 14 of 112 |
+| Social Media and Politics | 10 | 10 of 112 |
+| Interpersonal and Organizational Communication | 9 | 9 of 112 |
+| Mediatization and Communication for Social Change | 6 | 6 of 112 |
+| Rhetoric and Communication Studies | 4 | 4 of 112 |
+| Decolonial Thought and Epistemologies | 4 | 4 of 112 |
+| Impact of Technology on Adolescents | 3 | 3 of 112 |
+| Media and Digital Communication | 3 | 3 of 112 |
+| Attachment and Relationship Dynamics | 2 | 2 of 112 |
 
 ### Orientation
 

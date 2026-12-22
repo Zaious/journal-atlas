@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 15 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S133599136), read 2026-12-22) |
+| **Articles per year (approx.)** | 20 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, called Feature Topics; the last deadline shown, 15 February 2026, has passed ([source](https://journals.sagepub.com/page/orm/featured-topics), read 2026-12-22) |
 | **Taking submissions now?** | Yes, but nothing is processed from 23 December 2026 to 8 January 2027; papers sent in that time wait in order of arrival ([source](https://journals.sagepub.com/author-instructions/orm), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S133599136,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S133599136,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 99.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Psychometric Methodologies and Testing | 22 | 22 of 99 |
+| Computational and Text Analysis Methods | 12 | 12 of 99 |
+| Qualitative Research Methods and Applications | 9 | 9 of 99 |
+| Advanced Causal Inference Techniques | 7 | 7 of 99 |
+| Meta-analysis and systematic reviews | 6 | 6 of 99 |
+| Team Dynamics and Performance | 5 | 5 of 99 |
+| Survey Methodology and Nonresponse | 5 | 5 of 99 |
+| Business Strategies and Management Research | 5 | 5 of 99 |
+| Statistical Methods and Bayesian Inference | 4 | 4 of 99 |
+| Complex Network Analysis Techniques | 3 | 3 of 99 |
 
 ### Orientation
 

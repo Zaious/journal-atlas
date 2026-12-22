@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 14 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S146447972), read 2026-12-22) |
+| **Articles per year (approx.)** | 17 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 | **Taking submissions now?** | Yes: the instructions link to the submission site and announce no pause ([source](https://academic.oup.com/jos/pages/general_instructions), read 2026-12-22) |
 
@@ -126,13 +126,17 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S146447972,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S146447972,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 84.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Syntax, Semantics, Linguistic Variation | 79 | 79 of 84 |
+| Language Development and Disorders | 2 | 2 of 84 |
+| Language, Metaphor, and Cognition | 1 | 1 of 84 |
+| Narrative Theory and Analysis | 1 | 1 of 84 |
+| Categorization, perception, and language | 1 | 1 of 84 |
 
 ### Orientation
 

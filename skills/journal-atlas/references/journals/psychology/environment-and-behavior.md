@@ -116,24 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S136896044,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 119.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Urban Green Space and Health | 506 |
-| Pro-Environmental Behavior and Attitudes | 501 |
-| Place Attachment and Urban Studies | 271 |
-| Urban Transport and Accessibility | 181 |
-| Climate Change Communication and Perception | 172 |
-| Environmental Sustainability in Business | 154 |
-| Behavioral Health and Interventions | 150 |
-| Spatial Cognition and Navigation | 141 |
-| Noise Effects and Management | 131 |
-| Educational Environments and Student Outcomes | 114 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Pro-Environmental Behavior and Attitudes | 32 | 32 of 119 |
+| Urban Green Space and Health | 22 | 22 of 119 |
+| Climate Change Communication and Perception | 8 | 8 of 119 |
+| Facilities and Workplace Management | 5 | 5 of 119 |
+| Urban Transport and Accessibility | 4 | 4 of 119 |
+| Place Attachment and Urban Studies | 4 | 4 of 119 |
+| Crime Patterns and Interventions | 3 | 3 of 119 |
+| Disaster Management and Resilience | 3 | 3 of 119 |
+| Decision-Making and Behavioral Economics | 2 | 2 of 119 |
+| Innovative Human-Technology Interaction | 2 | 2 of 119 |
 
 ### Orientation
 
@@ -261,5 +259,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170. | @Zaious (AI-assisted) |

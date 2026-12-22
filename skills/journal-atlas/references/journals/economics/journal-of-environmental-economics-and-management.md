@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 110 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S200872515,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call listed: the address for calls leads to the journal home page, which shows none ([source](https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management/about/call-for-papers), read 2026-12-22) |
 
 ---
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S200872515,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 551 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 297 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S200872515,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Climate Change Policy and Economics | 96 |
+| Air Quality and Health Impacts | 52 |
+| Energy, Environment, Economic Growth | 24 |
+| Economic and Environmental Valuation | 24 |
+| Energy, Environment, and Transportation Policies | 21 |
+| Conservation, Biodiversity, and Resource Management | 17 |
+| Housing Market and Economics | 17 |
+| Pro-Environmental Behavior and Attitudes | 17 |
+| Water resources management and optimization | 16 |
+| Experimental Behavioral Economics Studies | 13 |
 
 ### Orientation
 

@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 6 issues a year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=hssr20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 27 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S128978809,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call found on the journal's special-issues page; the publisher's list of calls cannot be searched by journal, so not fully verified ([source](https://www.tandfonline.com/journals/hssr20/special-issues), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S128978809), retrieved 2026-12-22): 800 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 134 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 132 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S128978809,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Reading and Literacy Development | 765 |
-| Language Development and Disorders | 432 |
-| Second Language Acquisition and Learning | 342 |
-| Neurobiology of Language and Bilingualism | 117 |
-| Developmental and Educational Neuropsychology | 93 |
-| Literacy and Educational Practices | 89 |
-| Early Childhood Education and Development | 68 |
-| Writing and Handwriting Education | 56 |
-| Phonetics and Phonology Research | 42 |
-| Behavioral and Psychological Studies | 31 |
+| Reading and Literacy Development | 116 |
+| Writing and Handwriting Education | 4 |
+| Education, Achievement, and Giftedness | 2 |
+| Language Development and Disorders | 2 |
+| Hearing Impairment and Communication | 2 |
+| Text Readability and Simplification | 2 |
+| EFL/ESL Teaching and Learning | 1 |
+| Neurobiology of Language and Bilingualism | 1 |
+| Tactile and Sensory Interactions | 1 |
+| Second Language Acquisition and Learning | 1 |
 
 ### Orientation
 

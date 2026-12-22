@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 122 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S46576051), read 2026-12-22) |
+| **Articles per year (approx.)** | 110 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No call open to new authors: the deadlines shown have passed. The latest, Algorithmic Sociality, closed for abstracts on 1 October 2026, with full manuscripts due 15 March 2027 ([source 1](https://journals.sagepub.com/home/con); [source 2](https://journals.sagepub.com/page/con/call-for-papers/algorithmic-sociality), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/CON), read 2026-12-22) |
 
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S46576051,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S46576051,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 551.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Digital Games and Media | 54 | 54 of 551 |
+| Media and Digital Communication | 30 | 30 of 551 |
+| Gender, Feminism, and Media | 27 | 27 of 551 |
+| Misinformation and Its Impacts | 22 | 22 of 551 |
+| Social Media and Politics | 18 | 18 of 551 |
+| Digital Economy and Work Transformation | 18 | 18 of 551 |
+| Virtual Reality Applications and Impacts | 17 | 17 of 551 |
+| Cybernetics and Technology in Society | 16 | 16 of 551 |
+| Streaming Video, Pay-TV and OTT Media Services | 16 | 16 of 551 |
+| Art, Technology, and Culture | 15 | 15 of 551 |
 
 ### Orientation
 

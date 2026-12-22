@@ -125,24 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis, retrieved 2026-05 (not refreshed: OpenAlex returned HTTP 429 on 2026-11-23). **Reading caution:** these are OpenAlex topic-assignment counts, and a work can carry several topics, so the numbers are not article counts; the window is not stated in the earlier entry. Use them as a relative ranking only. For scale, Crossref lists 291 articles for 2021 to 2026-11-23 (https://api.crossref.org/journals/0732-118X/works?filter=from-pub-date:2021-01-01 ).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S158706580,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 216.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | OpenAlex topic-assignment count |
-|-------|--------------|
-| Academic and Historical Perspectives in Psychology | 161 |
-| Social Representations and Identity | 151 |
-| Child and Animal Learning Development | 146 |
-| Human auditory perception and evaluation | 122 |
-| Diverse Scientific and Economic Studies | 118 |
-| Educational Robotics and Engineering | 109 |
-| Action Observation and Synchronization | 96 |
-| Embodied and Extended Cognition | 90 |
-| Philosophy of Biology and Scientific Explanation | 76 |
-| Cultural Differences and Values | 76 |
-
-*(Top 10 shown. The earlier note about "33+ articles on self-state / dialogical self / process research themes" was not reproduced by the Crossref counts of this pass: "dialogical" appears in 1 of 291 titles plus available abstracts.)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Social and Intergroup Psychology | 9 | 9 of 216 |
+| Memory Processes and Influences | 8 | 8 of 216 |
+| Embodied and Extended Cognition | 8 | 8 of 216 |
+| Philosophy and Theoretical Science | 7 | 7 of 216 |
+| Grit, Self-Efficacy, and Motivation | 7 | 7 of 216 |
+| Psychological Well-being and Life Satisfaction | 6 | 6 of 216 |
+| Racial and Ethnic Identity Research | 6 | 6 of 216 |
+| Sport Psychology and Performance | 5 | 5 of 216 |
+| Resilience and Mental Health | 5 | 5 of 216 |
+| Psychology of Moral and Emotional Judgment | 5 | 5 of 216 |
 
 ### Orientation
 

@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S135831435,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 300.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Counseling Practices and Supervision | 2048 |
-| Psychotherapy Techniques and Applications | 1174 |
-| Child and Adolescent Psychosocial and Emotional Development | 714 |
-| Career Development and Diversity | 606 |
-| Attachment and Relationship Dynamics | 488 |
-| Counseling, Therapy, and Family Dynamics | 483 |
-| Child Therapy and Development | 353 |
-| Educational and Psychological Assessments | 307 |
-| Resilience and Mental Health | 257 |
-| Racial and Ethnic Identity Research | 253 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychotherapy Techniques and Applications | 73 | 73 of 300 |
+| LGBTQ Health, Identity, and Policy | 37 | 37 of 300 |
+| Racial and Ethnic Identity Research | 36 | 36 of 300 |
+| Counseling Practices and Supervision | 31 | 31 of 300 |
+| Career Development and Diversity | 16 | 16 of 300 |
+| Mental Health Treatment and Access | 8 | 8 of 300 |
+| Mindfulness and Compassion Interventions | 6 | 6 of 300 |
+| Perfectionism, Procrastination, Anxiety Studies | 6 | 6 of 300 |
+| Indigenous Health, Education, and Rights | 5 | 5 of 300 |
+| Psychometric Methodologies and Testing | 5 | 5 of 300 |
 
 ### Orientation
 
@@ -271,5 +269,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |

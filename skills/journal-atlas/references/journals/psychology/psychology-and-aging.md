@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S55618883,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 351.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Aging and Gerontology Research | 1324 |
-| Memory Processes and Influences | 605 |
-| Neural and Behavioral Psychology Studies | 492 |
-| Psychological Well-being and Life Satisfaction | 487 |
-| Health disparities and outcomes | 473 |
-| Identity, Memory, and Therapy | 374 |
-| Dementia and Cognitive Impairment Research | 345 |
-| Health and Well-being Studies | 335 |
-| Cognitive Abilities and Testing | 332 |
-| Cognitive Functions and Memory | 285 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Aging and Gerontology Research | 111 | 111 of 351 |
+| Memory Processes and Influences | 40 | 40 of 351 |
+| Dementia and Cognitive Impairment Research | 19 | 19 of 351 |
+| Neural and Behavioral Psychology Studies | 13 | 13 of 351 |
+| Cognitive Abilities and Testing | 9 | 9 of 351 |
+| Cognitive Functions and Memory | 9 | 9 of 351 |
+| Neurobiology of Language and Bilingualism | 8 | 8 of 351 |
+| Reading and Literacy Development | 7 | 7 of 351 |
+| Retirement, Disability, and Employment | 7 | 7 of 351 |
+| Decision-Making and Behavioral Economics | 6 | 6 of 351 |
 
 ### Orientation
 
@@ -274,6 +272,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

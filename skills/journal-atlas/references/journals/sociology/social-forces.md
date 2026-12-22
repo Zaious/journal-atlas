@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Four issues per year, online ([source](https://academic.oup.com/sf/pages/General_Instructions), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 105 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S130611943,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S130611943,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 527 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 193 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S130611943,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Migration, Refugees, and Integration | 30 |
+| Urban, Neighborhood, and Segregation Studies | 27 |
+| Intergenerational and Educational Inequality Studies | 27 |
+| Labor market dynamics and wage inequality | 18 |
+| Criminal Justice and Corrections Analysis | 18 |
+| Family Dynamics and Relationships | 16 |
+| Migration and Labor Dynamics | 15 |
+| Religion and Society Interactions | 15 |
+| Gender, Labor, and Family Dynamics | 14 |
+| Work-Family Balance Challenges | 13 |
 
 ### Orientation
 

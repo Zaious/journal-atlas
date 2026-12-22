@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 378 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes: calls on early economic models, which closes on 01 April 2027, and on real-world data ([source](https://www.sciencedirect.com/journal/value-in-health/about/call-for-papers), read 2026-12-22) |
 
 ---
@@ -129,22 +129,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S678965), retrieved 2026-12-22): 82,754 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S678965,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1892.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Health Systems, Economic Evaluations, Quality of Life | 50075 |
-| Pharmaceutical Economics and Policy | 13036 |
-| Economic and Financial Impacts of Cancer | 7064 |
-| Healthcare Policy and Management | 5124 |
-| Economic and Environmental Valuation | 4999 |
-| Diabetes Treatment and Management | 3129 |
-| Delphi Technique in Research | 2953 |
-| Medication Adherence and Compliance | 2771 |
-| Statistical Methods in Clinical Trials | 2662 |
-| Healthcare Systems and Reforms | 2548 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Health Systems, Economic Evaluations, Quality of Life | 685 | 685 of 1892 |
+| Meta-analysis and systematic reviews | 139 | 139 of 1892 |
+| Pharmaceutical Economics and Policy | 73 | 73 of 1892 |
+| Economic and Financial Impacts of Cancer | 33 | 33 of 1892 |
+| Economic and Environmental Valuation | 31 | 31 of 1892 |
+| Statistical Methods in Clinical Trials | 23 | 23 of 1892 |
+| Cancer survivorship and care | 19 | 19 of 1892 |
+| Lung Cancer Treatments and Mutations | 18 | 18 of 1892 |
+| Diabetes Treatment and Management | 14 | 14 of 1892 |
+| COVID-19 Clinical Research Studies | 13 | 13 of 1892 |
 
 ### Orientation
 

@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=thpl20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 32 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call with a deadline was listed on the home page or the special issues page ([source 1](https://www.tandfonline.com/journals/thpl20); [source 2](https://www.tandfonline.com/journals/thpl20/special-issues), read 2026-12-22) |
 
 ---
@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S93117276), retrieved 2026-12-22): 1,207 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S93117276,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 160.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Logic, Reasoning, and Knowledge | 588 |
-| History and Theory of Mathematics | 565 |
-| Logic and Philosophy of Science | 517 |
-| Classical Philosophy and Thought | 235 |
-| Philosophy and Theoretical Science | 157 |
-| Epistemology, Ethics, and Metaphysics | 135 |
-| Advanced Algebra and Logic | 134 |
-| Medieval Philosophy and Theology | 128 |
-| Advanced Topology and Set Theory | 86 |
-| Medieval and Classical Philosophy | 70 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| History and Theory of Mathematics | 42 | 42 of 160 |
+| Logic, Reasoning, and Knowledge | 22 | 22 of 160 |
+| Classical Philosophy and Thought | 20 | 20 of 160 |
+| Medieval and Classical Philosophy | 12 | 12 of 160 |
+| Logic and Philosophy of Science | 10 | 10 of 160 |
+| Advanced Algebra and Logic | 7 | 7 of 160 |
+| Wittgensteinian philosophy and applications | 7 | 7 of 160 |
+| Medieval Philosophy and Theology | 7 | 7 of 160 |
+| Nietzsche, Schopenhauer, and Hegel | 6 | 6 of 160 |
+| Pragmatism in Philosophy and Education | 4 | 4 of 160 |
 
 ### Orientation
 

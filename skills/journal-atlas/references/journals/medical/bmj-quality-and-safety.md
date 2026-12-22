@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Monthly ([source](https://qualitysafety.bmj.com/pages/about), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 75 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Supplements by proposal ([source](https://qualitysafety.bmj.com/pages/authors), read 2026-12-22) |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S152101599), retrieved 2026-12-22): 4,872 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S152101599,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 377.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Patient Safety and Medication Errors | 1901 |
-| Healthcare Quality and Management | 1767 |
-| Hospital Admissions and Outcomes | 591 |
-| Health Policy Implementation Science | 580 |
-| Clinical practice guidelines implementation | 539 |
-| Primary Care and Health Outcomes | 457 |
-| Clinical Reasoning and Diagnostic Skills | 378 |
-| Patient Satisfaction in Healthcare | 372 |
-| Health Sciences Research and Education | 292 |
-| Electronic Health Records Systems | 277 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Patient Safety and Medication Errors | 74 | 74 of 377 |
+| Healthcare Quality and Management | 30 | 30 of 377 |
+| Health Policy Implementation Science | 29 | 29 of 377 |
+| Clinical Reasoning and Diagnostic Skills | 21 | 21 of 377 |
+| Healthcare cost, quality, practices | 17 | 17 of 377 |
+| Pharmaceutical Practices and Patient Outcomes | 14 | 14 of 377 |
+| Artificial Intelligence in Healthcare and Education | 9 | 9 of 377 |
+| Opioid Use Disorder Treatment | 8 | 8 of 377 |
+| Antibiotic Use and Resistance | 8 | 8 of 377 |
+| Electronic Health Records Systems | 7 | 7 of 377 |
 
 ### Orientation
 

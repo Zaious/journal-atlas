@@ -122,13 +122,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4306554107,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 101 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 76 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306554107,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Chinese history and philosophy | 48 |
+| Syntax, Semantics, Linguistic Variation | 7 |
+| Classical Studies and Philology | 4 |
+| History of Medicine Studies | 3 |
+| Poetry Analysis and Criticism | 3 |
+| Linguistics and language evolution | 3 |
+| Indian and Buddhist Studies | 2 |
+| Phenomenology and Existential Philosophy | 2 |
+| Linguistic Variation and Morphology | 2 |
+| Travel Writing and Literature | 2 |
 
 ### Orientation
 

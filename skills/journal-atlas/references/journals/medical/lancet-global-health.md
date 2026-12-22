@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 314 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Series and Commissions, chosen or commissioned by the editors; no supplements ([source](https://www.thelancet.com/pb/assets/raw/Lancet/authors/tlgh-info-for-authors-1787150929430.pdf), read 2026-12-22) |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S4210176958), retrieved 2026-12-22): 4,934 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210176958,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1569.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Global Maternal and Child Health | 725 |
-| Child Nutrition and Water Access | 391 |
-| HIV/AIDS Research and Interventions | 367 |
-| Healthcare Systems and Reforms | 325 |
-| Global Health and Surgery | 309 |
-| Tuberculosis Research and Epidemiology | 260 |
-| Maternal and Neonatal Healthcare | 216 |
-| Health Systems, Economic Evaluations, Quality of Life | 201 |
-| Vaccine Coverage and Hesitancy | 188 |
-| Global Public Health Policies and Epidemiology | 172 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Tuberculosis Research and Epidemiology | 101 | 101 of 1569 |
+| Global Maternal and Child Health | 67 | 67 of 1569 |
+| HIV/AIDS Research and Interventions | 65 | 65 of 1569 |
+| Malaria Research and Control | 53 | 53 of 1569 |
+| Healthcare Systems and Reforms | 47 | 47 of 1569 |
+| Global Health and Surgery | 37 | 37 of 1569 |
+| Child Nutrition and Water Access | 30 | 30 of 1569 |
+| Cervical Cancer and HPV Research | 28 | 28 of 1569 |
+| Vaccine Coverage and Hesitancy | 25 | 25 of 1569 |
+| SARS-CoV-2 and COVID-19 Research | 24 | 24 of 1569 |
 
 ### Orientation
 

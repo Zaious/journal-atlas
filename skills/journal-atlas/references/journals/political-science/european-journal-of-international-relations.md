@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 46 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S40975480,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | The guidelines say the journal is not currently open to special issues ([source](https://journals.sagepub.com/author-instructions/EJT), read 2026-12-22), while its home page still invites proposals for one on history and theory in the study of international relations, with no date ([source](https://journals.sagepub.com/home/EJT), read 2026-12-22) |
 
 ---
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S40975480,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 228 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 139 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S40975480,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| International Relations and Foreign Policy | 80 |
+| Political Science Research and Education | 15 |
+| Political Conflict and Governance | 14 |
+| Peacebuilding and International Security | 6 |
+| Terrorism, Counterterrorism, and Political Violence | 5 |
+| Global Security and Public Health | 5 |
+| Gender, Security, and Conflict | 4 |
+| War, Ethics, and Justification | 4 |
+| Migration, Refugees, and Integration | 3 |
+| European Union Policy and Governance | 3 |
 
 ### Orientation
 

@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 4 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Open to proposals, with an abstract of about 500 words for each paper ([source](https://journalofsocialontology.org/index.php/jso/about/submissions), read 2026-12-22) |
 
 ---
@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S2737566693), retrieved 2026-12-22): 231 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2737566693,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 19.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Critical Realism in Sociology | 87 |
-| Philosophical Ethics and Theory | 76 |
-| Epistemology, Ethics, and Metaphysics | 65 |
-| Philosophy and Theoretical Science | 52 |
-| Philosophy of Biology and Scientific Explanation | 32 |
-| Feminist Epistemology and Gender Studies | 27 |
-| Political Philosophy and Ethics | 25 |
-| Free Will and Agency | 17 |
-| Gender and Feminist Studies | 16 |
-| Economic Theory and Institutions | 14 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 2 | 2 of 19 |
+| Gender and Feminist Studies | 2 | 2 of 19 |
+| Feminist Epistemology and Gender Studies | 2 | 2 of 19 |
+| Philosophy and Theoretical Science | 1 | 1 of 19 |
+| Posthumanist Ethics and Activism | 1 | 1 of 19 |
+| Economic Theory and Institutions | 1 | 1 of 19 |
+| Judicial and Constitutional Studies | 1 | 1 of 19 |
+| Comparative constitutional jurisprudence studies | 1 | 1 of 19 |
+| Categorization, perception, and language | 1 | 1 of 19 |
+| Medieval Philosophy and Theology | 1 | 1 of 19 |
 
 ### Orientation
 

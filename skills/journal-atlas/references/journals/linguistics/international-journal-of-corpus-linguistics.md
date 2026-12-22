@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year ([source](https://benjamins.com/catalog/ijcl), read 2026-12-22) |
-| **Articles per year (approx.)** | 30 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S126481815), read 2026-12-22) |
+| **Articles per year (approx.)** | 21 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Special issues appear; no open call was found ([source](https://benjamins.com/catalog/ijcl), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the pages link to online submission and announce no pause ([source](https://benjamins.com/catalog/ijcl), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S126481815,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S126481815,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 105.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Discourse Analysis in Language Studies | 23 | 23 of 105 |
+| Syntax, Semantics, Linguistic Variation | 14 | 14 of 105 |
+| Second Language Acquisition and Learning | 11 | 11 of 105 |
+| Discourse Analysis and Cultural Communication | 8 | 8 of 105 |
+| Natural Language Processing Techniques | 7 | 7 of 105 |
+| Lexicography and Language Studies | 5 | 5 of 105 |
+| Linguistics, Language Diversity, and Identity | 4 | 4 of 105 |
+| Linguistic Studies and Language Acquisition | 3 | 3 of 105 |
+| Translation Studies and Practices | 2 | 2 of 105 |
+| Language, Metaphor, and Cognition | 2 | 2 of 105 |
 
 ### Orientation
 

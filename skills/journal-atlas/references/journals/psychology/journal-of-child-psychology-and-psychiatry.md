@@ -120,24 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S177929781,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 685.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 2367 |
-| Autism Spectrum Disorder Research | 1099 |
-| Attention Deficit Hyperactivity Disorder | 968 |
-| Family and Disability Support Research | 598 |
-| Early Childhood Education and Development | 566 |
-| Child Abuse and Trauma | 520 |
-| Behavioral and Psychological Studies | 368 |
-| Cognitive Abilities and Testing | 352 |
-| Language Development and Disorders | 334 |
-| Maternal Mental Health During Pregnancy and Postpartum | 333 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Child and Adolescent Psychosocial and Emotional Development | 120 | 120 of 685 |
+| Autism Spectrum Disorder Research | 89 | 89 of 685 |
+| Attention Deficit Hyperactivity Disorder | 67 | 67 of 685 |
+| Suicide and Self-Harm Studies | 32 | 32 of 685 |
+| Child Abuse and Trauma | 32 | 32 of 685 |
+| Sleep and related disorders | 24 | 24 of 685 |
+| Genetic Associations and Epidemiology | 17 | 17 of 685 |
+| Eating Disorders and Behaviors | 17 | 17 of 685 |
+| Maternal Mental Health During Pregnancy and Postpartum | 16 | 16 of 685 |
+| Psychopathy, Forensic Psychiatry, Sexual Offending | 12 | 12 of 685 |
 
 ### Orientation
 
@@ -288,6 +286,6 @@
 | 2026-05-16 | Soft Metadata filled at Tier 2 — evidence adapted from internal evidence aggregation (community-source review 2026-05) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: submission language added; word limit: two live author pages disagree, both now given. | @Zaious (AI-assisted) |

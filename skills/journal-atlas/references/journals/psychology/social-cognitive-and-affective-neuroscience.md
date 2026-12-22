@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S107213193,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 488.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Neural and Behavioral Psychology Studies | 846 |
-| Functional Brain Connectivity Studies | 451 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 392 |
-| Face Recognition and Perception | 373 |
-| Action Observation and Synchronization | 328 |
-| Psychology of Moral and Emotional Judgment | 291 |
-| Neuroendocrine regulation and behavior | 237 |
-| Mental Health Research Topics | 207 |
-| Memory and Neural Mechanisms | 192 |
-| Neural dynamics and brain function | 188 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Action Observation and Synchronization | 81 | 81 of 488 |
+| Neural and Behavioral Psychology Studies | 72 | 72 of 488 |
+| Functional Brain Connectivity Studies | 47 | 47 of 488 |
+| Face Recognition and Perception | 44 | 44 of 488 |
+| Neuroendocrine regulation and behavior | 15 | 15 of 488 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 11 | 11 of 488 |
+| Memory and Neural Mechanisms | 9 | 9 of 488 |
+| Neurobiology of Language and Bilingualism | 9 | 9 of 488 |
+| Experimental Behavioral Economics Studies | 9 | 9 of 488 |
+| Tactile and Sensory Interactions | 8 | 8 of 488 |
 
 ### Orientation
 
@@ -266,6 +264,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); contradiction inside the entry settled. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; contradiction inside the entry settled. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 2,610; open access model worded as "Full OA"; preprint rule sourced. | @Zaious (AI-assisted) |

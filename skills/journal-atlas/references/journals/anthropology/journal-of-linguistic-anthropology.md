@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Three issues a year: May, August and December ([source](https://www.linguisticanthropology.org/journal/), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 25 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S161848700,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No special issue proposals are accepted for 2026; virtual issues of at least 6 published articles can be proposed ([source](https://anthrosource.onlinelibrary.wiley.com/hub/journal/15481395/about/author-guidelines), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S161848700,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 127 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 84 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S161848700,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Linguistic and Sociocultural Studies | 24 |
+| Language, Discourse, Communication Strategies | 23 |
+| Cultural and political discourse analysis | 10 |
+| Multilingual Education and Policy | 7 |
+| Language and Culture | 6 |
+| Linguistic Variation and Morphology | 4 |
+| Digital Communication and Language | 3 |
+| Decolonial Thought and Epistemologies | 3 |
+| Anthropological Studies and Insights | 2 |
+| Ethics and Social Impacts of AI | 2 |
 
 ### Orientation
 

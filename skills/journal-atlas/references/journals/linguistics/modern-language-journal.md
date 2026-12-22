@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Four regular issues per volume, and a supplementary issue usually in January ([source](https://onlinelibrary.wiley.com/page/journal/15404781/homepage/productinformation.html), read 2026-12-22); online-only from the 2027 volume ([source](https://onlinelibrary.wiley.com/journal/15404781), read 2026-12-22) |
-| **Articles per year (approx.)** | 81 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S72851247), read 2026-12-22) |
+| **Articles per year (approx.)** | 54 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, one call still open on the home page: a 2028 special issue on self-determination theory and complex dynamic systems in language education, abstracts of 250–300 words by 1 February 2027 ([source](https://onlinelibrary.wiley.com/journal/15404781), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission portal and announce no pause ([source](https://onlinelibrary.wiley.com/page/journal/15404781/homepage/forauthors.html), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S72851247,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S72851247,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 268.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| EFL/ESL Teaching and Learning | 101 | 101 of 268 |
+| Multilingual Education and Policy | 52 | 52 of 268 |
+| Second Language Acquisition and Learning | 22 | 22 of 268 |
+| Language, Discourse, Communication Strategies | 9 | 9 of 268 |
+| Second Language Learning and Teaching | 7 | 7 of 268 |
+| Teacher Education and Leadership Studies | 6 | 6 of 268 |
+| Teacher Professional Development and Motivation | 4 | 4 of 268 |
+| Artificial Intelligence in Education | 4 | 4 of 268 |
+| Mobile Learning in Education | 3 | 3 of 268 |
+| Gender Studies in Language | 3 | 3 of 268 |
 
 ### Orientation
 

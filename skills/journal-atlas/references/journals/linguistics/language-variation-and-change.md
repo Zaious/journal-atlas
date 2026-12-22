@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 3 issues per year ([source](https://www.cambridge.org/core/journals/language-variation-and-change/information/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | 14 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S121997567), read 2026-12-22) |
+| **Articles per year (approx.)** | 19 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 | **Taking submissions now?** | Yes: the page on submitting links to ScholarOne and announces no pause ([source](https://www.cambridge.org/core/journals/language-variation-and-change/information/author-instructions/submitting-your-materials), read 2026-12-22) |
 
@@ -126,13 +126,18 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S121997567,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S121997567,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 97.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Linguistic Variation and Morphology | 53 | 53 of 97 |
+| Phonetics and Phonology Research | 9 | 9 of 97 |
+| Syntax, Semantics, Linguistic Variation | 6 | 6 of 97 |
+| Language Development and Disorders | 2 | 2 of 97 |
+| Spanish Linguistics and Language Studies | 2 | 2 of 97 |
+| Discourse Analysis in Language Studies | 1 | 1 of 97 |
 
 ### Orientation
 

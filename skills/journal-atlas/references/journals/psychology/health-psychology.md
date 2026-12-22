@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S34137071,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 484.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Behavioral Health and Interventions | 777 |
-| Obesity, Physical Activity, Diet | 387 |
-| Cardiac Health and Mental Health | 385 |
-| Smoking Behavior and Cessation | 362 |
-| Stress Responses and Cortisol | 340 |
-| Eating Disorders and Behaviors | 317 |
-| Optimism, Hope, and Well-being | 298 |
-| Adolescent Sexual and Reproductive Health | 294 |
-| Cancer survivorship and care | 292 |
-| Health disparities and outcomes | 289 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Vaccine Coverage and Hesitancy | 35 | 35 of 484 |
+| Health disparities and outcomes | 28 | 28 of 484 |
+| Cancer survivorship and care | 24 | 24 of 484 |
+| Behavioral Health and Interventions | 23 | 23 of 484 |
+| Cardiac Health and Mental Health | 19 | 19 of 484 |
+| LGBTQ Health, Identity, and Policy | 18 | 18 of 484 |
+| Physical Activity and Health | 18 | 18 of 484 |
+| Smoking Behavior and Cessation | 16 | 16 of 484 |
+| Sleep and related disorders | 14 | 14 of 484 |
+| COVID-19 and Mental Health | 13 | 13 of 484 |
 
 ### Orientation
 
@@ -274,5 +272,5 @@ Manuscripts sent out for external peer review receive single-masked reviews (see
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

@@ -57,7 +57,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly (March, June, September, December), 4–5 papers in each issue ([source](https://jom.management.org.tw/about.php), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 21 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306556530,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Open call: AI and new business education (AI與商管新教育), until 29 October 2027 ([source](https://jom.management.org.tw/news.php), read 2026-12-22) |
 
 ---
@@ -122,13 +122,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: they had not yet been fetched from OpenAlex when this entry was written. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4306556530,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 104 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 55 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4306556530,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Corporate Social Responsibility Reporting | 10 |
+| Job Satisfaction and Organizational Behavior | 9 |
+| Digital Marketing and Social Media | 7 |
+| Auditing, Earnings Management, Governance | 6 |
+| Corporate Finance and Governance | 5 |
+| Entrepreneurship Studies and Influences | 5 |
+| Innovation and Knowledge Management | 4 |
+| Corporate Taxation and Avoidance | 4 |
+| Consumer Behavior in Brand Consumption and Identification | 3 |
+| Financial Markets and Investment Strategies | 2 |
 
 ### Orientation
 

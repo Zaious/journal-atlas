@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S131954271,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 876.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Sport Psychology and Performance | 1294 |
-| Motivation and Self-Concept in Sports | 1259 |
-| Behavioral Health and Interventions | 858 |
-| Physical Activity and Health | 353 |
-| Sports Performance and Training | 300 |
-| Youth Development and Social Support | 247 |
-| Eating Disorders and Behaviors | 209 |
-| Diverse Scientific and Economic Studies | 203 |
-| Sports injuries and prevention | 202 |
-| Sports, Gender, and Society | 193 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Sport Psychology and Performance | 380 | 380 of 876 |
+| Physical Activity and Health | 102 | 102 of 876 |
+| Motivation and Self-Concept in Sports | 85 | 85 of 876 |
+| Behavioral Health and Interventions | 22 | 22 of 876 |
+| Children's Physical and Motor Development | 22 | 22 of 876 |
+| Eating Disorders and Behaviors | 15 | 15 of 876 |
+| Sports, Gender, and Society | 14 | 14 of 876 |
+| Doping in Sports | 14 | 14 of 876 |
+| Sports Analytics and Performance | 13 | 13 of 876 |
+| Perfectionism, Procrastination, Anxiety Studies | 11 | 11 of 876 |
 
 ### Orientation
 

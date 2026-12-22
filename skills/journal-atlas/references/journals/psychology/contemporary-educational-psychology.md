@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S64506217,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 352.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Education, Achievement, and Giftedness | 485 |
-| Innovative Teaching and Learning Methods | 366 |
-| Educational Strategies and Epistemologies | 318 |
-| Motivation and Self-Concept in Sports | 313 |
-| Reading and Literacy Development | 293 |
-| Diverse Scientific and Economic Studies | 247 |
-| Human auditory perception and evaluation | 243 |
-| Visual and Cognitive Learning Processes | 239 |
-| Early Childhood Education and Development | 232 |
-| Cognitive and developmental aspects of mathematical skills | 190 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Education, Achievement, and Giftedness | 110 | 110 of 352 |
+| Student Assessment and Feedback | 20 | 20 of 352 |
+| Visual and Cognitive Learning Processes | 19 | 19 of 352 |
+| Reading and Literacy Development | 18 | 18 of 352 |
+| Cognitive and developmental aspects of mathematical skills | 16 | 16 of 352 |
+| Innovative Teaching and Learning Methods | 14 | 14 of 352 |
+| Critical Race Theory in Education | 9 | 9 of 352 |
+| Science Education and Pedagogy | 8 | 8 of 352 |
+| Writing and Handwriting Education | 8 | 8 of 352 |
+| Early Childhood Education and Development | 7 | 7 of 352 |
 
 ### Orientation
 
@@ -267,6 +265,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

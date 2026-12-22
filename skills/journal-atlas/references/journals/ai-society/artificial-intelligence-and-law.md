@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 39 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S96609033,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | 1 open call: Argument Mining in the Legal Domain (1 August 2027). The collection on large language models in the legal domain is closed ([source](https://link.springer.com/journal/10506/collections), read 2026-12-22) |
 
 ---
@@ -122,13 +122,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S96609033,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 197 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 177 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S96609033,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Artificial Intelligence in Law | 141 |
+| Topic Modeling | 8 |
+| Digitalization, Law, and Regulation | 7 |
+| Logic, Reasoning, and Knowledge | 6 |
+| Ethics and Social Impacts of AI | 5 |
+| Semantic Web and Ontologies | 4 |
+| Explainable Artificial Intelligence (XAI) | 3 |
+| International Relations and Foreign Policy | 1 |
+| Natural Language Processing Techniques | 1 |
+| Recommender Systems and Techniques | 1 |
 
 ### Orientation
 
@@ -224,4 +233,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily request budget was used up on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

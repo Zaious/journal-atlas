@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 15 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S135086714), read 2026-12-22) |
+| **Articles per year (approx.)** | 23 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes: "Policymaking for Emerging Technologies: Governance, Risks and Ethics", first submissions by 5 February 2027 ([source](https://journals.sagepub.com/page/jin/call-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/JIN), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S135086714,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S135086714,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 113.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Information Systems Theories and Implementation | 28 | 28 of 113 |
+| Digital Platforms and Economics | 9 | 9 of 113 |
+| Ethics and Social Impacts of AI | 7 | 7 of 113 |
+| Technology Adoption and User Behaviour | 4 | 4 of 113 |
+| Meta-analysis and systematic reviews | 4 | 4 of 113 |
+| Blockchain Technology Applications and Security | 4 | 4 of 113 |
+| Information Technology Governance and Strategy | 4 | 4 of 113 |
+| Misinformation and Its Impacts | 3 | 3 of 113 |
+| Digital Innovation in Industries | 3 | 3 of 113 |
+| Innovation and Knowledge Management | 2 | 2 of 113 |
 
 ### Orientation
 

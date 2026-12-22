@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 525 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S137832324), retrieved 2026-12-22): 16,324 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S137832324,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 2627.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Nursing education and management | 4254 |
-| Nursing Roles and Practices | 1579 |
-| Nursing Education, Practice, and Leadership | 1535 |
-| Healthcare Education and Workforce Issues | 1344 |
-| Nursing care and research | 1265 |
-| Health Sciences Research and Education | 1126 |
-| Geriatric Care and Nursing Homes | 862 |
-| Palliative and Oncologic Care | 749 |
-| Patient-Provider Communication in Healthcare | 735 |
-| Innovations in Medical Education | 632 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Nursing education and management | 236 | 236 of 2627 |
+| Nursing Roles and Practices | 94 | 94 of 2627 |
+| Patient Safety and Medication Errors | 69 | 69 of 2627 |
+| Geriatric Care and Nursing Homes | 63 | 63 of 2627 |
+| COVID-19 and Mental Health | 54 | 54 of 2627 |
+| Palliative Care and End-of-Life Issues | 53 | 53 of 2627 |
+| Workplace Violence and Bullying | 51 | 51 of 2627 |
+| Nursing care and research | 47 | 47 of 2627 |
+| Cancer survivorship and care | 46 | 46 of 2627 |
+| Health Policy Implementation Science | 46 | 46 of 2627 |
 
 ### Orientation
 

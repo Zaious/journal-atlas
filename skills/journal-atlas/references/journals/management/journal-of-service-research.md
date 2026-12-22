@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 31 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S125608309), read 2026-12-22) |
+| **Articles per year (approx.)** | 35 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes; the last deadline on the home page, 30 September 2026 for "AI-Enabled Experience Innovation", has passed ([source](https://journals.sagepub.com/home/jsr), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/JSR), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S125608309,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S125608309,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 175.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Customer Service Quality and Loyalty | 33 | 33 of 175 |
+| Service and Product Innovation | 32 | 32 of 175 |
+| AI in Service Interactions | 25 | 25 of 175 |
+| Digital Marketing and Social Media | 9 | 9 of 175 |
+| Emotional Labor in Professions | 8 | 8 of 175 |
+| Job Satisfaction and Organizational Behavior | 7 | 7 of 175 |
+| Consumer Market Behavior and Pricing | 4 | 4 of 175 |
+| Consumer Retail Behavior Studies | 4 | 4 of 175 |
+| Sustainable Supply Chain Management | 3 | 3 of 175 |
+| Social Robot Interaction and HRI | 3 | 3 of 175 |
 
 ### Orientation
 

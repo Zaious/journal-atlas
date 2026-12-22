@@ -124,27 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex topic analysis, retrieved 2026-05-13 (not refreshed: OpenAlex returned HTTP 429 on 2026-11-23).
-> **Caution found on 2026-11-23:** the table below is labelled "last 5 years", but its largest counts (556 and 475) exceed the 315 total works OpenAlex lists for this journal from 2021-01-01 onward (https://api.openalex.org/works?filter=primary_location.source.issn:0959-3543,from_publication_date:2021-01-01 , count field). The window or counting basis of these figures is therefore unverified; read them as relative topic ranking, not as article counts.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S110667073,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 233.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count | Field |
-|-------|--------------|-------|
-| Social Representations and Identity | 556 | Social Psychology |
-| Academic and Historical Perspectives in Psychology | 475 | General Psychology |
-| Philosophy of Biology and Scientific Explanation | 189 | History & Philosophy of Science |
-| Psychotherapy Techniques and Applications | 153 | Clinical Psychology |
-| Counseling, Therapy, and Family Dynamics | 137 | Clinical Psychology |
-| Cultural Differences and Values | 123 | Social Psychology |
-| Language, Discourse, Communication Strategies | 116 | Language & Linguistics |
-| Language, Metaphor, and Cognition | 113 | Experimental & Cognitive Psychology |
-| Embodied and Extended Cognition | 108 | Cognitive Neuroscience |
-| Mental Health and Psychiatry | 102 | Philosophy |
-
-*(Top 10 of 25 indexed topics shown; full list available via OpenAlex API ID: source for ISSN 0959-3543)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Academic and Historical Perspectives in Psychology | 47 | 47 of 233 |
+| Embodied and Extended Cognition | 11 | 11 of 233 |
+| Psychometric Methodologies and Testing | 10 | 10 of 233 |
+| Phenomenology and Existential Philosophy | 8 | 8 of 233 |
+| Social Representations and Identity | 8 | 8 of 233 |
+| Philosophy and Theoretical Science | 6 | 6 of 233 |
+| Philosophy of Biology and Scientific Explanation | 6 | 6 of 233 |
+| Psychoanalysis and Psychopathology Research | 5 | 5 of 233 |
+| Mental Health and Psychiatry | 5 | 5 of 233 |
+| Psychoanalysis, Philosophy, and Politics | 5 | 5 of 233 |
 
 ### Orientation
 
@@ -332,5 +327,5 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Schema upgraded v1.0 → v1.2: added Desk Rejection Rate, Review Cycle Time, Publication Frequency (Metrics); Peer Review (Policies); Word limit negotiability (Format); Rejection Fallback Chain (Strategic Notes). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled; Subject Density Quantitative/Qualitative axis populated. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
-| 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data); topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910. | @Zaious (AI-assisted) |

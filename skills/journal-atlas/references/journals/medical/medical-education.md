@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 256 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S54816476), retrieved 2026-12-22): 11,376 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S54816476,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1281.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Innovations in Medical Education | 9614 |
-| Health and Medical Education | 2984 |
-| Clinical Reasoning and Diagnostic Skills | 1259 |
-| Empathy and Medical Education | 1201 |
-| Medical Education and Admissions | 1201 |
-| Diversity and Career in Medicine | 1096 |
-| Simulation-Based Education in Healthcare | 657 |
-| Healthcare professionals’ stress and burnout | 502 |
-| Problem and Project Based Learning | 501 |
-| Health and Medical Research Impacts | 496 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Innovations in Medical Education | 624 | 624 of 1281 |
+| Interprofessional Education and Collaboration | 51 | 51 of 1281 |
+| Diversity and Career in Medicine | 45 | 45 of 1281 |
+| Simulation-Based Education in Healthcare | 38 | 38 of 1281 |
+| Healthcare professionals’ stress and burnout | 36 | 36 of 1281 |
+| Medical Education and Admissions | 34 | 34 of 1281 |
+| Artificial Intelligence in Healthcare and Education | 30 | 30 of 1281 |
+| Clinical Reasoning and Diagnostic Skills | 26 | 26 of 1281 |
+| Empathy and Medical Education | 22 | 22 of 1281 |
+| Health and Medical Education | 13 | 13 of 1281 |
 
 ### Orientation
 

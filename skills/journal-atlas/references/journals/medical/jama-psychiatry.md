@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Online weekly; 12 print/online issues a year ([source](https://jamanetwork.com/journals/jamapsychiatry/pages/about-jamapsychiatry), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 201 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S2495708506), retrieved 2026-12-22): 3,624 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2495708506,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1006.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Schizophrenia research and treatment | 782 |
-| Mental Health Treatment and Access | 405 |
-| Treatment of Major Depression | 350 |
-| Substance Abuse Treatment and Outcomes | 311 |
-| Suicide and Self-Harm Studies | 288 |
-| Bipolar Disorder and Treatment | 259 |
-| Genetic Associations and Epidemiology | 255 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 235 |
-| Opioid Use Disorder Treatment | 214 |
-| Mental Health and Psychiatry | 213 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Schizophrenia research and treatment | 99 | 99 of 1006 |
+| Suicide and Self-Harm Studies | 68 | 68 of 1006 |
+| Opioid Use Disorder Treatment | 48 | 48 of 1006 |
+| Treatment of Major Depression | 44 | 44 of 1006 |
+| Mental Health Treatment and Access | 36 | 36 of 1006 |
+| Genetic Associations and Epidemiology | 32 | 32 of 1006 |
+| Psychedelics and Drug Studies | 30 | 30 of 1006 |
+| Bipolar Disorder and Treatment | 28 | 28 of 1006 |
+| COVID-19 and Mental Health | 23 | 23 of 1006 |
+| Dementia and Cognitive Impairment Research | 22 | 22 of 1006 |
 
 ### Orientation
 

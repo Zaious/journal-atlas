@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly (March, June, September, December) as stated ([source](https://ojs.library.queensu.ca/index.php/surveillance-and-society/about), read 2026-12-22); the current issue is Vol. 24 No. 5, December 2026 ([source](https://ojs.library.queensu.ca/index.php/surveillance-and-society/index), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 44 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2764351738,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No dated call open on the announcements page: the two latest, a Dialogue section (15 September 2026) and Everyday Surveillance and Intimate Partner Violence (1 December 2026), have passed; Arts Forum submissions are taken on a rolling basis ([source 1](https://ojs.library.queensu.ca/index.php/surveillance-and-society/en/announcement); [source 2](https://ojs.library.queensu.ca/index.php/surveillance-and-society/en/announcement/view/456); [source 3](https://ojs.library.queensu.ca/index.php/surveillance-and-society/en/announcement/view/448), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S2764351738,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 222 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 130 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2764351738,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Ethics and Social Impacts of AI | 34 |
+| Privacy, Security, and Data Protection | 21 |
+| Cultural Studies and Postmodernism | 19 |
+| COVID-19 Digital Contact Tracing | 14 |
+| Policing Practices and Perceptions | 12 |
+| Crime, Deviance, and Social Control | 8 |
+| Intelligence, Security, War Strategy | 6 |
+| Law, Rights, and Freedoms | 6 |
+| Terrorism, Counterterrorism, and Political Violence | 5 |
+| Smart Cities and Technologies | 5 |
 
 ### Orientation
 
@@ -226,4 +235,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily request budget was used up on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

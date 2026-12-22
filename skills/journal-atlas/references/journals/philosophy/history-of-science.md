@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 17 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S55001385), retrieved 2026-12-22): 1,540 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S55001385,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 87.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| History of Science and Medicine | 1009 |
-| Historical Philosophy and Science | 617 |
-| History of Science and Natural History | 555 |
-| Diverse Historical and Scientific Studies | 375 |
-| Philosophy of Biology and Scientific Explanation | 152 |
-| Historical Studies and Socio-cultural Analysis | 151 |
-| History and Developments in Astronomy | 106 |
-| History of Medicine Studies | 73 |
-| Medical History and Innovations | 64 |
-| History and Theory of Mathematics | 60 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| History of Science and Natural History | 29 | 29 of 87 |
+| History of Science and Medicine | 11 | 11 of 87 |
+| Historical Philosophy and Science | 7 | 7 of 87 |
+| Historical Studies and Socio-cultural Analysis | 5 | 5 of 87 |
+| Historical Studies in Science | 4 | 4 of 87 |
+| Twentieth Century Scientific Developments | 3 | 3 of 87 |
+| History and Developments in Astronomy | 3 | 3 of 87 |
+| Historical Turkish Studies | 3 | 3 of 87 |
+| Diversity and Career in Medicine | 1 | 1 of 87 |
+| Geographies of human-animal interactions | 1 | 1 of 87 |
 
 ### Orientation
 

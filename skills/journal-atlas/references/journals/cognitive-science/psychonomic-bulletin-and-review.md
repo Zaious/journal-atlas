@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 184 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S138679565,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S138679565), retrieved 2026-12-22): 4,833 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 918 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 610 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S138679565,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Neural and Behavioral Psychology Studies | 1270 |
-| Visual perception and processing mechanisms | 1246 |
-| Memory Processes and Influences | 1243 |
-| Neurobiology of Language and Bilingualism | 1047 |
-| Reading and Literacy Development | 674 |
-| Visual Attention and Saliency Detection | 540 |
-| Memory and Neural Mechanisms | 539 |
-| Cognitive Functions and Memory | 531 |
-| Decision-Making and Behavioral Economics | 500 |
-| Categorization, perception, and language | 467 |
+| Memory Processes and Influences | 143 |
+| Visual perception and processing mechanisms | 115 |
+| Decision-Making and Behavioral Economics | 65 |
+| Neural and Behavioral Psychology Studies | 61 |
+| Reading and Literacy Development | 61 |
+| Neurobiology of Language and Bilingualism | 52 |
+| Face Recognition and Perception | 33 |
+| Phonetics and Phonology Research | 28 |
+| Categorization, perception, and language | 27 |
+| Neuroscience and Music Perception | 25 |
 
 ### Orientation
 

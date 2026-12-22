@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year ([source](https://www.berghahnbooks.com/journals/saas), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 43 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S20076162,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Proposals are considered twice a year, for those submitted until January 1st and until July 1st ([source](https://www.berghahnjournals.com/view/journals/saas/saas-overview.xml?tab_body=submit), read 2026-12-22) |
 
 ---
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S20076162,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 217 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 103 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S20076162,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Anthropological Studies and Insights | 39 |
+| Populism, Right-Wing Movements | 15 |
+| Posthumanist Ethics and Activism | 8 |
+| Geographies of human-animal interactions | 7 |
+| Diaspora, migration, transnational identity | 6 |
+| Qualitative Research Methods and Ethics | 6 |
+| Ecocriticism and Environmental Literature | 6 |
+| Southeast Asian Sociopolitical Studies | 6 |
+| Social Acceleration and Temporality | 6 |
+| African Studies and Ethnography | 4 |
 
 ### Orientation
 

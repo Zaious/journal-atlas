@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 68 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S142306484), read 2026-12-22) |
+| **Articles per year (approx.)** | 46 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, two calls. "Operationally Distinctive Supply Chains and Multi-Flow Operational Networks": extended abstracts from 1 January to 27 February 2027, full papers by 15 July 2027. "Using OM to Confront Challenges in Underexplored Social Contexts": full papers from 1 March to 1 June 2027 ([source](https://www.jom-hub.com/special-issues), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission portal and announce no pause ([source](https://www.jom-hub.com/submissions/author-guidelines), read 2026-12-22) |
 
@@ -127,13 +127,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S142306484,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S142306484,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 229.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Supply Chain and Inventory Management | 21 | 21 of 229 |
+| Supply Chain Resilience and Risk Management | 16 | 16 of 229 |
+| Sustainable Supply Chain Management | 13 | 13 of 229 |
+| Outsourcing and Supply Chain Management | 10 | 10 of 229 |
+| Quality and Supply Management | 9 | 9 of 229 |
+| Innovation and Knowledge Management | 8 | 8 of 229 |
+| Blockchain Technology Applications and Security | 8 | 8 of 229 |
+| Management and Optimization Techniques | 7 | 7 of 229 |
+| Healthcare Operations and Scheduling Optimization | 6 | 6 of 229 |
+| Urban and Freight Transport Logistics | 6 | 6 of 229 |
 
 ### Orientation
 

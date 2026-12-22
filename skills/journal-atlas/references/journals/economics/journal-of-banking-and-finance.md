@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 192 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2876017,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | 1 open call: New Technology and Economics for Banking and Risk Management (31 December 2026) ([source](https://www.sciencedirect.com/journal/journal-of-banking-and-finance/about/call-for-papers), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S2876017,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 958 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 756 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2876017,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Financial Markets and Investment Strategies | 260 |
+| Banking stability, regulation, efficiency | 192 |
+| Corporate Finance and Governance | 120 |
+| Credit Risk and Financial Regulations | 39 |
+| Financial Literacy, Pension, Retirement Analysis | 30 |
+| Monetary Policy and Economic Impact | 27 |
+| Housing Market and Economics | 26 |
+| Corporate Social Responsibility Reporting | 23 |
+| Stochastic processes and financial applications | 20 |
+| Financial Risk and Volatility Modeling | 19 |
 
 ### Orientation
 

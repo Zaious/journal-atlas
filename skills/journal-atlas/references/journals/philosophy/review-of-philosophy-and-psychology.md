@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly ([source](https://link.springer.com/journal/13164/aims-and-scope), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 52 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S47234696,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Open call: Carnap and Psychology, deadline 15 June 2027 ([source](https://link.springer.com/collections/fjieiiecjj), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S47234696), retrieved 2026-12-22): 836 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 258 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 166 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S47234696,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Philosophy and Theoretical Science | 460 |
-| Epistemology, Ethics, and Metaphysics | 305 |
-| Embodied and Extended Cognition | 162 |
-| Philosophical Ethics and Theory | 135 |
-| Free Will and Agency | 95 |
-| Psychology of Moral and Emotional Judgment | 93 |
-| Child and Animal Learning Development | 82 |
-| Categorization, perception, and language | 76 |
-| Mental Health and Psychiatry | 69 |
-| Philosophy of Biology and Scientific Explanation | 61 |
+| Philosophy and Theoretical Science | 69 |
+| Epistemology, Ethics, and Metaphysics | 27 |
+| Embodied and Extended Cognition | 22 |
+| Psychology of Moral and Emotional Judgment | 9 |
+| Decision-Making and Behavioral Economics | 8 |
+| Philosophical Ethics and Theory | 7 |
+| Syntax, Semantics, Linguistic Variation | 6 |
+| Eating Disorders and Behaviors | 6 |
+| Free Will and Agency | 6 |
+| Language and cultural evolution | 6 |
 
 ### Orientation
 

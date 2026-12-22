@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 125 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S149131268,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call listed: the address for calls leads to the journal home page, which shows none ([source](https://www.sciencedirect.com/journal/journal-of-economic-theory/about/call-for-papers), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S149131268,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 623 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 536 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S149131268,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Game Theory and Applications | 166 |
+| Economic theories and models | 90 |
+| Game Theory and Voting Systems | 86 |
+| Decision-Making and Behavioral Economics | 64 |
+| Auction Theory and Applications | 61 |
+| Banking stability, regulation, efficiency | 16 |
+| Financial Markets and Investment Strategies | 15 |
+| Merger and Competition Analysis | 14 |
+| Monetary Policy and Economic Impact | 13 |
+| Experimental Behavioral Economics Studies | 11 |
 
 ### Orientation
 

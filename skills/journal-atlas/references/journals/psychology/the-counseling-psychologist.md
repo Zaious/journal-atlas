@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S104827148,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 258.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Counseling Practices and Supervision | 1168 |
-| Psychotherapy Techniques and Applications | 490 |
-| Academic and Historical Perspectives in Psychology | 393 |
-| Child and Adolescent Psychosocial and Emotional Development | 270 |
-| Racial and Ethnic Identity Research | 215 |
-| Educational and Psychological Assessments | 182 |
-| Counseling, Therapy, and Family Dynamics | 163 |
-| Diverse Scientific and Economic Studies | 155 |
-| Human auditory perception and evaluation | 148 |
-| Child Therapy and Development | 147 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Counseling Practices and Supervision | 52 | 52 of 258 |
+| Racial and Ethnic Identity Research | 30 | 30 of 258 |
+| LGBTQ Health, Identity, and Policy | 18 | 18 of 258 |
+| Career Development and Diversity | 11 | 11 of 258 |
+| Migration, Health and Trauma | 10 | 10 of 258 |
+| Indigenous Health, Education, and Rights | 9 | 9 of 258 |
+| Social and Intergroup Psychology | 7 | 7 of 258 |
+| Psychometric Methodologies and Testing | 6 | 6 of 258 |
+| Grief, Bereavement, and Mental Health | 6 | 6 of 258 |
+| International Student and Expatriate Challenges | 5 | 5 of 258 |
 
 ### Orientation
 

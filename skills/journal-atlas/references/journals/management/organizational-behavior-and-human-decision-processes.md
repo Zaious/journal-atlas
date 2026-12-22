@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 31 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S64744539), read 2026-12-22) |
+| **Articles per year (approx.)** | 40 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | None open on the page of calls ([source](https://www.sciencedirect.com/journal/organizational-behavior-and-human-decision-processes/about/call-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guide links to online submission and announces no pause ([source](https://www.sciencedirect.com/journal/organizational-behavior-and-human-decision-processes/publish/guide-for-authors), read 2026-12-22) |
 
@@ -128,13 +128,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S64744539,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S64744539,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 198.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Decision-Making and Behavioral Economics | 29 | 29 of 198 |
+| Job Satisfaction and Organizational Behavior | 28 | 28 of 198 |
+| Social and Intergroup Psychology | 13 | 13 of 198 |
+| Experimental Behavioral Economics Studies | 11 | 11 of 198 |
+| Conflict Management and Negotiation | 10 | 10 of 198 |
+| Team Dynamics and Performance | 7 | 7 of 198 |
+| Creativity in Education and Neuroscience | 7 | 7 of 198 |
+| Social Power and Status Dynamics | 6 | 6 of 198 |
+| Gender Diversity and Inequality | 5 | 5 of 198 |
+| Ethics in Business and Education | 5 | 5 of 198 |
 
 ### Orientation
 

@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S102129144,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 437 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 179 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S102129144,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Social Media and Politics | 42 |
+| Misinformation and Its Impacts | 39 |
+| Ethics and Social Impacts of AI | 25 |
+| Media and Digital Communication | 15 |
+| Gender, Feminism, and Media | 14 |
+| Privacy, Security, and Data Protection | 12 |
+| Impact of Technology on Adolescents | 10 |
+| Hate Speech and Cyberbullying Detection | 8 |
+| Digital Marketing and Social Media | 7 |
+| Disability Rights and Representation | 7 |
 
 ### Orientation
 
@@ -215,4 +224,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods). Skeleton: the journal's own site timed out and third parties report that it closed with the May 2026 issue; metrics from OpenAlex, topic counts pending because its daily request budget was used up. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods). Skeleton: the journal's own site timed out and third parties report that it closed with the May 2026 issue; metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |

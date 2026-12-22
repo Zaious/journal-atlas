@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 12 issues a year, online ([source](https://academic.oup.com/ageing/pages/General_Instructions), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 371 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -128,22 +128,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S31768639), retrieved 2026-12-22): 16,825 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S31768639,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1856.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Frailty in Older Adults | 3036 |
-| Geriatric Care and Nursing Homes | 2278 |
-| Pharmaceutical Practices and Patient Outcomes | 2238 |
-| Dementia and Cognitive Impairment Research | 2133 |
-| Balance, Gait, and Falls Prevention | 1705 |
-| Aging, Health, and Disability | 1218 |
-| Nutrition and Health in Aging | 1177 |
-| Hip and Femur Fractures | 977 |
-| Palliative Care and End-of-Life Issues | 860 |
-| Hospital Admissions and Outcomes | 789 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Frailty in Older Adults | 232 | 232 of 1856 |
+| Dementia and Cognitive Impairment Research | 163 | 163 of 1856 |
+| Balance, Gait, and Falls Prevention | 124 | 124 of 1856 |
+| Geriatric Care and Nursing Homes | 123 | 123 of 1856 |
+| Pharmaceutical Practices and Patient Outcomes | 96 | 96 of 1856 |
+| Palliative Care and End-of-Life Issues | 90 | 90 of 1856 |
+| Nutrition and Health in Aging | 66 | 66 of 1856 |
+| Intensive Care Unit Cognitive Disorders | 65 | 65 of 1856 |
+| Hip and Femur Fractures | 51 | 51 of 1856 |
+| Aging, Health, and Disability | 35 | 35 of 1856 |
 
 ### Orientation
 

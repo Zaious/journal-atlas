@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 95 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S18522216), read 2026-12-22) |
+| **Articles per year (approx.)** | 97 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | 1 open call: Crosscurrents Special Section on Media & Communication Research Scholarship in the Age of AI (1 June 2027) ([source 1](https://journals.sagepub.com/page/mcs/call-for-papers/crosscurrents_special_section); [source 2](https://journals.sagepub.com/home/mcs), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/MCS), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S18522216,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S18522216,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 487.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 64 | 64 of 487 |
+| Media and Digital Communication | 38 | 38 of 487 |
+| Gender, Feminism, and Media | 27 | 27 of 487 |
+| Social Media and Politics | 18 | 18 of 487 |
+| Ethics and Social Impacts of AI | 18 | 18 of 487 |
+| Mediatization and Communication for Social Change | 17 | 17 of 487 |
+| Memory, Trauma, and Commemoration | 13 | 13 of 487 |
+| Asian Culture and Media Studies | 12 | 12 of 487 |
+| Music History and Culture | 11 | 11 of 487 |
+| Digital Economy and Work Transformation | 11 | 11 of 487 |
 
 ### Orientation
 

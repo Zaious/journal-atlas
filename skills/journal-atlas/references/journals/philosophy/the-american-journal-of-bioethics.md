@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 12 issues per year ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=uajb20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 71 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call with a deadline was listed on the home page or the special issues page ([source 1](https://www.tandfonline.com/journals/uajb20); [source 2](https://www.tandfonline.com/journals/uajb20/special-issues), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S41709181), retrieved 2026-12-22): 7,769 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S41709181,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 353.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics and bioethics in healthcare | 6675 |
-| Ethics in Clinical Research | 2265 |
-| Ethics in medical practice | 1341 |
-| Medical and Health Sciences Research | 1171 |
-| Ethics and Legal Issues in Pediatric Healthcare | 971 |
-| Biomedical Ethics and Regulation | 861 |
-| Neuroethics, Human Enhancement, Biomedical Innovations | 844 |
-| Palliative Care and End-of-Life Issues | 637 |
-| Philosophical Ethics and Theory | 495 |
-| Organ Donation and Transplantation | 349 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Ethics and bioethics in healthcare | 108 | 108 of 353 |
+| Ethics in Clinical Research | 41 | 41 of 353 |
+| Artificial Intelligence in Healthcare and Education | 31 | 31 of 353 |
+| Ethics and Social Impacts of AI | 25 | 25 of 353 |
+| Ethics in medical practice | 19 | 19 of 353 |
+| Ethics and Legal Issues in Pediatric Healthcare | 15 | 15 of 353 |
+| Organ Donation and Transplantation | 12 | 12 of 353 |
+| Healthcare Decision-Making and Restraints | 9 | 9 of 353 |
+| Palliative Care and End-of-Life Issues | 8 | 8 of 353 |
+| Psychedelics and Drug Studies | 6 | 6 of 353 |
 
 ### Orientation
 

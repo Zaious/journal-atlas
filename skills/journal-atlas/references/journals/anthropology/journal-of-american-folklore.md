@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly: Winter, Spring, Summer and Fall ([source](https://www.press.uillinois.edu/journals/?id=jaf), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 86 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S162384186,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S162384186,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 430 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 272 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S162384186,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Folklore, Mythology, and Literature Studies | 148 |
+| Musicology and Musical Analysis | 23 |
+| Arts and Performance Studies | 17 |
+| Music History and Culture | 16 |
+| Race, History, and American Society | 13 |
+| Sexual Assault and Victimization Studies | 12 |
+| Cultural Heritage Management and Preservation | 12 |
+| Latin American and Latino Studies | 12 |
+| Comics and Graphic Narratives | 10 |
+| Disability Rights and Representation | 9 |
 
 ### Orientation
 

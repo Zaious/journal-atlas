@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 8 issues a year ([source](https://journals.sagepub.com/overview-metric/GPI), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 77 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S81071032,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | One or two thematic special issues a year; proposals for guest-edited issues are welcome. Which collections are open now was not read ([source](https://journals.sagepub.com/overview-metric/GPI), read 2026-12-22) |
 
 ---
@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S81071032), retrieved 2026-12-22): 1,559 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 387 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 321 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S81071032,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Social and Intergroup Psychology | 1427 |
-| Social Power and Status Dynamics | 443 |
-| Death Anxiety and Social Exclusion | 373 |
-| Racial and Ethnic Identity Research | 274 |
-| Team Dynamics and Performance | 133 |
-| Migration, Refugees, and Integration | 112 |
-| Psychology of Moral and Emotional Judgment | 87 |
-| Cultural Differences and Values | 79 |
-| Gender and Feminist Studies | 72 |
-| Inclusion and Disability in Education and Sport | 66 |
+| Social and Intergroup Psychology | 258 |
+| Misinformation and Its Impacts | 14 |
+| Death Anxiety and Social Exclusion | 9 |
+| Team Dynamics and Performance | 8 |
+| Policing Practices and Perceptions | 7 |
+| Migration, Refugees, and Integration | 6 |
+| LGBTQ Health, Identity, and Policy | 5 |
+| Racial and Ethnic Identity Research | 5 |
+| Psychology of Moral and Emotional Judgment | 5 |
+| Experimental Behavioral Economics Studies | 4 |
 
 ### Orientation
 

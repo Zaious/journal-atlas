@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 331 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S76633192), read 2026-12-22) |
+| **Articles per year (approx.)** | 292 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, several. Deadline 31 January 2027: moral repair ("To Right a Wrong"). Deadline 15 February 2027: business, human rights abuses and the climate crisis. Opening 1 July - 31 August 2027: the ethics of business school publishing ("Beyond Publish and Perish"). Opening 1 August - 30 September 2027: corporate complicity in crimes against humanity; the promise and price of power ([source](https://link.springer.com/journal/10551/collections), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the home page has a submission link and announces no pause ([source](https://link.springer.com/journal/10551), read 2026-12-22) |
 
@@ -127,13 +127,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S76633192,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S76633192,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1461.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Ethics in Business and Education | 332 | 332 of 1461 |
+| Corporate Social Responsibility Reporting | 191 | 191 of 1461 |
+| Job Satisfaction and Organizational Behavior | 74 | 74 of 1461 |
+| Gender Diversity and Inequality | 62 | 62 of 1461 |
+| Corporate Social Responsibility and Sustainability | 47 | 47 of 1461 |
+| Auditing, Earnings Management, Governance | 46 | 46 of 1461 |
+| Environmental Sustainability in Business | 31 | 31 of 1461 |
+| Workplace Violence and Bullying | 29 | 29 of 1461 |
+| Entrepreneurship Studies and Influences | 26 | 26 of 1461 |
+| Family Business Performance and Succession | 23 | 23 of 1461 |
 
 ### Orientation
 

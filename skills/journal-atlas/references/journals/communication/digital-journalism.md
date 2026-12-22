@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 10 issues per year ([source](https://www.tandfonline.com/journals/rdij20/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | 90 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S2764497610), read 2026-12-22) |
+| **Articles per year (approx.)** | 94 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | 1 call with a date ahead: LLM Sycophancy in Digital Journalism (full manuscripts by 31 January 2027, for authors whose abstracts were accepted; the abstract deadline passed on 30 September 2026) ([source](https://callforpapers.taylorandfrancis.com/special_issues/llm-sycophancy-in-digital-journalism/), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the instructions link to the submission portal and announce no pause ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rdij20), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S2764497610,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2764497610,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 472.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| News Media Framing and Political Communication | 242 | 242 of 472 |
+| Journalism and Media Studies | 77 | 77 of 472 |
+| Misinformation and Its Impacts | 72 | 72 of 472 |
+| Communication and COVID-19 Impact | 20 | 20 of 472 |
+| Media Influence and Politics | 9 | 9 of 472 |
+| Recommender Systems and Techniques | 6 | 6 of 472 |
+| Social Media and Politics | 6 | 6 of 472 |
+| Media and Digital Communication | 5 | 5 of 472 |
+| Computational and Text Analysis Methods | 4 | 4 of 472 |
+| Populism, Right-Wing Movements | 3 | 3 of 472 |
 
 ### Orientation
 

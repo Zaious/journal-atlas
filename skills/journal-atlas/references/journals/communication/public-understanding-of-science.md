@@ -58,7 +58,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Eight issues per year ([source](https://journals.sagepub.com/description/PUS), read 2026-12-22) |
-| **Articles per year (approx.)** | 68 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S124907306), read 2026-12-22) |
+| **Articles per year (approx.)** | 67 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | 1 open call: When Scientific Uncertainty Becomes Political (abstracts of about 600 words by 15 January 2027; full papers by 31 July 2027). Proposals for special issues are accepted, typically of 3–5 articles plus an introduction ([source 1](https://journals.sagepub.com/pb-assets/Call%20for%20Papers%20PUS_uncertaintypolitical_r2%20%28002%29.pdf); [source 2](https://journals.sagepub.com/author-instructions/PUS), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/PUS), read 2026-12-22) |
 
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S124907306,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S124907306,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 333.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count (2021–2025) |
-|-------|--------------|
-| *(pending)* | *(pending)* |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Climate Change Communication and Perception | 42 | 42 of 333 |
+| Misinformation and Its Impacts | 29 | 29 of 333 |
+| Academic Publishing and Open Access | 27 | 27 of 333 |
+| Science Education and Perceptions | 23 | 23 of 333 |
+| Communication and COVID-19 Impact | 20 | 20 of 333 |
+| Risk Perception and Management | 17 | 17 of 333 |
+| News Media Framing and Political Communication | 16 | 16 of 333 |
+| Research, Science, and Academia | 11 | 11 of 333 |
+| Ethics and Social Impacts of AI | 10 | 10 of 333 |
+| Genetically Modified Organisms Research | 10 | 10 of 333 |
 
 ### Orientation
 

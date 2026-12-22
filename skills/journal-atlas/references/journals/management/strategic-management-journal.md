@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 116 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S102949365), read 2026-12-22) |
+| **Articles per year (approx.)** | 95 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, but none open: the only current special issue on the society's page closed on 1 November 2025 ([source](https://www.strategicmanagement.net/SMJ/overview/special-issues/open-calls), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission portal and announce no pause ([source](https://onlinelibrary.wiley.com/page/journal/10970266/homepage/forauthors.html), read 2026-12-22) |
 
@@ -127,13 +127,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S102949365,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S102949365,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 473.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Innovation and Knowledge Management | 70 | 70 of 473 |
+| Corporate Finance and Governance | 56 | 56 of 473 |
+| Entrepreneurship Studies and Influences | 41 | 41 of 473 |
+| Digital Platforms and Economics | 32 | 32 of 473 |
+| Corporate Social Responsibility Reporting | 24 | 24 of 473 |
+| Intellectual Property and Patents | 21 | 21 of 473 |
+| Management and Organizational Studies | 17 | 17 of 473 |
+| International Business and FDI | 16 | 16 of 473 |
+| Political Influence and Corporate Strategies | 14 | 14 of 473 |
+| Private Equity and Venture Capital | 13 | 13 of 473 |
 
 ### Orientation
 

@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Bimonthly ([source](https://pubsonline.informs.org/journal/mksc), read 2026-12-22) |
-| **Articles per year (approx.)** | 70 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S163534328), read 2026-12-22) |
+| **Articles per year (approx.)** | 73 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call: the calls page says to check back ([source](https://pubsonline.informs.org/page/mksc/calls-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to ScholarOne and announce no pause ([source](https://pubsonline.informs.org/page/mksc/submission-guidelines), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S163534328,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S163534328,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 363.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Consumer Market Behavior and Pricing | 91 | 91 of 363 |
+| Digital Marketing and Social Media | 41 | 41 of 363 |
+| Digital Platforms and Economics | 23 | 23 of 363 |
+| Supply Chain and Inventory Management | 11 | 11 of 363 |
+| Consumer Behavior in Brand Consumption and Identification | 9 | 9 of 363 |
+| Advanced Causal Inference Techniques | 7 | 7 of 363 |
+| Privacy, Security, and Data Protection | 7 | 7 of 363 |
+| Auction Theory and Applications | 7 | 7 of 363 |
+| Decision-Making and Behavioral Economics | 6 | 6 of 363 |
+| Copyright and Intellectual Property | 6 | 6 of 363 |
 
 ### Orientation
 

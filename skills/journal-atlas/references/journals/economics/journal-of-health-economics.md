@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 86 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S166621295,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call listed: the address for calls leads to the journal home page, which shows none ([source](https://www.sciencedirect.com/journal/journal-of-health-economics/about/call-for-papers), read 2026-12-22) |
 
 ---
@@ -123,13 +123,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S166621295,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 430 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 203 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S166621295,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Healthcare Policy and Management | 91 |
+| Smoking Behavior and Cessation | 18 |
+| Pharmaceutical Economics and Policy | 18 |
+| Health Systems, Economic Evaluations, Quality of Life | 13 |
+| Opioid Use Disorder Treatment | 12 |
+| Reproductive Health and Contraception | 12 |
+| Decision-Making and Behavioral Economics | 11 |
+| Vaccine Coverage and Hesitancy | 11 |
+| Health disparities and outcomes | 9 |
+| COVID-19 epidemiological studies | 8 |
 
 ### Orientation
 

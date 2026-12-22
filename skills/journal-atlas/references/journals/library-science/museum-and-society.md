@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 26 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2764878774,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S2764878774,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 128 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 116 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S2764878774,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Museums and Cultural Heritage | 63 |
+| Libraries and Information Services | 15 |
+| Cultural Heritage Management and Preservation | 8 |
+| Cultural Identity and Heritage | 8 |
+| Memory, Trauma, and Commemoration | 7 |
+| History of Science and Natural History | 6 |
+| Digital and Traditional Archives Management | 4 |
+| Art, Politics, and Modernism | 3 |
+| Accounting and Organizational Management | 1 |
+| Chinese history and philosophy | 1 |
 
 ### Orientation
 
@@ -215,4 +224,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the journal's own site did not accept a connection; open access, fee and peer review rows from DOAJ, metrics from OpenAlex, topic counts pending because its daily request budget was used up. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P10: anthropology). Skeleton: the journal's own site did not accept a connection; open access, fee and peer review rows from DOAJ, metrics from OpenAlex, topic counts from OpenAlex added the same evening. | AI-assisted (maintainer-directed) |

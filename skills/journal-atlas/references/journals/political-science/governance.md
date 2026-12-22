@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 68 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S62375027,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Occasional; contact the editors to propose one ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22) |
 
 ---
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S62375027,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 342 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 208 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S62375027,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Public Policy and Administration Research | 85 |
+| Corruption and Economic Development | 36 |
+| China's Socioeconomic Reforms and Governance | 16 |
+| Political Influence and Corporate Strategies | 14 |
+| European Union Policy and Governance | 13 |
+| Political Conflict and Governance | 10 |
+| Migration, Refugees, and Integration | 9 |
+| Social Policy and Reform Studies | 9 |
+| Gender Politics and Representation | 9 |
+| E-Government and Public Services | 7 |
 
 ### Orientation
 

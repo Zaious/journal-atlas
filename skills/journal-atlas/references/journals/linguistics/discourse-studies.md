@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 76 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S57751120), read 2026-12-22) |
+| **Articles per year (approx.)** | 44 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/DIS), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S57751120,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S57751120,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 218.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Language, Discourse, Communication Strategies | 136 | 136 of 218 |
+| Discourse Analysis in Language Studies | 16 | 16 of 218 |
+| Cultural and political discourse analysis | 10 | 10 of 218 |
+| Linguistics and Discourse Analysis | 9 | 9 of 218 |
+| Multilingual Education and Policy | 7 | 7 of 218 |
+| Language, Metaphor, and Cognition | 3 | 3 of 218 |
+| Discourse Analysis and Cultural Communication | 3 | 3 of 218 |
+| Syntax, Semantics, Linguistic Variation | 2 | 2 of 218 |
+| Humor Studies and Applications | 2 | 2 of 218 |
+| Counseling, Therapy, and Family Dynamics | 2 | 2 of 218 |
 
 ### Orientation
 

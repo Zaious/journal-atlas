@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S110204754,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 430.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 1737 |
-| Child and Adolescent Psychosocial and Emotional Development | 1069 |
-| Posttraumatic Stress Disorder Research | 573 |
-| Mental Health Research Topics | 549 |
-| Obsessive-Compulsive Spectrum Disorders | 424 |
-| Psychosomatic Disorders and Their Treatments | 256 |
-| Child Abuse and Trauma | 234 |
-| Perfectionism, Procrastination, Anxiety Studies | 200 |
-| Diverse Scientific and Economic Studies | 191 |
-| Migration, Health and Trauma | 185 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 149 | 149 of 430 |
+| Posttraumatic Stress Disorder Research | 107 | 107 of 430 |
+| Obsessive-Compulsive Spectrum Disorders | 25 | 25 of 430 |
+| COVID-19 and Mental Health | 21 | 21 of 430 |
+| Digital Mental Health Interventions | 20 | 20 of 430 |
+| Child and Adolescent Psychosocial and Emotional Development | 15 | 15 of 430 |
+| Sleep and related disorders | 9 | 9 of 430 |
+| Climate Change Communication and Perception | 8 | 8 of 430 |
+| Maternal Mental Health During Pregnancy and Postpartum | 6 | 6 of 430 |
+| Mental Health Research Topics | 6 | 6 of 430 |
 
 ### Orientation
 

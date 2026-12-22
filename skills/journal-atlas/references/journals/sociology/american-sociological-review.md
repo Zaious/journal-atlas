@@ -128,24 +128,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23. The counts below are OpenAlex topic-assignment counts of unknown window; several exceed the 223 articles OpenAlex holds for 2021-2026, so they cannot be article counts (a work can carry several topics). They are listed as received from the scaffold and are not used for any claim.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S157620343,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 189.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Topic-assignment count |
-|-------|--------------|
-| Contemporary Sociological Theory and Practice | 2070 |
-| Intergenerational and Educational Inequality Studies | 1064 |
-| Family Dynamics and Relationships | 920 |
-| Urban, Neighborhood, and Segregation Studies | 829 |
-| Social Power and Status Dynamics | 758 |
-| Crime Patterns and Interventions | 646 |
-| German Social Sciences and History | 566 |
-| Criminal Justice and Penology | 537 |
-| Legal and Social Philosophy | 512 |
-| Crime, Deviance, and Social Control | 453 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Intergenerational and Educational Inequality Studies | 12 | 12 of 189 |
+| Labor market dynamics and wage inequality | 10 | 10 of 189 |
+| Criminal Justice and Corrections Analysis | 7 | 7 of 189 |
+| Family Dynamics and Relationships | 6 | 6 of 189 |
+| Cultural Capital and Social Class | 6 | 6 of 189 |
+| Religion and Society Interactions | 5 | 5 of 189 |
+| Gender Diversity and Inequality | 4 | 4 of 189 |
+| Policing Practices and Perceptions | 4 | 4 of 189 |
+| Urban, Neighborhood, and Segregation Studies | 4 | 4 of 189 |
+| Contemporary Sociological Theory and Practice | 4 | 4 of 189 |
 
 ### Orientation
 
@@ -411,5 +409,5 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; scope of counts and two page attributions corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

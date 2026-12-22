@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 100 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S124584455,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call listed ([source](https://www.sciencedirect.com/journal/electoral-studies/about/call-for-papers), read 2026-12-22); collections of 4 to 6 short articles are accepted ([source](https://www.sciencedirect.com/journal/electoral-studies/publish/guide-for-authors), read 2026-12-22) |
 
 ---
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S124584455,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 498 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 470 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S124584455,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Electoral Systems and Political Participation | 378 |
+| Populism, Right-Wing Movements | 42 |
+| Gender Politics and Representation | 14 |
+| Political Conflict and Governance | 6 |
+| Survey Methodology and Nonresponse | 6 |
+| European Union Policy and Governance | 5 |
+| Social Media and Politics | 5 |
+| Politics and Society in Latin America | 5 |
+| Fiscal Policies and Political Economy | 5 |
+| Judicial and Constitutional Studies | 4 |
 
 ### Orientation
 

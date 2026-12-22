@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 6 issues per year ([source](https://www.degruyterbrill.com/journal/key/ling/html), read 2026-12-22) |
-| **Articles per year (approx.)** | 37 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S126923661), read 2026-12-22) |
+| **Articles per year (approx.)** | 46 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Up to two special issues a year; proposals are welcome, no deadline given ([source 1](https://www.degruyterbrill.com/journal/key/ling/html); [source 2](https://www.degruyterbrill.com/publication/journal_key/LING/downloadAsset/LING_Special_Issues_Guidelines_new.pdf), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the instructions link to online submission and announce no pause ([source](https://www.degruyterbrill.com/publication/journal_key/LING/downloadAsset/LING_Information_for_Authors.pdf), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S126923661,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S126923661,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 231.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Syntax, Semantics, Linguistic Variation | 147 | 147 of 231 |
+| Phonetics and Phonology Research | 15 | 15 of 231 |
+| Linguistic Variation and Morphology | 9 | 9 of 231 |
+| Neurobiology of Language and Bilingualism | 7 | 7 of 231 |
+| Qualitative Research Methods and Ethics | 5 | 5 of 231 |
+| Language, Discourse, Communication Strategies | 4 | 4 of 231 |
+| Hearing Impairment and Communication | 4 | 4 of 231 |
+| Categorization, perception, and language | 4 | 4 of 231 |
+| Gender Studies in Language | 4 | 4 of 231 |
+| Reading and Literacy Development | 3 | 3 of 231 |
 
 ### Orientation
 

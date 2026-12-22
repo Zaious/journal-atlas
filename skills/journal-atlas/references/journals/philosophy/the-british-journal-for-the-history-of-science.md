@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year ([source](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/information/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 40 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No call for papers was listed ([source](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/announcements/call-for-papers), read 2026-12-22) |
 
 ---
@@ -122,22 +122,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S70812101), retrieved 2026-12-22): 5,914 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S70812101,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 198.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| History of Science and Medicine | 4044 |
-| History of Science and Natural History | 2244 |
-| Historical Philosophy and Science | 1786 |
-| Diverse Historical and Scientific Studies | 875 |
-| Historical Studies and Socio-cultural Analysis | 717 |
-| Philosophy of Biology and Scientific Explanation | 585 |
-| History and Developments in Astronomy | 405 |
-| Twentieth Century Scientific Developments | 339 |
-| History and Theory of Mathematics | 301 |
-| Biographical and Historical Analysis | 295 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| History of Science and Natural History | 45 | 45 of 198 |
+| History of Science and Medicine | 19 | 19 of 198 |
+| Historical Philosophy and Science | 15 | 15 of 198 |
+| Twentieth Century Scientific Developments | 10 | 10 of 198 |
+| International Science and Diplomacy | 10 | 10 of 198 |
+| Diverse Historical and Scientific Studies | 5 | 5 of 198 |
+| Space exploration and regulation | 4 | 4 of 198 |
+| History of Medicine and Tropical Health | 4 | 4 of 198 |
+| History and Developments in Astronomy | 4 | 4 of 198 |
+| Historical Studies and Socio-cultural Analysis | 4 | 4 of 198 |
 
 ### Orientation
 

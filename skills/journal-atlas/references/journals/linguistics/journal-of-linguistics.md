@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year ([source](https://www.cambridge.org/core/journals/journal-of-linguistics/information/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | 51 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S61363356), read 2026-12-22) |
+| **Articles per year (approx.)** | 36 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes, by proposal: well-developed proposals are encouraged (synopsis of up to 3 pages; 8-10 papers per issue); no deadline is given ([source](https://www.cambridge.org/core/journals/journal-of-linguistics/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the page on submitting links to ScholarOne and announces no pause ([source](https://www.cambridge.org/core/journals/journal-of-linguistics/information/author-instructions/submitting-your-materials), read 2026-12-22) |
 
@@ -127,13 +127,19 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S61363356,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S61363356,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 178.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Syntax, Semantics, Linguistic Variation | 112 | 112 of 178 |
+| Phonetics and Phonology Research | 20 | 20 of 178 |
+| Language Development and Disorders | 2 | 2 of 178 |
+| Language, Discourse, Communication Strategies | 1 | 1 of 178 |
+| Neurobiology of Language and Bilingualism | 1 | 1 of 178 |
+| Categorization, perception, and language | 1 | 1 of 178 |
+| Linguistics and language evolution | 1 | 1 of 178 |
 
 ### Orientation
 

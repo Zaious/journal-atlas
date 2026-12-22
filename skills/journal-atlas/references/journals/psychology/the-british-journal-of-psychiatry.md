@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Monthly, 12 issues a year ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 189 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S127936299,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call on the journal's calls page ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/announcements/call-for-papers), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S127936299), retrieved 2026-12-22): 32,218 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 947 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 367 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S127936299,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Schizophrenia research and treatment | 5745 |
-| Historical Psychiatry and Medical Practices | 5486 |
-| Mental Health and Psychiatry | 4742 |
-| Psychoanalysis and Psychopathology Research | 2910 |
-| Psychiatric care and mental health services | 2746 |
-| Psychology and Mental Health | 2611 |
-| Mental Health Treatment and Access | 2461 |
-| Treatment of Major Depression | 2226 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 1974 |
-| Psychotherapy Techniques and Applications | 1711 |
+| Schizophrenia research and treatment | 89 |
+| Historical Psychiatry and Medical Practices | 78 |
+| Suicide and Self-Harm Studies | 56 |
+| Treatment of Major Depression | 29 |
+| Mental Health Treatment and Access | 26 |
+| Dementia and Cognitive Impairment Research | 21 |
+| Maternal Mental Health During Pregnancy and Postpartum | 19 |
+| Eating Disorders and Behaviors | 17 |
+| Attention Deficit Hyperactivity Disorder | 16 |
+| Bipolar Disorder and Treatment | 16 |
 
 ### Orientation
 

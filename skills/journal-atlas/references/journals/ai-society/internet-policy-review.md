@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Research articles appear all year on a rolling basis and fall into quarterly issues ([source](https://policyreview.info/authors), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 41 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4210177192,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | 1 open call: Monetisation governance in the creator economy. Abstracts of 400 words by 15 February 2027 (the call's header still says 1 February 2027); full papers by 1 July 2027 ([source](https://policyreview.info/events/call-papers-monetisation-governance-creator-economy), read 2026-12-22) |
 | **Submission pauses** | Op-eds only: no new proposals until the end of 2026 (notice of 5 November 2026) ([source](https://policyreview.info/authors), read 2026-12-22) |
 
@@ -125,13 +125,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S4210177192,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 205 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 153 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S4210177192,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Digitalization, Law, and Regulation | 44 |
+| Ethics and Social Impacts of AI | 26 |
+| Blockchain Technology Applications and Security | 18 |
+| Freedom of Expression and Defamation | 16 |
+| Misinformation and Its Impacts | 11 |
+| Digital Economy and Work Transformation | 9 |
+| Privacy, Security, and Data Protection | 8 |
+| Digital Platforms and Economics | 8 |
+| Smart Cities and Technologies | 7 |
+| Social Media and Politics | 6 |
 
 ### Orientation
 
@@ -227,4 +236,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily request budget was used up on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |

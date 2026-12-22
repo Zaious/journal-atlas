@@ -119,24 +119,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S118719888,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 367.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Child and Adolescent Psychosocial and Emotional Development | 2290 |
-| Psychotherapy Techniques and Applications | 1436 |
-| Attachment and Relationship Dynamics | 756 |
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 672 |
-| Mental Health Research Topics | 670 |
-| Substance Abuse Treatment and Outcomes | 620 |
-| Behavioral and Psychological Studies | 526 |
-| Personality Disorders and Psychopathology | 526 |
-| Digital Mental Health Interventions | 494 |
-| Resilience and Mental Health | 483 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychotherapy Techniques and Applications | 69 | 69 of 367 |
+| Digital Mental Health Interventions | 28 | 28 of 367 |
+| Posttraumatic Stress Disorder Research | 21 | 21 of 367 |
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 19 | 19 of 367 |
+| Mindfulness and Compassion Interventions | 18 | 18 of 367 |
+| Substance Abuse Treatment and Outcomes | 17 | 17 of 367 |
+| Suicide and Self-Harm Studies | 17 | 17 of 367 |
+| Eating Disorders and Behaviors | 14 | 14 of 367 |
+| Personality Disorders and Psychopathology | 14 | 14 of 367 |
+| Child and Adolescent Psychosocial and Emotional Development | 13 | 13 of 367 |
 
 ### Orientation
 
@@ -277,5 +275,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

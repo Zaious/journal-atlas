@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 264 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S137478622,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Two open calls marked as ongoing, without a deadline: tutorial papers, and the Society for Computation in Psychology collection. One special issue a year is on computer technology in psychological research ([source 1](https://link.springer.com/collections/acahbidbih); [source 2](https://link.springer.com/journal/13428/aims-and-scope); [source 3](https://link.springer.com/journal/13428/collections), read 2026-12-22) |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S137478622), retrieved 2026-12-22): 5,677 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic, used in some other entries, is *(pending)*: the OpenAlex query for it was not available when this entry was written.
+> Based on 1,321 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 633 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S137478622,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
-### Top Topics (all years)
+### Top Topics (last 5 years)
 
-| Topic | Article Count |
+| Topic | Article Count (2021–2025) |
 |-------|--------------|
-| Psychometric Methodologies and Testing | 1075 |
-| Statistical Methods and Bayesian Inference | 701 |
-| Visual perception and processing mechanisms | 616 |
-| Neurobiology of Language and Bilingualism | 462 |
-| Reading and Literacy Development | 456 |
-| Neural and Behavioral Psychology Studies | 438 |
-| Categorization, perception, and language | 425 |
-| Gaze Tracking and Assistive Technology | 394 |
-| Statistical Methods and Applications | 369 |
-| Embedded Systems and FPGA Design | 353 |
+| Psychometric Methodologies and Testing | 166 |
+| Statistical Methods and Bayesian Inference | 87 |
+| Gaze Tracking and Assistive Technology | 87 |
+| Reading and Literacy Development | 68 |
+| Visual perception and processing mechanisms | 46 |
+| Categorization, perception, and language | 42 |
+| Neurobiology of Language and Bilingualism | 37 |
+| Face Recognition and Perception | 36 |
+| Emotion and Mood Recognition | 33 |
+| Neural and Behavioral Psychology Studies | 31 |
 
 ### Orientation
 

@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Quarterly ([source](https://journals.sagepub.com/home/slr), read 2026-12-22) |
-| **Articles per year (approx.)** | 36 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S201294665), read 2026-12-22) |
+| **Articles per year (approx.)** | 33 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/slr), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S201294665,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S201294665,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 166.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Phonetics and Phonology Research | 49 | 49 of 166 |
+| EFL/ESL Teaching and Learning | 32 | 32 of 166 |
+| Neurobiology of Language and Bilingualism | 23 | 23 of 166 |
+| Syntax, Semantics, Linguistic Variation | 18 | 18 of 166 |
+| Second Language Acquisition and Learning | 17 | 17 of 166 |
+| Language Development and Disorders | 10 | 10 of 166 |
+| Reading and Literacy Development | 2 | 2 of 166 |
+| Hearing Impairment and Communication | 2 | 2 of 166 |
+| Chaos, Complexity, and Education | 2 | 2 of 166 |
+| Categorization, perception, and language | 2 | 2 of 166 |
 
 ### Orientation
 

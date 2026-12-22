@@ -59,7 +59,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | 451 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 
 ---
@@ -126,22 +126,22 @@
 
 ## Subject Density
 
-> All-years counts from the OpenAlex source record ([source](https://api.openalex.org/sources/S71149355), retrieved 2026-12-22): 7,682 works in total. One work can count under more than one topic, so the rows do not add up to that total. The 2021–2025 count by primary topic is *(pending)*: a separate run adds it.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S71149355,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 2257.
 
-### Top Topics (all years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neurotransmitter Receptor Influence on Behavior | 1932 |
-| Schizophrenia research and treatment | 1904 |
-| Genetic Associations and Epidemiology | 1757 |
-| Neuroscience and Neuropharmacology Research | 1327 |
-| Treatment of Major Depression | 1009 |
-| Genetics and Neurodevelopmental Disorders | 875 |
-| Alzheimer's disease research and treatments | 602 |
-| Stress Responses and Cortisol | 582 |
-| Tryptophan and brain disorders | 573 |
-| Autism Spectrum Disorder Research | 572 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Schizophrenia research and treatment | 203 | 203 of 2257 |
+| Alzheimer's disease research and treatments | 127 | 127 of 2257 |
+| Treatment of Major Depression | 108 | 108 of 2257 |
+| Neurotransmitter Receptor Influence on Behavior | 95 | 95 of 2257 |
+| Genetic Associations and Epidemiology | 93 | 93 of 2257 |
+| Autism Spectrum Disorder Research | 88 | 88 of 2257 |
+| Genetics and Neurodevelopmental Disorders | 88 | 88 of 2257 |
+| Neuroscience and Neuropharmacology Research | 84 | 84 of 2257 |
+| Functional Brain Connectivity Studies | 79 | 79 of 2257 |
+| Bipolar Disorder and Treatment | 71 | 71 of 2257 |
 
 ### Orientation
 

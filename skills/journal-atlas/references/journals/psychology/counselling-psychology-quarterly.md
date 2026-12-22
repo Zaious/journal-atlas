@@ -116,24 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S1553775,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 195.
 
-> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+### Top Topics (2021-2025)
 
-### Top Topics (all years)
-
-| Topic | Article Count |
-|-------|--------------|
-| Psychotherapy Techniques and Applications | 418 |
-| Counseling Practices and Supervision | 360 |
-| Counseling, Therapy, and Family Dynamics | 247 |
-| Child and Adolescent Psychosocial and Emotional Development | 147 |
-| Attachment and Relationship Dynamics | 108 |
-| Educational and Psychological Assessments | 98 |
-| Academic and Historical Perspectives in Psychology | 91 |
-| Child Therapy and Development | 70 |
-| Mental Health Treatment and Access | 58 |
-| Resilience and Mental Health | 52 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Psychotherapy Techniques and Applications | 44 | 44 of 195 |
+| Counseling Practices and Supervision | 19 | 19 of 195 |
+| Suicide and Self-Harm Studies | 15 | 15 of 195 |
+| Mental Health Treatment and Access | 8 | 8 of 195 |
+| LGBTQ Health, Identity, and Policy | 7 | 7 of 195 |
+| COVID-19 and Mental Health | 7 | 7 of 195 |
+| Mindfulness and Compassion Interventions | 6 | 6 of 195 |
+| Telemedicine and Telehealth Implementation | 6 | 6 of 195 |
+| Psychological Well-being and Life Satisfaction | 5 | 5 of 195 |
+| Racial and Ethnic Identity Research | 4 | 4 of 195 |
 
 ### Orientation
 
@@ -261,6 +259,6 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
-| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

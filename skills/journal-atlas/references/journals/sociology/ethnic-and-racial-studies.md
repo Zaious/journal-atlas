@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Sixteen issues a year, a mixture of regular and special issues and three Review issues ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=rers20), read 2026-12-22) |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 171 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S96629499,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | Proposals are considered on a regular basis ([source](https://www.tandfonline.com/action/journalInformation?show=journalMetrics&journalCode=rers20), read 2026-12-22) |
 
 ---
@@ -124,13 +124,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S96629499,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 854 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 500 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S96629499,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Migration, Refugees, and Integration | 208 |
+| Racial and Ethnic Identity Research | 82 |
+| Diaspora, migration, transnational identity | 67 |
+| Jewish and Middle Eastern Studies | 27 |
+| Critical Race Theory in Education | 26 |
+| Migration and Exile Studies | 24 |
+| Race, History, and American Society | 23 |
+| Populism, Right-Wing Movements | 15 |
+| Social and Intergroup Psychology | 14 |
+| Migration and Labor Dynamics | 14 |
 
 ### Orientation
 

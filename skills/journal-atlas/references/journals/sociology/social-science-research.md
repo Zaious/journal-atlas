@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | *(pending)* |
+| **Articles per year (approx.)** | About 89 (articles and reviews, 2021–2025 average, counted in OpenAlex) ([source](https://api.openalex.org/works?filter=primary_location.source.id:S59311786,publication_year:2021-2025,type:article%7Creview), read 2026-12-22) |
 | **Special issues?** | No open call listed ([source](https://www.sciencedirect.com/journal/social-science-research/about/call-for-papers), read 2026-12-22) |
 
 ---
@@ -127,13 +127,22 @@
 
 ## Subject Density
 
-> The 2021–2025 article counts by primary topic are pending: the OpenAlex daily request budget was used up on 2026-12-22. The query is [here](https://api.openalex.org/works?filter=primary_location.source.id:S59311786,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id).
+> Based on 444 articles and reviews of 2021–2025 in OpenAlex, retrieved 2026-12-22. Each work is counted once, under its primary topic, so the rows add up to at most that total; the 10 largest below sum to 176 ([source](https://api.openalex.org/works?filter=primary_location.source.id:S59311786,publication_year:2021-2025,type:article%7Creview&group_by=primary_topic.id)).
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count (2021–2025) |
 |-------|--------------|
-| *(pending)* | |
+| Intergenerational and Educational Inequality Studies | 30 |
+| Family Dynamics and Relationships | 26 |
+| Labor market dynamics and wage inequality | 21 |
+| Migration, Refugees, and Integration | 18 |
+| School Choice and Performance | 15 |
+| Gender, Labor, and Family Dynamics | 15 |
+| Social and Intergroup Psychology | 14 |
+| Electoral Systems and Political Participation | 13 |
+| Health disparities and outcomes | 12 |
+| Crime Patterns and Interventions | 12 |
 
 ### Orientation
 

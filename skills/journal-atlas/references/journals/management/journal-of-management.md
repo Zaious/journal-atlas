@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | *(pending)* |
-| **Articles per year (approx.)** | 96 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S122767448), read 2026-12-22) |
+| **Articles per year (approx.)** | 92 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Yes: a special call for qualitative research takes proposals only from 1 to 15 January 2027, with full papers by 15 March 2028 ([source](https://journals.sagepub.com/pb-assets/PDF/Special%20Call%20Final%20Version-1713157578.pdf), read 2026-12-22). The yearly Review Issue takes proposals too; the last window was 1-30 June 2026 ([source](https://journals.sagepub.com/pb-assets/PDF/JOM%20Call%20for%20Review%20Issue%20Proposals%20-%20Due%20Jun%202026-1772428174800.pdf), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to the submission site and announce no pause ([source](https://journals.sagepub.com/author-instructions/jom), read 2026-12-22) |
 
@@ -127,13 +127,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S122767448,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S122767448,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 459.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Job Satisfaction and Organizational Behavior | 54 | 54 of 459 |
+| Corporate Finance and Governance | 35 | 35 of 459 |
+| Management and Organizational Studies | 35 | 35 of 459 |
+| Innovation and Knowledge Management | 27 | 27 of 459 |
+| Entrepreneurship Studies and Influences | 23 | 23 of 459 |
+| Corporate Social Responsibility Reporting | 20 | 20 of 459 |
+| Team Dynamics and Performance | 17 | 17 of 459 |
+| Gender Diversity and Inequality | 17 | 17 of 459 |
+| Political Influence and Corporate Strategies | 17 | 17 of 459 |
+| Human Resource and Talent Management | 14 | 14 of 459 |
 
 ### Orientation
 

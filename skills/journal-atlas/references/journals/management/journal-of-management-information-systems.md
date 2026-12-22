@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | 4 issues per year ([source](https://www.tandfonline.com/journals/mmis20/about-this-journal), read 2026-12-22) |
-| **Articles per year (approx.)** | 44 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S9954729), read 2026-12-22) |
+| **Articles per year (approx.)** | 42 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | *(pending)* |
 | **Taking submissions now?** | Yes: papers are sent by e-mail to the editor-in-chief; no pause is announced ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=mmis20), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S9954729,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S9954729,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 208.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Digital Platforms and Economics | 14 | 14 of 208 |
+| Information and Cyber Security | 12 | 12 of 208 |
+| Misinformation and Its Impacts | 12 | 12 of 208 |
+| Digital Marketing and Social Media | 9 | 9 of 208 |
+| Information Technology Governance and Strategy | 9 | 9 of 208 |
+| Blockchain Technology Applications and Security | 7 | 7 of 208 |
+| AI in Service Interactions | 7 | 7 of 208 |
+| FinTech, Crowdfunding, Digital Finance | 6 | 6 of 208 |
+| Consumer Market Behavior and Pricing | 5 | 5 of 208 |
+| Technology Adoption and User Behaviour | 4 | 4 of 208 |
 
 ### Orientation
 

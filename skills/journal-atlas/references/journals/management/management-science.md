@@ -60,7 +60,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Monthly ([source](https://pubsonline.informs.org/journal/mnsc), read 2026-12-22) |
-| **Articles per year (approx.)** | 528 works of all types dated 2025 in OpenAlex ([source](https://api.openalex.org/sources/S33323087), read 2026-12-22) |
+| **Articles per year (approx.)** | 454 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open special issue on the calls page. One conference call is open: AI and accounting research, Milan, papers or registered report proposals by 1 February 2027 ([source](https://pubsonline.informs.org/page/mnsc/calls-for-papers), read 2026-12-22) |
 | **Taking submissions now?** | Yes: the guidelines link to ScholarOne and announce no pause ([source](https://pubsonline.informs.org/page/mnsc/submission-guidelines), read 2026-12-22) |
 
@@ -126,13 +126,22 @@
 
 ## Subject Density
 
-> Pending: OpenAlex's shared daily request limit was used up when this entry was written (2026-12-22), so articles could not be counted by topic. The count to run is [this query](https://api.openalex.org/works?filter=primary_location.source.id:S33323087,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S33323087,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 2272.
 
 ### Top Topics (2021-2025)
 
 | Topic | Article Count | Articles 2021–2025 |
 |-------|--------------|--------------|
-| *(pending)* | *(pending)* | *(pending)* |
+| Financial Markets and Investment Strategies | 217 | 217 of 2272 |
+| Supply Chain and Inventory Management | 170 | 170 of 2272 |
+| Decision-Making and Behavioral Economics | 134 | 134 of 2272 |
+| Corporate Finance and Governance | 114 | 114 of 2272 |
+| Auditing, Earnings Management, Governance | 93 | 93 of 2272 |
+| Consumer Market Behavior and Pricing | 87 | 87 of 2272 |
+| Digital Platforms and Economics | 74 | 74 of 2272 |
+| Experimental Behavioral Economics Studies | 68 | 68 of 2272 |
+| Banking stability, regulation, efficiency | 58 | 58 of 2272 |
+| Advanced Bandit Algorithms Research | 49 | 49 of 2272 |
 
 ### Orientation
 

@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S31497010,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 389.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Language Development and Disorders | 1879 |
-| Reading and Literacy Development | 1164 |
-| Child and Animal Learning Development | 622 |
-| Phonetics and Phonology Research | 489 |
-| Diverse Scientific and Economic Studies | 391 |
-| Neurobiology of Language and Bilingualism | 380 |
-| Language, Discourse, Communication Strategies | 359 |
-| Syntax, Semantics, Linguistic Variation | 309 |
-| Multilingual Education and Policy | 236 |
-| Hearing Impairment and Communication | 214 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Language Development and Disorders | 290 | 290 of 389 |
+| Phonetics and Phonology Research | 22 | 22 of 389 |
+| Hearing Impairment and Communication | 10 | 10 of 389 |
+| Reading and Literacy Development | 9 | 9 of 389 |
+| Child and Animal Learning Development | 4 | 4 of 389 |
+| Language, Metaphor, and Cognition | 3 | 3 of 389 |
+| EFL/ESL Teaching and Learning | 2 | 2 of 389 |
+| Autism Spectrum Disorder Research | 2 | 2 of 389 |
+| Hearing Loss and Rehabilitation | 2 | 2 of 389 |
+| Second Language Acquisition and Learning | 2 | 2 of 389 |
 
 ### Orientation
 
