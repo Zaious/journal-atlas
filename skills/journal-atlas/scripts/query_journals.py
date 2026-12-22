@@ -5,7 +5,7 @@ query_journals.py — Deterministic filter queries over the journal knowledge ba
 Unlike fit_score.py (which computes weighted soft-fit scores for paper-vs-journal
 matching), this script handles structured boolean queries:
 
-  - "All Q1 psychology journals"
+  - "All philosophy journals that accept qualitative work"
   - "Open Access journals with h-index >= 100"
   - "Journals without AI permission gates"
   - "Sage journals with zero-embargo Green OA"
@@ -21,8 +21,12 @@ Usage:
     # h-index >= 100 (uses OpenAlex h-index, more reliable than JCR IF for our seed)
     python scripts/query_journals.py --min-h-index 100
 
-    # Q1 or Q2 journals in HCI (when Quartile is populated)
-    python scripts/query_journals.py --quartile Q1,Q2 --field hci
+    # Q1 or Q2 journals (very few entries state a quartile; the output says how many)
+    python scripts/query_journals.py --quartile Q1,Q2
+
+    # Conferences: all of them, or one folder; "hci" alone means the journals
+    python scripts/query_journals.py --field conferences
+    python scripts/query_journals.py --field conferences/hci
 
     # No AI permission gate
     python scripts/query_journals.py --no-ai-permission-gate
@@ -44,6 +48,8 @@ Pending fields:
     Many entries have fields marked *(pending)*. Pending fields are treated as
     UNKNOWN and excluded from matches — a "Q1 query" only returns journals
     that explicitly state Q1. This is the honest behavior; we never assume.
+    For every filter in use the output says how many entries have no value for
+    it, so that few matches are not mistaken for few such journals.
 
 Author: Cardinal (架構師), Journal Atlas project
 License: MIT
@@ -60,10 +66,10 @@ import sys
 import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any, Callable, NamedTuple, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import fit_score  # noqa: E402 - one review-time reader for scorer and query tool
+import fit_score  # noqa: E402 - the one reader of every entry field
 
 # Ensure UTF-8 stdout on Windows (default cp950 chokes on em-dashes, arrows, etc.)
 if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
@@ -82,7 +88,7 @@ class JournalRecord:
 
     path: Path
     name: str
-    field: str  # subdirectory name
+    field: str  # folder below the root: "hci", "conferences/hci"
     publisher: Optional[str] = None
     issn_print: Optional[str] = None
     impact_factor: Optional[float] = None
@@ -90,9 +96,11 @@ class JournalRecord:
     two_yr_citedness: Optional[float] = None
     quartile: Optional[str] = None
     oa_model: Optional[str] = None  # subscription / hybrid / full_oa / unknown
-    apc_usd: Optional[int] = None
+    apc_usd: Optional[int] = None  # price of open access; 0 = none is charged
+    apc_other: Optional[str] = None  # the same in another currency, not converted
     has_subscription_path: bool = False
     has_ai_permission_gate: Optional[bool] = None  # None = unknown
+    ai_text_rule: Optional[str] = None  # "banned" / "limited" / None
     word_limit: Optional[int] = None
     character_limit: Optional[int] = None  # in Chinese characters (字), never words
     review_time_months: Optional[float] = None
@@ -100,6 +108,7 @@ class JournalRecord:
     methodology_scores: dict[str, int] = field(default_factory=dict)
     last_verified: Optional[str] = None
     submission_languages: Optional[list[str]] = None  # None = not verified
+    publication_status: Optional[str] = None  # "ceased" / "closed" / "paused" / "dormant" / None
     extra: dict[str, Any] = field(default_factory=dict)
 
     @property
@@ -118,8 +127,10 @@ class JournalRecord:
             "quartile": self.quartile,
             "oa_model": self.oa_model,
             "apc_usd": self.apc_usd,
+            "apc_other": self.apc_other,
             "has_subscription_path": self.has_subscription_path,
             "has_ai_permission_gate": self.has_ai_permission_gate,
+            "ai_text_rule": self.ai_text_rule,
             "word_limit": self.word_limit,
             "character_limit": self.character_limit,
             "review_time_months": self.review_time_months,
@@ -127,16 +138,18 @@ class JournalRecord:
             "last_verified": self.last_verified,
             "language_class": self.language_class,
             "submission_languages": self.submission_languages,
+            "publication_status": self.publication_status,
         }
 
 
 # ---------- Parsing ----------
 
 
-def parse_journal_file(path: Path) -> JournalRecord:
-    """Extract structured fields from a journal .md file (regex-based parser)."""
+def parse_journal_file(path: Path, journals_root: Optional[Path] = None) -> JournalRecord:
+    """Read an entry with fit_score.py's readers, so that this tool and the
+    scorer cannot disagree about a venue."""
     content = path.read_text(encoding="utf-8")
-    field_name = path.parent.name
+    field_name = fit_score.field_of(path, journals_root or fit_score.JOURNALS_ROOT)
 
     rec = JournalRecord(
         path=path,
@@ -147,70 +160,32 @@ def parse_journal_file(path: Path) -> JournalRecord:
     # Identity
     rec.publisher = _extract_table_value(content, "Publisher")
     rec.submission_languages = fit_score.submission_languages(content)
+    rec.publication_status = fit_score.publication_status(content)[0]
     rec.issn_print = _extract_table_value(content, r"ISSN \(Print\)")
 
-    # Metrics — try several field labels
-    if_str = _extract_table_value(content, "Impact Factor")
-    rec.impact_factor = _to_float(if_str)
-    rec.h_index = _to_int(_extract_table_value(content, "h-index"))
-    rec.two_yr_citedness = _to_float(
-        _extract_table_value(content, "2-Year Mean Citedness")
-        or _extract_table_value(content, "2yr Mean Citedness")
-        or _extract_table_value(content, "2-yr Mean Citedness")
-    )
-    quart = _extract_table_value(content, "Quartile.*?")
-    rec.quartile = _normalize_quartile(quart) if quart else None
+    # Metrics
+    for name, value in fit_score.read_metrics(content).items():
+        setattr(rec, name, value)
 
     # Format
     rec.character_limit = fit_score.extract_character_limit(content)
     rec.word_limit = fit_score._extract_word_limit(content)
 
     # Open Access / APC
-    oa_section = _extract_subsection(content, "Open Access") or content
-    rec.has_subscription_path = _detect_subscription_path(content)
-    rec.oa_model = _detect_oa_model(oa_section, rec.has_subscription_path)
-    apc_str = _extract_table_value(oa_section, "APC")
-    rec.apc_usd = _parse_apc(apc_str)
+    access = fit_score.read_open_access(content)
+    rec.has_subscription_path = access.subscription_path
+    rec.oa_model = access.model
+    rec.apc_usd = access.apc_usd
+    rec.apc_other = access.apc_other
 
-    # AI policy — read the explicit "Explicit permission gate?" row's Yes/No
-    ai_section = _extract_subsection(content, "AI Policy")
-    if ai_section:
-        m = re.search(
-            r"\|\s*\*\*Explicit permission gate\??\*\*\s*\|\s*([^|]+)",
-            ai_section, re.IGNORECASE
-        )
-        if m:
-            value = m.group(1).strip().lower()
-            if value.startswith("yes"):
-                rec.has_ai_permission_gate = True
-            elif value.startswith("no"):
-                rec.has_ai_permission_gate = False
-            # "conditional" or pending → leave as None (unknown)
+    # Policies ("conditional" or pending = unknown)
+    rec.has_ai_permission_gate = fit_score._detect_ai_permission_gate(content)
+    rec.ai_text_rule = fit_score._extract_ai_text_rule(content)
+    rec.has_zero_embargo = fit_score.zero_embargo(content)
 
-    # Embargo
-    preprint_section = _extract_subsection(content, "Preprint Policy") or content
-    rec.has_zero_embargo = bool(
-        re.search(r"zero[- ]embargo|no embargo|0\s*months?\s*embargo", preprint_section, re.IGNORECASE)
-    )
-
-    # Methodology preferences (for query like "where is autoethnography >=3")
-    method_section = _extract_subsection(content, "Methodological Preferences")
-    if method_section:
-        for line in method_section.splitlines():
-            m = re.match(r"\|\s*([^|]+?)\s*\|\s*([0-5])\s*\|", line)
-            if m:
-                method = m.group(1).strip().lower()
-                rec.methodology_scores[method] = int(m.group(2))
-
-    # Review cycle time
-    review_section = _extract_subsection(content, "Review Cycle Time")
-    if review_section:
-        m = re.search(
-            r"Time to acceptance.*?\|\s*([^|]+)\|",
-            review_section, re.IGNORECASE
-        )
-        if m:
-            rec.review_time_months = _parse_review_time_cell(m.group(1))
+    # For queries like "where is ethnography >= 3"
+    rec.methodology_scores = fit_score.methodology_scores(content)
+    rec.review_time_months = fit_score._extract_review_time(content)
 
     # Last verified
     m = re.search(r"\*\*Last verified\*\*:?\s*(\d{4}-\d{2}-\d{2})", content)
@@ -240,41 +215,6 @@ def _extract_table_value(content: str, label_pattern: str) -> Optional[str]:
     return value
 
 
-def _extract_subsection(content: str, name: str) -> Optional[str]:
-    pattern = re.compile(
-        rf"^#{{2,3}} +{re.escape(name)}\s*$(.*?)(?=^#{{2,3}} +|\Z)",
-        re.MULTILINE | re.DOTALL,
-    )
-    match = pattern.search(content)
-    return match.group(1) if match else None
-
-
-def _detect_subscription_path(content: str) -> bool:
-    oa_section = _extract_subsection(content, "Open Access") or content
-    return bool(
-        re.search(
-            r"(subscription[^|]*\|\s*\$?\s*0\b"
-            r"|subscription[^.]*no APC"
-            r"|\bModel\b[^|]*\|\s*Subscription\b"
-            r"|\bModel\b[^|]*\|\s*Hybrid\b)",
-            oa_section,
-            re.IGNORECASE,
-        )
-    )
-
-
-def _detect_oa_model(oa_section: str, has_subscription_path: bool) -> str:
-    if re.search(r"\bModel\b[^|]*\|\s*Full OA", oa_section, re.IGNORECASE):
-        return "full_oa"
-    if re.search(r"\bModel\b[^|]*\|\s*Hybrid", oa_section, re.IGNORECASE):
-        return "hybrid"
-    if re.search(r"\bModel\b[^|]*\|\s*Subscription\b(?!\s*\+)", oa_section, re.IGNORECASE):
-        return "subscription"
-    if has_subscription_path:
-        return "hybrid"
-    return "unknown"
-
-
 def _parse_review_time_cell(cell: str) -> Optional[float]:
     """Months read from a "Time to acceptance" cell, by the same reader the
     scorer uses. This used to take the cell's first number, so "Blank. SciRev
@@ -285,127 +225,105 @@ def _parse_review_time_cell(cell: str) -> Optional[float]:
 
 
 def _parse_apc(s: Optional[str]) -> Optional[int]:
-    if not s:
-        return None
-    m = re.search(fit_score.USD_AMOUNT, s)
-    if not m:
-        return None
-    try:
-        return int(m.group(1).replace(",", ""))
-    except ValueError:
-        return None
-
-
-def _normalize_quartile(s: str) -> Optional[str]:
-    m = re.search(r"\bQ([1-4])\b", s)
-    return f"Q{m.group(1)}" if m else None
-
-
-def _to_float(s: Optional[str]) -> Optional[float]:
-    if not s:
-        return None
-    m = re.search(r"(\d+(?:\.\d+)?)", s)
-    return float(m.group(1)) if m else None
-
-
-def _to_int(s: Optional[str]) -> Optional[int]:
-    if not s:
-        return None
-    m = re.search(r"(\d[\d,]*)", s)
-    if not m:
-        return None
-    try:
-        return int(m.group(1).replace(",", ""))
-    except ValueError:
-        return None
+    """US dollars in an APC cell; lint_content.py calls this."""
+    return fit_score.parse_fee(s)[0]
 
 
 # ---------- Filtering ----------
 
 
+class Filter(NamedTuple):
+    """One filter in use. An entry whose value is None is left out and counted."""
+    label: str
+    value: Callable[[JournalRecord], Any]
+    test: Callable[[Any], bool]
+
+
+def _impact(rec: JournalRecord) -> Optional[float]:
+    """The Impact Factor, or the 2-year citedness when there is none."""
+    return rec.impact_factor if rec.impact_factor is not None else rec.two_yr_citedness
+
+
+def active_filters(args: argparse.Namespace) -> list[Filter]:
+    filters: list[Filter] = []
+
+    def add(wanted: Any, label: str, value: Callable, test: Callable) -> None:
+        if wanted is not None and wanted is not False:
+            filters.append(Filter(label, value, test))
+
+    add(args.publisher, "publisher", lambda r: r.publisher, lambda v: args.publisher.lower() in v.lower())
+    known_class = args.language_class if args.language_class != fit_score.LANG_UNVERIFIED else None
+    add(known_class, "submission languages",
+        lambda r: r.language_class if r.submission_languages else None, lambda v: v == args.language_class)
+    add(args.submission_language, "submission languages", lambda r: r.submission_languages,
+        lambda v: args.submission_language in {fit_score.base_language(name) for name in v})
+    add(args.oa_model if args.oa_model != fit_score.OA_UNKNOWN else None, "open access model",
+        lambda r: None if r.oa_model == fit_score.OA_UNKNOWN else r.oa_model, lambda v: v == args.oa_model)
+    # Nobody who asks for venues without a permission gate wants one that
+    # refuses AI-written text outright.
+    add(args.has_ai_permission_gate is not None or None, "AI permission gate",
+        lambda r: None if r.has_ai_permission_gate is None else (r.has_ai_permission_gate, r.ai_text_rule),
+        lambda v: v[0] == args.has_ai_permission_gate and (v[0] or v[1] != "banned"))
+    add(args.min_if, "Impact Factor or 2-year citedness", _impact, lambda v: v >= args.min_if)
+    add(args.max_if, "Impact Factor or 2-year citedness", _impact, lambda v: v <= args.max_if)
+    add(args.min_h_index, "h-index", lambda r: r.h_index, lambda v: v >= args.min_h_index)
+    add(args.max_h_index, "h-index", lambda r: r.h_index, lambda v: v <= args.max_h_index)
+    add(args.quartile, "quartile", lambda r: r.quartile,
+        lambda v: v in {q.strip().upper() for q in args.quartile.split(",")})
+    add(args.min_word_limit, "word limit", lambda r: r.word_limit, lambda v: v >= args.min_word_limit)
+    add(args.min_character_limit, "character limit", lambda r: r.character_limit,
+        lambda v: v >= args.min_character_limit)
+    add(args.max_apc, "fee in US dollars", lambda r: r.apc_usd, lambda v: v <= args.max_apc)
+    add(args.min_apc, "fee in US dollars", lambda r: r.apc_usd, lambda v: v >= args.min_apc)
+    add(args.zero_embargo, "embargo on the accepted version", lambda r: r.has_zero_embargo, bool)
+    add(args.max_review_months, "time to acceptance", lambda r: r.review_time_months,
+        lambda v: v <= args.max_review_months)
+    add(args.methodology, f'receptiveness to "{args.methodology}"',
+        lambda r: fit_score.methodology_level(r.methodology_scores, args.methodology),
+        lambda v: v >= args.min_methodology_score)
+    return filters
+
+
+def in_scope(rec: JournalRecord, args: argparse.Namespace) -> bool:
+    """The filters every entry can answer: field, still published, unverified."""
+    return ((args.include_ceased or rec.publication_status not in fit_score.NOT_A_TARGET)
+            and (not args.field or fit_score.in_field(rec.field, args.field))
+            and (args.oa_model != fit_score.OA_UNKNOWN or rec.oa_model == fit_score.OA_UNKNOWN)
+            and (args.language_class != fit_score.LANG_UNVERIFIED
+                 or rec.language_class == fit_score.LANG_UNVERIFIED))
+
+
+def _passes(rec: JournalRecord, f: Filter) -> bool:
+    value = f.value(rec)
+    return value is not None and f.test(value)
+
+
 def matches(rec: JournalRecord, args: argparse.Namespace) -> bool:
     """Return True if record passes all active filters."""
+    return in_scope(rec, args) and all(_passes(rec, f) for f in active_filters(args))
 
-    if args.field and rec.field != args.field:
-        return False
 
-    if args.publisher:
-        if not rec.publisher or args.publisher.lower() not in rec.publisher.lower():
-            return False
-
-    if args.language_class and rec.language_class != args.language_class:
-        return False
-
-    if args.submission_language:  # not verified = unknown, so excluded
-        if args.submission_language not in {
-                fit_score.base_language(name) for name in rec.submission_languages or []}:
-            return False
-
-    if args.oa_model and rec.oa_model != args.oa_model:
-        return False
-
-    if args.has_ai_permission_gate is not None:
-        if rec.has_ai_permission_gate is None:  # unknown — exclude
-            return False
-        if rec.has_ai_permission_gate != args.has_ai_permission_gate:
-            return False
-
-    # Impact Factor (fallback to 2yr citedness when JCR IF missing)
-    if_value = rec.impact_factor if rec.impact_factor is not None else rec.two_yr_citedness
-    if args.min_if is not None:
-        if if_value is None or if_value < args.min_if:
-            return False
-    if args.max_if is not None:
-        if if_value is None or if_value > args.max_if:
-            return False
-
-    if args.min_h_index is not None:
-        if rec.h_index is None or rec.h_index < args.min_h_index:
-            return False
-    if args.max_h_index is not None:
-        if rec.h_index is None or rec.h_index > args.max_h_index:
-            return False
-
-    if args.quartile:
-        wanted = {q.strip().upper() for q in args.quartile.split(",")}
-        if not rec.quartile or rec.quartile.upper() not in wanted:
-            return False
-
-    if args.min_word_limit is not None:
-        if rec.word_limit is None or rec.word_limit < args.min_word_limit:
-            return False
-
-    if args.min_character_limit is not None:
-        if rec.character_limit is None or rec.character_limit < args.min_character_limit:
-            return False
-
-    if args.max_apc is not None:
-        if rec.apc_usd is None or rec.apc_usd > args.max_apc:
-            return False
-    if args.min_apc is not None:
-        if rec.apc_usd is None or rec.apc_usd < args.min_apc:
-            return False
-
-    if args.zero_embargo:
-        if not rec.has_zero_embargo:
-            return False
-
-    if args.max_review_months is not None:
-        if rec.review_time_months is None or rec.review_time_months > args.max_review_months:
-            return False
-
-    if args.methodology:
-        method = args.methodology.lower()
-        score = None
-        for k, v in rec.methodology_scores.items():
-            if method in k:
-                score = v
-                break
-        threshold = args.min_methodology_score or 3
-        if score is None or score < threshold:
-            return False
-
-    return True
+def unknown_messages(records: list[JournalRecord], args: argparse.Namespace) -> list[str]:
+    """For each filter in use, how many entries could not be judged by it, and
+    how many venues are missing from the answer for no other reason."""
+    scope = [r for r in records if in_scope(r, args)]
+    filters = active_filters(args)
+    lines = []
+    for label, value in {f.label: f.value for f in filters}.items():
+        missing = [r for r in scope if value(r) is None]
+        if missing:
+            line = f"{label}: {len(missing)} of {len(scope)} entries have no value and are left out"
+            other = sum(bool(r.apc_other) for r in missing) if label == "fee in US dollars" else 0
+            lines.append(line + (f" ({other} of them give a fee in another currency)" if other else ""))
+    unknown = sum(not all(_passes(r, f) for f in filters)
+                  and all(f.value(r) is None or f.test(f.value(r)) for f in filters) for r in scope)
+    if unknown:
+        lines.append(f"{unknown} venues are left out only because a value is unknown; they may fit")
+    if args.has_ai_permission_gate is False:
+        banned = sum(r.has_ai_permission_gate is False and r.ai_text_rule == "banned" for r in scope)
+        if banned:
+            lines.append(f"AI permission gate: {banned} without a gate refuse AI-written text and are left out")
+    return lines
 
 
 # ---------- Output ----------
@@ -438,6 +356,14 @@ def _pad(text: str, width: int) -> str:
     return text + " " * (width - _width(text))
 
 
+MAX_CELL = 40
+
+
+def _cut(text: str) -> str:
+    """One long publisher note used to widen every row of the table."""
+    return text if len(text) <= MAX_CELL else text[:MAX_CELL - 1].rstrip() + "…"
+
+
 def render_table(records: list[JournalRecord], columns: list[str]) -> str:
     """Pretty-print as aligned columns."""
     if not records:
@@ -445,7 +371,7 @@ def render_table(records: list[JournalRecord], columns: list[str]) -> str:
 
     # Compute column widths
     headers = columns
-    rows = [[_fmt_field(r, c) for c in columns] for r in records]
+    rows = [[_cut(_fmt_field(r, c)) for c in columns] for r in records]
     widths = [max(_width(headers[i]), *(_width(row[i]) for row in rows)) for i in range(len(headers))]
 
     lines = []
@@ -494,20 +420,8 @@ def render_markdown(records: list[JournalRecord], columns: list[str]) -> str:
         return "*(no matches)*"
     header = "| " + " | ".join(columns) + " |"
     sep = "|" + "|".join("---" for _ in columns) + "|"
-    rows = ["| " + " | ".join(_fmt_field(r, c) for c in columns) + " |" for r in records]
+    rows = ["| " + " | ".join(_cut(_fmt_field(r, c)) for c in columns) + " |" for r in records]
     return "\n".join([header, sep] + rows)
-
-
-# ---------- File discovery ----------
-
-
-def collect_files(journals_root: Path) -> list[Path]:
-    if not journals_root.exists():
-        return []
-    return sorted(
-        p for p in journals_root.rglob("*.md")
-        if p.name not in {"README.md", ".gitkeep"}
-    )
 
 
 # ---------- CLI ----------
@@ -528,7 +442,7 @@ def parse_args() -> argparse.Namespace:
     )
 
     # Field / publisher / OA model
-    parser.add_argument("--field", type=str, help="Filter by field directory")
+    parser.add_argument("--field", type=str, help='Folder of entries: "hci" (journals only), "conferences", "conferences/hci"')
     parser.add_argument("--publisher", type=str, help="Substring match on publisher")
     parser.add_argument(
         "--oa-model",
@@ -538,6 +452,8 @@ def parse_args() -> argparse.Namespace:
     )
 
     # Submission language
+    parser.add_argument("--include-ceased", action="store_true",
+                   help="Also list venues that are no longer published or closed to submissions (left out by default)")
     parser.add_argument(
         "--language-class", choices=fit_score.LANGUAGE_CLASSES,
         help="By accepted manuscript language (unverified = nobody has checked)",
@@ -554,7 +470,7 @@ def parse_args() -> argparse.Namespace:
                           help="Only journals requiring AI permission")
     ai_group.add_argument("--no-ai-permission-gate", action="store_const",
                           dest="has_ai_permission_gate", const=False,
-                          help="Exclude journals requiring AI permission")
+                          help="Exclude journals requiring AI permission, and those that refuse AI-written text")
     parser.set_defaults(has_ai_permission_gate=None)
 
     # Metrics
@@ -585,7 +501,7 @@ def parse_args() -> argparse.Namespace:
 
     # Methodology
     parser.add_argument("--methodology", type=str,
-                        help="Methodology label (e.g. 'autoethnography') — match if receptiveness >= threshold")
+                        help="Methodology label (e.g. 'ethnography') — match if receptiveness >= threshold")
     parser.add_argument("--min-methodology-score", type=int, default=3,
                         help="Min methodology receptiveness (default 3)")
 
@@ -593,7 +509,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--journals-root",
         type=Path,
-        default=Path("references/journals"),
+        default=fit_score.JOURNALS_ROOT,
         help="Root directory of journal entries",
     )
     parser.add_argument(
@@ -620,15 +536,19 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
 
-    files = collect_files(args.journals_root)
+    files = fit_score.entry_files(args.journals_root)
     if not files:
         print(f"No journal files under {args.journals_root}", file=sys.stderr)
+        return 1
+    problem = fit_score.unknown_fields(args.journals_root, [args.field]) if args.field else None
+    if problem:
+        print(problem, file=sys.stderr)
         return 1
 
     records: list[JournalRecord] = []
     for path in files:
         try:
-            records.append(parse_journal_file(path))
+            records.append(parse_journal_file(path, args.journals_root))
         except Exception as exc:
             print(f"Skipping {path}: {exc}", file=sys.stderr)
 
@@ -641,6 +561,11 @@ def main() -> int:
             return (v is None, v if v is not None else "")
         filtered.sort(key=sort_key, reverse=args.sort_by in {"h_index", "impact_factor", "two_yr_citedness"})
 
+    notes = unknown_messages(records, args)
+    if args.format != "table":
+        for note in notes:
+            print(f"NOTE: {note}", file=sys.stderr)
+
     columns = ([c.strip() for c in args.columns.split(",") if c.strip()] if args.columns
                else default_columns(filtered, args))
 
@@ -652,6 +577,8 @@ def main() -> int:
         print(render_markdown(filtered, columns))
     else:
         print(f"=== {len(filtered)} of {len(records)} journals match ===")
+        for note in notes:
+            print(note)
         print()
         print(render_table(filtered, columns))
 

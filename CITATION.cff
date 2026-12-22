@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use Journal Atlas in your research or work, please cite it as below."
+message: "If you use Journal Atlas in your research or work, please cite the JCDL 2026 paper; to point at the corpus itself, use a DOI under identifiers."
 title: "Journal Atlas: A Community-Maintained Knowledge Base of Academic Journal Fit Metadata"
 abstract: >-
   Journal Atlas is an AI-native, community-maintained knowledge base that
@@ -9,8 +9,7 @@ abstract: >-
   SCImago, JCR) do not cover. Distributed as a Claude Agent Skill compatible
   with Claude Desktop, Claude Code, ChatGPT, and other agent platforms.
 # software rather than dataset: the unit of distribution is a repository you
-# install into an agent client, carrying a scorer as well as the 399 curated
-# entries. Zenodo types the archived releases the same way.
+# install into an agent client, carrying a scorer as well as the entries. Zenodo types the archived releases the same way.
 type: software
 authors:
   - family-names: "Lee"
@@ -28,6 +27,31 @@ contact:
     email: "zaious.design@gmail.com"
 repository-code: "https://github.com/Zaious/journal-atlas"
 url: "https://github.com/Zaious/journal-atlas"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22272330"
+    description: "The project as a whole; resolves to the newest archived release"
+  - type: doi
+    value: "10.5281/zenodo.22272331"
+    description: "The state the JCDL 2026 paper describes (tag jcdl2026, 2026-09-03)"
+preferred-citation:
+  type: conference-paper
+  title: "Journal Atlas: Venue Fit Scoring Under Incomplete Evidence, and the Corpus Method It Requires"
+  authors:
+    - family-names: "Lee"
+      given-names: "Meng-Han"
+      orcid: "https://orcid.org/0009-0007-1685-0877"
+  collection-title: "Proceedings of the 26th ACM/IEEE Joint Conference on Digital Libraries"
+  conference:
+    name: "JCDL '26: The 2026 ACM/IEEE Joint Conference on Digital Libraries"
+  publisher:
+    name: "ACM"
+  year: 2026
+  month: 10
+  start: 1
+  end: 5
+  doi: "10.1145/3805696.3846515"
+  url: "https://doi.org/10.1145/3805696.3846515"
 license: "CC-BY-SA-4.0"
 license-url: "https://creativecommons.org/licenses/by-sa/4.0/"
 keywords:
@@ -41,18 +65,20 @@ keywords:
   - knowledge base
 references:
   - type: article
-    title: "Agentic Social Affordance Framework (ASAF): Agent Identity Design as a Collaboration Interface in Multi-Agent Systems"
+    title: "Agentic social affordance framework (ASAF): agent identity design as a collaboration interface in multi-agent systems"
     authors:
       - family-names: "Lee"
         given-names: "Meng-Han"
         orcid: "https://orcid.org/0009-0007-1685-0877"
-    year: 2025
-    journal: "Frontiers in Computer Science — Human-Media Interaction"
+    year: 2026
+    month: 8
+    volume: 8
+    journal: "Frontiers in Computer Science"
     notes: >-
       Theoretical foundation. Journal Atlas emerged during the manuscript
       submission process of this paper and is itself an instantiation of ASAF's
       agent-identity-as-collaboration-interface principles: each journal entry
       acts as a structured affordance surface that human and AI agents can
       jointly reason over.
-    doi: "10.5281/zenodo.19652278"
-    url: "https://doi.org/10.5281/zenodo.19652278"
+    doi: "10.3389/fcomp.2026.1860996"
+    url: "https://doi.org/10.3389/fcomp.2026.1860996"

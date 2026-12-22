@@ -1,18 +1,28 @@
 # Contributing: the two holes and the two paths in full
 
-> Moved here from the [README](../README.md) on 2026-12-18; the text is unchanged apart from heading levels and relative links.
+**You do not need a GitHub account.** The form at
+[journal-atlas.chroniclecore.com/contribute](https://journal-atlas.chroniclecore.com/contribute/)
+takes anything from one sentence to a full entry, and the contribution skill can
+send your text for you.
 Everything else you can do: [README](../README.md#contributing--the-two-things-that-actually-move-this) and [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-> **Hole 1 — most of the academy is thin or missing.** Twenty field directories, 75% of
-> the entries in four adjacent fields. Library science, communication, sociology,
-> anthropology, political science, linguistics and game studies have four to six journals each; there are
-> no physical sciences, law or marketing (the `ai-society/` directory holds
-> science-and-technology-studies and media journals only).
+> **Hole 1: most of the academy is thin or missing.** Journals are in
+> <!--n:journal_fields-->20<!--/n--> field folders, but
+> <!--n:core_pct-->69<!--/n-->% of all entries are in psychology, philosophy,
+> human-computer interaction and cognitive science. Anthropology, linguistics,
+> political science and game studies have a handful of journals each. There is no
+> law or marketing, and physics has <!--n:entries_physics-->3<!--/n--> entries.
+> Current numbers per field are in the table in the
+> [README](../README.md).
 >
-> **Hole 2 — no entry has a human who has submitted or reviewed behind it: 0 of
-> 493.** The 230 AI-Researched entries carry policy and topic facts with sources
-> and nothing about how it actually goes; the 114 Sourced entries cite more, and are
-> just as unreviewed by anyone who has been through the process there.
+> **Hole 2: hardly any entry has a person behind it who has submitted or
+> reviewed there.** <!--n:first_hand-->12<!--/n--> of
+> <!--n:total-->566<!--/n--> entries carry a first-hand report, and
+> <!--n:first_hand_public_log-->12<!--/n--> of these quote a submission log that
+> an author keeps in public. The <!--n:ai-->448<!--/n--> AI-Researched entries
+> have policy and topic facts with sources and little about how a submission
+> goes. The <!--n:sourced-->114<!--/n--> Sourced entries cite more, but
+> were not checked by a person either.
 
 ## Path 1 — Bring your whole field in, the way we did
 
@@ -51,7 +61,7 @@ Say so in the issue and the target list can be built with you.
 
 **If you have submitted to or reviewed for a journal, you hold data this project
 cannot obtain any other way.** No amount of AI research reaches it. It is
-precisely the four dimensions the 236 AI-researched entries are missing:
+precisely what the AI-Researched entries are missing:
 
 - Does the reviewer pool judge qualitative work by quantitative standards?
 - Is the stated word limit real, or is it negotiable in practice?
@@ -59,11 +69,17 @@ precisely the four dimensions the 236 AI-researched entries are missing:
 - Which topics get a rougher ride than the scope statement admits?
 - What does a desk rejection there actually mean, and where should it go next?
 
-```bash
-/ja-validate <journal name>
+In Claude Code, with the plugin installed:
+
+```
+/journal-atlas:ja-validate <journal name>
 ```
 
-It interviews you conversationally and writes a PR-ready patch into `dist/`.
+It interviews you and writes the result into `dist/`. You can then send it from
+the same session, paste it into the
+[form](https://journal-atlas.chroniclecore.com/contribute/), or open a pull
+request. Without Claude Code, use the form directly.
+
 Ten minutes about one journal you know well is worth more than a hundred entries
 of policy scraping — and if it contradicts what an entry currently claims, say
 so: contradictions are handled by the [dispute

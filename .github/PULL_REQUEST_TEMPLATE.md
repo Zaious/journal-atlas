@@ -12,10 +12,12 @@
 
 ## Checklist
 
+<!-- For journal entries. For other changes, delete what does not apply. -->
+
 - [ ] `Last verified` date is present and accurate
 - [ ] Changelog row added at the bottom of the journal file
 - [ ] Factual claims cite a source (URL or note)
-- [ ] Soft Metadata marked as `(community estimate)` where subjective
+- [ ] Soft Metadata says what it rests on (a source with counts, or a first-hand report), or stays `(pending)`
 - [ ] File name follows naming convention (lowercase kebab-case, full name)
 - [ ] File is in the correct field directory
 

@@ -10,6 +10,7 @@ somewhere nobody looks; and /api/health shows a count, never content.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -102,9 +103,45 @@ def test_filled_trap_field_is_kept_apart_not_dropped(contrib):
 def test_suspect_folder_has_its_own_cap(contrib, monkeypatch):
     client, root = contrib
     monkeypatch.setattr(main, "CONTRIB_STORE", contribute.Store(suspect_per_day=1))
-    for addr in ("10.1.0.1", "10.1.0.2"):
-        assert post(client, {**VALID, "leave_this_empty": "x"}, addr=addr).status_code == 202
+    assert post(client, {**VALID, "leave_this_empty": "x"}, addr="10.1.0.1").status_code == 202
+    # It used to answer 202 with a reference number and keep nothing.
+    r = post(client, {**VALID, "leave_this_empty": "x"}, addr="10.1.0.2")
+    assert r.status_code == 503 and set(r.json()) == {"message"}
     assert len(stored(root / "suspect")) == 1
+
+
+@pytest.mark.parametrize("body", [
+    b'{"kind": "other", "source": "site", "consent": true, "message": "half \\ud83d"}',
+    b"[" * 100_000,
+    b'{"a": ' * 20_000,
+])
+def test_malformed_bodies_are_422_not_500(contrib, body):
+    client, root = contrib
+    r = client.post("/api/contribute", content=body, headers={"content-type": "application/json"})
+    assert r.status_code == 422
+    assert stored(root) == []
+
+
+def test_a_message_of_invisible_characters_is_empty(contrib):
+    client, root = contrib
+    assert post(client, {**VALID, "message": "\u200b \u200d\ufeff"}).status_code == 422
+    # Joiners inside real text stay: some scripts and emoji need them.
+    assert post(client, {**VALID, "message": "a\u200db"}).status_code == 202
+    assert stored(root)[0]["message"] == "a\u200db"
+
+
+def test_health_says_how_long_the_oldest_has_waited(contrib):
+    client, root = contrib
+    assert client.get("/api/health").json()["contributions_oldest_days"] is None
+    post(client, VALID)
+    assert client.get("/api/health").json()["contributions_oldest_days"] == 0
+    # A flagged one counts as well: it may be a person's.
+    (root / "suspect").mkdir()
+    old = {"id": "c-old", "received": "2020-01-01T00:00:00Z", "message": "x"}
+    (root / "suspect" / "2020-01-01.jsonl").write_text(json.dumps(old) + "\n", encoding="utf-8")
+    assert client.get("/api/health").json()["contributions_oldest_days"] > 2000
+    assert review_contributions.main(["--dir", str(root), "verdict", "c-old", "reject"]) == 0
+    assert client.get("/api/health").json()["contributions_oldest_days"] == 0
 
 
 def test_no_user_agent_is_needed(contrib):
@@ -151,6 +188,7 @@ def test_per_client_rate_limit(contrib):
         assert post(client, VALID).status_code == 202
     r = post(client, VALID)
     assert r.status_code == 429
+    assert r.json()["code"] == "rate_hour" and 1 <= r.json()["retry_after_minutes"] <= 60
     # Another address has its own bucket.
     assert post(client, VALID, addr="198.51.100.9").status_code == 202
     assert len(stored(root)) == 6
@@ -233,3 +271,34 @@ def test_review_script_moves_a_submission_and_purges(contrib, capsys):
     assert review_contributions.main(["--dir", str(root), "purge"]) == 0
     assert [r for f in (root / "reviewed").glob("*.jsonl") for r in contribute.read_jsonl(f) if "message" in r] == []
     assert contribute.pending_count() == 0
+
+
+def test_a_daily_purge_keeps_the_ninety_day_promise(tmp_path, monkeypatch):
+    """Simulates the cron job. Monthly, with a 90-day cutoff, a submission
+    rejected on 2 January was still there on day 118."""
+    day = 86_400
+    start = 1_798_848_000  # 2027-01-02
+    reviewed = tmp_path / "reviewed"
+    reviewed.mkdir()
+    rec = {"id": "c-1", "received": "2027-01-01T00:00:00Z", "message": "text", "verdict": "rejected",
+           "reviewed": review_contributions._stamp(start)}
+    (reviewed / "2027-01-02.jsonl").write_text(json.dumps(rec) + "\n", encoding="utf-8")
+
+    def text_left() -> bool:
+        return any("message" in r for f in reviewed.glob("*.jsonl") for r in contribute.read_jsonl(f))
+
+    gone = None
+    for n in range(1, 91):
+        monkeypatch.setattr(review_contributions.time, "time", lambda n=n: start + n * day)
+        assert review_contributions.main(["--dir", str(tmp_path), "purge"]) == 0
+        if not text_left():
+            gone = n
+            break
+    assert gone == review_contributions.PURGE_AFTER_DAYS
+    # Room for a cron job that fails for a week before anyone sees it.
+    assert gone + 7 < review_contributions.PROMISED_DAYS
+
+
+def test_the_deployment_guide_runs_the_purge_every_day():
+    guide = (Path(__file__).resolve().parents[2] / "DEPLOY_OUTPOST.md").read_text(encoding="utf-8")
+    assert re.search(r"^\d+ \d+ \* \* \* \S+ .*review_contributions\.py .*purge", guide, re.M)

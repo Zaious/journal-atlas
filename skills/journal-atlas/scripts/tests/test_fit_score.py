@@ -458,7 +458,7 @@ def test_a_venue_with_a_topic_match_ranks_before_any_venue_without_one():
     strong = {"methodology_scores": {"qualitative": 5}, "first_person_acceptance": 5}
     weak = {"methodology_scores": {"qualitative": 2}, "first_person_acceptance": 1}
     venues = {
-        "match": {"topics": [("Older adults", 9), ("Bioethics", 991)], **weak},
+        "match": {"topics": [("Older adults", 40), ("Bioethics", 960)], **weak},
         "no match": {"topics": [("Bioethics", 1000)], **strong},
         "no table": strong,
     }
@@ -751,39 +751,47 @@ def test_reviewer_pool_unknown_without_bias_or_methodology():
     assert fit_score.score_reviewer_pool(fit_score.Paper(), {"quant_bias": 1.0}) is None
 
 
-def test_strategic_uses_hard_blockers_not_just_review_speed():
-    """Previously this read only review time, and only when the author was in
-    a hurry, so it said nothing on most queries while the hand-written
-    Strategic Notes went unused by every dimension."""
-    paper = fit_score.Paper(methodology="autoethnography", timeline_priority="normal")
-    blocked = {"hard_blockers": "Autoethnography is not accepted under any framing."}
-    assert fit_score.score_strategic(paper, blocked) == 0.0
+def test_hard_blockers_are_passed_on_and_not_scored():
+    """A single word of theirs says nothing: "Length: ... for theoretical
+    papers" gave Theory & Psychology 0 for a theoretical paper (2026-12-22)."""
+    paper = fit_score.Paper(methodology="theoretical")
+    journal = {"hard_blockers": "Length: 10,000 words is the ceiling for theoretical papers."}
+    assert fit_score.score_strategic(paper, journal) is None
+
+
+def test_not_recommended_for_reads_what_the_item_turns_away():
+    paper = fit_score.Paper(methodology="theoretical")
+
+    def score(text):
+        return fit_score.score_strategic(paper, {"not_recommended_for": text})
+
+    assert score("- Purely theoretical manuscripts: 1 of 219 titles (counts).") < 50
+    assert score("- Case studies without a theoretical contribution: stated in the aims.") is None
+    assert score("- Survey reports: the aims text names theoretical work instead.") is None
 
 
 def test_a_restriction_that_does_not_apply_changes_nothing():
     """Until 2026-12-22 it added 85 or 80, so a venue whose topics did not match
-    scored 50 with blockers on record and 37.5 without."""
+    scored higher with blockers on record than without."""
     paper = fit_score.Paper(topics=["Older adults"], methodology="qualitative")
     plain = {"topics": [("Bioethics", 100)]}
-    applies_not = {"hard_blockers": "No case reports are accepted by this venue.",
+    applies_not = {"hard_blockers": "No qualitative work without a theoretical claim.",
                    "not_recommended_for": "Laboratory studies without human participants."}
     bare, _ = fit_score.compute_score(paper, plain, fit_score.DEFAULT_WEIGHTS)
     for key, text in applies_not.items():
         assert fit_score.compute_score(paper, {**plain, key: text},
-                                       fit_score.DEFAULT_WEIGHTS)[0] == bare == 37.5
+                                       fit_score.DEFAULT_WEIGHTS)[0] == bare == 0.0
 
 
 def test_a_restriction_that_applies_never_raises_a_score():
     paper = fit_score.Paper(topics=["Older adults"], methodology="qualitative")
     table = {"topics": [("Older adults", 100)]}
-    blocker = {"hard_blockers": "No qualitative work is accepted."}
     advice = {"not_recommended_for": "Purely qualitative interview studies."}
 
     def total(extra):
         return fit_score.compute_score(paper, {**table, **extra}, fit_score.DEFAULT_WEIGHTS)[0]
 
-    assert total(blocker) < total(advice) < total({})
-    assert total({**blocker, **advice}) == total(blocker)
+    assert total(advice) < total({})
 
 
 def test_strategic_is_unknown_when_nothing_speaks():

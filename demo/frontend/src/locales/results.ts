@@ -1,0 +1,258 @@
+/**
+ * Words for what a search returns: how the paper was read, what was left out,
+ * and what went wrong. The API sends keys and codes
+ * (demo/backend/main.py); the page's language decides the words. An unknown
+ * key or code falls back to the server's own English text, or to nothing.
+ */
+import type { Lang } from "../i18n";
+
+/** An error as the page holds it: the server's text plus its code, if any. */
+export interface Failure {
+  code: string | null;
+  message: string | null;
+  /** Minutes until a rate limit lets this visitor search again. */
+  retry?: number | null;
+}
+
+export interface Budget {
+  amount: number;
+  currency: string | null;
+  usd: number | null;
+  rate_date?: string | null;
+}
+
+export interface Applied {
+  key: string;
+  value: unknown;
+}
+
+const LABELS: Record<Lang, Record<string, string>> = {
+  en: {
+    fields: "Fields",
+    venue_type: "Venue type",
+    word_count: "Length",
+    character_count: "Length",
+    budget: "Fee budget",
+    oa_required: "Open access required",
+    ai_usage: "AI use",
+    irb: "Ethics approval",
+    preprint: "Preprint",
+    timeline: "Timing",
+    languages: "Manuscript language",
+    multilingual_venues: "Venues taking several languages",
+  },
+  "zh-Hant": {
+    fields: "領域",
+    venue_type: "發表類型",
+    word_count: "篇幅",
+    character_count: "篇幅",
+    budget: "刊登費預算",
+    oa_required: "一定要開放近用",
+    ai_usage: "使用 AI",
+    irb: "倫理審查",
+    preprint: "預印本",
+    timeline: "時程",
+    languages: "稿件語言",
+    multilingual_venues: "收多種語言的期刊",
+  },
+};
+
+const VALUES: Record<Lang, Record<string, string>> = {
+  en: {
+    journals: "journals only",
+    conferences: "conferences only",
+    either: "journals and conferences",
+    include: "included",
+    last: "listed last",
+    exclude: "left out",
+    fast: "a fast decision",
+    normal: "no hurry stated",
+    none: "none",
+    editing: "for editing only",
+    drafting: "to write some of the text",
+  },
+  "zh-Hant": {
+    journals: "只要期刊",
+    conferences: "只要研討會",
+    either: "期刊與研討會都可以",
+    include: "列入",
+    last: "排在最後",
+    exclude: "排除",
+    fast: "希望盡快有結果",
+    normal: "沒有特別趕",
+    none: "沒有",
+    editing: "只用來潤飾文字",
+    drafting: "寫了部分內文",
+    flexible: "時間有彈性",
+    English: "英文",
+    Chinese: "中文",
+    Japanese: "日文",
+    Korean: "韓文",
+    German: "德文",
+    French: "法文",
+    Spanish: "西班牙文",
+  },
+};
+
+function budgetText(b: Budget, lang: Lang): string {
+  const n = b.amount.toLocaleString("en-US");
+  if (b.amount === 0) return lang === "en" ? "none" : "沒有";
+  if (!b.currency || b.usd === null)
+    return lang === "en" ? `${n} (currency not known, so not applied)` : `${n}（看不出幣別，沒有套用）`;
+  if (b.currency === "USD") return `US$${n}`;
+  const usd = `US$${b.usd.toLocaleString("en-US")}`;
+  return lang === "en"
+    ? `${b.currency} ${n}, about ${usd}${b.rate_date ? ` (rate of ${b.rate_date})` : ""}`
+    : `${b.currency} ${n}，約 ${usd}${b.rate_date ? `（${b.rate_date} 匯率）` : ""}`;
+}
+
+/** "Fee budget: none", or null for a key or value this page has no words for. */
+export function appliedLine({ key, value }: Applied, lang: Lang): { label: string; text: string } | null {
+  const label = LABELS[lang][key];
+  if (!label || value === null || value === undefined) return null;
+  const word = (v: unknown) => VALUES[lang][String(v)] ?? String(v);
+  const sep = lang === "en" ? ", " : "、";
+  if (key === "budget") return typeof value === "object" ? { label, text: budgetText(value as Budget, lang) } : null;
+  if (key === "word_count") return { label, text: `${Number(value).toLocaleString("en-US")} ${lang === "en" ? "words" : "個英文字詞"}` };
+  if (key === "character_count")
+    return { label, text: `${Number(value).toLocaleString("en-US")} ${lang === "en" ? "Chinese characters" : "字"}` };
+  if (typeof value === "boolean") return { label, text: lang === "en" ? (value ? "yes" : "no") : value ? "是" : "否" };
+  if (Array.isArray(value)) return value.length ? { label, text: value.map(word).join(sep) } : null;
+  return { label, text: word(value) };
+}
+
+const REASONS: Record<Lang, Record<string, string>> = {
+  en: {
+    ceased: "no longer published",
+    closed: "not open to submissions",
+    fee: "over your fee budget",
+    length: "your paper is too long",
+    ai: "their AI rules",
+    ethics: "they require ethics approval",
+    venue_type: "not the type of venue you asked for",
+    preprint: "their preprint rules",
+    other: "other rules",
+  },
+  "zh-Hant": {
+    ceased: "已停刊",
+    closed: "目前不收投稿",
+    fee: "超出你的刊登費預算",
+    length: "稿件超過篇幅上限",
+    ai: "AI 使用規定",
+    ethics: "要求倫理審查",
+    venue_type: "不是你要的發表類型",
+    preprint: "預印本規定",
+    other: "其他規定",
+  },
+};
+
+/** How many venues each rule removed. Language has its own, longer line. */
+export function ruledOutLine(leftOut: { reason: string; count: number }[], lang: Lang): string | null {
+  const parts = leftOut
+    .filter((r) => r.count > 0 && REASONS[lang][r.reason])
+    .map((r) => (lang === "en" ? `${r.count} (${REASONS.en[r.reason]})` : `${REASONS["zh-Hant"][r.reason]} ${r.count} 個`));
+  if (!parts.length) return null;
+  return lang === "en" ? `Ruled out before ranking: ${parts.join(", ")}.` : `排名前先排除：${parts.join("、")}。`;
+}
+
+/** Shown only on the Chinese page; the English one prints the server's text. */
+const UNSTATED_ZH: Record<string, string> = {
+  budget: "沒有提到刊登費預算，所以沒有因費用排除任何期刊。如果付不出刊登費，請寫明，名單會差很多。",
+  irb: "沒有提到倫理審查，所以沒有因此排除任何期刊。如果研究涉及人類參與者而沒有審查核可，請寫明。",
+  word_count: "沒有提到篇幅，所以沒有因長度排除任何期刊。",
+  character_count: "沒有提到篇幅，所以沒有因長度排除任何期刊。",
+  venue_type: "沒有提到發表類型，所以期刊和研討會都找。如果不考慮研討會，請寫「只要期刊」。",
+};
+
+export function unstatedText(text: string, key: string | undefined, lang: Lang): string {
+  return lang === "zh-Hant" && key && UNSTATED_ZH[key] ? UNSTATED_ZH[key] : text;
+}
+
+const QUESTIONS_ZH: Record<string, string> = {
+  budget: "**刊登費**：付得出刊登費嗎？大約多少以內？（很多期刊有免費的訂閱制途徑，沒有預算不代表沒有選擇。）",
+  word_count: "**篇幅**：大約多少字？請註明是英文字數還是中文字數。",
+  character_count: "**篇幅**：大約多少字？請註明是英文字數還是中文字數。",
+  irb: "**倫理審查**：研究有沒有人類參與者？有的話，取得倫理審查核可了嗎？",
+  venue_type: "**發表類型**：只要期刊，還是研討會論文集（CHI、CSCW、NeurIPS、ACL 等）也可以？",
+};
+
+/** The clarifying questions as Markdown, in the page's language. */
+export function questionText(question: string, missing: string[] | undefined, lang: Lang): string {
+  if (lang === "en" || !missing?.length || !missing.every((k) => QUESTIONS_ZH[k])) return question;
+  return [...new Set(missing.map((k) => QUESTIONS_ZH[k]))].map((q) => `- ${q}`).join("\n");
+}
+
+const WARNINGS_ZH: Record<string, string> = {
+  dormant: "可能已停止運作：找不到近期出刊。準備投稿前，請先向期刊確認是否還收稿。",
+  fee_unread: "開放近用期刊，但這個條目沒有可比對的刊登費金額。請到期刊網站確認。",
+  fee_other_currency: "刊登費以其他幣別標示，沒有和你的預算比對。請到期刊網站確認。",
+  fee_agreement: "開放近用費超出你的預算，但如果學校和出版社有協議，或你符合減免資格，可能不用付。請先問圖書館。",
+  ethics: "這本期刊對倫理審查要求嚴格，請先確認你的研究符合規定。",
+  ai_disclosure: "這本期刊對使用 AI 有揭露或限制規定，請先看過。",
+  preprint: "這本期刊對預印本有限制，請先看過。",
+};
+
+export function warningText(w: { code: string; text: string }, lang: Lang): string {
+  if (lang === "en") return w.text;
+  const until = w.code === "paused" && w.text.match(/[0-9]{4}-[0-9]{2}-[0-9]{2}/);
+  return until ? `目前暫停收稿，${until[0]} 重新開放。` : (WARNINGS_ZH[w.code] ?? w.text);
+}
+
+const FAILURES: Record<Lang, Record<string, string>> = {
+  en: {
+    network: "The page could not reach the server. Check your connection and try again. Your text is still in the box.",
+    cut_off: "The answer was cut off before it was finished. What arrived is below; search again for the whole answer.",
+    empty: "The language model returned no answer. Please search again.",
+  },
+  "zh-Hant": {
+    network: "連不上伺服器。請檢查網路後再試一次。你的文字還在輸入框裡。",
+    cut_off: "回答還沒寫完就中斷了。已收到的部分在下方；要完整回答，請再搜尋一次。",
+    empty: "語言模型沒有回傳內容，請再搜尋一次。",
+    quota: "這個示範目前用完了語言模型的額度。請晚點再試，或安裝 skill，用你自己的帳號執行，沒有次數限制。",
+    config: "這個示範的語言模型設定出了問題，不是你的操作造成的。安裝 skill 可以在本機使用同一份知識庫。",
+    overloaded: "語言模型供應商目前過載，請過幾分鐘再試。",
+    timeout: "語言模型回應太慢，通常再試一次就好。",
+    unavailable: "這個示範目前無法使用語言模型，請晚點再試。",
+    no_candidates: "沒有任何期刊通過你的條件。試著放寬預算或篇幅。",
+    internal: "處理時發生錯誤，請再試一次。如果一直發生，請回報發生的時間和這段訊息，不要附上你的論文內容。",
+    too_long: "內容太長了，請刪減後再送出。",
+    too_large: "內容太長了，請刪減後再送出。",
+    invalid: "送出的內容格式不對，請重新整理頁面後再試。",
+    rate_hour: "你這個小時的搜尋次數已用完。",
+    rate_day: "你今天的搜尋次數已用完，明天會恢復。",
+    global_day: "這個示範今天的總次數已用完，明天會恢復。",
+  },
+};
+
+export function failureText(f: Failure, lang: Lang): string {
+  const own = f.code ? FAILURES[lang][f.code] : undefined;
+  const text = own ?? f.message ?? FAILURES[lang].network;
+  if (lang === "zh-Hant" && own && f.retry && f.code === "rate_hour") return `${text}約 ${f.retry} 分鐘後可以再搜尋。`;
+  return text;
+}
+
+export const RESULTS: Record<
+  Lang,
+  { region: string; readEntry: string; newTab: string; dormant: string; paused: string; appliedNote: string; question: string; loadFailed: string }
+> = {
+  en: {
+    region: "Search results",
+    readEntry: "Read the full entry",
+    newTab: "opens in a new tab",
+    dormant: "May be dormant",
+    paused: "Paused",
+    appliedNote: "Something wrong here? Correct it in your description and search again.",
+    question: "There is a question before the search continues.",
+    loadFailed: "Part of the page did not load. Reload the page and search again; copy your text first.",
+  },
+  "zh-Hant": {
+    region: "搜尋結果",
+    readEntry: "看完整條目（英文）",
+    newTab: "在新分頁開啟",
+    dormant: "可能已停止運作",
+    paused: "暫停收稿",
+    appliedNote: "有讀錯的地方？在描述中改正後再搜尋一次。",
+    question: "搜尋繼續之前，有問題想先問你。",
+    loadFailed: "頁面有一部分沒有載入。請先複製你的文字，重新整理頁面後再搜尋。",
+  },
+};

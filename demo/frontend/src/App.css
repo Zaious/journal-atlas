@@ -365,6 +365,16 @@ button.secondary:hover:not(:disabled) {
   background: var(--accent-text);
 }
 
+/* Results grow above the rest of the page. Scroll anchoring would hold on to
+   the sections below them and push the results off the top of the screen. */
+html:has(.results > .stages) {
+  overflow-anchor: none;
+}
+
+.stage-failed .stage-dot {
+  border-color: var(--danger-fg);
+}
+
 @keyframes pulse {
   0%,
   100% {
@@ -626,6 +636,11 @@ button.secondary:hover:not(:disabled) {
   word-break: break-word;
 }
 
+.candidate-entry {
+  margin-top: 0.6rem !important;
+  font-weight: 600;
+}
+
 .candidate-identity a {
   color: inherit;
 }
@@ -727,6 +742,10 @@ button.secondary:hover:not(:disabled) {
 
 .coverage-body a {
   color: inherit;
+}
+
+.coverage-body {
+  overflow-x: auto;
 }
 
 .coverage-table {
@@ -1730,12 +1749,63 @@ html:lang(zh-Hant) .faq h2 {
 
 .nav-hint,
 .entry-tier {
+  overflow-wrap: anywhere;
   color: var(--muted);
   font-size: 0.8rem;
 }
 
 .entry-language::before {
   content: "· ";
+}
+
+.fact-sources a {
+  margin-left: 0.2rem;
+  font-size: 0.8rem;
+}
+
+.entry-status {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--warn-line);
+  border-radius: 8px;
+  background: var(--warn-bg);
+  color: var(--warn-fg);
+}
+
+.index-filter[hidden],
+.entry-list > li[hidden] {
+  display: none;
+}
+
+.index-filter {
+  margin: 1.2rem 0;
+}
+
+.index-filter input[type="search"] {
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.7rem 0.9rem;
+}
+
+.index-filter input[type="search"],
+.index-filter select {
+  font: inherit;
+  border: 1px solid var(--control);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.index-filter select {
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding: 0.3rem 0.5rem;
+}
+
+.index-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+  margin-top: 0.7rem;
 }
 
 .field-list {
@@ -1768,6 +1838,12 @@ html:lang(zh-Hant) .faq h2 {
 .entry-facts dd {
   margin: 0.1rem 0 0;
   line-height: 1.45;
+}
+
+/* Entries hold bare addresses and long identifiers; on a phone one of them
+   would otherwise widen the whole page. */
+.entry-source-text {
+  overflow-wrap: anywhere;
 }
 
 .entry-about {
@@ -2476,4 +2552,11 @@ html:lang(zh-Hant) .faq h2 {
   font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
   padding-top: 0.1rem;
+}
+
+/* On a phone, two badges leave the name no room beside them. */
+@media (max-width: 30rem) {
+  .candidate-name {
+    flex-wrap: wrap;
+  }
 }

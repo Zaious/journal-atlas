@@ -48,7 +48,10 @@ export interface ManifestEntry {
   /** Rows that carry a real value (not blank, pending or "Not stated"). */
   fields: number;
   /** The venue's own submission facts, plain text, in display order. */
-  facts: { label: string; value: string }[];
+  facts: { label: string; value: string; links?: { text: string; url: string }[]; more?: boolean }[];
+  abbreviation: string | null;
+  /** From the entry's Publication status banner (fit_score.publication_status). */
+  publication_status: { status: "ceased" | "closed" | "paused" | "dormant"; note: string | null } | null;
   /** Derived from submission_languages by fit_score.language_class. */
   language_class: LanguageClass;
   submission_languages: string[] | null;
@@ -65,6 +68,10 @@ const TIER_LINE: Record<ManifestEntry["tier"], string> = {
   Estimated: "Estimated: estimated from similar venues, not checked per venue.",
   Skeleton: "Skeleton: most fields are still blank.",
 };
+
+const STATUS_LABEL = { ceased: "No longer published", closed: "Not open to submissions", paused: "Paused", dormant: "May be dormant" } as const;
+
+const NOT_A_TARGET = ["ceased", "closed"];
 
 export const entryPath = (slug: string) => `${JOURNALS_PATH}${slug}/`;
 
@@ -101,7 +108,12 @@ export function entryPage(e: ManifestEntry, lastmod: string | null): PageMeta {
       .map((f) => `${f.label}: ${clause(f.value)}`)
       .join(". ");
   const generic = `What ${short} expects from submissions, from its own pages and public sources. ${TIER_LINE[e.tier]}`;
-  const facts = e.facts.length
+  // What a reader needs first about a venue nobody can submit to is that.
+  const gone = e.publication_status && NOT_A_TARGET.includes(e.publication_status.status) ? e.publication_status : null;
+  const goneLine = gone && `${short}: ${STATUS_LABEL[gone.status].toLowerCase()}.`;
+  const facts = gone
+    ? fit([`${goneLine} ${clause(gone.note ?? "")}.`, `${goneLine} This page is kept for reference.`], 200)
+    : e.facts.length
     ? fit([`${short}. ${factLine(3)}.`, `${short}. ${factLine(2)}.`, `${short}. ${factLine(1)}.`, generic], 200)
     : generic;
   // A one-fact line can be short; the tier line makes it a useful snippet.
@@ -228,7 +240,11 @@ export function entryHtml(e: ManifestEntry, markdown: string, slugs: Set<string>
   };
   // HTML comments in an entry are notes for maintainers and scripts (schema
   // version, which tool scaffolded it); GitHub hides them, and so does the site.
-  const visible = markdown.replace(/<!--[\s\S]*?-->[ \t]*\r?\n?/g, "");
+  // "> [!NOTE]" is GitHub's marker for a call-out; the block keeps its bold
+  // first words, so the marker itself is dropped.
+  const visible = markdown
+    .replace(/<!--[\s\S]*?-->[ \t]*\r?\n?/g, "")
+    .replace(/^(\s*>\s*)\[!(?:NOTE|TIP|IMPORTANT|WARNING|CAUTION)\][ \t]*\r?\n(?:\s*>[ \t]*\r?\n)?/gm, "");
   return renderToStaticMarkup(
     <ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>
       {visible}
@@ -257,12 +273,31 @@ export function renderEntryPage(page: PageMeta, e: ManifestEntry, html: string, 
     <Frame page={page}>
       <div className="prose entry-head">
         <h1>{e.name}</h1>
+        {e.publication_status && (
+          <p className="entry-status">
+            <strong>{STATUS_LABEL[e.publication_status.status]}.</strong> {e.publication_status.note}
+            {NOT_A_TARGET.includes(e.publication_status.status) && " This page is kept for reference; Journal Atlas does not recommend the venue."}
+          </p>
+        )}
         {e.facts.length > 0 ? (
           <dl className="entry-facts entry-source-text">
             {e.facts.map((f) => (
               <div key={f.label}>
                 <dt>{f.label}</dt>
-                <dd>{f.value}</dd>
+                <dd>
+                  {f.value}
+                  {!!f.links?.length && (
+                    <span className="fact-sources">
+                      {" "}
+                      {f.links.slice(0, 3).map((l, i) => (
+                        <a key={l.url} href={l.url} target="_blank" rel="noreferrer" aria-label={`Source ${i + 1} for ${f.label}`}>
+                          [{i + 1}]
+                        </a>
+                      ))}
+                    </span>
+                  )}
+                  {f.more && <span className="entry-tier"> Shortened; the full value is below.</span>}
+                </dd>
               </div>
             ))}
           </dl>
@@ -329,14 +364,54 @@ export function renderIndexPage(page: PageMeta, entries: ManifestEntry[]): strin
           Every entry in the knowledge base, by field. Each page is the entry&apos;s Markdown file, rendered; the
           label says how the entry was written.
         </p>
+        {/* Filled and shown by /journals-filter.js; without it the page is the plain list. */}
+        <form className="index-filter" id="index-filter" role="search" hidden>
+          <label htmlFor="index-q">Find a venue by name, abbreviation or publisher</label>
+          <input id="index-q" type="search" autoComplete="off" spellCheck={false} />
+          <div className="index-filter-row">
+            <label>
+              Entry{" "}
+              <select id="index-tier">
+                <option value="">any</option>
+                <option>Sourced</option>
+                <option>AI-Researched</option>
+              </select>
+            </label>
+            <label>
+              Type{" "}
+              <select id="index-type">
+                <option value="">any</option>
+                <option value="j">journals</option>
+                <option value="c">conferences</option>
+              </select>
+            </label>
+            <label>
+              Manuscripts in{" "}
+              <select id="index-lang">
+                <option value="">any language</option>
+                {[...new Set(entries.flatMap((e) => (e.submission_languages ?? []).map((l) => l.replace(/ \(.*/, ""))))]
+                  .sort()
+                  .map((l) => (
+                    <option key={l}>{l}</option>
+                  ))}
+              </select>
+            </label>
+          </div>
+          <p id="index-count" role="status" />
+        </form>
         <ul>
           <li>{TIER_LINE.Sourced}</li>
           <li>{TIER_LINE["AI-Researched"]}</li>
-          <li>{TIER_LINE.Estimated}</li>
+          {entries.some((e) => e.tier === "Estimated") && <li>{TIER_LINE.Estimated}</li>}
+          <li>{TIER_LINE.Skeleton}</li>
         </ul>
         <p>
-          Search engines are asked not to index the pages of Estimated and Skeleton entries, or of entries that have
-          only a few fields filled in so far. Those pages are still here and still linked.
+          Search engines are asked not to index the pages of Skeleton entries, or of entries that have only a few
+          fields filled in so far. Those pages are still here and still linked.
+        </p>
+        <p>
+          A language note means that the venue takes manuscripts in other languages than English. No note means
+          English only, or not checked yet; the entry says which.
         </p>
         <p>
           How tiers are assigned, and what no entry records yet, is on <a href="/ai/">How it&apos;s made</a>. To
@@ -361,8 +436,23 @@ export function renderIndexPage(page: PageMeta, entries: ManifestEntry[]): strin
                 .map((e) => {
                   const language = languageLabel(e.language_class, "en");
                   return (
-                    <li key={e.slug}>
-                      <a href={entryPath(e.slug)}>{e.name}</a> <span className="entry-tier">{e.tier}</span>
+                    <li
+                      key={e.slug}
+                      data-k={[e.abbreviation, e.publisher?.replace(/\s*\(?\[.*/, "")].filter(Boolean).join(" ") || undefined}
+                      data-c={f.startsWith("conferences/") ? "" : undefined}
+                      data-l={e.submission_languages?.join(", ")}
+                    >
+                      <a href={entryPath(e.slug)}>{e.name}</a>{" "}
+                      {e.abbreviation && !e.name.includes(e.abbreviation) && <span className="entry-tier">{e.abbreviation} · </span>}
+                      <span className="entry-tier">{e.tier}</span>
+                      {e.publication_status && (
+                        <>
+                          {" "}
+                          <span className="entry-tier entry-language">
+                            <strong>{STATUS_LABEL[e.publication_status.status]}</strong>
+                          </span>
+                        </>
+                      )}
                       {language && (
                         <>
                           {" "}

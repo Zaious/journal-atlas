@@ -96,7 +96,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(varies by year; ACM Open Access ~$700-2500)* |
+| **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | Publisher-level TAP/OA agreements |
 
 ---
@@ -267,3 +267,4 @@
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Soft Metadata adapted from ACM SIGACCESS / IEEE-affiliated accessibility & affective-computing conference family conventions. | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |

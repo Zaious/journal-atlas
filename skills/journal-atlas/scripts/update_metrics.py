@@ -7,25 +7,29 @@ i10-index, and works count from OpenAlex, then emit a unified diff showing
 what would change. Does NOT modify files by default — proposes changes for
 human review.
 
-Usage:
+Usage (from any folder):
     # Dry-run: show diffs for all entries (default)
-    python scripts/update_metrics.py
+    python update_metrics.py
 
     # Dry-run a specific field
-    python scripts/update_metrics.py --field psychology
+    python update_metrics.py --field psychology
 
     # Apply changes (writes files after confirmation)
-    python scripts/update_metrics.py --apply
+    python update_metrics.py --apply
 
     # JSON output
-    python scripts/update_metrics.py --json
+    python update_metrics.py --json
 
 Design notes:
     - Only touches the Metrics section (rows for h-index / 2-yr citedness /
       i10-index / Total Works). Never touches Soft Metadata, Strategic Notes,
       Policies, Format, or Identity — those are not OpenAlex-derived.
     - Skips entries without a recognizable ISSN or OpenAlex ID.
-    - Bumps the "Last verified" date and adds a Changelog row when --apply.
+    - With --apply it adds a Changelog row and writes the date to its own header
+      line, "Metrics refreshed". It never changes "Last verified": that date
+      says when the venue's own pages were last read, and this script reads
+      only OpenAlex. (Until 2026-12-22 it did change it, so the warning about
+      old policies could not fire.)
 
 Author: Cardinal (架構師), Journal Atlas project
 License: MIT
@@ -38,7 +42,7 @@ import json
 import os
 import re
 import sys
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 from typing import Optional
@@ -50,8 +54,10 @@ except ImportError:
     # tests can run without it; main() reports the missing dependency.
     Sources = config = None
 else:
-    if email := os.environ.get("OPENALEX_EMAIL"):
-        config.email = email
+    # Optional: a free key gives a larger daily allowance
+    # (https://openalex.org/settings/api). No email address is ever sent.
+    if api_key := os.environ.get("OPENALEX_API_KEY"):
+        config.api_key = api_key
 
 
 METRIC_PATTERNS: dict[str, re.Pattern] = {
@@ -59,7 +65,7 @@ METRIC_PATTERNS: dict[str, re.Pattern] = {
         r"(\|\s*\*\*h-index\*\*\s*\|\s*)([^|]*?)(\s*\|\s*)([^|]*?)(\s*\|)"
     ),
     "two_yr_citedness": re.compile(
-        r"(\|\s*\*\*2-yr Mean Citedness \(OpenAlex IF proxy\)\*\*\s*\|\s*)([^|]*?)(\s*\|\s*)([^|]*?)(\s*\|)"
+        r"(\|\s*\*\*2-(?:yr|Year) Mean Citedness(?: \(OpenAlex IF proxy\))?\*\*\s*\|\s*)([^|]*?)(\s*\|\s*)([^|]*?)(\s*\|)"
     ),
     "i10_index": re.compile(
         r"(\|\s*\*\*i10-index\*\*\s*\|\s*)([^|]*?)(\s*\|\s*)([^|]*?)(\s*\|)"
@@ -69,9 +75,37 @@ METRIC_PATTERNS: dict[str, re.Pattern] = {
     ),
 }
 
-LAST_VERIFIED_PATTERN = re.compile(
-    r"(\*\*Last verified\*\*:?\s*)(\d{4}-\d{2}-\d{2})"
-)
+# A row that is one of the four metrics, however its label is spelled. A label
+# that METRIC_PATTERNS does not read is reported: 274 entries once kept an old
+# citedness figure because theirs said "2-Year" instead of "2-yr".
+METRIC_LABELS: dict[str, re.Pattern] = {
+    "h_index": re.compile(r"^\|\s*\*\*([^*|]*\bh-?index[^*|]*)\*\*", re.I | re.M),
+    "two_yr_citedness": re.compile(r"^\|\s*\*\*([^*|]*citedness[^*|]*)\*\*", re.I | re.M),
+    "i10_index": re.compile(r"^\|\s*\*\*([^*|]*\bi10[^*|]*)\*\*", re.I | re.M),
+    "works_count": re.compile(r"^\|\s*\*\*([^*|]*\bworks\b[^*|]*)\*\*", re.I | re.M),
+}
+
+LAST_VERIFIED_LINE = re.compile(r"^(>\s*)\*\*Last verified\*\*:?.*$", re.M)
+METRICS_REFRESHED_LINE = re.compile(r"^(>\s*)\*\*Metrics refreshed\*\*:?.*$", re.M)
+
+
+def unread_rows(content: str) -> list[str]:
+    """Labels of metric rows that are there but that this script cannot read."""
+    return [
+        m.group(1) for field, pattern in METRIC_LABELS.items()
+        if not METRIC_PATTERNS[field].search(content)
+        and (m := pattern.search(content))
+    ]
+
+
+def set_metrics_refreshed(content: str, today: str) -> str:
+    """Write the refresh date: in its own header line, right after "Last
+    verified", which is left as it is."""
+    new = rf"\g<1>**Metrics refreshed**: {today}"
+    if METRICS_REFRESHED_LINE.search(content):
+        return METRICS_REFRESHED_LINE.sub(new, content, count=1)
+    return LAST_VERIFIED_LINE.sub(lambda m: f"{m.group(0)}\n{m.group(1)}**Metrics refreshed**: {today}",
+                                  content, count=1)
 
 DATE_PREFIX = re.compile(r"^\d{4}-\d{2}-\d{2}")
 # The July spine pass wrote this after the date. It names where the OLD value
@@ -214,6 +248,7 @@ class FileDiff:
     issn: Optional[str]
     diffs: list[MetricDiff]
     error: Optional[str] = None
+    unread: list[str] = field(default_factory=list)  # labels of rows it cannot read
 
     def has_changes(self) -> bool:
         return any(d.to_write() for d in self.diffs)
@@ -357,11 +392,11 @@ def compute_file_diff(path: Path) -> FileDiff:
             source_verified=bool(shared),
         ))
 
-    return FileDiff(path=path, issn=issn, diffs=diffs)
+    return FileDiff(path=path, issn=issn, diffs=diffs, unread=unread_rows(content))
 
 
 def apply_file_diff(file_diff: FileDiff, today: str) -> None:
-    """Rewrite the file with new metric values, bump Last verified, add Changelog row."""
+    """Rewrite the file with new metric values, date the refresh, add a Changelog row."""
     if not file_diff.has_changes():
         return
 
@@ -381,10 +416,7 @@ def apply_file_diff(file_diff: FileDiff, today: str) -> None:
 
         content = pattern.sub(replacement, content, count=1)
 
-    # Bump Last verified date
-    content = LAST_VERIFIED_PATTERN.sub(
-        lambda m: f"{m.group(1)}{today_iso}", content
-    )
+    content = set_metrics_refreshed(content, today_iso)
 
     # Add Changelog row (insert before the closing of the Changelog table)
     changed_fields = ", ".join(d.field for d in file_diff.diffs if d.to_write())
@@ -424,6 +456,8 @@ def render_human(diffs: list[FileDiff]) -> str:
             lines.append(f"\n  SKIP  {rel}")
             lines.append(f"        {fd.error}")
             continue
+        if fd.unread:
+            lines.append(f"\n  WARN  {rel}\n        metric row(s) not read, label unknown: {', '.join(fd.unread)}")
         if not fd.has_changes() and not fd.held():
             lines.append(f"\n  OK    {rel} (no changes)")
             continue
@@ -444,6 +478,7 @@ def render_json(diffs: list[FileDiff]) -> str:
                 "path": str(fd.path),
                 "issn": fd.issn,
                 "error": fd.error,
+                "unread_rows": fd.unread,
                 "diffs": [
                     {
                         "field": d.field,
@@ -490,7 +525,7 @@ def main() -> int:
     parser.add_argument(
         "--journals-root",
         type=Path,
-        default=Path("references/journals"),
+        default=Path(__file__).resolve().parents[1] / "references" / "journals",
         help="Root directory of journal entries",
     )
     parser.add_argument("--field", type=str, help="Limit to one field directory")
@@ -521,7 +556,7 @@ def main() -> int:
             print(json.dumps({"error": msg, "files": []}))
         else:
             print(msg, file=sys.stderr)
-        return 0
+        return 1
 
     file_diffs: list[FileDiff] = []
     for path in files:

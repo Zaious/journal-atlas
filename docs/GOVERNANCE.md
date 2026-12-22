@@ -33,7 +33,8 @@ something:
 - Sourced: a specific citation (article count, source URL, submission
   experience).
 - Estimated: explicitly labeled as family-level convention, not
-  claimed as journal-specific.
+  claimed as journal-specific. (No entry has used this tier since 2026-12-19,
+  and new text of this kind is not accepted.)
 - AI-Researched: a cited source and a `signal_quality` score.
 
 This is already [CONSUMPTION_CONTRACT.md](../skills/journal-atlas/CONSUMPTION_CONTRACT.md)'s

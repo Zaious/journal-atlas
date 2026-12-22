@@ -269,12 +269,19 @@ def _review_cycle(cell: str) -> str:
             f"| **Time to acceptance (total)** | {cell} | |\n\n### Publication Frequency\n")
 
 
-def test_pending_review_time_cell_with_a_figure_flagged():
-    # 2026-12-16, Topoi draft: fit_score.py read 13 months from this cell.
+def test_pending_review_time_cell_with_a_figure_is_not_read():
+    # 2026-12-16, Topoi draft: fit_score.py read 13 months from this cell. Since
+    # 2026-12-22 the reader itself skips a cell that opens as pending.
     cell = ("*(pending — APA avg publication 13 months, n=5, is a survey average, "
             "not a time-to-acceptance figure; see note)*")
     violations = lint_content.check_no_value_cell_not_read(_review_cycle(cell))
-    assert any("fit_score.py reads 13.0 months" in v for v in violations)
+    assert violations == []
+
+
+def test_review_time_figure_that_the_cell_disowns_is_flagged():
+    cell = "~4 months on average, a survey mean and not a time-to-acceptance figure"
+    violations = lint_content.check_no_value_cell_not_read(_review_cycle(cell))
+    assert any("fit_score.py reads 4.0 months" in v for v in violations)
 
 
 def test_blank_cell_with_a_year_is_not_read_as_months():

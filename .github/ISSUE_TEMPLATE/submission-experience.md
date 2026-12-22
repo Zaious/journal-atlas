@@ -2,8 +2,10 @@
 name: Submission Experience Report
 about: Share your post-submission experience with a journal so the community can learn from real outcomes
 title: "[Experience] <Journal Name> — <Outcome>"
-labels: submission-experience, community-evidence
+labels: documentation
 ---
+
+<!-- You can also send this without a GitHub account: https://journal-atlas.chroniclecore.com/contribute/ -->
 
 ## Why we want this
 

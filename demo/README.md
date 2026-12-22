@@ -3,8 +3,10 @@
 A throwaway-simple web front end for the [Journal Atlas skill](../skills/journal-atlas/SKILL.md):
 paste a paper description, get a cited journal recommendation. No account,
 no database — every request is stateless. The only state the process keeps
-between requests is the rate-limit counters, in memory (they restart from zero
-with the process), and anonymous daily totals (`GET /api/usage`: searches per
+between requests is the parsed corpus, the rate-limit counters (per-client ones
+in memory only; the global daily count is also saved, as minutes without an
+address, so that a restart is not a new budget), when the language model last
+worked and last failed, and anonymous daily totals (`GET /api/usage`: searches per
 UTC day, how each ended, field of the best match; no address, no text; see
 [`backend/usage.py`](backend/usage.py)), which are saved to one small JSON file
 in the service's data directory (`USAGE_FILE`, or `usage.json` beside
@@ -33,7 +35,12 @@ IRB" eliminated 33 journals for a theoretical paper, invisibly.
    dataclass `fit_score.py` scores against. Topic phrasing is guided by
    [`topic_vocabulary.json`](backend/topic_vocabulary.json) (built by
    `build_topic_vocabulary.py`) so it aligns with the real OpenAlex topic
-   names `fit_score.py`'s topic-density scoring matches against.
+   names `fit_score.py`'s topic-density scoring matches against, and method
+   names by [`method_vocabulary.json`](backend/method_vocabulary.json) in the
+   same way. Every field of the answer passes one normaliser
+   ([`backend/paper_input.py`](backend/paper_input.py)); a budget keeps its
+   currency and is converted with the dated table in
+   [`exchange_rates.json`](backend/exchange_rates.json).
 2. **Screen** (`fit_score.py`, no LLM) — deterministic pre-ranking across every
    curated entry, reused unmodified from the skill itself. Each
    candidate's tier (Sourced / Estimated / AI-Researched / Skeleton) and top
@@ -83,6 +90,7 @@ pip install -r requirements.txt
 cp .env.example .env        # then fill in the key for your chosen provider
 python build_topic_vocabulary.py   # generates topic_vocabulary.json — re-run whenever
                                      # references/journals/**/*.md changes
+python build_method_vocabulary.py  # the same for method_vocabulary.json
 ```
 
 ### Frontend
@@ -166,10 +174,21 @@ an unbounded bill. Three layers, in
 | Per-client rate limit | Casual repeated use | 10/hour, 30/day | `RATE_LIMIT_PER_HOUR`, `RATE_LIMIT_PER_DAY` |
 | Global daily cap | **The bill** | 250 requests/day | `GLOBAL_DAILY_LIMIT` |
 
-At roughly 31,600 input and 1,500 output tokens per recommendation (measured,
-not estimated — build the prompts and count), gemini-3.5-flash-lite costs about
-**$0.013 per recommendation**. So the cap converts directly into a worst-case
-bill: 250/day is ~$3.30/day, 500/day is ~$6.60/day, and those are only reached
+The input of a recommendation is held to a budget. The prompt that writes the
+answer has at most 120,000 characters besides what the visitor wrote
+(`PROMPT_CHARS` in [`backend/trim.py`](backend/trim.py)), and so does a
+follow-up; the one that reads the description has about 41,000.
+`trim.py` says what is left out first and what never is, and
+`tests/test_prompt_size.py` holds the budget for the 20 largest entries.
+Measured on six example papers on 2026-12-22 (built the prompts and counted
+characters): 179,400 characters per recommendation before, 142,500 now, or about
+44,900 and 35,600 tokens at four characters to a token. With Anthropic, the
+constant part of the first call is also cached for five minutes.
+
+An earlier count of 31,600 input and 1,500 output tokens gave about **$0.013
+per recommendation** with gemini-3.5-flash-lite; entries have grown since, so
+check the provider's bill before relying on it. At that price the cap converts
+directly into a worst-case bill: 250/day is ~$3.30/day, 500/day is ~$6.60/day, and those are only reached
 on days the cap is actually exhausted.
 
 **The provider enforces its own daily ceiling, independently of this one.** If
@@ -194,8 +213,9 @@ blocking them would hide the message explaining the block.
 - **Per-IP limiting is friction, not a wall.** IPs are shared behind NAT and
   cheap behind a VPN. It stops casual abuse and nothing more; the global cap
   is what stops the rest.
-- **Counters are in-memory and per-process.** They reset on restart, and each
-  worker holds its own — so the true ceiling is `GLOBAL_DAILY_LIMIT × workers`.
+- **Counters are per-process.** The per-client ones reset on restart; the
+  global one is saved beside `USAGE_FILE` when that is set. Each worker holds
+  its own — so the true ceiling is `GLOBAL_DAILY_LIMIT × workers`.
   Run one worker, or move the counter to Redis. This is the price of the
   demo's no-database property, taken deliberately.
 - **`X-Forwarded-For` is trusted only when `TRUST_PROXY=1`**, because any
@@ -216,7 +236,8 @@ defence in depth, not a substitute for the provider's own limit.
 
 ## What this isn't
 
-- No persistent storage of any kind — nothing survives past a single request,
-  including the rate-limit counters.
+- No database, and nothing a visitor pastes is stored. What is kept on disk is
+  listed at the top of this page: daily totals, a request count, the model's
+  last success and failure, and what people send through the contribute form.
 - No auth — the API key lives only in the backend's process env, never sent
   to the browser.

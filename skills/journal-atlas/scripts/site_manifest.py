@@ -18,7 +18,11 @@ Each item:
     issn          print and online ISSNs that are filled in
     last_verified the "Last verified" date at the top of the entry, or null
     fields        how many rows carry a real value (see substantive_fields)
-    facts         this venue's own submission facts, for the top of its page
+    facts         this venue's own submission facts, for the top of its page:
+                  {label, value, links: [{text, url}], more} -- `links` are the
+                  cell's sources, `more` says that the value was cut
+    abbreviation  from the Identity table, or null
+    publication_status  {status, note} from the entry's banner, or null
     language_class  english-only | english-and-other | non-english | unverified
     submission_languages  languages full manuscripts are accepted in, or null
     indexable     whether search engines may index the page (see MIN_FIELDS)
@@ -151,21 +155,55 @@ KEY_FACTS = [
 ]
 
 
-def plain(value: str, limit: int = 170) -> str:
-    """Markdown cell -> short plain text: link text kept, URLs and emphasis dropped."""
-    v = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", value)
+# "([source](URL), read 2026-12-22)": the note that says where a value is from.
+SOURCE_NOTE = re.compile(
+    r"\s*\((?:sources?:?\s*)?((?:\[[^\]]+\]\([^)\s]+\)[\s,;]*(?:and\s+)?)+)(?:,?\s*(?:both\s+)?read\s+(\d{4}-\d{2}-\d{2}))?\)", re.I)
+MD_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
+def source_links(value: str) -> list[dict[str, str]]:
+    """The addresses a cell cites, in order, each once."""
+    seen: dict[str, str] = {}
+    for text, url in MD_LINK.findall(value):
+        seen.setdefault(url, text)
+    for url in re.findall(r"(?<!\()https?://[^\s)\]|;,]+", MD_LINK.sub(" ", value)):
+        seen.setdefault(url.rstrip("."), "source")
+    return [{"text": text, "url": url} for url, text in seen.items()]
+
+
+def abbreviation(value: str | None) -> str | None:
+    """The short name alone: the cell often goes on to say where it is used."""
+    v = re.split(r"\s*[(;,\[]|\s+(?:is|as|used|and|or)\s|\s[—–/]\s", (value or "").replace("*", "").strip(), maxsplit=1)[0]
+    v = v.strip(" \"“”")
+    if not v or len(v) > 30 or re.match(r"(?:not?|none|crossref|blank|pending|unknown|n/a)\b", v, re.I):
+        return None
+    return v
+
+
+def plain(value: str, limit: int = 300) -> str:
+    """Markdown cell -> short plain text: source notes, URLs and emphasis
+    dropped (source_links() has them), other link text kept. A long value is
+    cut where a sentence or clause ends, so that no half statement is shown."""
+    v = SOURCE_NOTE.sub("", value)
+    v = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", v)
     v = re.sub(r"<br\s*/?>", " ", v)
-    v = re.sub(r"https?://\S+", "", v)
+    v = re.sub(r"https?://[^\s()]+(?:\([^\s()]*\)[^\s()]*)*", "", v)  # not the ")" after it
     v = re.sub(r"[*_`]", "", v)
+    v = re.sub(r"\(\s*(?:sources?\s*)?[,;:]?\s*(?:read\s+\d{4}-\d{2}-\d{2})?\s*\)", "", v)
+    # What an address leaves behind: "(, read 2026-11-23)", "2026-11-23:)".
+    v = re.sub(r"\(\s*[,;:]\s*", "(", re.sub(r"[\s,;:]+\)", ")", v))
+    v = re.sub(r"\(\s+", "(", re.sub(r"\s+([).,;])", r"\1", v))
     v = re.sub(r"\s+", " ", v).strip(" ;,—-")
     if len(v) > limit:
-        v = v[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:(") + "…"
+        ends = [m.end() for m in re.finditer(r"[.;](?=\s)", v[:limit]) if m.end() >= 60
+                and v[:m.end()].count("(") == v[:m.end()].count(")")]
+        v = (v[: ends[-1]].rstrip(";") if ends else v[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:(")) + " …"
     return v
 
 
 def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
     """This venue's own submission facts, for the top of its page."""
-    found: dict[tuple[str, str], str] = {}
+    found: dict[tuple[str, str], dict] = {}
     first_hand = 0
     for h2, h3, line in _rows(text):
         section = h3 or h2
@@ -176,7 +214,7 @@ def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
                 continue
             key = (section, label)
             if key not in found and not ABSENCE.search(value[:90]) and (short := plain(value)):
-                found[key] = short
+                found[key] = {"value": short, "links": source_links(value), "more": short.endswith("…")}
         elif h3 == "first-hand reports" and (v := _bullet_value(line)) and not NO_VALUE.match(v) and "pending" not in v.lower()[:20]:
             first_hand += 1
     facts = []
@@ -188,7 +226,7 @@ def key_facts(text: str, template: dict[str, str]) -> list[dict[str, str]]:
     for section, label, name in KEY_FACTS:
         value = found.get((section, label))
         if value and name not in seen_names:
-            facts.append({"label": name, "value": value})
+            facts.append({"label": name, **value})
             seen_names.add(name)
     if first_hand:
         facts.append({"label": "First-hand reports", "value": f"{first_hand} in this entry"})
@@ -222,6 +260,7 @@ def main() -> int:
         fields = substantive_fields(text, template)
         facts = key_facts(text, template)
         languages = fit_score.submission_languages(text)
+        status, status_note = fit_score.publication_status(text)
         items.append({
             "slug": slug,
             "path": rel,
@@ -231,6 +270,8 @@ def main() -> int:
             "disputes": fit_score.detect_disputes(text),
             "venue_type": identity_field(text, "Venue type"),
             "publisher": identity_field(text, "Publisher"),
+            "abbreviation": abbreviation(identity_field(text, "Abbreviation")),
+            "publication_status": {"status": status, "note": status_note} if status else None,
             "issn": list(dict.fromkeys(m.upper() for v in issn for m in ISSN.findall(v))),
             "last_verified": verified.group(1) if verified else None,
             "fields": fields,

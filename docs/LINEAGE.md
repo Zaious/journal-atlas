@@ -1,6 +1,6 @@
 # Lineage
 
-> Moved here from the [README](../README.md) on 2026-12-18; the text is unchanged apart from heading levels and relative links.
+> Moved here from the [README](../README.md) on 2026-12-18.
 
 
 Journal Atlas stands on a 20-year tradition of journal recommenders. We acknowledge the work that came before, and situate ourselves within it rather than against it.

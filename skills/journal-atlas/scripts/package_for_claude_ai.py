@@ -1,175 +1,183 @@
 #!/usr/bin/env python3
 """
-package_for_claude_ai.py — Build a claude.ai chat-mode Skill upload zip.
+package_for_claude_ai.py — Build the zip for claude.ai's Skills upload.
 
-claude.ai's own Skills upload (Settings > Customize > Skills > Upload) is a
-different surface than Claude Code's skill loading: it requires a single ZIP
-with the skill folder at its root, enforces name<=64 / description<=200 char
-limits on the SKILL.md frontmatter (the source SKILL.md's description is
-much longer — written for Claude Code's own triggering, which has no such
-limit), and its code-execution sandbox only has pre-installed packages
-available (no pip install at request time) — so anything depending on
-pyalex/requests (scripts/spine/*) can't run there.
+claude.ai (Settings > Customize > Skills > Upload) wants one zip with the skill
+folder at its root, a name of at most 64 and a description of at most 200
+characters. Its code sandbox may have no network, so the package holds only the
+scripts that need nothing but the standard library and the entries.
 
-This script builds a trimmed copy for that surface: curated references/
-journals/ + TEMPLATE.md + the two stdlib-only query tools (fit_score.py,
-query_journals.py) + a rewritten SKILL.md with a chat-mode-appropriate
-description. Everything under scripts/spine/ (256MB+ journal_spine.db,
-OpenAlex fetch cache, pyalex-dependent enrichment scripts) is excluded —
-none of it can run in that sandbox anyway, and shipping it would blow past
-undocumented but real upload size limits.
+What the package leaves out, SKILL.md inside it does not mention:
+  - parts of SKILL.md between "claude-code-only:start" and ":end" comments are
+    dropped;
+  - ${CLAUDE_SKILL_DIR}, which only Claude Code fills in, is removed, so script
+    paths are relative to the skill folder;
+  - a link to a file that is not in the package becomes a link to that file on
+    GitHub.
+check_package() refuses a package in which a link or a script is missing.
 
-Usage:
-    python package_for_claude_ai.py [--out-dir DIST_DIR]
+Usage (from any folder):
+    python package_for_claude_ai.py
+    python package_for_claude_ai.py --out-dir my-folder
 """
 from __future__ import annotations
+
 import argparse
 import os
 import re
 import shutil
 import sys
+import tempfile
 import zipfile
+from pathlib import Path
 
-SKILL_ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", ".."))
-SOURCE_SKILL_DIR = os.path.join(SKILL_ROOT, "journal-atlas")
+SKILL_DIR = Path(__file__).resolve().parents[1]
+REPO = SKILL_DIR.parents[1]
+GITHUB = "https://github.com/Zaious/journal-atlas/blob/main/"
 NAME_MAX = 64
 DESCRIPTION_MAX = 200
 
-def _entry_count() -> int:
+INCLUDED_SCRIPTS = ["fit_score.py", "query_journals.py", "similar_journals.py", "validate_structure.py"]
+EXCLUDED_DIRS = {"__pycache__", "_soft_metadata_drafts"}
+
+CLAUDE_CODE_ONLY = re.compile(
+    r"<!-- claude-code-only:start -->.*?<!-- claude-code-only:end -->\n*", re.DOTALL)
+LINK = re.compile(r"(\]\()([^)\s]+)(\))")
+
+
+def entry_count() -> int:
     """Counted at packaging time: a number typed here went stale (it said 399
     while the corpus held 493)."""
-    root = os.path.join(SOURCE_SKILL_DIR, "references", "journals")
-    return sum(
-        1
-        for dirpath, _, files in os.walk(root)
-        for f in files
-        if f.endswith(".md") and f != "TEMPLATE.md"
-    )
+    return sum(1 for p in (SKILL_DIR / "references" / "journals").rglob("*.md") if p.name != "TEMPLATE.md")
 
 
-CHAT_DESCRIPTION = (
-    "Academic journal fit assessment. Recommends journals for a paper, "
-    "compares journals, and suggests fallback options after rejection. "
-    f"Covers {_entry_count()} venues' reviewer culture, framing, and policies."
-)
-
-# Relative to SOURCE_SKILL_DIR — everything else under scripts/ is excluded
-# (spine/, similar_journals.py, related_papers.py, etc. either need pyalex/
-# requests, the git-ignored spine DB, or aren't part of the core chat flow).
-INCLUDED_SCRIPTS = ["fit_score.py", "query_journals.py", "validate_structure.py"]
-
-EXCLUDE_DIR_NAMES = {"__pycache__", "spine", "_soft_metadata_drafts"}
-EXCLUDE_FILE_SUFFIXES = (".pyc",)
+def chat_description() -> str:
+    return ("Academic journal fit assessment. Recommends journals for a paper, compares journals, and "
+            "suggests fallback options after rejection. "
+            f"Covers {entry_count()} venues' reviewer culture, framing, and policies.")
 
 
-def build_chat_skill_md(source_path: str) -> str:
-    content = open(source_path, encoding="utf-8").read()
+def build_chat_skill_md(content: str) -> str:
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", content, re.DOTALL)
     if not m:
-        raise ValueError(f"{source_path}: couldn't find YAML frontmatter")
-    frontmatter, body = m.group(1), m.group(2)
-
-    name_m = re.search(r"^name:\s*(.+)$", frontmatter, re.MULTILINE)
+        raise ValueError("SKILL.md has no YAML frontmatter")
+    name_m = re.search(r"^name:\s*(.+)$", m.group(1), re.MULTILINE)
     if not name_m:
         raise ValueError("SKILL.md frontmatter has no 'name:' field")
-    name = name_m.group(1).strip()
+    name, description = name_m.group(1).strip(), chat_description()
     if len(name) > NAME_MAX:
-        raise ValueError(f"name '{name}' is {len(name)} chars, exceeds claude.ai's {NAME_MAX}-char limit")
+        raise ValueError(f"the name is {len(name)} characters, over claude.ai's {NAME_MAX}")
+    if len(description) > DESCRIPTION_MAX:
+        raise ValueError(f"the description is {len(description)} characters, over claude.ai's {DESCRIPTION_MAX}")
 
-    if len(CHAT_DESCRIPTION) > DESCRIPTION_MAX:
-        raise ValueError(
-            f"CHAT_DESCRIPTION is {len(CHAT_DESCRIPTION)} chars, exceeds claude.ai's "
-            f"{DESCRIPTION_MAX}-char limit — edit the constant in this script"
-        )
-
-    new_frontmatter = f"name: {name}\ndescription: {CHAT_DESCRIPTION}"
+    body = CLAUDE_CODE_ONLY.sub("", m.group(2))
+    if "claude-code-only" in body:
+        raise ValueError("SKILL.md has a claude-code-only comment without its partner")
+    body = body.replace("${CLAUDE_SKILL_DIR}/", "")
+    if "${CLAUDE" in body:
+        raise ValueError("a ${CLAUDE_...} variable is left in SKILL.md; claude.ai does not fill it in")
     note = (
-        "\n> **Chat-mode package note:** this is a trimmed build for claude.ai's "
-        "Skills upload (Settings > Customize > Skills). The spine breadth-query "
-        "tooling (`scripts/spine/`) and the full-length skill description are "
-        "Claude-Code-only — see the main repo for those. Only `fit_score.py`, "
-        "`query_journals.py`, and `validate_structure.py` are included here; "
-        "both are pure standard library, since claude.ai's code-execution "
-        "sandbox can't `pip install` at request time.\n"
+        "\n> This is the claude.ai package of Journal Atlas. Paths are relative to this "
+        "skill's folder; the scripts need no packages and no network. The Claude Code "
+        f"plugin has more tools: {GITHUB.split('/blob')[0]}\n"
     )
-    return f"---\n{new_frontmatter}\n---\n{note}{body}"
+    return f"---\nname: {name}\ndescription: {description}\n---\n{note}{body}"
 
 
-def should_skip(path: str) -> bool:
-    parts = path.split(os.sep)
-    if any(p in EXCLUDE_DIR_NAMES for p in parts):
-        return True
-    if path.endswith(EXCLUDE_FILE_SUFFIXES):
-        return True
-    return False
+def fix_links(text: str, source: Path, packaged: dict[Path, Path]) -> str:
+    """Point every relative link at the packaged copy of its target, or at
+    GitHub when the target is not in the package. `packaged` maps each source
+    file to its place in the package."""
+    here = packaged[source].parent
+
+    def fix(m: re.Match) -> str:
+        target, _, anchor = m.group(2).partition("#")
+        if not target or re.match(r"[a-z][a-z0-9+.-]*:", target, re.I):
+            return m.group(0)
+        path = (source.parent / target).resolve()
+        if path in packaged:
+            new = Path(os.path.relpath(packaged[path], here)).as_posix()
+        elif path.is_relative_to(REPO) and path.exists():
+            new = GITHUB + path.relative_to(REPO).as_posix()
+        else:  # broken in the repository too; check_package() reports it
+            return m.group(0)
+        return m.group(1) + new + ("#" + anchor if anchor else "") + m.group(3)
+
+    return LINK.sub(fix, text)
+
+
+def package_files() -> dict[Path, Path]:
+    """{file in the repository: its place in the package}."""
+    files = {p: Path(p.name) for p in SKILL_DIR.iterdir() if p.is_file()}
+    files[REPO / "docs" / "GOVERNANCE.md"] = Path("GOVERNANCE.md")  # the contract links to it
+    files |= {SKILL_DIR / "scripts" / n: Path("scripts") / n for n in INCLUDED_SCRIPTS}
+    for p in (SKILL_DIR / "references").rglob("*"):
+        rel = p.relative_to(SKILL_DIR)
+        if p.is_file() and not EXCLUDED_DIRS & set(rel.parts):
+            files[p] = rel
+    return files
+
+
+def check_package(root: Path) -> list[str]:
+    """What the package's guide texts point to but do not contain."""
+    problems = []
+    for page in [*root.glob("*.md"), *(root / "references").glob("*.md")]:
+        text = page.read_text(encoding="utf-8")
+        for m in LINK.finditer(text):
+            target = m.group(2).split("#")[0]
+            if target == "URL":  # the template's placeholder
+                continue
+            if target and not re.match(r"[a-z][a-z0-9+.-]*:", target, re.I) and not (page.parent / target).exists():
+                problems.append(f"{page.name}: link to {target}")
+        if page.name == "SKILL.md":
+            for script in sorted(set(re.findall(r"\b(\w+\.py)\b", text))):
+                if not (root / "scripts" / script).exists():
+                    problems.append(f"SKILL.md: script {script}")
+    return problems
+
+
+def build(staging: Path) -> int:
+    """Write the package's files under `staging`; return how many."""
+    files = package_files()
+    for source, place in files.items():
+        target = staging / place
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if source.suffix != ".md":
+            shutil.copyfile(source, target)
+            continue
+        text = source.read_text(encoding="utf-8")
+        if place == Path("SKILL.md"):
+            text = build_chat_skill_md(text)
+        target.write_text(fix_links(text, source, files), encoding="utf-8", newline="\n")
+    return len(files)
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--out-dir", default=os.path.join(SKILL_ROOT, "..", "dist"))
+    ap = argparse.ArgumentParser(description="Build the zip for claude.ai's Skills upload.")
+    ap.add_argument("--out-dir", type=Path, default=Path("dist"),
+                    help="Output folder (default: dist under the current folder)")
     args = ap.parse_args()
 
-    out_dir = os.path.normpath(args.out_dir)
-    staging = os.path.join(out_dir, "journal-atlas")
-    if os.path.exists(staging):
-        shutil.rmtree(staging)
-    os.makedirs(staging)
-
-    # SKILL.md — rewritten with the trimmed chat-mode description
-    skill_md_out = os.path.join(staging, "SKILL.md")
-    with open(skill_md_out, "w", encoding="utf-8") as f:
-        f.write(build_chat_skill_md(os.path.join(SOURCE_SKILL_DIR, "SKILL.md")))
-    print(f"SKILL.md: name/description within claude.ai limits", file=sys.stderr)
-
-    # TEMPLATE.md + CONSUMPTION_CONTRACT.md + GOVERNANCE.md — SKILL.md's
-    # checklist links to the contract, and the contract links on to the
-    # governance policy, so all three must ship or those links dead-end in
-    # this package. GOVERNANCE.md lives in docs/ upstream; it is flattened to
-    # the skill root here and the contract's links are rewritten to match.
-    shutil.copy2(os.path.join(SOURCE_SKILL_DIR, "TEMPLATE.md"), os.path.join(staging, "TEMPLATE.md"))
-    shutil.copy2(os.path.join(SKILL_ROOT, "..", "docs", "GOVERNANCE.md"),
-                 os.path.join(staging, "GOVERNANCE.md"))
-    contract = open(os.path.join(SOURCE_SKILL_DIR, "CONSUMPTION_CONTRACT.md"), encoding="utf-8").read()
-    contract = contract.replace("../../docs/GOVERNANCE.md", "GOVERNANCE.md")
-    contract = contract.replace("../../SEED_DATA_QUALITY.md", "https://github.com/Zaious/journal-atlas/blob/main/SEED_DATA_QUALITY.md")
-    with open(os.path.join(staging, "CONSUMPTION_CONTRACT.md"), "w", encoding="utf-8") as f:
-        f.write(contract)
-
-    # scripts/ — only the stdlib-only query tools
-    scripts_out = os.path.join(staging, "scripts")
-    os.makedirs(scripts_out)
-    for name in INCLUDED_SCRIPTS:
-        src = os.path.join(SOURCE_SKILL_DIR, "scripts", name)
-        if os.path.exists(src):
-            shutil.copy2(src, os.path.join(scripts_out, name))
-
-    # references/ — the curated knowledge base, minus internal audit-trail dirs
-    references_src = os.path.join(SOURCE_SKILL_DIR, "references")
-    references_out = os.path.join(staging, "references")
-    for root, dirs, files in os.walk(references_src):
-        dirs[:] = [d for d in dirs if d not in EXCLUDE_DIR_NAMES]
-        rel = os.path.relpath(root, references_src)
-        dest_dir = os.path.join(references_out, rel) if rel != "." else references_out
-        os.makedirs(dest_dir, exist_ok=True)
-        for fn in files:
-            if should_skip(os.path.join(root, fn)):
-                continue
-            shutil.copy2(os.path.join(root, fn), os.path.join(dest_dir, fn))
-
-    # Zip — must contain the skill folder itself at the root (claude.ai requirement)
-    zip_path = os.path.join(out_dir, "journal-atlas-claude-ai-skill.zip")
-    if os.path.exists(zip_path):
-        os.remove(zip_path)
-    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
-        for root, _, files in os.walk(staging):
-            for fn in files:
-                full = os.path.join(root, fn)
-                arcname = os.path.relpath(full, out_dir)  # keeps "journal-atlas/" prefix
-                zf.write(full, arcname)
-
-    size_mb = os.path.getsize(zip_path) / (1024 * 1024)
-    file_count = sum(len(files) for _, _, files in os.walk(staging))
-    print(f"Built {zip_path} ({size_mb:.1f} MB, {file_count} files)", file=sys.stderr)
+    # Built in a temporary folder: <out-dir>/journal-atlas may be a clone.
+    with tempfile.TemporaryDirectory() as tmp:
+        staging = Path(tmp) / "journal-atlas"
+        try:
+            count = build(staging)
+        except ValueError as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            return 1
+        problems = check_package(staging)
+        if problems:
+            print("ERROR: the package points to files that are not in it:\n  "
+                  + "\n  ".join(problems), file=sys.stderr)
+            return 1
+        args.out_dir.mkdir(parents=True, exist_ok=True)
+        zip_path = args.out_dir / "journal-atlas-claude-ai-skill.zip"
+        with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
+            for p in sorted(staging.rglob("*")):
+                if p.is_file():
+                    zf.write(p, p.relative_to(tmp).as_posix())  # keeps the "journal-atlas/" prefix
+    print(f"Built {zip_path} ({zip_path.stat().st_size / 1024 / 1024:.1f} MB, {count} files)")
     return 0
 
 

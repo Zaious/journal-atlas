@@ -1,6 +1,6 @@
 # Use Case Template
 
-Copy this file and rename it to `<descriptive-slug>.md` (e.g. `embodied-cognition-cross-disciplinary-submission.md`). Fill in the sections below.
+Copy this file and rename it to `<descriptive-slug>.md` (e.g. `interview-study-first-submission.md`). Fill in the sections below.
 
 ---
 

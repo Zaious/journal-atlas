@@ -1,8 +1,12 @@
-fastapi==0.115.0
-uvicorn[standard]==0.32.0
-python-dotenv==1.0.1
+# Pinned, and audited monthly (.github/workflows/npm-audit.yml, job pip-audit).
+# Starlette is pinned by itself because FastAPI allows a range, and it is the
+# part that reads requests from strangers.
+fastapi==0.162.5
+starlette==1.7.0
+uvicorn[standard]==0.54.0
+python-dotenv==1.2.4
 
-# LLM providers — see providers.py. Only the one named by LLM_PROVIDER is
+# LLM providers: see providers.py. Only the one named by LLM_PROVIDER is
 # used at runtime, but both are installed so the API-shape smoke tests can
 # cover each of them.
 google-genai==2.15.0

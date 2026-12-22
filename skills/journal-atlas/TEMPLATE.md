@@ -6,6 +6,16 @@
 > **Maintainer**: @github-handle
 > **Venue type**: Journal / Conference / Proceedings-Journal
 
+> **Last verified** is the date on which the venue's own pages (scope, policies,
+> author guidelines) were last read. Change it only after reading them.
+> `update_metrics.py` adds one more line under it, `> **Metrics refreshed**:
+> YYYY-MM-DD`, when it updates the OpenAlex figures; do not write that by hand.
+> If the venue takes no submissions, put a banner here:
+> `> **Publication status:** Appears to have ceased publication — ...`,
+> `> **Publication status:** Not open to submissions — ...`,
+> `> **Publication status:** Paused until YYYY-MM-DD — ...` or, when nobody
+> could confirm either way, `> **Publication status:** Dormant or uncertain — ...`.
+
 ---
 
 ## Identity
@@ -136,7 +146,7 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Include retrieval date. If the articles were counted another way, write `n/a (name only)` in the count column and "15 of 47" (articles with the topic, of articles read) in a third column.
+> Based on OpenAlex topic analysis. Use OpenAlex's topic names exactly: `fit_score.py` compares the user's topics with them. Include retrieval date. If the articles were counted another way, write `n/a (name only)` in the count column and "15 of 47" (articles with the topic, of articles read) in a third column.
 
 ### Top Topics (last 5 years)
 
@@ -160,10 +170,10 @@
 
 ## Soft Metadata
 
-> **This is the core value of this project.** Information here is hard to find
-> elsewhere — it comes from lived experience, community knowledge, and careful
-> reading between the lines. Cite evidence where possible; mark subjective
-> assessments with *(community estimate)*.
+> **This is the core value of this project.** Every claim here needs a source: a
+> count, a link with the date read, or the contributor's own experience with its
+> year, `(personal experience YYYY, contributed by @handle)`. If there is no
+> source, leave the field `*(pending)*` or write why it is blank.
 
 ### Epistemological & Political Leanings
 
@@ -259,7 +269,8 @@ raise the experiential score.
 > with the year. One reporter is one line: several submissions go in
 > `submissions: N`. `via` is `contributor` when the reporter writes it
 > here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
+> author keeps in public. `outcome` is `reviewed` for a reviewer; a reporter who
+> gives no name is `anonymous` with the date. More detail goes in further `| key: value`
 > fields on the same line.
 
 - year: 2026 | role: author | outcome: desk rejection | reporter: @handle | via: contributor | public: yes

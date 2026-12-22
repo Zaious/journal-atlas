@@ -1,149 +1,164 @@
 # Skills and Slash Commands
 
-> Moved here from the [README](../README.md) on 2026-12-18; the text is unchanged apart from heading levels and relative links.
+The plugin has two skills and eight commands that lead to them. You can always
+ask in plain words instead of using a command.
 
 ## Skills Overview
 
-The plugin contains **two skills**, each addressing a different workflow:
+### `journal-atlas`: The Advisor
 
-### `journal-atlas` — The Advisor
+For when you have a paper and need a decision: recommendations, comparisons,
+rejection recovery, filtered lists, similar journals.
 
-Use when you have a paper and need decisions: recommendations, comparisons, rejection recovery, structured queries, lateral discovery.
+It
+- applies hard constraints: publication status, language, word limit, fee budget, open-access requirement, AI policy, ethics approval
+- ranks the remaining venues over six dimensions with `scripts/fit_score.py`, and says how much of each score rests on data
+- reads the entries of the best candidates in full and quotes them
+- checks the fallback venues of a recommendation against the same constraints
+- says how each claim is sourced, and leaves unknown what the entry does not state
 
-**Capabilities**:
-- Read the journal knowledge base
-- Apply hard constraints (word limit, APC budget, AI policy, IRB, OA requirement)
-- Rank candidates by soft fit across 6 dimensions
-- Walk Rejection Fallback Chains
-- Present recommendations with cited evidence and Tier-aware confidence flags
+The knowledge base has <!--n:total-->566<!--/n--> entries, too many to read at
+once, so the skill always ranks or filters first. The entries name their topics
+as OpenAlex does. You can use ordinary words: the skill turns them into these
+names and tells you which ones it used.
 
-**Entry-count-aware design** scales from current <!--n:total-->566<!--/n--> entries and beyond:
-- ≤20 entries: direct read
-- 21–50: `scripts/fit_score.py` pre-ranking
-- 50+: mandatory pre-ranking; AI reads top 10–15
-- 200+: `scripts/query_journals.py` field-filter first (now the default path at 399)
+Venues that are **no longer published** or **not open to submissions** are never
+recommended. Two kinds stay in the results with a warning: a venue that is
+**paused until a date**, and one that **may be dormant** (no recent issue was
+found, so confirm that it takes submissions).
 
-### `journal-atlas-contribute` — The Contributor
+### `journal-atlas-contribute`: The Contributor
 
-Use when you have experience to share: validating an existing entry, contributing a new journal, generating a PR-ready patch.
-
-**Two modes**:
+For when you have experience to share about a journal. You do not need a GitHub
+account.
 
 | Mode | When | What happens |
 |------|------|--------------|
-| **Mode B — Validate & Augment** *(preferred)* | Entry exists for the journal you mention | AI reads the existing entry, quotes claims back to you one at a time, captures your confirmations / corrections / additions, generates a Markdown patch with evidence-source upgrades (e.g. `(community estimate)` → `(personal experience 2024)`). Highest leverage for Tier 2 → Tier 1 promotion. |
-| **Mode A — Cold Contribute** | No entry exists | AI offers OpenAlex-based scaffold, then walks through a 7-section structured interview filling Soft Metadata + Strategic Notes. |
+| **Mode B: Validate & Augment** *(preferred)* | The journal has an entry | The AI reads the entry, quotes its claims one at a time, records what you confirm, correct or add, with the year, and writes a patch. |
+| **Mode A: Cold Contribute** | The journal has no entry | The AI collects the facts from OpenAlex if you want, interviews you, and writes a full entry. |
 
-**Output persistence is mandatory** — patches are written to `dist/contributed_<slug>.md` or `dist/patch_<slug>_<date>.md` for portable PR submission.
+The result is saved as `dist/patch_<slug>_<date>.md` or
+`dist/contributed_<slug>.md`. You then choose how to send it: from the session
+itself, through the [form](https://journal-atlas.chroniclecore.com/contribute/),
+or as a pull request. Nothing is published before the maintainer has decided.
 
 ## Slash Commands
 
-All commands prefixed `ja-` to avoid namespace conflicts. `$ARGUMENTS` passthrough lets you invoke directly with details.
+The full name of a command starts with the name of the plugin, for example
+`/journal-atlas:ja-recommend`. In the menu, typing `/ja-` is enough to find it.
+What you write after the command is passed on.
+
+The examples below are requests. They leave out results, because results change
+with the knowledge base.
 
 ### Advisor commands (route to `journal-atlas`)
 
-#### `/ja-recommend`
+#### `/journal-atlas:ja-recommend`
 
-Full 6-step recommendation workflow. Asks for your paper attributes if not provided.
+The full recommendation workflow. It asks for what is missing: topic, method,
+length, language, fee budget, open-access need, what AI did to the
+text (nothing, editing or drafting), ethics approval, sensitive content.
 
-**Example**:
 ```
-/ja-recommend
-> "12,000-word theoretical paper on embodied cognition. No IRB. $0 APC budget.
->  AI-assisted writing (will disclose). No immediate OA needed."
-```
-
-**You get back**: top 3 ranked recommendations with `Why it fits` evidence quotes, `Watch out for` risks, `Key stats`, `Cost` (subscription/OA paths), `If rejected, try next` fallback chain, and a `Journals Considered but Eliminated` transparency table.
-
-#### `/ja-compare`
-
-Head-to-head comparison of 2+ named journals.
-
-**Example**:
-```
-/ja-compare
-> "PCS vs RGP vs T&P — for a 12K theoretical paper, AI-disclosed,
->  immediate OA required, $0 budget"
+/journal-atlas:ja-recommend 7,000-word interview study of how nurses use a
+scheduling app, in English. Ethics approval given. No budget for fees, a paywall
+is fine. AI only corrected the grammar.
 ```
 
-**You get back**: a per-dimension table (Topic / Methodology / AI policy / Word limit / APC / Embargo / Reviewer culture / Sensitive topics) with explicit verdict per journal.
+**You get back**: a ranked list with quoted evidence, risks, cost by route,
+evidence coverage and fallback venues, and a table of venues that were
+considered and eliminated, with reasons.
 
-#### `/ja-fallback`
+#### `/journal-atlas:ja-compare`
 
-Rejection recovery — walks the Rejection Fallback Chain for a journal that rejected you.
+Compares two or more journals you name.
 
-**Example**:
 ```
-/ja-fallback
-> "PCS rejected me — reviewer said framing wasn't phenomenological enough.
->  Where should I try next?"
-```
-
-**You get back**: the journal's official Fallback Chain, filtered by your rejection reason if provided, plus a "pivot strategy" for adapting your paper to the next target.
-
-#### `/ja-query`
-
-Structured boolean filter — runs `scripts/query_journals.py` and presents the table.
-
-**Example queries**:
-```
-/ja-query → "Show all Q1 psychology journals without AI permission gates"
-/ja-query → "List Sage journals with zero embargo"
-/ja-query → "Find journals accepting autoethnography at 3/5 or higher"
-/ja-query → "Show me HCI journals sorted by h-index, top 10"
+/journal-atlas:ja-compare Behaviour & Information Technology and Interacting with
+Computers, for the same paper, but it must be open access at once
 ```
 
-**You get back**: a filtered table with the specific data points that match. No AI reasoning over individual journals — pure deterministic filtering, scales to thousands of entries.
+**You get back**: a table by dimension (topic, method, AI policy, word limit,
+fee, embargo, reviewer culture, sensitive topics) with a verdict per journal.
 
-#### `/ja-similar`
+#### `/journal-atlas:ja-fallback`
 
-Find journals algorithmically similar to a target — broader than the curated Rejection Fallback Chain.
+What to try after a rejection.
 
-**Example**:
 ```
-/ja-similar → "What journals are most like PCS?"
-/ja-similar → "Show me 10 closest to Qualitative Inquiry"
-```
-
-**You get back**: ranked similar journals with per-dimension contribution breakdown (topic Jaccard, methodology cosine, publisher match, OA model, h-index proximity, word-limit proximity, AI policy, embargo). Often surfaces lateral candidates the human-curated chain misses.
-
-#### `/ja-related`
-
-Find papers within a target journal matching your keywords — for cover-letter prep ("we engage with their recent X, Y, Z").
-
-**Example**:
-```
-/ja-related → "Recent embodied-cognition papers in PCS, last 5 years"
-/ja-related → "Self-state autoethnography papers in QRP, top 3"
+/journal-atlas:ja-fallback Teaching and Teacher Education rejected my survey of
+teachers' reading habits. The reviewer found the sample too small. 9,000 words,
+no fee budget.
 ```
 
-**You get back**: ranked papers (title, authors, year, citation count, DOI) scored by keyword match + recency + citations. Markdown format ready to paste into a cover letter.
+**You get back**: the venues of the journal's Rejection Fallback Chain, each
+checked against your paper's limits, and advice on what to change for the next
+one. Not every entry has a chain; if there is none, the skill says so and offers
+similar journals instead.
+
+#### `/journal-atlas:ja-query`
+
+A filtered list, made by `scripts/query_journals.py` without any judgement by
+the AI.
+
+```
+/journal-atlas:ja-query Sage journals with a word limit of 10,000 or more
+/journal-atlas:ja-query journals that accept interview studies at 3/5 or higher
+/journal-atlas:ja-query journals that take manuscripts in Chinese
+/journal-atlas:ja-query HCI journals sorted by h-index
+```
+
+**You get back**: a table. A venue whose entry does not state the value is not in
+it; the answer says how many were left out for that reason alone. "HCI" means
+journals; ask for conferences by name. Quartile, impact factor and acceptance rate are missing in most entries, so a
+list of "Q1 journals" is far from complete.
+
+#### `/journal-atlas:ja-similar`
+
+Journals similar to a given one, computed from the entries.
+
+```
+/journal-atlas:ja-similar What is most like Behaviour & Information Technology? Show ten.
+```
+
+**You get back**: a ranked list with the contribution of each dimension (topics,
+methods, publisher, open-access model, h-index, word limit, AI policy, embargo).
+Your paper's limits are not part of the comparison.
+
+#### `/journal-atlas:ja-related`
+
+Papers in one journal that match your keywords, for a cover letter or to see
+whether the journal still publishes on your topic. It reads OpenAlex over the
+network. No key is needed.
+
+```
+/journal-atlas:ja-related nurses and scheduling in the Journal of Medical Internet
+Research, last 5 years
+```
+
+**You get back**: ranked papers with title, authors, year, citations and DOI, as
+Markdown if you want to paste them.
 
 ### Contributor commands (route to `journal-atlas-contribute`)
 
-#### `/ja-contribute`
+#### `/journal-atlas:ja-validate`
 
-Cold Contribute mode — propose a new journal entry from scratch.
+Improves an existing entry with your experience. **This is the most useful
+contribution**: few entries carry a first-hand report.
 
-**Example**:
 ```
-/ja-contribute
-> "I want to add an entry for Behavioral and Brain Sciences. I've published there."
-```
-
-**Flow**: AI offers OpenAlex scaffold → structured interview across 7 Soft Metadata sub-sections (Epistemological Leanings / Framing / Methodological Preferences / Voice & Style / Reviewer Pool / Sensitive Topics / Practical Concerns) + Strategic Notes → generates full TEMPLATE-conformant entry → writes to `dist/contributed_<slug>.md` → guides you through PR submission.
-
-#### `/ja-validate`
-
-Validate & Augment mode — improve an existing entry from your experience.
-
-**Example**:
-```
-/ja-validate
-> "I submitted to PCS last year. Our entry's Reviewer Pool description —
->  is it accurate?"
+/journal-atlas:ja-validate I submitted to Teaching and Teacher Education last year.
 ```
 
-**Flow**: AI reads PCS entry → quotes the Reviewer Pool claim → asks you to confirm/correct/expand → continues through other Soft Metadata sections relevant to your experience → generates a Markdown patch → writes to `dist/patch_pcs_2026-05-16.md` → guides you through PR submission.
+#### `/journal-atlas:ja-contribute`
 
-**This is the recommended contribution path** — most efficient way to add the first-hand evidence that Estimated entries lack.
+Adds a journal that has no entry.
+
+```
+/journal-atlas:ja-contribute I want to add an entry for a journal I have
+published in.
+```
+
+Both save the result in `dist/` and then offer the three ways to send it. If you
+would rather not be interviewed, use the
+[form](https://journal-atlas.chroniclecore.com/contribute/).

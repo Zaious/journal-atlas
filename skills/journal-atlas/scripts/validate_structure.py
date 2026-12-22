@@ -6,22 +6,22 @@ Verifies that each journal .md file under references/journals/ conforms to
 the current TEMPLATE.md structure (sections present, frontmatter valid,
 required fields populated, freshness date reasonable).
 
-Usage:
+Usage (from any folder):
     # Validate all journal entries
-    python scripts/validate_structure.py
+    python validate_structure.py
 
     # Validate a specific file
-    python scripts/validate_structure.py references/journals/psychology/theory-and-psychology.md
+    python validate_structure.py references/journals/psychology/theory-and-psychology.md
 
     # Validate a glob pattern
-    python scripts/validate_structure.py "references/journals/psychology/*.md"
+    python validate_structure.py "references/journals/psychology/*.md"
 
     # JSON output (for CI machine-readable output)
-    python scripts/validate_structure.py --json
+    python validate_structure.py --json
 
 Exit codes:
     0 — all files passed (warnings allowed)
-    1 — one or more files had errors (CI failure)
+    1 — one or more files had errors, or there was nothing to check
 
 Design notes:
     - Errors fail CI. Warnings do not.
@@ -48,6 +48,8 @@ from typing import Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fit_score  # noqa: E402 - the one reader of Submission Languages
+
+SKILL_ROOT = Path(__file__).resolve().parents[1]
 
 
 # ---------- Required structure (must match TEMPLATE.md v1.3) ----------
@@ -251,6 +253,16 @@ def validate_file(path: Path, expected_schema: Optional[str]) -> FileResult:
                 "Consider re-verifying."
             )
 
+    # Written by update_metrics.py; optional, and no proof that a page was read.
+    refreshed = re.search(r"^>\s*\*\*Metrics refreshed\*\*:?[ \t]*(.*?)\s*$", content, re.M)
+    if refreshed:
+        try:
+            if datetime.strptime(refreshed.group(1), "%Y-%m-%d").date() > date.today():
+                result.warnings.append(f"'Metrics refreshed' date is in the future: {refreshed.group(1)}")
+        except ValueError:
+            result.errors.append(
+                f"Unparseable 'Metrics refreshed' date: {refreshed.group(1)!r} (expected YYYY-MM-DD)")
+
     # 5. Changelog has at least one entry row
     changelog_section = _extract_section(content, "Changelog")
     if changelog_section:
@@ -349,22 +361,24 @@ def _extract_last_verified(content: str) -> Optional[date]:
 # ---------- File discovery ----------
 
 
-def collect_files(paths: list[str], repo_root: Path) -> list[Path]:
-    """Expand globs and validate each path exists."""
+def collect_files(paths: list[str], repo_root: Path) -> tuple[list[Path], list[str]]:
+    """(entries to check, arguments that named no entry)."""
     files: list[Path] = []
+    unmatched: list[str] = []
     if not paths:
         # Default: all journal entries
         default_glob = str(repo_root / "references" / "journals" / "**" / "*.md")
         files = [Path(p) for p in glob.glob(default_glob, recursive=True)]
     else:
         for pattern in paths:
-            matched = glob.glob(pattern, recursive=True)
-            if matched:
-                files.extend(Path(p) for p in matched)
-            elif Path(pattern).exists():
-                files.append(Path(pattern))
+            matched = [Path(pattern)] if Path(pattern).is_file() else [
+                Path(p) for p in glob.glob(pattern, recursive=True)]
+            matched = [p for p in matched if p.suffix == ".md"]
+            if not matched:
+                unmatched.append(pattern)
+            files.extend(matched)
     # Filter out non-.md files just in case
-    return sorted(p for p in files if p.suffix == ".md" and p.name != "TEMPLATE.md")
+    return sorted(p for p in files if p.suffix == ".md" and p.name != "TEMPLATE.md"), unmatched
 
 
 # ---------- Output rendering ----------
@@ -453,8 +467,8 @@ def main() -> int:
     parser.add_argument(
         "--repo-root",
         type=Path,
-        default=Path.cwd(),
-        help="Repository root (default: current directory)",
+        default=SKILL_ROOT,
+        help="Folder that holds TEMPLATE.md and references/journals/ (default: this skill's folder)",
     )
 
     args = parser.parse_args()
@@ -467,13 +481,15 @@ def main() -> int:
             file=sys.stderr,
         )
 
-    files = collect_files(args.paths, args.repo_root)
-    if not files:
+    files, unmatched = collect_files(args.paths, args.repo_root)
+    if unmatched or not files:
+        # A check that looked at nothing must not read as a pass.
+        msg = ("no such journal entry: " + ", ".join(unmatched) if unmatched
+               else f"no journal entries to check under {args.repo_root}")
         if args.json:
-            print(json.dumps({"summary": {"total": 0}, "files": []}))
-        else:
-            print("No journal files found to validate.")
-        return 0
+            print(json.dumps({"error": msg, "summary": {"total": 0}, "files": []}))
+        print(f"ERROR: {msg}", file=sys.stderr)
+        return 1
 
     results = [validate_file(p, expected_schema) for p in files]
 

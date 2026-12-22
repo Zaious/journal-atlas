@@ -169,13 +169,72 @@ After the seven Soft Metadata dimensions, shift to strategy:
 
 ---
 
+## 9. Submission language
+
+Ask this when the entry's Identity table has no "Submission Languages" row, or
+when the user wrote to the journal in a language other than English.
+
+> "In which languages does [journal] take full manuscripts? Not only the
+> abstract."
+
+| If user says... | Extract into... | Follow-up |
+|-----------------|-----------------|-----------|
+| "Only English" | Submission Languages: English | "Is that on the author page? Do you have the link?" |
+| "I submitted in Chinese, with an English abstract" | Submission Languages: Chinese | "Do they also take full papers in English?" |
+| "Both, but they mostly publish in Chinese" | Submission Languages: Chinese, English | "Roughly how many of the research articles are in English?" (a count from the contents pages goes in "English Share of Research Articles"; an impression does not) |
+| "Not sure" | leave the row out | none |
+
+List only languages for full manuscripts, as English names. Give the author
+page as the source with the date read; without one, write
+`(personal experience YYYY)`.
+
+---
+
+## 10. The first-hand report line
+
+Whatever else the interview yields, one line under `### First-hand reports`
+records that a person has been through the process there. Ask for what is still
+missing:
+
+> "Three quick facts for the record: which year was it, were you the author or a
+> reviewer, and how did it end?"
+
+| Question | Key on the line |
+|----------|-----------------|
+| "Which year?" | `year` (required) |
+| "Author, reviewer or editor?" | `role` (required) |
+| "How did it end?" (desk rejection, rejected after review, revise and resubmit, accepted) | `outcome` (required; for a reviewer write `reviewed`) |
+| "How may we name you: a GitHub name, another name, or not at all?" | `reporter` (required; for no name write `anonymous` and today's date, so that two such reports stay apart) |
+| "May this line be published?" | `public: yes` (required; without a yes, leave the line out) |
+| "More than one submission there?" | `submissions` (a whole number) |
+| "How long until the first decision, and until the end?" | `first decision`, `total time` |
+
+```markdown
+### First-hand reports
+
+- year: 2026 | role: author | outcome: rejected after review | reporter: anonymous 2026-12-22 | via: contributor | public: yes | first decision: 3 months
+```
+
+- One line per person, with `submissions: N` for several submissions.
+- `via` is always `contributor` here: the user is telling it to the Atlas.
+- A paper that the author withdrew before any decision says nothing about the
+  journal. Leave it out.
+- Never name an editor or a reviewer, and leave out anything that would identify
+  a paper still under review, unless the user wants it in.
+- Do not fill in the user's name or handle from what you know about them. Ask.
+
+---
+
 ## When to stop
 
 The interview is complete when:
 - All 7 Soft Metadata subsections have at least a partial value
 - Strategic Notes has at least Hard Blockers + Best/Not Recommended For
+- The first-hand report line has its required facts
 - The user shows signs of fatigue ("I think that's all I know")
 
-At that point, generate the patch and guide the user to PR submission.
+At that point, generate the patch, save it, and offer the ways to send it (with
+or without GitHub; see SKILL.md). The report line alone is already worth
+sending, so do the last section even if the user is tired.
 Don't push for perfection — partial evidence is better than no evidence.
 Future contributors can fill gaps.

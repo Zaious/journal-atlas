@@ -47,8 +47,22 @@ DOCUMENTS = [
     "docs/COMMANDS.md",
     "docs/COVERAGE.md",
     "docs/HISTORY.md",
+    "docs/zh-Hant/COVERAGE.md",
+    "docs/zh-Hant/HISTORY.md",
     "docs/zh-Hant/COMMANDS.md",
+    "docs/CONTRIBUTING_PATHS.md",
+    "docs/zh-Hant/CONTRIBUTING_PATHS.md",
+    "skills/journal-atlas/SKILL.md",
+    "skills/journal-atlas-contribute/SKILL.md",
 ]
+
+# Files that cannot hold a marker: JSON has no comments, and these texts are
+# shown to people as they are. Each pattern must match at least once, and its
+# one group is the number.
+PLAIN_COUNTS = {
+    ".claude-plugin/plugin.json": [("total", re.compile(r"over ([\d,]+) venue profiles"))],
+    ".claude-plugin/marketplace.json": [("total", re.compile(r"over ([\d,]+) venue profiles"))],
+}
 
 MARKER = re.compile(r"<!--n:([a-z_]+)-->(.*?)<!--/n-->")
 
@@ -158,6 +172,20 @@ def sync(check: bool) -> list[str]:
         new = MARKER.sub(replace, text)
         if not check and new != text:
             path.write_text(new, encoding="utf-8")
+    for rel, patterns in PLAIN_COUNTS.items():
+        path = REPO / rel
+        text = new = path.read_text(encoding="utf-8")
+        for key, pattern in patterns:
+            found = pattern.findall(text)
+            if not found:
+                problems.append(f"{rel}: the sentence with the {key} count is gone; "
+                                "update PLAIN_COUNTS in sync_counts.py")
+            for shown in found:
+                if shown.replace(",", "") != str(counts[key]):
+                    problems.append(f"{rel}: {key} says {shown}, the corpus has {counts[key]}")
+            new = pattern.sub(lambda m: m.group(0).replace(m.group(1), str(counts[key])), new)
+        if not check and new != text:
+            path.write_text(new, encoding="utf-8")
     return problems
 
 
@@ -166,7 +194,7 @@ def main() -> int:
     ap.add_argument("--check", action="store_true", help="report stale counts and exit 1; change nothing")
     args = ap.parse_args()
     problems = sync(check=args.check)
-    unknown = [p for p in problems if "unknown count" in p]
+    unknown = [p for p in problems if "unknown count" in p or "count is gone" in p]
     if args.check and problems:
         print("sync_counts: stale counts (run: python skills/journal-atlas/scripts/sync_counts.py)")
         print("\n".join(f"  - {p}" for p in problems))

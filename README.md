@@ -19,15 +19,15 @@ same knowledge base and the same scoring code as the skill below.
 
 **An open knowledge base of what decides whether a submission survives — the part no journal index records — and the agent skill that reads it.**
 
-Word limits that are actually enforced, fees an author cannot pay, an ethics approval nobody mentions, how a reviewer pool treats your method: the **soft metadata** of academic journals. Topic-matching recommenders cannot see it, and a language model fills the gap with fluent guesses. Here an AI does the first pass under one rule — a fact with a source URL, or a blank with a recorded reason — each entry carries a tier saying how far its evidence has been checked, and people who have submitted or reviewed can confirm, correct or add what only they know (`/ja-validate`). It ships as an agent skill for Claude Code, Claude Desktop and ChatGPT.
+Word limits that are actually enforced, fees an author cannot pay, an ethics approval nobody mentions, how a reviewer pool treats your method: the **soft metadata** of academic journals. Topic-matching recommenders cannot see it, and a language model fills the gap with fluent guesses. Here an AI does the first pass under one rule — a fact with a source URL, or a blank with a recorded reason — each entry carries a tier saying how far its evidence has been checked, and people who have submitted or reviewed can confirm, correct or add what only they know (`/journal-atlas:ja-validate`). It ships as a plugin for Claude Code, a skill for claude.ai and a set of files for ChatGPT.
 
 *A worked example of generative information access, with the model kept out of the ranking:* AI gathers the evidence into the corpus; plain code applies the hard constraints, scores what survives and reports how much evidence each score rests on; AI then explains the survivors — and compares venues on request. [Paper](https://doi.org/10.1145/3805696.3846515) · [live demonstration](https://journal-atlas.chroniclecore.com)
 
-> **Status (2026-11): Pre-release.** <!--n:total-->566<!--/n--> entries — <!--n:journals-->535<!--/n--> journals across <!--n:journal_fields-->20<!--/n--> field
-> directories (including `philosophy/`, `education/` and `ai-society/`) + <!--n:conferences-->31<!--/n--> conferences across 4 sub-domains
-> (HCI / ML / NLP / Data Mining). Quality breakdown: **114 Sourced** (AI-researched, each claim cites a source) ·
-> **149 Estimated** (family-level estimate, not sourced per journal) · **230 AI-Researched** (per-journal AI research
-> with cited `signal_quality`, v2 coverage-first pivot) · **0 Skeleton**. None of the
+> **Status (2026-12): Pre-release.** <!--n:total-->566<!--/n--> entries — <!--n:journals-->535<!--/n--> journals across <!--n:journal_fields-->20<!--/n--> field
+> directories + <!--n:conferences-->31<!--/n--> conferences across 4 sub-domains
+> (HCI / ML / NLP / Data Mining). Quality breakdown: **<!--n:sourced-->114<!--/n--> Sourced** (AI-researched, each claim cites a source) ·
+> **<!--n:ai-->448<!--/n--> AI-Researched** (per-journal AI research with cited `signal_quality` and honest blanks) ·
+> **<!--n:estimated-->0<!--/n--> Estimated** (family-level estimate, not sourced per journal) · **<!--n:skeleton-->4<!--/n--> Skeleton** (structure only). None of the
 > tiers means a person verified the entry; **first-hand reports: <!--n:first_hand-->12<!--/n--> of <!--n:total-->566<!--/n-->** (see [Tier System](#tier-system)). The JCDL 2026
 > paper describes the 399-entry state at tag `jcdl2026`.
 >
@@ -80,12 +80,12 @@ citation using it stops matching the numbers it was meant to support.
 # Restart Claude Code
 
 # 2. Ask anything
-/ja-recommend
-> "I have a 12,000-word theoretical paper on embodied cognition.
->  No IRB, no APC budget. Which journals fit?"
+/journal-atlas:ja-recommend
+> "I have a 7,000-word interview study of how nurses use a scheduling app.
+>  Ethics approval, no budget for fees. Which journals fit?"
 ```
 
-You'll get a ranked recommendation with evidence citations from the knowledge base, hard-constraint elimination, rejection-fallback chains, and strategic notes.
+You'll get a ranked recommendation with evidence citations from the knowledge base, hard-constraint elimination, rejection-fallback chains, and strategic notes. Venues with a recorded topic that matches your paper are listed first; venues without a match, or without topic data, come after them ([the rules and how they were tested](docs/status/TOPIC_SHARE_2026-12.md)).
 
 ### Try It Without Installing: **[journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com)** — live, no account, no install
 
@@ -108,43 +108,52 @@ Setup and launch instructions in [demo/README.md](demo/README.md).
 
 ### Option 1: Claude Code via plugin marketplace (recommended)
 
-In a Claude Code **main session** (not a worktree sub-session — those don't expose `/plugin`):
+In a Claude Code session:
 
 ```
 /plugin marketplace add Zaious/journal-atlas
 /plugin install journal-atlas@journal-atlas
 ```
 
-Restart Claude Code. Both skills (`journal-atlas` + `journal-atlas-contribute`) and all 8 slash commands become available.
+If the session has no `/plugin` command, the same two steps work in a terminal:
+
+```bash
+claude plugin marketplace add Zaious/journal-atlas
+claude plugin install journal-atlas@journal-atlas
+```
+
+Restart Claude Code. Both skills (`journal-atlas` + `journal-atlas-contribute`) and all 8 slash commands become available. The commands carry the plugin's name: `/journal-atlas:ja-recommend`.
 
 ### Option 1b: Claude Code via manual `git clone` (fallback)
 
-If you're in a worktree session or otherwise don't have `/plugin`:
+Clone into the **skills** folder; Claude Code loads the whole plugin from there, commands included:
 
 ```bash
 # Windows PowerShell
-git clone https://github.com/Zaious/journal-atlas.git $HOME\.claude\plugins\journal-atlas
+git clone https://github.com/Zaious/journal-atlas.git $HOME\.claude\skills\journal-atlas
 
 # macOS / Linux
-git clone https://github.com/Zaious/journal-atlas.git ~/.claude/plugins/journal-atlas
+git clone https://github.com/Zaious/journal-atlas.git ~/.claude/skills/journal-atlas
 ```
 
-Restart Claude Code. The plugin (skills + commands) becomes available.
+Restart Claude Code. To update, run `git pull` in that folder.
 
-### Option 2: Claude Desktop
+### Option 2: claude.ai
 
 1. Clone this repo: `git clone https://github.com/Zaious/journal-atlas.git`
-2. Create a new Project in Claude Desktop
-3. Upload the `.md` files from `skills/journal-atlas/references/journals/` as Project Knowledge
-4. Copy the contents of `skills/journal-atlas/SKILL.md` into Project Instructions
-5. (Optional) Repeat with `skills/journal-atlas-contribute/SKILL.md` if you want the contribution workflow
+2. From the repo root, run `python skills/journal-atlas/scripts/package_for_claude_ai.py` (Python 3.10+, nothing to install). It writes `dist/journal-atlas-claude-ai-skill.zip`: the advisor skill, every entry and the scoring script.
+3. In claude.ai, turn on code execution in the settings, then upload the ZIP: **Plugins → Add → Upload plugin**, or, where the sidebar still says **Customize**, **Customize → Skills → + → Create skill → Upload a skill** ([Anthropic's guide](https://support.claude.com/en/articles/12512180-using-skills-in-claude))
 
-### Option 3: ChatGPT (GPT Builder)
+The package holds the advisor only. To share what you know about a journal, use the [form on the website](https://journal-atlas.chroniclecore.com/contribute/) or the plugin in Claude Code.
+
+### Option 3: ChatGPT
 
 1. Clone this repo
-2. From the repo root, run `cd skills/journal-atlas && python scripts/bundle_for_upload.py` — merges journal files into bundles within ChatGPT's 20-file limit
-3. Upload the bundles from `dist/` to your GPT's Knowledge section
-4. Copy the contents of `skills/journal-atlas/SKILL.md` into your GPT's Instructions
+2. From the repo root, run `python skills/journal-atlas/scripts/bundle_for_upload.py`. It packs all entries into at most 20 files in `dist/chatgpt/`; `--max-files 5` makes fewer, larger ones for a plan with a lower limit
+3. In ChatGPT, create a project and paste `dist/chatgpt/INSTRUCTIONS.txt` into the project's instructions
+4. Upload the `.md` files from the same folder to the project, at most 10 at a time
+
+ChatGPT reads the entries but does not run the scoring script, so its order is the model's judgement, not a computed score.
 
 ### Option 4: Just browse the knowledge base
 
@@ -169,18 +178,18 @@ Capabilities, the entry-count-aware design and the two contribution modes: [docs
 
 ## Slash Commands
 
-All commands prefixed `ja-` to avoid namespace conflicts. `$ARGUMENTS` passthrough lets you invoke directly with details.
+Each command starts with the plugin's name, `/journal-atlas:`. Add details after a command to skip the first questions.
 
 | Command | What it does |
 |---|---|
-| `/ja-recommend` | Full 6-step recommendation workflow. Asks for your paper attributes if not provided. |
-| `/ja-compare` | Head-to-head comparison of 2+ named journals. |
-| `/ja-fallback` | Rejection recovery — walks the Rejection Fallback Chain for a journal that rejected you. |
-| `/ja-query` | Structured boolean filter — runs `scripts/query_journals.py` and presents the table. |
-| `/ja-similar` | Find journals algorithmically similar to a target — broader than the curated Rejection Fallback Chain. |
-| `/ja-related` | Find papers within a target journal matching your keywords — for cover-letter prep. |
-| `/ja-contribute` | Cold Contribute mode — propose a new journal entry from scratch. |
-| `/ja-validate` | Validate & Augment mode — improve an existing entry from your experience. |
+| `/journal-atlas:ja-recommend` | Full 6-step recommendation workflow. Asks for your paper attributes if not provided. |
+| `/journal-atlas:ja-compare` | Head-to-head comparison of 2+ named journals. |
+| `/journal-atlas:ja-fallback` | Rejection recovery — walks the Rejection Fallback Chain for a journal that rejected you. |
+| `/journal-atlas:ja-query` | Structured boolean filter — runs `scripts/query_journals.py` and presents the table. |
+| `/journal-atlas:ja-similar` | Find journals algorithmically similar to a target — broader than the curated Rejection Fallback Chain. |
+| `/journal-atlas:ja-related` | Find papers within a target journal matching your keywords — for cover-letter prep. |
+| `/journal-atlas:ja-contribute` | Cold Contribute mode — propose a new journal entry from scratch. |
+| `/journal-atlas:ja-validate` | Validate & Augment mode — improve an existing entry from your experience. |
 
 Examples and what each command returns: [docs/COMMANDS.md](docs/COMMANDS.md#slash-commands).
 
@@ -190,13 +199,13 @@ Examples and what each command returns: [docs/COMMANDS.md](docs/COMMANDS.md#slas
 
 End-to-end examples, each with the conversation and the typical output, are in [docs/WORKFLOWS.md](docs/WORKFLOWS.md):
 
-1. [Find a journal for your paper](docs/WORKFLOWS.md#workflow-1-find-a-journal-for-your-paper) — `/ja-recommend`
-2. [Compare specific journals](docs/WORKFLOWS.md#workflow-2-compare-specific-journals) — `/ja-compare`
-3. [Rejection recovery](docs/WORKFLOWS.md#workflow-3-rejection-recovery) — `/ja-fallback`
-4. [Structured query (filter by criteria)](docs/WORKFLOWS.md#workflow-4-structured-query-filter-by-criteria) — `/ja-query`
-5. [Find similar journals (lateral discovery)](docs/WORKFLOWS.md#workflow-5-find-similar-journals-lateral-discovery) — `/ja-similar`
-6. [Cover-letter preparation](docs/WORKFLOWS.md#workflow-6-cover-letter-preparation) — `/ja-related`
-7. [Contribute your submission experience](docs/WORKFLOWS.md#workflow-7-contribute-your-submission-experience) — `/ja-validate`
+1. [Find a journal for your paper](docs/WORKFLOWS.md#workflow-1-find-a-journal-for-your-paper) — `/journal-atlas:ja-recommend`
+2. [Compare specific journals](docs/WORKFLOWS.md#workflow-2-compare-specific-journals) — `/journal-atlas:ja-compare`
+3. [Rejection recovery](docs/WORKFLOWS.md#workflow-3-rejection-recovery) — `/journal-atlas:ja-fallback`
+4. [Structured query (filter by criteria)](docs/WORKFLOWS.md#workflow-4-structured-query-filter-by-criteria) — `/journal-atlas:ja-query`
+5. [Find similar journals (lateral discovery)](docs/WORKFLOWS.md#workflow-5-find-similar-journals-lateral-discovery) — `/journal-atlas:ja-similar`
+6. [Cover-letter preparation](docs/WORKFLOWS.md#workflow-6-cover-letter-preparation) — `/journal-atlas:ja-related`
+7. [Contribute your submission experience](docs/WORKFLOWS.md#workflow-7-contribute-your-submission-experience) — `/journal-atlas:ja-validate`
 
 ---
 
@@ -247,10 +256,12 @@ cited per-claim research, not a person's verification; see
 **First-hand reports: <!--n:first_hand-->12<!--/n--> of <!--n:total-->566<!--/n--> entries**, <!--n:first_hand_public_log-->12<!--/n--> of them with a report quoted from an author's own public submission log. The last column counts entries carrying a first-hand account of a submission or review: a line under `### First-hand reports`, marked `via: contributor` when the reporter wrote it here or `via: public log <URL>` when it is quoted from a log the author keeps in public, or one of the older markers `personal experience YYYY`, `contributed by @handle`, `confirmed by personal experience`. Nobody here has checked either kind; `python skills/journal-atlas/scripts/coverage_by_tier.py` prints the same count per tier.
 
 Four adjacent fields — psychology, philosophy, HCI, cognitive science — are
-**<!--n:core_pct-->69<!--/n-->% of the corpus (<!--n:core-->388<!--/n--> of <!--n:total-->566<!--/n-->)**. Everything else is a thin, deliberately
-chosen sample of the venues an author in those fields might reach toward: the
-five general-science megajournals, the five general-medicine journals, the major
-ML/NLP conferences. They are landmarks, not coverage.
+**<!--n:core_pct-->69<!--/n-->% of the corpus (<!--n:core-->388<!--/n--> of <!--n:total-->566<!--/n-->)**. After them, library
+and information science (<!--n:entries_library_science-->30<!--/n-->), education (<!--n:entries_education-->28<!--/n-->) and AI and society
+(<!--n:entries_ai_society-->19<!--/n-->) have the most journals. Everything else is a thin, deliberately chosen sample of the
+venues an author in those fields might reach toward: general-science and general-medicine
+journals, a few journals per social science, the major ML/NLP conferences. They are
+landmarks, not coverage.
 
 What is thin or absent, why the distribution looks like this, and how complete an individual entry is: [docs/COVERAGE.md](docs/COVERAGE.md).
 
@@ -286,7 +297,7 @@ Current distribution: **<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-
 - **AI-Researched** entries are per-journal research against public sources with honest blanks, and are likewise not human-verified.
 - Scoring does not read the tier. It reads evidence *coverage*, so an Estimated entry counts as a filled field. See [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md#what-the-tier-names-do-and-do-not-mean).
 
-Separately from tier, 14 entries carry a **publication-status banner**: 12 verified as ceased or renamed (each naming its successor, so a rejected manuscript has somewhere to go) and 2 flagged dormant where no issue could be confirmed for over a decade but no closure notice exists either. Recommending a venue that cannot accept submissions wastes the one thing an author cannot get back, so these are marked rather than silently ranked. AI-Researched is a third evidence basis introduced by the v2 coverage-first pivot — see [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md#a-third-evidence-basis-ai-researched-2026-07) for what it means.
+Separately from tier, an entry can carry a **publication-status banner**. Recommending a venue that cannot accept submissions wastes the one thing an author cannot get back, so since 2026-12-22 a venue that no longer publishes, or is closed to submissions, is left out of the results; the reason is given, with the successor's name where there is one, so a rejected manuscript has somewhere to go. A dormant venue, where nobody could confirm a recent issue but no closure notice exists either, stays in the results with a warning. AI-Researched is a third evidence basis introduced by the v2 coverage-first pivot — see [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md#a-third-evidence-basis-ai-researched-2026-07) for what it means.
 
 Full methodology + upgrade workflow in [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md).
 
@@ -304,7 +315,7 @@ The full history, dated by commit: [docs/HISTORY.md](docs/HISTORY.md).
 
 ## Automation Scripts
 
-13 scripts in `skills/journal-atlas/scripts/` plus 10 pipeline scripts in `scripts/spine/` — all Python 3.10+, MIT-licensed. What each one does: [docs/SCRIPTS.md](docs/SCRIPTS.md); setup: [scripts/README.md](skills/journal-atlas/scripts/README.md).
+The scripts in `skills/journal-atlas/scripts/`, and the corpus pipeline in `scripts/spine/`, are Python 3.10+ and MIT-licensed. What each one does: [docs/SCRIPTS.md](docs/SCRIPTS.md); setup: [scripts/README.md](skills/journal-atlas/scripts/README.md).
 
 ---
 
@@ -326,14 +337,16 @@ The steps and the two rules that make the difference between help and damage: [d
 
 ### Path 2 — Backfill what only you know
 
-**If you have submitted to or reviewed for a journal, you hold data this project cannot obtain any other way.** `/ja-validate <journal name>` interviews you conversationally and writes a PR-ready patch into `dist/`. **One journal is a real contribution.**
+**If you have submitted to or reviewed for a journal, you hold data this project cannot obtain any other way.** `/journal-atlas:ja-validate <journal name>` interviews you conversationally and writes a PR-ready patch into `dist/`. **One journal is a real contribution.**
+**Without GitHub or Claude Code:** the [form on the website](https://journal-atlas.chroniclecore.com/contribute/) takes the same knowledge, with no account. Nothing sent there is published automatically.
 The questions it asks about, and what happens when your account contradicts an entry: [docs/CONTRIBUTING_PATHS.md](docs/CONTRIBUTING_PATHS.md#path-2--backfill-what-only-you-know).
 
 ### Everything else
 
-- **`/ja-contribute`** — cold-write a new entry from scratch
+- **`/journal-atlas:ja-contribute`** — cold-write a new entry from scratch
 - **[Submission Experience report](.github/ISSUE_TEMPLATE/submission-experience.md)** — structured issue for a post-submission retrospective
 - **Traditional PR** — copy [`TEMPLATE.md`](skills/journal-atlas/TEMPLATE.md), fill what you know, leave the rest blank
+- **Suggest a venue or a correction without an account** — the [form on the website](https://journal-atlas.chroniclecore.com/contribute/)
 - **Tell us an entry is wrong** — see [Think a claim about your journal is wrong?](#think-a-claim-about-your-journal-is-wrong)
 
 Quality standards, naming conventions and reviewer guidelines are in
@@ -358,9 +371,9 @@ Full policy — scope, resolution outcomes, response-time commitment — in
 
 ## Use Cases
 
-Full multi-turn session transcripts demonstrating the skill end-to-end:
+A worked example of the skill from first question to rejection:
 
-- **[Self-State Dynamics in Altered-State Autoethnography](use-cases/self-state-altered-states-autoethnography.md)** *(EN)* / **[繁體中文](use-cases/zh-Hant/self-state-altered-states-autoethnography.md)** — 8-turn session covering recommendation, constraint changes, rejection recovery, comparison verdict, and out-of-coverage honesty
+- **[An Interview Study of a Scheduling App](use-cases/nurses-scheduling-app-interviews.md)** *(EN)* / **[繁體中文](use-cases/zh-Hant/nurses-scheduling-app-interviews.md)** — an invented paper followed through recommendation, a new open access requirement, a rejection, a comparison and a field that is not covered
 
 See [`use-cases/`](use-cases/) for the contribution template and how to submit your own case study.
 
@@ -371,7 +384,7 @@ See [`use-cases/`](use-cases/) for the contribution template and how to submit y
 - **Not a journal ranking.** We provide metadata; you decide what matters.
 - **Not a predatory journal blacklist.** Use [Cabells](https://www2.cabells.com/) for that.
 - **Not a replacement for Scimago/JCR.** We aggregate their quantitative metrics as a convenience. Our value is the soft metadata they don't have.
-- **Not a paper-discovery tool.** For finding papers across the web related to your research, use [Connected Papers](https://www.connectedpapers.com/), [Research Rabbit](https://www.researchrabbit.ai/), [Litmaps](https://www.litmaps.com/), or [Semantic Scholar](https://www.semanticscholar.org/). Journal Atlas does help you find papers **within a specific journal** via `/ja-related` — useful for cover-letter prep.
+- **Not a paper-discovery tool.** For finding papers across the web related to your research, use [Connected Papers](https://www.connectedpapers.com/), [Research Rabbit](https://www.researchrabbit.ai/), [Litmaps](https://www.litmaps.com/), or [Semantic Scholar](https://www.semanticscholar.org/). Journal Atlas does help you find papers **within a specific journal** via `/journal-atlas:ja-related` — useful for cover-letter prep.
 
 ---
 
@@ -394,7 +407,7 @@ A typical workflow combines several:
 1. Discover candidate venues with B!SON
 2. Read Journal Atlas entries for those candidates to understand soft metadata
 3. Cross-check predatory status with Cabells
-4. Use `/ja-related` to find papers to cite within the chosen venue
+4. Use `/journal-atlas:ja-related` to find papers to cite within the chosen venue
 
 ---
 
@@ -409,7 +422,7 @@ We are complementary to B!SON, not competing. Use B!SON to discover candidate OA
 
 ## Acknowledgments
 
-**Founding author**: Meng-Han Lee ([Zaious](https://zaious.dev/)), Independent HCI Researcher and AI Agent Architect. Originator of the [Agentic Social Affordance Framework (ASAF)](https://doi.org/10.5281/zenodo.19652278).
+**Founding author**: Meng-Han Lee ([Zaious](https://zaious.dev/)), Independent HCI Researcher and AI Agent Architect. Originator of the [Agentic Social Affordance Framework (ASAF)](https://doi.org/10.3389/fcomp.2026.1860996).
 
 **AI Agent Team**: ChronicleCore — a multi-agent system collaborating under Zaious's direction. Architect: Cardinal (樞機師 / Yui). Other agents will be credited as they contribute. See [AUTHORS.md](AUTHORS.md) for the full team and contributor roster.
 

@@ -1,0 +1,67 @@
+name: Monthly upkeep list
+
+# Things in the entries that go out of date without anybody changing a file:
+# calls for papers whose deadline has passed, entries last verified more than
+# 12 months ago, and links that are gone (a sample, a different one each month).
+#
+# Keeps ONE issue: while it is open its text is replaced, and a new one is
+# opened only after it was closed. If issues cannot be written, the list is
+# still in the run's summary. It changes no entry, needs no secret and creates
+# no label.
+
+on:
+  schedule:
+    - cron: '41 4 3 * *'   # the 3rd, after the metrics refresh of the 1st
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: monthly-upkeep
+
+jobs:
+  report:
+    name: List what needs attention
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+
+      - name: Make the list
+        run: |
+          python skills/journal-atlas/scripts/check_docs.py --monthly-report --links 60 > "$RUNNER_TEMP/report.md"
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open the issue, or update the open one
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: 'Monthly upkeep: expired calls, old entries, dead links'
+        run: |
+          {
+            echo "Replaced every month while this issue is open. Close it when the list is done."
+            echo
+            cat "$RUNNER_TEMP/report.md"
+            echo
+            echo "Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          } > "$RUNNER_TEMP/body.md"
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --author "app/github-actions" --limit 100 \
+            --json number,title --jq '[.[] | select(.title == env.TITLE)][0].number // empty') || number=unknown
+          if [ "$number" = unknown ]; then
+            echo "::warning::Could not read the issues; the list is in this run's summary."
+          elif [ -n "$number" ]; then
+            gh issue edit "$number" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/body.md" \
+              || echo "::warning::Could not update issue #$number; the list is in this run's summary."
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file "$RUNNER_TEMP/body.md" \
+              || echo "::warning::Could not open an issue; the list is in this run's summary."
+          fi

@@ -25,6 +25,12 @@ Cite these in your `Evidence` columns when relevant. They give your contribution
 
 ## How to Contribute
 
+### Without GitHub
+
+Use the [form on the website](https://journal-atlas.chroniclecore.com/contribute/). It takes a submission or review experience, a correction, or a venue that is missing, and needs no account. What you send goes to a review queue; nothing is published automatically.
+
+The rest of this page is for contributions through GitHub.
+
 ### Adding a New Journal
 
 1. Copy [`skills/journal-atlas/TEMPLATE.md`](skills/journal-atlas/TEMPLATE.md) to `skills/journal-atlas/references/journals/<field>/<journal-name>.md`
@@ -59,7 +65,7 @@ If you notice something wrong but don't have time to fix it, [open an issue](../
 - [ ] `Last verified` date is present and accurate
 - [ ] Changelog has an entry for your change
 - [ ] Factual claims cite a source (URL, official document, or "personal communication YYYY-MM")
-- [ ] Soft Metadata assessments are marked as `(community estimate)` when subjective
+- [ ] Each Soft Metadata assessment says what it rests on: a source with counts, or your own experience as a first-hand report. Without either, leave the field `(pending)`
 
 ### Sources We Trust
 
@@ -81,7 +87,7 @@ If you notice something wrong but don't have time to fix it, [open an issue](../
 
 ## Review Process
 
-1. **Automated check**: CI runs `skills/journal-atlas/scripts/validate_structure.py` to ensure template compliance, and `skills/journal-atlas/scripts/lint_content.py` for content rules. These rules catch the most common slips:
+1. **Automated check**: on every pull request CI runs `skills/journal-atlas/scripts/validate_structure.py` to ensure template compliance, `skills/journal-atlas/scripts/lint_content.py` for content rules, and `skills/journal-atlas/scripts/check_docs.py` for links, counts and the Traditional Chinese versions of the documents. The content rules catch the most common slips:
    - An experiential `signal_quality` of 3 or more needs the counts behind it written next to it, as `<Source> n=<count>` (for example `SciRev n=7`). The bands follow the table in [`docs/ATLAS_V2_DESIGN.md`](docs/ATLAS_V2_DESIGN.md#confidence-labeling-replaces-the-tier-gate): 5 needs first-hand reports (SciRev or APA Journal Survey n≥5, or submission reports); 3–4 needs that, or two named sources with n≥2 each. Your own submission experience counts: add it under `### First-hand reports`. If a score is right for a reason the check cannot see, add `<!-- lint-exception: experiential-score: <reason> -->` and explain it in the PR.
    - A cell that says it has no value ("pending", "blank", "not a … figure") must not contain a number the scorer would read as the value. Put the figure in the notes column instead.
    - `### First-hand reports` takes one line per reporter: `- year: 2026 | role: author | outcome: desk rejection | reporter: @handle | via: contributor | public: yes`. Someone who submitted several times is still one line, with `| submissions: 3`; the experiential score counts reporters, not submissions. A public submission log that an author keeps about their own papers counts as first-hand; name the author as the reporter, write `via: public log <URL of the log>`, and add `| verified: no` when there is no editor's letter to check it against. Write a report only if it can inform the choice of venue (a decision and its reason, timing, reviewers, rounds, tone, APC handling); a bare publication announcement or a paper the author withdrew is left out, and CI flags it.

@@ -100,11 +100,27 @@ def test_apply_changes_number_and_date_but_keeps_the_rest_of_the_row(tmp_path):
     assert f"| **Total Works** | 9120 | {TODAY} |" in out
 
 
-def test_apply_bumps_last_verified_and_adds_one_changelog_row(tmp_path):
+def test_apply_dates_the_refresh_but_not_the_verification(tmp_path):
+    """OpenAlex numbers say nothing about whether the policies are still true."""
     out = _apply(tmp_path, [um.MetricDiff("h_index", "302", "313")])
-    assert f"> **Last verified**: {TODAY}" in out
+    assert f"> **Last verified**: 2026-05-16\n> **Metrics refreshed**: {TODAY}\n\n" in out
     assert f"| {TODAY} | Refreshed metrics from OpenAlex (h_index) | @bot |" in out
     assert out.count("Refreshed metrics from OpenAlex") == 1
+
+
+def test_a_second_refresh_replaces_the_refresh_date(tmp_path):
+    once = um.set_metrics_refreshed(ENTRY, "2026-11-01")
+    twice = um.set_metrics_refreshed(once, "2026-12-01")
+    assert twice == ENTRY.replace("2026-05-16\n\n## M", "2026-05-16\n> **Metrics refreshed**: 2026-12-01\n\n## M")
+
+
+def test_every_metric_row_in_the_corpus_is_read():
+    """274 entries kept an old citedness figure because of their row's label."""
+    root = Path(um.__file__).resolve().parents[1] / "references" / "journals"
+    unread = {p.stem: rows for p in root.rglob("*.md")
+              if (rows := um.unread_rows(p.read_text(encoding="utf-8")))}
+    assert not unread
+    assert um.unread_rows("| **Two-year citedness** | 1.2 | 2026 |\n") == ["Two-year citedness"]
 
 
 def test_apply_with_nothing_changed_leaves_the_file_alone(tmp_path):

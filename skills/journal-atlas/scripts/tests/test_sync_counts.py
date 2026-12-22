@@ -40,3 +40,16 @@ def test_every_corpus_folder_has_a_row_in_the_per_field_table():
         if f"{metric}_{sync_counts.folder_key(folder)}" not in marked
     ]
     assert not missing, "README per-field table lacks markers: " + ", ".join(missing)
+
+
+def test_a_manifest_without_the_count_sentence_is_reported(tmp_path, monkeypatch):
+    """JSON holds no marker, so a reworded sentence must not pass unnoticed."""
+    (tmp_path / "x.json").write_text('{"d": "over 399 venue profiles"}', encoding="utf-8")
+    (tmp_path / "y.json").write_text('{"d": "many venues"}', encoding="utf-8")
+    monkeypatch.setattr(sync_counts, "REPO", tmp_path)
+    monkeypatch.setattr(sync_counts, "DOCUMENTS", [])
+    pattern = sync_counts.PLAIN_COUNTS[".claude-plugin/plugin.json"]
+    monkeypatch.setattr(sync_counts, "PLAIN_COUNTS", {"x.json": pattern, "y.json": pattern})
+    problems = sync_counts.sync(check=False)
+    assert len(problems) == 2 and "399" in problems[0] and "is gone" in problems[1]
+    assert str(sync_counts.compute()["total"]) in (tmp_path / "x.json").read_text(encoding="utf-8")

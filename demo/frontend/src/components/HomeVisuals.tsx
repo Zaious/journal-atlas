@@ -34,10 +34,6 @@ export function EvidenceVisual() {
           <span>{m.legend.t1}</span>
         </li>
         <li>
-          <span className="tier-badge tier-2">Estimated</span>
-          <span>{m.legend.t2}</span>
-        </li>
-        <li>
           <span className="tier-badge tier-ai">AI-Researched</span>
           <span>{m.legend.ai}</span>
         </li>

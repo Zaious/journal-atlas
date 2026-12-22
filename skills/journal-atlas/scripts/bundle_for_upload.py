@@ -1,35 +1,40 @@
 #!/usr/bin/env python3
 """
-bundle_for_upload.py — Merge journal entries for platforms with file-count limits.
+bundle_for_upload.py — Merge every journal entry into a few files for ChatGPT.
 
-ChatGPT GPT Builder allows up to 20 knowledge files. Claude Desktop projects
-have similar limits. This script merges journal markdown files into a small
-number of bundle files (one per field, by default) suitable for upload.
+ChatGPT reads uploaded files but limits how many a project holds. This script
+packs all entries, conferences included, into at most --max-files files (20 by
+default) in one folder:
 
-Each bundle preserves the source filenames as headers, so the AI can still
-distinguish entries within a bundle.
+    00-index.md            every venue, with its folder, status and file
+    journal-atlas-NN.md    the entries themselves
+    INSTRUCTIONS.txt       a short text to paste into the instructions field
 
-Usage:
-    # Default: one bundle per field, output to dist/
-    python scripts/bundle_for_upload.py
+Limits, read in OpenAI's help pages on 2026-12-22:
+  - Files per project: 5 on Free, 25 on Go and Plus, 40 on Pro, Business,
+    Enterprise and Edu. At most 10 can be uploaded at the same time.
+    https://help.openai.com/en/articles/10169521-projects-in-chatgpt
+  - Files per GPT: 20. New GPTs cannot be made on personal accounts (Free, Go,
+    Plus, Pro), so a project is the route for most people.
+    https://help.openai.com/en/articles/8843948-knowledge-in-gpts
+  - Text files: at most 2 million tokens each.
+    https://help.openai.com/en/articles/8555545-file-uploads-faq
+  - No limit is stated for a project's or a GPT's instructions field. The
+    nearest stated figure is for custom instructions: 1,500 characters on Free
+    and Go, 5,000 on the other plans. INSTRUCTIONS.txt stays below 1,500.
+    https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions
 
-    # Custom output directory
-    python scripts/bundle_for_upload.py --out-dir /tmp/journal-bundles
+Usage (from any folder):
+    # Default: at most 20 files, in dist/chatgpt/ under the current folder
+    python bundle_for_upload.py
 
-    # Single bundle of everything (for very small knowledge bases)
-    python scripts/bundle_for_upload.py --single-file
+    # For the Free plan
+    python bundle_for_upload.py --max-files 5
 
-    # Specify max entries per bundle (forces splitting)
-    python scripts/bundle_for_upload.py --max-per-bundle 50
+    # Another output folder
+    python bundle_for_upload.py --out-dir my-bundles
 
-Output:
-    Files like dist/psychology.md, dist/hci.md, etc.
-    Each bundle starts with a manifest of contained journals.
-
-Design notes:
-    - We do NOT include SKILL.md or TEMPLATE.md in bundles. Those are
-      copied separately or pasted into the platform's "instructions" field.
-    - Output is deterministic — same input always produces same bundles.
+The same entries always give the same split.
 
 Author: Cardinal (架構師), Journal Atlas project
 License: MIT
@@ -38,196 +43,149 @@ License: MIT
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from datetime import date
 from pathlib import Path
 
-# Maximum size suggestion before splitting (in characters; ChatGPT has 2MB/file).
-# Practically, AI models slow down on huge files, so we soft-cap at 500K chars.
-SOFT_BUNDLE_LIMIT_CHARS: int = 500_000
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fit_score  # noqa: E402 - the one reader of tiers and publication status
+
+JOURNALS_ROOT = Path(__file__).resolve().parents[1] / "references" / "journals"
+MAX_FILES = 20
+MAX_INSTRUCTION_CHARS = 1_500
+# A token is at least one byte, so a file below this is surely within 2 million tokens.
+MAX_FILE_BYTES = 2_000_000
+INDEX_NAME = "00-index.md"
+INSTRUCTIONS_NAME = "INSTRUCTIONS.txt"
+
+INSTRUCTIONS = """\
+Help researchers choose where to submit a paper, using only the uploaded Journal Atlas files.
+
+1. If not given, ask for topic, method, length, language, fee budget, open-access need, AI use and ethics approval.
+2. Find candidates in 00-index.md, then read each full entry in the file it names. Never recommend a venue whose entry you have not read in this chat. If a venue is not in the files, say so; do not answer from memory.
+3. Rule out venues that break a stated limit (length, language, fee, AI policy, ethics approval). Never recommend one with status "ceased" (name its successor) or "closed". For "dormant", tell the user to confirm that it takes submissions.
+4. For each recommendation quote the row that supports it, name the risks, and give its Rejection Fallback Chain, checked against the same limits.
+5. "(pending)", "(fill manually)", blank or "not stated" means unknown. Say so; never fill it in.
+6. Give the evidence level from the index. Sourced and AI-Researched entries were compiled by AI from cited pages, not checked by a person. Skeleton entries say nothing about reviewers.
+7. Do not rank by impact factor alone. If "Last verified" is over 18 months old, say policies may have changed. Ask the user to confirm fees and policies on the venue's own site.
+"""
 
 
-def collect_journals_by_field(journals_root: Path) -> dict[str, list[Path]]:
-    """Walk references/journals/ and group .md files by field directory."""
-    if not journals_root.exists():
-        return {}
-
-    by_field: dict[str, list[Path]] = {}
-    for entry in sorted(journals_root.iterdir()):
-        if not entry.is_dir():
-            continue
-        field_name = entry.name
-        md_files = sorted(
-            p for p in entry.glob("*.md") if p.name not in {".gitkeep", "README.md"}
-        )
-        if md_files:
-            by_field[field_name] = md_files
-    return by_field
+def collect_entries(journals_root: Path) -> list[Path]:
+    """Every entry in every folder, conferences/<area> included, in a fixed order."""
+    return sorted(
+        (p for p in journals_root.rglob("*.md") if p.name not in {"README.md", "TEMPLATE.md"}),
+        key=lambda p: p.relative_to(journals_root).as_posix(),
+    )
 
 
-def make_bundle(
-    field_name: str, files: list[Path], bundle_index: int = 1, total_bundles: int = 1
-) -> str:
-    """Create a single bundle markdown file from a list of journal entries."""
-    today = date.today().isoformat()
-    suffix = f" (part {bundle_index} of {total_bundles})" if total_bundles > 1 else ""
-
-    lines: list[str] = [
-        f"# Journal Atlas Bundle: {field_name}{suffix}",
-        "",
-        f"> **Bundled on**: {today}",
-        f"> **Contains**: {len(files)} journal entries",
-        f"> **Source**: https://github.com/Zaious/journal-atlas",
-        "",
-        "## Manifest",
-        "",
-    ]
-    for f in files:
-        lines.append(f"- `{f.name}` — {_extract_title(f)}")
-    lines.append("")
-    lines.append("---")
-    lines.append("")
-
-    # Append each journal file with a marker so AI can locate entries
-    for f in files:
-        lines.append(f"<!-- BEGIN JOURNAL: {f.stem} -->")
-        lines.append("")
-        lines.append(f.read_text(encoding="utf-8").rstrip())
-        lines.append("")
-        lines.append(f"<!-- END JOURNAL: {f.stem} -->")
-        lines.append("")
-        lines.append("---")
-        lines.append("")
-
-    return "\n".join(lines)
+def section(path: Path, journals_root: Path) -> str:
+    """One entry with markers around it, so that it can be found in its file."""
+    rel = path.relative_to(journals_root).with_suffix("").as_posix()
+    text = path.read_text(encoding="utf-8").strip()
+    return f"<!-- BEGIN ENTRY: {rel} -->\n\n{text}\n\n<!-- END ENTRY: {rel} -->\n\n---\n\n"
 
 
-def _extract_title(path: Path) -> str:
-    """Get the first H1 from a journal file as its display title."""
-    try:
-        for line in path.read_text(encoding="utf-8").splitlines():
-            if line.startswith("# "):
-                return line[2:].strip()
-    except (OSError, UnicodeDecodeError):
-        pass
-    return path.stem
+def pack(sizes: list[int], parts: int) -> list[range]:
+    """Cut the list into at most `parts` runs of neighbours, with the largest
+    run as small as possible."""
+    def cut(limit: int) -> list[range]:
+        runs, start, used = [], 0, 0
+        for i, size in enumerate(sizes):
+            if i > start and used + size > limit:
+                runs.append(range(start, i))
+                start, used = i, 0
+            used += size
+        return runs + [range(start, len(sizes))]
 
-
-def split_into_size_limited_bundles(
-    files: list[Path], limit_chars: int
-) -> list[list[Path]]:
-    """Split a list of files into bundles, each below the character limit."""
-    bundles: list[list[Path]] = []
-    current: list[Path] = []
-    current_size = 0
-    for f in files:
-        size = f.stat().st_size
-        if current_size + size > limit_chars and current:
-            bundles.append(current)
-            current = [f]
-            current_size = size
+    low, high = max(sizes), sum(sizes)
+    while low < high:
+        middle = (low + high) // 2
+        if len(cut(middle)) <= parts:
+            high = middle
         else:
-            current.append(f)
-            current_size += size
-    if current:
-        bundles.append(current)
-    return bundles
+            low = middle + 1
+    return cut(low)
+
+
+def index_row(path: Path, journals_root: Path, file_name: str) -> str:
+    text = path.read_text(encoding="utf-8")
+    title = re.search(r"^# +(.+?)\s*$", text, re.M)
+    status = fit_score.publication_status(text)[0] or ""
+    folder = path.relative_to(journals_root).parent.as_posix()
+    return (f"| {title.group(1) if title else path.stem} | {folder} | "
+            f"{fit_score.detect_tier(text)} | {status} | {file_name} |")
+
+
+def build(journals_root: Path, max_files: int) -> dict[str, str]:
+    """{file name: text} for the whole upload folder, at most max_files of them."""
+    entries = collect_entries(journals_root)
+    if not entries:
+        raise ValueError(f"no journal entries under {journals_root}")
+    sections = [section(p, journals_root) for p in entries]
+    runs = pack([len(s.encode("utf-8")) for s in sections], max_files - 2)
+
+    today = date.today().isoformat()
+    files: dict[str, str] = {}
+    rows: list[str] = []
+    for number, run in enumerate(runs, 1):
+        name = f"journal-atlas-{number:02d}.md"
+        folders = sorted({entries[i].relative_to(journals_root).parent.as_posix() for i in run})
+        files[name] = (
+            f"# Journal Atlas, file {number} of {len(runs)}\n\n"
+            f"> {len(run)} entries from: {', '.join(folders)}\n"
+            f"> Bundled {today} from https://github.com/Zaious/journal-atlas (CC BY-SA 4.0)\n\n---\n\n"
+            + "".join(sections[i] for i in run)
+        )
+        rows += [index_row(entries[i], journals_root, name) for i in run]
+    index = (
+        "# Journal Atlas: index of venues\n\n"
+        f"> {len(entries)} venues. Bundled {today}. Status \"ceased\" = no longer published, \"closed\" = "
+        "not open to submissions: never recommend either. \"dormant\" = may not take submissions, "
+        "confirm first.\n\n"
+        "| Venue | Folder | Evidence level | Status | File |\n|---|---|---|---|---|\n"
+        + "\n".join(rows) + "\n"
+    )
+    return {INDEX_NAME: index, **files, INSTRUCTIONS_NAME: INSTRUCTIONS}
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description=(
-            "Bundle journal entries for upload to platforms with file count limits."
-        ),
+        description="Pack all journal entries into a few files for a ChatGPT project.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=__doc__,
     )
-    parser.add_argument(
-        "--journals-root",
-        type=Path,
-        default=Path("references/journals"),
-        help="Root directory of journal entries (default: references/journals)",
-    )
-    parser.add_argument(
-        "--out-dir",
-        type=Path,
-        default=Path("dist"),
-        help="Output directory (default: dist/)",
-    )
-    parser.add_argument(
-        "--single-file",
-        action="store_true",
-        help="Merge all journals into one file regardless of field",
-    )
-    parser.add_argument(
-        "--max-per-bundle",
-        type=int,
-        default=None,
-        help="Force splitting if a field has more than N entries",
-    )
-    parser.add_argument(
-        "--size-limit-chars",
-        type=int,
-        default=SOFT_BUNDLE_LIMIT_CHARS,
-        help=(
-            f"Soft size limit per bundle in characters "
-            f"(default: {SOFT_BUNDLE_LIMIT_CHARS:,})"
-        ),
-    )
-
+    parser.add_argument("--journals-root", type=Path, default=JOURNALS_ROOT,
+                        help="Folder of the journal entries (default: this skill's references/journals)")
+    parser.add_argument("--out-dir", type=Path, default=Path("dist/chatgpt"),
+                        help="Output folder (default: dist/chatgpt under the current folder)")
+    parser.add_argument("--max-files", type=int, default=MAX_FILES,
+                        help=f"Most files to write, index and instructions included (default {MAX_FILES})")
     args = parser.parse_args()
+    if args.max_files < 3:
+        parser.error("--max-files must be 3 or more: an index, the instructions and the entries")
 
-    by_field = collect_journals_by_field(args.journals_root)
-    if not by_field:
-        print(
-            f"No journal entries found under {args.journals_root}. Nothing to bundle.",
-            file=sys.stderr,
-        )
+    try:
+        files = build(args.journals_root, args.max_files)
+    except ValueError as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
         return 1
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
-
-    if args.single_file:
-        all_files = [f for files in by_field.values() for f in files]
-        bundle = make_bundle("all-journals", all_files)
-        out_path = args.out_dir / "journal-atlas-bundle.md"
-        out_path.write_text(bundle, encoding="utf-8")
-        print(
-            f"Wrote single bundle: {out_path} "
-            f"({len(all_files)} journals, {len(bundle):,} chars)"
-        )
-        return 0
-
-    total_written = 0
-    for field_name, files in by_field.items():
-        # Decide whether to split
-        if args.max_per_bundle:
-            chunks = [
-                files[i : i + args.max_per_bundle]
-                for i in range(0, len(files), args.max_per_bundle)
-            ]
-        else:
-            chunks = split_into_size_limited_bundles(files, args.size_limit_chars)
-
-        for i, chunk in enumerate(chunks, start=1):
-            bundle = make_bundle(field_name, chunk, i, len(chunks))
-            suffix = f"-part{i}" if len(chunks) > 1 else ""
-            out_path = args.out_dir / f"{field_name}{suffix}.md"
-            out_path.write_text(bundle, encoding="utf-8")
-            print(
-                f"Wrote: {out_path} "
-                f"({len(chunk)} journals, {len(bundle):,} chars)"
-            )
-            total_written += 1
-
-    print()
-    print(f"Done. {total_written} bundle(s) in {args.out_dir}/")
-    print()
-    print("Next steps:")
-    print(f"  - Upload files from {args.out_dir}/ to your ChatGPT GPT or")
-    print("    Claude Desktop Project's knowledge area")
-    print("  - Copy SKILL.md content into the platform's instructions field")
-
+    # A smaller split must not leave files of an earlier, larger one behind.
+    for old in args.out_dir.glob("journal-atlas-[0-9][0-9].md"):
+        old.unlink()
+    for name, text in files.items():
+        (args.out_dir / name).write_text(text, encoding="utf-8", newline="\n")
+        size = len(text.encode("utf-8"))
+        print(f"Wrote {args.out_dir / name} ({size / 1000:,.0f} kB)")
+        if size > MAX_FILE_BYTES:
+            print("  Note: a large file. If ChatGPT refuses it (its limit is 2 million tokens for "
+                  "one file), allow more files with --max-files.")
+    print(f"\n{len(files)} files in {args.out_dir}. In ChatGPT, make a project, then:")
+    print(f"  1. paste {INSTRUCTIONS_NAME} into the project's instructions (Project settings)")
+    print("  2. upload the .md files, at most 10 at a time")
     return 0
 
 

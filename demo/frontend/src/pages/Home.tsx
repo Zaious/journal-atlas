@@ -1,5 +1,4 @@
-import { Fragment, useEffect, useRef, useState } from "react";
-import ReactMarkdown from "react-markdown";
+import { Component, Suspense, lazy, useEffect, useRef, useState, type ReactNode } from "react";
 import {
   API_BASE,
   fieldIsAllAi,
@@ -11,80 +10,25 @@ import {
 import { HeroShot } from "../components/HeroShot";
 import { EvidenceVisual, UnknownVisual } from "../components/HomeVisuals";
 import { HumanEvidence } from "../components/HumanEvidence";
+import type { Followup, SearchState } from "../components/Results";
 import { VersionLine } from "../components/VersionLine";
 import { useLang } from "../i18n";
-import { englishShareNote, languageLabel, languageNames, leftOutLine, type LanguageClass, type LanguageItem, type LeftOut } from "../language";
 import { HOME, fieldLabel, type HomeText, type StageName, type StageStatus } from "../locales/home";
+import { RESULTS, type Failure } from "../locales/results";
 
-interface ParsedPaper {
-  topics: string[];
-  methodology: string | null;
-  sensitive_content: string[];
-  fields: string[];
-}
+const loadResults = () => import("../components/Results");
+const Results = lazy(loadResults);
 
-interface TopicEvidence {
-  name: string;
-  count: number;
-}
-
-interface Candidate {
-  name: string;
-  score: number;
-  coverage?: number;
-  tier: string;
-  disputes: string[];
-  top_topics: TopicEvidence[];
-  // From the entry's Identity table. Any of these can be absent: the corpus
-  // records a missing value as a blank rather than filling it, and a
-  // conference has no ISSN to give. Render only what came back.
-  venue_type?: string | null;
-  publisher?: string | null;
-  issn?: string | null;
-  url?: string | null;
-  // How many other candidates share this one's exact six-dimension profile.
-  // Non-zero means the order between them came out of nothing, and saying so
-  // is cheaper than letting the reader infer a ranking that is not there.
-  tied_with?: number;
-  // Absent from a server older than 2026-12-21.
-  language_class?: LanguageClass;
-  submission_languages?: LanguageItem[];
-  english_share?: string | null;
-  // Whether the venue is listed for its topics. Null when the description
-  // named none; absent from a server older than 2026-12-22.
-  topic_basis?: "match" | "none" | "no-data" | null;
-}
-
-/** Why a venue has no topic match, or null when it has one or nothing says. */
-const unmatched = (c: Candidate) => (c.topic_basis === "none" || c.topic_basis === "no-data" ? c.topic_basis : null);
-
-/** The list in the order given, cut where matching and non-matching venues
- * meet. Matches come first, except when the author asked for multilingual
- * venues last: then there can be more than two runs. */
-function topicRuns(candidates: Candidate[]): Candidate[][] {
-  const runs: Candidate[][] = [];
-  for (const c of candidates) {
-    const run = runs.at(-1);
-    if (run && !unmatched(run[0]) === !unmatched(c)) run.push(c);
-    else runs.push([c]);
+/** Shows `fallback` when the results chunk cannot be loaded (a page left open
+ * across a deploy asks for a file that is gone). */
+class ChunkBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() {
+    return { failed: true };
   }
-  return runs;
-}
-
-/** Hostname only, so a long publisher URL does not wrap the card. */
-function linkLabel(url: string): string {
-  try {
-    return new URL(url).hostname.replace(/^www\./, "");
-  } catch {
-    return url;
+  render() {
+    return this.state.failed ? this.props.fallback : this.props.children;
   }
-}
-
-function tierClass(tier: string): string {
-  if (tier.startsWith("Sourced")) return "tier-1";
-  if (tier.startsWith("Estimated")) return "tier-2";
-  if (tier.startsWith("AI-Researched")) return "tier-ai";
-  return "tier-skeleton";
 }
 
 /**
@@ -116,9 +60,11 @@ function CoverageNotice({ data }: { data: Coverage | null }) {
               <th scope="col" title={m.tierTitles.t1}>
                 Sourced
               </th>
-              <th scope="col" title={m.tierTitles.t2}>
-                Estimated
-              </th>
+              {data.tiers.tier2 > 0 && (
+                <th scope="col" title={m.tierTitles.t2}>
+                  Estimated
+                </th>
+              )}
               <th scope="col" title={m.tierTitles.ai}>
                 AI
               </th>
@@ -130,7 +76,7 @@ function CoverageNotice({ data }: { data: Coverage | null }) {
                 <th scope="row">{fieldLabel(lang, f)}</th>
                 <td className="num">{f.total}</td>
                 <td className="num">{f.tier1 || "—"}</td>
-                <td className="num">{f.tier2 || "—"}</td>
+                {data.tiers.tier2 > 0 && <td className="num">{f.tier2 || "—"}</td>}
                 <td className="num">{f.ai || "—"}</td>
               </tr>
             ))}
@@ -147,6 +93,19 @@ function CoverageNotice({ data }: { data: Coverage | null }) {
   );
 }
 
+/** An error with the API's code, so the page can use its own words for it. */
+class ApiFailure extends Error {
+  failure: Failure;
+  constructor(failure: Failure) {
+    super(failure.message ?? failure.code ?? "");
+    this.failure = failure;
+  }
+}
+
+/** Anything thrown while talking to the API. A plain exception is the browser
+ * failing to reach it, whose own text ("Failed to fetch") helps nobody. */
+const failureOf = (e: unknown): Failure => (e instanceof ApiFailure ? e.failure : { code: "network", message: null });
+
 /**
  * Turn a non-OK response into a message worth reading.
  *
@@ -154,15 +113,48 @@ function CoverageNotice({ data }: { data: Coverage | null }) {
  * real user is most likely to hit, and both have something actionable to say.
  * "Server error (429)" says none of it.
  */
-async function describeFailure(res: Response, m: HomeText): Promise<string> {
+async function describeFailure(res: Response, m: HomeText): Promise<Failure> {
   try {
     const body = await res.json();
-    if (typeof body?.message === "string") return body.message;
-    if (res.status === 422) return m.tooLong(MAX_DESCRIPTION_CHARS.toLocaleString());
+    if (typeof body?.message === "string")
+      return { code: body.code ?? null, message: body.message, retry: body.retry_after_minutes ?? null };
+    if (res.status === 422 || res.status === 413) return { code: null, message: m.tooLong(MAX_DESCRIPTION_CHARS.toLocaleString("en-US")) };
   } catch {
     /* Body was not JSON; fall through to the status line. */
   }
-  return m.serverError(res.status);
+  return { code: null, message: m.serverError(res.status) };
+}
+
+/** POST, then hand each server-sent event to `onEvent` as it arrives. */
+async function streamEvents(
+  path: string,
+  body: object,
+  m: HomeText,
+  onEvent: (name: string, data: any) => void,
+  signal?: AbortSignal,
+) {
+  const res = await fetch(`${API_BASE}${path}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+    signal,
+  });
+  if (!res.ok || !res.body) throw new ApiFailure(await describeFailure(res, m));
+  const reader = res.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, { stream: true });
+    const events = buffer.split("\n\n");
+    buffer = events.pop() ?? "";
+    for (const raw of events) {
+      const name = raw.match(/^event: (.+)$/m);
+      const data = raw.match(/^data: (.+)$/m);
+      if (name && data) onEvent(name[1], JSON.parse(data[1]));
+    }
+  }
 }
 
 const MAX_DESCRIPTION_CHARS = 12000;
@@ -257,6 +249,19 @@ function HomeNotes({ coverage }: { coverage: Coverage | null }) {
 }
 
 const STAGE_ORDER: StageName[] = ["parsing", "screening", "synthesis"];
+const IDLE: Record<StageName, StageStatus> = { parsing: "pending", screening: "pending", synthesis: "pending" };
+const NO_RESULTS: SearchState = {
+  paper: null,
+  unstated: [],
+  unstatedKeys: [],
+  clarify: null,
+  candidates: null,
+  leftOutForLanguage: null,
+  leftOut: [],
+  text: "",
+  failure: null,
+};
+const MAX_FOLLOWUPS = 2;
 
 export default function Home() {
   const coverage = useCoverage().data;
@@ -264,186 +269,150 @@ export default function Home() {
   const provider = providerLabel(health?.provider);
   const lang = useLang();
   const m = HOME[lang];
+  const r = RESULTS[lang];
   const labels = m.stageLabels(coverage?.total ?? null);
 
   const [paperText, setPaperText] = useState("");
   const [running, setRunning] = useState(false);
-  const [stages, setStages] = useState<Record<StageName, StageStatus>>({
-    parsing: "pending",
-    screening: "pending",
-    synthesis: "pending",
-  });
-  const [parsedPaper, setParsedPaper] = useState<ParsedPaper | null>(null);
-  const [unstated, setUnstated] = useState<string[]>([]);
-  const [candidates, setCandidates] = useState<Candidate[] | null>(null);
-  const [leftOut, setLeftOut] = useState<LeftOut | null>(null);
-  const [expanded, setExpanded] = useState<Set<string>>(new Set());
-  const [synthesisText, setSynthesisText] = useState("");
-  const [error, setError] = useState<string | null>(null);
-  const [clarifyQuestion, setClarifyQuestion] = useState<string | null>(null);
-  const [clarifyAnswer, setClarifyAnswer] = useState("");
-  const [followupQ, setFollowupQ] = useState("");
-  const [followups, setFollowups] = useState<{ q: string; a: string }[]>([]);
+  const [stages, setStages] = useState(IDLE);
+  const [search, setSearch] = useState<SearchState>(NO_RESULTS);
+  const [followups, setFollowups] = useState<Followup[]>([]);
   const [followupBusy, setFollowupBusy] = useState(false);
+  const [followupFailure, setFollowupFailure] = useState<Failure | null>(null);
+  // What was searched, answers included: a follow-up is about that text, not
+  // about whatever the box has been changed to since.
+  const searched = useRef("");
   const abortRef = useRef<AbortController | null>(null);
   // The main button stays a solid, clickable call to action, as on the sibling
   // product pages; with nothing typed it puts the cursor in the box instead.
   const paperRef = useRef<HTMLTextAreaElement>(null);
-  const MAX_FOLLOWUPS = 2;
+  const resultsRef = useRef<HTMLDivElement>(null);
 
-  // Cancel an in-flight stream if the page unmounts, so a navigation does not
-  // leave the provider generating text nobody will read.
-  useEffect(() => () => abortRef.current?.abort(), []);
+  // Fetch the results code once the page has settled, and cancel an in-flight
+  // stream if the page unmounts, so a navigation does not leave the provider
+  // generating text nobody will read.
+  useEffect(() => {
+    loadResults().catch(() => {});
+    return () => abortRef.current?.abort();
+  }, []);
 
-  function toggleExpanded(name: string) {
-    setExpanded((prev) => {
-      const next = new Set(prev);
-      if (next.has(name)) next.delete(name);
-      else next.add(name);
-      return next;
-    });
-  }
+  const patch = (next: Partial<SearchState>) => setSearch((s) => ({ ...s, ...next }));
 
-  function handleEvent(name: string, data: any) {
-    if (name === "stage") {
-      const stage = data.stage as StageName;
-      if (data.status === "start") {
-        setStages((s) => ({ ...s, [stage]: "active" }));
-      } else if (data.status === "done") {
-        setStages((s) => ({ ...s, [stage]: "done" }));
-        if (stage === "parsing") {
-          setParsedPaper(data.paper);
-          setUnstated(data.unstated ?? []);
-        }
-        if (stage === "screening") {
-          setCandidates(data.candidates);
-          setLeftOut(data.left_out_for_language ?? null);
-        }
-      }
-    } else if (name === "clarify") {
-      setClarifyQuestion(data.question);
-    } else if (name === "text") {
-      setSynthesisText((t) => t + data.delta);
-    } else if (name === "error") {
-      setError(data.message);
-    }
+  /** Progress, errors and results all appear below the form and, on a phone,
+   * below the first screen: go there, and take the keyboard along. */
+  function showResults() {
+    const node = resultsRef.current;
+    if (!node) return;
+    node.focus({ preventScroll: true });
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    node.scrollIntoView({ block: "start", behavior: still ? "auto" : "smooth" });
   }
 
   async function runRecommendation(opts?: { clarifications?: string; skipClarify?: boolean }) {
-    if (!paperText.trim() || running) return;
+    // Answers belong to the text the questions were about.
+    const text = opts ? searched.current : paperText;
+    if (!text.trim() || running) return;
+    if (!opts) searched.current = text;
     setRunning(true);
-    setError(null);
-    setParsedPaper(null);
-    setUnstated([]);
-    setCandidates(null);
-    setExpanded(new Set());
-    setSynthesisText("");
-    setClarifyQuestion(null);
+    setSearch(NO_RESULTS);
     setFollowups([]);
-    setFollowupQ("");
-    setStages({ parsing: "active", screening: "pending", synthesis: "pending" });
+    setFollowupFailure(null);
+    setStages({ ...IDLE, parsing: "active" });
+    showResults();
 
     const controller = new AbortController();
     abortRef.current = controller;
+    // Set by any event that ends a search; a stream without one was cut off.
+    let ended = false;
+    let failed = false;
+    const fail = (failure: Failure) => {
+      failed = true;
+      patch({ failure });
+      // Between two stages none is active: the one that never began has failed.
+      setStages((s) => {
+        const at = STAGE_ORDER.find((k) => s[k] === "active") ?? STAGE_ORDER.find((k) => s[k] === "pending");
+        return at ? { ...s, [at]: "failed" } : s;
+      });
+    };
 
     try {
-      const res = await fetch(`${API_BASE}/api/recommend`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          paper_description: paperText,
-          clarifications: opts?.clarifications ?? null,
-          skip_clarify: opts?.skipClarify ?? false,
-        }),
-        signal: controller.signal,
-      });
-      if (!res.ok || !res.body) throw new Error(await describeFailure(res, m));
-
-      const reader = res.body.getReader();
-      const decoder = new TextDecoder();
-      let buffer = "";
-
-      while (true) {
-        const { done, value } = await reader.read();
-        if (done) break;
-        buffer += decoder.decode(value, { stream: true });
-
-        const events = buffer.split("\n\n");
-        buffer = events.pop() ?? "";
-        for (const raw of events) {
-          if (!raw.trim()) continue;
-          const eventMatch = raw.match(/^event: (.+)$/m);
-          const dataMatch = raw.match(/^data: (.+)$/m);
-          if (!eventMatch || !dataMatch) continue;
-          handleEvent(eventMatch[1], JSON.parse(dataMatch[1]));
-        }
-      }
+      await streamEvents(
+        "/api/recommend",
+        { paper_description: text, clarifications: opts?.clarifications ?? null, skip_clarify: opts?.skipClarify ?? false },
+        m,
+        (name, data) => {
+          if (name === "stage") {
+            const stage = data.stage as StageName;
+            setStages((s) => ({ ...s, [stage]: data.status === "start" ? "active" : "done" }));
+            if (data.status !== "done") return;
+            if (stage === "parsing") patch({ paper: data.paper, unstated: data.unstated ?? [], unstatedKeys: data.unstated_keys ?? [] });
+            if (stage === "screening")
+              patch({ candidates: data.candidates, leftOutForLanguage: data.left_out_for_language ?? null, leftOut: data.left_out ?? [] });
+            if (stage === "synthesis") ended = true;
+          } else if (name === "clarify") {
+            ended = true;
+            patch({ clarify: { question: data.question, missing: data.missing } });
+          } else if (name === "text") {
+            setSearch((s) => ({ ...s, text: s.text + data.delta }));
+          } else if (name === "error") {
+            ended = true;
+            fail({ code: data.code ?? null, message: data.message });
+          } else if (name === "done") {
+            ended = true;
+          }
+        },
+        controller.signal,
+      );
+      if (!ended) fail({ code: "cut_off", message: null });
     } catch (e) {
-      if ((e as Error).name !== "AbortError") {
-        setError((e as Error).message);
-      }
+      if ((e as Error).name !== "AbortError" && !failed) fail(failureOf(e));
     } finally {
       setRunning(false);
     }
   }
 
-  async function askFollowup() {
-    if (!followupQ.trim() || followupBusy || followups.length >= MAX_FOLLOWUPS) return;
-    const question = followupQ.trim();
+  async function askFollowup(question: string): Promise<boolean> {
+    const asked = followups.length;
+    if (followupBusy || asked >= MAX_FOLLOWUPS) return false;
     setFollowupBusy(true);
-    setFollowupQ("");
+    setFollowupFailure(null);
     setFollowups((f) => [...f, { q: question, a: "" }]);
+    let answer = "";
     try {
-      const res = await fetch(`${API_BASE}/api/followup`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          paper_description: paperText,
-          recommendation: synthesisText,
+      await streamEvents(
+        "/api/followup",
+        {
+          paper_description: searched.current,
+          recommendation: search.text,
           question,
-          candidate_names: (candidates ?? []).map((c) => c.name),
-          asked_so_far: followups.length,
-        }),
-      });
-      if (!res.ok || !res.body) throw new Error(await describeFailure(res, m));
-      const reader = res.body.getReader();
-      const decoder = new TextDecoder();
-      let buffer = "";
-      while (true) {
-        const { done, value } = await reader.read();
-        if (done) break;
-        buffer += decoder.decode(value, { stream: true });
-        const events = buffer.split("\n\n");
-        buffer = events.pop() ?? "";
-        for (const raw of events) {
-          if (!raw.trim()) continue;
-          const em = raw.match(/^event: (.+)$/m);
-          const dm = raw.match(/^data: (.+)$/m);
-          if (!em || !dm) continue;
-          const payload = JSON.parse(dm[1]);
-          if (em[1] === "text") {
-            setFollowups((f) =>
-              f.map((x, i) => (i === f.length - 1 ? { ...x, a: x.a + payload.delta } : x))
-            );
-          } else if (em[1] === "error") {
-            setError(payload.message);
+          candidate_names: (search.candidates ?? []).map((c) => c.name),
+          asked_so_far: asked,
+        },
+        m,
+        (name, data) => {
+          if (name === "text") {
+            answer += data.delta;
+            setFollowups((f) => f.map((x, i) => (i === asked ? { ...x, a: answer } : x)));
+          } else if (name === "error") {
+            throw new ApiFailure({ code: data.code ?? null, message: data.message });
           }
-        }
-      }
+        },
+      );
+      if (!answer.trim()) throw new ApiFailure({ code: "empty", message: null });
+      return true;
     } catch (e) {
-      setError((e as Error).message);
-      // A refused request should not cost the user one of their two
-      // follow-ups, so drop the placeholder and give the question back.
-      setFollowups((f) => f.slice(0, -1));
-      setFollowupQ(question);
+      // A question that failed should not cost the visitor one of the two.
+      setFollowupFailure(failureOf(e));
+      setFollowups((f) => f.slice(0, asked));
+      return false;
     } finally {
       setFollowupBusy(false);
     }
   }
 
-  const followupsLeft = MAX_FOLLOWUPS - followups.length;
-  const nothingMatches = !!candidates?.length && candidates.every(unmatched);
   const activeStage = STAGE_ORDER.find((s) => stages[s] === "active");
+  const started = running || stages.parsing !== "pending";
+  const status = search.clarify ? r.question : activeStage ? `${labels[activeStage]}…` : stages.synthesis === "done" ? m.recommendationReady : "";
 
   return (
     <>
@@ -488,248 +457,41 @@ export default function Home() {
         <HeroShot />
       </section>
 
-      <div className="results">
-      <noscript>
-        <p className="error">{m.noscript}</p>
-      </noscript>
+      <div className="results" ref={resultsRef} tabIndex={-1} role={started ? "region" : undefined} aria-label={started ? r.region : undefined}>
+        <noscript>
+          <p className="error">{m.noscript}</p>
+        </noscript>
 
-      {(running || stages.parsing !== "pending") && (
-        <>
-          <p className="sr-only" role="status" aria-live="polite">
-            {activeStage ? `${labels[activeStage]}…` : stages.synthesis === "done" ? m.recommendationReady : ""}
-          </p>
-          <ol className="stages">
-            {STAGE_ORDER.map((s) => (
-              <li key={s} className={`stage stage-${stages[s]}`}>
-                <span className="stage-dot" aria-hidden="true" />
-                {labels[s]}
-                <span className="sr-only"> ({m.stageState[stages[s]]})</span>
-              </li>
-            ))}
-          </ol>
-        </>
-      )}
-
-      {error && (
-        <div className="error" role="alert">
-          {error}
-        </div>
-      )}
-
-      {parsedPaper && (
-        <div className="panel">
-          <h2>{m.readHeading}</h2>
-          <p>
-            <strong>{m.topics}</strong> {parsedPaper.topics.join(lang === "en" ? ", " : "、") || "—"}
-            <br />
-            <strong>{m.methodology}</strong> {parsedPaper.methodology ?? "—"}
-            {parsedPaper.sensitive_content.length > 0 && (
-              <>
-                <br />
-                <strong>{m.sensitive}</strong>{" "}
-                {parsedPaper.sensitive_content.join(lang === "en" ? ", " : "、")}
-              </>
-            )}
-          </p>
-          {unstated.length > 0 && (
-            <ul className="unstated-list">
-              {unstated.map((u) => (
-                <li key={u}>{u}</li>
-              ))}
-            </ul>
-          )}
-        </div>
-      )}
-
-      {clarifyQuestion && (
-        <div className="panel clarify">
-          <h2>{m.clarifyHeading}</h2>
-          <div className="synthesis-text">
-            <ReactMarkdown>{clarifyQuestion}</ReactMarkdown>
-          </div>
-          <label className="sr-only" htmlFor="clarify-answer">
-            {m.clarifyAnswersLabel}
-          </label>
-          <textarea
-            id="clarify-answer"
-            value={clarifyAnswer}
-            onChange={(e) => setClarifyAnswer(e.target.value)}
-            placeholder={m.clarifyPlaceholder}
-            rows={3}
-            disabled={running}
-          />
-          <div className="clarify-actions">
-            <button
-              onClick={() => runRecommendation({ clarifications: clarifyAnswer })}
-              disabled={running || !clarifyAnswer.trim()}
-            >
-              {m.clarifyAnswer}
-            </button>
-            <button
-              className="secondary"
-              onClick={() => runRecommendation({ skipClarify: true })}
-              disabled={running}
-            >
-              {m.clarifySkip}
-            </button>
-          </div>
-        </div>
-      )}
-
-      {candidates && (
-        <div className="panel">
-          <h2>{nothingMatches ? m.nothingMatchesHeading : m.candidatesHeading(candidates.length)}</h2>
-          {nothingMatches && <p className="topic-none">{m.nothingMatchesNote}</p>}
-          {leftOut && leftOut.count > 0 && <p className="no-evidence">{leftOutLine(leftOut, lang)}</p>}
-          {topicRuns(candidates).map((run, i) => (
-            <Fragment key={run[0].name}>
-              {!nothingMatches && (i > 0 || unmatched(run[0])) && (
-                <h3>{unmatched(run[0]) ? m.noTopicMatchHeading : m.topicMatchHeading}</h3>
-              )}
-              <ul className="candidate-list">
-                {run.map((c) => {
-                  const isOpen = expanded.has(c.name);
-                  const reason = unmatched(c);
-                  return (
-                    <li key={c.name} className="candidate-card">
-                      <button
-                        type="button"
-                        className="candidate-header"
-                        onClick={() => toggleExpanded(c.name)}
-                        aria-expanded={isOpen}
-                      >
-                        <span className="candidate-name">
-                          <span className={`tier-badge ${tierClass(c.tier)}`}>{c.tier}</span>
-                          {c.disputes?.length > 0 && (
-                            <span className="tier-badge tier-disputed">{m.disputedTag}</span>
-                          )}
-                          {reason ? (
-                            <span>
-                              {c.name}
-                              <span className="entry-tier topic-reason">{m.topicReason[reason]}</span>
-                            </span>
-                          ) : (
-                            c.name
-                          )}
-                          {c.language_class && languageLabel(c.language_class, lang) && (
-                            <span className="entry-tier">
-                              {" "}
-                              {languageLabel(c.language_class, lang)} ({languageNames(c.submission_languages ?? [], lang)})
-                              {c.english_share && englishShareNote(c.english_share, lang)}
-                            </span>
-                          )}
-                        </span>
-                        <span className="score">
-                          {c.score.toFixed(1)}/100
-                          {c.coverage !== undefined && (
-                            <span className="coverage" title={m.evidencePctTitle}>
-                              {" "}· {m.evidencePct(Math.round(c.coverage * 100))}
-                            </span>
-                          )}
-                          {!!c.tied_with && c.tied_with > 0 && (
-                            <span
-                              className="coverage tied"
-                              title={m.tiedTitle(c.tied_with)}
-                            >
-                              {" "}· {m.tiedWith(c.tied_with)}
-                            </span>
-                          )}
-                        </span>
-                      </button>
-                      {isOpen && (
-                        <div className="candidate-evidence">
-                          {c.disputes?.length > 0 && (
-                            <ul className="dispute-list">
-                              {c.disputes.map((d) => (
-                                <li key={d}>
-                                  {m.disputedClaim} {d}
-                                </li>
-                              ))}
-                            </ul>
-                          )}
-                          {(c.publisher || c.issn || c.url) && (
-                            <p className="candidate-identity">
-                              {c.publisher}
-                              {c.publisher && c.issn ? " · " : ""}
-                              {c.issn ? `ISSN ${c.issn}` : ""}
-                              {(c.publisher || c.issn) && c.url ? " · " : ""}
-                              {c.url && (
-                                <a href={c.url} target="_blank" rel="noopener noreferrer">
-                                  {linkLabel(c.url)}
-                                </a>
-                              )}
-                            </p>
-                          )}
-                          {c.top_topics.length > 0 ? (
-                            <ul className="topic-evidence-list">
-                              {c.top_topics.map((t) => (
-                                <li key={t.name}>
-                                  {t.name}
-                                  <span className="topic-count">{m.articles(t.count)}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          ) : (
-                            <p className="no-evidence">
-                              {m.noTopicData}
-                            </p>
-                          )}
-                        </div>
-                      )}
-                    </li>
-                  );
-                })}
-              </ul>
-            </Fragment>
-          ))}
-        </div>
-      )}
-
-      {synthesisText && (
-        <div className="panel synthesis">
-          <h2>{m.recommendationHeading}</h2>
-          <div className="synthesis-text">
-            <ReactMarkdown>{synthesisText}</ReactMarkdown>
-          </div>
-        </div>
-      )}
-
-      {synthesisText && !running && (
-        <div className="panel">
-          <h2>{m.followupHeading(followupsLeft)}</h2>
-          {followups.map((f, i) => (
-            <div key={i} className="followup">
-              <p className="followup-q">{f.q}</p>
-              <div className="synthesis-text">
-                <ReactMarkdown>{f.a}</ReactMarkdown>
-              </div>
-            </div>
-          ))}
-          {followupsLeft > 0 ? (
-            <>
-              <label className="sr-only" htmlFor="followup-q">
-                {m.followupLabel}
-              </label>
-              <textarea
-                id="followup-q"
-                value={followupQ}
-                onChange={(e) => setFollowupQ(e.target.value)}
-                placeholder={m.followupPlaceholder}
-                rows={2}
-                disabled={followupBusy}
-              />
-              <button onClick={askFollowup} disabled={followupBusy || !followupQ.trim()}>
-                {followupBusy ? m.thinking : m.ask}
-              </button>
-            </>
-          ) : (
-            <p className="no-evidence">
-              {m.followupLimit}
+        {started && (
+          <>
+            <p className="sr-only" role="status" aria-live="polite">
+              {status}
             </p>
-          )}
-        </div>
-      )}
-
+            <ol className="stages">
+              {STAGE_ORDER.map((s) => (
+                <li key={s} className={`stage stage-${stages[s]}`}>
+                  <span className="stage-dot" aria-hidden="true" />
+                  {labels[s]}
+                  <span className="sr-only"> ({m.stageState[stages[s]]})</span>
+                </li>
+              ))}
+            </ol>
+            <ChunkBoundary fallback={<p className="error">{r.loadFailed}</p>}>
+              <Suspense fallback={null}>
+                <Results
+                  search={search}
+                  running={running}
+                  onClarified={(answer) => runRecommendation(answer === null ? { skipClarify: true } : { clarifications: answer })}
+                  followups={followups}
+                  followupsLeft={MAX_FOLLOWUPS - followups.length}
+                  followupBusy={followupBusy}
+                  followupFailure={followupFailure}
+                  onAsk={askFollowup}
+                />
+              </Suspense>
+            </ChunkBoundary>
+          </>
+        )}
       </div>
 
       <HomeNotes coverage={coverage} />
