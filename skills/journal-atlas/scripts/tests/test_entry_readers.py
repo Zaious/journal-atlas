@@ -6,6 +6,7 @@ factor, the reviewer pool). A fixture cannot show that; the corpus can.
 """
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
