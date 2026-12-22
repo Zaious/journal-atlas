@@ -40,7 +40,7 @@ import sys
 import traceback
 from dataclasses import asdict, dataclass, replace
 from pathlib import Path
-from typing import Annotated, AsyncIterator
+from typing import Annotated, AsyncIterator, Literal
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, Request
@@ -195,6 +195,26 @@ MAX_RECOMMENDATION_CHARS = 20_000
 MAX_NAME_CHARS = 300  # the longest entry title has 195
 
 
+# The languages of the site. Another client may leave the field out.
+AnswerLanguage = Literal["en", "zh-Hant"]
+
+
+def style_rule(language: str | None) -> str:
+    """Which language to answer in, and in whose words."""
+    if language == "zh-Hant":
+        lang = ("Write the whole answer in Traditional Chinese as used in Taiwan (臺灣繁體中文), headings included. "
+                "Keep venue names, publishers and quoted text as they are in the entries. ")
+    elif language == "en":
+        lang = "Write the whole answer in English. "
+    else:
+        lang = "Write in the language of the author's description. "
+    return ("\n\n" + lang +
+            "The reader is a researcher who has not seen the entries or these rules. Use plain words, not the "
+            "names of this system's parts: no 'Soft Metadata', 'signal_quality', 'Hard Blocker', 'coverage', "
+            "'scorer', 'WARNING line', 'candidate' or 'not shown to me'. Say 'the entry does not record it' "
+            "or 'little is known about its reviewers' instead. The evidence tier names stay as they are.")
+
+
 class RecommendRequest(BaseModel):
     paper_description: str = Field(max_length=MAX_DESCRIPTION_CHARS)
     # The user's reply to the one clarifying question, appended to the
@@ -202,6 +222,7 @@ class RecommendRequest(BaseModel):
     clarifications: str | None = Field(default=None, max_length=MAX_ANSWER_CHARS)
     # Set when the user chose to proceed without answering.
     skip_clarify: bool = False
+    language: AnswerLanguage | None = None
 
 
 MAX_FOLLOWUPS = 2
@@ -217,6 +238,7 @@ class FollowupRequest(BaseModel):
     paper_description: str = Field(max_length=MAX_DESCRIPTION_CHARS)
     recommendation: str = Field(max_length=MAX_RECOMMENDATION_CHARS)
     question: str = Field(max_length=MAX_ANSWER_CHARS)
+    language: AnswerLanguage | None = None
     candidate_names: list[Annotated[str, Field(max_length=MAX_NAME_CHARS)]] = Field(
         default=[], max_length=TOP_N_SCREEN)
     # Client-supplied, so it caps an honest client and nothing else. A client
@@ -579,7 +601,8 @@ def _shown_attributes(paper: fit_score.Paper, reading: Reading | None) -> str:
 
 
 def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidates: list[fit_score.JournalScore],
-                           reading: Reading | None = None, fallbacks: list[tuple] = ()) -> str:
+                           reading: Reading | None = None, fallbacks: list[tuple] = (),
+                           language: str | None = None) -> str:
     heads = []
     tied = tie_sizes(candidates)
     for c in candidates:
@@ -640,7 +663,8 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         "rules above for any candidate that isn't Sourced, (4) one rejection-fallback "
         "suggestion if the top pick doesn't work out, chosen only from the candidates"
         + (" and the fallback venues above" if fallbacks else " above") +
-        "; name no other venue anywhere in your answer. Keep it under 400 words."
+        "; name no other venue anywhere in your answer. Keep it under 400 words"
+        + (" (about 700 Chinese characters)." if language == "zh-Hant" else ".") + style_rule(language)
     )
     # What the visitor wrote is not counted: a long description must not cost
     # the entries their evidence.
@@ -807,7 +831,7 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
         found = screen(paper, venue_type)
         ties = tie_sizes(found.candidates)
         cards = [candidate_card(paper, c, ties.get(c.name, 1) - 1) for c in found.candidates]
-        prompt = (build_synthesis_prompt(freeform_text, paper, found.candidates, reading, found.fallbacks)
+        prompt = (build_synthesis_prompt(freeform_text, paper, found.candidates, reading, found.fallbacks, req.language)
                   if found.candidates else "")
         return found, cards, prompt
 
@@ -909,6 +933,7 @@ def build_followup_prompt(req: FollowupRequest) -> str:
           "knowledge, and name what would be needed to answer it properly. " + explain.SHOWN_RULE
         + "Suggest no venue that is neither a candidate nor named in the recommendation: nobody has "
           "screened it against this author's limits. For other venues, tell them to start a new search."
+        + style_rule(req.language)
     )
 
 

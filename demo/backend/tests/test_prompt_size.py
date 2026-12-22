@@ -207,3 +207,12 @@ def test_the_constant_part_of_the_extraction_is_cached():
     assert constant["cache_control"] == {"type": "ephemeral"} and "SECRET" not in constant["text"]
     assert text == {"type": "text", "text": paper}
     assert len(constant["text"]) / 4 > 4096  # the least Claude Haiku 4.5 caches
+
+
+@pytest.mark.parametrize("language,words", [("zh-Hant", "Traditional Chinese"), ("en", "whole answer in English"),
+                                            (None, "language of the author's description")])
+def test_both_answers_are_written_in_the_language_of_the_page(language, words):
+    asked = main.FollowupRequest(paper_description="x", recommendation="y", question="z", language=language)
+    for prompt in (main.build_synthesis_prompt("x", PAPER, [], language=language), main.build_followup_prompt(asked)):
+        assert words in prompt[-900:]
+        assert "plain words" in prompt[-900:]
