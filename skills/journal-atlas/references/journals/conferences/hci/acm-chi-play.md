@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 261 papers of 5 editions (2021: 65, 2022: 41, 2023: 52, 2024: 64, 2025: 39): the CHI PLAY issues of PACM HCI. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The conference reports 52 accepted full papers for 2023 and 63 for 2024 ([source](https://chiplay.acm.org/2024/blog/)); companion volumes left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Digital Games and Media | 85 | 85 of 261 (32.6%) |
+| Educational Games and Gamification | 57 | 57 of 261 (21.8%) |
+| Virtual Reality Applications and Impacts | 22 | 22 of 261 (8.4%) |
+| Innovative Human-Technology Interaction | 13 | 13 of 261 (5.0%) |
+| Artificial Intelligence in Games | 11 | 11 of 261 (4.2%) |
+| Interactive and Immersive Displays | 7 | 7 of 261 (2.7%) |
+| Data Visualization and Analytics | 5 | 5 of 261 (1.9%) |
+| Digital Mental Health Interventions | 5 | 5 of 261 (1.9%) |
+| Sport Psychology and Performance | 5 | 5 of 261 (1.9%) |
+| Digital Accessibility for Disabilities | 4 | 4 of 261 (1.5%) |
 
 ### Orientation
 
@@ -271,3 +280,4 @@
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 261 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

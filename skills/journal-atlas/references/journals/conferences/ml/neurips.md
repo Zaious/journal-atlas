@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 18,997 papers of 5 editions (2021: 2,310, 2022: 2,834, 2023: 3,540, 2024: 4,494, 2025: 5,819): papers OpenAlex files under the conference. Each paper is counted once, under the primary topic OpenAlex gives it (99.9% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The 2021 papers were matched to the [official list](https://proceedings.neurips.cc/paper_files/paper/2021) by title (2021: 2,310 of 2,334). Main track: 2,344 in 2021 ([compiled list](https://github.com/lixin4ever/Conference-Acceptance-Rate)), 3,218, 4,037 and 5,290 in 2023 to 2025 (organisers). The count also holds the datasets and benchmarks track.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Reinforcement Learning in Robotics | 1488 | 1488 of 18995 (7.8%) |
+| Domain Adaptation and Few-Shot Learning | 1074 | 1074 of 18995 (5.7%) |
+| Topic Modeling | 1000 | 1000 of 18995 (5.3%) |
+| Advanced Neural Network Applications | 905 | 905 of 18995 (4.8%) |
+| Multimodal Machine Learning Applications | 847 | 847 of 18995 (4.5%) |
+| Generative Adversarial Networks and Image Synthesis | 816 | 816 of 18995 (4.3%) |
+| Stochastic Gradient Optimization Techniques | 743 | 743 of 18995 (3.9%) |
+| Adversarial Robustness in Machine Learning | 738 | 738 of 18995 (3.9%) |
+| Privacy-Preserving Technologies in Data | 617 | 617 of 18995 (3.2%) |
+| Advanced Bandit Algorithms Research | 579 | 579 of 18995 (3.0%) |
 
 ### Orientation
 
@@ -270,3 +279,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 18,997 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

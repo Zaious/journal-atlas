@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 3,064 papers of 5 editions (2021: 482, 2022: 534, 2023: 559, 2024: 643, 2025: 846): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (99.9% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The volumes also hold the applied data science track, invited talks and tutorial and workshop summaries, so they are larger than the research track (313 accepted for 2023).
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Recommender Systems and Techniques | 390 | 390 of 3063 (12.7%) |
+| Advanced Graph Neural Networks | 377 | 377 of 3063 (12.3%) |
+| Privacy-Preserving Technologies in Data | 131 | 131 of 3063 (4.3%) |
+| Topic Modeling | 125 | 125 of 3063 (4.1%) |
+| Explainable Artificial Intelligence (XAI) | 89 | 89 of 3063 (2.9%) |
+| Information Retrieval and Search Behavior | 88 | 88 of 3063 (2.9%) |
+| Time Series Analysis and Forecasting | 84 | 84 of 3063 (2.7%) |
+| Adversarial Robustness in Machine Learning | 78 | 78 of 3063 (2.5%) |
+| Domain Adaptation and Few-Shot Learning | 64 | 64 of 3063 (2.1%) |
+| Anomaly Detection Techniques and Applications | 57 | 57 of 3063 (1.9%) |
 
 ### Orientation
 
@@ -269,3 +278,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 3,064 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

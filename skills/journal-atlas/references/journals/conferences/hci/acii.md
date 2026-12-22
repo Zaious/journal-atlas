@@ -117,13 +117,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 200 papers of 4 editions (2021: 56, 2022: 51, 2023: 48, 2024: 45): the main IEEE volumes. Each paper is counted once, under the primary topic OpenAlex gives it (99.5% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The ACIIW volumes (workshops and demos) are left out; the 2025 volume was not in OpenAlex yet, and no official number of accepted papers was found.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Emotion and Mood Recognition | 94 | 94 of 199 (47.2%) |
+| Social Robot Interaction and HRI | 13 | 13 of 199 (6.5%) |
+| Sentiment Analysis and Opinion Mining | 12 | 12 of 199 (6.0%) |
+| Ethics and Social Impacts of AI | 9 | 9 of 199 (4.5%) |
+| Context-Aware Activity Recognition Systems | 4 | 4 of 199 (2.0%) |
+| Innovative Human-Technology Interaction | 4 | 4 of 199 (2.0%) |
+| Mental Health via Writing | 4 | 4 of 199 (2.0%) |
+| Speech and dialogue systems | 4 | 4 of 199 (2.0%) |
+| Digital Mental Health Interventions | 3 | 3 of 199 (1.5%) |
+| Multimodal Machine Learning Applications | 3 | 3 of 199 (1.5%) |
 
 ### Orientation
 
@@ -267,3 +276,4 @@
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Soft Metadata adapted from ACM SIGACCESS / IEEE-affiliated accessibility & affective-computing conference family conventions. | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 200 papers of the 2021 to 2024 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

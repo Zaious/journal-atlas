@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 787 papers of 5 editions (2021: 45, 2022: 235, 2023: 65, 2024: 109, 2025: 333): the main ACM and IEEE volumes. Each paper is counted once, under the primary topic OpenAlex gives it (99.1% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The conference reports 100 accepted full papers for 2025 ([source](https://humanrobotinteraction.org/2025/full-papers/)); the volumes of 2022 and 2025 also hold late-breaking reports and other short formats, which cannot be separated by DOI.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Social Robot Interaction and HRI | 514 | 514 of 780 (65.9%) |
+| Robot Manipulation and Learning | 47 | 47 of 780 (6.0%) |
+| Reinforcement Learning in Robotics | 20 | 20 of 780 (2.6%) |
+| Speech and dialogue systems | 18 | 18 of 780 (2.3%) |
+| Teleoperation and Haptic Systems | 16 | 16 of 780 (2.1%) |
+| Human-Automation Interaction and Safety | 15 | 15 of 780 (1.9%) |
+| Assistive Technology in Communication and Mobility | 8 | 8 of 780 (1.0%) |
+| Explainable Artificial Intelligence (XAI) | 8 | 8 of 780 (1.0%) |
+| Interactive and Immersive Displays | 8 | 8 of 780 (1.0%) |
+| Augmented Reality Applications | 6 | 6 of 780 (0.8%) |
 
 ### Orientation
 
@@ -271,3 +280,4 @@
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 787 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

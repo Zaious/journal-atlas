@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See the conference call for its topic areas.
+> 222 papers of 5 editions (2021: 49, 2022: 42, 2023: 43, 2024: 47, 2025: 41): the main ACM volume of 2021 and the MHCI issues of PACM HCI from 2022. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Adjunct volumes left out; no official number of accepted papers was found.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(pending)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Interactive and Immersive Displays | 38 | 38 of 222 (17.1%) |
+| Innovative Human-Technology Interaction | 27 | 27 of 222 (12.2%) |
+| Augmented Reality Applications | 15 | 15 of 222 (6.8%) |
+| Human-Automation Interaction and Safety | 14 | 14 of 222 (6.3%) |
+| Usability and User Interface Design | 13 | 13 of 222 (5.9%) |
+| Virtual Reality Applications and Impacts | 12 | 12 of 222 (5.4%) |
+| Privacy, Security, and Data Protection | 10 | 10 of 222 (4.5%) |
+| User Authentication and Security Systems | 10 | 10 of 222 (4.5%) |
+| Tactile and Sensory Interactions | 9 | 9 of 222 (4.1%) |
+| Personal Information Management and User Behavior | 8 | 8 of 222 (3.6%) |
 
 ### Orientation
 
@@ -272,3 +281,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 222 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

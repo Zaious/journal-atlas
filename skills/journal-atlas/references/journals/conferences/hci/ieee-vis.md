@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See the conference call for its topic areas.
+> 682 papers of 5 editions (2021: 129, 2022: 135, 2023: 135, 2024: 140, 2025: 143): the January issues of IEEE TVCG that carry each edition's full papers (volumes 28 to 32). Each paper is counted once, under the primary topic OpenAlex gives it (94% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The conference reports 124 accepted for 2024 ([source](https://ieeevis.org/year/2024/blog/vis-2024-OPC-blog-decisions_2)) and 131 for 2025 (Acceptance Rate above); the issues also hold a few prefaces. The short-paper volumes are left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(pending)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Data Visualization and Analytics | 502 | 502 of 641 (78.3%) |
+| Computer Graphics and Visualization Techniques | 46 | 46 of 641 (7.2%) |
+| Explainable Artificial Intelligence (XAI) | 14 | 14 of 641 (2.2%) |
+| Topological and Geometric Data Analysis | 14 | 14 of 641 (2.2%) |
+| Tactile and Sensory Interactions | 5 | 5 of 641 (0.8%) |
+| 3D Shape Modeling and Analysis | 3 | 3 of 641 (0.5%) |
+| Advanced Image Processing Techniques | 3 | 3 of 641 (0.5%) |
+| Multimodal Machine Learning Applications | 3 | 3 of 641 (0.5%) |
+| Privacy-Preserving Technologies in Data | 3 | 3 of 641 (0.5%) |
+| Advanced Neural Network Applications | 2 | 2 of 641 (0.3%) |
 
 ### Orientation
 
@@ -273,3 +282,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 682 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

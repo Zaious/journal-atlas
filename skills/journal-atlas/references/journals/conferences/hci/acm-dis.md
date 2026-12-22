@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 898 papers of 5 editions (2021: 153, 2022: 131, 2023: 173, 2024: 223, 2025: 218): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The volumes hold papers and pictorials: 101 and 30 accepted for 2022 ([source](https://dis.acm.org/2022/)); companion volumes left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Innovative Human-Technology Interaction | 301 | 301 of 898 (33.5%) |
+| Interactive and Immersive Displays | 43 | 43 of 898 (4.8%) |
+| Social Robot Interaction and HRI | 40 | 40 of 898 (4.5%) |
+| Virtual Reality Applications and Impacts | 27 | 27 of 898 (3.0%) |
+| Art, Technology, and Culture | 24 | 24 of 898 (2.7%) |
+| Usability and User Interface Design | 21 | 21 of 898 (2.3%) |
+| Ethics and Social Impacts of AI | 20 | 20 of 898 (2.2%) |
+| Design Education and Practice | 17 | 17 of 898 (1.9%) |
+| Data Visualization and Analytics | 15 | 15 of 898 (1.7%) |
+| Technology Use by Older Adults | 15 | 15 of 898 (1.7%) |
 
 ### Orientation
 
@@ -271,3 +280,4 @@
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 898 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

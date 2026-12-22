@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See the conference call for its topic areas.
+> 897 papers of 5 editions (2021: 141, 2022: 149, 2023: 161, 2024: 208, 2025: 238): the main IEEE conference volumes plus the May issues of IEEE TVCG that carry the journal track. Each paper is counted once, under the primary topic OpenAlex gives it (90% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The abstracts and workshops volumes are left out; the May issues may hold a few papers from outside the conference; no official total of accepted papers was found.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(pending)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Virtual Reality Applications and Impacts | 321 | 321 of 804 (39.9%) |
+| Interactive and Immersive Displays | 96 | 96 of 804 (11.9%) |
+| Augmented Reality Applications | 54 | 54 of 804 (6.7%) |
+| Advanced Optical Imaging Technologies | 34 | 34 of 804 (4.2%) |
+| Computer Graphics and Visualization Techniques | 31 | 31 of 804 (3.9%) |
+| Data Visualization and Analytics | 27 | 27 of 804 (3.4%) |
+| Teleoperation and Haptic Systems | 25 | 25 of 804 (3.1%) |
+| Gaze Tracking and Assistive Technology | 19 | 19 of 804 (2.4%) |
+| 3D Shape Modeling and Analysis | 14 | 14 of 804 (1.7%) |
+| Social Robot Interaction and HRI | 14 | 14 of 804 (1.7%) |
 
 ### Orientation
 
@@ -272,3 +281,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 897 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

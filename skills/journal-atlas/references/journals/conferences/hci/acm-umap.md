@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See the conference call for its topic areas.
+> 215 papers of 5 editions (2021: 43, 2022: 41, 2023: 36, 2024: 36, 2025: 59): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (99.5% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The conference reports 20 full and 16 short papers for 2024 ([source](https://iris.unito.it/bitstream/2318/2033790/1/3631700.pdf)); adjunct volumes left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(pending)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Recommender Systems and Techniques | 76 | 76 of 214 (35.5%) |
+| Explainable Artificial Intelligence (XAI) | 13 | 13 of 214 (6.1%) |
+| Intelligent Tutoring Systems and Adaptive Learning | 9 | 9 of 214 (4.2%) |
+| Emotion and Mood Recognition | 8 | 8 of 214 (3.7%) |
+| Usability and User Interface Design | 7 | 7 of 214 (3.3%) |
+| Ethics and Social Impacts of AI | 6 | 6 of 214 (2.8%) |
+| Information Retrieval and Search Behavior | 6 | 6 of 214 (2.8%) |
+| Innovative Human-Technology Interaction | 6 | 6 of 214 (2.8%) |
+| Misinformation and Its Impacts | 6 | 6 of 214 (2.8%) |
+| Data Visualization and Analytics | 5 | 5 of 214 (2.3%) |
 
 ### Orientation
 
@@ -272,3 +281,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 215 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

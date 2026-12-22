@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 5,800 papers of 5 editions (2021: 850, 2022: 828, 2023: 1,046, 2024: 1,268, 2025: 1,808): the main-conference volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Main-conference papers: 840, 829, 1,047, 1,268 and 1,809 ([compiled list](https://github.com/lixin4ever/Conference-Acceptance-Rate) for 2021 to 2023, [a published count](https://arxiv.org/html/2601.18724v1) for 2024 and 2025); Findings, demonstrations and industry volumes left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Topic Modeling | 2065 | 2065 of 5800 (35.6%) |
+| Natural Language Processing Techniques | 627 | 627 of 5800 (10.8%) |
+| Multimodal Machine Learning Applications | 470 | 470 of 5800 (8.1%) |
+| Speech and dialogue systems | 297 | 297 of 5800 (5.1%) |
+| Adversarial Robustness in Machine Learning | 208 | 208 of 5800 (3.6%) |
+| Domain Adaptation and Few-Shot Learning | 176 | 176 of 5800 (3.0%) |
+| Sentiment Analysis and Opinion Mining | 163 | 163 of 5800 (2.8%) |
+| Ethics and Social Impacts of AI | 152 | 152 of 5800 (2.6%) |
+| Information Retrieval and Search Behavior | 129 | 129 of 5800 (2.2%) |
+| Explainable Artificial Intelligence (XAI) | 121 | 121 of 5800 (2.1%) |
 
 ### Orientation
 
@@ -270,3 +279,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 5,800 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

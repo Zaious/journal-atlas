@@ -120,22 +120,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/S4363608463), retrieved 2026-12-22). OpenAlex's record for this conference (S4363608463) carries no ISSN and was matched by name only, so treat the counts as indicative.
+> 791 papers of 5 editions (2021: 83, 2022: 181, 2023: 153, 2024: 168, 2025: 206): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The conference reports 206 papers in the 2025 proceedings ([source](https://facct-blog.github.io/2025-06-26/review-process)).
 
 ### Top Topics (last 5 years)
 
-| Topic | Article Count |
-|-------|--------------|
-| Ethics and Social Impacts of AI | 1050 |
-| Explainable Artificial Intelligence (XAI) | 427 |
-| Digitalization, Law, and Regulation | 160 |
-| Privacy-Preserving Technologies in Data | 101 |
-| Hate Speech and Cyberbullying Detection | 77 |
-| Game Theory and Voting Systems | 74 |
-| Artificial Intelligence in Law | 69 |
-| Discrimination and Equality Law | 54 |
-| Topic Modeling | 46 |
-| Recommender Systems and Techniques | 45 |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Ethics and Social Impacts of AI | 464 | 464 of 791 (58.7%) |
+| Explainable Artificial Intelligence (XAI) | 64 | 64 of 791 (8.1%) |
+| Privacy-Preserving Technologies in Data | 19 | 19 of 791 (2.4%) |
+| Digitalization, Law, and Regulation | 16 | 16 of 791 (2.0%) |
+| Game Theory and Voting Systems | 13 | 13 of 791 (1.6%) |
+| Human-Automation Interaction and Safety | 11 | 11 of 791 (1.4%) |
+| Hate Speech and Cyberbullying Detection | 10 | 10 of 791 (1.3%) |
+| Recommender Systems and Techniques | 9 | 9 of 791 (1.1%) |
+| Innovative Human-Technology Interaction | 7 | 7 of 791 (0.9%) |
+| Misinformation and Its Impacts | 7 | 7 of 791 (0.9%) |
 
 ### Orientation
 
@@ -284,3 +284,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the conference's own pages and ACM's policy pages, each cited; edition facts are for FAccT 2027 unless a cell says 2026; topics from an OpenAlex record matched by name only; Soft Metadata and Strategic Notes left pending, except hard blockers the conference itself states. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 791 papers of the 2021 to 2025 editions by OpenAlex primary topic; replaces the counts of a source matched by name only. | @Zaious (AI-assisted) |

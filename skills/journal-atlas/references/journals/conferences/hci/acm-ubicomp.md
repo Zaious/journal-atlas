@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See the conference call for its topic areas.
+> 1,058 papers of 5 editions (2021: 194, 2022: 209, 2023: 205, 2024: 208, 2025: 242): IMWUT volumes 5 to 9, where the conference's full papers are published. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Adjunct volumes left out; IMWUT papers may be presented at the next edition, so years are publication years.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(pending)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Context-Aware Activity Recognition Systems | 157 | 157 of 1058 (14.8%) |
+| Non-Invasive Vital Sign Monitoring | 76 | 76 of 1058 (7.2%) |
+| Indoor and Outdoor Localization Technologies | 67 | 67 of 1058 (6.3%) |
+| Interactive and Immersive Displays | 65 | 65 of 1058 (6.1%) |
+| Innovative Human-Technology Interaction | 54 | 54 of 1058 (5.1%) |
+| Hand Gesture Recognition Systems | 36 | 36 of 1058 (3.4%) |
+| Speech and Audio Processing | 31 | 31 of 1058 (2.9%) |
+| Emotion and Mood Recognition | 30 | 30 of 1058 (2.8%) |
+| User Authentication and Security Systems | 27 | 27 of 1058 (2.6%) |
+| Privacy-Preserving Technologies in Data | 25 | 25 of 1058 (2.4%) |
 
 ### Orientation
 
@@ -272,3 +281,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 1,058 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

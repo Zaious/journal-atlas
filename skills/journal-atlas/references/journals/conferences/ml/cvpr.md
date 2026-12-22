@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 11,703 papers of 5 editions (2021: 1,667, 2022: 2,077, 2023: 2,363, 2024: 2,721, 2025: 2,875): papers OpenAlex files under the main conference. Each paper is counted once, under the primary topic OpenAlex gives it (99.8% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Accepted: 1,661, 2,067, 2,359, 2,719 and 2,872 (organisers for 2023 to 2025, [compiled list](https://github.com/lixin4ever/Conference-Acceptance-Rate) before); workshop volumes left out.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| 3D Shape Modeling and Analysis | 1514 | 1514 of 11677 (13.0%) |
+| Advanced Neural Network Applications | 1368 | 1368 of 11677 (11.7%) |
+| Generative Adversarial Networks and Image Synthesis | 1330 | 1330 of 11677 (11.4%) |
+| Multimodal Machine Learning Applications | 1118 | 1118 of 11677 (9.6%) |
+| Domain Adaptation and Few-Shot Learning | 1079 | 1079 of 11677 (9.2%) |
+| Advanced Vision and Imaging | 505 | 505 of 11677 (4.3%) |
+| Human Pose and Action Recognition | 501 | 501 of 11677 (4.3%) |
+| Adversarial Robustness in Machine Learning | 401 | 401 of 11677 (3.4%) |
+| Advanced Image Processing Techniques | 351 | 351 of 11677 (3.0%) |
+| Video Surveillance and Tracking Methods | 271 | 271 of 11677 (2.3%) |
 
 ### Orientation
 
@@ -270,3 +279,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 3 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Subject Density: Top Topics counted from 11,703 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
