@@ -21,13 +21,22 @@ This document only covers what to do with what you read, not how it was made.
 | `> [!NOTE]` + a `signal_quality` score | **AI-Researched** | Per-journal AI research pass, cited sources, honest blanks where none existed |
 | `> [!NOTE]`, Soft Metadata fields are placeholders | **Skeleton** | Structural data only (Identity / Metrics / Subject Density) — no Soft Metadata exists yet |
 
-None of these tiers means a person has verified the entry. No entry carries a
-first-hand account from someone who submitted to or reviewed for the journal
-(none, as of 2026-11-23). Never describe Sourced as "human-verified" or Estimated as written or
-checked by a community; say how the claims are sourced. (Until 2026-11-24 these were called
-Tier 1 and Tier 2.) Scoring reads evidence
-coverage, not the tier, so an Estimated score is built on estimates even when its
-coverage figure is high.
+None of these tiers means a person has verified the entry. Never describe
+Sourced as "human-verified" or Estimated as written or checked by a community;
+say how the claims are sourced. A few entries carry a first-hand account from
+someone who submitted to or reviewed for the venue: only those with a line under
+`### First-hand reports`, or a claim marked `(personal experience YYYY)`. Such a
+report is one person's account and has not been checked either; cite it as that. Where neither is
+present, say that no first-hand report exists. (Until 2026-11-24 the tiers
+Sourced and Estimated were called Tier 1 and Tier 2.) Scoring reads evidence
+coverage, not the tier, so an Estimated score is built on estimates even when
+its coverage figure is high.
+
+A **Publication status** banner at the top of an entry comes before all of this.
+"Appears to have ceased publication" and "Not open to submissions" mean: never
+recommend the venue. Say why, and name the successor if there is one. "Paused
+until" a date means: name the date. "Dormant or uncertain" means: say that nobody
+could confirm that it takes manuscripts.
 
 Separately, `> [!CAUTION]` + **Disputed** marks a claim someone has formally
 contested (see [docs/GOVERNANCE.md](../../docs/GOVERNANCE.md)). It is
@@ -55,8 +64,10 @@ and cite the linked issue.
 4. **Don't rank by Impact Factor alone.** Soft metadata (reviewer culture,
    framing requirements, sensitive-topic tolerance) often matters more than
    IF for non-mainstream research.
-5. **Check `Last verified`.** 18+ months old → warn that policy fields may
-   have changed since.
+5. **Check `Last verified`.** It says when the venue's own pages were last
+   read. 18+ months old → warn that policy fields may have changed since.
+   `Metrics refreshed` is only the date of an automatic update of four OpenAlex
+   figures and says nothing about policies.
 6. **Only name journals whose file you actually read this session** — not
    from memory of the journal's general reputation.
 7. **If a user disputes a claim, don't argue it yourself.** Point them to
