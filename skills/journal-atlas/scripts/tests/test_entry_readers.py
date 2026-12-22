@@ -396,6 +396,8 @@ def test_a_minimum_is_not_a_limit(cell, limit):
 @pytest.mark.parametrize("summary", [
     "AI may not write or draft major intellectual parts of the manuscript, such as arguments",
     "Shared policy: AI may not generate substantive content, which includes arguments",
+    "Authors should not use AI to draft the paper or substantial parts of it",
+    "AI may not write the paper in the author's place; it may improve readability",
     "using generative AI to author articles is not permitted.",
     "Using AI to write original text is not permitted; editing is allowed if disclosed"])
 def test_two_more_wordings_of_a_ban(summary):

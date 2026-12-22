@@ -900,6 +900,8 @@ _AI_TEXT_BANNED = re.compile(
     r"may not be used to (?:create, )?(?:draft|write|generate)[^.;]{0,30}\bany part|"
     r"AI may not (?:write or draft major intellectual parts|"
     r"generate (?:substantive content|submission content|theories, arguments))|"
+    r"should not use AI to draft the paper|AI may not write the paper in the author's place|"
+    r"may not generate data[^.;]{0,30}\bcreate academic content|"
     r"writing with (?:LLMs|large language models|generative AI)[^.;]{0,50}\bnot allowed|"
     r"using (?:generative )?AI to (?:author|write) (?:articles|original text) is not permitted|"
     r"prohibited:[^.]{0,120}\b(?:producing written text|write main text)|"
@@ -921,6 +923,7 @@ _AI_TEXT_LIMITED = re.compile(
     r"generating (?:primary manuscript text|manuscript sections)|AI-generated text[^.;]{0,60}not allowed unless|"
     r"substantially written by generative AI|text is mostly made by AI|"
     r"text, figures or images made by AI tools cannot be used without|"
+    r"In the writing, AI may only improve|may not write the whole paper|"
     r"text produced by AI[^.;]{0,120}unless|to write the literature review|"
     r"writing (?:the )?results or (?:discussion|interpretations)|"
     r"\b(?:only|solely) (?:to|for) (?:improv\w+|correct\w+|polish\w*) (?:the |their )?(?:language|readability|English)", re.IGNORECASE)
