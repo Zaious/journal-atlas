@@ -16,7 +16,8 @@ against a closed schema and refuses what the dataset does not record:
   - every record has a source; no address belongs to two records; ids are unique;
   - every record has a verification status: "entry" exactly when it is linked
     to an entry, "evidence" with the signals found (known sources and levels
-    only, nothing added to them), or "unverified" with the reason;
+    only, nothing added to them; an institution by its ROR id and what it was
+    matched on), or "unverified" with the reason;
   - status is what the deadline gives on the file's own "as_of" date.
 
 Reported as warnings, never as failures, because they come about without
@@ -59,7 +60,7 @@ CALL = {"id": True, "title": True, "kind": True, "class": True, "venue": True, "
         "extended": True, "status": True, "topics": True, "event": False, "official_url": True,
         "verification": True, "sources": True, "note": False}
 VERIFICATION = {"status": True, "reason": False, "matched_by": False, "issn_l": False, "name": False,
-                "publisher": False, "signals": False, "as_of": False}
+                "publisher": False, "spine": False, "signals": False, "as_of": False}
 # source: (the fields a signal of that source has, the values its level may take)
 SIGNALS = {
     "openalex": ({"source", "type"}, None),
@@ -68,7 +69,10 @@ SIGNALS = {
     "norwegian-register": ({"source", "level"}, ("level", {"0", "1", "2", "X"})),
     "cas": ({"source", "zone"}, ("zone", {"1", "2", "3", "4"})),
     "address": ({"source", "kind", "host", "society"}, ("kind", set(verify.ADDRESS_KINDS))),
+    "ror": ({"source", "basis", "id", "name", "domain", "listed_as", "as_of"}, ("basis", set(verify.INSTITUTION_BASES))),
 }
+# what a 'ror' signal was matched on, for each basis
+ROR_MATCHED_ON = {"address": "domain", "listed-host": "listed_as"}
 VENUE_ISSN = {"name": True, "issn": True, "why": True}
 SOURCE = {"site": True, "role": True, "url": True, "listing": True, "deadline": True, "first_seen": True,
           "read": True, "venue_name": False}
@@ -179,17 +183,41 @@ def _verification(value, where, errors, linked: bool | None) -> None:
             errors.append(f"{at}: {graded[0]} '{signal.get(graded[0])}' is not one of {sorted(graded[1])}")
         if source == "address" and not isinstance(signal.get("host"), str):
             errors.append(f"{at}: an address signal names the host")
-        from_spine = from_spine or source != "address"
+        if source == "ror":
+            _ror(signal, at, errors)
+        from_spine = from_spine or source in verify.SPINE_SOURCES
     if from_spine:
         if value.get("matched_by") not in verify.MATCHED_BY:
             errors.append(f"{where}: matched_by '{value.get('matched_by')}' is not one of {list(verify.MATCHED_BY)}")
         if not isinstance(value.get("issn_l"), str) or not re.fullmatch(r"\d{4}-\d{3}[\dX]", value["issn_l"]):
             errors.append(f"{where}: a venue found in the spine gives its ISSN-L")
         _date(value.get("as_of"), f"{where}.as_of", errors, optional=True)
-    elif set(value) != {"status", "signals"}:
-        errors.append(f"{where}: evidence from the address alone carries the signals and nothing else")
+    else:
+        if not set(value) <= {"status", "spine", "signals"}:
+            errors.append(f"{where}: evidence that is not from the spine carries the signals and, for a journal, "
+                          "why the spine gave nothing ('spine'); nothing else")
+        if "spine" in value and value["spine"] not in (*verify.JOURNAL_REASONS, verify.NO_SPINE):
+            errors.append(f"{where}: 'spine' is one of the reasons a journal is not found in the spine")
+    if from_spine and "spine" in value:
+        errors.append(f"{where}: a venue found in the spine gives no reason for not being found there")
     for field in ("name", "publisher"):
         _name(value.get(field), f"{where}.{field}", errors)
+
+
+def _ror(signal: dict, at: str, errors: list[str]) -> None:
+    """An institution of the list: its ROR id and name, and what it was matched on."""
+    if not isinstance(signal.get("id"), str) or not re.fullmatch(r"0[a-z0-9]{6}[0-9]{2}", signal["id"]):
+        errors.append(f"{at}: a 'ror' signal gives the ROR id of the institution")
+    if not isinstance(signal.get("name"), str) or not signal["name"]:
+        errors.append(f"{at}: a 'ror' signal gives the name of the institution")
+    matched_on = ROR_MATCHED_ON.get(signal.get("basis"))
+    if matched_on:
+        other = next(f for f in ROR_MATCHED_ON.values() if f != matched_on)
+        if not isinstance(signal.get(matched_on), str) or not signal[matched_on] or other in signal:
+            errors.append(f"{at}: a 'ror' signal on the basis '{signal['basis']}' gives '{matched_on}' and not '{other}'")
+    for field in ("name", "listed_as"):
+        _name(signal.get(field), f"{at}.{field}", errors)
+    _date(signal.get("as_of"), f"{at}.as_of", errors, optional=True)
 
 
 def validate_calls(data, slugs: set[str], today: dt.date) -> tuple[list[str], list[str]]:

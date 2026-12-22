@@ -60,7 +60,7 @@ ChatGPT 一個專案能放幾個檔案，視方案而定。Free 方案請在 `bu
 | `sync_counts.py` | 把目前的條目數寫進各文件 | `--check` |
 | `check_docs.py` | 檢查文件：連結、標題、條目數，以及中英文版是否一致。`--expired-calls` 列出已過截止日的徵稿；`--monthly-report` 再加上過舊的條目與失效連結。CI 會跑 | （無） |
 | `build_topic_words.py` | 重建 `references/topic_words.json`，它把一般的詞換成主題名稱。新增條目後執行。需要網路，或把存好的主題清單當作參數 | （無） |
-| `collect_calls.py` | 從每個有解析器的網站讀徵稿，更新 `data/calls-for-papers/`：一則徵稿一筆，過期的標成過期，對得上條目的連到條目，沒有條目的期刊列成候選清單，每一筆都記下它的刊物或活動查得到什麼（有條目、本機建好 ISSN spine 時查到的來源與等級，或「未查證」）。絕不寫入條目。請求之間會等待、遵守 `robots.txt`，網站拒絕自動讀取就跳過（[格式與規則](../../data/calls-for-papers/README.md)，英文）。需要網路 | `--dry-run` |
+| `collect_calls.py` | 從每個有解析器的網站讀徵稿，更新 `data/calls-for-papers/`：一則徵稿一筆，過期的標成過期，對得上條目的連到條目，沒有條目的期刊列成候選清單，每一筆都記下它的刊物或活動查得到什麼（有條目、本機建好 ISSN spine 與機構清單時查到的訊號，或「未查證」）。絕不寫入條目。請求之間會等待、遵守 `robots.txt`，網站拒絕自動讀取就跳過（[格式與規則](../../data/calls-for-papers/README.md)，英文）。需要網路 | `--dry-run` |
 | `validate_calls.py` | 檢查 `data/calls-for-papers/`：只有已知欄位、沒有人名、沒有公告內文、連到的條目確實存在、每一筆都有查證狀態。CI 會跑 | （無） |
 | `query_spine.py` | 條目以外的期刊的事實。需要先自行建立資料庫（[做法](../../skills/journal-atlas/scripts/spine/README.md)） | `--cas-zone 1,2 --uncurated-only` |
 
@@ -75,7 +75,9 @@ python skills/journal-atlas/scripts/validate_structure.py
 python demo/backend/build_method_vocabulary.py
 ```
 
-`scripts/spine/` 裡的 scripts 用來建立那個資料庫與協助維護，需要 `pyalex`。其中
+`scripts/spine/` 裡的 scripts 用來建立那個資料庫與協助維護，需要 `pyalex`。同一個
+資料夾的 `build_institutions.py` 不需要任何套件：它從已下載到本機的 ROR 資料檔裁出
+機構清單，`collect_calls.py` 拿徵稿的網址去比對這份清單。其中
 `detect_defunct.py` 尋找已停刊的期刊，它**只回報、不改條目**：第一次完整執行時，它判為
 停刊的 20 本裡至少有 6 本仍在出刊，因為 OpenAlex 對小型、人文與非英語刊物的收錄很差。
 所以橫幅只在另外查證之後才寫。

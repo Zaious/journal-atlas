@@ -2,3 +2,4 @@
 bulk/
 *.db
 __pycache__/
+institutions.json

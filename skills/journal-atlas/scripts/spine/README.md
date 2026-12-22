@@ -60,6 +60,19 @@ python build_spine.py --full \
 python build_spine.py --summary --out journal_spine.db
 ```
 
+### The institution list (for the calls for papers)
+```bash
+python build_institutions.py path/to/vX.Y-YYYY-MM-DD-ror-data.zip
+```
+Not part of the spine and not keyed on ISSN: `institutions.json`, the active
+records of type "education" in a [ROR](https://ror.org) data dump (CC0), each
+with its id, names and own hosts. The dump is downloaded by hand from
+<https://zenodo.org/communities/ror-data>; the script reads the file and never
+the network. `collect_calls.py` checks the address and the listed host of a
+call against it
+([what is matched and what is not](../../../../data/calls-for-papers/README.md#what-could-be-checked-about-the-venue)).
+The file is ignored by git, like the spine.
+
 ## Output schema
 
 SQLite. `journals` (one row per ISSN-L) + `issn_index` (every ISSN variant →

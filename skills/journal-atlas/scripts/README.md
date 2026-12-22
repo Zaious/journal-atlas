@@ -17,7 +17,7 @@ Automation tools for Journal Atlas. All scripts are Python 3.10+ and licensed un
 | `check_docs.py` | Check the documentation: links, headings, counts, matching English and Chinese versions. `--expired-calls` and `--monthly-report` only report. Runs in CI. | ✅ Implemented |
 | `build_topic_words.py` | Rebuild `references/topic_words.json`, with which `fit_score.py` reads ordinary topic words. Run after adding entries. Needs the network, or a saved list of topics as its argument. | ✅ Implemented |
 | `topic_trend_scan.py` | Scan a journal's recent publication topics; optionally check for specific keyword presence. Works without a key. Cached 30 days in `~/.cache/journal-atlas/`. | ✅ Implemented |
-| `collect_calls.py` | Read the calls for papers from every site that has a parser (`cfp/sources/`, one module per site) and update `data/calls-for-papers/`. Each record also says what could be checked about its venue: an entry, signals from the ISSN spine, or "unverified". Never writes to an entry. See [the dataset's README](../../../data/calls-for-papers/README.md). | ✅ Implemented (two sites: PhilEvents, WikiCFP) |
+| `collect_calls.py` | Read the calls for papers from every site that has a parser (`cfp/sources/`, one module per site) and update `data/calls-for-papers/`. Each record also says what could be checked about its venue: an entry, signals from the ISSN spine and the institution list, or "unverified". Never writes to an entry. See [the dataset's README](../../../data/calls-for-papers/README.md). | ✅ Implemented (two sites: PhilEvents, WikiCFP) |
 | `validate_calls.py` | Check `data/calls-for-papers/` against its schema: no people, no text of an announcement, a verification status on every record. Runs in CI. | ✅ Implemented |
 
 ### `spine/` — coverage backbone (v2)
@@ -145,6 +145,11 @@ python skills/journal-atlas/scripts/collect_calls.py --no-read
 # The journal lookups need the ISSN spine (spine/README.md); it is found at
 # spine/journal_spine.db, or name another one. Without it the signals already written are kept
 python skills/journal-atlas/scripts/collect_calls.py --no-read --spine path/to/journal_spine.db
+
+# The address and listed-host lookups need the institution list, cut from a ROR data dump
+# that is already on disk; it is written to spine/institutions.json and found there
+python skills/journal-atlas/scripts/spine/build_institutions.py path/to/ror-data.zip
+python skills/journal-atlas/scripts/collect_calls.py --no-read --institutions path/to/institutions.json
 
 python skills/journal-atlas/scripts/validate_calls.py
 ```

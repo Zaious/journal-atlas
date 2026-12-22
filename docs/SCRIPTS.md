@@ -70,7 +70,7 @@ Free plan use `--max-files 5` with `bundle_for_upload.py`.
 | `sync_counts.py` | Write the current numbers of entries into the documents | `--check` |
 | `check_docs.py` | Check the documentation: links, headings, counts, and that the English and Chinese versions match. `--expired-calls` lists calls for papers whose deadline has passed; `--monthly-report` adds old entries and dead links. Runs in CI | (none) |
 | `build_topic_words.py` | Rebuild `references/topic_words.json`, which turns ordinary words into topic names. Run it after adding entries. Needs the network, or a saved list of topics as its argument | (none) |
-| `collect_calls.py` | Read the calls for papers from every site that has a parser and update `data/calls-for-papers/`: one record per call, expired calls marked, calls linked to their entry, journals without an entry listed as candidates, and for every record what could be checked about its venue (an entry, signals from the ISSN spine where it is built locally, or "unverified"). Never writes to an entry. Waits between requests, obeys `robots.txt`, and skips a site that refuses automated reading ([format and rules](../data/calls-for-papers/README.md)). Needs the network | `--dry-run` |
+| `collect_calls.py` | Read the calls for papers from every site that has a parser and update `data/calls-for-papers/`: one record per call, expired calls marked, calls linked to their entry, journals without an entry listed as candidates, and for every record what could be checked about its venue (an entry, signals from the ISSN spine and the institution list where they are built locally, or "unverified"). Never writes to an entry. Waits between requests, obeys `robots.txt`, and skips a site that refuses automated reading ([format and rules](../data/calls-for-papers/README.md)). Needs the network | `--dry-run` |
 | `validate_calls.py` | Check `data/calls-for-papers/`: known fields only, no people, no text of an announcement, links to entries that exist, a verification status on every record. Runs in CI | (none) |
 | `query_spine.py` | Facts about journals beyond the entries. Needs a database that must be built first ([how](../skills/journal-atlas/scripts/spine/README.md)) | `--cas-zone 1,2 --uncurated-only` |
 
@@ -87,7 +87,9 @@ python demo/backend/build_method_vocabulary.py
 ```
 
 The scripts in `scripts/spine/` build that database and support maintenance; they
-need `pyalex`. One of them, `detect_defunct.py`, looks for journals that have
+need `pyalex`. `build_institutions.py`, in the same folder, needs nothing: it cuts
+the list of institutions that `collect_calls.py` checks addresses against from a
+Registry (ROR) data dump already on disk. One of them, `detect_defunct.py`, looks for journals that have
 stopped publishing. It **reports and does not change entries**: in its first full
 run at least 6 of the 20 titles it called ceased were still publishing, because
 OpenAlex covers small, humanities and non-English venues poorly. So a banner is
