@@ -236,7 +236,7 @@ Evidence for this score: one substantial editorial read in full (Paglieri, "Refl
 **Cross-language checks performed (mandatory per methodology):**
 - muchong.com (小木虫): site-restricted search returned no Topoi-specific threads — 0 results
 - zhihu.com (知乎): no first-hand submission-experience posts found specific to Topoi (only generic philosophy-journal listicles) — 0 first-hand results
-- fabiaoji/letpub/ablesci (中文投稿經驗聚合站): journal pages exist but review-speed and acceptance-rate fields are empty ('网友分享经验' placeholder, no data submitted) — 0 populated data points
+- fabiaoji/letpub/ablesci (Chinese submission experience aggregator sites): journal pages exist but review-speed and acceptance-rate fields are empty ('experience shared by users' placeholder, no data submitted) — 0 populated data points
 - reddit.com r/AskAcademia: site-restricted search returned no results — 0 results
 - SciRev.org: journal page exists but shows 0 submitted reviews, all metrics n/a
 

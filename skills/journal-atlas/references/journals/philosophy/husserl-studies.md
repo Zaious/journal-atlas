@@ -202,18 +202,18 @@
 - https://scirev.org/journal/husserl-studies/
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 該刊條目 0 筆評論；小木虫/知乎/Reddit 交叉語言搜尋均無命中，無任何一手時間數據可用
-- **experiential.desk_reject_pct**: 同上，SciRev 無數據，中英文論壇均無討論
-- **experiential.acceptance_note**: 無任何論壇/SciRev 一手經驗分享可考證
-- **experiential.reviewer_culture**: 規則要求主觀敘述須有具體來源佐證；未找到任何審稿文化相關的一手討論，故留白而非杜撰
-- **ai_policy.leniency_1_5 (期刊專屬性)**: 未找到 Husserl Studies 自訂的 AI 政策頁面，僅能確認其沿用 Springer Nature 集團通用政策；已在 summary 中註明
-- **positioning.accepts_now (CFP)**: 未找到 Husserl Studies 本刊(非同名他刊 Geltung)近期(2025-2026)的正式徵稿特刊 CFP，故未列出任何特刊資訊
+- **experiential.review_time_months**: The SciRev entry for this journal has 0 reviews; cross-language searches of 小木虫 (Muchong)/知乎 (Zhihu)/Reddit had no hits, and there is no first-hand timing data at all
+- **experiential.desk_reject_pct**: As above, SciRev has no data, and there is no discussion on Chinese or English forums
+- **experiential.acceptance_note**: There is no first-hand experience sharing from any forum/SciRev to verify
+- **experiential.reviewer_culture**: The rules require subjective statements to be supported by a specific source; no first-hand discussion about review culture was found, so it is left blank rather than invented
+- **ai_policy.leniency_1_5 (journal specificity)**: No AI policy page written by Husserl Studies was found; it can only be confirmed that it follows the Springer Nature group's generic policy; noted in the summary
+- **positioning.accepts_now (CFP)**: No recent (2025-2026) formal special issue CFP for Husserl Studies itself (not the different journal Geltung) was found, so no special issue information is listed
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋'Husserl Studies 期刊 投稿'僅回傳論壇首頁與無關中文核心期刊審稿討論，0 條與本刊直接相關結果
-- 知乎 zhihu.com — 搜尋'Husserl Studies 期刊 投稿/审稿'與'fabiaoji Husserl Studies'均無命中該刊的具體討論串，0 results
-- Reddit r/AskAcademia — 搜尋'Husserl Studies journal submission review'僅回傳 Springer 官方頁面，無 Reddit 討論串，0 results
-- SciRev scirev.org — 該刊頁面存在但'No reviews have yet been submitted for this journal'，0 reviews，所有量化欄位(審稿時間/退稿率/接受率)均為 n/a
+- 小木虫 (Muchong, muchong.com) — the search 'Husserl Studies journal submission' (Chinese search terms, translated) returned only the forum home page and unrelated review discussions of Chinese core journals, 0 results directly related to this journal
+- 知乎 (Zhihu, zhihu.com) — neither the search 'Husserl Studies journal submission / review' (Chinese search terms, translated) nor 'fabiaoji Husserl Studies' matched a specific thread about this journal, 0 results
+- Reddit r/AskAcademia — the search 'Husserl Studies journal submission review' returned only official Springer pages, with no Reddit thread, 0 results
+- SciRev scirev.org — the journal page exists but says 'No reviews have yet been submitted for this journal', 0 reviews, and all quantitative fields (review time/rejection rate/acceptance rate) are n/a
 
 ---
 

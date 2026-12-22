@@ -202,14 +202,14 @@
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 無法取得此已停用刊名的獨立同儕審查說明;現行後繼刊 BJPsych Bulletin 的政策不應套用於已不存在的 ISSN
-- **preprint.allowed**: 同上,查無此已停用刊名的預印本政策
-- **positioning.accepts_now / methods_welcome / framing_required**: 此 ISSN 對應刊名已於2014/2015年停止使用,近十年無新文章可供分析 aims&scope 或近期選題
-- **experiential.review_time_months / desk_reject_pct / acceptance_note**: 此刊已停刊十年,任何殘留討論皆已過時且對應現行不同 ISSN 的刊物,不具參考價值,故未採計
-- **experiential.reviewer_culture**: 無具體來源可查證,依規則不得臆造
+- **peer_review.type**: a separate description of peer review under this discontinued title could not be obtained; the policy of the current successor journal BJPsych Bulletin should not be applied to an ISSN that no longer exists
+- **preprint.allowed**: same as above, no preprint policy for this discontinued title was found
+- **positioning.accepts_now / methods_welcome / framing_required**: the title corresponding to this ISSN stopped being used in 2014/2015, and there are no new articles from the past ten years from which to analyze aims&scope or recent topic selection
+- **experiential.review_time_months / desk_reject_pct / acceptance_note**: this journal has been discontinued for ten years; any remaining discussion is outdated and refers to a current publication with a different ISSN, has no reference value, and so is not counted
+- **experiential.reviewer_culture**: no specific source can be checked; under this atlas's sourcing rule it must not be invented
 
 **Cross-language checks performed (mandatory per methodology):**
-- 未執行小木虫/fabiaoji/知乎/Reddit查詢 — 因初步查證已確認此 ISSN(0955-6036)對應之刊名於2014/2015年停刊並更名為 BJPsych Bulletin,對一個十年未收稿的舊刊名做跨語言論壇搜尋預期只會找到该改名史或現行 BJPsych Bulletin 的討論(非本 ISSN 本身),故未浪費查詢額度;若需要現行 BJPsych Bulletin(ISSN 2056-4694)的完整 AI-research 檔案,建議另開一筆條目重新調查
+- 小木虫 (Muchong)/fabiaoji/知乎 (Zhihu)/Reddit queries were not run — because preliminary checks had confirmed that the title for this ISSN (0955-6036) ceased in 2014/2015 and was renamed BJPsych Bulletin; a cross-language forum search for an old title that has received no submissions in ten years was expected to find only the renaming history or discussion of the current BJPsych Bulletin (not this ISSN itself), so no query quota was wasted; if a full AI-research file on the current BJPsych Bulletin (ISSN 2056-4694) is needed, it is recommended to open a separate entry and research it anew
 
 ---
 

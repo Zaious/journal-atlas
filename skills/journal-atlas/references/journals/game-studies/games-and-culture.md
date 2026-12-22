@@ -281,7 +281,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page and reviews page exist, 3 reviews (figures used above); both pages read live on 2026-11-23.
-- Chinese search (2026-11-23) "Games and Culture 期刊 投稿 审稿周期 经验 小木虫 OR 知乎 OR 发表记" returned no 小木虫 or 知乎 thread. It returned third-party listing pages (editage.cn, eshukan.com, apps.lib.whu.edu.cn); the search summary mentions two anecdotal author comments on eshukan.com, which was not fetched, so they are secondary and unverified and are not used.
+- Chinese search (2026-11-23) "Games and Culture journal submission review time experience Muchong OR Zhihu OR Fabiaoji" returned no Muchong (小木虫) or Zhihu (知乎) thread. It returned third-party listing pages (editage.cn, eshukan.com, apps.lib.whu.edu.cn); the search summary mentions two anecdotal author comments on eshukan.com, which was not fetched, so they are secondary and unverified and are not used.
 - Reddit: no Reddit-specific search was run for this journal in this pass; the one English-and-Chinese combined search for the Game Studies entry returned no Reddit thread, and that says nothing about this journal.
 - LetPub and fabiaoji: not checked.
 

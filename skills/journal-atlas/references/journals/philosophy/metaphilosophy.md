@@ -211,7 +211,7 @@
 - **experiential.reviewer_culture**: No first-hand accounts found on SciRev, 小木虫, 知乎, fabiaoji, or Reddit r/AskAcademia — this is a low-volume pure-philosophy journal with essentially no query-time experiential footprint online.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — WebSearch for 'Metaphilosophy 小木虫 OR 投稿 經驗' returned 0 journal-specific results (only generic forum-description pages)
+- 小木虫 (Muchong, muchong.com) — web search for 'Metaphilosophy Muchong OR submission experience' (Chinese search terms, translated) returned 0 journal-specific results (only generic forum-description pages)
 - 知乎 zhihu.com — 0 Metaphilosophy-specific results across two queries
 - 發表易/fabiaoji — 0 results, search did not surface the site at all for this journal
 - Reddit r/AskAcademia — WebSearch for 'Metaphilosophy reddit AskAcademia submission review experience' returned 0 links

@@ -215,19 +215,19 @@ First-hand SciRev review (only 1 piece of concrete written feedback, n=2 on the 
 - https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/special-issue/10SFT35HPX9
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type (雙盲確認)**: 僅WebSearch摘要推論為single-anonymized，未能直接WebFetch ScienceDirect Guide for Authors原頁（403 Forbidden）逐字確認，未做二次交叉驗證
-- **experiential.desk_reject_pct**: SciRev(n=2)未提供桌拒率欄位數字；中文論壇(小木虫/知乎/發表吧)搜尋僅得聚合站(LetPub/學術之家)頁面，未找到桌拒率相關一手貼文
-- **cross_language: 小木虫muchong.com 直接貼文**: 多次搜尋僅回傳LetPub、學術之家、爱科学等聚合站頁面，未能定位到muchong.com論壇原生討論串，可能該刊在小木虫討論量極低或未被索引到
-- **cross_language: 知乎 直接回答**: 搜尋僅回傳同一批聚合站連結，未見zhihu.com上的具體回答或討論串
-- **cross_language: reddit r/AskAcademia**: WebSearch 0 results，未見任何reddit討論串提及本刊
-- **positioning.accepts_now 更完整近期文章標題樣本**: 受限於搜尋工具，僅取得1篇疑似非本刊(IAEME山寨同名刊)之AI文章與1個官方特刊頁面，未能系統性抽樣2024-2026年目錄核實真正接受的方法組合
+- **peer_review.type (double-blind confirmation)**: only inferred as single-anonymized from a web search summary; the original ScienceDirect Guide for Authors page could not be read (403 Forbidden) for verbatim confirmation, and no second cross-check was done
+- **experiential.desk_reject_pct**: SciRev (n=2) provides no desk rejection rate figure; Chinese forum searches (Muchong/Zhihu/Fabiaoba 發表吧) obtained only aggregator site (LetPub/Xueshu Zhijia 學術之家) pages, with no first-hand post on desk rejection rate found
+- **cross_language: direct posts on Muchong (小木虫) muchong.com**: repeated searches returned only aggregator site pages such as LetPub, Xueshu Zhijia (學術之家) and iikx (爱科学), and no native muchong.com forum thread could be located; possibly the journal is discussed very little on Muchong or is not indexed
+- **cross_language: direct answers on Zhihu (知乎)**: searches returned only the same batch of aggregator site links, with no specific answer or thread seen on zhihu.com
+- **cross_language: reddit r/AskAcademia**: web search 0 results, no reddit thread mentioning this journal seen
+- **positioning.accepts_now, a fuller sample of recent article titles**: limited by the search tool, only 1 AI article suspected not to be from this journal (another journal with the same name, from IAEME) and 1 official special issue page were obtained; the 2024-2026 tables of contents could not be systematically sampled to verify the mix of methods actually accepted
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org) - 一手作者評論: n=2 reviews, 有具體數字與1則質性抱怨，已採用
-- LetPub / 學術之家 / 爱科学 (中文聚合站，非muchong/zhihu原生貼文) - 提供審稿週期與接受率彙整數字，來源為站方統計非一手論壇發言，已採用但降低權重
-- 小木虫 muchong.com - 0 直接命中，未找到原生討論串
-- 知乎 zhihu.com - 0 直接命中，僅聚合站連結
-- 發表吧 fabiaoji - 未見於搜尋結果
+- SciRev (scirev.org) - first-hand author reviews: n=2 reviews, with specific figures and 1 qualitative complaint, used
+- LetPub / Xueshu Zhijia (學術之家) / iikx (爱科学) (Chinese aggregator sites, not native muchong/zhihu posts) - provide compiled review time and acceptance rate figures, sourced from site statistics rather than first-hand forum statements, used but with reduced weight
+- Muchong (小木虫) muchong.com - 0 direct hits, no native thread found
+- Zhihu (知乎) zhihu.com - 0 direct hits, only aggregator site links
+- Fabiaoba (發表吧) fabiaoji - not seen in search results
 - Reddit r/AskAcademia - 0 results
 
 ---

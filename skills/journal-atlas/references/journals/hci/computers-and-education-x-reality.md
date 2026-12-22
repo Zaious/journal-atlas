@@ -213,17 +213,17 @@
 - https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev.org 對此期刊無條目（scirev.org/journal/computers-education-x-reality/ 回傳404，站內查詢也無結果）；小木虫/知乎/Reddit r/AskAcademia 搜尋均未找到針對本刊（非母刊Computers & Education，是姊妹刊）的第一手投稿經驗討論。唯一找到的週數數字（DOAJ鏡像頁如 library.wur.nl 顯示『平均19週』，另一DOAJ快照顯示『31週』，兩者互相矛盾）屬期刊自報的DOAJ metadata，非審稿人/作者第一手經驗，且規則指定experiential層僅採SciRev與論壇來源，故不採用，欄位留空。
-- **experiential.desk_reject_pct**: 無SciRev條目、無小木虫/知乎/Reddit討論串提及本刊退稿率或桌拒率，查無任何第一手資料來源。
-- **experiential.acceptance_note**: 同上，查無作者發表本刊後的公開心得文（中英文皆無）。本刊2022年創刊，規模小，尚未形成足夠論壇討論量。
-- **experiential.reviewer_culture**: 無任何具體來源（forum帖、SciRev評論）描述審稿人風格/傾向，依規則不得憑空生成通用敘事，故留空。
-- **peer_review.type (confidence caveat)**: 「double anonymous」資訊來自DOAJ鏡像頁（library.wur.nl）而非Elsevier官方Guide for Authors原始頁（sciencedirect.com/.../guide-for-authors 直接fetch遭403 Forbidden無法驗證原文用詞），建議之後有機會時以官方頁面覆核措辭是否為'double-blind'或'single-blind'。
+- **experiential.review_time_months**: SciRev.org has no entry for this journal (scirev.org/journal/computers-education-x-reality/ returned 404, and on-site search also had no results); searches of Muchong (小木虫)/Zhihu (知乎)/Reddit r/AskAcademia found no first-hand submission experience discussion of this journal (not the parent journal Computers & Education; it is a sister journal). The only week figures found (DOAJ mirror pages such as library.wur.nl show 'average 19 weeks', another DOAJ snapshot shows '31 weeks', contradicting each other) are journal self-reported DOAJ metadata, not first-hand reviewer/author experience, and this atlas's sourcing rule is that the experiential layer takes only SciRev and forum sources, so they are not adopted and the field is left empty.
+- **experiential.desk_reject_pct**: no SciRev entry, no Muchong/Zhihu/Reddit thread mentioning this journal's rejection rate or desk rejection rate, no first-hand data source found at all.
+- **experiential.acceptance_note**: same as above, no public write-up by authors after publishing in this journal was found (in Chinese or English). The journal was founded in 2022, is small, and has not yet built up enough forum discussion.
+- **experiential.reviewer_culture**: no specific source (forum post, SciRev review) describes reviewer style/leanings; under this atlas's sourcing rule, a generic narrative must not be generated out of nothing, so it is left blank.
+- **peer_review.type (confidence caveat)**: the 'double anonymous' information comes from a DOAJ mirror page (library.wur.nl) rather than the original official Elsevier Guide for Authors page (direct fetch of sciencedirect.com/.../guide-for-authors got 403 Forbidden, so the original wording could not be verified); it is suggested to re-check on the official page when there is a chance whether the wording is 'double-blind' or 'single-blind'.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋『X Reality 投稿 审稿周期』與『journal.php X Reality』均查無本刊專屬討論串（僅查到其他不相關期刊點評頁），0 first-hand results
-- 知乎 zhihu — 搜尋『Computers Education X Reality 期刊 审稿』僅查到母刊(Computers & Education，中科院1區，不同ISSN)之影響因子/分區文章，與本刊(X Reality姊妹刊)本身審稿經驗無關，0 relevant results
-- Reddit r/AskAcademia — 搜尋『reddit AskAcademia Computers Education X Reality』僅查到期刊官方X(Twitter)帳號，0 forum discussion results
-- SciRev — scirev.org/journal/computers-education-x-reality/ 回傳404，站內亦無此刊條目，0 reviews on file
+- Muchong (小木虫) muchong.com — searches for 'X Reality submission review time' (in Chinese) and 'journal.php X Reality' both found no dedicated thread on this journal (only other unrelated journal review pages were found), 0 first-hand results
+- Zhihu (知乎) zhihu — the search 'Computers Education X Reality journal review' (partly in Chinese) found only impact factor/ranking tier articles on the parent journal (Computers & Education, Chinese Academy of Sciences zone 1, different ISSN), unrelated to review experience at this journal (the X Reality sister journal) itself, 0 relevant results
+- Reddit r/AskAcademia — the search 'reddit AskAcademia Computers Education X Reality' found only the journal's official X (Twitter) account, 0 forum discussion results
+- SciRev — scirev.org/journal/computers-education-x-reality/ returned 404, and there is no entry for this journal on the site either, 0 reviews on file
 
 ---
 

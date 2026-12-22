@@ -201,17 +201,17 @@
 - https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/wiley-ai-guidelines
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific)**: Wiley 官方頁面(onlinelibrary.wiley.com, wiley.com)對 WebFetch 一律回 402/403，無法讀取期刊專屬 AI 政策原文；僅能引用二手彙整站(Enago)描述的 Wiley 通用政策，非 Analytic Philosophy 專屬確認
-- **preprint.allowed**: 未能取得期刊 for-authors 頁面完整內容（402 錯誤），也無二手來源明確提及此刊的 preprint/green OA 政策
-- **peer_review.type exact (single vs double blind)**: 僅搜尋片段提到 'submissions should be prepared for blind review'，未能確認是 single-blind 或 double-blind
-- **experiential.desk_reject_pct**: SciRev 該刊頁面顯示 0 筆評論、'n/a'；APA Survey 頁未列 desk-reject 欄位
-- **experiential.reviewer_culture**: 小木虫、知乎、fabiaoji、Reddit r/AskAcademia 搜尋均無此刊專屬討論結果（見 cross_language_checked）
-- **positioning.framing_required**: 未找到任何近期 CFP 或編輯部聲明列出偏好框架/立場要求
+- **ai_policy (journal-specific)**: Wiley's official pages (onlinelibrary.wiley.com, wiley.com) always returned 402/403 to a direct page read, and the original text of a journal-specific AI policy could not be read; only Wiley's generic policy as described by a second-hand aggregator site (Enago) can be cited, with no confirmation specific to Analytic Philosophy
+- **preprint.allowed**: The full content of the journal's for-authors page could not be obtained (402 error), and no second-hand source explicitly mentions this journal's preprint/green OA policy
+- **peer_review.type exact (single vs double blind)**: Only a search fragment mentions 'submissions should be prepared for blind review'; whether it is single-blind or double-blind could not be confirmed
+- **experiential.desk_reject_pct**: The SciRev page for this journal shows 0 reviews and 'n/a'; the APA Survey page lists no desk-reject field
+- **experiential.reviewer_culture**: Searches of 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, and Reddit r/AskAcademia found no discussion specific to this journal (see cross_language_checked)
+- **positioning.framing_required**: No recent CFP or editorial office statement listing a preferred framework/stance requirement was found
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋 'Analytic Philosophy 期刊 投稿' 無專屬結果，僅返回論壇板塊本身
-- 知乎 zhihu.com — 同上搜尋無此刊專屬討論，僅返回一般小木虫/期刊點評站介紹文章
-- fabiaoji (發表記) — 搜尋未返回此刊專屬頁面或討論
+- 小木虫 (Muchong, muchong.com) — the search 'Analytic Philosophy journal submission' (Chinese search terms, translated) had no specific result and returned only the forum boards themselves
+- 知乎 (Zhihu, zhihu.com) — the same search showed no discussion specific to this journal, returning only general Muchong / journal review site introductory articles
+- fabiaoji (發表記) — the search returned no page or discussion specific to this journal
 - Reddit r/AskAcademia — 搜尋 'Analytic Philosophy journal review' 無結果 (0 results)
 
 ---

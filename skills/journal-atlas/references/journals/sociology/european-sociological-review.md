@@ -281,7 +281,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists, 35 reviews, figures quoted above (retrieved 2026-11-23).
 - LetPub: not obtained (see above).
-- 小木虫 (muchong) and 知乎 (zhihu): web search "European Sociological Review 投稿 审稿周期 经验 小木虫 知乎" returned no muchong or zhihu thread about this journal (0 first-hand reports); results were SciRev, aggregator and publisher-support pages.
+- 小木虫 (muchong) and 知乎 (zhihu): web search "European Sociological Review submission review cycle experience Muchong Zhihu" (in Chinese) returned no muchong or zhihu thread about this journal (0 first-hand reports); results were SciRev, aggregator and publisher-support pages.
 - fabiaoji: not checked directly.
 - Reddit: web search "reddit European Sociological Review submission experience desk reject reviewers time" returned no Reddit thread (0 results); results were SciRev pages for this and other journals and general papers on desk rejection.
 

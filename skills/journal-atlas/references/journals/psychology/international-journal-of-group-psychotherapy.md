@@ -215,18 +215,18 @@
 - https://www.tandfonline.com/journals/ujgp20
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: tandfonline 期刊 about 頁與 research.com 頁皆回傳 403 無法直接抓取核實；WebSearch 摘要聲稱「double blind」但無法追溯到可驗證的具體頁面內容，信心不足，故留白而非採信間接摘要
-- **experiential.review_time_months**: SciRev 該刊頁面 0 筆審稿回報，Duration first review round 顯示 n/a
-- **experiential.desk_reject_pct**: SciRev 顯示 n/a，且中文/英文論壇（小木蟲、知乎、Reddit AskAcademia）均無討論串
-- **experiential.acceptance_note**: 無任何一手來源（SciRev、論壇）提及本刊接受意見或編輯回饋模式
-- **experiential.reviewer_culture**: 無具體來源可佐證審稿人文化描述，依規則不可捏造通用敘事
-- **ai_policy.gate/leniency**: 僅能引用 Taylor & Francis 集團層級 AI 政策，本刊專屬 Instructions for Authors 頁面（可能加嚴或補充）因 403 無法核實，故標記為推定值
-- **preprint.allowed**: 僅為集團政策推定，未見本刊專屬頁面重申或加註限制
+- **peer_review.type**: The tandfonline journal about page and the research.com page both returned 403 and could not be fetched directly to verify; a web search summary claims 'double blind' but it cannot be traced to verifiable content on a specific page, confidence is insufficient, so left blank rather than accepting an indirect summary
+- **experiential.review_time_months**: The journal's SciRev page has 0 review reports; Duration first review round shows n/a
+- **experiential.desk_reject_pct**: SciRev shows n/a, and neither Chinese nor English forums (小木蟲 (Muchong), 知乎 (Zhihu), Reddit AskAcademia) have a thread
+- **experiential.acceptance_note**: No first-hand source (SciRev, forums) mentions this journal's pattern of acceptance comments or editorial feedback
+- **experiential.reviewer_culture**: No concrete source supports a description of reviewer culture; under this atlas's sourcing rule a generic narrative must not be made up
+- **ai_policy.gate/leniency**: Only the Taylor & Francis group-level AI policy can be cited; the journal's own Instructions for Authors page (which may tighten or supplement it) could not be verified because of 403, so it is marked as a presumed value
+- **preprint.allowed**: Only presumed from group policy; no journal-specific page restating it or adding restrictions was seen
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com：站內搜尋與 WebSearch 均未找到針對本刊的專屬討論串，0 results
-- 知乎 zhihu.com：搜尋「International Journal of Group Psychotherapy 審稿」無專屬討論結果，0 results
-- SciRev：期刊頁面存在但顯示 'No reviews have yet been submitted for this journal'，審稿時長/退稿率/接受率欄位皆為 n/a，0 reviews
+- 小木蟲 (Muchong) muchong.com: neither on-site search nor web search found a thread dedicated to this journal, 0 results
+- 知乎 (Zhihu) zhihu.com: the search "International Journal of Group Psychotherapy review" had no dedicated discussion results, 0 results
+- SciRev: the journal page exists but shows 'No reviews have yet been submitted for this journal'; review duration/rejection rate/acceptance rate fields are all n/a, 0 reviews
 - Reddit r/AskAcademia：site:reddit.com 搜尋無相關討論串，0 results
 
 ---

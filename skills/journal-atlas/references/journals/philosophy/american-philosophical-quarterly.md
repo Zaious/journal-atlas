@@ -195,20 +195,20 @@
 
 **Sources cited across this entry:**
 - https://apasurvey.philx.org/journals/46 (APA Journal Survey Project, n=155 較大樣本統計)
-- https://scirev.org/journal/american-philosophical-quarterly/ (n=1 review, SciRev 平台數據與匿名評論摘要)
+- https://scirev.org/journal/american-philosophical-quarterly/ (n=1 review, SciRev platform data and anonymous comment summary)
 - https://www.press.uillinois.edu/journals/?id=apq (aims & scope)
 - https://www.press.uillinois.edu/journals/?id=apq&tab=Submissions
-- https://www.press.uillinois.edu/wordpress/call-for-papers-special-issues-of-american-philosophy-quarterly-on-ai/ (2023 CFP，截止日已過，僅作近年定位參考)
+- https://www.press.uillinois.edu/wordpress/call-for-papers-special-issues-of-american-philosophy-quarterly-on-ai/ (2023 CFP, deadline passed, used only as a reference for recent positioning)
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev 僅 1 筆評論、APA Survey 未拆分「桌拒」與「送外審後拒絕」，兩來源皆未提供明確的 desk-reject 百分比。
-- **experiential.reviewer_culture**: 跨語言查核（小木虫 muchong.com、fabiaoji、知乎、Reddit r/AskAcademia）均未找到針對 APQ 本刊（非同名天主教哲學季刊 American Catholic Philosophical Quarterly）的第一手審稿文化討論，故不編造敘事。
+- **experiential.desk_reject_pct**: SciRev has only 1 review, and the APA Survey does not separate 'desk rejection' from 'rejection after external review'; neither source provides an explicit desk-reject percentage.
+- **experiential.reviewer_culture**: Cross-language checks (小木虫 (Muchong, muchong.com), fabiaoji, 知乎 (Zhihu), Reddit r/AskAcademia) found no first-hand discussion of review culture for APQ itself (as distinct from the similarly named Catholic philosophy quarterly American Catholic Philosophical Quarterly), so no narrative is invented.
 
 **Cross-language checks performed (mandatory per methodology):**
-- muchong.com（小木虫）：站內搜尋 'American Philosophical Quarterly' 0 相關結果（搜尋引擎僅回傳無關頁面）
-- fabiaoji.com（發表記）：搜尋結果僅命中同名但不相關的《世界哲學》條目，無 APQ 專頁討論
-- zhihu.com（知乎）：僅找到一則 1970s 年代文獻引用（Van Fraassen 論文出處提及），另有一則命中對象實為《American Catholic Philosophical Quarterly》（不同刊物，ISSN 不同，未採用）
-- reddit.com r/AskAcademia：關鍵字搜尋 0 相關討論串
+- muchong.com (小木虫): on-site search for 'American Philosophical Quarterly' 0 relevant results (the search engine returned only irrelevant pages)
+- fabiaoji.com (發表記): the search results matched only an entry with a similar name but unrelated, "World Philosophy" (a Chinese title, translated), with no dedicated APQ page or discussion
+- zhihu.com (知乎): found only one 1970s literature citation (a mention of the source of a Van Fraassen paper); another hit actually referred to "American Catholic Philosophical Quarterly" (a different publication with a different ISSN, not used)
+- reddit.com r/AskAcademia: keyword search, 0 related threads
 
 ---
 

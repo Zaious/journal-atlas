@@ -260,7 +260,7 @@ Counts of articles mentioning each topic in titles/abstracts, 515 articles 2021-
 - OpenAlex `works` keyword counts: the free daily budget was exhausted (HTTP 429, retry after about 26,800 s), so the Crossref route above replaced them; abstracts were deposited for 409 of 515 articles, so counts are lower bounds.
 
 **Cross-language and forum checks performed (2026-11-23):**
-- 小木虫 / 知乎 / LetPub: one Chinese-language web search for "Journal of Philosophy of Education 投稿 经验 审稿周期" returned only aggregator pages (e.g. Editage), 0 first-hand posts. An earlier pass also recorded 0 results on 小木虫 and fabiaoji.
+- 小木虫 (Muchong) / 知乎 (Zhihu) / LetPub: one Chinese-language web search for "Journal of Philosophy of Education submission experience review time" (Chinese search terms, translated) returned only aggregator pages (e.g. Editage), 0 first-hand posts. An earlier pass also recorded 0 results on 小木虫 (Muchong) and fabiaoji.
 - Editage's aggregator page gives a 14-month "time to publish"; it is a third-party figure, secondary and unverified, and is not used above.
 - Reddit / social media: one search for desk-reject or reviewer-comment reports returned 0 posts about this journal.
 - SciRev: 1 review.

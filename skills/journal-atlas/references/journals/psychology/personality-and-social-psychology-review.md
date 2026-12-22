@@ -215,7 +215,7 @@
 
 **Sources cited in this pass:**
 - http://letpub.com.cn/index.php?journalid=11462&page=journalapp&view=detail (Chinese-author example article title, 2025)
-- http://letpub.com.cn/index.php?journalid=11462&page=journalapp&view=detail — 审稿周期/录用比例 fields present but empty ('网友分享经验' placeholder, no submissions populated).
+- http://letpub.com.cn/index.php?journalid=11462&page=journalapp&view=detail — review time/acceptance ratio fields present but empty ('user-shared experience' placeholder, no submissions populated).
 - https://journals.sagepub.com/author-instructions/PSR
 - https://journals.sagepub.com/home/psr (aims and scope)
 - https://scirev.org/journal/personality-and-social-psychology-review/ — only 1 data point on record: an immediate-rejection decision reported at 6 days, with one free-text comment 'Very courteous and helpful editor. 10/10 would submit again to this journal.' No data for full review-round duration, desk-reject %, or acceptance rate.

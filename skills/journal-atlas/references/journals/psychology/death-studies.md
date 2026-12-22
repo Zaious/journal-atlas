@@ -225,7 +225,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com -- 0 results found via targeted search (site:muchong.com "Death Studies" and general Chinese-language queries); no accessible forum threads discussing this journal specifically
 - 知乎 zhihu.com -- 0 first-hand experience posts found; only tangential mentions in aggregator list-articles (e.g. an SSCI psychology-journal roundup zhuanlan.zhihu.com/p/565115337) with no reviewer-culture or review-time detail
-- fabiaoji-type Chinese submission-advice sites (sfabiao.com, LetPub letpub.com.cn, peipusci.com) -- found aggregate/paid-service pages, not first-hand peer accounts. LetPub shows a crowd score (5.2/10 overall from 50 raters; speed 7.0/10, reputation 6.3/10, influence 3.9/10) but explicitly '同领域作者分享投稿经验：共0条' (0 written submission-experience entries). peipusci.com repeats the same official '58-day review cycle' figure with no independent first-hand account -- appears to be marketing content for a paid manuscript-service, treated as low-trust/no new signal.
+- fabiaoji-type Chinese submission-advice sites (sfabiao.com, LetPub letpub.com.cn, peipusci.com) -- found aggregate/paid-service pages, not first-hand peer accounts. LetPub shows a crowd score (5.2/10 overall from 50 raters; speed 7.0/10, reputation 6.3/10, influence 3.9/10) but explicitly 'submission experience shared by authors in the same field: 0 entries' (0 written submission-experience entries). peipusci.com repeats the same official '58-day review cycle' figure with no independent first-hand account -- appears to be marketing content for a paid manuscript-service, treated as low-trust/no new signal.
 - Reddit r/AskAcademia -- 0 results found for Death Studies-specific submission/review discussion
 
 ---

@@ -192,11 +192,11 @@
 - https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 對此刊物無任何評論條目（google site:scirev.org 查詢 0 結果）；小木虫、知乎、Reddit r/AskAcademia 皆查無此刊物專屬討論串。僅有出版社自述的『同行評審階段約 4-6 週』一句話，屬政策聲明非投稿人經驗，且未涵蓋從投稿到決定的總時長，故列為 null 而非填入此數字。
-- **experiential.desk_reject_pct**: 查無任何公開來源（SciRev 無條目、跨語言論壇皆 0 結果）提及此刊物的桌拒率，未見官方公告數字，故留白避免捏造。
-- **experiential.acceptance_note**: 無任何投稿人第一手經驗分享（各論壇 0 結果），無法產出真實的『接受傾向』敘述。
-- **experiential.reviewer_culture**: 規則明確要求審稿人文化須有具體來源佐證，此刊物在小木虫/知乎/Reddit 均查無討論串，無法產出任何主觀敘述，寧可留白。
-- **positioning.framing_required (CFP)**: 未在官網或搜尋中找到近期(2024-2026)特刊徵稿(CFP)，故此欄僅基於目錄實證推論，未涵蓋任何徵稿導向的框架要求。
+- **experiential.review_time_months**: SciRev has no review entry at all for this publication (the google query site:scirev.org gave 0 results); no thread specific to this publication was found on 小木虫 (Muchong), 知乎 (Zhihu), or Reddit r/AskAcademia. There is only the publisher's own one-line statement that the 'peer review stage takes about 4-6 weeks', which is a policy statement rather than submitter experience and does not cover the total time from submission to decision, so null is recorded instead of this figure.
+- **experiential.desk_reject_pct**: No public source (no SciRev entry, 0 results on all cross-language forums) mentions this publication's desk rejection rate, and no officially announced figure was seen, so it is left blank to avoid fabrication.
+- **experiential.acceptance_note**: There is no first-hand submitter experience sharing (0 results on every forum), so no genuine account of 'acceptance leaning' can be produced.
+- **experiential.reviewer_culture**: The rules explicitly require reviewer culture to be supported by a specific source; no thread on this publication was found on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit, so no subjective statement can be produced, and it is preferable to leave it blank.
+- **positioning.framing_required (CFP)**: No recent (2024-2026) special issue call (CFP) was found on the official site or by searching, so this field is based only on empirical inference from the tables of contents and does not cover any call-driven framing requirement.
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com — 0 results (WebSearch "Nietzsche-Studien 投稿 小木虫" returned no forum threads about this journal, only unrelated app/ISSN listings)

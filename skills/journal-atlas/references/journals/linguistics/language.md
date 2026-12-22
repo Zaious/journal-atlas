@@ -293,7 +293,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page and reviews page exist, 5 reviews (figures used above); the page links the Linguistic Society journal site, which confirms it is this journal.
 - LetPub: journal page exists (https://www.letpub.com/journal-selector/journal/11749), 0 reviews, no review-speed or competitiveness value shown.
-- 小木虫 (muchong) and 知乎 (zhihu): web searches "Language 语言学期刊 LSA Language journal 投稿 审稿周期 经验 小木虫 OR 知乎" and "LANGUAGE 美国语言学会 期刊 0097-8507 投稿 经验 审稿 周期" returned no muchong or zhihu thread about this journal (one Chinese database page and the journal's own old pages only).
+- 小木虫 (Muchong) and 知乎 (Zhihu): web searches "Language linguistics journal LSA Language journal submission review time experience Muchong OR Zhihu" and "LANGUAGE Linguistic Society of America journal 0097-8507 submission experience review cycle" (Chinese terms in these searches translated) returned no muchong or zhihu thread about this journal (one Chinese database page and the journal's own old pages only).
 - fabiaoji: not reached by the web searches; not checked directly.
 - Reddit: web search for the journal name with "reddit", "submission", "review time", "reject" returned no Reddit thread.
 

@@ -187,26 +187,26 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- WebSearch: Kant-Studien Volume 116 (2025) issue listing — 4 issues in 2025 (Feb/May/Sep/Nov)，例如 'The Value of Mere Willing: Revisiting Kant's Argument for the Formula of the End in Itself' (Tom Bailey)，C.C.E. Schmid 對康德道德哲學詮釋之文章
+- web search: Kant-Studien Volume 116 (2025) issue listing — 4 issues in 2025 (Feb/May/Sep/Nov), for example 'The Value of Mere Willing: Revisiting Kant's Argument for the Formula of the End in Itself' (Tom Bailey), and an article by C.C.E. Schmid on the interpretation of Kant's moral philosophy
 - https://en.wikipedia.org/wiki/Kant-Studien
 - https://www.degruyterbrill.com/journal/key/kant/html (aims & scope, via WebFetch 摘要)
 - https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: De Gruyter 通用頁面說明有編輯初審（含抄襲檢查）與外審流程，但未指明 Kant-Studien 是單盲或雙盲；期刊官網頁面因 405 錯誤無法直接抓取確認。
-- **preprint.allowed**: 找到一篇 PhilArchive 上標示『Forthcoming in Kant-Studien (2025)』的預印本草稿，顯示該刊實務上不禁止作者張貼預印本，但未找到期刊或出版社明文的 Kant-Studien 專屬預印本政策聲明，故不作為確定事實填入，僅存此旁證。SHERPA/RoMEO 查詢未能取得該刊條目內容。
+- **peer_review.type**: De Gruyter's generic page describes an initial editorial check (including plagiarism checking) and an external review process, but does not specify whether Kant-Studien is single-blind or double-blind; the journal's own page could not be fetched directly to confirm because of a 405 error.
+- **preprint.allowed**: A preprint draft on PhilArchive marked 'Forthcoming in Kant-Studien (2025)' was found, showing that in practice the journal does not forbid authors from posting preprints, but no written Kant-Studien-specific preprint policy statement from the journal or publisher was found, so it is not entered as established fact and is only kept as circumstantial evidence. The SHERPA/RoMEO query did not obtain the content of this journal's entry.
 - **experiential.review_time_months**: SciRev 上 Kant-Studien 條目存在但『No reviews have yet been submitted for this journal』，0 筆評論。
-- **experiential.desk_reject_pct**: 同上，SciRev 無資料；未搜到任何論壇討論。
+- **experiential.desk_reject_pct**: As above, SciRev has no data; no forum discussion was found.
 - **experiential.acceptance_note**: 同上，無首手資料來源。
-- **experiential.reviewer_culture**: 跨語言查核（知乎、小木虫、Reddit r/AskAcademia）均無 Kant-Studien 相關討論結果，見 cross_language_checked。
-- **ai_policy scope**: 僅有 De Gruyter 出版社層級政策，未見期刊層級加註或例外，故 gate 標記為 conditional（依出版社規則須揭露）但期刊專屬性未證實，overall signal_quality 因此壓低。
+- **experiential.reviewer_culture**: Cross-language checks (知乎 (Zhihu), 小木虫 (Muchong), Reddit r/AskAcademia) all gave no Kant-Studien-related discussion; see cross_language_checked.
+- **ai_policy scope**: There is only the De Gruyter publisher-level policy, with no journal-level note or exception seen, so gate is marked conditional (disclosure required under publisher rules), but journal specificity is unconfirmed and overall signal_quality is lowered accordingly.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 知乎 (zhihu.com) — 搜尋 'Kant-Studien 期刊 投稿' 無相關實質討論結果，僅一般學術資源頁
-- 小木虫 muchong.com — 搜尋 'Kant-Studien 小木虫 投稿 审稿' 無該刊專屬討論串，0 results
-- fabiaoji — 未執行專門查詢（該平台主要涵蓋中文/理工科刊物，德文康德哲學期刊命中率預期極低，且前述中文搜尋已顯示零覆蓋）
+- 知乎 (zhihu.com) — the search 'Kant-Studien journal submission' (Chinese search terms, translated) gave no relevant substantive discussion, only general academic resource pages
+- 小木虫 (Muchong, muchong.com) — the search 'Kant-Studien Muchong submission review' (Chinese search terms, translated) found no thread specific to this journal, 0 results
+- fabiaoji — no dedicated query was run (the platform mainly covers Chinese / science and engineering publications, the expected hit rate for a German journal of Kant philosophy is very low, and the preceding Chinese searches already showed zero coverage)
 - Reddit r/AskAcademia — 搜尋 'Kant-Studien reddit AskAcademia submission experience review' 回傳 0 links，無討論
-- SciRev.org — 期刊條目存在 (scirev.org/journal/kant-studien/) 但顯示 'No reviews have yet been submitted for this journal'，所有量化欄位為 n/a
+- SciRev.org — the journal entry exists (scirev.org/journal/kant-studien/) but shows 'No reviews have yet been submitted for this journal', with all quantitative fields n/a
 
 ---
 

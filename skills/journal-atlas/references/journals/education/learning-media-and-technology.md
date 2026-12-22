@@ -272,7 +272,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): page exists, no reviews displayed.
 - LetPub: not checked for this journal.
-- 小木虫 / 知乎 (Chinese): one web search ("Learning, Media and Technology 期刊 投稿 审稿 周期 经验 小木虫 知乎") returned only publisher pages, no thread on either site.
+- Muchong (小木虫) / Zhihu (知乎) (Chinese): one web search ("Learning, Media and Technology journal submission review time experience Muchong Zhihu", partly in Chinese) returned only publisher pages, no thread on either site.
 - fabiaoji: not checked directly.
 - Reddit / forums: one web search with "reddit", "submission experience", "desk reject", "review time" returned only publisher pages.
 

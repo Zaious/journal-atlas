@@ -207,11 +207,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Elsevier 出版社通用 AI 政策(適用於 Trends in Cognitive Sciences,未見期刊專屬版本)。允許作者用生成式 AI 輔助語言潤飾、文獻整理、可讀性改善,但不得直接產出正文而未經實質修改,不得用 AI 生成/修改圖像(研究方法論紀錄除外),AI 不得列名作者。投稿時須揭露使用的工具名稱與用途(聲明置於正文末、參考文獻前)。基礎文法/拼字檢查免揭露。TiCS 本身另有一篇 2024 年發表的評論文章'Towards an AI policy framework in scholarly publishing'(cell.com/trends/cognitive-sciences/abstract/S1364-6613(23)00288-7)討論 AI 政策框架,但那是內容文章而非期刊自身投稿規範,故不採用其文字作為政策依據。
+**AI-research finding (policy):** This is Elsevier's publisher-wide AI policy (applicable to Trends in Cognitive Sciences; no journal-specific version was seen). Authors may use generative AI to assist with language polishing, organizing literature and improving readability, but must not use its direct output as body text without substantial revision, must not use AI to generate/modify images (except as records of research methodology), and AI must not be listed as an author. The name of the tool used and its purpose must be disclosed at submission (statement placed at the end of the text, before the references). Basic grammar/spelling checks need no disclosure. TiCS itself also has a commentary article published in 2024, 'Towards an AI policy framework in scholarly publishing' (cell.com/trends/cognitive-sciences/abstract/S1364-6613(23)00288-7), discussing an AI policy framework, but that is a content article rather than the journal's own submission rules, so its wording is not used as a basis for the policy.
 
-**AI-research finding (positioning — what the journal accepts now):** TiCS 是月刊回顧型期刊(review journal),核心稿件『多為編輯邀稿』(约稿),涵蓋認知科學跨學科主題:心理學、神經科學、語言學、哲學、AI、電腦科學。
+**AI-research finding (positioning — what the journal accepts now):** TiCS is a monthly review journal; its core articles are 'mostly invited by the editors' (commissioned), covering interdisciplinary cognitive science topics: psychology, neuroscience, linguistics, philosophy, AI and computer science.
 
-**AI-research finding (experiential):** 多筆中文來源(科研通/LetPub/小木虫)一致指出『多是約稿』,即多數正式發表文章來自編輯主動邀稿而非公開自由投稿,故傳統『接受率』統計對此期刊意義有限;未找到量化的桌拒(desk-reject)百分比。 
+**AI-research finding (experiential):** Several Chinese sources (Keyantong 科研通/LetPub/Muchong 小木虫) agree that articles are 'mostly commissioned', that is, most formally published articles come from editors' invitations rather than open unsolicited submission, so traditional 'acceptance rate' statistics have limited meaning for this journal; no quantified desk rejection (desk-reject) percentage was found.
 
 **Sources cited in this pass:**
 - https://scirev.org/journal/trends-in-cognitive-sciences/
@@ -223,17 +223,17 @@
 - https://zhuanlan.zhihu.com/p/572652434
 
 **Fields no evidence was found for:**
-- **peer_review.type**: 無法確認是單盲或雙盲;cell.com/trends/cognitive-sciences/authors 頁面WebFetch回傳403無法直接讀取原文審稿類型聲明,WebSearch摘要僅提及『stringent peer review』字樣,未指明盲審類型,不足以下定論
-- **experiential.reviewer_culture**: 所有中文/英文來源(科研通、LetPub、知乎、Reddit)均未提供具體審稿人態度/文化的第一手敘述,僅有審稿週期數字,故不編造審稿文化描述
-- **experiential.desk_reject_pct**: SciRev僅2筆評論且未列出桌拒率;中文論壇來源(科研通/LetPub/知乎)均未提及桌拒百分比
-- **preprint.allowed (投稿前掛preprint是否被接受)**: cell.com/trends/cognitive-sciences/authors 原頁403無法直接讀取完整preprint政策條文,僅WebSearch摘要取得『preprint可作參考文獻』片段,未取得『投稿前掛preprint是否影響審稿資格』的明確陳述
+- **peer_review.type**: it cannot be confirmed whether it is single-blind or double-blind; direct page read on the cell.com/trends/cognitive-sciences/authors page returned 403, so the original statement of review type could not be read directly, and the web search summary only mentions the words 'stringent peer review' without stating the blinding type, which is not enough for a conclusion
+- **experiential.reviewer_culture**: none of the Chinese or English sources (Keyantong, LetPub, Zhihu, Reddit) provided a specific first-hand account of reviewer attitude/culture, only review time figures, so no description of review culture is made up
+- **experiential.desk_reject_pct**: SciRev has only 2 reviews and lists no desk rejection rate; none of the Chinese forum sources (Keyantong/LetPub/Zhihu) mentions a desk rejection percentage
+- **preprint.allowed (whether posting a preprint before submission is accepted)**: the original cell.com/trends/cognitive-sciences/authors page returned 403, so the full preprint policy clause could not be read directly; only the fragment 'preprints may be used as references' was obtained from a web search summary, and no explicit statement on 'whether posting a preprint before submission affects eligibility for review' was obtained
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 未直接搜到小木虫論壇原生討論串(搜尋結果導向科研通/LetPub/知乎等其他中文平台,視為同層級中文社群來源替代)
-- 科研通 ablesci.com — 有結果:審稿速度『較慢,6-12週』、『多是約稿』
-- LetPub — 有結果:速度評分7.0/10,綜合評分9.3/10,審稿週期6-12週,聲譽10.0
-- 知乎 zhihu — 有結果(zhuanlan.zhihu.com/p/572652434):期刊介紹+審稿速度6-12週+多為邀稿,無具體審稿人風格描述
-- Reddit r/AskAcademia — 0 results,未找到任何相關討論串
+- Muchong (小木虫) muchong.com — no native Muchong forum thread was found directly by search (search results led to other Chinese platforms such as Keyantong/LetPub/Zhihu, treated as substitute Chinese community sources at the same level)
+- Keyantong (科研通) ablesci.com — has results: review speed 'fairly slow, 6-12 weeks', 'mostly commissioned'
+- LetPub — has results: speed rating 7.0/10, overall rating 9.3/10, review time 6-12 weeks, reputation 10.0
+- Zhihu (知乎) zhihu — has results (zhuanlan.zhihu.com/p/572652434): journal introduction + review speed 6-12 weeks + mostly invited, with no specific description of reviewer style
+- Reddit r/AskAcademia — 0 results, no related thread was found
 
 ---
 

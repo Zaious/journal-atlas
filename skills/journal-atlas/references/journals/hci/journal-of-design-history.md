@@ -193,9 +193,9 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此頁面為 Oxford University Press 出版社層級的通用 AI 政策(非 JDH 期刊專屬頁面;嘗試存取 https://academic.oup.com/jdh/pages/ai-policy 得到 404,故 JDH 本身未見獨立 AI 政策頁)。OUP 政策要點(轉述,非逐字):生成式 AI 不得列為作者;不得用於執行「主要著者責任」(如產生論點、科學洞見、撰寫分析或下結論);若在投稿中使用生成式 AI,須在 cover letter 及正文 Methods/Acknowledgements 註明使用地點、工具、版本、使用方式與驗證步驟;AI 生成內容需經 OUP 書面許可,必要時須以人工內容替換;作者對內容準確性與原創性負全責。因為找不到 JDH 專屬版本,評級保守(2/5=偏嚴,需揭露且需許可),signal_quality 偏低因為是出版社通用政策而非期刊專屬確認。
+**AI-research finding (policy):** This page is Oxford University Press's generic publisher-level AI policy (not a page specific to JDH; an attempt to access https://academic.oup.com/jdh/pages/ai-policy got a 404, so no separate AI policy page was found for JDH itself). Main points of the OUP policy (paraphrased, not verbatim): generative AI must not be listed as an author; it must not be used to carry out "primary authorial responsibilities" (such as producing arguments or scientific insights, writing analysis, or drawing conclusions); if generative AI is used in a submission, the cover letter and the Methods/Acknowledgements in the main text must state where it was used, the tool, the version, how it was used, and the verification steps; AI-generated content requires OUP's written permission and, where necessary, must be replaced with human-written content; authors bear full responsibility for the accuracy and originality of the content. Because no JDH-specific version could be found, the rating is conservative (2/5 = on the strict side, disclosure required and permission required), and signal_quality is low because this is a publisher-wide policy rather than a journal-specific confirmation.
 
-**AI-research finding (positioning — what the journal accepts now):** 2026年6月出刊(Vol.39 Issue 2)含「Design History and Digital Material Culture」專題,以及跨地域研究(中國平面設計史、阿根廷設計檔案實踐)。近期 CFP 主題包括 2024年10月發布的「Designing for Disability Futures」特刊徵稿(SAH 轉載,原始頁面 403 無法直接讀取全文)。2026年3月25日起徵求 Virtual Special Issue(VSI)提案。期刊另設 Explorations 欄目,鼓勵實驗性、反思性、詩意或跨學科的另類學術書寫形式。
+**AI-research finding (positioning — what the journal accepts now):** The issue published in June 2026 (Vol.39 Issue 2) includes the themed section "Design History and Digital Material Culture", as well as cross-regional studies (history of Chinese graphic design, design archive practice in Argentina). Recent CFP themes include the call for the special issue "Designing for Disability Futures" released in October 2024 (reposted by SAH; the original page returned 403 and the full text could not be read directly). Proposals for a Virtual Special Issue (VSI) have been invited since March 25, 2026. The journal also has an Explorations section, which encourages experimental, reflective, poetic, or interdisciplinary alternative forms of academic writing.
 
 **AI-research finding (experiential):** *(not researched)* 
 
@@ -208,18 +208,18 @@
 - https://www.sah.org/jobs-opportunities/opportunities/recent-opportunities/2024/10/04/default-calendar/call-for-papers-journal-of-design-history-designing-for-disability-futures
 
 **Fields no evidence was found for:**
-- **experiential.review_time_months**: SciRev 該期刊頁面顯示 'Duration first review round'、'Tot. handling time acc. manuscripts'、'Average number of review rounds' 全為 n/a;查無其他第一手投稿者資料。
-- **experiential.desk_reject_pct**: SciRev 該期刊 '% immediately rejected last year' 顯示 n/a,無公開數據。
-- **experiential.acceptance_note**: SciRev 頁面明確標示 'No reviews have yet been submitted for this journal',無任何投稿者評論可引用。
-- **experiential.reviewer_culture**: 小木虫、知乎、fabiaoji、Reddit r/AskAcademia 搜尋均未找到針對本刊的第一手審稿文化討論;僅有一篇知乎文章列出設計類期刊清單但未含具體審稿經驗描述,故不採用作為主觀評語依據。
-- **ai_policy (journal-specific page)**: https://academic.oup.com/jdh/pages/ai-policy 回傳 404,JDH 未見期刊專屬 AI 政策頁,僅能引用 OUP 出版社層級通用政策,可能與期刊實際執行細節有出入。
-- **positioning special-issue CFP full text**: SAH 轉載的 'Designing for Disability Futures' CFP 原始連結回傳 403 Forbidden,僅能得知徵稿標題,無法讀取徵稿範圍/方法細節全文。
+- **experiential.review_time_months**: The SciRev page for this journal shows 'Duration first review round', 'Tot. handling time acc. manuscripts', and 'Average number of review rounds' all as n/a; no other first-hand submitter data was found.
+- **experiential.desk_reject_pct**: SciRev's '% immediately rejected last year' for this journal shows n/a; no public data.
+- **experiential.acceptance_note**: The SciRev page explicitly states 'No reviews have yet been submitted for this journal'; there are no submitter comments to cite.
+- **experiential.reviewer_culture**: Searches of 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, and Reddit r/AskAcademia found no first-hand discussion of review culture for this journal; there is only one Zhihu article listing design journals, without any description of specific review experience, so it is not used as a basis for subjective assessment.
+- **ai_policy (journal-specific page)**: https://academic.oup.com/jdh/pages/ai-policy returns 404; no journal-specific AI policy page was found for JDH, so only the OUP publisher-wide policy can be cited, which may differ from the journal's actual practice.
+- **positioning special-issue CFP full text**: The original link to the 'Designing for Disability Futures' CFP reposted by SAH returns 403 Forbidden; only the title of the call is known, and the full details of its scope/methods could not be read.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 搜尋「Journal of Design History 小木虫」未見期刊專屬討論串,僅有站台首頁與無關期刊點評結果 (0 relevant results)
-- 知乎 zhihu.com — 找到一篇列出設計類期刊清單的文章提及本刊名稱,但無審稿時間/desk reject/審稿文化等第一手經驗描述 (0 usable experiential results)
-- fabiaoji — 搜尋未返回任何與本刊相關結果 (0 results)
-- Reddit r/AskAcademia — 站內搜尋與 site:reddit.com 搜尋均無相關討論串 (0 results)
+- 小木虫 (Muchong, muchong.com) — a search for "Journal of Design History Muchong" (Chinese search terms, translated) found no journal-specific thread, only the site's home page and review results for unrelated journals (0 relevant results)
+- 知乎 (Zhihu, zhihu.com) — found one article listing design journals that mentions this journal's name, but with no first-hand description of review time / desk reject / review culture (0 usable experiential results)
+- fabiaoji — the search returned no results related to this journal (0 results)
+- Reddit r/AskAcademia — neither the on-site search nor the site:reddit.com search found a related thread (0 results)
 
 ---
 

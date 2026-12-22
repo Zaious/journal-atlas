@@ -271,7 +271,7 @@ Counts of articles mentioning each topic in titles/abstracts, 88 records with ab
 
 **Cross-language and forum checks performed (2026-11-23):**
 - SciRev: page exists, 0 reviews.
-- 小木虫 / 知乎: one Chinese-language search ("Continental Philosophy Review 投稿 审稿 周期 经验 小木虫 知乎") returned journal pages, a Chinese journal-information site and a LetPub selector page, 0 first-hand posts. An earlier pass also recorded 0 results on 小木虫, 知乎 and fabiaoji. The LetPub journal-selector page (https://www.letpub.com/journal-selector/journal/15817) appeared in results but was not read.
+- 小木虫 (Muchong) / 知乎 (Zhihu): one Chinese-language search ("Continental Philosophy Review submission review cycle experience Muchong Zhihu" (Chinese search terms, translated)) returned journal pages, a Chinese journal-information site and a LetPub selector page, 0 first-hand posts. An earlier pass also recorded 0 results on 小木虫 (Muchong), 知乎 (Zhihu) and fabiaoji. The LetPub journal-selector page (https://www.letpub.com/journal-selector/journal/15817) appeared in results but was not read.
 - Reddit / philosophy forums: one English search (Reddit, Daily Nous, philosophy job-market sites) returned 0 posts about this journal; a Duotrope submission-report page exists for it (https://duotrope.com/account/report-submission.aspx?id=18503) but is a login form, so no data.
 - Researcher.life aggregator figures on time to publication were seen only as a search-result summary: secondary, unverified, not used above.
 - APA Journal Survey Project: 18 initial verdicts, 2 dated 2023 or later.

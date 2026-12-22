@@ -191,25 +191,25 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- Reddit r/AskAcademia — WebSearch與site:reddit.com查詢均無相關討論串
+- Reddit r/AskAcademia — neither web search nor site:reddit.com queries found a related thread
 - https://web.archive.org/web/20261122025749/https://aslonline.org/journals/the-journal-of-symbolic-logic/ (aims & scope)
-- https://muchong.com/bbs/journal.php?view=detail&jid=5232 — 僅一則2012年連結至維基百科的貼文，無審稿經驗分享
-- https://scirev.org/journal/journal-of-symbolic-logic/ — 0則使用者評論，所有指標顯示n/a
+- https://muchong.com/bbs/journal.php?view=detail&jid=5232 — only a single 2012 post linking to Wikipedia, no review experience sharing
+- https://scirev.org/journal/journal-of-symbolic-logic/ — 0 user reviews, all indicators show n/a
 - https://www.cambridge.org/core/journals/journal-of-symbolic-logic/latest-issue (Vol 91 Issue 2, June 2026 實際文章標題)
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate/leniency 的JSL專屬證據**: 找不到JSL或ASL自己發布、獨立於CUP集團政策之外的AI使用聲明頁面；leniency 3與gate=conditional是從CUP集團政策(適用約400期刊)推論，非JSL一手文件
-- **experiential.review_time_months**: SciRev該期刊頁面0則評論；小木蟲該期刊詞條僅1則2012年舊貼文無審稿時效資訊；Reddit/Zhihu查無討論
-- **experiential.desk_reject_pct**: 同上，SciRev與各中英文論壇均無數據
-- **experiential.acceptance_note**: 無任何一手投稿人經驗分享來源
-- **experiential.reviewer_culture**: 規則要求主觀論述須有具體來源佐證，查無任何論壇/社群對JSL審稿人風格的具體討論
-- **positioning.accepts_now 的CFP佐證**: JSL為傳統季刊、無主題式special issue徵稿機制，WebSearch查詢2025-2026 CFP無結果，故positioning僅以近期實際發表文章與官方scope頁面為據
+- **ai_policy.gate/leniency JSL-specific evidence**: No AI use statement page published by JSL or ASL themselves, independent of the CUP group policy, was found; leniency 3 and gate=conditional are inferred from the CUP group policy (applying to about 400 journals), not from a first-hand JSL document
+- **experiential.review_time_months**: The SciRev page for this journal has 0 reviews; the 小木蟲 (Muchong) entry for the journal has only 1 old 2012 post with no review timing information; no discussion was found on Reddit/Zhihu
+- **experiential.desk_reject_pct**: As above, neither SciRev nor any Chinese or English forum has data
+- **experiential.acceptance_note**: There is no first-hand submitter experience sharing source
+- **experiential.reviewer_culture**: The rules require subjective statements to be supported by a specific source; no specific discussion of JSL reviewer style on any forum/community was found
+- **positioning.accepts_now CFP support**: JSL is a traditional quarterly with no themed special issue call mechanism, and web search queries for 2025-2026 CFPs gave no results, so positioning is based only on recently published articles and the official scope page
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com — 查得JSL期刊詞條頁 (jid=5232)，僅ISSN/資料庫索引等metadata與1則2012年舊貼文，0則審稿經驗評論
-- 知乎 zhihu.com — WebSearch聚合搜尋(小木蟲 OR 知乎)未命中JSL相關審稿討論串，0 results
-- fabiaoji — 未搜尋到針對性條目，未執行獨立查詢因無檢索到入口頁；建議標記為未覆蓋
+- 小木蟲 (Muchong, muchong.com) — found the JSL journal entry page (jid=5232), with only metadata such as ISSN/database indexing and 1 old 2012 post, 0 review experience comments
+- 知乎 (Zhihu, zhihu.com) — the web search combined search (小木蟲 OR 知乎) matched no JSL-related review thread, 0 results
+- fabiaoji — no targeted entry was found by searching; no separate query was run because no entry page was retrieved; suggested to be marked as not covered
 - Reddit r/AskAcademia — WebSearch與site:reddit.com雙重查詢，0 results
 
 ---

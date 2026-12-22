@@ -284,7 +284,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists with 4 reviews (https://scirev.org/journal/british-educational-research-journal/).
 - LetPub: search for the journal returned LetPub pages for other education titles only; no BERJ page located.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "British Educational Research Journal BERJ 投稿 审稿 周期 经验 小木虫 知乎" returned no muchong or zhihu thread; one Chinese journal-listing site (iikx.com) came back.
+- Muchong (小木虫) and Zhihu (知乎): web search "British Educational Research Journal BERJ submission review time experience Muchong Zhihu" (partly in Chinese) returned no muchong or zhihu thread; one Chinese journal-listing site (iikx.com) came back.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "submission experience reviewers desk rejected reddit" returned no Reddit thread. A BERA blog post reporting a 63 per cent desk-rejection rate (https://www.bera.ac.uk/?p=42570) is about a different journal (System) and is not used.
 

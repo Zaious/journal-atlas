@@ -282,7 +282,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero current journal-specific first-hand reports):**
 - SciRev (English): journal page and review list exist, no reviews, all handling fields n/a.
 - LetPub: not checked. Its search form could not be run with the research tool (the same blank search-form page came back for different ISSNs), so no conclusion about a LetPub entry can be drawn.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Asian Philosophy 期刊 投稿 审稿 周期 经验 小木虫 OR 知乎 OR 发表记" returned no thread about this journal; results were publisher pages and a different journal (Asian Journal of Philosophy, Springer).
+- 小木虫 (Muchong) and 知乎 (Zhihu): web search "Asian Philosophy journal submission review cycle experience Muchong OR Zhihu OR Fabiaoji" (Chinese search terms, translated) returned no thread about this journal; results were publisher pages and a different journal (Asian Journal of Philosophy, Springer).
 - fabiaoji: not reached by the search; not checked directly.
 - Reddit and other forums: a web search for the journal name with "reddit", "submission experience", "review time" returned no Reddit thread; the only first-hand material is the four-comment 2014 blog thread above.
 - APA Journal Survey (https://apasurvey.philx.org): no entry for this journal surfaced in two searches; the entry that did appear (journals/733989) is for the Asian Journal of Philosophy, a different journal, and was not used.

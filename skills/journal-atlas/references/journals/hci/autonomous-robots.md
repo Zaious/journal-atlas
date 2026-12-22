@@ -217,17 +217,17 @@ SciRev ratings: review report quality 4.0/5.0 (fairly high), overall handling ra
 - https://www.letpub.com.cn/index.php?journalid=1015&page=journalapp&view=detail
 
 **Fields deliberately left blank, and why:**
-- **peer_review.source_url**: single-blind 的說法來自 WebSearch AI 摘要整合多個來源，未能直接開啟 Springer submission-guidelines 頁面(被重導向至登入頁 idp.springer.com)驗證原文，故 source_url 從缺，僅列為推斷。
-- **preprint.allowed / source_url**: 未能取得本刊或 Springer 官方針對本刊的 preprint 專屬頁面(Springer 一般政策頁面重導向至品牌頁而非內容頁)；Springer Nature 集團慣例通常允許非商業性 preprint server(如 arXiv)先行張貼，但本次未能抓到針對 Autonomous Robots 或 Springer 集團的明確原始政策文字，故留空並標記低信心。
-- **experiential.desk_reject_pct**: SciRev 頁面明確標示 desk reject 比例為 n/a（資料不足），沒有其他一手來源補充，故留空。
-- **experiential.acceptance_note**: SciRev acceptance rate 顯示為 n/a；LetPub 使用者評語「較易」(relatively easy) 為單一整合式標籤而非個別可查證的第一手投稿故事，中國論壇(小木虫)僅一則 2015 年案例含 major revision 後 accepted，缺乏近期(2024-2026)多筆一致性佐證，故未寫入具體百分比，僅作質化描述並標低信心。
+- **peer_review.source_url**: the single-blind statement comes from a web search AI summary combining several sources; the Springer submission-guidelines page could not be opened directly (redirected to the login page idp.springer.com) to verify the original, so source_url is missing and it is listed only as an inference.
+- **preprint.allowed / source_url**: no preprint page for this journal from the journal or from Springer officially could be obtained (Springer's general policy page redirects to a brand page rather than a content page); Springer Nature group practice usually allows prior posting on non-commercial preprint servers (such as arXiv), but this time no explicit original policy text for Autonomous Robots or the Springer group was captured, so it is left blank and marked low confidence.
+- **experiential.desk_reject_pct**: the SciRev page explicitly marks the desk reject ratio as n/a (insufficient data), with no other first-hand source to supplement it, so left blank.
+- **experiential.acceptance_note**: SciRev acceptance rate shows n/a; the LetPub user rating 'relatively easy' is a single aggregated label rather than individual verifiable first-hand submission stories, the Chinese forum (Muchong 小木虫) has only one 2015 case of accepted after major revision, and there is no consistent support from several recent (2024-2026) accounts, so no specific percentage was written, only a qualitative description marked low confidence.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 找到 1 則使用者投稿經驗（2015年案例：投稿→大修→接受約4個月，含具體時間軸與審稿風格描述，見 https://muchong.com/bbs/journal.php?view=detail&jid=1026）
-- 知乎 zhihu — 找到條目提及 ISSN、中科院三區、審稿週期約3個月 (https://zhuanlan.zhihu.com/p/506100760，內容摘要透過 WebSearch AI 取得，WebFetch 直接抓取被403拒絕，故僅間接引用)
-- LetPub letpub.com.cn — 找到使用者標籤化統計：審稿週期「較慢，6-12週」，接受難度「較易」(https://www.letpub.com.cn/index.php?journalid=1015&page=journalapp&view=detail)
-- fabiaoji — 搜尋主要命中的是 Robotics and Autonomous Systems（Elsevier姊妹刊，非本刊），未找到 Autonomous Robots 本刊的 fabiaoji 專頁內容，0 直接結果
-- Reddit r/AskAcademia — site:reddit.com 搜尋 0 相關結果，未發現任何討論串
+- Muchong (小木虫) muchong.com — found 1 user submission experience (2015 case: submission→major revision→acceptance in about 4 months, with a specific timeline and description of review style, see https://muchong.com/bbs/journal.php?view=detail&jid=1026)
+- Zhihu (知乎) zhihu — found an entry mentioning the ISSN, Chinese Academy of Sciences zone 3, and a review time of about 3 months (https://zhuanlan.zhihu.com/p/506100760, content summary obtained via web search AI, direct direct page read was refused with 403, so it is cited only indirectly)
+- LetPub letpub.com.cn — found user-labelled statistics: review time 'fairly slow, 6-12 weeks', acceptance difficulty 'fairly easy' (https://www.letpub.com.cn/index.php?journalid=1015&page=journalapp&view=detail)
+- fabiaoji — the search mainly matched Robotics and Autonomous Systems (Elsevier sister journal, not this journal); no fabiaoji page content for Autonomous Robots itself was found, 0 direct results
+- Reddit r/AskAcademia — the site:reddit.com search had 0 relevant results, no thread found
 
 ---
 

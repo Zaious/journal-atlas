@@ -219,15 +219,15 @@
 - https://zhuanlan.zhihu.com/p/565113167
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev 樣本僅6筆評論且未提供官方桌拒率數字;中英文論壇均無具體百分比討論,故留白而非套用通用心理學期刊桌拒率估計。
-- **experiential.reviewer_culture**: SciRev 6筆評論未描述審稿人風格/文化;小木蟲與 fabiaoji 搜尋無命中;Reddit AskAcademia 無專門討論串;知乎僅泛論期刊分級與週期,未涉及審稿人態度或風格,無具體來源可支撐主觀敘述,故留白。
-- **ai_policy.gate journal-specific override**: 未找到 JYA 期刊層級(相對於 Springer Nature 集團層級)獨立公布的 AI 政策頁面或聲明,故僅能以出版社通用政策代入,signal_quality 相應調降為2。
+- **experiential.desk_reject_pct**: the SciRev sample is only 6 reviews and provides no official desk rejection rate figure; neither Chinese nor English forums have a discussion of a specific percentage, so it is left blank rather than applying a generic psychology journal desk rejection estimate.
+- **experiential.reviewer_culture**: the 6 SciRev reviews do not describe reviewer style/culture; 小木虫 (Muchong) and fabiaoji searches matched nothing; Reddit AskAcademia has no dedicated thread; Zhihu only discusses journal ranking and timelines in general, without touching on reviewer attitude or style; no specific source can support a subjective description, so it is left blank.
+- **ai_policy.gate journal-specific override**: no AI policy page or statement published separately at the JYA journal level (as opposed to the Springer Nature group level) was found, so only the publisher-wide policy could be substituted, and signal_quality is lowered to 2 accordingly.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 知乎 (zhihu.com) — 找到心理學/精神病學 SSCI 期刊彙整文提及 JYA 審稿週期約2-4個月及中國作者佔比約5%,另一篇標題提及「初次審核僅1天」但內容因403無法驗證,僅列為弱旁證
-- 小木蟲 (muchong.com) — site: 搜尋 0 筆直接命中,未找到討論串
-- fabiaoji — 未搜得任何獨立結果(搜尋工具未返回 fabiaoji 站內內容)
-- Reddit r/AskAcademia — 搜尋 0 筆針對 JYA 的討論串,僅返回期刊基本資料頁
+- 知乎 (Zhihu) (zhihu.com) — found a compilation article on psychology/psychiatry SSCI journals mentioning a JYA review time of about 2-4 months and a share of Chinese authors of about 5%; another article's title mentions 'initial review only 1 day', but the content could not be verified because of 403, so it is listed only as weak corroboration
+- 小木虫 (Muchong) (muchong.com) — site: search had 0 direct matches, no thread found
+- fabiaoji — no separate result was found (the search tool returned no content from within the fabiaoji site)
+- Reddit r/AskAcademia — the search found 0 threads about JYA, returning only basic journal information pages
 
 ---
 

@@ -204,9 +204,9 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** SAGE(出版社統一政策,未見 Human Factors 期刊專屬加嚴版本): assistive AI(文法/語言潤飾)免揭露;generative AI(文獻整理、翻譯、程式碼生成、資料視覺化、圖表、程式除錯、參考文獻整理)須在 Methods 或 Acknowledgements 揭露;禁止用 AI 生成造假內容/整篇稿件/取代真實受試者訪談/生成主題分析/編輯決策或同行評審。已揭露且正當使用不會僅因此被拒稿;未揭露的不當使用可在流程任何階段導致拒稿。未找到 Human Factors 期刊自訂的加嚴版本,視為採用 SAGE 集團預設政策。
+**AI-research finding (policy):** SAGE (publisher-wide unified policy; no stricter version specific to the journal Human Factors was seen): assistive AI (grammar/language polishing) needs no disclosure; generative AI (literature organization, translation, code generation, data visualization, figures, debugging, reference organization) must be disclosed in Methods or Acknowledgements; it is prohibited to use AI to generate fabricated content/whole manuscripts/replace interviews with real participants/generate thematic analysis/editorial decisions or peer review. Disclosed and legitimate use will not by itself lead to rejection; undisclosed improper use can lead to rejection at any stage of the process. No stricter version set by the journal Human Factors was found, so the SAGE group default policy is considered to apply.
 
-**AI-research finding (positioning — what the journal accepts now):** 2025年實際刊出主題(Vol 67 No 3, 2025-03)涵蓋:外骨骼於間歇彎腰任務的肌肉負荷與使用者觀感、diminished reality 認知輔助設計以降低分心、部分自動駕駛對心智負荷/視覺行為/次要任務投入的統合分析(meta-analysis)。另有進行中之特刊徵稿:'Investigating the Human Factors of AI Use'(截止2025-10-01,徵求理論/方法/實證三類投稿,聚焦AI對人類表現與行為之影響、職場效益與非預期後果、組織意涵、安全風險、倫理考量)及'Human Factors in Healthcare'特刊(聚焦生醫資料的人因議題)。
+**AI-research finding (positioning — what the journal accepts now):** Topics actually published in 2025 (Vol 67 No 3, 2025-03) cover: muscle load and user perception of exoskeletons in intermittent bending tasks, a diminished reality cognitive aid design to reduce distraction, and a meta-analysis of the effects of partially automated driving on mental workload/visual behavior/secondary task engagement. There are also ongoing special issue calls: 'Investigating the Human Factors of AI Use' (deadline 2025-10-01, soliciting theoretical/methodological/empirical submissions, focusing on the effects of AI on human performance and behavior, workplace benefits and unintended consequences, organizational implications, safety risks, ethical considerations) and the 'Human Factors in Healthcare' special issue (focusing on human factors issues of biomedical data).
 
 **AI-research finding (experiential):** *(not researched)* 
 
@@ -217,17 +217,17 @@
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
 
 **Fields no evidence was found for:**
-- **experiential.review_time_months**: SciRev 該刊頁面顯示 0 筆評論提交,所有時間欄位為 n/a;中文論壇(小木虫/知乎)與 Reddit r/AskAcademia 均未搜到針對本刊的一手討論
-- **experiential.desk_reject_pct**: 同上,SciRev 無數據,跨語言論壇亦無討論串可引用
-- **experiential.acceptance_note**: 無任何公開一手投稿經驗來源(SciRev/小木虫/知乎/Reddit)提及本刊
-- **experiential.reviewer_culture**: 規則要求主觀性論述須有具體來源佐證;未找到任何論壇貼文描述本刊審稿人風格,故留空避免捏造
-- **ai_policy(journal-specific override)**: 只找到 SAGE 集團層級 AI 政策頁與集團層級前印本慣例(以 SAGE Open 頁面為例),未找到 Human Factors/HFES 專屬頁面明確覆寫或補充此政策,故標註為集團政策推論而非期刊自訂確認
+- **experiential.review_time_months**: the SciRev page for this journal shows 0 reviews submitted, with all time fields n/a; neither Chinese forums (Muchong/Zhihu) nor Reddit r/AskAcademia yielded first-hand discussion of this journal
+- **experiential.desk_reject_pct**: same as above, SciRev has no data, and cross-language forums also have no thread to cite
+- **experiential.acceptance_note**: no public first-hand submission experience source (SciRev/Muchong/Zhihu/Reddit) mentions this journal
+- **experiential.reviewer_culture**: this atlas's sourcing rule requires subjective statements to have specific supporting sources; no forum post describing this journal's reviewer style was found, so it is left blank to avoid fabrication
+- **ai_policy(journal-specific override)**: only SAGE's group-level AI policy page and group-level preprint practice (taking the SAGE Open page as an example) were found; no page specific to Human Factors/HFES explicitly overriding or supplementing this policy was found, so it is marked as an inference from group policy rather than confirmed as set by the journal
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 搜尋「Human Factors SAGE 期刊」僅命中期刊評分頁 (jid=3283) 但未取得可用審稿經驗文字內容,0條可引用一手經驗
-- 知乎 zhihu: 搜尋「Human Factors 期刊 审稿 投稿经验」無針對本刊之直接討論,0結果
-- Reddit r/AskAcademia: 搜尋「Human Factors journal review time desk reject SAGE」無針對本刊之討論串,0結果
-- fabiaoji: 未執行到有效查詢(工具搜尋未返回該站台關於本刊的內容),視為0結果
+- Muchong (小木虫) muchong.com: the search 'Human Factors SAGE journal' (partly in Chinese) matched only the journal rating page (jid=3283), with no usable review experience text obtained, 0 citable first-hand experiences
+- Zhihu (知乎) zhihu: the search 'Human Factors journal review submission experience' (partly in Chinese) had no direct discussion of this journal, 0 results
+- Reddit r/AskAcademia: the search 'Human Factors journal review time desk reject SAGE' had no thread about this journal, 0 results
+- fabiaoji: no effective query was executed (the tool search returned no content about this journal from that site), treated as 0 results
 
 ---
 

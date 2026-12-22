@@ -250,11 +250,11 @@ Counts are title-or-abstract keyword matches over 605 journal articles with abst
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 出版商 UC Press 統一 AI 政策(非期刊專屬):允許以生成式 AI 輔助可讀性、格式、風格與錯誤修正;但未經揭露不得用 AI 生成原創文字或圖像。凡以 AI 產出內容或處理資料,作者須告知編輯並在稿件中透明揭露。AI 不得列為作者,作者對全文負完全責任。屬「助理可、生成受限、揭露為門檻」的中等開放。
+**AI-research finding (policy):** The publisher UC Press's uniform AI policy (not journal-specific): generative AI may be used to assist with readability, formatting, style and error correction; but AI may not be used to generate original text or images without disclosure. Whenever AI is used to produce content or process data, authors must inform the editor and disclose it transparently in the manuscript. AI may not be listed as an author, and authors bear full responsibility for the whole text. This is moderate openness of the kind 'assistant use allowed, generation restricted, disclosure as the threshold'.
 
-**AI-research finding (positioning — what the journal accepts now):** 涵蓋心理學多數領域,分 7 個 section:Cognitive、Social、Personality、Clinical、Developmental、Organizational Behavior,以及重點強調的 Methodology and Research Practice。收錄實證論文、綜述與後設分析、理論論文、方法學論文、模擬、評論(commentary)與資料論文(data paper);並經 SIPS-Collabra RRFP 收註冊報告(Registered Reports)。近期文章例:2026-01〈Person-Group Political Orientation Fit: Relations With Workplace Friendships, Job Satisfaction, Organizational Identification, and Turnover Intentions〉(組織行為)。
+**AI-research finding (positioning — what the journal accepts now):** Covers most areas of psychology, divided into 7 sections: Cognitive, Social, Personality, Clinical, Developmental, Organizational Behavior, and the strongly emphasized Methodology and Research Practice. It publishes empirical papers, reviews and meta-analyses, theoretical papers, methodological papers, simulations, commentaries and data papers; and accepts Registered Reports through SIPS-Collabra RRFP. Example of a recent article: 2026-01, "Person-Group Political Orientation Fit: Relations With Workplace Friendships, Job Satisfaction, Organizational Identification, and Turnover Intentions" (organizational behavior).
 
-**AI-research finding (experiential):** Action Editor 可不送外審直接 desk reject;因投稿量大,desk reject 多為制式決定信。提供 streamlined review:過去 365 天內因非科學/方法/倫理嚴謹性問題被他刊拒稿者,可附前次審稿意見與決定信,於 cover letter 申請加速審查。 SciRev 單一回報(n=1)描述『三份高品質審查、樂於協助的 action editor、周轉極快』,審稿品質與整體評分皆 5/5。因僅 1 筆,不足以概括審稿文化。
+**AI-research finding (experiential):** The Action Editor may desk reject without external review; because of high submission volume, desk rejections are mostly form decision letters. Streamlined review is offered: those rejected by another journal within the past 365 days for reasons not related to scientific/methodological/ethical rigor may attach the previous reviews and decision letter and request expedited review in the cover letter. A single SciRev report (n=1) describes 'three high-quality reviews, a helpful action editor, extremely fast turnaround', with review quality and overall score both 5/5. With only 1 report, it is not enough to characterize the review culture.
 
 **Sources cited in this pass:**
 - CFP: https://online.ucpress.edu/collabra/pages/sips-collabra_rrfp_call_for_proposals
@@ -262,20 +262,20 @@ Counts are title-or-abstract keyword matches over 605 journal articles with abst
 - https://www.ucpress.edu/about/ai-guidelines
 - policy(desk reject / streamlined review): https://online.ucpress.edu/collabra/pages/journalpolicies
 - publisher-scope: https://online.ucpress.edu/collabra/pages/About
-- 中文聚合站(16週自報+APC~975USD, CAS 3區, Q1, 非第一手): https://wdcsci.com/sci/detail/15198
+- Chinese aggregator site (self-reported 16 weeks+APC~975USD, Chinese Academy of Sciences (CAS) quartile 3, Q1, not first-hand): https://wdcsci.com/sci/detail/15198
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: 無公開第一手 desk-reject 百分比;政策僅定性說明可直接 desk reject 且量大,未給數字。
-- **experiential.review_time_months(第一手)**: SciRev 僅 1 則,樣本過小;16 週為期刊自報經聚合站轉述,非投稿人回報。
-- **experiential.reviewer_culture(可概括)**: 跨語言(小木虫/知乎/fabiaoji/Reddit)皆 0 則第一手審稿文化討論;僅 SciRev n=1,不足以下概括結論。
-- **ai_policy(期刊專屬)**: 無 Collabra 專屬 AI 政策頁;採用 UC Press 出版商層級指引,故標為非期刊專屬。
+- **experiential.desk_reject_pct**: No public first-hand desk-reject percentage; the policy only states qualitatively that direct desk rejection is possible and the volume is large, without giving figures.
+- **experiential.review_time_months (first-hand)**: SciRev has only 1 report, too small a sample; 16 weeks is the journal's self-report relayed by an aggregator site, not a submitter's report.
+- **experiential.reviewer_culture (generalizable)**: Cross-language (小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit) there are 0 first-hand discussions of review culture; only SciRev n=1, not enough to draw a general conclusion.
+- **ai_policy (journal-specific)**: There is no Collabra-specific AI policy page; UC Press publisher-level guidance is used, so it is marked as not journal-specific.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com:未見 Collabra 專屬第一手投稿/審稿討論串;僅命中期刊資料聚合頁。第一手審稿經驗 ≈ 0 則。
-- 知乎 zhihu.com:未見 Collabra 專屬串。0 則專屬。
-- fabiaoji:搜尋結果未出現可用條目,0 則。
+- 小木虫 (Muchong) muchong.com: no first-hand submission/review thread dedicated to Collabra seen; only journal data aggregator pages matched. First-hand review experience ≈ 0 items.
+- 知乎 (Zhihu) zhihu.com: no thread dedicated to Collabra seen. 0 dedicated items.
+- fabiaoji: no usable entry appeared in search results, 0 items.
 - Reddit r/AskAcademia:0 則第一手投稿討論。
-- 中文期刊聚合站(wdcsci / iikx / haoqikan / 學術之家):非第一手,轉述期刊自報『平均 ~16 週出版』、APC ~975 USD、中科院 3 區、Q1、SCIE/SSCI 收錄。(APC 已由 2026-11-23 的期刊費用頁更正為 1,450 USD。)
+- Chinese journal aggregator sites (wdcsci / iikx / haoqikan / 學術之家): not first-hand, relaying the journal's self-reported 'average ~16 weeks to publication', APC ~975 USD, Chinese Academy of Sciences quartile 3, Q1, indexed in SCIE/SSCI. (The APC has been corrected to 1,450 USD from the journal's fees page of 2026-11-23.)
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 

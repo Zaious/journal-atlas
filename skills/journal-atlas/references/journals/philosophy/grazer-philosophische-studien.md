@@ -202,15 +202,15 @@
 - https://www.pdcnet.org/gps/Submission-Guidelines
 
 **Fields deliberately left blank, and why:**
-- **positioning.accepts_now**: 未能取得 Brill 官網該刊 2024-2026 近期期號目次(brill.com 對自動抓取回傳 403)，PhilPapers 分類頁亦回傳 403；無法列出近期實際發表的具體篇名/主題，故留空避免用期刊通用簡介(analytic philosophy)冒充「近期實際接受主題」的證據。
-- **experiential.desk_reject_pct**: SciRev 僅 1 筆評論且未揭露 desk-reject 資訊，無其他中英文論壇提及，無法估算比例，故留空。
-- **experiential.reviewer_culture**: 唯一可得的第一手描述僅「critical but friendly in tone」一詞(SciRev單一樣本)，樣本量不足以概括「reviewer culture」，且無小木虫/知乎/Reddit佐證，故不填入具體敘事，避免以單一樣本冒充普遍文化描述。
-- **positioning.framing_required (special issue CFP)**: 未找到任何 2024-2026 現行 open call for papers / special issue 徵稿頁面，故未列入 framing_required 的CFP資訊。
+- **positioning.accepts_now**: The tables of contents of recent 2024-2026 issues of the journal on the Brill site could not be obtained (brill.com returned 403 to automated fetching), and the PhilPapers category page also returned 403; specific titles/topics actually published recently could not be listed, so it is left blank to avoid passing off the journal's generic description (analytic philosophy) as evidence of 'topics actually accepted recently'.
+- **experiential.desk_reject_pct**: SciRev has only 1 review and discloses no desk-reject information, and no other Chinese or English forum mentions it; the proportion cannot be estimated, so it is left blank.
+- **experiential.reviewer_culture**: The only available first-hand description is the phrase "critical but friendly in tone" (a single SciRev sample); the sample is too small to summarise 'reviewer culture', and there is no corroboration from 小木虫 (Muchong)/知乎 (Zhihu)/Reddit, so no specific narrative is filled in, to avoid passing off a single sample as a general description of the culture.
+- **positioning.framing_required (special issue CFP)**: No current 2024-2026 open call for papers / special issue call page was found, so no CFP information is listed under framing_required.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com：以「Grazer Philosophische Studien」及相關中文關鍵字搜尋，0 篇直接相關討論串
-- 知乎 zhihu：0 篇直接提及該期刊的文章或問答
-- Reddit r/AskAcademia：搜尋無直接提及該期刊的討論串，僅回傳期刊自身介紹頁
+- 小木虫 (Muchong, muchong.com): searches for "Grazer Philosophische Studien" and related Chinese keywords, 0 directly relevant threads
+- 知乎 (Zhihu): 0 articles or Q&A directly mentioning the journal
+- Reddit r/AskAcademia: the search found no thread directly mentioning the journal and returned only the journal's own introduction page
 
 ---
 

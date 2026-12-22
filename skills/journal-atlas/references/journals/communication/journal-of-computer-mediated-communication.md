@@ -286,7 +286,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists, no reviews.
 - LetPub: no journal page reached.
-- 小木虫 (muchong) / 知乎 / fabiaoji: web search "Journal of Computer-Mediated Communication JCMC 投稿 经验 审稿周期 小木虫 OR 知乎" returned no thread on this journal; only generic journal-listing sites. The sites were not queried directly.
+- Muchong (小木虫) / Zhihu (知乎) / fabiaoji: web search "Journal of Computer-Mediated Communication JCMC submission experience review time Muchong OR Zhihu" (partly in Chinese) returned no thread on this journal; only generic journal-listing sites. The sites were not queried directly.
 - Reddit / general web: search "Journal of Computer-Mediated Communication JCMC submission experience desk reject review time reddit" returned no Reddit thread and no first-hand account; SciRev pages in the results belonged to other journals.
 
 **Method notes:** In table cells the alternation bar of each regex is written `\|` so the markdown table does not break; the regex itself uses a plain `|`. Crossref was fetched with cursor paging (rows 200) filtered to ISSN 1083-6101 and 2021-01-01 to 2026-11-23; 200 journal-article records. Matches run over title plus abstract with HTML tags removed, and the Crossref abstract field begins with the word "Abstract", which does not affect these patterns. OpenAlex was used for four count queries and the source record (one request every 2.2 seconds, no key, no 429). Board countries were assigned from institution names by a lookup table written for this pass.

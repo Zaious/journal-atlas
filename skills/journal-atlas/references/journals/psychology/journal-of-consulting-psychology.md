@@ -202,18 +202,18 @@
 - https://www.apa.org/pubs/databases/psycarticles/title-history.pdf
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (all subfields)**: 期刊已停刊(1968年更名為Journal of Consulting and Clinical Psychology)，無現行出版商政策頁存在於此ISSN下
-- **peer_review.type**: 無現行編輯部/投稿系統，無法查證同行評審類型
-- **preprint.allowed**: 無現行出版商頁面涵蓋此已停刊刊名/ISSN
-- **positioning.methods_welcome / framing_required / accepts_now**: 無2024-2026文章存在——此刊自1968年起未再以此名稱/ISSN出版任何文章
-- **experiential.review_time_months / desk_reject_pct / acceptance_note / reviewer_culture**: SciRev、小木虫、fabiaoji、知乎、Reddit r/AskAcademia均無理由查得任何討論——期刊已停刊58年，不存在現行投稿者經驗
+- **ai_policy (all subfields)**: The journal has ceased publication (renamed Journal of Consulting and Clinical Psychology in 1968), and no current publisher policy page exists under this ISSN
+- **peer_review.type**: No current editorial office/submission system, so the peer review type cannot be verified
+- **preprint.allowed**: No current publisher page covers this discontinued title/ISSN
+- **positioning.methods_welcome / framing_required / accepts_now**: No 2024-2026 articles exist — the journal has not published any article under this name/ISSN since 1968
+- **experiential.review_time_months / desk_reject_pct / acceptance_note / reviewer_culture**: There is no reason for SciRev, 小木虫 (Muchong), fabiaoji, 知乎 (Zhihu) or Reddit r/AskAcademia to have any discussion — the journal has been discontinued for 58 years and no current submitter experience exists
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev: 未查詢——期刊已停刊，SciRev不收錄非現行投稿目標
-- 小木虫 muchong.com: 未查詢——同理由，無現行投稿需求
+- SciRev: not queried — the journal has ceased publication, and SciRev does not list journals that are not current submission targets
+- 小木虫 (Muchong) muchong.com: not queried — same reason, no current submission need
 - fabiaoji: 未查詢——同理由
 - 知乎 zhihu: 未查詢——同理由
-- Reddit r/AskAcademia: 未查詢——同理由，期刊自1968年不存在
+- Reddit r/AskAcademia: not queried — same reason, the journal has not existed since 1968
 
 ---
 

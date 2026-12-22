@@ -285,9 +285,9 @@ Counts of records mentioning each topic in titles/abstracts among the 902 with a
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** SAGE 出版社整體政策:LLM/生成式AI(如ChatGPT)可作為寫作生產力工具(構思結構、摘要、改寫、潤色),不得列為作者。QHR 期刊投稿須知進一步要求:凡使用生成式AI協助構思、研究設計、資料生成、分析協助或呈現研究發現等『構成質性研究要素』的活動,須在正文中明確標示,並在 Acknowledgements 中揭露所用技術名稱、存取時間與用途。允許使用範圍相對寬(涵蓋研究設計/分析輔助),但強制揭露,屬有條件開放而非全面禁止或無限制開放。(2026-11-23: confirmed against the guidelines snapshot; the rule also covers NVivo, ATLAS.ti and Quirkos.)
+**AI-research finding (policy):** SAGE's publisher-wide policy: LLMs/generative AI (such as ChatGPT) may be used as writing productivity tools (idea structuring, summarizing, rewriting, polishing) and must not be listed as authors. The QHR journal submission guidelines further require: any use of generative AI in activities that 'constitute elements of qualitative research', such as assisting with ideation, research design, data generation, analysis or presentation of research findings, must be clearly indicated in the body text, and the name of the technology used, the time of access and the purpose must be disclosed in Acknowledgements. The scope of permitted use is relatively broad (covering research design/analysis assistance), but disclosure is mandatory; it is conditionally open rather than a total ban or unrestricted openness. (2026-11-23: confirmed against the guidelines snapshot; the rule also covers NVivo, ATLAS.ti and Quirkos.)
 
-**AI-research finding (positioning — what the journal accepts now):** 疾病/患病經驗(illness experience)、健康與就醫行為(health and health-seeking behaviors)、照顧者經驗、健康照護之社會文化組織、健康照護政策等議題的質性研究,強調 novelty、方法論嚴謹度與分析深度。(2026-11-23: the guidelines' rejection-reasons paragraph, section 2.3, states novelty, interpretative depth, scope and ethics; the page was readable via the Wayback snapshot.)
+**AI-research finding (positioning — what the journal accepts now):** Qualitative research on topics such as illness experience, health and health-seeking behaviors, caregiver experience, the sociocultural organization of health care, and health care policy, emphasizing novelty, methodological rigor and analytic depth. (2026-11-23: the guidelines' rejection-reasons paragraph, section 2.3, states novelty, interpretative depth, scope and ethics; the page was readable via the Wayback snapshot.)
 
 **AI-research finding (experiential):** *(see the 2026-11-23 pass below)*
 
@@ -299,14 +299,14 @@ Counts of records mentioning each topic in titles/abstracts among the 902 with a
 - https://www.ifabiao.com/sci/10497323/
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev 該期刊頁面 acceptance rate 欄位標示為 n/a,且未找到任何論壇/社群提供具體退稿率數字,故留空。
-- **experiential.reviewer_culture**: 跨語言查核(小木虫 muchong.com、知乎 zhihu、發表記/ifabiao 等中文學術論壇、Reddit r/AskAcademia)均未找到針對本刊審稿人風格/文化的第一手心得貼文,僅有期刊代辦/資訊聚合站的制式介紹(影響因子、分區等),不構成審稿文化的具體證據,依規則留空。
+- **experiential.desk_reject_pct**: the acceptance rate field on the SciRev page for this journal is marked n/a, and no forum/community providing a specific rejection rate figure was found, so it is left blank.
+- **experiential.reviewer_culture**: cross-language checks (小木虫 (Muchong) muchong.com, 知乎 (Zhihu) zhihu, Chinese academic forums such as 发表记/ifabiao, Reddit r/AskAcademia) found no first-hand experience post on this journal's reviewer style/culture, only boilerplate introductions from submission agency/information aggregator sites (impact factor, zone ranking, etc.), which are not specific evidence of review culture, so under this atlas's sourcing rule it is left blank.
 
 **Cross-language checks performed:**
-- muchong.com (小木虫): 搜尋『Qualitative Health Research 期刊點評』未找到針對本刊的論壇討論串,僅間接連結至其他期刊點評版面 — 0 first-hand結果
-- zhihu.com (知乎): 找到 SSCI 期刊列表提及本刊(僅列名+影響因子),未找到具體投稿經驗文章 — 0 first-hand結果
-- fabiaoji / ifabiao.com / peipusci.com (中文期刊代辦/資訊聚合站): 找到制式期刊介紹頁,含影響因子、分區、『投稿相對容易』等籠統評語,無具體審稿人/退稿率一手數據 — 僅聚合資訊,非一手經驗
-- reddit.com/r/AskAcademia: 搜尋未返回任何提及本刊的討論串 — 0 results
+- muchong.com (小木虫): searching 'Qualitative Health Research journal review' (in Chinese) found no forum thread about this journal, only indirect links to review boards of other journals — 0 first-hand results
+- zhihu.com (知乎): found an SSCI journal list mentioning this journal (name + impact factor only), no specific submission experience article found — 0 first-hand results
+- fabiaoji / ifabiao.com / peipusci.com (Chinese journal agency/information aggregators): found boilerplate journal introduction pages with impact factor, zone ranking and vague comments such as 'submission is relatively easy', with no specific first-hand data on reviewers/rejection rate — aggregated information only, not first-hand experience
+- reddit.com/r/AskAcademia: the search returned no thread mentioning this journal — 0 results
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 

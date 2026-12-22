@@ -211,11 +211,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Elsevier 出版社統一政策（非期刊專屬頁）：作者可用生成式 AI 輔助改善語言/可讀性，須有人類監督並審閱結果，AI 不得列為作者/共同作者。審稿人與編輯目前禁止在同行評審與稿件評估過程使用生成式 AI 工具（如 ChatGPT），以保護作者權利與研究機密性；Elsevier 表示正評估合規工具，未來可能修訂。未找到 Clinical Psychology Review 期刊專屬（與出版社政策不同的）AI 政策頁面，判斷為沿用 Elsevier 通用政策。
+**AI-research finding (policy):** This is Elsevier's publisher-wide policy (not a journal-specific page): authors may use generative AI to help improve language/readability, with human oversight and review of the results; AI may not be listed as author/co-author. Reviewers and editors are currently prohibited from using generative AI tools (such as ChatGPT) in peer review and manuscript evaluation, to protect authors' rights and research confidentiality; Elsevier says it is evaluating compliant tools and may revise this in the future. No AI policy page specific to Clinical Psychology Review (differing from the publisher policy) was found; judged to follow Elsevier's general policy.
 
-**AI-research finding (positioning — what the journal accepts now):** 期刊僅接受「回顧型」稿件（review-format only），聚焦臨床心理疾患、介入、評估或治療結果；不接受原創實證研究、個案報告、評論文章，或無臨床應用的健康心理學/正向心理學/基礎研究稿件。要求在文章開頭即明確列出回顧問題、臨床意義與系統化方法。
+**AI-research finding (positioning — what the journal accepts now):** The journal accepts only review manuscripts (review-format only), focused on clinical psychological disorders, interventions, assessment or treatment outcomes; it does not accept original empirical research, case reports, commentaries, or health psychology/positive psychology/basic research manuscripts without clinical application. It requires the review question, clinical significance and systematic method to be clearly stated at the start of the article.
 
-**AI-research finding (experiential):** LetPub 顯示 50 位使用者評分 8.8/10，但『網友分享經驗』的審稿速度與接受率欄位為空白，無具體文字內容可摘錄。 
+**AI-research finding (experiential):** LetPub shows a score of 8.8/10 from 50 users, but the review speed and acceptance rate fields under 'user-shared experience' are blank, with no specific text to excerpt.
 
 **Sources cited in this pass:**
 - http://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=11340 (LetPub, score 8.8/10 from 50 raters, no free-text experience)
@@ -225,17 +225,17 @@
 - https://zhuanlan.zhihu.com/p/2045498522552856909 (知乎 general listicle mentioning ~4-5 month cycle, not a first-hand submission account)
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev 僅 3 筆評論、無明確拒稿率數字；LetPub 該欄位使用者留空；未找到小木虫/fabiaoji/Reddit r/AskAcademia 上任何具體投稿人分享的即拒比例
-- **experiential.reviewer_culture**: 跨語言檢索（小木虫、知乎、Reddit r/AskAcademia）均未找到針對本刊審稿人風格/文化的具體第一手描述，僅有籠統的期刊等級/影響因子討論，不構成可摘錄事實
-- **positioning framing_required/methods_welcome/accepts_now**: 官方 ScienceDirect Guide for Authors 與 Aims & Scope 頁面回傳 HTTP 403 無法直接存取，僅能以第三方部落格(manusights.com)佐證，非期刊一手資料，故 signal_quality 僅 2
-- **ai_policy journal-specific page**: 查無 Clinical Psychology Review 期刊層級的獨立 AI 政策頁，僅有 Elsevier 出版社通用 AI 政策，已在 ai_policy.summary 中註明
+- **experiential.desk_reject_pct**: SciRev has only 3 reviews and no clear rejection rate figure; users left the LetPub field empty; no immediate rejection proportion shared by any specific submitter was found on 小木虫 (Muchong)/fabiaoji/Reddit r/AskAcademia
+- **experiential.reviewer_culture**: Cross-language searches (小木虫 (Muchong), 知乎 (Zhihu), Reddit r/AskAcademia) found no specific first-hand description of this journal's reviewer style/culture, only general discussion of journal tier/impact factor, which does not amount to an excerptable fact
+- **positioning framing_required/methods_welcome/accepts_now**: The official ScienceDirect Guide for Authors and Aims & Scope pages returned HTTP 403 and could not be accessed directly; support comes only from a third-party blog (manusights.com), not first-hand journal material, so signal_quality is only 2
+- **ai_policy journal-specific page**: No separate journal-level AI policy page for Clinical Psychology Review was found, only Elsevier's publisher-wide AI policy, as noted in ai_policy.summary
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 搜尋未直接命中該站可存取之討論串（搜尋引擎未回傳 muchong.com 網域結果），0 first-hand results
-- fabiaoji — 僅在搜尋結果中出現 fabiao.com 期刊資料頁連結，未含使用者投稿經驗文字，视为 0 first-hand results
-- 知乎 zhihu — 找到 1 篇泛用聽刊列表文章籠統提及『審稿週期約4-5個月』，非個人投稿第一手貼文，弱信號
+- 小木虫 (Muchong) muchong.com — the search did not directly match any accessible thread on the site (the search engine returned no muchong.com domain results), 0 first-hand results
+- fabiaoji — only a fabiao.com journal data page link appeared in search results, with no user submission experience text, treated as 0 first-hand results
+- 知乎 (Zhihu) zhihu — found 1 generic journal list article mentioning in general terms 'review time about 4-5 months', not a first-hand personal submission post, a weak signal
 - Reddit r/AskAcademia — site:reddit.com 搜尋 0 相關結果
-- LetPub — 找到期刊評分頁 (8.8/10, 50人評分) 但『網友分享經驗』審稿速度/接受率欄位為空，0 條具體文字經驗
+- LetPub — found the journal rating page (8.8/10, rated by 50 people) but the review speed/acceptance rate fields under 'user-shared experience' are empty, 0 specific text experiences
 
 ---
 

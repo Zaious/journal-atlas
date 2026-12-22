@@ -203,31 +203,31 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Nature Portfolio 通用 AI 政策(非 NMI 專屬頁,NMI 專屬 editorial-policies 頁因 cookie/SSO 重導向迴圈無法直接讀取):LLM/生成式 AI 不得列為作者(無法承擔問責);若用於論文寫作內容生成須在 Methods 或適當章節揭露;僅用於「AI 輔助文字潤飾/copy editing」(改善可讀性與風格,非生成新內容)則不需揭露。編輯部本身偶爾用 AI 輔助摘要/檢索,但決策仍由人類編輯做出。屬於『可用但需揭露』模式而非強制事前許可,故列為 conditional gate、寬鬆度中等(3/5)。
+**AI-research finding (policy):** This is the generic Nature Portfolio AI policy (not an NMI-specific page; the NMI editorial-policies page could not be read directly because of a cookie/SSO redirect loop): LLMs/generative AI must not be listed as authors (they cannot bear accountability); if used to generate content in writing the paper, this must be disclosed in Methods or another suitable section; use only for "AI-assisted text polishing/copy editing" (improving readability and style, not generating new content) needs no disclosure. The editorial office itself occasionally uses AI to assist with summarising/searching, but decisions are still made by human editors. It is a 'may be used but must be disclosed' model rather than mandatory prior permission, so it is classed as a conditional gate with medium leniency (3/5).
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
 **AI-research finding (experiential):** *(not researched)* 
 
 **Sources cited in this pass:**
-- https://muchong.com/t-15456313-1 (小木虫論壇,單一投稿者時間軸,無具體審稿意見內容)
+- https://muchong.com/t-15456313-1 (小木虫 (Muchong) forum, a single submitter's timeline, no specific review comment content)
 - https://scirev.org/journal/nature-machine-intelligence/ (SciRev, n=4 reviews)
-- https://www.nature.com/natmachintell/aims (aims & scope, via WebSearch summary — 原頁面因 cookie 牆無法直接讀取)
+- https://www.nature.com/natmachintell/aims (aims & scope, via web search summary — the original page could not be read directly because of a cookie wall)
 - https://www.nature.com/nature-portfolio/editorial-policies/ai
 
 **Fields no evidence was found for:**
-- **positioning.accepts_now**: 無法直接讀取 nature.com 該刊首頁近期文章列表(cookie 牆重導向失敗多次),僅有 aims&scope 摘要,不足以推斷『現在實際在收什麼』的具體題材/方法趨勢,故留空避免臆測
-- **positioning.framing_required**: 未查得任何近期 CFP 或 special issue 徵稿要求特定 framing 的證據
-- **experiential.desk_reject_pct**: SciRev 僅提供桌拒平均決定天數(11天),未提供桌拒比例;LetPub 頁面該欄位使用者未填寫;muchong/zhihu 討論串均未給出具體百分比
-- **experiential.acceptance_note**: SciRev 未提供接受率;zhihu 討論串因 403 無法讀取內容,無法確認是否含相關第一手經驗
-- **experiential.reviewer_culture**: SciRev n=4 樣本過小且唯一提及的是『Nature 系統可將被拒稿件轉投同集團其他期刊』,屬平台功能敘述而非審稿人文化描述;無 Reddit 或知乎第一手內容佐證,不足以支撐主觀敘事,故留空
-- **ai_policy.source_url (NMI-specific page)**: NMI 專屬的 editorial-policies 頁面(nature.com/natmachintell/editorial-policies)因 Nature 網站 cookie/SSO 重導向迴圈,WebFetch 無法直接取得內文,只能依賴 Nature Portfolio 通用 AI 政策頁的 WebSearch 摘要,未能確認 NMI 是否有額外於通用政策之外的專屬規定
+- **positioning.accepts_now**: The list of recent articles on the journal's home page at nature.com could not be read directly (the cookie wall redirect failed repeatedly), and there is only an aims&scope summary, which is not enough to infer the specific topic/method trends of 'what is actually being accepted now', so it is left blank to avoid speculation
+- **positioning.framing_required**: No evidence was found of any recent CFP or special issue call requiring a particular framing
+- **experiential.desk_reject_pct**: SciRev provides only the average number of days to a desk rejection decision (11 days), not the desk rejection proportion; users have not filled in this field on the LetPub page; neither the muchong nor the zhihu threads give a specific percentage
+- **experiential.acceptance_note**: SciRev provides no acceptance rate; the zhihu thread could not be read because of a 403, so it could not be confirmed whether it contains relevant first-hand experience
+- **experiential.reviewer_culture**: The SciRev sample of n=4 is too small, and the only mention is that 'the Nature system can transfer rejected manuscripts to other journals in the same group', which describes a platform function rather than reviewer culture; there is no first-hand Reddit or Zhihu content to corroborate it, which is insufficient to support a subjective narrative, so it is left blank
+- **ai_policy.source_url (NMI-specific page)**: Because of the Nature site's cookie/SSO redirect loop, direct page read could not obtain the content of the NMI-specific editorial-policies page (nature.com/natmachintell/editorial-policies) directly; only the web search summary of the generic Nature Portfolio AI policy page could be relied on, and it could not be confirmed whether NMI has its own rules in addition to the generic policy
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 找到 1 則相關討論串(t-15456313),僅記錄投稿狀態時間軸(manuscript received → editor assigned → editor decision started,約11天),無審稿意見內容或桌拒率
-- 知乎 zhihu.com: 搜尋命中「如何評價現在的 Nature Machine Intelligence?」討論串,但頁面回傳 HTTP 403 無法讀取內容,標記為未能驗證(0 可用內容)
-- LetPub letpub.com.cn: 期刊頁面「平均審稿速度」「平均錄用比例」欄位為空,無使用者填寫具體數字 (0 results,誠實留空)
-- Reddit r/AskAcademia: WebSearch 未找到任何專門討論 Nature Machine Intelligence 審稿經驗的貼文 (0 results)
+- 小木虫 (Muchong, muchong.com): found 1 related thread (t-15456313), which records only a submission status timeline (manuscript received → editor assigned → editor decision started, about 11 days), with no review comment content or desk rejection rate
+- 知乎 (Zhihu, zhihu.com): the search matched the thread "How do you rate Nature Machine Intelligence now?" (title translated from Chinese), but the page returned HTTP 403 and its content could not be read; marked as unverified (0 usable content)
+- LetPub (letpub.com.cn): the 'average review speed' and 'average acceptance proportion' fields on the journal page are empty, with no specific figures filled in by users (0 results, left blank)
+- Reddit r/AskAcademia: web search found no post specifically discussing review experience at Nature Machine Intelligence (0 results)
 
 ---
 

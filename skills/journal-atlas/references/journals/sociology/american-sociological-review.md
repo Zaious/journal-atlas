@@ -284,7 +284,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists, 16 reviews, figures quoted above (retrieved 2026-11-23).
 - LetPub: not obtained (see above).
-- 小木虫 (muchong) and 知乎 (zhihu): web search "American Sociological Review 投稿 经验 审稿 周期 小木虫 OR 知乎 OR 经验贴" returned no muchong or zhihu thread about this journal; the results were journal-information pages (0 first-hand reports).
+- 小木虫 (muchong) and 知乎 (zhihu): web search "American Sociological Review submission experience review cycle Muchong OR Zhihu OR experience post" (in Chinese) returned no muchong or zhihu thread about this journal; the results were journal-information pages (0 first-hand reports).
 - fabiaoji: not checked directly.
 - Reddit: web search "reddit sociology American Sociological Review desk reject submission experience reviewers" returned no Reddit thread (0 results); the search suggested r/AcademicSocialScience and r/sociology, which were not opened.
 

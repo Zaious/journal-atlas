@@ -217,7 +217,7 @@
 - **positioning.framing_required**: No current special-issue CFP or explicit 'preferred framing' language was found in this search pass (dl.acm.org CFP/about pages blocked at 403); left null rather than inferring a framing requirement from generic scope text.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — searched '小木虫 IMWUT 投稿 审稿 UbiComp' and '小木虫 IMWUT 大修 拒稿 经验': 0 results specific to IMWUT; only generic unrelated journal revision/rejection threads surfaced.
+- Muchong (小木虫) muchong.com — searched 'Muchong IMWUT submission review UbiComp' and 'Muchong IMWUT major revision rejection experience' (in Chinese): 0 results specific to IMWUT; only generic unrelated journal revision/rejection threads surfaced.
 - 知乎 zhihu.com — searched '知乎 IMWUT 投稿经验': found background/informational posts only (e.g. Tsinghua team's IMWUT Best Paper announcement, an explainer on IMWUT-vs-UbiComp equivalence); no first-hand review-experience or reviewer-culture threads.
 - fabiaoji — not independently queryable via general web search in this pass; no results surfaced organically alongside 小木虫/知乎 queries, treated as 0 results rather than skipped.
 - Reddit r/AskAcademia — searched 'reddit AskAcademia IMWUT review experience': 0 relevant results; search returned unrelated patent/document-review and open-science papers.

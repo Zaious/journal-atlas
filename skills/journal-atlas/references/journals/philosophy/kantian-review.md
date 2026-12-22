@@ -194,24 +194,24 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://scirev.org/journal/kantian-review/ (查得:0 筆使用者評論,duration/acceptance rate 皆顯示 n/a)
+- https://scirev.org/journal/kantian-review/ (found: 0 user reviews, duration/acceptance rate all show n/a)
 - https://www.cambridge.org/core/journals/kantian-review/information/author-instructions
 - https://www.cambridge.org/core/journals/kantian-review/latest-issue
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 頁面顯示 0 則評論、審稿時間欄位為 n/a;小木虫/知乎/fabiaoji/Reddit AskAcademia 均查無任何投稿者第一手分享,無任何可查證數字來源
-- **experiential.desk_reject_pct**: 同上,SciRev 該期刊接受率欄位為 n/a,無其他公開論壇資料佐證,拒絕沿用通用哲學期刊常見數字
-- **experiential.acceptance_note**: 無任何投稿者第一手經驗分享(中英文皆查無),無法產出具體、非泛化的接受/拒絕經驗描述
-- **experiential.reviewer_culture**: 查無任何具體、可歸因來源的審稿人風格/文化描述;依規則不得無來源臆測審稿文化
-- **ai_policy.gate/leniency**: Kantian Review 官方作者指引頁與 Cambridge Core 期刊資訊頁均未列出期刊專屬 AI 使用政策段落,僅能以 Cambridge University Press 出版社通用聲明(2023年發布之 AI research ethics policy)代入,無法確認該期刊是否有更嚴格的補充規定
+- **experiential.review_time_months**: The SciRev page shows 0 reviews and the review time field is n/a; no first-hand submitter sharing was found on 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit AskAcademia, and there is no verifiable source of figures
+- **experiential.desk_reject_pct**: As above, SciRev's acceptance rate field for this journal is n/a, and no other public forum material corroborates; reusing figures common to philosophy journals in general is refused
+- **experiential.acceptance_note**: There is no first-hand submitter experience sharing (none found in Chinese or English), so no specific, non-generic account of acceptance/rejection experience can be produced
+- **experiential.reviewer_culture**: No description of reviewer style/culture from any specific, attributable source was found; under this atlas's sourcing rule, review culture must not be speculated without a source
+- **ai_policy.gate/leniency**: Neither Kantian Review's official author instructions page nor the Cambridge Core journal information page has a journal-specific AI use policy paragraph; only Cambridge University Press's publisher-wide statement (the AI research ethics policy released in 2023) can be substituted, and it could not be confirmed whether the journal has stricter supplementary rules
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內搜尋「Kantian Review」查無任何相關討論串或期刊點評 (0 results)
-- 知乎 zhihu — 搜尋「Kantian Review 期刊 投稿 審稿」查無相關回答或文章 (0 results)
-- fabiaoji (發表易) — 搜尋「Kantian Review fabiaoji 期刊」查無該站收錄此期刊的討論頁 (0 results)
-- Reddit r/AskAcademia — 搜尋「Kantian Review review time」查無相關討論串,僅出現期刊基本資料頁 (0 results)
-- SciRev — 期刊頁面存在但 0 則使用者評論,審稿時間/接受率欄位皆為 n/a
+- 小木虫 (Muchong, muchong.com) — the on-site search for "Kantian Review" found no related thread or journal review (0 results)
+- 知乎 (Zhihu) — the search "Kantian Review journal submission review" (Chinese search terms, translated) found no related answer or article (0 results)
+- fabiaoji (發表易) — the search "Kantian Review fabiaoji journal" (Chinese search terms, translated) found no discussion page on the site covering this journal (0 results)
+- Reddit r/AskAcademia — the search "Kantian Review review time" found no related thread, only basic journal information pages (0 results)
+- SciRev — the journal page exists but has 0 user comments, and the review time/acceptance rate fields are both n/a
 
 ---
 

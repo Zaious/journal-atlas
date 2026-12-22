@@ -197,25 +197,25 @@
 - SciRev (無本刊獨立條目)
 - https://link.springer.com/journal/11017 (官方 aims & scope,WebSearch 摘要)
 - https://link.springer.com/journal/11017/submission-guidelines; https://www.springernature.com/gp/policies/editorial-policies
-- https://link.springer.com/journal/11017/volumes-and-issues (經 Springer 授權重導向抓取之專刊列表)
-- 刊鹿/deeredit.com (欄位存在但標註非官方且無填值)
+- https://link.springer.com/journal/11017/volumes-and-issues (special issue list fetched via the Springer authorization redirect)
+- 刊鹿 (Kanlu)/deeredit.com (the field exists but is marked unofficial and has no value filled in)
 - 小木虫 (0 結果)
 - 知乎 (0 結果)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 投稿指引僅在資料匿名化語境中附帶提及 double-blind ('If the journal...uses double-blind peer review...'),未明確聲明本刊實際採用的審稿制度(single- vs double-blind)。WebFetch 兩次嘗試(submission-guidelines 頁面經 Springer 登入重導向後取得的內容)均未給出確定聲明,故標記為條件式引用而非確認事實。
-- **preprint.allowed**: 投稿指引頁面(經授權重導向後抓取)未包含任何 preprint/預印本相關條款;Springer Nature 集團通用政策雖多數期刊允許預印本,但因未在本刊頁面上直接確認,依規則不可填入通用數字/規則,故留空。
-- **experiential.review_time_months**: SciRev 搜尋本刊無獨立條目(WebSearch 'site:scirev.org' 及直接 WebFetch scirev.org/journal/theoretical-medicine-and-bioethics 均失敗/無資料),中文論文中介網站「刊鹿」(deeredit.com)明確標註其審稿週期與錄取率欄位為「數據非官方，來自網友分享經驗」且實際頁面未填入具體數字。
-- **experiential.desk_reject_pct**: 未找到任何一手來源(SciRev、小木虫、知乎、fabiaoji、Reddit r/AskAcademia 搜尋均無此刊的桌拒相關討論)。
-- **experiential.reviewer_culture**: 跨語言檢索(小木虫、知乎、fabiaoji、Reddit AskAcademia)均無針對本刊審稿人風格/文化的具體第一手討論串,僅有期刊介紹性條目,不構成可用事實來源。
-- **positioning.accepts_now**: 未取得 2024-2026 個別文章標題清單(Springer 頁面僅列出 issue/專刊主題,未展開至單篇文章標題;ivySCI 文章列表頁 403 無法存取),僅能以最近專刊主題(Bioethics and Language, 2025;Facing a pandemic outbreak, 2024)推斷方向,無法精確描述當前徵稿重點。
+- **peer_review.type**: The submission guidelines mention double-blind only in passing in the context of data anonymization ('If the journal...uses double-blind peer review...') and do not explicitly state the review system this journal actually uses (single- vs double-blind). Two direct page read attempts (content obtained from the submission-guidelines page after the Springer login redirect) gave no definite statement, so it is marked as a conditional quotation rather than confirmed fact.
+- **preprint.allowed**: The submission guidelines page (fetched after the authorization redirect) contains no preprint-related clause; although the Springer Nature group's generic policy allows preprints for most journals, this was not confirmed directly on the journal's page, and under this atlas's sourcing rule generic figures/rules must not be filled in, so it is left blank.
+- **experiential.review_time_months**: The SciRev search found no separate entry for this journal (the web search 'site:scirev.org' and a direct direct page read of scirev.org/journal/theoretical-medicine-and-bioethics both failed / had no data), and the Chinese paper agency site 「刊鹿」 (Kanlu) (deeredit.com) explicitly labels its review time and acceptance rate fields "data is unofficial, from experience shared by users", with no specific figures actually filled in on the page.
+- **experiential.desk_reject_pct**: No first-hand source was found (searches of SciRev, 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, and Reddit r/AskAcademia showed no desk rejection discussion for this journal).
+- **experiential.reviewer_culture**: Cross-language searches (小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, Reddit AskAcademia) found no specific first-hand thread on this journal's reviewer style/culture, only introductory journal entries, which do not constitute a usable factual source.
+- **positioning.accepts_now**: A list of individual 2024-2026 article titles was not obtained (the Springer page lists only issue/special issue themes without expanding to individual article titles; the ivySCI article list page returned 403 and could not be accessed), so the direction can only be inferred from recent special issue themes (Bioethics and Language, 2025; Facing a pandemic outbreak, 2024), and the current call priorities cannot be described precisely.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內無「Theoretical Medicine and Bioethics」相關討論串,WebSearch 僅回傳期刊介紹性條目(0 first-hand results)
-- 知乎 zhihu — 無投稿/審稿經驗分享,WebSearch 僅回傳期刊介紹(0 first-hand results)
-- fabiaoji — 未搜到 fabiaoji.com 專屬條目;改以同性質中文投稿中介站「刊鹿」(deeredit.com)取得頁面,但其審稿週期/錄取率欄位標註為'數據非官方,來自網友分享經驗'且未填入具體數字 (0 usable data points)
-- Reddit r/AskAcademia — WebSearch 未找到任何提及本刊的討論串 (0 results)
-- SciRev — 期刊介紹頁提及 SciRev 有一般性資料庫,但本刊未收錄獨立評論頁(WebFetch 404/無條目,0 reviews)
+- 小木虫 (Muchong) muchong.com — no thread related to "Theoretical Medicine and Bioethics" on the site; web search returned only introductory journal entries (0 first-hand results)
+- 知乎 (Zhihu) — no submission/review experience sharing; web search returned only journal introductions (0 first-hand results)
+- fabiaoji — no dedicated fabiaoji.com entry was found; a page was obtained instead from a Chinese submission agency site of the same kind, 「刊鹿」 (Kanlu) (deeredit.com), but its review time / acceptance rate fields are labelled 'data is unofficial, from experience shared by users' and no specific figures are filled in (0 usable data points)
+- Reddit r/AskAcademia — web search found no thread mentioning this journal (0 results)
+- SciRev — the journal introduction page mentions that SciRev has a general database, but this journal has no separate review page listed (direct page read 404/no entry, 0 reviews)
 
 ---
 

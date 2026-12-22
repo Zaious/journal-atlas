@@ -208,29 +208,29 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- LetPub (http://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=16364) — 頁面同時顯示「36 週」審稿週期與「0 shared cases」矛盾，判定為不可信的通用估計值而非本刊實測數據，故未採用
+- LetPub (http://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=16364) — the page shows both a '36 weeks' review cycle and '0 shared cases', a contradiction; judged to be an unreliable generic estimate rather than measured data for this journal, so not adopted
 - https://authors.wiley.com/ethics-guidelines/index.html
-- https://onlinelibrary.wiley.com/journal/3637 (官方學門範疇敘述，經 WebSearch 摘錄)
+- https://onlinelibrary.wiley.com/journal/3637 (official description of the field scope, excerpted via web search)
 - https://onlinelibrary.wiley.com/page/journal/3637/homepage/productinformation.html
-- https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/ — 具體記錄本刊母集團(Hindawi/Wiley) 2023-2025 大規模論文工廠撤稿事件，PMC 上可查到本刊本身即有數篇因此被撤回的文章(如 PMC10356437, PMC10700863, PMC10533236)，屬於與稽核可信度直接相關的具體、可查證事實
-- https://scirev.org/journal/advances-in-human-computer-interaction/ — 0 reviews submitted，所有時間/接受率欄位皆 n/a
-- https://www.iikx.com/sci/technology/27063.html — 平均審稿速度/錄用比例欄位皆空白，投稿經驗分享區無內容
+- https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/ — specifically records the 2023-2025 large-scale paper mill retraction events at this journal's parent group (Hindawi/Wiley); PMC shows that several articles from this journal itself were retracted as a result (such as PMC10356437, PMC10700863, PMC10533236), a specific, verifiable fact directly relevant to assessing audit credibility
+- https://scirev.org/journal/advances-in-human-computer-interaction/ — 0 reviews submitted, all time/acceptance rate fields n/a
+- https://www.iikx.com/sci/technology/27063.html — the average review speed/acceptance ratio fields are both blank, and the submission experience section has no content
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 0 reviews；LetPub 顯示 0 shared cases 卻矛盾地列出 36 週，判定不可信；iikx.com 審稿速度欄位空白；中英文論壇(小木虫/知乎/Reddit)皆無討論，故不採信任何數字，留空
-- **experiential.desk_reject_pct**: SciRev、LetPub、iikx.com 及所有中英文論壇搜尋皆無此刊具體退稿率數據
-- **experiential.acceptance_note**: 無任何一手投稿者經驗分享（LetPub/iikx 投稿經驗欄位皆為空），僅有出版社層級的 APC/OA 說明，非投稿者第一手接受度敘述
-- **experiential.reviewer_culture**: 小木虫、知乎、Reddit r/AskAcademia 搜尋均為 0 相關結果，無具體來源可支撐審稿人文化的任何主觀描述，依規則不得杜撰
-- **positioning.framing_required**: 未能取得本刊自身官網 2025-2026 卷目次或現行 Special Issue CFP（Wiley TOC 頁 WebFetch 回傳 402 Payment Required，DOAJ TOC 回傳 403 Forbidden），搜尋到的「HCI 特刊」多為 MDPI 等其他出版社的同名主題特刊，非本刊，故無法確認本刊是否有現行徵稿框架要求
-- **peer_review.type**: single-anonymized 的判定來自 WebSearch 摘要引述作者指南頁內容，未能以 WebFetch 直接開啟該頁核實原文（回傳 402），信心中等
+- **experiential.review_time_months**: SciRev 0 reviews; LetPub shows 0 shared cases yet contradictorily lists 36 weeks, judged not credible; the iikx.com review speed field is blank; no discussion on Chinese or English forums (Muchong 小木虫/Zhihu 知乎/Reddit), so no figure is adopted, left blank
+- **experiential.desk_reject_pct**: SciRev, LetPub, iikx.com and all Chinese and English forum searches had no specific rejection rate data for this journal
+- **experiential.acceptance_note**: no first-hand submitter experience accounts (the LetPub/iikx submission experience fields are both empty), only publisher-level APC/OA notes, not a first-hand submitter account of acceptance
+- **experiential.reviewer_culture**: searches of Muchong (小木虫), Zhihu (知乎) and Reddit r/AskAcademia all had 0 relevant results, with no specific source to support any subjective description of reviewer culture; under this atlas's sourcing rule, nothing may be fabricated
+- **positioning.framing_required**: the 2025-2026 volume tables of contents on the journal's own site or a current Special Issue CFP could not be obtained (direct page read on the Wiley TOC page returned 402 Payment Required, the DOAJ TOC returned 403 Forbidden); the 'HCI special issues' found by search are mostly same-themed special issues from other publishers such as MDPI, not this journal, so it cannot be confirmed whether the journal has current call-for-papers framing requirements
+- **peer_review.type**: the single-anonymized determination comes from a web search summary quoting the author guidelines page; the page could not be opened directly to verify the original (returned 402), medium confidence
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 未找到本刊專屬討論串（僅搜尋到同名不同刊「Advances in Electrical and Computer Engineering」等無關結果），0 results
-- 知乎 zhihu — 未找到本刊投稿經驗討論，僅有一篇與本刊無關的人機互動綜述文獻整理文章，0 results (relevant)
-- fabiaoji.com — 搜尋僅命中同類其他期刊(如 Computers in Human Behavior)頁面，未見本刊專屬頁面內容，0 results
-- Reddit r/AskAcademia — site:reddit.com 搜尋無任何本刊相關討論，0 results
-- LetPub（中文審稿經驗聚合平台）— 有本刊頁面但顯示 0 shared cases，其列出的「36 週」審稿週期與此矛盾，判定不可靠
-- iikx.com（中文 SCI 投稿經驗站）— 有本刊頁面但審稿速度/錄用比例欄位皆空白，投稿經驗分享區無內容
+- Muchong (小木虫) muchong.com — no thread specific to this journal was found (the search found only unrelated results such as the similarly named but different journal 'Advances in Electrical and Computer Engineering'), 0 results
+- Zhihu (知乎) zhihu — no submission experience discussion of this journal was found, only one article compiling review literature on human-computer interaction unrelated to this journal, 0 results (relevant)
+- fabiaoji.com — the search matched only pages for other similar journals (such as Computers in Human Behavior), with no page content specific to this journal seen, 0 results
+- Reddit r/AskAcademia — the site:reddit.com search had no discussion related to this journal, 0 results
+- LetPub (Chinese review experience aggregator platform) — has a page for this journal but shows 0 shared cases; the '36 weeks' review cycle it lists contradicts this and is judged unreliable
+- iikx.com (Chinese SCI submission experience site) — has a page for this journal but the review speed/acceptance ratio fields are both blank, and the submission experience section has no content
 
 ---
 

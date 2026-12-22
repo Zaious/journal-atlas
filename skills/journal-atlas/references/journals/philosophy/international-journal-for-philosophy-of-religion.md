@@ -201,16 +201,16 @@
 - https://scirev.org/journal/international-journal-for-philosophy-of-religion/
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 頁面顯示 0 筆審稿回報("No reviews have yet been submitted for this journal"),無任何時長資料
-- **experiential.desk_reject_pct**: SciRev 無資料;搜尋小木虫/知乎/Reddit AskAcademia 均未找到任何針對此刊的具體審稿經驗討論
-- **experiential.acceptance_note**: 無任何第一手投稿者經驗文可查,拒絕捏造通用敘事
-- **experiential.reviewer_culture**: 跨語言查核(小木虫、知乎、Reddit r/AskAcademia)均為 0 結果,無具體來源支持審稿人文化描述
-- **peer_review.type**: submission-guidelines 頁面重導向至需登入的 idp.springer.com,未能取得期刊逐字聲明的審稿制度(single/double-blind)原文,僅能依 Wikipedia 概述確認為 peer-reviewed
+- **experiential.review_time_months**: The SciRev page shows 0 review reports ("No reviews have yet been submitted for this journal"), with no duration data at all
+- **experiential.desk_reject_pct**: SciRev has no data; searches of 小木虫 (Muchong)/知乎 (Zhihu)/Reddit AskAcademia found no specific discussion of review experience for this journal
+- **experiential.acceptance_note**: There is no first-hand submitter experience post to consult; inventing a generic narrative is refused
+- **experiential.reviewer_culture**: Cross-language checks (小木虫 (Muchong), 知乎 (Zhihu), Reddit r/AskAcademia) all gave 0 results; no specific source supports a description of reviewer culture
+- **peer_review.type**: The submission-guidelines page redirected to idp.springer.com, which requires login, so the journal's verbatim statement of its review system (single/double-blind) could not be obtained; it can only be confirmed as peer-reviewed from the Wikipedia overview
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「International Journal for Philosophy of Religion 审稿」0 相關結果(僅返回控制類期刊排名等不相關內容)
-- 知乎 zhihu.com — 同上搜尋 0 相關結果
-- Reddit r/AskAcademia — 搜尋 0 相關討論串;唯一相關命中為英文哲學部落格 Philosophers' Cocoon 的期刊排名討論串(非 Reddit,但屬同類經驗性英文論壇來源),提供了 Tier 2/核心期刊定位但無審稿時長/文化細節
+- 小木虫 (Muchong, muchong.com) — search for "International Journal for Philosophy of Religion review" (Chinese search terms, translated), 0 relevant results (only irrelevant content such as control-field journal rankings was returned)
+- 知乎 (Zhihu, zhihu.com) — the same search, 0 relevant results
+- Reddit r/AskAcademia — the search found 0 related threads; the only relevant hit was a journal ranking thread on the English philosophy blog Philosophers' Cocoon (not Reddit, but the same kind of experiential English forum source), which gave a Tier 2/core journal placement but no review duration or culture details
 
 ---
 

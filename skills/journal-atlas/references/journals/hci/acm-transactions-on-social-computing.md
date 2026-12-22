@@ -231,7 +231,7 @@
 - 小木虫 muchong.com: targeted search query returned no matching forum threads about this journal
 - 知乎 zhihu.com: search surfaced only generic ACM Transactions投稿經驗文章 (not TSC-specific); no thread names this journal
 - Reddit r/AskAcademia: search returned no thread mentioning this journal
-- myhuiban.com (中文期刊社群): journal page exists (ISSN listed as 2469-7826, likely the online ISSN) but comment section is empty — '尚無留言'
+- myhuiban.com (Chinese journal community): journal page exists (ISSN listed as 2469-7826, likely the online ISSN) but comment section is empty — 'no comments yet'
 
 ---
 

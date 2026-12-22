@@ -312,7 +312,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists, 0 reviews, popularity score only.
 - LetPub: the search page for another journal in this batch returned a generic list; no journal-specific page for this journal was identified, so 0 usable results.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Journal of Documentation Emerald 期刊 投稿经验 审稿周期 小木虫 知乎" returned no muchong or zhihu thread about this journal (0 results); it returned an aggregator page whose review-speed and acceptance fields were blank.
+- 小木虫 (Muchong) and 知乎 (Zhihu): web search "Journal of Documentation Emerald journal submission experience review time Muchong Zhihu" (Chinese search terms, translated) returned no muchong or zhihu thread about this journal (0 results); it returned an aggregator page whose review-speed and acceptance fields were blank.
 - fabiaoji: not reached by web search; not checked directly.
 - Reddit: web search '"Journal of Documentation" Emerald submission experience reviewers desk reject reddit' returned no Reddit thread or first-hand author account (0 results).
 

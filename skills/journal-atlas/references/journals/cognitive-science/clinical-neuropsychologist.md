@@ -194,11 +194,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 未見期刊專屬 AI 政策頁,僅有出版社(Taylor & Francis)集團層級政策可查(WebFetch 被 403 擋下,以下轉引自 WebSearch 摘要,非逐字):生成式 AI 不得列為作者;若使用生成式 AI 協助寫作,須在文中揭露工具全名、版本與用途;作者對內容正確性負最終責任。另有搜尋摘要提到「Taylor & Francis 不允許將生成式 AI 用於產生或竄改研究/臨床測試的輸出結果」,但此句來自 AI 搜尋引擎二次摘要而非我方直接讀到原文,故信度打折,標記為 conditional/leniency=2(允許用但要揭露,非全面禁止但也非開放)。找不到 TCN 期刊層級的加嚴或放寬版本。
+**AI-research finding (policy):** No journal-specific AI policy page was seen; only the publisher (Taylor & Francis) group-level policy could be checked (direct page read was blocked with 403; the following is relayed from a web search summary, not verbatim): generative AI must not be listed as an author; if generative AI is used to assist writing, the text must disclose the tool's full name, version and purpose; authors bear final responsibility for the correctness of the content. A search summary also says that "Taylor & Francis does not permit the use of generative AI to create or manipulate results of research/clinical testing", but that sentence comes from an AI search engine's second-hand summary rather than from the original text read directly by this research, so its reliability is discounted; marked conditional/leniency=2 (use allowed but must be disclosed; not a full ban, but not open either). No stricter or looser TCN journal-level version was found.
 
-**AI-research finding (positioning — what the journal accepts now):** 2024-2026 近期刊出/線上優先文章涵蓋:AI 與自然語言處理於臨床神經心理學的敘事回顧 (2025.2547934)、生成式 AI 是否對表現效度測驗(PVT)安全性構成風險 (2024.2379023)、AI 於神經心理臨床實務的工具選擇/隱私/計費指引 (2026 Vol 40 No 3)、Minnesota Conference 神經心理學教育訓練指引 (2025.2520957)、亞裔美國病患族群的神經心理訓練與臨床實務現況 (2025.2523534)、Society for Clinical Neuropsychology 2023 策略計畫調查結果 (2025.2547020)、AACN 年會摘要輯 (2025 Vol39No4)。可見:實證研究、統合分析/系統性回顧、批判性整合回顧、常模/心理計量研究、法醫應用、專業議題(認證/教育訓練/倫理)調查、立場/共識聲明、書評、以及 'Grand Rounds' 單一個案報告(需含病史、醫學/神經影像、詳細神經心理評估結果、鑑別診斷討論)皆為期刊自述可接受類型。AI 相關主題本身正在成為近兩年常見投稿題材(以「AI 如何影響神經心理評估/臨床實務」為框架,而非 AI 生成論文本身)。
+**AI-research finding (positioning — what the journal accepts now):** Recent 2024-2026 published/online-first articles cover: a narrative review of AI and natural language processing in clinical neuropsychology (2025.2547934), whether generative AI poses a risk to the security of performance validity tests (PVT) (2024.2379023), guidance on tool selection/privacy/billing for AI in clinical neuropsychological practice (2026 Vol 40 No 3), the Minnesota Conference guidelines for neuropsychology education and training (2025.2520957), the state of neuropsychological training and clinical practice concerning Asian American patient populations (2025.2523534), results of the Society for Clinical Neuropsychology 2023 strategic plan survey (2025.2547020), and the AACN annual meeting abstracts (2025 Vol39No4). It can be seen that empirical research, meta-analyses/systematic reviews, critical integrative reviews, normative/psychometric research, forensic applications, surveys on professional issues (certification/education and training/ethics), position/consensus statements, book reviews, and 'Grand Rounds' single case reports (which must include history, medical/neuroimaging findings, detailed neuropsychological assessment results and discussion of differential diagnosis) are all types the journal states it accepts. AI-related topics are themselves becoming a common submission subject in the past two years (framed as 'how AI affects neuropsychological assessment/clinical practice', not AI-generated papers as such).
 
-**AI-research finding (experiential):** 出版社自報整體接受率約 30%(2024 年度指標)。 
+**AI-research finding (experiential):** The publisher's self-reported overall acceptance rate is about 30% (2024 annual metrics).
 
 **Sources cited in this pass:**
 - https://scirev.org (搜尋 'Clinical Neuropsychologist' 顯示 'Journal – 0 reviews')
@@ -212,16 +212,16 @@
 - https://www.tandfonline.com/journals/ntcn20/about-this-journal (T&F 官方 journal metrics 頁,自報數據)
 
 **Fields no evidence was found for:**
-- **ai_policy (期刊層級)**: T&F 官網 AI 政策頁對 WebFetch 回傳 403,僅能靠 WebSearch 二次摘要取得政策要點,且找不到 TCN 期刊本身的專屬 AI 政策頁或投稿須知中的 AI 段落(files.taylorandfrancis.com/ntcnauth.pdf 同樣 403 無法直接讀取原文核對)
-- **preprint.allowed (期刊層級)**: 僅有 T&F 集團通用政策,未查得 TCN 專屬聲明或 embargo 天數
-- **experiential.reviewer_culture**: SciRev 該刊 0 篇評論;搜尋小木虫、知乎、Reddit r/AskAcademia 均未找到針對此刊審稿人風格/文化的具體第一手討論,只有期刊簡介與影響因子類型的轉載內容
-- **experiential.desk_reject_pct**: 官方 journal metrics 頁未拆分桌拒率與送外審後拒稿率,僅提供合併的『4 天平均首次決定』與『30% 接受率』,無法反推桌拒比例;SciRev/論壇均無第一手數據
+- **ai_policy (journal level)**: the AI policy page on the T&F site returned 403 to a direct page read, so the policy points could only be obtained from a second-hand web search summary, and no AI policy page specific to TCN itself or AI section in its submission instructions was found (files.taylorandfrancis.com/ntcnauth.pdf likewise returned 403, so the original could not be read directly to check)
+- **preprint.allowed (journal level)**: there is only the T&F group general policy; no TCN-specific statement or embargo period in days was found
+- **experiential.reviewer_culture**: SciRev has 0 reviews for this journal; searches of Muchong (小木虫), Zhihu (知乎) and Reddit r/AskAcademia found no specific first-hand discussion of this journal's reviewer style/culture, only reposted content such as journal profiles and impact factors
+- **experiential.desk_reject_pct**: the official journal metrics page does not separate the desk rejection rate from the post-review rejection rate; it gives only the combined '4 days average to first decision' and '30% acceptance rate', from which the desk rejection share cannot be derived; neither SciRev nor forums have first-hand data
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 未找到針對 The Clinical Neuropsychologist 的專屬審稿討論帖,搜尋結果只帶出小木虫論壇首頁與其他期刊(如 Nature Communications)的審稿心得,0 個直接相關結果
-- 知乎 zhihu.com — 找到 1 篇期刊介紹文 (zhuanlan.zhihu.com/p/685095032),但 WebFetch 被知乎擋下(403)無法讀取內文查證是否含審稿時效/接受率等第一手經驗,WebSearch 摘要僅重複期刊基本資料(IF、創刊年、主編),未見具體投稿經驗
-- Reddit r/AskAcademia — 搜尋未返回任何針對本刊的討論串,0 results
-- fabiaoji — 未執行到獨立搜尋(中文搜尋結果被小木虫/知乎/一般 SCI 期刊推薦網站佔滿,未見 fabiaoji 站內結果)
+- Muchong (小木虫) muchong.com — no review discussion thread specific to The Clinical Neuropsychologist was found; the search results brought up only the Muchong forum home page and review accounts for other journals (such as Nature Communications), 0 directly relevant results
+- Zhihu (知乎) zhihu.com — found 1 journal introduction article (zhuanlan.zhihu.com/p/685095032), but direct page read was blocked by Zhihu (403), so the body could not be read to check whether it contains first-hand experience such as review timing/acceptance rate; the web search summary only repeats basic journal data (IF, founding year, editor-in-chief), with no specific submission experience seen
+- Reddit r/AskAcademia — the search returned no thread about this journal, 0 results
+- fabiaoji — no separate search was run (the Chinese search results were filled by Muchong/Zhihu/general SCI journal recommendation sites, and no results from within the fabiaoji site were seen)
 
 ---
 

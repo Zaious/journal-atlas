@@ -283,7 +283,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists, 0 reviews, popularity score only.
-- LetPub: a combined LetPub/Chinese-forum search ("Journal of the Royal Anthropological Institute JRAI 期刊 投稿 审稿 周期 经验 小木虫 知乎 发表几 letpub") returned no LetPub page for this journal.
+- LetPub: a combined LetPub/Chinese-forum search ("Journal of the Royal Anthropological Institute JRAI journal submission review time experience Muchong Zhihu Fabiaoji letpub", in Chinese) returned no LetPub page for this journal.
 - 小木虫 (muchong) and 知乎 (zhihu): the same search returned no thread or post about this journal.
 - fabiaoji: the same search returned no fabiaoji page; not checked directly.
 - Reddit: web search with "submission experience", "review time", "double-blind", "reddit" and "scirev" returned no Reddit thread and no SciRev data for this journal.

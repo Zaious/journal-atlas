@@ -215,17 +215,17 @@
 - https://scirev.org/journal/journal-of-the-experimental-analysis-of-behavior/
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 頁面顯示「No reviews have yet been submitted for this journal」,首輪審查時長、總處理時長、拒稿時長全部 n/a;查無小木虫、知乎、Reddit r/AskAcademia 任何一手討論串提及本刊審稿時長
-- **experiential.desk_reject_pct**: SciRev 無資料(0 reviews);未在中英論壇找到任何提及本刊 desk-reject 比例的一手貼文
-- **experiential.acceptance_note**: 查無任何一手投稿經驗分享(小木虫搜尋「JEAB 投稿 審稿」僅返回無關的通用論壇版面連結、知乎搜尋僅返回無關期刊介紹文,Reddit 搜尋零結果)
-- **experiential.reviewer_culture**: 無具體來源支持任何審稿人風格/文化描述,依規則不得憑空編造通用敘事
-- **ai_policy (journal-specific page)**: JEAB 官方 forauthors.html 對 WebFetch 回傳 402 Payment Required,無法直接讀取逐字條款以確認是否有期刊層級補充規定(僅能引用 Wiley 出版社通用政策 PDF 作為代理事實,該 PDF 本身 WebFetch 也 402,僅能靠 WebSearch 摘要轉述)
-- **positioning.accepts_now (2026 CFP)**: 未能取得期刊最新一期完整目次或現行 Call for Papers/special issue 公告頁(Wiley 頁面對 WebFetch 一律 402),positioning 判斷主要依賴一篇 2025 年的期刊自我盤點論文,而非直接瀏覽近期目次
+- **experiential.review_time_months**: the SciRev page shows "No reviews have yet been submitted for this journal", with first-round review duration, total handling duration and rejection duration all n/a; no first-hand thread on 小木虫 (Muchong), 知乎 (Zhihu) or Reddit r/AskAcademia mentioning this journal's review time was found
+- **experiential.desk_reject_pct**: no data on SciRev (0 reviews); no first-hand post mentioning this journal's desk-reject ratio was found on Chinese or English forums
+- **experiential.acceptance_note**: no first-hand submission experience sharing was found (a Muchong search for "JEAB submission review" returned only unrelated generic forum board links, a Zhihu search returned only unrelated journal introduction articles, and a Reddit search had zero results)
+- **experiential.reviewer_culture**: no specific source supports any description of reviewer style/culture; under this atlas's sourcing rule a generic narrative must not be invented from nothing
+- **ai_policy (journal-specific page)**: JEAB's official forauthors.html returned 402 Payment Required to a direct page read, so the verbatim terms could not be read directly to confirm whether there are journal-level supplementary rules (only Wiley's publisher-wide policy PDF could be cited as a proxy fact; direct page read of that PDF also returned 402, so it could only be relayed from a web search summary)
+- **positioning.accepts_now (2026 CFP)**: the full table of contents of the journal's latest issue or a current Call for Papers/special issue announcement page could not be obtained (Wiley pages consistently return 402 to a direct page read), so the positioning judgment relies mainly on a 2025 self-review paper by the journal rather than direct browsing of recent tables of contents
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — WebSearch「JEAB 投稿 審稿 muchong 小木虫」:0 個與本刊相關的一手討論串,僅返回通用投稿版面連結
-- 知乎 zhihu.com — WebSearch「知乎 JEAB 期刊 行為分析」:0 個與本刊直接相關結果,僅有無關期刊介紹文章與一篇功能分析研究綜述(非投稿經驗)
-- Reddit r/AskAcademia — WebSearch「site:reddit.com JEAB journal experimental analysis behavior」:0 結果;另一查詢「reddit AskAcademia review time」亦未返回任何 Reddit 連結
+- 小木虫 (Muchong) muchong.com — web search "JEAB submission review muchong Muchong" (in Chinese): 0 first-hand threads related to this journal, only generic submission board links returned
+- 知乎 (Zhihu) zhihu.com — web search "Zhihu JEAB journal behavior analysis" (in Chinese): 0 results directly related to this journal, only unrelated journal introduction articles and one research review on functional analysis (not submission experience)
+- Reddit r/AskAcademia — web search "site:reddit.com JEAB journal experimental analysis behavior": 0 results; another query "reddit AskAcademia review time" also returned no Reddit links
 - SciRev — 直接 WebFetch scirev.org 頁面:0 reviews submitted,全部指標 n/a
 
 ---

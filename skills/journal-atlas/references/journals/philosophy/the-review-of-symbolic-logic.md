@@ -201,16 +201,16 @@
 - https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 本刊 journal-policies 與 instructions-for-peer-reviewers 頁面(後者 404)均未載明是單盲/雙盲/公開審查;僅確認採用 OPRS(Online Peer Review Service)投稿平台，未說明匿名化程度。
-- **experiential.desk_reject_pct**: SciRev 頁面該欄位顯示 n/a,無跨語言論壇補充數據，故留空。
-- **experiential.reviewer_culture**: 無任何小木虫/知乎/Reddit/SciRev 文字描述審稿人風格或審稿文化，僅有 1 篇 SciRev 報告提及「一位審稿人對領域不熟悉」，樣本過少不足以概括為文化描述，故不填入該欄位、改記錄於 acceptance_note 作為單一案例。
-- **ai_policy.gate/leniency**: 查無本刊(RSL)專屬 AI 政策頁面，僅有 Cambridge University Press 出版社層級 2023 年通用 AI 倫理政策，非期刊專屬,故 signal_quality 僅 2。
+- **peer_review.type**: Neither the journal's journal-policies page nor its instructions-for-peer-reviewers page (the latter 404) states whether review is single-blind/double-blind/open; it was only confirmed that the OPRS (Online Peer Review Service) submission platform is used, with no statement of the degree of anonymization.
+- **experiential.desk_reject_pct**: The SciRev page field shows n/a, and there is no supplementary data from cross-language forums, so it is left blank.
+- **experiential.reviewer_culture**: There is no text on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit/SciRev describing reviewer style or review culture; only 1 SciRev report mentions that 'one reviewer was unfamiliar with the field', too small a sample to summarise as a description of culture, so the field is not filled and it is recorded in acceptance_note as a single case instead.
+- **ai_policy.gate/leniency**: No AI policy page specific to this journal (RSL) was found, only Cambridge University Press's publisher-level 2023 generic AI ethics policy, not journal-specific, so signal_quality is only 2.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「符號邏輯評論」相關投稿討論串,0 筆與本刊相關的實質結果,僅通用論壇入口頁
-- 知乎 zhihu — 搜尋「Review of Symbolic Logic」投稿/審稿,0 筆相關討論串
-- Reddit r/AskAcademia — 搜尋本刊投稿經驗,0 筆相關貼文
-- SciRev — 有 1 筆自陳審稿經驗報告(已採用於 experiential 層,樣本量=1,信心低)
+- 小木虫 (Muchong) muchong.com — searched submission threads related to "Review of Symbolic Logic" (Chinese title, translated), 0 substantive results related to this journal, only general forum entry pages
+- 知乎 (Zhihu) — searched "Review of Symbolic Logic" submission/review, 0 related threads
+- Reddit r/AskAcademia — searched for submission experience at this journal, 0 related posts
+- SciRev — there is 1 self-reported review experience report (used in the experiential layer, sample size=1, low confidence)
 
 ---
 

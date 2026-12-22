@@ -197,11 +197,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 期刊專屬政策(CCC Generative AI Policy,2025年10月採行)。作者可使用GenAI工具「支援」而非「取代」學術勞動,須附不超過200字的揭露聲明,列出使用的工具、支援的任務、人類作者比例,並確認對原創性與倫理負全責。揭露本身不構成拒稿理由。審稿人則被明確禁止將手稿任何部分輸入GenAI平台做摘要或評估;僅能在不外洩手稿內容的前提下用AI輔助撰寫自己的審稿意見。整體屬「有條件開放、需揭露」的中度寬容政策,非全面禁止但管制嚴格,故評3/5。
+**AI-research finding (policy):** A journal-specific policy (CCC Generative AI Policy, adopted October 2025). Authors may use GenAI tools to "support" rather than "replace" scholarly labor, and must attach a disclosure statement of no more than 200 words listing the tools used, the tasks supported and the proportion of human authorship, and confirming full responsibility for originality and ethics. Disclosure itself is not grounds for rejection. Reviewers are explicitly prohibited from entering any part of a manuscript into GenAI platforms for summary or evaluation; they may only use AI to help write their own review comments without leaking manuscript content. Overall it is a moderately lenient "conditionally open, disclosure required" policy, not a total ban but strictly controlled, hence rated 3/5.
 
-**AI-research finding (positioning — what the journal accepts now):** CCC為修辭與寫作研究(composition/rhetoric studies)旗艦期刊,聚焦高等教育中寫作的教學與實務。近期(2025)刊出多篇GenAI相關研究專題(Symposium: On Generative AI),包含AI生成文本的句法複雜度分析、AI寫作中隱形人力勞動批判、AI修辭氣候(rhetorical climates of AI)等議題,顯示期刊目前積極歡迎AI/寫作交叉主題的投稿。
+**AI-research finding (positioning — what the journal accepts now):** CCC is the flagship journal of rhetoric and writing studies (composition/rhetoric studies), focusing on the teaching and practice of writing in higher education. Recently (2025) it published several GenAI-related research features (Symposium: On Generative AI), including topics such as analysis of the syntactic complexity of AI-generated text, critique of invisible human labor in AI writing, and rhetorical climates of AI, showing that the journal currently actively welcomes submissions on the intersection of AI and writing.
 
-**AI-research finding (experiential):** 目前無稿件積壓(no backlog),獲接受的稿件通常在接下來兩期內刊出。 
+**AI-research finding (experiential):** There is currently no manuscript backlog (no backlog), and accepted manuscripts are usually published within the next two issues.
 
 **Sources cited in this pass:**
 - https://cccc.ncte.org/cccc/ccc-generative-ai-policy/
@@ -211,15 +211,15 @@
 - https://publicationsncte.org/content/journals/10.58680/ccc202577139
 
 **Fields no evidence was found for:**
-- **preprint.allowed**: NCTE/CCCC官網及Write for CCC投稿頁均未提及preprint/SSRN政策,查無公開文件
-- **experiential.reviewer_culture**: SciRev無此期刊條目(0 reviews/無頁面);Reddit r/AskAcademia、知乎、小木虫、fabiaoji搜尋均無討論結果,查無可歸因來源的評審文化描述
+- **preprint.allowed**: neither the NCTE/CCCC official websites nor the Write for CCC submission page mentions a preprint/SSRN policy; no public document was found
+- **experiential.reviewer_culture**: SciRev has no entry for this journal (0 reviews/no page); searches of Reddit r/AskAcademia, 知乎 (Zhihu), 小木虫 (Muchong) and fabiaoji had no discussion results, and no description of reviewing culture from an attributable source was found
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 0 results — 查無該期刊相關討論(非中文學界常見投稿目標,屬美國修辭寫作學研究小眾期刊)
-- 知乎 zhihu: 0 results — 無相關投稿經驗或討論串
-- fabiaoji: 未檢索到獨立可用結果(搜尋未返回fabiaoji站內內容)
-- Reddit r/AskAcademia: 0 results — 未找到針對此期刊的討論串
-- SciRev: 該期刊無獨立頁面/無評論(0 reviews),非通訊/社科類SciRev收錄範圍典型對象
+- 小木虫 (Muchong) muchong.com: 0 results — no discussion related to this journal was found (not a common submission target in Chinese-language academia; a niche journal of American rhetoric and writing studies)
+- 知乎 (Zhihu) zhihu: 0 results — no related submission experience or thread
+- fabiaoji: no separate usable result was retrieved (the search returned no content from within the fabiaoji site)
+- Reddit r/AskAcademia: 0 results — no thread about this journal was found
+- SciRev: the journal has no separate page/no reviews (0 reviews); it is not a typical object of SciRev coverage for communication/social science journals
 
 ---
 

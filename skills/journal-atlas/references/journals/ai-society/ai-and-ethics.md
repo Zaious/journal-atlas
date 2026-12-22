@@ -275,7 +275,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev: page for this journal returned 404 (also /reviews/ai-and-ethics/); 0 reviews.
 - LetPub: search returned a LetPub page for a different journal (AI & Society); 0 for this journal.
-- 小木虫 (muchong) and 知乎: search for the journal name with 投稿, 审稿周期 and 经验 returned 0 posts about this journal; only the publisher and database pages appeared.
+- Muchong (小木虫) and Zhihu (知乎): search for the journal name with submission, review time and experience (Chinese terms) returned 0 posts about this journal; only the publisher and database pages appeared.
 - fabiaoji (发表记): search with the ISSN returned 0 results about this journal.
 - Reddit: search for submission, review and desk-reject experience returned 0 relevant threads.
 - Note: other, similarly named venues exist (for example the journal AI & Society and an independent site called "AI Ethics Journal"); the ISSN 2730-5953 was used to keep them apart.

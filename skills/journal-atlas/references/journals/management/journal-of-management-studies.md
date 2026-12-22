@@ -359,7 +359,7 @@ Africa* :: \bafrica\w*
 
 **Cross-language and forum checks performed:**
 - SciRev (English): 2 reviews read directly (https://scirev.org/reviews/journal-of-management-studies/); journal info fields empty.
-- 小木虫 (muchong), 知乎 (zhihu), fabiaoji: web search "Journal of Management Studies JMS 期刊 投稿 经验 审稿周期 小木虫 OR 知乎 OR 发表记" returned no muchong or zhihu thread about this journal (it returned the journal's own pages and a third-party aggregator); fabiaoji was not reached by the search and not checked directly.
+- 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji: web search "Journal of Management Studies JMS journal submission experience review time Muchong OR Zhihu OR Fabiaoji" (Chinese search terms, translated) returned no muchong or zhihu thread about this journal (it returned the journal's own pages and a third-party aggregator); fabiaoji was not reached by the search and not checked directly.
 - Reddit: web search "reddit Journal of Management Studies JMS desk reject submission experience review time" returned no Reddit thread about this journal.
 - Third-party submission guides seen in search results (a commercial blog and an AI-skill directory) were not used as evidence.
 

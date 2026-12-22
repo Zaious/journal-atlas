@@ -199,18 +199,18 @@
 - https://www.scirev.org/journal/notre-dame-journal-of-formal-logic/
 
 **Fields deliberately left blank, and why:**
-- **preprint.allowed**: NDJFL/Duke University Press 官網未見明文 arXiv 或其他預印本政策聲明;僅間接觀察到有已發表論文(如 arXiv:2401.03436)存在對應 arXiv 版本,顯示實務上可能容許,但無官方文字可引用,故留空避免臆測。
-- **experiential.review_time_months**: SciRev 該期刊頁面顯示 Duration first review round: n/a,無任何使用者提交評論(0 reviews),故留空。
+- **preprint.allowed**: No written policy statement on arXiv or other preprints was seen on the NDJFL/Duke University Press sites; it was only indirectly observed that some published papers (such as arXiv:2401.03436) have a corresponding arXiv version, showing that it may be tolerated in practice, but there is no official text to cite, so it is left blank to avoid speculation.
+- **experiential.review_time_months**: The SciRev page for this journal shows Duration first review round: n/a, with no user-submitted comments (0 reviews), so it is left blank.
 - **experiential.desk_reject_pct**: SciRev 顯示 % immediately rejected last year: n/a,無資料。
-- **experiential.acceptance_note**: SciRev 顯示 % accepted last year: n/a;搜尋小木虫、知乎、Reddit r/AskAcademia 均未找到任何提及本刊審稿經驗的第一手討論串(搜尋結果均為期刊資料庫/指標網站,非論壇實際發文)。
-- **experiential.reviewer_culture**: 無任何論壇/社群第一手描述可引用,依規則不得憑空生成通用敘事。
-- **ai_policy.gate 之期刊專屬版本**: 僅找到 Duke University Press 出版社層級的通用 AI 政策頁面,NDJFL 自身 for-authors 頁面未提及 AI/LLM 使用規定,故以出版社政策代替並已於 summary 註明此為推定。
+- **experiential.acceptance_note**: SciRev shows % accepted last year: n/a; searches of 小木虫 (Muchong), 知乎 (Zhihu), and Reddit r/AskAcademia found no first-hand thread mentioning review experience at this journal (the search results were all journal database/metrics sites, not actual forum posts).
+- **experiential.reviewer_culture**: There is no first-hand forum/community description to cite; under this atlas's sourcing rule, a generic narrative must not be generated out of nothing.
+- **ai_policy.gate journal-specific version**: Only Duke University Press's publisher-level generic AI policy page was found, and NDJFL's own for-authors page mentions no rules on AI/LLM use, so the publisher policy is substituted, with the summary noting that this is presumed.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 以「Notre Dame Journal of Formal Logic」「投稿」「審稿」查詢:搜尋引擎未回傳任何小木虫站內討論串(0 results,僅回傳期刊官網/指標站)
-- 知乎 zhihu — 以「數理邏輯 期刊 投稿」「NDJFL」查詢:僅回傳零星無關的知乎專欄(如期刊選擇工具介紹、數理邏輯書單推薦),未見任何針對本刊審稿經驗的具體回答(0 results relevant)
-- Reddit r/AskAcademia — 查詢「Notre Dame Journal of Formal Logic review」:未回傳任何 Reddit 討論串,僅期刊資料庫頁面(0 results)
-- SciRev.org — 期刊頁面存在但所有欄位(審稿時長/退稿率/接受率/評論)均為 n/a,0 則使用者評論
+- 小木虫 (Muchong, muchong.com) — queries with "Notre Dame Journal of Formal Logic" "submission" "review" (Chinese terms in these searches translated): the search engine returned no thread on the Muchong site (0 results, only the journal's official site / metrics sites returned)
+- 知乎 (Zhihu) — queries with "mathematical logic journal submission" (Chinese search terms, translated) and "NDJFL": returned only scattered unrelated Zhihu columns (such as introductions to journal selection tools and mathematical logic reading lists), with no specific answer about review experience at this journal (0 results relevant)
+- Reddit r/AskAcademia — query "Notre Dame Journal of Formal Logic review": no Reddit thread returned, only journal database pages (0 results)
+- SciRev.org — the journal page exists but all fields (review duration/rejection rate/acceptance rate/comments) are n/a, 0 user comments
 
 ---
 

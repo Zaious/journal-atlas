@@ -216,7 +216,7 @@
 - **ai_policy journal-specificity**: Could not confirm via direct fetch of dl.acm.org/journal/thri/author-guidelines (returned HTTP 403 to WebFetch) whether THRI adds any journal-specific AI clause beyond linking to the general ACM Policy on Authorship; treating the general ACM policy as the applicable fact but flagging it is not journal-verified verbatim
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — searched '小木虫 OR 知乎 THRI 人机交互 期刊 审稿'; returned only generic forum navigation pages and unrelated Chinese-journal review pages (电子学报, 计算机工程, 计算机学报); 0 results specific to ACM THRI
+- Muchong (小木虫) muchong.com — searched 'Muchong OR Zhihu THRI human-robot interaction journal review' (in Chinese); returned only generic forum navigation pages and unrelated Chinese-journal review pages (Acta Electronica Sinica, Computer Engineering, Chinese Journal of Computers); 0 results specific to ACM THRI
 - 知乎 zhihu — same query returned 0 THRI-specific results
 - fabiaoji — not queried as a standalone search in this pass; folded into the combined muchong/zhihu query which returned 0 relevant hits; recommend a standalone follow-up query
 - Reddit r/AskAcademia — searched 'reddit AskAcademia "Transactions on Human-Robot Interaction" review'; returned only ACM/SCImago/arXiv paper links, 0 Reddit threads surfaced

@@ -278,7 +278,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev (https://scirev.org/journal/educational-researcher/): one immediate-rejection entry (16 days); all review-duration, rating and share fields n/a; page text says "No reviews yet".
 - LetPub: search returned 0 results for this journal.
-- 小木虫 (muchong) and 知乎: search "Educational Researcher AERA 投稿经验 审稿周期 小木虫 OR 知乎" returned 0 posts about this journal.
+- Muchong (小木虫) and Zhihu (知乎): search "Educational Researcher AERA submission experience review time Muchong OR Zhihu" (partly in Chinese) returned 0 posts about this journal.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: search for submission, review and desk-reject experience returned 0 relevant threads.
 

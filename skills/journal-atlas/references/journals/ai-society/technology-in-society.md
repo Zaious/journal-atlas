@@ -283,7 +283,7 @@ Regexes used for every title count (case-insensitive, recounted on 2026-11-23 ov
 **Cross-language and experiential checks performed:**
 - SciRev: 3 reviews, first review round 4.8 months, total handling time for accepted manuscripts 4.8 months, immediate-rejection decision time 119 days, overall handling rated 1.0 of 5, quality of review reports 1.0 of 5, average review rounds 1.0.
 - LetPub: not located in the searches run; 0 results.
-- 小木虫 (muchong) and 知乎: search "Technology in Society 期刊 Elsevier 投稿经验 审稿周期 letpub 小木虫 知乎 reddit review time" returned 0 posts about this journal; the results were SciRev, consultancy and indexing pages.
+- Muchong (小木虫) and Zhihu (知乎): search "Technology in Society journal Elsevier submission experience review time letpub Muchong Zhihu reddit review time" (partly in Chinese) returned 0 posts about this journal; the results were SciRev, consultancy and indexing pages.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: the same search returned 0 relevant threads.
 

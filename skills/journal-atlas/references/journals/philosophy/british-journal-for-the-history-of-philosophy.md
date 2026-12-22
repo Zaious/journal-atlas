@@ -206,16 +206,16 @@ Only a single Daily Nous reader comment is available as first-hand support, noti
 - https://www.tandfonline.com/toc/rbjh20/current
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev 該刊頁面顯示'尚無任何評論提交'(0 reviews)，無量化 desk-reject 數字；Daily Nous 留言僅為質性描述('desk reject很少')，非可用百分比，故留空。
-- **ai_policy (journal-specific page)**: 本刊在 tandfonline.com 的 Instructions for Authors 頁面回傳 HTTP 403，無法直接確認該刊是否有超出 T&F 集團通用政策之額外規定(例如是否僅允許語言潤飾用途)，此欄以集團通用政策代入，信心度降低。
-- **preprint embargo length**: SHERPA/RoMEO 該刊出版政策頁(v2.sherpa.ac.uk/id/publication/5012)回傳 403，無法查證本刊專屬 AAM 自存 embargo 天數，僅能引用 T&F 集團通用 Green OA 政策說明。
-- **cross_language forum discussions (小木虫/知乎/Reddit)**: 三個管道皆搜尋不到任何直接討論本刊投審稿經驗的第一手貼文，詳見 cross_language_checked。
+- **experiential.desk_reject_pct**: The SciRev page for this journal shows 'no reviews submitted yet' (0 reviews), with no quantitative desk-reject figure; the Daily Nous comment is only a qualitative description ('desk rejects are rare'), not a usable percentage, so it is left blank.
+- **ai_policy (journal-specific page)**: The journal's Instructions for Authors page at tandfonline.com returned HTTP 403, so it could not be directly confirmed whether the journal has rules beyond the T&F group's generic policy (for example, whether only language polishing is allowed); the group's generic policy is substituted in this field, with lowered confidence.
+- **preprint embargo length**: The SHERPA/RoMEO publication policy page for this journal (v2.sherpa.ac.uk/id/publication/5012) returned 403, so the number of embargo days for AAM self-archiving specific to this journal could not be verified; only the T&F group's generic Green OA policy statement can be cited.
+- **cross_language forum discussions (小木虫/知乎/Reddit)**: None of the three channels yielded any first-hand post directly discussing submission and review experience at this journal; see cross_language_checked for details.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 知乎(zhihu.com) — 搜尋'British Journal for the History of Philosophy 投稿 審稿'及'投稿经验'：0 篇直接討論本刊投審稿經驗的文章，僅出現列出該刊為SSCI期刊清單的分類文章(無經驗內容)
-- 小木虫(muchong.com) — site:muchong.com 搜尋本刊名稱：0 相關結果，搜尋引擎僅回傳不相關的 arxiv/NCBI 論文
-- Reddit r/AskAcademia — 搜尋本刊名稱 + reddit + AskAcademia + review：0 篇 Reddit 討論串，僅回傳期刊官方頁面與 Scimago 資料
-- Daily Nous(英語哲學社群部落格，非官方要求清單內但屬同性質公開論壇) — 找到 1 則第一手讀者留言，內容已納入 experiential 欄位
+- 知乎 (Zhihu, zhihu.com) — searches for 'British Journal for the History of Philosophy submission review' and 'submission experience' (Chinese terms in these searches translated): 0 articles directly discussing submission and review experience at this journal, only a classification article listing it among SSCI journals (no experience content)
+- 小木虫 (Muchong, muchong.com) — site:muchong.com search for the journal's name: 0 relevant results, the search engine returned only irrelevant arxiv/NCBI papers
+- Reddit r/AskAcademia — search for the journal's name + reddit + AskAcademia + review: 0 Reddit threads, only the journal's official page and Scimago data were returned
+- Daily Nous (an English-language philosophy community blog, a public forum of the same nature) — found 1 first-hand reader comment, whose content has been included in the experiential field
 
 ---
 

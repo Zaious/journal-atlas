@@ -194,7 +194,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- SciRev https://scirev.org/journal/res-philosophica/ — 查詢結果：0 reviews submitted，無使用者評論資料
+- SciRev https://scirev.org/journal/res-philosophica/ — query result: 0 reviews submitted, no user review data
 - https://dailynous.com/2023/08/10/journal-to-begin-featuring-short-philosophical-essays/ (2024 Essay Prize CFP: Rationality and the First Person, 截止 2025-02-01)
 - https://resphilosophica.org/ (aims and scope)
 - https://resphilosophica.org/submissions/what-to-expect/ (官方審稿時程承諾)
@@ -202,13 +202,13 @@
 
 **Fields deliberately left blank, and why:**
 - **ai_policy (leniency, gate)**: the instruction pages have no AI rule for full articles; the only AI sentence found is in the call for the short essays (see AI Policy), so these two fields stay blank.
-- **experiential.reviewer_culture**: SciRev 上該刊 0 筆使用者評論；小木虫、知乎、fabiaoji、Reddit r/AskAcademia 均查無第一手審稿人風格/態度討論，無具體來源可支撐任何主觀敘述，故留白
-- **experiential.desk_reject_pct（主刊）**: 官方統計頁僅提供『含 desk reject 之平均決定天數』，未單獨拆分 desk-reject 比例數字；能查到的 68% 數字屬 Res Phil Shorts 欄目而非主刊論文，兩者投稿池不同不可套用，故主刊欄位留白
+- **experiential.reviewer_culture**: SciRev has 0 user reviews of this journal; no first-hand discussion of reviewer style/attitude was found on 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, or Reddit r/AskAcademia, and there is no specific source to support any subjective statement, so it is left blank
+- **experiential.desk_reject_pct (main journal)**: The official statistics page provides only 'average days to decision including desk rejects' and does not separately break out the desk-reject proportion; the 68% figure that can be found belongs to the Res Phil Shorts section, not main journal articles; the two have different submission pools and it cannot be applied, so the main journal field is left blank
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com：以「Res Philosophica」及相關哲學投稿關鍵字查詢，未見任何討論該刊之貼文（0 results，可能因該刊非 STEM 領域，小木虫社群較少涵蓋純哲學期刊）
-- 知乎 zhihu.com：查詢「Res Philosophica 投稿 心得 審稿」與相關詞，僅返回其他期刊/一般投稿經驗文章，未見針對本刊之討論（0 results）
-- fabiaoji：未見任何索引結果（0 results，該平台以中文核心期刊/科研服務為主，對純西方人文期刊涵蓋率低，未強行搜尋出無關結果）
+- 小木虫 (Muchong, muchong.com): queries with "Res Philosophica" and related philosophy submission keywords showed no post discussing the journal (0 results, possibly because the journal is not in a STEM field and the Muchong community rarely covers pure philosophy journals)
+- 知乎 (Zhihu, zhihu.com): queries for "Res Philosophica submission experience notes review" (Chinese search terms, translated) and related terms returned only articles on other journals / general submission experience, with no discussion of this journal (0 results)
+- fabiaoji: no indexed result was seen (0 results; the platform mainly covers Chinese core journals / research services, its coverage of pure Western humanities journals is low, and irrelevant results were not forced out by searching)
 - Reddit r/AskAcademia：以「Res Philosophica review experience」查詢無相關結果（0 results）
 
 ---

@@ -198,20 +198,20 @@
 - https://link.springer.com/journal/10790/aims-and-scope
 - https://link.springer.com/journal/10790/submission-guidelines
 - https://scirev.org/journal/journal-of-value-inquiry/ (0 reviews submitted, all metrics n/a)
-- https://www.sfabiao.com/sci/00225363/ (提供 impact factor/CiteScore/年發文量等指標，但無審稿時長、退稿率或審稿人經驗描述)
+- https://www.sfabiao.com/sci/00225363/ (provides metrics such as impact factor/CiteScore/annual publication volume, but no review duration, rejection rate, or reviewer experience description)
 - https://www.springernature.com/gp/policies/editorial-policies
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 該刊頁面 0 則評論，所有時長欄位顯示 n/a；中文期刊資料站（sfabiao等）僅提供影響因子/CiteScore/年發文量，無審稿週期數據；小木虫、知乎、Reddit r/AskAcademia 搜尋均無第一手審稿經驗貼文命中本刊。
-- **experiential.desk_reject_pct**: 同上，SciRev 該欄位為 n/a，且無任何論壇/社群貼文提及本刊退稿率。
-- **experiential.acceptance_note**: 無公開第一手投稿經驗描述（SciRev 0 評論；中英文論壇搜尋均未命中本刊專屬討論串）。
-- **experiential.reviewer_culture**: 無具體來源可佐證審稿人文化/傾向之主觀描述，依規則不可捏造，故留空。
-- **ai_policy.gate（期刊專屬版本）**: 找不到 Journal of Value Inquiry 專屬 AI 政策頁面；僅套用 Springer Nature 出版社統一政策，故 gate 標記為 conditional 但信心度受限（signal_quality=2）。
+- **experiential.review_time_months**: The SciRev page for this journal has 0 reviews, with all duration fields showing n/a; Chinese journal information sites (sfabiao etc.) provide only impact factor/CiteScore/annual publication volume, with no review time data; searches of 小木虫 (Muchong), 知乎 (Zhihu), and Reddit r/AskAcademia matched no first-hand review experience post about this journal.
+- **experiential.desk_reject_pct**: As above, SciRev's field is n/a, and no forum/community post mentions this journal's rejection rate.
+- **experiential.acceptance_note**: There is no public first-hand submission experience description (SciRev 0 reviews; Chinese and English forum searches matched no thread specific to this journal).
+- **experiential.reviewer_culture**: No specific source can support a subjective description of reviewer culture/leanings; under this atlas's sourcing rule it must not be fabricated, so it is left blank.
+- **ai_policy.gate (journal-specific version)**: No AI policy page specific to Journal of Value Inquiry was found; only the Springer Nature publisher's uniform policy is applied, so gate is marked conditional but confidence is limited (signal_quality=2).
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org/journal/journal-of-value-inquiry/) — 0 則使用者評論，所有時間/退稿率欄位皆為 n/a
-- 小木虫 muchong.com (site搜尋 "Journal of Value Inquiry"/"Value Inquiry") — 0 相關結果，搜尋命中皆為無關主題（晶體學、軟體授權問題）
-- 知乎 zhihu.com (搜尋「Journal of Value Inquiry 審稿 退稿」) — 0 篇針對本刊的第一手經驗文章，僅有通用退稿知識文章與其他中文期刊資料站（sfabiao/wyseo/iikx/haozazhi）列出的影響因子等基本指標，無審稿時長或審稿人文化描述
+- SciRev (scirev.org/journal/journal-of-value-inquiry/) — 0 user reviews, all time/rejection rate fields are n/a
+- 小木虫 (Muchong) muchong.com (site search for "Journal of Value Inquiry"/"Value Inquiry") — 0 relevant results, all search hits were on unrelated topics (crystallography, software licensing questions)
+- 知乎 (Zhihu) zhihu.com (search for "Journal of Value Inquiry review rejection" (Chinese search terms, translated)) — 0 first-hand experience articles about this journal, only general articles about rejection and basic metrics such as impact factor listed by other Chinese journal information sites (sfabiao/wyseo/iikx/haozazhi), with no review duration or reviewer culture description
 - Reddit r/AskAcademia (site:reddit.com "Journal of Value Inquiry") — 0 結果
 
 ---

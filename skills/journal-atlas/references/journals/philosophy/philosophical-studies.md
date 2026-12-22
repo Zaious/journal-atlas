@@ -196,23 +196,23 @@ The Philosophers' Cocoon blog (2025-05) has two anonymous comments: one says tha
 **Sources cited across this entry:**
 - https://apasurvey.philx.org/?direction=desc&order=average_response_time
 - https://en.wikipedia.org/wiki/Philosophical_Studies
-- https://link.springer.com/journal/11098/aims-and-scope (經 WebSearch 摘要,原頁面需 Springer 登入才能直接 WebFetch)
+- https://link.springer.com/journal/11098/aims-and-scope (via web search summary, the original page requires Springer login for direct direct page read)
 - https://link.springer.com/journal/11098/submission-guidelines
 - https://philosopherscocoon.com/2025/05/09/journals-with-quick-turnaround-times/
 - https://scirev.org/journal/philosophical-studies/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5 precision / journal-specific gate**: 查無 Philosophical Studies 期刊層級獨立 AI 政策頁面,僅有套用 Springer Nature 集團統一政策的 Submission Guidelines,故 leniency 評分帶有推論成分(signal_quality 已降為 2)。
-- **positioning.accepts_now (近期 CFP / 特刊)**: link.springer.com/journal/11098/collections 頁面需要 Springer 登入才能被 WebFetch 讀取(重導向至 idp.springer.com 認證頁),WebSearch 亦未找到 2024-2026 特刊 CFP 的具體資訊,故無法確認是否有近期 special issue。
-- **experiential.desk_reject_pct**: SciRev(僅5筆評論)與 APA Survey 皆未拆分「桌拒(desk reject)」與「送外審後拒絕」的個別比例或天數,僅有整體接受率與整體回應時間,故此欄位留白。
-- **cross_language_checked (小木虫/fabiaoji/知乎)**: 此三個中文平台以理工科/醫學投稿經驗為主,搜尋「Philosophical Studies」+各平台關鍵字無直接命中結果(英美分析哲學期刊在中文學術論壇討論度極低),誠實記錄為 0 results 而非留白揣測。
+- **ai_policy.leniency_1_5 precision / journal-specific gate**: No separate journal-level AI policy page for Philosophical Studies was found, only the Submission Guidelines applying the Springer Nature group's uniform policy, so the leniency score contains an element of inference (signal_quality has been lowered to 2).
+- **positioning.accepts_now (recent CFP / special issue)**: The link.springer.com/journal/11098/collections page requires Springer login to be read to a direct page read (redirected to the idp.springer.com authentication page), and web search also found no specific information on a 2024-2026 special issue CFP, so whether there is a recent special issue could not be confirmed.
+- **experiential.desk_reject_pct**: Neither SciRev (only 5 reviews) nor the APA Survey separates the individual proportions or day counts of 'desk rejection (desk reject)' and 'rejection after external review'; there are only an overall acceptance rate and overall response time, so this field is left blank.
+- **cross_language_checked (小木虫/fabiaoji/知乎 (Muchong/fabiaoji/Zhihu))**: These three Chinese platforms mainly cover science and engineering / medical submission experience, and searching "Philosophical Studies" + each platform's keyword had no direct hit (Anglo-American analytic philosophy journals are discussed very little on Chinese academic forums); honestly recorded as 0 results rather than left blank for speculation.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「Philosophical Studies」相關投稿經驗,0 個直接命中結果(平台以理工/醫學科為主流社群)
-- 知乎 zhihu.com — 搜尋「Philosophical Studies 投稿」,0 個直接命中結果,僅泛論學術期刊評價網站的通用文章
-- fabiaoji 發表記 — 搜尋未見獨立頁面或具體討論,0 個命中結果
+- 小木虫 (Muchong, muchong.com) — search for submission experience related to "Philosophical Studies", 0 direct hits (the platform's mainstream community is science, engineering, and medicine)
+- 知乎 (Zhihu, zhihu.com) — search for "Philosophical Studies submission" (Chinese search terms, translated), 0 direct hits, only general articles broadly discussing academic journal rating websites
+- fabiaoji 發表記 — the search showed no separate page or specific discussion, 0 hits
 - Reddit r/AskAcademia — WebSearch 查詢「Philosophical Studies journal review experience」回傳 0 個結果
-- Philosophers' Cocoon(英文哲學圈部落格,替代英文論壇來源)— 命中 2 則 2025 年匿名留言,提及審稿變慢與負面經驗
+- Philosophers' Cocoon (an English-language philosophy blog, a substitute English forum source) — matched 2 anonymous comments from 2025, mentioning slowing review and negative experiences
 
 ---
 

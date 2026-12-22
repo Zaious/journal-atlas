@@ -282,7 +282,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): page exists with 12 reviews (numbers used above; popularity score 99.4 in January 2026 is SciRev's own measure and not used for any claim).
 - LetPub: a search restricted to letpub.com, letpub.com.cn, fabiaoji.com, muchong.com and zhihu.com returned LetPub pages for other journals only; no page for this journal was found, so no LetPub figure is recorded. (A direct LetPub search URL fetched on 2026-11-23 returned a generic search page without a result for this journal.)
-- 小木虫 (muchong) and 知乎 (zhihu): the search "American Political Science Review APSR 投稿 经验 审稿周期 小木虫 OR 知乎" returned no muchong or zhihu thread about this journal. fabiaoji: covered only by the domain-restricted search above; no page found.
+- 小木虫 (muchong) and 知乎 (zhihu): the search "American Political Science Review APSR submission experience review time Muchong OR Zhihu" returned no muchong or zhihu thread about this journal. fabiaoji: covered only by the domain-restricted search above; no page found.
 - Reddit: a web search naming the journal with "reddit", "desk reject" and "review time" returned no Reddit thread about this journal; a Reddit-domain-restricted search was refused by the search tool (400, domain not accessible), so Reddit itself was not searched directly.
 - One search result headed "APSR" concerned a different journal, the Asian Political Science Review, and was not used.
 

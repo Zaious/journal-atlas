@@ -224,7 +224,7 @@
 - **preprint.allowed**: Sherpa/Romeo lookup (v2.sherpa.ac.uk) returned HTTP 403; no alternate first-hand source for hhci20's preprint/self-archiving policy was found in the time available.
 - **experiential.review_time_months**: SciRev shows 0 submitted reviews for this journal (confirmed absence, not a search failure). The only numeric figure found ('>12 weeks') comes from a Chinese SCI-directory aggregator site (fabiao.com) that does not show individual first-hand submitter posts, so it does not meet the bar for a genuine experiential data point and was left out of the numeric field.
 - **experiential.desk_reject_pct**: No source (SciRev, muchong, zhihu, Reddit) had any figure; SciRev page explicitly shows 'n/a' for this metric with zero submitted reviews.
-- **experiential.reviewer_culture**: No first-hand forum thread (小木蟲/知乎/Reddit r/AskAcademia) discussing actual reviewer behavior for this journal was found — searches for 小木蟲, 知乎, and Reddit all returned only SCI-directory listing pages or unrelated results, not discussion threads.
+- **experiential.reviewer_culture**: No first-hand forum thread (Muchong 小木蟲/Zhihu 知乎/Reddit r/AskAcademia) discussing actual reviewer behavior for this journal was found — searches for Muchong, Zhihu, and Reddit all returned only SCI-directory listing pages or unrelated results, not discussion threads.
 - **ai_policy (journal-specific override)**: Could not confirm whether HHCI has published its own AI-use statement distinct from the T&F group-wide policy; the journal's about-page/author-instructions could not be fetched (403), so the group-wide policy is reported as the best available proxy, with signal_quality downgraded to 2 to reflect this gap.
 
 **Cross-language checks performed:**

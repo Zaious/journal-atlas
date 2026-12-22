@@ -280,7 +280,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists with 1 review (https://scirev.org/journal/oxford-review-of-education/).
 - LetPub: journal page exists, 0 reviews (https://www.letpub.com/journal-selector/journal/12180).
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Oxford Review of Education 投稿 审稿周期 经验 小木虫 OR 知乎" returned no muchong or zhihu thread; one Chinese journal-listing site (iikx.com) returned with empty review-speed fields.
+- Muchong (小木虫) and Zhihu (知乎): web search "Oxford Review of Education submission review time experience Muchong OR Zhihu" (partly in Chinese) returned no muchong or zhihu thread; one Chinese journal-listing site (iikx.com) returned with empty review-speed fields.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "submission experience desk reject reddit" returned no Reddit thread; a Duotrope result was a paywalled submission log and was not read.
 

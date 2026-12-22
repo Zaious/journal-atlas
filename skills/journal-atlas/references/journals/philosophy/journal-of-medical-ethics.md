@@ -195,22 +195,22 @@
 
 **Sources cited across this entry:**
 - https://authors.bmj.com/policies/ai-use/
-- https://jme.bmj.com/content/current (2026-07-13 存取, Current Issue Vol 52 No 7, 含多篇 2025 年線上搶先發表之原創研究與 Extended Essays 標題)
+- https://jme.bmj.com/content/current (accessed 2026-07-13, Current Issue Vol 52 No 7, including several titles of original research and Extended Essays published online first in 2025)
 - https://scirev.org/journal/journal-of-medical-ethics/ (2 reviews only)
-- https://www.xueshu.com/sci/45173/ (中文二手資訊站,非投稿人一手評論,參考價值低)
+- https://www.xueshu.com/sci/45173/ (Chinese second-hand information site, not first-hand submitter comments, low reference value)
 
 **Fields deliberately left blank, and why:**
-- **preprint.allowed**: BMJ 集團通用頁面未提供明確 preprint 政策說明;JME 專屬 preprint 頁面回傳 403 無法讀取;未找到任何一手來源確認 JME 是否允許 medRxiv/SSRN 等預印本投稿
-- **peer_review.type (JME專屬)**: BMJ 官方頁面明確說明四種審稿模式並存且「因期刊而異」,但未能取得 JME 專屬頁面內容確認其實際採用哪一種;PDF 版作者指南亦僅連結至政策頁未列出具體類型
-- **experiential.desk_reject_pct**: SciRev 該欄位顯示 n/a;無 SciRev 以外的一手投稿人揭露此數字
-- **experiential.reviewer_culture**: 無具體可引用的一手來源(小木虫、知乎、Reddit r/AskAcademia 搜尋均無 JME 專屬投稿經驗討論串,僅有期刊概覽/影響因子類轉載頁面),為避免無來源之主觀敘事,予以留空
-- **positioning.accepts_now special-issue CFP**: 未找到 JME 現行(2025-2026)特刊徵稿啟事,搜尋僅返回其他期刊或無關結果
+- **preprint.allowed**: The BMJ group's generic page provides no explicit statement of a preprint policy; the JME-specific preprint page returned 403 and could not be read; no first-hand source was found confirming whether JME allows submission of medRxiv/SSRN and similar preprints
+- **peer_review.type (JME-specific)**: The official BMJ page clearly states that four review models coexist and 'vary by journal', but the JME-specific page content could not be obtained to confirm which one it actually uses; the PDF author guide also only links to the policy page without listing the specific type
+- **experiential.desk_reject_pct**: SciRev's field shows n/a; no first-hand submitter outside SciRev discloses this figure
+- **experiential.reviewer_culture**: There is no specific citable first-hand source (searches of 小木虫 (Muchong), 知乎 (Zhihu), and Reddit r/AskAcademia found no JME-specific submission experience thread, only reposted journal overview / impact factor pages); to avoid a subjective narrative without a source, it is left blank
+- **positioning.accepts_now special-issue CFP**: No current (2025-2026) special issue call notice from JME was found; the search returned only other journals or irrelevant results
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com: 站內綜合搜尋與論壇檢索未見 Journal of Medical Ethics 專屬投稿經驗討論串(0 相關一手結果,該站以理工科 SCI 期刊討論為主,JME 屬 SSCI/AHCI 人文倫理學期刊,站內覆蓋率低)
-- 知乎 zhihu.com: 檢索到期刊影響因子/收錄範圍類轉載文章(如 BMJ 旗下期刊 IF 總覽),但無投稿人一手審稿經驗或時間線描述(0 一手經驗結果)
-- fabiaoji: 未見獨立可讀取結果,查詢主要導回 xueshu.com/iikx.com 等期刊資訊站(非一手投稿經驗平台,已於 xueshu.com 取得的審稿週期資訊列為低信度參考)
-- Reddit r/AskAcademia: 搜尋「Journal of Medical Ethics review」未返回任何相關討論串(0 results)
+- 小木虫 (Muchong, muchong.com): a combined on-site search and forum search showed no submission experience thread specific to Journal of Medical Ethics (0 relevant first-hand results; the site mainly discusses science and engineering SCI journals, JME is a humanities ethics journal in SSCI/AHCI, and on-site coverage is low)
+- 知乎 (Zhihu, zhihu.com): retrieved reposted articles on journal impact factor / indexing scope (such as an overview of the IFs of BMJ journals), but no first-hand review experience or timeline account from submitters (0 first-hand experience results)
+- fabiaoji: no separately readable result was seen; queries mainly led back to journal information sites such as xueshu.com/iikx.com (not first-hand submission experience platforms; the review time information already obtained from xueshu.com is listed as a low-confidence reference)
+- Reddit r/AskAcademia: the search "Journal of Medical Ethics review" returned no related thread (0 results)
 
 ---
 

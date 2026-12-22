@@ -217,20 +217,20 @@ Only scattered, unsystematic descriptions: one case on the 小木虫 forum compl
 - https://scirev.org/journal/multimedia-tools-and-applications/
 - https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500
 - research.com special issue listing: Deep Learning for Image/Video Compression and Visual Quality Assessment
-- 綜合 WebSearch 摘要之 2025 年已刊出文章主題(醫學影像、FVV、植物病害偵測、穿戴式裝置腦中風預測)
+- Topics of articles published in 2025, compiled from web search summaries (medical imaging, FVV, plant disease detection, wearable-device stroke prediction)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: SpringerLink submission-guidelines 頁面被登入牆(idp.springer.com)擋下,WebFetch 無法直接截圖驗證,僅能採信 WebSearch 摘要引述'single-blind',未能一級來源覆核
-- **preprint.allowed**: MTAP 專屬 preprint 政策頁與 SHERPA/RoMEO 條目均未能直接讀取(SpringerLink 需登入;SHERPA/RoMEO 查詢未執行到期刊層級),僅能引用 Springer 集團通用慣例,非本刊逐字確認
-- **ai_policy (期刊專屬)**: 未找到 MTAP 編輯部或 Springer Nature Link 該刊 updates 頁面上的期刊專屬 AI 使用政策公告,僅有 Springer 出版社層級通用政策可用
-- **experiential.desk_reject_pct**: SciRev 該欄位標示 n/a(樣本僅7筆迴響,多數未填此欄),小木虫/知乎討論串亦未提供可信的量化拒稿率數字,故留空避免捏造
-- **experiential.reviewer_culture (政治傾向/地域偏好等主觀敘述)**: 任務規則明確要求無具體來源不得下政治傾向等主觀論斷;現有中英文論壇資料僅止於'編輯溝通延遲'與'審稿意見偏難'兩點事實性描述,無法支撐更豐富的文化敘事
+- **peer_review.type**: The SpringerLink submission-guidelines page was blocked by a login wall (idp.springer.com), and direct page read could not capture it for direct verification; only the 'single-blind' quote in the web search summary can be relied on, not re-checked against a primary source
+- **preprint.allowed**: Neither the MTAP-specific preprint policy page nor the SHERPA/RoMEO entry could be read directly (SpringerLink requires login; the SHERPA/RoMEO query was not run at journal level); only the general Springer group practice can be cited, not confirmed verbatim for this journal
+- **ai_policy (journal-specific)**: No journal-specific AI use policy announcement was found from the MTAP editorial office or on the journal's updates page at Springer Nature Link; only the Springer publisher-level generic policy is available
+- **experiential.desk_reject_pct**: SciRev marks this field n/a (the sample is only 7 responses, most of which did not fill it in), and the 小木虫 (Muchong)/知乎 (Zhihu) threads also provide no credible quantitative rejection figure, so it is left blank to avoid fabrication
+- **experiential.reviewer_culture (subjective statements such as political leaning/regional preference)**: this atlas's sourcing rule forbids subjective judgments such as political leaning without a specific source; the existing Chinese and English forum material is limited to two descriptive facts, 'slow editorial communication' and 'relatively harsh review comments', which cannot support a richer account of the culture
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com: 有多筆相關討論串(t-3357264, t-5654182, 期刊點評頁jid=6040),涵蓋審稿速度分歧、桌拒個案、編輯溝通延遲、'不建議忙碌者投稿'評語
-- 知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區),及LaTeX模板討論串,未見詳細審稿經驗長文
-- fabiaoji: 未執行獨立查詢(WebSearch未返回該站專屬結果,受限於搜尋引擎覆蓋),此來源留白
-- Reddit r/AskAcademia: site:reddit.com 搜尋 0 筆相關結果,確認無可用討論
+- 小木虫 (Muchong, muchong.com): several related threads exist (t-3357264, t-5654182, journal review page jid=6040), covering differing reports of review speed, desk rejection cases, delays in editorial communication, and the comment 'not recommended for people who are busy'
+- 知乎 (Zhihu, zhihu.com): found a brief classification of this journal (Chinese Academy of Sciences Zone 4) and a LaTeX template thread; no long detailed account of review experience was seen
+- fabiaoji: no separate query was run (web search returned no result specific to this site, limited by search engine coverage); this source is left blank
+- Reddit r/AskAcademia: the site:reddit.com search returned 0 related results, confirming there is no usable discussion
 
 ---
 

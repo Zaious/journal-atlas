@@ -204,16 +204,16 @@ The Endoxa blog (2018 informal survey) gives JHP an overall editorial experience
 - https://www.press.jhu.edu/journals/journal-history-philosophy
 
 **Fields deliberately left blank, and why:**
-- **preprint.allowed**: jhp.wisc.edu的instructions-english.html與Hopkins Press期刊頁均未提及preprint/預印本政策,搜尋亦未找到JHP專屬聲明,故留空
-- **experiential (中文論壇)**: 小木虫(muchong.com)、知乎(zhihu)搜尋均未返回任何JHP相關投稿心得或審稿經驗討論(0 results),此期刊聚焦西方哲學史,中文學術社群討論極少,誠實留空而非杜撰
-- **experiential.reviewer_culture (Reddit r/AskAcademia)**: WebSearch對r/AskAcademia + JHP的查詢無任何結果返回(0 results)
-- **positioning special-issue CFP**: 搜尋未發現JHP(Hopkins Press版)近期(2025-2026)有徵稿專刊(Call for Papers/special issue);唯一找到的同名相關結果是另一本不同期刊Journal of the Philosophy of History(Brill出版,ISSN不同)之CFP,已排除避免混淆
+- **preprint.allowed**: Neither jhp.wisc.edu's instructions-english.html nor the Hopkins Press journal page mentions a preprint policy, and searches found no JHP-specific statement either, so it is left blank
+- **experiential (Chinese forums)**: Searches of 小木虫 (Muchong, muchong.com) and 知乎 (Zhihu) returned no JHP-related submission experience or review experience discussion (0 results); this journal focuses on the history of Western philosophy, Chinese academic communities discuss it very little, so it is honestly left blank rather than invented
+- **experiential.reviewer_culture (Reddit r/AskAcademia)**: The web search query for r/AskAcademia + JHP returned no results at all (0 results)
+- **positioning special-issue CFP**: The search found no recent (2025-2026) call for a special issue (Call for Papers/special issue) from JHP (Hopkins Press edition); the only similarly named related result found was a CFP from another, different journal, Journal of the Philosophy of History (published by Brill, different ISSN), which was excluded to avoid confusion
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — WebSearch "muchong 'History of Philosophy' 投稿": 0 relevant results (僅返回無關的哲學系網站與PDF)
-- 知乎 zhihu — WebSearch "知乎 哲学史 期刊投稿 JHP": 0 relevant results (僅返回一篇泛哲學期刊彙編文章landing page,無JHP具體討論)
+- 小木虫 (Muchong, muchong.com) — web search "muchong 'History of Philosophy' submission" (Chinese search terms, translated): 0 relevant results (only unrelated philosophy department websites and PDFs returned)
+- 知乎 (Zhihu) — web search "Zhihu history of philosophy journal submission JHP" (Chinese search terms, translated): 0 relevant results (only one landing page of a general compilation article on philosophy journals returned, with no specific JHP discussion)
 - Reddit r/AskAcademia — WebSearch "'Journal of the History of Philosophy' reddit r/AskAcademia review": 0 results returned
-- fabiaoji — 未查得該平台收錄此期刊資料,未執行專屬查詢因JHP屬人文學科西方哲學史,非fabiaoji主流收錄範疇(理工醫農為主),視為預期無結果未強行搜尋
+- fabiaoji — no record was found of this platform covering this journal; no dedicated query was run because JHP is a humanities journal of Western history of philosophy, outside fabiaoji's mainstream coverage (mainly science, engineering, medicine, and agriculture); treated as an expected no-result and not forced
 
 ---
 

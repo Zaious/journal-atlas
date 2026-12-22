@@ -214,7 +214,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com — searched "muchong.com Episteme 期刊": no journal-specific threads found, only generic descriptions of the muchong platform itself (0 results)
 - fabiaoji — searched "fabiaoji Episteme 认识论 期刊": no fabiaoji-hosted content returned; only third-party JCR-lookup site (xueshu.com) confirming journal metadata, no experiential data (0 results)
-- 知乎 zhihu — searched "Episteme 期刊 投稿 审稿 哲学 认识论": returned general epistemology explainer articles, no Episteme-journal submission discussion (0 results)
+- 知乎 (Zhihu) — searched "Episteme journal submission review philosophy epistemology" (Chinese search terms, translated): returned general epistemology explainer articles, no Episteme-journal submission discussion (0 results)
 - Reddit r/AskAcademia / r/AskPhilosophy / r/academicphilosophy — searched via site:reddit.com and subreddit-targeted queries: no results returned (0 results)
 
 ---

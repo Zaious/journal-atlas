@@ -208,27 +208,27 @@ SciRev (n=7) ratings: review report quality 4.5/5, overall satisfaction with edi
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://link.springer.com/journal/40359/submission-guidelines (read 2026-12-22; replaces https://bmcpsychology.biomedcentral.com/submission-guidelines/peer-review-policy, no longer online: 官方審稿政策頁,含官方統計數字)
+- https://link.springer.com/journal/40359/submission-guidelines (read 2026-12-22; replaces https://bmcpsychology.biomedcentral.com/submission-guidelines/peer-review-policy, no longer online: official review policy page, with official statistics)
 - https://link.springer.com/journal/12958/updates/27837588 ; https://link.springer.com/journal/40352/updates/27831738
-- https://research.com/journal/bmc-psychology (aims/scope 二手彙整;原始 link.springer.com/journal/40359/aims-and-scope 因認證牆無法直接讀取)
+- https://research.com/journal/bmc-psychology (second-hand compilation of aims/scope; the original link.springer.com/journal/40359/aims-and-scope could not be read directly because of an authentication wall)
 - https://scirev.org/journal/bmc-psychology/ (SciRev, n=7 reviews)
-- https://zhuanlan.zhihu.com/p/685932240 (知乎期刊介紹,列出熱點主題但非逐篇查證)
-- https://zhuanlan.zhihu.com/p/685932240 (知乎期刊介紹,含投稿量與國人友好之主觀評價)
-- muchong.com search — 0 直接命中(僅泛用中文期刊資料庫聚合頁)
+- https://zhuanlan.zhihu.com/p/685932240 (知乎 (Zhihu) journal introduction, listing hot topics but not verified article by article)
+- https://zhuanlan.zhihu.com/p/685932240 (知乎 (Zhihu) journal introduction, with subjective assessments of submission volume and friendliness to Chinese authors)
+- muchong.com search — 0 direct matches (only generic aggregator pages of Chinese journal databases)
 - site:reddit.com search — 0 相關結果
 
 **Fields deliberately left blank, and why:**
-- **positioning.accepts_now (逐篇2024-2026標題查證)**: link.springer.com/journal/40359/aims-and-scope與投稿頁均被idp.springer.com認證牆擋下,僅能依賴中文二手投稿經驗網站與研究彙整站的摘要,未直接查證近期文章標題列表
-- **experiential.desk_reject_pct**: SciRev該刊統計頁面此欄位顯示n/a,且未在小木虫/知乎/reddit找到具體立即拒稿比例數字
-- **ai_policy是否為BMC Psychology期刊專屬頁面(而非集團通用政策外推)**: BMC Psychology官方submission-guidelines的AI相關章節因link.springer.com認證牆(303 redirect到idp.springer.com)無法直接讀取,僅能以同集團其他期刊(Reproductive Biology and Endocrinology、Health & Justice)的generative AI update頁作為政策代表,可能非逐字適用於本刊
-- **小木虫muchong.com原生討論串**: 多次搜尋僅回傳期刊資料庫聚合站(如iikx.com、xueshu.com、letpub.com.cn),未能定位到muchong.com論壇原生貼文連結
+- **positioning.accepts_now (article-by-article verification of 2024-2026 titles)**: link.springer.com/journal/40359/aims-and-scope and the submission page were both blocked by the idp.springer.com authentication wall; only summaries from Chinese second-hand submission experience sites and research compilation sites could be relied on, and the recent article title list was not verified directly
+- **experiential.desk_reject_pct**: This field on the journal's SciRev statistics page shows n/a, and no specific immediate rejection percentage was found on 小木虫 (Muchong)/知乎 (Zhihu)/reddit
+- **whether ai_policy is a page specific to BMC Psychology (rather than extrapolated from the group's general policy)**: The AI-related section of BMC Psychology's official submission-guidelines could not be read directly because of the link.springer.com authentication wall (303 redirect to idp.springer.com); only the generative AI update pages of other journals in the same group (Reproductive Biology and Endocrinology, Health & Justice) could be used to represent the policy, which may not apply word for word to this journal
+- **native threads on 小木虫 (Muchong) muchong.com**: Several searches returned only journal database aggregator sites (such as iikx.com, xueshu.com, letpub.com.cn), and no link to a native muchong.com forum post could be located
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev(英文,量化評論站): n=7 reviews,有具體審稿時間/品質評分數字
-- 知乎zhihu.com: 2篇文章命中(p/685932240, p/2027691372698768882),提供投稿量、國人友好評價、審稿週期範圍
-- 小木虫muchong.com: 0直接命中,僅其他中文期刊聚合站(fabiaoji/letpub/iikx/xueshu)出現,未取得論壇原生貼文
-- fabiaoji.com(發表記,中文投稿經驗站): 命中1筆頁面連結,未深入抓取內容
-- Reddit r/AskAcademia: 0 results(site:reddit.com搜尋與一般搜尋皆未命中相關討論)
+- SciRev (English, quantitative review site): n=7 reviews, with specific review time/quality score figures
+- 知乎 (Zhihu) zhihu.com: 2 articles matched (p/685932240, p/2027691372698768882), providing submission volume, friendliness to Chinese authors and a review time range
+- 小木虫 (Muchong) muchong.com: 0 direct matches; only other Chinese journal aggregator sites (fabiaoji/letpub/iikx/xueshu) appeared, and no native forum post was obtained
+- fabiaoji.com (發表記, Chinese submission experience site): matched 1 page link, content not fetched in depth
+- Reddit r/AskAcademia: 0 results (neither the site:reddit.com search nor general search matched a relevant discussion)
 
 ---
 

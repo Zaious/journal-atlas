@@ -216,17 +216,17 @@
 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11140014/
 
 **Fields deliberately left blank, and why:**
-- **peer_review.source_url content verification**: link.springer.com/journal/12671/submission-guidelines 重導向至登入頁(idp.springer.com),double-blind 資訊來自 WebSearch 摘要而非直接抓取原頁全文,建議人工二次確認。
-- **positioning.framing_required**: 未找到期刊專屬的框架/敘事要求說明(如需特定理論取向或特定人群),aims-and-scope 原頁因登入牆無法完整抓取。
-- **experiential.desk_reject_pct**: SciRev 僅有極少數(顯示為2筆)追蹤紀錄且未提供退稿率數字;無中文論壇(小木蟲、fabiaoji、知乎)或 Reddit r/AskAcademia 討論串可補充。
-- **experiential.reviewer_culture**: 無具體來源可支持審稿人文化的主觀描述;僅有 SciRev 單一使用者對單次審稿經驗的評語,樣本量過小(n=1-2),不足以概括審稿人文化,故留空。
-- **experiential.review_time_months (統計信度)**: SciRev 樣本數極小(僅追蹤到2筆評論),此數字僅供參考,非穩健統計。
+- **peer_review.source_url content verification**: link.springer.com/journal/12671/submission-guidelines redirects to a login page (idp.springer.com); the double-blind information comes from a web search summary rather than the full text of the original page fetched directly, so a manual second check is recommended.
+- **positioning.framing_required**: no journal-specific description of framing/narrative requirements (such as a required theoretical orientation or specific population) was found; the original aims-and-scope page could not be captured in full because of a login wall.
+- **experiential.desk_reject_pct**: SciRev has only very few (shown as 2) tracked records and provides no rejection rate figure; there are no Chinese forum (小木虫 (Muchong), fabiaoji, 知乎 (Zhihu)) or Reddit r/AskAcademia threads to supplement it.
+- **experiential.reviewer_culture**: no specific source supports a subjective description of reviewer culture; there are only comments from a single SciRev user on a single review experience, a sample too small (n=1-2) to summarize reviewer culture, so it is left blank.
+- **experiential.review_time_months (statistical reliability)**: the SciRev sample is extremely small (only 2 reviews tracked), so this figure is for reference only and is not a robust statistic.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com: 搜尋 'Mindfulness 期刊 正念' 未找到該期刊專屬討論串,0 直接命中
-- 知乎 zhihu: 搜尋 'Mindfulness 期刊 投稿 審稿週期' 未找到該期刊專屬文章,僅一般性審稿週期文章,0 直接命中
-- fabiaoji/sfabiao.com: 找到期刊頁面 (sfabiao.com/sci/18688527/) 但僅含期刊基本資料(影響因子(數字不轉錄)、年刊12期),無審稿時間/退稿率/審稿人評語等一手經驗資料
-- Reddit r/AskAcademia: 搜尋 'site:reddit.com Mindfulness journal Springer submitted review' 0 直接命中,僅返回學術文獻資料庫結果
+- 小木虫 (Muchong) muchong.com: searching 'Mindfulness journal mindfulness' (in Chinese) found no thread dedicated to this journal, 0 direct matches
+- 知乎 (Zhihu) zhihu: searching 'Mindfulness journal submission review time' (in Chinese) found no article dedicated to this journal, only general articles on review time, 0 direct matches
+- fabiaoji/sfabiao.com: found the journal page (sfabiao.com/sci/18688527/), but it contains only basic journal data (impact factor (figure not copied), 12 issues a year), with no first-hand experience data such as review time/rejection rate/reviewer comments
+- Reddit r/AskAcademia: searching 'site:reddit.com Mindfulness journal Springer submitted review' had 0 direct matches, returning only academic literature database results
 
 ---
 

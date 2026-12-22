@@ -216,17 +216,17 @@
 - https://www.letpub.com/index.php?page=journalapp&view=detail&journalid=3427
 
 **Fields deliberately left blank, and why:**
-- **positioning.accepts_now / methods_welcome / framing_required**: 本次查詢時間內未能檢索到 2024-2026 具體文章標題清單或當前 special-issue CFP 逐條核對；僅知 TVCG 涵蓋 computer graphics/visualization/visual analytics/VR，未做逐篇標題抽樣，故不填入以避免臆測，signal_quality=1（僅有 scope 層級資訊，非近期選題實證）。
-- **experiential.desk_reject_pct**: SciRev 該欄位顯示 n/a，LetPub 與小木虫皆未提供明確桌拒比例數字，Zhihu/Reddit 搜尋亦未命中具體數字，誠實留空。
-- **experiential.reviewer_culture**: SciRev 有審稿難度/品質評分（難度4.0/5、品質3.5/5）及一則「reviewer misunderstood the model」的個案評論，但樣本數極少（僅少數回報），不足以構成可信的審稿文化敘事；小木虫討論串因編碼亂碼無法擷取具體內容，Reddit r/AskAcademia 搜尋無命中結果，故此欄位留空而非用單一匿名評論外推。
-- **ai_policy.source_url specificity**: 未找到 TVCG 或 IEEE Computer Society 專屬 AI 政策頁面（僅有 IEEE 出版社通則頁 open.ieee.org 及 IEEE Author Center 通則），故此政策為推定適用於 TVCG，非期刊逐字確認。
+- **positioning.accepts_now / methods_welcome / framing_required**: within this query session, no specific list of 2024-2026 article titles or item-by-item check of current special-issue CFPs could be retrieved; it is only known that TVCG covers computer graphics/visualization/visual analytics/VR, no title-by-title sampling was done, so it is not filled in to avoid speculation, signal_quality=1 (only scope-level information, not evidence of recent topic choices).
+- **experiential.desk_reject_pct**: this SciRev field shows n/a, neither LetPub nor Muchong provides a clear desk rejection ratio figure, and Zhihu/Reddit searches also matched no specific figure; honestly left blank.
+- **experiential.reviewer_culture**: SciRev has review difficulty/quality ratings (difficulty 4.0/5, quality 3.5/5) and one individual comment that the 'reviewer misunderstood the model', but the sample is very small (only a few reports), not enough to form a credible narrative of review culture; the Muchong thread could not be extracted because of garbled encoding, and the Reddit r/AskAcademia search had no hits, so this field is left blank rather than extrapolating from a single anonymous comment.
+- **ai_policy.source_url specificity**: no AI policy page specific to TVCG or IEEE Computer Society was found (only the IEEE publisher general rules page open.ieee.org and the IEEE Author Center general rules), so this policy is presumed to apply to TVCG, not confirmed verbatim by the journal.
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org) - 英文期刊評論平台：取得首輪/總審查時間數字與少量審稿難度評分，樣本量小
-- 小木虫 muchong.com - 搜尋到相關討論串（連結已失效），但頁面編碼亂碼導致內容無法可靠擷取，僅能確認討論串存在且主題相關；另一筆搜尋摘要提到『初審約8-12周，單盲評審，至少三位審稿人』但未能逐字核實原文
-- 知乎 zhihu.com - 搜尋到多篇介紹 TVCG 期刊地位/投稿經驗的文章（如 zhuanlan.zhihu.com/p/675240803, zhihu.com/question/331830587），但未逐篇 WebFetch 核實具體審稿週期/文化描述數字，故未採用其量化聲稱
-- Reddit r/AskAcademia - 0 results，搜尋未命中任何 TVCG 相關討論串
-- LetPub (中文期刊選擇平台) - 取得審稿週期(3個月)、約25%量級的競爭度指標、CiteScore、Gold OA比例等，未含具體審稿文化評論
+- SciRev (scirev.org) - English-language journal review platform: obtained first-round/total review time figures and a few review difficulty ratings, small sample
+- Muchong (小木虫) muchong.com - a related thread was found by search (link now dead), but garbled page encoding prevented reliable extraction of the content, so it can only be confirmed that the thread existed and the topic was related; another search summary mentions 'first review about 8-12 weeks, single-blind review, at least three reviewers', but the original could not be verified verbatim
+- Zhihu (知乎) zhihu.com - found several articles introducing TVCG's standing/submission experience (such as zhuanlan.zhihu.com/p/675240803, zhihu.com/question/331830587), but the specific review time/culture figures were not verified article by article to a direct page read, so their quantitative claims were not used
+- Reddit r/AskAcademia - 0 results, the search matched no TVCG-related thread
+- LetPub (Chinese journal selection platform) - obtained review time (3 months), a competitiveness indicator on the order of 25%, CiteScore, Gold OA share, etc., with no specific comments on review culture
 
 ---
 

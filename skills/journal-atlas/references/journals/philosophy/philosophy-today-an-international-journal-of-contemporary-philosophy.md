@@ -197,19 +197,19 @@
 - https://www.pdcnet.org/philtoday/Submission-Guidelines
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 無此期刊條目(搜尋 scirev.org 及 SciRev philosophy 學門列表未見 Philosophy Today);好期刊/學術之家(haoqikan.com, xueshu.com)頁面「審稿時間」欄位皆為空白("—");Philosophers' Cocoon「quick turnaround times」討論串、Daily Nous 相關貼文均未提及本刊;中文小木虫/知乎搜尋僅返回泛用哲學期刊列表,無本刊個案經驗;Reddit r/AskAcademia 搜尋 0 結果。
-- **experiential.desk_reject_pct**: 同上,無任何 SciRev 數據或論壇經驗貼文提供具體拒稿率數字,故不編造。
-- **experiential.acceptance_note**: 查無作者第一手投稿心得(英文或中文論壇)描述本刊接受/拒絕模式,故留空而非套用通用歐陸哲學期刊敘事。
-- **experiential.reviewer_culture**: 無具體來源(無論壇貼文、無 SciRev quote)描述本刊審稿人風格或文化,依規則不可無來源填寫主觀敘事。
-- **peer_review.type (精確度)**: 官方頁面僅寫「prepared for anonymous review」,未明講是否為雙盲(reviewer 端是否也匿名對作者),故僅能標註為推定雙向匿名,非百分百確認之 double-blind。
+- **experiential.review_time_months**: SciRev has no entry for this journal (searching scirev.org and the SciRev philosophy discipline list showed no Philosophy Today); the 'review time' fields on the 好期刊 (haoqikan.com) / 學術之家 (xueshu.com) pages are all blank ("—"); neither the Philosophers' Cocoon 'quick turnaround times' thread nor the related Daily Nous posts mention this journal; Chinese 小木虫 (Muchong)/知乎 (Zhihu) searches returned only general philosophy journal lists, with no case experience for this journal; a Reddit r/AskAcademia search gave 0 results.
+- **experiential.desk_reject_pct**: As above, no SciRev data or forum experience post provides a specific rejection rate figure, so none is fabricated.
+- **experiential.acceptance_note**: No first-hand author submission account (English or Chinese forums) describing this journal's acceptance/rejection patterns was found, so it is left blank rather than applying a generic narrative about continental philosophy journals.
+- **experiential.reviewer_culture**: No specific source (no forum post, no SciRev quote) describes this journal's reviewer style or culture; under this atlas's sourcing rule, a subjective narrative cannot be filled in without a source.
+- **peer_review.type (precision)**: The official page says only "prepared for anonymous review" and does not state whether it is double-blind (whether the reviewer side is also anonymous to the author), so it can only be marked as presumed two-way anonymity, not a fully certain confirmation of double-blind.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — WebSearch 中文查詢「Philosophy Today 期刊 投稿 审稿 小木虫」未返回小木虫站內具體討論串,僅命中泛用期刊資料庫(好期刊/Book學术),0 手經驗結果
-- fabiaoji fabiao.com.cn — 未在搜尋結果中出現本刊專屬頁面或討論(僅出現於其他哲學期刊如Philosophical Papers的投稿經驗文中),0 results for 本刊
-- 知乎 zhihu.com — 查詢「Philosophy Today 期刊 知乎 投稿经验」僅返回泛用哲學期刊清單文章(如《國際著名哲學期刊彙編》),未見本刊個案投稿/審稿心得,0 first-hand results
+- 小木虫 (Muchong, muchong.com) — the Chinese web search query "Philosophy Today journal submission review Muchong" (Chinese search terms, translated) returned no specific thread on the Muchong site, matching only general journal databases (好期刊/Book學术), 0 first-hand experience results
+- fabiaoji fabiao.com.cn — no dedicated page or discussion for this journal appeared in the search results (it appeared only in submission experience articles on other philosophy journals such as Philosophical Papers), 0 results for this journal
+- 知乎 (Zhihu, zhihu.com) — the query "Philosophy Today journal Zhihu submission experience" (Chinese search terms, translated) returned only general philosophy journal list articles (such as "Compilation of Internationally Renowned Philosophy Journals", a Chinese title, translated), with no submission/review account specific to this journal, 0 first-hand results
 - Reddit r/AskAcademia — 查詢「reddit AskAcademia Philosophy Today journal review」回傳 0 links / No results found
-- haoqikan.com(中文期刊資料庫)— 有本刊頁面但『審稿時間：-』留空,無數據
-- xueshu.com(學術之家,中文)— 有本刊頁面,FAQ列出「該雜誌的審稿週期是多久?」但未展示答案內容,無可用數據
+- haoqikan.com (Chinese journal database) — there is a page for this journal, but 'review time: -' is left blank, no data
+- xueshu.com (學術之家, Chinese) — there is a page for this journal; the FAQ lists "what is this journal's review time?" but shows no answer, no usable data
 
 ---
 

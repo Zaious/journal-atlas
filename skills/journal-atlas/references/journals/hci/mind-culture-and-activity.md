@@ -217,15 +217,15 @@
 - https://www.tandfonline.com/toc/hmca20/current (Vol 31 issue 3-4 TOC, 2024-2025 publication dates)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type (single-anonymous vs double-anonymous 明確標籤)**: 官方頁面與 Instructions to Authors 均只稱『anonymous review』並描述作者需另附身份頁以利匿名審查,但未明文使用 'double-blind'/'double-anonymous' 字樣,故不做過度推斷。
-- **ai_policy 期刊專屬頁面**: MCA/hmca20 的 about-this-journal 頁與 lchc.ucsd.edu 的 Instructions to Authors 均未提及 AI 使用政策,僅能套用 T&F 出版社通用政策,已於 summary 註明此為推定適用而非期刊明文。
-- **experiential.desk_reject_pct**: T&F 官方僅提供『投稿到第一決定』與『投稿到送審後第一決定』兩項天數指標,兩者差距雖暗示相當比例為未送審之桌拒,但官方未直接公布桌拒百分比數字,SciRev 該項亦為 n/a,故留空避免臆測。
-- **experiential.reviewer_culture**: SciRev 零評論,小木虫/知乎/fabiaoji/Reddit 均搜尋不到任何一手審稿人風格或審稿文化的具體討論,無可靠來源可引,故留空。
+- **peer_review.type (explicit single-anonymous vs double-anonymous label)**: Both the official page and the Instructions to Authors say only 'anonymous review' and state that authors must attach a separate identity page to facilitate anonymous review, but neither explicitly uses the wording 'double-blind'/'double-anonymous', so no further inference is made.
+- **ai_policy journal-specific page**: Neither the about-this-journal page of MCA/hmca20 nor the Instructions to Authors at lchc.ucsd.edu mentions an AI use policy; only the T&F publisher-wide policy can be applied, and the summary notes that its application is presumed rather than stated by the journal.
+- **experiential.desk_reject_pct**: T&F officially provides only two day-count indicators, 'submission to first decision' and 'submission to first post-review decision'; although the gap between them implies that a considerable share are desk rejections without review, no desk rejection percentage is officially published, and SciRev's entry is also n/a, so it is left blank to avoid speculation.
+- **experiential.reviewer_culture**: SciRev has zero reviews, and searches of 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit found no first-hand discussion of reviewer style or review culture; there is no reliable source to cite, so it is left blank.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — WebSearch site-targeted query for 'Mind Culture and Activity' 期刊: 0 直接討論串命中,僅出現於一則知乎 SSCI 期刊清單文章的間接提及,無審稿經驗分享
-- 知乎 zhihu — 搜尋 '審稿週期'/'Mind, Culture' 相關詞:0 筆該刊專屬結果,僅泛用審稿週期教學文
-- fabiaoji — 未見任何可搜尋到之獨立條目或討論(搜尋未返回該站命中)
+- 小木虫 (Muchong, muchong.com) — web search site-targeted query for the journal 'Mind Culture and Activity': 0 direct thread matches, only an indirect mention in a Zhihu article listing SSCI journals, with no sharing of review experience
+- 知乎 (Zhihu) — searched terms related to 'review time' (in Chinese)/'Mind, Culture': 0 results specific to this journal, only generic tutorial articles on review time
+- fabiaoji — no separate searchable entry or discussion was seen (the search returned no hit from this site)
 - Reddit r/AskAcademia — 搜尋 'Mind, Culture, and Activity' journal review:0 筆 Reddit 討論串命中
 
 ---

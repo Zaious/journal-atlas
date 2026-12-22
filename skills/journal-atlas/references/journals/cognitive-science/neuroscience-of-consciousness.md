@@ -194,11 +194,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-19 are newer readings of the journal's and publisher's own pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 期刊層級(非泛用OUP頁面,OUP通用AI政策頁面WebFetch兩次均無法取得實質內容,可能受JS渲染阻擋)。Author Guidelines明確要求:若使用AI輔助工具需在投稿信與正文Methods或Acknowledgements中揭露;AI工具不得列為作者,期刊會篩查作者列表中的AI具名情形;依循COPE「Authorship and AI」立場聲明處理AI相關作者資格爭議。未見「完全禁止」或「完全開放不需揭露」的字眼,屬於「允許但需揭露」的中等寬容度,故列3分。未找到journal-specific的獨立AI政策頁(即非套用OUP集團模板的證據),故信心非滿分。
+**AI-research finding (policy):** Journal level (not a generic OUP page; direct page read failed twice to get substantive content from the OUP general AI policy page, possibly blocked by JS rendering). The Author Guidelines explicitly require: if AI-assisted tools are used, this must be disclosed in the cover letter and in the Methods or Acknowledgements of the text; AI tools must not be listed as authors, and the journal screens author lists for AI being named; AI-related authorship disputes are handled following the COPE 'Authorship and AI' position statement. No wording of 'completely prohibited' or 'completely open with no disclosure' was seen; it is a middle leniency of 'allowed but must be disclosed', hence 3 points. No journal-specific standalone AI policy page was found (that is, evidence that it is not an OUP group template), so confidence is not full.
 
-**AI-research finding (positioning — what the journal accepts now):** 目前(2026)刊出文章涵蓋:催眠意識的神經與體驗證據、內隱/外顯序列學習的非語言歷程分離、VR誘發的自我超越自主神經指標、預測編碼vs表徵理論對視覺皮層階層的知覺組織解釋、人機'之間性'的現象學取徑(機器意識)。顯示該刊同時歡迎實證神經科學研究與理論/哲學取徑論文,並涵蓋機器/人工意識主題。
+**AI-research finding (positioning — what the journal accepts now):** Currently (2026) published articles cover: neural and experiential evidence on hypnotic consciousness, dissociation of nonverbal processes in implicit/explicit sequence learning, autonomic markers of VR-induced self-transcendence, predictive coding vs representational theory accounts of perceptual organization in the visual cortical hierarchy, and a phenomenological approach to human-machine 'betweenness' (machine consciousness). This shows that the journal welcomes both empirical neuroscience research and theoretical/philosophical papers, and covers machine/artificial consciousness topics.
 
-**AI-research finding (experiential):** 無公開可信的接受率數字。fabiao頁面有一句籠統敘述稱審稿週期長是為了讓作者'refine and optimize'研究,但屬於行銷語氣的平台文案,非一手作者證言,不採信為'審稿文化'描述。 
+**AI-research finding (experiential):** No publicly credible acceptance rate figure. The fabiao page has a general statement saying the long review cycle is to let authors 'refine and optimize' their research, but it is platform copy in a marketing tone, not first-hand author testimony, and was not taken as a description of 'review culture'.
 
 **Sources cited in this pass:**
 - https://academic.oup.com/nc/article/2026/1/niag009/8660406
@@ -214,18 +214,18 @@
 - https://www.scirev.org/journal/neuroscience-of-consciousness/
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev該刊頁面0筆審稿人評論,無小木虫/知乎/Reddit(r/AskAcademia)第一手投稿經驗貼文可查,查無數字。
-- **experiential.reviewer_culture**: Reddit r/AskAcademia以'Neuroscience of Consciousness' site:reddit.com搜尋0結果;知乎搜尋僅命中意識神經科學的科普/理論翻譯文章,無投稿經驗或審稿人風格描述;小木虫未見專門討論串(僅被聚合站引用審稿週期數字,無質化評論)。無任何具體來源可支持審稿人文化/傾向的描述,故留空,不編造。
-- **experiential.acceptance_note (具體接受率數字)**: OUP期刊政策頁與SciRev均未提供接受率;無first-hand投稿人分享的接受率數據。
-- **ai_policy.gate 是否'journal-specific'而非沿用OUP集團模板**: 無法確認author-guidelines頁面的AI揭露規則是NCON編輯部自訂,或是OUP旗下所有期刊共用的樣板文字;WebFetch兩次嘗試讀取OUP集團層級'Author use of Artificial Intelligence'政策頁均因頁面為JS渲染的導覽殼層而無法取得實質內容,故無法比對兩者是否相同,標記signal_quality降級。
+- **experiential.desk_reject_pct**: the SciRev page for this journal has 0 reviews, and no first-hand submission experience post from Muchong/Zhihu/Reddit (r/AskAcademia) was found; no figure found.
+- **experiential.reviewer_culture**: a Reddit r/AskAcademia search for 'Neuroscience of Consciousness' site:reddit.com gave 0 results; the Zhihu search matched only popular-science/theory translation articles on consciousness neuroscience, with no description of submission experience or reviewer style; no dedicated thread was seen on Muchong (only review time figures quoted by aggregator sites, with no qualitative comments). No specific source supports a description of reviewer culture/leanings, so it is left blank and not made up.
+- **experiential.acceptance_note (specific acceptance rate figure)**: neither the OUP journal policy page nor SciRev provides an acceptance rate; there is no acceptance rate data shared by first-hand submitters.
+- **ai_policy.gate: whether it is 'journal-specific' rather than following the OUP group template**: it cannot be confirmed whether the AI disclosure rules on the author-guidelines page were set by the NCON editorial office or are template text shared by all OUP journals; two direct page read attempts to read the OUP group-level 'Author use of Artificial Intelligence' policy page failed to get substantive content because the page is a JS-rendered navigation shell, so it cannot be compared whether the two are identical, and signal_quality is marked down.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 未直接命中小木虫站內討論串,搜尋結果多轉向維普/学术之家等資料庫聚合頁,顯示無明顯小木虫熱議串
-- 科研通 ablesci.com: 命中該刊頁面,給出'19週'審稿週期使用者分享數據,無質化投稿人評論
-- 好投稿 haotougao.com: 命中'拒稿後能否轉刊'類SEO頁面,無實質一手投稿經驗
-- 發表云 fabiao.com.cn: 命中並確認19週審稿週期(與ablesci一致,疑似同源聚合資料庫)
-- 知乎 zhihu.com: 0筆與本刊投稿/審稿相關的第一手經驗文章,僅命中意識理論科普翻譯文章(與投稿經驗無關)
-- Reddit r/AskAcademia: 站內搜尋(site:reddit.com)0結果,無討論串
+- Muchong (小木虫) muchong.com: no thread within Muchong was hit directly; search results mostly led to database aggregator pages such as VIP (维普)/Xueshu Zhijia (学术之家), suggesting no evident heavily discussed Muchong thread
+- Keyantong (科研通) ablesci.com: found the journal page, giving a user-shared review time figure of '19 weeks', with no qualitative submitter comments
+- Haotougao (好投稿) haotougao.com: matched an SEO page of the 'can a rejected manuscript be transferred' type, with no substantive first-hand submission experience
+- Fabiaoyun (发表云) fabiao.com.cn: found and confirmed a 19-week review cycle (matching ablesci, possibly from the same aggregated database)
+- Zhihu (知乎) zhihu.com: 0 first-hand experience articles about submission/review at this journal; only popular-science translations on theories of consciousness were matched (unrelated to submission experience)
+- Reddit r/AskAcademia: on-site search (site:reddit.com) 0 results, no thread
 
 ---
 

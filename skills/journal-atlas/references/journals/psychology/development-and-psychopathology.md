@@ -212,16 +212,16 @@
 - https://www.cambridge.org/core/journals/development-and-psychopathology/information/author-instructions/preparing-your-materials
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 頁面僅有 1 筆評論(first round 15.1 週≈3.5個月),樣本量過小不具代表性,且無中文/英文論壇補充討論,故列為存疑而非可信數字
-- **experiential.desk_reject_pct**: 官方 review-process 頁僅描述有 desk rejection 機制,未公布具體比例;SciRev 該筆數據 rejection rate 顯示 n/a;小木虫/知乎/Reddit 均無相關第一手討論
-- **experiential.reviewer_culture**: 小木虫(muchong.com)站內搜尋 0 筆相關結果,知乎僅命中中科院分區表(非投稿經驗文),Reddit r/AskAcademia 搜尋 0 筆相關貼文,無任何第一手審稿文化描述可供引用,拒絕捏造
-- **experiential.acceptance_note**: 僅有的 SciRev 資料為單一負面評論(流程評分 0.0/5.0,標註 very bad process),樣本量=1 無法歸納為期刊普遍特徵,故不採用為 acceptance_note
+- **experiential.review_time_months**: The SciRev page has only 1 review (first round 15.1 weeks≈3.5 months), too small a sample to be representative, and no Chinese/English forum discussion supplements it, so it is listed as doubtful rather than a credible figure
+- **experiential.desk_reject_pct**: The official review-process page only describes that a desk rejection mechanism exists, without publishing a specific proportion; the SciRev record shows rejection rate n/a; 小木虫 (Muchong)/知乎 (Zhihu)/Reddit have no related first-hand discussion
+- **experiential.reviewer_culture**: On-site search of 小木虫 (Muchong) (muchong.com) gave 0 relevant results, 知乎 (Zhihu) matched only Chinese Academy of Sciences quartile tables (not submission experience articles), the Reddit r/AskAcademia search gave 0 relevant posts, and there is no first-hand description of review culture to cite; fabrication refused
+- **experiential.acceptance_note**: The only SciRev data is a single negative review (process score 0.0/5.0, marked very bad process); with a sample size=1 it cannot be generalized as a common feature of the journal, so it is not used as acceptance_note
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — site:muchong.com 搜尋「Development and Psychopathology」得 0 筆論壇貼文結果
-- 知乎 zhihu.com — site:zhihu.com 搜尋僅命中一篇 2023 中科院期刊分區表文章(將本刊列為心理學2區),無投稿/審稿經驗分享文
+- 小木虫 (Muchong) muchong.com — the site:muchong.com search for "Development and Psychopathology" gave 0 forum post results
+- 知乎 (Zhihu) zhihu.com — the site:zhihu.com search matched only one 2023 Chinese Academy of Sciences journal quartile table article (listing the journal as psychology quartile 2), with no article sharing submission/review experience
 - Reddit r/AskAcademia — 搜尋「Development and Psychopathology」review 相關貼文，0 筆命中
-- SciRev — 期刊頁面存在但僅 1 筆使用者評論(rejected稿件,流程評分0.0/5.0,rejection rate等欄位為 n/a)
+- SciRev — the journal page exists but has only 1 user review (rejected manuscript, process score 0.0/5.0, fields such as rejection rate are n/a)
 
 ---
 

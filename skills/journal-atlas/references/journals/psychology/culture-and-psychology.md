@@ -231,33 +231,33 @@ Counts are title-or-abstract keyword matches over 299 journal articles with abst
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 SAGE 出版社層級的通用 AI 政策(未查到 Culture & Psychology 期刊專屬版本，本刊網頁亦未見額外聲明)。輔助性 AI(文法/語言潤飾)免揭露；生成式 AI 產出主要內容(文字、參考文獻、圖像、方法段落)須於投稿時揭露使用之模型；禁止用生成式 AI 捏造資料、頂替研究參與者、產生虛假引用；編輯與審稿人禁止用 GenAI 撰寫決議信或審稿意見。政策未明確說明 AI 是否可列為作者。
+**AI-research finding (policy):** This is SAGE's publisher-level general AI policy (no version specific to Culture & Psychology was found, and no additional statement was seen on the journal's web page). Assistive AI (grammar/language polishing) needs no disclosure; where generative AI produces primary content (text, references, images, methods section), the model used must be disclosed at submission; it is prohibited to use generative AI to fabricate data, stand in for research participants or produce false citations; editors and reviewers may not use GenAI to write decision letters or review reports. The policy does not clearly say whether AI may be listed as an author.
 
-**AI-research finding (positioning — what the journal accepts now):** 本刊定位為文化心理學旗艦期刊，以理論性論文為主軸，強調文化、認同、社會行為、主體/互為主體經驗、情緒與符號創造力等主題的跨學科(心理學、哲學、人類學、社會學、教育、民族誌、文化史、語言學、女性主義研究、批判研究、傳播研究)探討。
+**AI-research finding (positioning — what the journal accepts now):** The journal positions itself as a flagship journal of cultural psychology, centered on theoretical papers, emphasizing interdisciplinary (psychology, philosophy, anthropology, sociology, education, ethnography, cultural history, linguistics, feminist studies, critical studies, communication studies) exploration of themes such as culture, identity, social behavior, subjective/intersubjective experience, emotion and semiotic creativity.
 
 **AI-research finding (experiential):** *(not researched)* 
 
 **Sources cited in this pass:**
 - https://journals.sagepub.com/author-instructions/cap
 - https://journals.sagepub.com/home/cap
-- https://letpub.com.cn/index.php?journalid=13113&page=journalapp&view=detail (框架存在但「網友分享經驗」欄位無實際數據)
+- https://letpub.com.cn/index.php?journalid=13113&page=journalapp&view=detail (the framework exists but the 'user-shared experience' field has no actual data)
 - https://www.fabiao.com.cn/sci/1354067X/ (審稿週期等欄位未填)
 - https://www.haoqikan.com/sci/1354067X/ (審稿時間顯示「—」，無數據)
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
 
 **Fields no evidence was found for:**
-- **review_time_months**: SciRev 資料庫未收錄此刊(多種 URL/搜尋嘗試皆無結果)(2026-11-23 更正:SciRev 有頁面 https://scirev.org/journal/culture-and-psychology/ ,n=1);LetPub、fabiao.com.cn、haoqikan.com 等中文彙整站審稿週期欄位均為空或顯示「—」;muchong 論壇、知乎、Reddit r/AskAcademia 搜尋均未找到針對本刊的第一手投稿經驗討論串
-- **desk_reject_pct**: 所有查證來源均無此刊的退稿率第一手數據
-- **acceptance_note**: 未找到任何作者第一手投稿/接受經驗分享(中英文皆無)，故不編造通用敘述
-- **reviewer_culture**: 無任何論壇或社群討論可佐證審稿人風格或文化，依規則不可在無具體來源下做主觀論斷
+- **review_time_months**: The SciRev database does not include this journal (several URL/search attempts gave no results) (correction of 2026-11-23: SciRev has a page https://scirev.org/journal/culture-and-psychology/ , n=1); the review time fields on Chinese compilation sites such as LetPub, fabiao.com.cn and haoqikan.com are all empty or show "—"; searches of the muchong forum, 知乎 (Zhihu) and Reddit r/AskAcademia found no first-hand submission experience thread on this journal
+- **desk_reject_pct**: None of the sources checked has first-hand data on this journal's rejection rate
+- **acceptance_note**: No author's first-hand submission/acceptance experience was found (neither Chinese nor English), so no generic description is made up
+- **reviewer_culture**: No forum or community discussion supports a description of reviewer style or culture; under this atlas's sourcing rule no subjective judgment may be made without a concrete source
 
 **Cross-language checks performed:**
-- SciRev: 先前查無此刊頁面;2026-11-23 找到 scirev.org/journal/culture-and-psychology/(舊搜尋用的 slug 不同)
-- 小木虫 muchong.com: 未找到針對 Culture & Psychology 的具體討論串 — 0 筆有效結果
-- fabiaoji/fabiao.com.cn: 找到期刊介紹頁，但審稿週期/接受率/退稿率欄位皆為空白或「—」
-- 知乎 zhihu.com: 僅找到 SSCI 心理學期刊彙總文章列出本刊基本資料，無投稿經驗貼文 — 0 筆經驗分享
-- Reddit r/AskAcademia: 搜尋無任何相關討論串 — 0 筆結果
-- LetPub: 期刊頁面框架存在，但「網友分享經驗」尚未被填入任何實際數據
+- SciRev: earlier no page for this journal was found; on 2026-11-23 scirev.org/journal/culture-and-psychology/ was found (the old search used a different slug)
+- 小木虫 (Muchong) muchong.com: no specific thread on Culture & Psychology found — 0 valid results
+- fabiaoji/fabiao.com.cn: found the journal introduction page, but the review time/acceptance rate/rejection rate fields are all blank or "—"
+- 知乎 (Zhihu) zhihu.com: found only compilation articles of SSCI psychology journals listing this journal's basic data, with no submission experience post — 0 experiences shared
+- Reddit r/AskAcademia: the search found no relevant thread — 0 results
+- LetPub: the journal page framework exists, but no actual data has been entered under 'user-shared experience'
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 

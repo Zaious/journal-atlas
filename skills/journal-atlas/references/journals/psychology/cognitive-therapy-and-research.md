@@ -202,11 +202,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 採用 Springer Nature 通用 AI 政策(非期刊專屬客製條款):LLM(如 ChatGPT)不符合作者資格認定,因其無法承擔問責。使用 LLM 需在 Methods 段落(或適當替代處)揭露。「AI 輔助文字潤色」(僅改善可讀性/文法/拼字/語氣,不變更內容)免揭露。生成式 AI 圖像/影片原則禁止發表,僅有限例外(內容本身即關於 AI 主題)需個案審查。此為 Springer 集團共通政策,非本刊獨有條款,故信心中等。
+**AI-research finding (policy):** Uses Springer Nature's general AI policy (no journal-specific customized terms): LLMs (such as ChatGPT) do not qualify for authorship because they cannot take accountability. LLM use must be disclosed in the Methods section (or a suitable alternative). 'AI-assisted copy editing' (only improving readability/grammar/spelling/tone, without changing content) is exempt from disclosure. Generative AI images/videos are in principle not permitted for publication, with only limited exceptions (where the content itself is about an AI topic) requiring case-by-case review. This is the Springer group's common policy, not terms unique to this journal, so confidence is moderate.
 
-**AI-research finding (positioning — what the journal accepts now):** 跨學科期刊,聚焦認知歷程在人類適應與調適中的角色,涵蓋臨床、認知、諮商、發展、實驗、學習、人格與社會心理學。主題含情緒障礙、焦慮症、思覺失調症、飲食障礙、物質濫用、兒童青少年心理障礙、老化相關心理功能障礙、人格。近期編輯方向鼓勵跨領域尖端臨床科學,如轉譯研究、複雜網路分析(complex network analyses)、機器學習(machine learning)、以及新興藥物治療(如迷幻藥 psychedelics)的治療機轉研究,亦重視治療的可近性推廣(dissemination)與發展/文化面向。
+**AI-research finding (positioning — what the journal accepts now):** An interdisciplinary journal focusing on the role of cognitive processes in human adaptation and adjustment, covering clinical, cognitive, counseling, developmental, experimental, learning, personality and social psychology. Topics include mood disorders, anxiety disorders, schizophrenia, eating disorders, substance abuse, psychological disorders in children and adolescents, aging-related psychological dysfunction, and personality. The recent editorial direction encourages cutting-edge interdisciplinary clinical science, such as translational research, complex network analyses, machine learning, and research on the treatment mechanisms of emerging drug therapies (such as psychedelics), and also values dissemination of accessible treatment and developmental/cultural aspects.
 
-**AI-research finding (experiential):** SciRev 上唯一近期紀錄顯示一篇稿件經「Excellent process」5.0/5.0 高評價但最終仍被「立即拒絕 (Rejected im.)」,顯示即使流程評價良好也可能快速拒稿,但因僅單一案例,不可推論為普遍模式。 
+**AI-research finding (experiential):** The only recent record on SciRev shows a manuscript that gave a high "Excellent process" 5.0/5.0 rating but was still in the end "rejected immediately (Rejected im.)", showing that rapid rejection is possible even when the process is rated well, but as it is only a single case, it cannot be inferred to be a general pattern.
 
 **Sources cited in this pass:**
 - https://link.springer.com/journal/10608 (Springer Nature general journal AI policy, redirected from https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500)
@@ -218,7 +218,7 @@
 - **peer_review.type**: Springer submission-guidelines and journal-home pages both redirected to an authentication wall (idp.springer.com); no public non-authenticated source confirmed single- vs double-blind for this specific journal. A WebSearch AI-generated summary claiming single-blind (referencing a garbled 'CTG' abbreviation, likely conflated with a different Springer journal's double-blind announcement page) was discarded as unreliable.
 - **preprint.allowed**: No journal-specific or reachable Springer-general preprint policy page was retrievable (submission-guidelines page paywalled by login redirect); no public statement located via search.
 - **experiential.desk_reject_pct**: SciRev shows only n=2 reviews for this journal; no aggregate desk-reject percentage is reported, and no other public source was found.
-- **experiential.reviewer_culture**: No first-hand discussion found on 小木虫 muchong.com (0 relevant results), 知乎 zhihu (search returned only journal-metric aggregator pages, no personal reviewer-culture accounts), fabiaoji (same), or Reddit r/AskAcademia (0 relevant threads). Chinese review-comment site eshukan.com explicitly states '暫無點評信息' (no comments yet posted) for this journal.
+- **experiential.reviewer_culture**: No first-hand discussion found on 小木虫 (Muchong) muchong.com (0 relevant results), 知乎 (Zhihu) (search returned only journal-metric aggregator pages, no personal reviewer-culture accounts), fabiaoji (same), or Reddit r/AskAcademia (0 relevant threads). Chinese review-comment site eshukan.com explicitly states 'no comments yet' for this journal.
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com: site-restricted search returned 0 relevant results (only off-target clinical-trial/PMC pages)
@@ -226,7 +226,7 @@
 - fabiaoji: search returned only aggregator/metrics pages (scispace, scimagojr, resurchify, EBSCO); 0 first-hand submission accounts
 - Reddit r/AskAcademia: 0 relevant threads found via search
 - SciRev (scirev.org/journal/cognitive-therapy-and-research): n=2 reviews only — review-time and process-rating numbers extracted, but no acceptance rate, no desk-reject %, no free-text reviewer-culture commentary
-- eshukan.com (期刊點評/review-comment page): explicitly '暫無點評信息' (no comments posted) — confirmed absence, not a search miss
+- eshukan.com (journal review-comment page): explicitly 'no comments yet' (no comments posted) — confirmed absence, not a search miss
 
 ---
 

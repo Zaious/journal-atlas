@@ -214,19 +214,19 @@
 - https://www.sciencedirect.com/journal/journal-of-behavior-therapy-and-experimental-psychiatry
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 期刊自身 guide-for-authors 頁面(sciencedirect.com .../publish/guide-for-authors)回傳 HTTP 403,無法直接確認期刊指定為單盲/雙盲;僅能推定沿用 Elsevier 心理學類期刊常見的單盲慣例,未經期刊頁面一手驗證
-- **experiential.review_time_months**: SciRev 該期刊頁面顯示 0 筆讀者提交的評論,無任何審稿時長數據;中文論壇(小木虫)與 Reddit r/AskAcademia 搜尋均無命中討論串
-- **experiential.desk_reject_pct**: 同上,SciRev 0 reviews,無公開一手數據來源
-- **experiential.acceptance_note**: 無任何 SciRev 或論壇一手經驗分享可供摘要,避免編造通用敘述
-- **experiential.reviewer_culture**: 無具體來源支持任何關於審稿人文化/態度的主觀描述,依規則不得無來源杜撰
-- **ai_policy.gate**: 期刊專屬 guide-for-authors 頁面 403 無法讀取,無法確認該期刊是否對 Elsevier 集團政策做出任何客製化附加條款,本欄位標示為 Elsevier 集團預設政策推定值而非期刊一手確認
+- **peer_review.type**: The journal's own guide-for-authors page (sciencedirect.com .../publish/guide-for-authors) returned HTTP 403, so whether the journal specifies single-blind/double-blind could not be confirmed directly; it can only be presumed to follow the single-blind convention common in Elsevier psychology journals, not verified first-hand on the journal's page
+- **experiential.review_time_months**: The journal's SciRev page shows 0 reader-submitted reviews, with no review duration data; searches of Chinese forums (小木虫 (Muchong)) and Reddit r/AskAcademia matched no thread
+- **experiential.desk_reject_pct**: Same as above, 0 reviews on SciRev, no public first-hand data source
+- **experiential.acceptance_note**: No first-hand experience shared on SciRev or forums is available to summarize; avoid making up a generic description
+- **experiential.reviewer_culture**: No concrete source supports any subjective description of reviewer culture/attitude; under this atlas's sourcing rule it must not be invented without a source
+- **ai_policy.gate**: The journal-specific guide-for-authors page returned 403 and could not be read, so whether the journal has added any customized terms to the Elsevier group policy could not be confirmed; this field is marked as a presumed value from the Elsevier group default policy rather than first-hand journal confirmation
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev — 該期刊條目已建立但顯示 0 筆讀者提交評論,所有量化欄位皆為 n/a
-- 小木虫 muchong.com — 站內搜尋(site:muchong.com)無任何命中結果
-- 知乎 zhihu — 未執行專門查詢即已從其他搜尋結果確認無相關中文論壇資料浮現;無可用一手資料
-- Reddit r/AskAcademia — 站內搜尋(reddit AskAcademia + 期刊全名)0 筆相關討論命中
-- fabiaoji — 未見於任何搜尋結果中,無資料
+- SciRev — the journal entry has been created but shows 0 reader-submitted reviews, and all quantitative fields are n/a
+- 小木虫 (Muchong) muchong.com — on-site search (site:muchong.com) had no matching results
+- 知乎 (Zhihu) zhihu — without running a dedicated query, other search results already confirmed that no related Chinese forum material surfaced; no usable first-hand data
+- Reddit r/AskAcademia — on-site search (reddit AskAcademia + full journal name) matched 0 relevant discussions
+- fabiaoji — not seen in any search results, no data
 
 ---
 

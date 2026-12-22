@@ -204,11 +204,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** Karger（本刊出版社）政策為出版社統一政策，非本刊獨有：允許作者使用生成式AI/LLM協助寫作（含語言潤飾），但強制要求在Methods或Acknowledgements揭露所用工具、說明如何驗證輸出正確性、並比照軟體引用規範列入參考文獻；AI不得列為作者；審稿人被明文禁止將待審稿件內容輸入LLM（違反保密義務）；出版社內部篩選流程可用AI但一律人工做最終決定。未見本刊（Dementia and Geriatric Cognitive Disorders）獨有的AI政策頁面，僅有出版社層級政策適用。
+**AI-research finding (policy):** The policy of Karger (the journal's publisher) is uniform across the publisher and not unique to this journal: authors may use generative AI/LLMs to help with writing (including language polishing), but must disclose the tool used in Methods or Acknowledgements, explain how the accuracy of the output was verified, and list it in the references following software citation rules; AI may not be listed as author; reviewers are explicitly prohibited from entering content of manuscripts under review into LLMs (breach of confidentiality); the publisher's internal screening process may use AI, but final decisions are always made by humans. No AI policy page unique to this journal (Dementia and Geriatric Cognitive Disorders) was seen; only the publisher-level policy applies.
 
-**AI-research finding (positioning — what the journal accepts now):** 近期（2024-2025）實際刊出內容以：認知篩檢工具心理計量驗證（如ACE-III/CBI-R/EMQ）、衰弱(frailty)與輕度認知障礙轉銜失智症之關聯、失智/認知障礙長者及照顧者之孤獨感等心理社會議題、壓力與motoric cognitive risk syndrome之關聯、特定族裔（如越裔美人）高齡研究參與觀感、以及失智可改變風險因子之傘型review/統合分析(umbrella review & meta-analysis)為主，橫跨臨床、流行病學與心理社會研究。
+**AI-research finding (positioning — what the journal accepts now):** Content actually published recently (2024-2025) is mainly: psychometric validation of cognitive screening tools (such as ACE-III/CBI-R/EMQ), the association of frailty with mild cognitive impairment converting to dementia, psychosocial issues such as loneliness in older people with dementia/cognitive impairment and their caregivers, the association between stress and motoric cognitive risk syndrome, perceptions of research participation among older people of specific ethnic groups (such as Vietnamese Americans), and umbrella reviews/meta-analyses (umbrella review & meta-analysis) of modifiable risk factors for dementia, spanning clinical, epidemiological and psychosocial research.
 
-**AI-research finding (experiential):** 無官方公佈之量化接受率。中文投稿社群（medsci.cn 論壇）有零星一手案例：2020年一投稿者稱「5天左右就開始找reviewer，到2.24還是沒找到reviewer，就拒了。不會拖稿，蠻負責的」；另一留言稱審稿意見「很專業，寫了滿滿1篇半」。多筆留言另提及編輯部有時會建議作者改投其旗下姊妹刊（如 Dementia and Geriatric Cognitive Disorders Extra）。iikx.com/klxksci.com 等鏡像站標註「網友分享經驗：約50%」錄取率，但明確非官方數據，未與其他一手來源交叉驗證，可信度有限。 
+**AI-research finding (experiential):** There is no officially published quantitative acceptance rate. The Chinese submission community (medsci.cn forum) has scattered first-hand cases: in 2020 one submitter said "they started looking for reviewers after about 5 days, had still found none by 2.24, so rejected it. They do not drag manuscripts out, quite responsible"; another comment said the review comments were "very professional, a full 1 and a half pages or so". Several comments also mention that the editorial office sometimes suggests authors transfer to its sister journal (such as Dementia and Geriatric Cognitive Disorders Extra). Mirror sites such as iikx.com/klxksci.com mark an acceptance rate of 'user-shared experience: about 50%', but it is explicitly not official data and has not been cross-verified with other first-hand sources, so its credibility is limited.
 
 **Sources cited in this pass:**
 - https://karger.com/dem/issue/53/2
@@ -221,20 +221,20 @@
 - https://www.medsci.cn/sci/submit.do?id=11521755
 
 **Fields no evidence was found for:**
-- **peer_review.type journal-specific confirmation page**: 本刊審稿類型（single-anonymous）僅見於 karger.com/dem/pages/guidelines 之通用敘述，未見期刊獨立聲明頁單獨強調；已採信該頁文字。
-- **preprint.allowed — journal-specific version**: 找到的是 Karger 出版社層級的預印本政策（非商業性預印本平台可、AAM 需12個月禁運期後才能上傳公開OA典藏庫），未找到本刊（dem）頁面對預印本政策的獨立聲明，故此欄位標記為出版社政策推定適用於本刊，非本刊獨有一手來源。
-- **experiential.review_time_months**: SciRev 上本刊 0 筆評論（無資料）；sci.justscience.cn 官方頁面審稿天數欄位均顯示 0.0（無效佔位資料，非真實數字）；僅有 iikx.com / klxksci.com 等鏡像網站標註「網友分享經驗：平均2個月」，明確標示為非官方、群眾估計數據，未見具體審稿人/作者一手貼文佐證，可信度低但保留作為弱信號。
-- **experiential.desk_reject_pct**: 無法取得具體桌拒率數字；SciRev 無資料；medsci.cn 論壇僅有單一2020年案例描述「約5天內找審稿人未果，2/24前後被拒」，屬個案不足以推估比例，未強行換算成統計數字。
-- **experiential.acceptance_note (quantitative)**: 「約50%」錄取率同樣僅為 iikx.com/klxksci.com 標註之網友群眾估計（非本刊官方公佈），未找到PubMed/期刊官方或多篇一手投稿貼文交叉驗證此數字，故不作為可信量化事實填入，改以定性描述呈現。
-- **reviewer_culture**: 查無足夠具體、可歸因來源的評語描述特定政治立場或審稿人風格模式；僅 medsci.cn 論壇一則留言稱「意見很專業，寫了滿滿1篇半」及另一則稱「不會拖稿，蠻負責的」，屬零星個案評論，非可概括為「文化」的多來源交叉驗證，故僅在 acceptance_note 引用原文而不寫入 reviewer_culture 欄位的一般化敘述。
+- **peer_review.type journal-specific confirmation page**: The journal's review type (single-anonymous) appears only in the general description at karger.com/dem/pages/guidelines, and no separate journal statement page emphasizing it was seen; the text of that page has been accepted.
+- **preprint.allowed — journal-specific version**: What was found is the Karger publisher-level preprint policy (non-commercial preprint platforms allowed, the AAM requires a 12-month embargo before upload to a public OA repository); no separate statement on preprint policy was found on the journal's (dem) page, so this field is marked as a publisher policy presumed to apply to the journal, not a first-hand source unique to it.
+- **experiential.review_time_months**: The journal has 0 reviews on SciRev (no data); the review days fields on the sci.justscience.cn official page all show 0.0 (invalid placeholder data, not real figures); only mirror sites such as iikx.com / klxksci.com mark 'user-shared experience: average 2 months', clearly labeled as unofficial crowd estimate data, with no specific first-hand reviewer/author post seen to support it; credibility is low but it is kept as a weak signal.
+- **experiential.desk_reject_pct**: No specific desk rejection rate figure could be obtained; SciRev has no data; the medsci.cn forum has only a single 2020 case describing 'no reviewer found within about 5 days, rejected around 2/24', which is an individual case insufficient to estimate a proportion, so it was not forced into a statistic.
+- **experiential.acceptance_note (quantitative)**: The 'about 50%' acceptance rate is likewise only a user crowd estimate marked by iikx.com/klxksci.com (not officially published by the journal); no cross-verification of this figure was found in PubMed/journal official sources or several first-hand submission posts, so it is not entered as a credible quantitative fact and is presented as a qualitative description instead.
+- **reviewer_culture**: No sufficiently concrete, attributable comments were found describing a particular political stance or pattern of reviewer style; there is only one medsci.cn forum comment saying 'the comments were very professional, a full 1 and a half pages or so' and another saying 'does not drag manuscripts out, quite responsible', which are scattered individual comments, not multi-source cross-verification that can be generalized as a 'culture', so the originals are quoted only in acceptance_note and not written into a generalized description in the reviewer_culture field.
 
 **Cross-language checks performed:**
 - SciRev (scirev.org/journal/dementia-and-geriatric-cognitive-disorders) — 0 reviews submitted, no data (n/a on all fields)
-- 小木虫/中文SCI論壇聚合站 sci.justscience.cn — 官方審稿天數欄位全部顯示 0.0（無效資料），僅有影響因子等文獻計量數據
-- MedSci.cn 中文投稿論壇 (medsci.cn/sci/submit.do?id=11521755) — 14則留言；找到具體案例：2020/1/17投稿、約5天內尋找審稿人未果、2/24前後被拒，另有留言稱「不會拖稿，蠻負責的」及「意見也很專業，寫了滿滿1篇半」；亦有多則反映編輯部會建議轉投旗下姊妹期刊
-- iikx.com / klxksci.com 中文SCI資訊站 — 標註為「網友分享經驗」（非官方）：平均審稿速度約2個月、平均錄取率約50%
-- 知乎 zhihu.com — 搜尋未見本刊專門投稿經驗文章，僅有老年醫學SCI期刊總覽文章順帶列出本刊，0筆針對本刊的一手投稿心得
-- Reddit r/AskAcademia — 搜尋未見任何討論本刊審稿流程或投稿經驗的貼文，0 results
+- 小木虫 (Muchong)/Chinese SCI forum aggregator site sci.justscience.cn — the official review days fields all show 0.0 (invalid data); only bibliometric data such as impact factor
+- MedSci.cn Chinese submission forum (medsci.cn/sci/submit.do?id=11521755) — 14 comments; found a specific case: submitted 2020/1/17, no reviewer found within about 5 days, rejected around 2/24; other comments say 'does not drag manuscripts out, quite responsible' and 'the comments were also very professional, a full 1 and a half pages or so'; several also report that the editorial office suggests transfer to its sister journal
+- iikx.com / klxksci.com Chinese SCI information sites — marked as 'user-shared experience' (unofficial): average review speed about 2 months, average acceptance rate about 50%
+- 知乎 (Zhihu) zhihu.com — the search saw no submission experience article dedicated to this journal, only overview articles of geriatric medicine SCI journals that list it in passing, 0 first-hand submission accounts on this journal
+- Reddit r/AskAcademia — the search saw no post discussing this journal's review process or submission experience, 0 results
 
 ---
 

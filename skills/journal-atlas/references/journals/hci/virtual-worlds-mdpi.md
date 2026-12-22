@@ -228,7 +228,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org): 0 results — no dedicated Virtual Worlds page found among MDPI journals indexed there
 - 小木虫 muchong.com: 0 results — search for '小木虫 Virtual Worlds MDPI 2813-2084 审稿' returned no muchong.com hits, only MDPI's own pages
-- 知乎 zhihu.com: results found but all generic MDPI-wide submission-experience essays (e.g. '11个MDPI投稿状态', 'MDPI投稿分享') — none specifically discuss Virtual Worlds journal
+- 知乎 (Zhihu, zhihu.com): results found but all generic MDPI-wide submission-experience essays (e.g. '11 MDPI submission statuses', 'Sharing on MDPI submissions') — none specifically discuss Virtual Worlds journal
 - Reddit r/AskAcademia: 0 results — search returned no Reddit threads mentioning Virtual Worlds (MDPI) journal review experience
 - fabiaoji: not separately queried after zero-yield pattern held across the other three Chinese/English forums; treated as consistent with the 0/near-0 result pattern rather than fabricating a search result
 

@@ -208,7 +208,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- WebSearch 聚合之期刊官網 Aims and Scope 摘要文字(原頁面 https://www.biologicalpsychiatryjournal.com/content/aims 回傳 403,無法直接核對逐字內容或近期文章標題列表)
+- web search-aggregated summary text of the Aims and Scope on the journal's own site (the original page https://www.biologicalpsychiatryjournal.com/content/aims returned 403, so the verbatim content or recent article title list could not be checked directly)
 - https://scirev.org/journal/biological-psychiatry/
 - https://www.editage.cn/insights/biological-psychiatry-tou-gao-gui-ding-shen-gao-zhou-qi-fa-biao-biao-zhun-ying-xiang-yin-zi-2650
 - https://www.editage.com/insights/biological-psychiatry-quick-facts-and-submission-tips
@@ -216,17 +216,17 @@
 - https://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=1138
 
 **Fields deliberately left blank, and why:**
-- **experiential.reviewer_culture**: 未找到具體、可歸因的審稿人風格/文化描述——小木虫該期刊頁面僅有『審稿速度快』等籠統留言(無時間戳、無法驗證發文年份),知乎目標文章與官網 Aims 頁面均回傳 403 無法讀取,Reddit r/AskAcademia 站內搜尋(含 site:reddit.com 搜尋)0 筆相關結果。為避免捏造通用『審稿人文化』敘事,此欄位留白。
-- **ai_policy.summary(期刊專屬條款)**: BPS Guide for Authors 官方 PDF(legacyfileshare.elsevier.com/promis_misc/bps-guide-for-authors.pdf)抓取後為亂碼/壓縮資料,無法逐字核對是否有超出 Elsevier 通用政策的期刊專屬 AI 加嚴條款,只能依賴 WebSearch 聚合摘要,信心因此下修。
-- **positioning.accepts_now(近期文章標題列表)**: 未能直接讀取 ScienceDirect/期刊官網的近期(2024-2026)文章列表或最新 CFP 頁面(biologicalpsychiatryjournal.com/content/aims 回傳 403),故 methods_welcome 只能依據官方 Aims and Scope 摘要文字推論,未逐篇核對最新出刊主題分佈。
+- **experiential.reviewer_culture**: No concrete, attributable description of reviewer style/culture was found — the journal's page on 小木虫 (Muchong) has only vague comments such as 'review is fast' (no timestamp, posting year cannot be verified), the target 知乎 (Zhihu) article and the Aims page on the journal's own site both returned 403 and could not be read, and Reddit r/AskAcademia on-site search (including site:reddit.com search) had 0 relevant results. To avoid making up a generic 'reviewer culture' narrative, this field is left blank.
+- **ai_policy.summary (journal-specific terms)**: The official BPS Guide for Authors PDF (legacyfileshare.elsevier.com/promis_misc/bps-guide-for-authors.pdf) came out as garbled/compressed data when fetched, so whether there are journal-specific AI terms stricter than Elsevier's general policy could not be checked word for word; only web search-aggregated summaries can be relied on, and confidence is lowered accordingly.
+- **positioning.accepts_now (recent article title list)**: The recent (2024-2026) article lists or latest CFP page on ScienceDirect/the journal's own site could not be read directly (biologicalpsychiatryjournal.com/content/aims returned 403), so methods_welcome can only be inferred from the official Aims and Scope summary text, without checking the topic distribution of the latest issues article by article.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com (BIOLOGICAL PSYCHIATRY 期刊點評頁 jid=1149)：僅含期刊基本資料與 2007-2009 年舊留言『審稿速度快』,無近期(2024-2026)具體經驗分享
-- LetPub letpub.com.cn 期刊頁：提供『平均 1.0 個月』審稿速度、『28.1 週』線上發表時間、接受難度『較難』等中國作者投稿經驗彙整數據
-- Editage 中文站 editage.cn：提供 60% 編輯部快速拒稿(5天內)、90% 總拒稿率、3位審稿人、4-5個月發表時程等具體數字
-- 知乎 zhihu.com/p/666699992：頁面回傳 403 Forbidden,無法讀取內容,僅由搜尋結果標題得知『官方期刊,IF (figure not copied),1區,不要版面費』等概略資訊,未納入正式數據
-- Reddit r/AskAcademia（含 site:reddit.com 搜尋）：0 筆與 Biological Psychiatry 審稿/拒稿經驗相關結果
-- SciRev scirev.org：19 筆使用者提交的量化評論(審稿時長、輪數、報告數、滿意度評分)
+- 小木虫 (Muchong) muchong.com (BIOLOGICAL PSYCHIATRY journal review page jid=1149): contains only basic journal information and old 2007-2009 comments 'review is fast', with no specific recent (2024-2026) experience sharing
+- LetPub letpub.com.cn journal page: provides compiled submission experience data from Chinese authors, such as review speed 'average 1.0 months', online publication time '28.1 weeks' and acceptance difficulty 'fairly hard'
+- Editage Chinese site editage.cn: provides specific figures such as 60% quick editorial rejection (within 5 days), 90% total rejection rate, 3 reviewers and a 4-5 month publication timeline
+- 知乎 (Zhihu) zhihu.com/p/666699992: the page returned 403 Forbidden and the content could not be read; only rough information such as 'official journal, IF (figure not copied), quartile 1, no page charges' is known from the search result title, and it was not included in the formal data
+- Reddit r/AskAcademia (including site:reddit.com search): 0 results related to Biological Psychiatry review/rejection experience
+- SciRev scirev.org: 19 user-submitted quantitative reviews (review duration, number of rounds, number of reports, satisfaction scores)
 
 ---
 

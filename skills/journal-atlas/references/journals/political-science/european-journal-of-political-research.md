@@ -281,7 +281,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports beyond SciRev):**
 - SciRev (English): page exists with 15 reviews (numbers used above; popularity score 96.8 in January 2026 is SciRev's own measure and not used for any claim).
-- LetPub, 小木虫 (muchong), 知乎 (zhihu): the search "European Journal of Political Research EJPR 投稿 经验 审稿周期 LetPub 小木虫 知乎" returned no LetPub, muchong or zhihu page about this journal. fabiaoji: not reached by that search; not checked directly.
+- LetPub, 小木虫 (muchong), 知乎 (zhihu): the search "European Journal of Political Research EJPR submission experience review time LetPub Muchong Zhihu" returned no LetPub, muchong or zhihu page about this journal. fabiaoji: not reached by that search; not checked directly.
 - Reddit: no Reddit search was run for this journal (the search tool refused Reddit-restricted queries on 2026-11-23, domain not accessible), so Reddit is unchecked, not zero.
 - One search result (a "bikes.fan" page about EJPR acceptance rates) looked like machine-generated content and was not used.
 

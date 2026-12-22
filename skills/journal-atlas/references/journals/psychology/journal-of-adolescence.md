@@ -216,18 +216,18 @@
 - https://www.scimagojr.com/journalsearch.php?q=25655&tip=sid
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific)**: 查無 Journal of Adolescence 或 Wiley 對此刊物專屬的 AI 政策頁面,僅能引用 Wiley 出版社通用生成式 AI 政策(2023年9月版 PDF),故標記為出版社層級推論而非期刊第一手資料。
-- **experiential.desk_reject_pct**: SciRev 頁面該欄位顯示 n/a；LetPub 頁面未提供具體百分比,僅有質化的『Speed 9.4』評分,無法轉換為拒稿率數字。
-- **experiential.reviewer_culture**: 跨語言查核(小木虫 muchong、fabiaoji、知乎、Reddit r/AskAcademia)均未搜到針對本刊具體的審稿者文化/風格第一手討論串,僅有 SciRev 上單則『編輯給出具建設性的拒稿理由』的簡短質化回饋,不足以支撐一般化敘述,故留白而非杜撰。
-- **positioning special-issue CFP**: 搜尋 2025-2026 Journal of Adolescence 專屬 special issue CFP 未有結果；查到的多筆 CFP 實為姊妹刊 Journal of Research on Adolescence(ISSN 不同、獨立編輯團隊),為避免混淆已排除,未列入本刊 positioning 依據。
+- **ai_policy (journal-specific)**: No AI policy page of Journal of Adolescence or Wiley specific to this publication was found; only Wiley's publisher-wide generative AI policy (PDF, September 2023 version) can be cited, so it is marked as a publisher-level inference rather than first-hand journal material.
+- **experiential.desk_reject_pct**: The field on the SciRev page shows n/a; the LetPub page provides no specific percentage, only a qualitative 'Speed 9.4' score, which cannot be converted into a rejection rate figure.
+- **experiential.reviewer_culture**: Cross-language checks (小木虫 (Muchong) muchong, fabiaoji, 知乎 (Zhihu), Reddit r/AskAcademia) found no specific first-hand thread on reviewer culture/style at this journal; there is only one brief qualitative comment on SciRev that 'the editor gave constructive reasons for rejection', not enough to support a generalized description, so left blank rather than invented.
+- **positioning special-issue CFP**: The search for 2025-2026 special issue CFPs specific to Journal of Adolescence had no results; the several CFPs found were actually from the sister journal Journal of Research on Adolescence (different ISSN, independent editorial team), excluded to avoid confusion and not used as a basis for this journal's positioning.
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org/journal/journal-of-adolescence/): 找到 4 筆使用者評論,含審稿輪數/時間/品質評分等量化數據，已採用
-- LetPub (letpub.com.cn, 中文): 找到 56 位使用者評分頁面,含 Speed/Reputation/Influence 分項評分,但無具體週期天數或接受率數字
-- 小木虫 muchong.com: 搜尋未直接命中該站上關於本刊的討論串 — 0 條可用第一手內容
+- SciRev (scirev.org/journal/journal-of-adolescence/): found 4 user reviews, with quantitative data such as number of review rounds/time/quality score, used
+- LetPub (letpub.com.cn, Chinese): found a rating page from 56 users, with sub-scores for Speed/Reputation/Influence, but no specific cycle days or acceptance rate figures
+- 小木虫 (Muchong) muchong.com: the search did not directly match a thread on the site about this journal — 0 usable first-hand items
 - fabiaoji: 未搜到獨立結果 — 0 results
-- 知乎 zhihu.com: 搜到的文章多為心理學 SSCI 期刊總覽或介紹姊妹刊 Journal of Youth and Adolescence,未見針對本刊的審稿經驗貼文 — 0 條直接相關結果
-- Reddit r/AskAcademia: WebSearch 未返回任何相關討論串 — 0 results
+- 知乎 (Zhihu) zhihu.com: the articles found are mostly overviews of psychology SSCI journals or introductions to the sister journal Journal of Youth and Adolescence, with no review experience post on this journal seen — 0 directly relevant results
+- Reddit r/AskAcademia: web search returned no relevant thread — 0 results
 
 ---
 

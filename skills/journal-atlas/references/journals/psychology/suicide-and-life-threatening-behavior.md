@@ -217,18 +217,18 @@
 - https://www.scirev.org/journal/suicide-and-life-threatening-behavior/ (0 reviews submitted, all metrics n/a)
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 該刊頁面 0 reviews,無跨語言論壇(小木虫/知乎/fabiaoji/Reddit)討論可查,無第一手時間數據
-- **experiential.desk_reject_pct**: 查無公開退稿率數據;多個期刊指標網站(Editage、Resurchify 等)明確表示未揭露 acceptance/rejection rate
-- **experiential.reviewer_culture**: 無任何論壇或評論網站上針對此刊審稿人風格/文化的具體第一手描述,拒絕捏造通用敘事
-- **experiential.acceptance_note**: 同上,查無第一手投稿人分享之錄取相關具體描述
-- **ai_policy.source_url (journal-specific)**: 未查得 SLTB 期刊頁面上獨立於 Wiley 全站政策之專屬 AI 規範頁面(forauthors.html 因 402 無法直接抓取全文核對是否有補充條款,僅能以 Wiley 集團政策 + 搜尋引擎摘要交叉確認)
+- **experiential.review_time_months**: the SciRev page for this journal has 0 reviews, there is no cross-language forum (小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit) discussion to check, and no first-hand time data
+- **experiential.desk_reject_pct**: no public rejection rate data was found; several journal metrics sites (Editage, Resurchify, etc.) state explicitly that the acceptance/rejection rate is not disclosed
+- **experiential.reviewer_culture**: there is no specific first-hand description of this journal's reviewer style/culture on any forum or review site; inventing a generic narrative is declined
+- **experiential.acceptance_note**: same as above, no specific first-hand description relating to acceptance shared by any submitter was found
+- **ai_policy.source_url (journal-specific)**: no dedicated AI rules page on the SLTB journal pages separate from Wiley's site-wide policy was found (forauthors.html could not be fetched in full because of 402 to check for supplementary clauses; cross-confirmation was possible only through the Wiley group policy + search engine summaries)
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內搜尋「SLTB 期刊」「Suicide and Life-Threatening Behavior 审稿」無相關討論串,0 results
-- 知乎 zhihu — 查無此刊專門討論串,0 results
-- fabiaoji — 查無此刊相關頁面或討論,0 results
-- Reddit r/AskAcademia — 查無提及此刊 review time / desk reject 之討論串,0 results
-- SciRev — 該刊頁面存在但 0 筆使用者回報,所有數值欄位顯示 n/a
+- 小木虫 (Muchong) muchong.com — on-site searches for "SLTB journal" and "Suicide and Life-Threatening Behavior review" (in Chinese) found no relevant thread, 0 results
+- 知乎 (Zhihu) zhihu — no thread specifically on this journal was found, 0 results
+- fabiaoji — no page or discussion related to this journal was found, 0 results
+- Reddit r/AskAcademia — no thread mentioning review time / desk reject for this journal was found, 0 results
+- SciRev — the page for this journal exists but has 0 user reports, and all numeric fields show n/a
 
 ---
 

@@ -289,7 +289,7 @@ Open special issues as of 2026-12-16: none found — no calls-for-papers section
 - SciRev (English): journal page and review list exist, no reviews, all handling fields n/a.
 - APA Journal Survey Project: entry exists (15 self-reported entries, 2009-2024); recorded above as self-reported and unverified.
 - LetPub (letpub.com, accessed 2026-12-16): page exists at https://www.letpub.com/journal-selector/journal/16720; 0 Review(s) shown; no Average Peer Review or Competitiveness value displayed.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Dao: A Journal of Comparative Philosophy 投稿 审稿 周期 经验 小木虫 OR 知乎" returned only journal pages and database listings, no forum thread.
+- 小木虫 (Muchong) and 知乎 (Zhihu): web search "Dao: A Journal of Comparative Philosophy submission review cycle experience Muchong OR Zhihu" (Chinese search terms, translated) returned only journal pages and database listings, no forum thread.
 - fabiaoji: not reached by the search; not checked directly.
 - Reddit and other forums: a web search for the journal name with "reddit", "submission experience", "review" returned no Reddit thread for this journal.
 

@@ -215,19 +215,19 @@
 - https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type (journal-specific confirmation)**: APA集團層級頁面聲明「多數APA期刊採masked review」，但American Psychologist官方頁面未單獨覆述或確認此制度，故此為政策外推而非該刊獨立證實
-- **experiential.review_time_months**: SciRev該刊頁面0則使用者評論；LetPub中文資料庫「平均審稿速度」欄位為網友分享區但無人填寫；小木虫與知乎均無第一手審稿時間貼文；Reddit r/AskAcademia搜尋0命中
-- **experiential.desk_reject_pct**: 同上，所有查詢管道（SciRev/LetPub/小木虫/知乎/Reddit）均無公開的退稿率或桌拒率數據
-- **experiential.acceptance_note**: 無任何論壇或社群貼文提供該刊具體錄用經驗描述，僅有LetPub列出近期中國作者已發表文章清單，但無錄用過程敘述
-- **experiential.reviewer_culture**: 查無任何具體、可歸因來源描述該刊審稿人文化或風格，依規則不得憑空捏造通用敘事，故留空
-- **positioning.accepts_now (current CFP)**: 查詢時（2026-07-13）APA官方Calls for Papers頁面未列出American Psychologist任何進行中的專刊徵稿，故僅能以近期已出版之decolonial/liberation專刊作為選題傾向的間接證據
+- **peer_review.type (journal-specific confirmation)**: An APA group-level page states that 'most APA journals use masked review', but the American Psychologist official page does not separately restate or confirm this system, so this is an extrapolation from policy rather than independent confirmation for this journal
+- **experiential.review_time_months**: The journal's SciRev page has 0 user reviews; the 'average review speed' field in the LetPub Chinese database is a user-contributed section that nobody has filled in; neither 小木虫 (Muchong) nor 知乎 (Zhihu) has first-hand posts on review time; the Reddit r/AskAcademia search matched 0
+- **experiential.desk_reject_pct**: Same as above; no query channel (SciRev/LetPub/小木虫 (Muchong)/知乎 (Zhihu)/Reddit) has public rejection rate or desk rejection rate data
+- **experiential.acceptance_note**: No forum or community post gives a concrete description of acceptance experience at this journal; LetPub only lists recently published articles by Chinese authors, with no account of the acceptance process
+- **experiential.reviewer_culture**: No concrete, attributable source describing the journal's reviewer culture or style was found; under this atlas's sourcing rule a generic narrative must not be made up, so left blank
+- **positioning.accepts_now (current CFP)**: At the time of the query (2026-07-13), APA's official Calls for Papers page listed no ongoing special issue call for American Psychologist, so the recently published decolonial/liberation special issues can only be used as indirect evidence of topic tendencies
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org/journal/american-psychologist/): 0則評論，頁面顯示'No reviews have yet been submitted for this journal'，所有指標皆為n/a
-- LetPub (letpub.com.cn, 中文SCI期刊資料庫): 「平均審稿速度」與「平均錄用比例」欄位皆為網友分享經驗留空，僅列出近期中國作者發表紀錄，無具體審稿週期或難易度描述
-- 小木虫 muchong.com: 站內搜尋與Google site搜尋均未找到針對American Psychologist的具體投稿/審稿討論串（僅泛用心理學期刊討論）
-- 知乎 zhihu.com: 找到多篇心理學SSCI期刊清單文章提及該刊，但均為期刊介紹性質，無第一手投稿經驗或審稿週期數據
-- Reddit r/AskAcademia: 搜尋「American Psychologist journal review desk reject」無相關討論串命中，0 results
+- SciRev (scirev.org/journal/american-psychologist/): 0 reviews; the page shows 'No reviews have yet been submitted for this journal', and all indicators are n/a
+- LetPub (letpub.com.cn, Chinese SCI journal database): the 'average review speed' and 'average acceptance rate' fields, both for user-shared experience, are blank; only recent publication records of Chinese authors are listed, with no specific description of review time or difficulty
+- 小木虫 (Muchong) muchong.com: neither on-site search nor Google site search found a specific submission/review thread on American Psychologist (only generic psychology journal discussions)
+- 知乎 (Zhihu) zhihu.com: found several articles listing psychology SSCI journals that mention this journal, but all are journal introductions, with no first-hand submission experience or review time data
+- Reddit r/AskAcademia: the search "American Psychologist journal review desk reject" matched no relevant thread, 0 results
 
 ---
 

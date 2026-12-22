@@ -208,7 +208,7 @@
 - **experiential.reviewer_culture**: No first-hand author accounts located in English or Chinese forums; only secondary prestige/ranking commentary (Philosophers' Cocoon) which does not describe reviewer behavior or culture.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — searched via WebSearch for '"Faith and Philosophy" 期刊 投稿 审稿 小木虫': 0 relevant results (returned unrelated journal pages)
+- 小木虫 (Muchong, muchong.com) — searched via web search for '"Faith and Philosophy" journal submission review Muchong' (Chinese search terms, translated): 0 relevant results (returned unrelated journal pages)
 - 知乎 zhihu — searched via WebSearch for '"Faith and Philosophy" 知乎 投稿': 0 relevant results
 - fabiaoji — not separately queryable via WebSearch (no dedicated fabiaoji hits surfaced); treated as 0 results
 - Reddit r/AskAcademia — searched via WebSearch for '"Faith and Philosophy" journal reddit AskAcademia review experience': 0 results

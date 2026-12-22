@@ -209,7 +209,7 @@
 - **ai_policy.gate detail / journal-specific customization**: Could not confirm whether the Proceedings has adopted any customization of OUP's blanket AI policy (no dedicated ai-policy subpage exists at academic.oup.com/aristotelian, unlike some other OUP journals).
 
 **Cross-language checks performed (mandatory per methodology):**
-- muchong.com (小木虫): searched 'muchong 小木虫 Aristotelian Society 哲学期刊' — 0 relevant results, no thread found about this journal
+- muchong.com (小木虫): searched 'muchong Muchong Aristotelian Society philosophy journal' (Chinese search terms, translated) — 0 relevant results, no thread found about this journal
 - zhihu.com (知乎): searched '知乎 Aristotelian Society 投稿' — 0 relevant results
 - Reddit r/AskAcademia: searched via general web query combined with 'reddit AskAcademia' — 0 relevant threads found
 - SciRev (scirev.org): direct URL guess returned 404; site-restricted search returned 0 results — journal has no SciRev entry

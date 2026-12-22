@@ -201,34 +201,34 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 採 Elsevier 通用政策(非期刊專屬頁面,查無 Entertainment Computing 專屬 AI 政策頁):作者可用生成式 AI 輔助寫作(如語言潤飾、文獻綜述輔助),但須人類監督、對內容負全責、投稿時需揭露聲明;基本文法/拼字檢查免揭露;AI 不得列為作者。審稿人/編輯僅能用「不留存資料」的私有 AI 工具做語言潤飾或背景文獻搜尋,禁止將稿件內容上傳至公開 AI 工具(保密考量),且須揭露使用情形。WebSearch 摘要另指出 Entertainment Computing 目前不允許審稿人/編輯在同行評審過程使用生成式 AI,但該說法來自搜尋引擎聚合摘要,未能在期刊官方頁面(Guide for Authors 因 403 無法直接讀取)一次性核實,故信心中等。
+**AI-research finding (policy):** Follows Elsevier's general policy (not a journal page; no AI policy page specific to Entertainment Computing was found): authors may use generative AI to assist writing (such as language polishing, literature review assistance), but it requires human oversight, full responsibility for the content, and a disclosure statement at submission; basic grammar/spelling checks need no disclosure; AI must not be listed as an author. Reviewers/editors may only use private AI tools that 'do not retain data' for language polishing or background literature search, are prohibited from uploading manuscript content to public AI tools (confidentiality), and must disclose the use. A web search summary also indicates that Entertainment Computing currently does not allow reviewers/editors to use generative AI in the peer review process, but that statement comes from a search engine aggregated summary and could not be verified in one pass on the journal's official page (the Guide for Authors could not be read directly because of 403), hence medium confidence.
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2025-2026)徵稿與會議聯動顯示,該刊實際收稿方向聚焦:遊戲/互動敘事設計與分析、嚴肅遊戲(學習/健康福祉/社會影響/運動遊戲)、XR(VR/AR/MR、元宇宙娛樂)、AI/機器學習於娛樂應用(含生成式 AI 於遊戲開發/內容生成)、程序化內容生成、電腦圖學與視覺特效、數位藝術與互動裝置、無障礙與包容性設計、情感與社會文化影響、新型互動介面與安全性。2026 IFIP ICEC Journal Track(投稿截止 2026-01-24)與 IPSJ JIP 特刊(截止 2026-02-20)均以此刊為目標期刊,顯示這些主題是當前實際收稿重點。
+**AI-research finding (positioning — what the journal accepts now):** Recent (2025-2026) calls and conference tie-ins show that the journal's actual intake focuses on: game/interactive narrative design and analysis, serious games (learning/health and wellbeing/social impact/exergames), XR (VR/AR/MR, metaverse entertainment), AI/machine learning in entertainment applications (including generative AI in game development/content generation), procedural content generation, computer graphics and visual effects, digital art and interactive installations, accessibility and inclusive design, affective and sociocultural impact, new interactive interfaces and safety. Both the 2026 IFIP ICEC Journal Track (submission deadline 2026-01-24) and the IPSJ JIP special issue (deadline 2026-02-20) target this journal, showing that these topics are the current actual intake focus.
 
 **AI-research finding (experiential):** *(not researched)* 
 
 **Sources cited in this pass:**
 - https://ci2s-enterprise.com.ar/2025/12/17/ifip-icec-2026-journal-track-call-for-papers-elsevier-entertainment-computing-journal/
 - https://icec2025.entcomp.org/cfp/
-- https://letpub.com.cn/index.php?journalid=10775&page=journalapp&view=detail (審稿速度/錄用比例欄位均無用戶填寫數據,僅顯示 3 人標記「已投稿」,無具體心得)
+- https://letpub.com.cn/index.php?journalid=10775&page=journalapp&view=detail (neither the review speed nor the acceptance ratio field has user-entered data; it only shows 3 people marked as 'submitted', with no specific accounts)
 - https://scirev.org/journal/entertainment-computing/ (0 reviews submitted)
 - https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals
 - https://www.ipsj.or.jp/english/jip/cfp/26-T.html
 
 **Fields no evidence was found for:**
-- **peer_review.type**: ScienceDirect 官方 Guide for Authors 與期刊主頁均回傳 403,無法直接核實審稿類型(single/double blind);搜尋引擎摘要亦未找到期刊專屬明確聲明,故留空而非臆測。
-- **experiential.review_time_months**: SciRev 該刊頁面顯示 0 筆審稿人回報,LetPub 中文頁面「平均審稿速度」欄位無使用者填寫數據,無小木蟲/知乎/Reddit 一手討論串可查證,故留空。
-- **experiential.desk_reject_pct**: SciRev 顯示 n/a(無資料),無其他一手來源。
-- **experiential.acceptance_note**: LetPub 僅顯示「3 人已投稿、0 人已錄用」的統計,無具體心得文字;無法構成有意義的錄用敘述。
-- **experiential.reviewer_culture**: 未找到任何小木蟲/fabiaoji/知乎/Reddit r/AskAcademia 討論串提及此刊審稿人風格或文化,零一手資料,依規則不得臆測。
-- **ai_policy.gate (reviewer-AI-ban claim)**: 「審稿人/編輯禁用生成式 AI」一說僅見於 WebSearch 聚合摘要,未能在期刊官方頁面重複核實(guide-for-authors 403),故 ai_policy 部分僅標記信心 3/5 而非 5。
+- **peer_review.type**: both the official ScienceDirect Guide for Authors and the journal home page returned 403, so the review type (single/double blind) could not be verified directly; search engine summaries also found no explicit journal-specific statement, so it is left blank rather than guessed.
+- **experiential.review_time_months**: the SciRev page for this journal shows 0 reviewer reports, the 'average review speed' field on the LetPub Chinese page has no user-entered data, and there is no first-hand Muchong/Zhihu/Reddit thread to check, so it is left blank.
+- **experiential.desk_reject_pct**: SciRev shows n/a (no data), with no other first-hand source.
+- **experiential.acceptance_note**: LetPub only shows the statistic '3 people submitted, 0 people accepted', with no specific account text; it cannot form a meaningful acceptance narrative.
+- **experiential.reviewer_culture**: no Muchong/fabiaoji/Zhihu/Reddit r/AskAcademia thread mentioning this journal's reviewer style or culture was found, zero first-hand material; under this atlas's sourcing rule, no speculation is allowed.
+- **ai_policy.gate (reviewer-AI-ban claim)**: the statement that 'reviewers/editors are banned from using generative AI' appears only in a web search aggregated summary and could not be re-verified on the journal's official page (guide-for-authors 403), so the ai_policy part is marked only confidence 3/5 rather than 5.
 
 **Cross-language checks performed:**
-- 小木蟲 muchong.com: WebSearch 站內查詢無相關結果(0 results)
-- 知乎 zhihu.com: 查到通用「計算機水刊清單」提及該刊,但無具體投稿/審稿經驗貼(視為 0 個一手心得)
-- fabiaoji: 未查得該站對此刊的獨立頁面或討論(0 results)
-- Reddit r/AskAcademia: WebSearch 未返回任何該版對此刊的討論(0 results)
-- LetPub 中文版 (letpub.com.cn): 有期刊頁面,但「審稿週期」「錄用比例」欄位均無使用者填寫數據,僅有「3人已投稿」的匯總計數,無敘述性心得
+- Muchong (小木蟲) muchong.com: the web search site query had no relevant results (0 results)
+- Zhihu (知乎) zhihu.com: found a generic 'list of low-bar computer science journals' mentioning the journal, but no specific submission/review experience post (treated as 0 first-hand accounts)
+- fabiaoji: no separate page or discussion about this journal was found on that site (0 results)
+- Reddit r/AskAcademia: web search returned no discussion of this journal on that subreddit (0 results)
+- LetPub Chinese version (letpub.com.cn): has a journal page, but neither the 'review time' nor the 'acceptance ratio' field has user-entered data; there is only an aggregate count of '3 people submitted', with no narrative accounts
 
 ---
 

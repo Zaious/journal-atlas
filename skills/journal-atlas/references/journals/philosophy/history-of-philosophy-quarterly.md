@@ -199,16 +199,16 @@
 - https://www.press.uillinois.edu/journals/?id=hpq (aims & scope)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5 / gate**: 無任何出版社或期刊層級的公開 AI 使用政策頁面；查核了 Scholastica 投稿頁與 UIP 期刊頁均無相關條文
-- **experiential.desk_reject_pct**: SciRev 該期刊頁面顯示『No reviews have yet been submitted』，review time 與 acceptance rate 皆為 n/a；未找到任何投稿者第一手回報桌拒率
-- **experiential.reviewer_culture**: 小木虫、知乎、fabiaoji、Reddit r/AskAcademia 皆搜尋無果（該刊為小眾歷史哲學期刊，跨語言論壇無討論記錄）
-- **positioning.accepts_now**: JSTOR 與 Scholarly Publishing Collective 的近期期號頁面回傳 403，無法直接列出 2024-2026 具體文章標題以佐證當前收稿主題傾向；僅能依 aims&scope 靜態描述推論
-- **experiential.review_time_months (精確度)**: '六個月以上' 為期刊官方自述籠統說法，非投稿者第一手回報的具體天數/月數，僅供參考
+- **ai_policy.leniency_1_5 / gate**: There is no public AI use policy page at either publisher or journal level; the Scholastica submission page and the UIP journal page were checked and neither has a related clause
+- **experiential.desk_reject_pct**: The SciRev page for this journal shows 'No reviews have yet been submitted', with review time and acceptance rate both n/a; no first-hand submitter report of the desk rejection rate was found
+- **experiential.reviewer_culture**: Searches of 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, and Reddit r/AskAcademia all found nothing (this is a niche history-of-philosophy journal with no record of discussion on cross-language forums)
+- **positioning.accepts_now**: The recent issue pages on JSTOR and the Scholarly Publishing Collective returned 403, so specific 2024-2026 article titles could not be listed to support the current topical leaning of accepted work; it can only be inferred from the static aims&scope description
+- **experiential.review_time_months (precision)**: 'More than six months' is the journal's own vague official statement, not a specific number of days/months reported first-hand by submitters; for reference only
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內搜尋『History of Philosophy Quarterly』無相關討論串，0 results
-- 知乎 zhihu.com — 搜尋『History of Philosophy Quarterly 哲學史 期刊』僅回傳泛用哲學期刊列表文章與通用問答，未見該刊專屬第一手投稿經驗，0 results
-- fabiaoji 发表机 — 搜尋『History of Philosophy Quarterly fabiaoji』未命中任何相關頁面，0 results
+- 小木虫 (Muchong, muchong.com) — on-site search for 『History of Philosophy Quarterly』 found no related thread, 0 results
+- 知乎 (Zhihu, zhihu.com) — the search "History of Philosophy Quarterly history of philosophy journal" (Chinese search terms, translated) returned only general philosophy journal list articles and generic Q&A, with no first-hand submission experience specific to this journal, 0 results
+- fabiaoji 发表机 — the search 『History of Philosophy Quarterly fabiaoji』 matched no related page, 0 results
 - Reddit r/AskAcademia — site:reddit.com 搜尋『History of Philosophy Quarterly』0 results
 - SciRev — 該刊頁面存在但『No reviews have yet been submitted』，0 reviews
 

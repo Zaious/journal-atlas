@@ -223,7 +223,7 @@
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 (muchong.com): no journal-specific Emotion submission-experience thread surfaced in search; only generic forum structure pages returned — 0 usable results
 - 知乎 (zhihu.com): search returned APA-format explainer articles and SSCI psychology journal roundups mentioning Emotion only in passing lists; no first-hand submission-experience article found — 0 usable results
-- LetPub (letpub.com.cn, used as closest available Chinese author-experience aggregator in lieu of fabiaoji): surfaced recent Chinese-author papers and a crowd '8 weeks' review-speed tag, but explicitly 0 written submission-experience narratives ('同领域作者分享投稿经验：共0条')
+- LetPub (letpub.com.cn, used as closest available Chinese author-experience aggregator in lieu of fabiaoji): surfaced recent Chinese-author papers and a crowd '8 weeks' review-speed tag, but explicitly 0 written submission-experience narratives ('submission experience shared by authors in the same field: 0 entries')
 - Reddit r/AskAcademia: search for 'Emotion journal APA review experience' returned no on-topic Reddit threads — 0 usable results
 
 ---

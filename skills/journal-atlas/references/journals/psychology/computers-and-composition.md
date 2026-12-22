@@ -201,9 +201,9 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Elsevier 出版社通用政策，非期刊獨立撰寫的政策頁（期刊 Guide for Authors 頁面引用同一套出版社規範，故標記為 publisher-level, journal-referenced）。作者投稿前可用生成式AI/AI輔助工具潤飾語言與可讀性，但須揭露使用情形；圖片/圖表禁止用生成式AI產生或修改（研究方法本身涉及AI者除外）。審稿人與編輯目前『不允許』在同行評審與稿件評估過程中使用生成式AI工具（如ChatGPT），Elsevier表示正評估合規工具、未來可能調整此限制。leniency=2：作者端為條件式允許(僅潤飾+揭露)，圖像生成與審稿端皆封閉，屬中低度寬容。
+**AI-research finding (policy):** This is Elsevier's publisher-wide policy, not a policy page written independently by the journal (the journal's Guide for Authors page cites the same publisher rules, so it is marked publisher-level, journal-referenced). Before submission authors may use generative AI/AI-assisted tools to polish language and readability, but must disclose the use; generative AI may not be used to create or alter images/figures (except where the research method itself involves AI). Reviewers and editors are currently 'not allowed' to use generative AI tools (such as ChatGPT) in peer review and manuscript evaluation; Elsevier says it is evaluating compliant tools and may adjust this restriction in the future. leniency=2: conditionally allowed on the author side (polishing only + disclosure), closed for image generation and on the review side, which is medium-low tolerance.
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2024-2026)收稿明顯轉向生成式AI與寫作教學/專業寫作交會的實證與批判研究（例：2026年6月文章討論多語寫作者使用生成式AI協助專業寫作的'article laundry'現象）；多模態/UX與新興技術（GenAI、AR、VR、混合實境、語音使用者介面）於寫作/作文脈絡中的應用（2024年9月特刊CFP：Multimodal User Experience Composition）；數位素養、線上/遠距寫作教學、寫作科技的倫理與可及性議題。2025年全年約發表37篇文章。一篇以結構化主題模型分析該刊1983-2025共1607篇文章的計量研究顯示反覆出現的主題：自動化焦慮、數位落差與近用、作者身分與原創性問題，顯示AI/GenAI相關投稿目前是期刊高度歡迎、甚至優先徵稿的方向。
+**AI-research finding (positioning — what the journal accepts now):** Recent (2024-2026) acceptances have clearly shifted toward empirical and critical research at the intersection of generative AI and writing instruction/professional writing (e.g. a June 2026 article discussing the 'article laundry' phenomenon of multilingual writers using generative AI to assist professional writing); applications of multimodality/UX and emerging technologies (GenAI, AR, VR, mixed reality, voice user interfaces) in writing/composition contexts (September 2024 special issue CFP: Multimodal User Experience Composition); digital literacy, online/distance writing instruction, ethics and accessibility issues of writing technologies. About 37 articles were published in the whole of 2025. A bibliometric study analyzing 1607 articles of the journal from 1983-2025 with structural topic modeling shows recurring themes: automation anxiety, digital divide and access, authorship and originality, showing that AI/GenAI-related submissions are currently a direction the journal strongly welcomes and even solicits as a priority.
 
 **AI-research finding (experiential):** *(not researched)* 
 
@@ -215,16 +215,16 @@
 - https://www.sciencedirect.com/science/article/abs/pii/S8755461526000204
 
 **Fields no evidence was found for:**
-- **review_time_months**: SciRev該期刊頁面查詢時顯示零筆評論(no reviews submitted)，無首輪審稿時間或總處理時間數據；小木虫、fabiaoji、知乎搜尋均未找到針對此期刊的具體投稿討論串（該等平台社群以理工科為主，人文/修辭寫作類期刊討論極少）；Reddit r/AskAcademia搜尋亦無結果。
-- **desk_reject_pct**: SciRev無數據；未見任何論壇或部落格公開討論此期刊的桌拒率。
-- **acceptance_note**: 無公開發表的投稿者經驗貼文（英文或中文皆未搜得），僅有期刊官方年發表篇數(2025年約37篇)，不足以推論接受率或編輯偏好敘事。
-- **reviewer_culture**: 無任何具體、可引用來源描述審稿人風格/文化；為避免虛構敘事，此欄位留空。
+- **review_time_months**: The journal's SciRev page showed zero reviews at the time of the query (no reviews submitted), with no first-round review time or total handling time data; 小木虫 (Muchong), fabiaoji and 知乎 (Zhihu) searches found no specific submission thread on this journal (those platforms' communities are mainly science and engineering, and discussion of humanities/rhetoric and writing journals is very rare); the Reddit r/AskAcademia search also had no results.
+- **desk_reject_pct**: SciRev has no data; no forum or blog publicly discussing this journal's desk rejection rate was seen.
+- **acceptance_note**: No publicly posted submitter experience (none found in English or Chinese); there is only the journal's official annual article count (about 37 in 2025), not enough to infer an acceptance rate or an editorial preference narrative.
+- **reviewer_culture**: No concrete, citable source describes reviewer style/culture; to avoid an invented narrative, this field is left blank.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 站內搜尋與site:搜尋均查無'Computers and Composition'相關投稿討論串（僅命中同名含'Computers'的其他工程類期刊）
-- fabiaoji.com 發表記 — 搜尋查無此期刊之投稿經驗頁面（收錄多為工程/計算機類'Computers & X'期刊，未見此人文修辭類期刊）
-- 知乎 zhihu — 搜尋未命中任何針對此期刊的專門討論
-- Reddit r/AskAcademia — 搜尋0結果，無相關討論串
+- 小木虫 (Muchong) muchong.com — neither on-site search nor site: search found a submission thread related to 'Computers and Composition' (only other engineering journals with 'Computers' in their names matched)
+- fabiaoji.com 發表記 — the search found no submission experience page for this journal (what is listed is mostly engineering/computer science 'Computers & X' journals; this humanities rhetoric journal was not seen)
+- 知乎 (Zhihu) zhihu — the search matched no dedicated discussion of this journal
+- Reddit r/AskAcademia — search gave 0 results, no relevant thread
 
 ---
 

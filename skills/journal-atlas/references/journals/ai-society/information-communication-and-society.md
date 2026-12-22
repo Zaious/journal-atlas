@@ -271,7 +271,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev: two guessed addresses for the journal both returned HTTP 404; 0 reviews located.
 - LetPub: not located in the searches run; 0 results.
-- 小木虫 (muchong) and 知乎: search "Information, Communication & Society 期刊 投稿经验 审稿周期 letpub 小木虫 知乎" returned 0 posts about this journal; the results were a third-party indexing page and publisher pages.
+- Muchong (小木虫) and Zhihu (知乎): search "Information, Communication & Society journal submission experience review time letpub Muchong Zhihu" (in Chinese) returned 0 posts about this journal; the results were a third-party indexing page and publisher pages.
 - fabiaoji: not reached by the searches run; 0 results.
 - Reddit: search for submission, desk-reject and review-time experience returned 0 relevant threads.
 

@@ -234,30 +234,30 @@ Counts are title-or-abstract keyword matches over the 273 journal articles with 
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 採用 SAGE 全社 AI 政策(期刊投稿須知亦重述)。三層制:輔助型 AI(改善語言、文法、結構)免揭露;生成型 AI 若產出直接影響研究方法、分析、結果或結論的內容(文字、參考文獻、圖像等)須於投稿時揭露供編輯評估;AI 不得列為作者,禁止用 AI 進行同儕審查、捏造資料或不當影像處理。未揭露的濫用可於出版流程任何階段導致退稿。
+**AI-research finding (policy):** Adopts SAGE's publisher-wide AI policy (also restated in the journal's submission guidelines). Three-tier system: assistive AI (improving language, grammar, structure) is exempt from disclosure; where generative AI output directly affects content concerning research methods, analysis, results or conclusions (text, references, images, etc.), it must be disclosed at submission for editorial assessment; AI must not be listed as an author, and using AI for peer review, fabricating data or improper image processing is prohibited. Undisclosed misuse may lead to rejection at any stage of the publication process.
 
-**AI-research finding (positioning — what the journal accepts now):** 純理論/後設理論期刊,非實證取向。接受對心理學的哲學、批判、歷史與後設理論分析;概念性論證優先。近期(2025-2026, Vol. 36)實際刊登主題包含:馬克思女性主義對生殖勞動與墮胎禁令的批判、延伸 Ian Hacking「looping effects」概念於心理學、Q 方法論的哲學深度再探與評論、女性主義理論。繁體中文書寫可。
+**AI-research finding (positioning — what the journal accepts now):** A purely theoretical/metatheoretical journal, not empirically oriented. It accepts philosophical, critical, historical and metatheoretical analyses of psychology; conceptual argument takes priority. Topics actually published recently (2025-2026, Vol. 36) include: a Marxist feminist critique of reproductive labor and abortion bans, an extension of Ian Hacking's "looping effects" concept to psychology, a philosophical in-depth re-examination and commentary on Q methodology, and feminist theory.
 
-**AI-research finding (experiential):** *(not researched)* SciRev 單一投稿者評分:整體處理品質 5.0/5.0、審查報告品質 4.5/5.0(樣本極小 n=2 篇評論,不足以概化)
+**AI-research finding (experiential):** *(not researched)* Scores from a single SciRev submitter: overall handling quality 5.0/5.0, review report quality 4.5/5.0 (extremely small sample, n=2 reviews, not enough to generalize)
 
 **Sources cited in this pass:**
 - CFP: https://journals.sagepub.com/page/tap/call-for-papers (special issue 'Bridging Theory and Practice as a Feminist Concern', abstract deadline 2025-02-28)
-- SciRev (n=2 reviews): https://scirev.org/journal/theory-and-psychology/ — 首輪 3.1 月、總計 3.4 月、2 份審稿意見、2.0 輪、整體 5.0/5.0、報告品質 4.5/5.0
+- SciRev (n=2 reviews): https://scirev.org/journal/theory-and-psychology/ — first round 3.1 months, total 3.4 months, 2 review reports, 2.0 rounds, overall 5.0/5.0, report quality 4.5/5.0
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
 - publisher-scope: https://journals.sagepub.com/home/tap
 - recent-articles: https://journals.sagepub.com/toc/tap/current
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev 顯示 rejection rate 與 immediate rejection 皆為 n/a;無其他公開一手來源
-- **experiential.acceptance_note**: 無論壇(小木虫/知乎/Reddit)一手投稿經驗貼文可佐證錄用率或錄用細節
-- **experiential.reviewer_culture**: 僅 SciRev n=2 評分,無質性描述來源;不足以做審稿文化敘述,僅列數字
+- **experiential.desk_reject_pct**: SciRev shows both rejection rate and immediate rejection as n/a; no other public first-hand source
+- **experiential.acceptance_note**: there is no first-hand submission experience post on forums (Muchong/Zhihu/Reddit) to corroborate the acceptance rate or acceptance details
+- **experiential.reviewer_culture**: only the SciRev n=2 scores, with no source of qualitative description; not enough for a narrative on review culture, so only figures are listed
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 0 條 Theory & Psychology 專屬投稿/審稿貼文(僅一般論文投稿版與其他期刊)
-- 知乎 zhihu — 0 條該刊專屬投稿經驗(搜尋僅回傳其他心理學期刊如 Psychological Science)
-- fabiaoji / 中文期刊點評 — 未見該刊專屬點評
-- Reddit r/AskAcademia — 0 results(該刊名查詢無任何討論串)
-- SciRev(英文)— 有資料,n=2 篇評論,已抽取數字(首輪 3.1 月/總 3.4 月/整體 5.0)
+- 小木虫 (Muchong) muchong.com — 0 submission/review posts dedicated to Theory & Psychology (only the general paper submission board and other journals)
+- 知乎 (Zhihu) zhihu — 0 submission experiences dedicated to this journal (the search returned only other psychology journals such as Psychological Science)
+- fabiaoji / Chinese journal reviews — no review dedicated to this journal was seen
+- Reddit r/AskAcademia — 0 results (no thread at all for a query on the journal's name)
+- SciRev (English) — has data, n=2 reviews, figures extracted (first round 3.1 months/total 3.4 months/overall 5.0)
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 

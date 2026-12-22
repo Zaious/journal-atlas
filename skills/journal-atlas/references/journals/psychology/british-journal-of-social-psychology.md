@@ -200,11 +200,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 找不到 BJSP 專屬 AI 政策頁（Wiley journal author-guidelines 頁面回傳 402 付費牆，WebFetch 無法讀取），故以 Wiley 出版社層級的通用 Generative AI Policy 代替，並標註為 publisher-level 而非期刊專屬。Wiley 政策：AI/LLM 不得列為作者或共同作者；若使用生成式 AI 協助撰寫手稿內容，須在 Methods 或 Acknowledgements 揭露使用的工具與方式；純文法/拼字校對工具不在揭露範圍內；審稿人與編輯被禁止將手稿全文或部分上傳至 ChatGPT 等生成式 AI 工具（保密政策）。因為允許有條件使用但要求揭露，且不完全禁止，評為 leniency 3（中間值）；gate=conditional（需揭露，非需事先徵求授權）。
+**AI-research finding (policy):** No AI policy page specific to BJSP could be found (the Wiley journal author-guidelines page returned a 402 paywall, unreadable to a direct page read), so Wiley's publisher-level general Generative AI Policy is used instead and marked as publisher-level rather than journal-specific. Wiley policy: AI/LLMs may not be listed as author or co-author; if generative AI is used to help write manuscript content, the tool and manner of use must be disclosed in Methods or Acknowledgements; pure grammar/spelling check tools fall outside disclosure; reviewers and editors are prohibited from uploading all or part of a manuscript to generative AI tools such as ChatGPT (confidentiality policy). Because conditional use is allowed but disclosure is required, and it is not completely banned, leniency is rated 3 (middle value); gate=conditional (disclosure required, no prior permission needed).
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2025) call for papers 顯示編輯部目前積極徵稿主題包括：(1) 特刊「Contact seeking, contact avoidance and the enduring challenge of segregation」(接觸尋求/迴避與族群隔離)，摘要截止2025-03-31、全文截止2025-09-30；(2) BPS 跨刊特輯「Psychological Perspectives on Climate Adaptation and Resilience」(氣候調適與韌性的心理學視角)，摘要截止2025-12-15、全文截止2026-04-30；(3) 長期性的 Open Science / Registered Reports 徵稿（含質性研究之預註冊）。期刊定位為國際性社會心理學基礎與應用研究，涵蓋 social cognition, attitudes, group processes, social influence, intergroup relations, self and identity, nonverbal communication, affect/emotion, language and discourse 等主題，同時接受量化與質性方法。
+**AI-research finding (positioning — what the journal accepts now):** Recent (2025) calls for papers show the themes the editorial office is currently actively soliciting include: (1) the special issue "Contact seeking, contact avoidance and the enduring challenge of segregation" (contact seeking/avoidance and ethnic segregation), abstracts due 2025-03-31, full papers due 2025-09-30; (2) the BPS cross-journal collection "Psychological Perspectives on Climate Adaptation and Resilience" (psychological perspectives on climate adaptation and resilience), abstracts due 2025-12-15, full papers due 2026-04-30; (3) the standing Open Science / Registered Reports call (including preregistration of qualitative research). The journal positions itself as international basic and applied social psychology research, covering themes such as social cognition, attitudes, group processes, social influence, intergroup relations, self and identity, nonverbal communication, affect/emotion, language and discourse, and accepts both quantitative and qualitative methods.
 
-**AI-research finding (experiential):** SciRev樣本中唯一有結果紀錄的個案為「11週後獲接受」，整體手稿處理滿意度評分4.0/5.0(很好)，但樣本數僅3則，不足以推論母體接受率；letpub頁面「同領域作者分享投稿經驗」欄位實際顯示0筆，該站對BJSP並無真人第一手經驗分享。 
+**AI-research finding (experiential):** The only case in the SciRev sample with a recorded outcome is "accepted after 11 weeks", with an overall manuscript handling satisfaction score of 4.0/5.0 (very good), but the sample is only 3 reviews, not enough to infer the acceptance rate of the population; the "submission experience shared by authors in the same field" field on the letpub page actually shows 0 entries, so the site has no real first-hand experience sharing for BJSP.
 
 **Sources cited in this pass:**
 - https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448309/call-for-papers/si-2025-000044
@@ -216,18 +216,18 @@
 - https://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=11592&xuanxiangk_id=2
 
 **Fields no evidence was found for:**
-- **ai_policy (journal-specific)**: BJSP專屬Author Guidelines頁面(bpspsychub.onlinelibrary.wiley.com與onlinelibrary.wiley.com兩個網址)皆回傳HTTP 402付費牆，WebFetch無法讀取內文，僅能靠WebSearch摘要片段推測期刊採用Wiley出版社通用政策，未能確認是否有期刊層級的額外限制或放寬，故ai_policy.source_url標記為publisher-level而非期刊專屬頁。
-- **experiential.reviewer_culture**: 小木虫muchong.com未搜尋到針對BJSP的具體討論串；知乎搜尋僅回傳期刊基本資訊網站，無真人審稿文化描述；Reddit r/AskAcademia搜尋無相關結果；SciRev僅3筆評論且未含審稿人態度的具體敘述文字（僅有評分數字），故留白，不編造審稿人文化敘事。
-- **experiential.desk_reject_pct**: SciRev頁面未提供百分比形式的桌拒率統計（僅提供「平均桌拒時間2天」，非「桌拒比例」）；letpub的「平均录用比例」欄位標示為無數據，故留白。
-- **experiential.acceptance_note (quantitative rate)**: 無公開一手來源提供接受率百分比；僅有質化滿意度評分與單一個案結果，不足以推論具體接受率數字，故不填入具體百分比。
+- **ai_policy (journal-specific)**: BJSP's own Author Guidelines page (both the bpspsychub.onlinelibrary.wiley.com and onlinelibrary.wiley.com URLs) returned an HTTP 402 paywall and direct page read could not read the text; only web search summary snippets allow the inference that the journal uses Wiley's publisher-wide policy, and whether there are additional journal-level restrictions or relaxations could not be confirmed, so ai_policy.source_url is marked as publisher-level rather than a journal-specific page.
+- **experiential.reviewer_culture**: 小木虫 (Muchong) muchong.com search found no specific thread on BJSP; 知乎 (Zhihu) search returned only journal basic information sites, with no real description of review culture; Reddit r/AskAcademia search had no relevant results; SciRev has only 3 reviews and they contain no specific narrative text on reviewer attitude (only score figures), so left blank, without making up a reviewer culture narrative.
+- **experiential.desk_reject_pct**: The SciRev page provides no desk rejection rate as a percentage (only "average desk rejection time 2 days", not a "desk rejection proportion"); letpub's "average acceptance rate" field is marked as having no data, so left blank.
+- **experiential.acceptance_note (quantitative rate)**: No public first-hand source provides an acceptance percentage; there are only qualitative satisfaction scores and a single case outcome, not enough to infer a specific acceptance figure, so no specific percentage is entered.
 
 **Cross-language checks performed:**
-- SciRev (scirev.org) — 找到3則評論：first round 2.8個月、total 4.6個月、桌拒2天、最新個案11週獲接受
-- 小木虫 muchong.com — 搜尋「British Journal of Social Psychology 小木虫 投稿 审稿」未命中該論壇任何具體討論串，僅命中其他中文期刊資訊聚合站(xueshu.com, tougaozixun.com, sfabiao.com等)，muchong.com本身僅出現其論壇分區首頁連結，實質0相關結果
-- 知乎 zhihu — 搜尋未命中任何知乎頁面/回答，0 results
-- letpub.com.cn — 命中期刊資訊頁，但「同領域作者分享投稿經驗」欄位明確顯示0條，即該站雖收錄此期刊但無真人分享
-- fabiaoji/wdcsci/fabiao.com.cn等中國投稿諮詢站 — 命中，但內容多為期刊基本資料(影響因子、分區)轉述，非一手審稿經驗，且部分審稿週期數字(6天初審/44天審稿/54天到接受)與SciRev一手數據矛盾，未採信為可靠一手經驗
-- Reddit r/AskAcademia — 搜尋「British Journal of Social Psychology reddit AskAcademia review」0直接命中，僅回傳期刊資訊站
+- SciRev (scirev.org) — found 3 reviews: first round 2.8 months, total 4.6 months, desk rejection 2 days, latest case accepted in 11 weeks
+- 小木虫 (Muchong) muchong.com — the search "British Journal of Social Psychology Muchong submission review" matched no specific thread on that forum, only other Chinese journal information aggregator sites (xueshu.com, tougaozixun.com, sfabiao.com etc.); muchong.com itself appeared only as a link to its forum section home page, effectively 0 relevant results
+- 知乎 (Zhihu) zhihu — the search matched no Zhihu page/answer, 0 results
+- letpub.com.cn — matched the journal information page, but the "submission experience shared by authors in the same field" field clearly shows 0 entries, i.e. the site lists the journal but has no real user sharing
+- Chinese submission consulting sites such as fabiaoji/wdcsci/fabiao.com.cn — matched, but the content is mostly a relay of basic journal data (impact factor, quartile), not first-hand review experience, and some review time figures (6-day initial review/44-day review/54 days to acceptance) contradict SciRev first-hand data, so not accepted as reliable first-hand experience
+- Reddit r/AskAcademia — the search "British Journal of Social Psychology reddit AskAcademia review" had 0 direct matches, returning only journal information sites
 
 ---
 

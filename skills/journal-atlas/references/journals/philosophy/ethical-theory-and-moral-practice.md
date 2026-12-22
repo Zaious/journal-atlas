@@ -194,22 +194,22 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://apasurvey.philx.org/journals/324 (APA Journal Survey,量化統計,一手社群回報彙整)
+- https://apasurvey.philx.org/journals/324 (APA Journal Survey, quantitative statistics, a compilation of first-hand community reports)
 - https://link.springer.com/journal/10677/online-first (13 篇近期 online-first 標題列表)
 - https://link.springer.com/journal/10677/submission-guidelines
 - https://scirev.org/journal/ethical-theory-and-moral-practice/ (單筆審稿人回報)
 - https://scirev.org/journal/ethical-theory-and-moral-practice/ (單筆拒稿留言)
 
 **Fields deliberately left blank, and why:**
-- **reviewer_culture**: 查證 zhihu、小木虫(muchong.com)、fabiaoji、Reddit r/AskAcademia 均未搜尋到針對本刊的具體討論或第一手經驗分享(0 results),無跨語言論壇來源可佐證審稿人風格/文化,故留空,不編造通用敘事。
-- **desk_reject_pct**: SciRev 僅 1 筆資料(9天立即拒稿),樣本量過小無法算出可信比例;APA Survey 的 65.55% 為『初審拒絕』整體比例(可能含審審拒絕,非單純桌拒),兩者定義不同且皆非明確的 desk-reject 百分比,為避免誤植故留空。
-- **ai_policy.source_url journal-specific depth**: 本刊投稿頁面的 AI 政策文字大量援引 Springer Nature 集團通用政策(而非本刊獨有規則),生成式 AI 圖像政策更是直接連結至集團頁面,故無法確認是否有本刊獨有的加嚴/放寬條款。
+- **reviewer_culture**: Checks of zhihu, 小木虫 (Muchong, muchong.com), fabiaoji, and Reddit r/AskAcademia found no specific discussion or first-hand experience sharing about this journal (0 results); no cross-language forum source can corroborate reviewer style/culture, so it is left blank and no generic narrative is invented.
+- **desk_reject_pct**: SciRev has only 1 data point (an immediate rejection in 9 days), too small a sample to compute a credible proportion; the APA Survey's 65.55% is the overall proportion of 'initial review rejection' (it may include rejections after review, not purely desk rejection); the two are defined differently and neither is an explicit desk-reject percentage, so it is left blank to avoid a wrong entry.
+- **ai_policy.source_url journal-specific depth**: The AI policy text on the journal's submission page draws heavily on the Springer Nature group's generic policy (rather than rules unique to the journal), and the generative AI image policy links directly to the group page, so it could not be confirmed whether the journal has its own stricter/looser clauses.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 知乎(zhihu.com)—搜尋「Ethical Theory and Moral Practice 投稿/審稿」:0 篇針對本刊投稿經驗的結果,僅有倫理學/AI倫理概論類文章與本刊無直接關係
-- 小木虫(muchong.com)—搜尋「Ethical Theory and Moral Practice 期刊投稿」:0 results,搜尋引擎未索引到小木虫上的相關討論串
-- Reddit r/AskAcademia—搜尋 desk reject / review 相關字詞:0 results,僅有 arXiv 論文與 PMC 文章提及道德/倫理研究方法論,與本刊投稿經驗無關
-- 發表吧(fabiaoji)—未搜尋到獨立可查結果,推測中文期刊資訊站對此類西方純哲學期刊(非 SSCI/SCI 熱門灌水刊)關注度低
+- 知乎 (Zhihu, zhihu.com) — search for "Ethical Theory and Moral Practice submission / review" (Chinese search terms, translated): 0 results on submission experience at this journal, only general articles on ethics / AI ethics with no direct relation to the journal
+- 小木虫 (Muchong, muchong.com) — search for "Ethical Theory and Moral Practice journal submission" (Chinese search terms, translated): 0 results, the search engine indexed no related thread on Muchong
+- Reddit r/AskAcademia — searches for terms related to desk reject / review: 0 results, only arXiv papers and PMC articles mentioning moral/ethics research methodology, unrelated to submission experience at this journal
+- 發表吧 (fabiaoji) — no separately checkable result was found; presumably Chinese journal information sites pay little attention to Western pure-philosophy journals of this kind (not popular high-volume, low-bar SSCI/SCI journals)
 
 ---
 

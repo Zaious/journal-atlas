@@ -339,7 +339,7 @@ Africa* :: \bafrica\w*
 **Cross-language and forum checks performed:**
 - SciRev (English): 6 reviews read directly (https://scirev.org/reviews/organization-studies/); journal popularity data exist, acceptance and article-count fields empty.
 - LetPub: could not obtain a record (see unreadable).
-- 小木虫 (muchong), 知乎 (zhihu), fabiaoji, 爱科学-type aggregators: web search "Organization Studies 期刊 投稿 经验 审稿周期 小木虫 OR 知乎 OR 发表记" returned no muchong or zhihu thread about this journal; one aggregator page listed a section titled for submission experience but the summary reported no text in it (not verified); fabiaoji was not reached by the search and not checked directly.
+- 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, 爱科学 (iikx)-type aggregators: web search "Organization Studies journal submission experience review time Muchong OR Zhihu OR Fabiaoji" (Chinese search terms, translated) returned no muchong or zhihu thread about this journal; one aggregator page listed a section titled for submission experience but the summary reported no text in it (not verified); fabiaoji was not reached by the search and not checked directly.
 - Reddit: web search "reddit Organization Studies journal desk reject submission experience management organization theory" returned no Reddit thread about this journal.
 - Other: a 2016 panel report on a conference of editors mentions this journal's editor discussing desk rejection (https://harzing.com/blog/2016/06/euram-meet-the-editors-panel, seen in search results; not read in full, no figures taken).
 

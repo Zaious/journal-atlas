@@ -201,11 +201,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 無期刊專屬 AI 政策頁；沿用 Wiley 出版社通用政策：允許生成式 AI 協助語言潤飾、結構調整、構思發想、文獻檢索,但禁止列為作者、禁止用於生成/變造圖像與原始數據、禁止生成未經查證的內容(如摘要/結果/結論);要求投稿時揭露 AI 工具使用情形(cover letter + 揭露附錄)。
+**AI-research finding (policy):** There is no journal-specific AI policy page; Wiley's publisher-wide policy applies: generative AI is allowed to assist with language polishing, restructuring, brainstorming and literature search, but it may not be listed as an author, may not be used to generate/alter images and raw data, and may not generate unverified content (such as abstracts/results/conclusions); disclosure of AI tool use is required at submission (cover letter + disclosure appendix).
 
-**AI-research finding (positioning — what the journal accepts now):** 以真實情境(real-world/authentic contexts)中的記憶、學習、思考、問題解決、語言、意識之心理學實證研究為主軸;強調將實驗室理論與日常應用結合並附實務意涵。近期(2025)刊出主題包含記憶從眾效應(memory conformity)、以 AI 聊天機器人訓練醫療/牙科人員的資訊蒐集技巧(pilot study)等。目前(截至查詢時)有開放中的特刊徵稿「Cognitive Processes and Educational Outcomes: Bridging Theory and Practice」,聚焦注意力、記憶、語言、知覺如何影響學習,以及後設認知與自我調節學習。
+**AI-research finding (positioning — what the journal accepts now):** The core is empirical psychological research on memory, learning, thinking, problem solving, language and consciousness in real-world/authentic contexts; it emphasizes linking laboratory theory with everyday application and adding practical implications. Topics published recently (2025) include memory conformity and training medical/dental personnel in information-gathering skills with AI chatbots (pilot study), among others. There is currently (as of the query) an open special issue call, "Cognitive Processes and Educational Outcomes: Bridging Theory and Practice", focusing on how attention, memory, language and perception affect learning, as well as metacognition and self-regulated learning.
 
-**AI-research finding (experiential):** SciRev 該筆評論將流程評為「very good process」,審查報告品質 4.0/5.0,整體處理評分 4.0/5.0,最終結果為接受(accepted)。因僅 1 筆評論,無法代表期刊整體接受率或退稿率。 
+**AI-research finding (experiential):** The one SciRev review rated the process a "very good process", with review report quality 4.0/5.0 and overall handling score 4.0/5.0; the final outcome was acceptance (accepted). With only 1 review, it cannot represent the journal's overall acceptance or rejection rate.
 
 **Sources cited in this pass:**
 - https://onlinelibrary.wiley.com/page/journal/10990720/call-for-papers/si-2025-000225
@@ -214,18 +214,18 @@
 - https://scirev.org/journal/applied-cognitive-psychology/
 
 **Fields no evidence was found for:**
-- **peer_review.source_url (journal-specific full text)**: Wiley forauthors 頁面回傳 HTTP 402(需認證),僅能透過 WebSearch 摘要片段確認為雙盲審,未能直接讀取原始頁面全文核對細節。
-- **experiential.desk_reject_pct**: SciRev 該筆審查資料未提供立即退稿(immediate rejection)時間或比例欄位,且僅 1 筆樣本,無其他公開論壇提及具體數字。
-- **experiential.reviewer_culture**: SciRev 僅 1 筆評論且未描述審稿人風格/文化;小木虫、知乎、Reddit、fabiao、LetPub 均查無使用者對本刊審稿人風格的具體描述,故留空避免捏造通用敘事。
-- **ai_policy (journal-specific policy page)**: Applied Cognitive Psychology 未見獨立於 Wiley 集團通用政策之外的期刊專屬 AI 使用規範頁面;此處記錄的是 Wiley 出版社層級政策,已於 summary 中註明。
-- **positioning special-issue submission deadline**: Wiley 特刊 CFP 頁面(si-2025-000225)回傳 HTTP 402,僅能依 WebSearch 摘要取得主題與範疇,無法核對確切截稿日期等頁面細節。
+- **peer_review.source_url (journal-specific full text)**: The Wiley forauthors page returned HTTP 402 (authentication required); double-blind review could only be confirmed through web search summary snippets, and the details could not be checked by reading the full text of the original page directly.
+- **experiential.desk_reject_pct**: The one SciRev review record provides no field for immediate rejection time or proportion, and the sample is only 1; no other public forum mentions a specific figure.
+- **experiential.reviewer_culture**: SciRev has only 1 review and it does not describe reviewer style/culture; 小木虫 (Muchong), 知乎 (Zhihu), Reddit, fabiao and LetPub have no user's specific description of this journal's reviewer style, so left blank to avoid making up a generic narrative.
+- **ai_policy (journal-specific policy page)**: No journal-specific AI use rules page for Applied Cognitive Psychology, separate from the Wiley group's general policy, was seen; what is recorded here is the Wiley publisher-level policy, as noted in the summary.
+- **positioning special-issue submission deadline**: The Wiley special issue CFP page (si-2025-000225) returned HTTP 402; the theme and scope could only be obtained from web search summaries, and page details such as the exact deadline could not be checked.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 站內搜尋與 site: 搜尋均未找到針對本刊的具體審稿討論串(0 results)
-- 知乎 zhihu — 未找到針對本刊投稿經驗的專門文章或討論,僅有間接提及本刊刊登過眼動相關研究的綜述文章(0 直接經驗分享)
-- LetPub letpub.com.cn — 期刊資訊頁存在「平均審稿速度」「平均錄用比例」欄位但均為空,顯示「網友分享經驗：」後無使用者填寫內容(0 results,誠實留空)
-- fabiao.com.cn — 僅提供期刊基本指標(分區、影響因子等),無審稿經驗性內容
-- Reddit r/AskAcademia — site:reddit.com 與一般搜尋均未找到針對本刊的討論串(0 results)
+- 小木虫 (Muchong) muchong.com — neither on-site search nor site: search found a specific review thread on this journal (0 results)
+- 知乎 (Zhihu) zhihu — no dedicated article or discussion on submission experience with this journal was found; only an indirect mention in a review article that this journal had published eye-tracking research (0 direct experience sharing)
+- LetPub letpub.com.cn — the journal information page has 'average review speed' and 'average acceptance rate' fields but both are empty, with no user-entered content after 'user-shared experience:' (0 results, left blank)
+- fabiao.com.cn — provides only basic journal indicators (quartile, impact factor, etc.), with no review experience content
+- Reddit r/AskAcademia — neither site:reddit.com nor general search found a thread on this journal (0 results)
 
 ---
 

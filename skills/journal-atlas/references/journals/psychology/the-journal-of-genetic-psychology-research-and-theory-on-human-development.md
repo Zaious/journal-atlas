@@ -209,24 +209,24 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://scirev.org (查詢本刊頁面,回傳:尚無任何審稿人提交評論,acceptance rate/review duration 皆為 n/a)
+- https://scirev.org (queried the page for this journal, which returned: no reviewer has yet submitted a review, acceptance rate/review duration both n/a)
 - https://taylorandfrancis.com/our-policies/ai-policy/ (page returned 403 to direct fetch; content reconstructed via search-engine summary of publisher policy)
-- https://www.tandfonline.com (2026-06 文章標題,經搜尋引擎摘要,直接 WebFetch 該刊物頁面遭 403 故未能自行核對完整目錄)
+- https://www.tandfonline.com (2026-06 article titles, via search engine summary; a direct direct page read of the publication's page got 403, so the full table of contents could not be checked independently)
 - https://www.tandfonline.com/journals/vgnt20/about-this-journal (aims & scope,經搜尋引擎摘要)
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 本刊頁面顯示 0 筆評論、duration n/a;另有搜尋引擎摘要聲稱『acceptance rate 23%、review speed 54 days』,但反覆嘗試直接抓取來源頁(tandfonline 官方 journal-metrics 頁、pjip.org、research.com、editage)均遭 403 或該頁實際內容不含此數字,無法追溯到可驗證的第一手來源,故判定為不可信、不予採用,留空。
-- **experiential.desk_reject_pct**: 同上,無可驗證第一手來源;SciRev 無評論資料。
-- **experiential.acceptance_note**: SciRev 無評論;小木虫關鍵字搜尋未命中本刊專屬討論串;知乎搜尋未命中本刊專屬投稿心得討論(僅命中版面費代寫服務廣告頁,非第一手經驗,不採用);Reddit r/AskAcademia 搜尋未命中本刊專屬討論。
-- **experiential.reviewer_culture**: 所有跨語言查詢(小木虫、知乎、Reddit r/AskAcademia)均未命中任何針對本刊審稿人風格/文化的第一手討論串,無具體來源可支撐任何主觀敘述,依規則不得杜撰,留空。
-- **ai_policy.summary (journal-specific override)**: 本刊 Instructions for Authors 頁面 (tandfonline.com) 對 WebFetch 直接抓取回傳 403,無法確認 JGP 是否有比 Taylor & Francis 出版社通則更嚴格/寬鬆的 AI 使用規定,故僅能以出版社通則作答並標註信度較低。
-- **positioning.special_issue_cfp**: 搜尋『Journal of Genetic Psychology special issue call for papers 2025/2026』未命中任何本刊現行專屬徵稿特輯頁面。
+- **experiential.review_time_months**: the SciRev page for this journal shows 0 reviews, duration n/a; a search engine summary also claims 'acceptance rate 23%, review speed 54 days', but repeated attempts to fetch the source pages directly (the official tandfonline journal-metrics page, pjip.org, research.com, editage) all got 403 or the page's actual content did not contain these figures; they cannot be traced to a verifiable first-hand source, so they are judged not credible, are not adopted, and it is left blank.
+- **experiential.desk_reject_pct**: same as above, no verifiable first-hand source; SciRev has no review data.
+- **experiential.acceptance_note**: no reviews on SciRev; a Muchong keyword search matched no thread dedicated to this journal; a Zhihu search matched no submission account discussion dedicated to this journal (only advertising pages for page-charge and ghostwriting services were matched, not first-hand experience, not adopted); a Reddit r/AskAcademia search matched no discussion dedicated to this journal.
+- **experiential.reviewer_culture**: none of the cross-language queries (小木虫 (Muchong), 知乎 (Zhihu), Reddit r/AskAcademia) matched any first-hand thread on this journal's reviewer style/culture; no specific source can support any subjective description, and under this atlas's sourcing rule it must not be fabricated, so it is left blank.
+- **ai_policy.summary (journal-specific override)**: direct direct page read of the journal's Instructions for Authors page (tandfonline.com) returned 403, so it could not be confirmed whether JGP has AI use rules stricter/looser than Taylor & Francis's publisher-wide policy; the answer can therefore only be based on the publisher-wide policy and is marked as lower confidence.
+- **positioning.special_issue_cfp**: searching 'Journal of Genetic Psychology special issue call for papers 2025/2026' matched no current dedicated special issue call page of this journal.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com: 關鍵字『Journal of Genetic Psychology 审稿』無命中本刊專屬討論串,僅命中站台首頁分類頁,0 相關結果
-- 知乎 zhihu.com: 關鍵字『Journal of Genetic Psychology 投稿』無命中本刊專屬經驗分享,僅命中版面費代編輯商業廣告頁(不採用為第一手經驗來源),0 相關結果
-- Reddit r/AskAcademia: 關鍵字『Journal of Genetic Psychology reddit AskAcademia review experience』無命中任何 Reddit 討論串,0 相關結果
-- SciRev.org: 本刊頁面存在但『尚無評論提交』,duration/acceptance 皆為 n/a,0 筆使用者回報
+- 小木虫 (Muchong) muchong.com: the keyword 'Journal of Genetic Psychology review' (in Chinese) matched no thread dedicated to this journal, only the site's home category page, 0 relevant results
+- 知乎 (Zhihu) zhihu.com: the keyword 'Journal of Genetic Psychology submission' (in Chinese) matched no experience sharing dedicated to this journal, only commercial advertising pages for page-charge ghost-editing (not adopted as a first-hand experience source), 0 relevant results
+- Reddit r/AskAcademia: the keyword 'Journal of Genetic Psychology reddit AskAcademia review experience' matched no Reddit thread, 0 relevant results
+- SciRev.org: the page for this journal exists but 'no reviews have been submitted yet', duration/acceptance both n/a, 0 user reports
 
 ---
 

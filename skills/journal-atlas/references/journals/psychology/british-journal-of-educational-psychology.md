@@ -212,8 +212,8 @@
 - https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/bjepregisteredreportsguidelines.htm
 - https://bpspsychub.onlinelibrary.wiley.com/hub/journal/20448279/homepage/forauthors.html
 - https://scirev.org/journal/british-journal-of-educational-psychology/ (0 reviews, all metrics 'n/a')
-- https://www.deeredit.com/scitougao/37815-33573.html (中文期刊經驗聚合站，審稿週期/錄取率欄位皆標注「數據非官方」且留白)
-- https://www.deeredit.com/scitougao/37815-33578.html (同上站點，接受難度欄位同樣空白)
+- https://www.deeredit.com/scitougao/37815-33573.html (Chinese journal experience aggregator; the review time/acceptance rate fields are both marked 'data not official' and left blank)
+- https://www.deeredit.com/scitougao/37815-33578.html (same site; the acceptance difficulty field is likewise blank)
 
 **Fields no evidence was found for:**
 - **experiential.review_time_months**: SciRev page for this journal shows 0 submitted reviews and all duration fields as 'n/a'; no forum (小木虫/知乎/Reddit/刊鹿) thread with a first-hand concrete timeline was found in this search pass.
@@ -224,7 +224,7 @@
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com — search surfaced only the generic submission subforum (muchong.com/f-125-1), no BJEP-specific thread found in this pass
-- 刊鹿/deeredit.com (中文期刊經驗聚合平台) — pages for 審稿速度/接受難度/投稿經驗 exist but all quantitative fields are explicitly blank/'非官方無數據'; only confirmed facts were IF (figure not copied), ~67 articles/year, self-citation 2.8%, WOS Q1 / 中科院2-3區
+- 刊鹿/deeredit.com (Chinese journal experience aggregation platform) — pages for review speed/acceptance difficulty/submission experience exist but all quantitative fields are explicitly blank/'no official data'; only confirmed facts were IF (figure not copied), ~67 articles/year, self-citation 2.8%, WOS Q1 / Chinese Academy of Sciences quartile 2-3
 - 知乎 zhihu.com — no BJEP-specific question/answer thread found; search returned only unrelated journal threads (Educational Research Review)
 - Reddit r/AskAcademia (site:reddit.com) — 0 results for this exact journal name
 

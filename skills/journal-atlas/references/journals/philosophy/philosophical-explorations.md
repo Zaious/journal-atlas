@@ -287,7 +287,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (none yielded a journal-specific first-hand report beyond SciRev and the APA survey):**
 - SciRev (English): 1 review, figures quoted above (https://scirev.org/journal/philosophical-explorations/).
 - APA Journal Survey: 31 reports (https://apasurvey.philx.org/journals/781).
-- 小木虫 / 知乎 / 发表记: a web search "Philosophical Explorations 期刊 投稿 审稿周期 经验 小木虫 OR 知乎 OR 发表记 心灵哲学" returned publisher pages, philosophy-profession threads on other journals and no forum thread about this journal.
+- 小木虫 (Muchong) / 知乎 (Zhihu) / 发表记 (fabiaoji): a web search "Philosophical Explorations journal submission review time experience Muchong OR Zhihu OR Fabiaoji philosophy of mind" (Chinese search terms, translated) returned publisher pages, philosophy-profession threads on other journals and no forum thread about this journal.
 - Reddit and general philosophy forums: a web search with "reddit", "submission review experience" and "desk reject" returned only Daily Nous and Leiter Reports threads on philosophy journals in general, none naming this journal in the excerpts.
 - fabiaoji: not reached by the web searches; not checked directly.
 

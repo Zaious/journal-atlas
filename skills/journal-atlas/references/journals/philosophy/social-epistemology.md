@@ -287,7 +287,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - SciRev (English): 2 reviews, popularity score shown, figures quoted above (https://scirev.org/journal/social-epistemology/).
 - APA Journal Survey: 7 reports (https://apasurvey.philx.org/journals/1016).
 - LetPub: returned the generic page only (see above).
-- 小木虫 / 知乎 / 发表记: a web search "Social Epistemology 期刊 投稿 审稿周期 经验 小木虫 OR 知乎 OR 发表记" returned only publisher, Wikipedia and database pages and no forum thread about the journal.
+- 小木虫 (Muchong) / 知乎 (Zhihu) / 发表记 (fabiaoji): a web search "Social Epistemology journal submission review time experience Muchong OR Zhihu OR Fabiaoji" (Chinese search terms, translated) returned only publisher, Wikipedia and database pages and no forum thread about the journal.
 - Reddit and general philosophy forums: a web search for the journal name with "reddit", "submission review experience" and "desk reject" returned only Daily Nous threads about philosophy journals in general, none naming this journal in the excerpts.
 - fabiaoji: not reached by the web searches; not checked directly.
 

@@ -325,7 +325,7 @@ autoethnography      \bautoethnograph\w*                                        
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists; the only filled item is an immediate-rejection decision time of 72 days; every rating and round figure is n/a.
 - LetPub: not queried for this journal (the one LetPub fetch made in this session, for another journal, returned a generic listing); unchecked here.
-- 小木虫 (muchong) and 知乎 (zhihu): one web search in Chinese (journal name with 投稿, 审稿, 周期, 经验, 小木虫, 知乎) returned no thread on this journal.
+- Muchong (小木虫) and Zhihu (知乎): one web search in Chinese (journal name with submission, review, turnaround time, experience, Muchong, Zhihu) returned no thread on this journal.
 - Reddit, Daily Nous and other English forums: one web search (journal name with submission experience, review time, desk reject, reddit) returned no thread naming this journal.
 - fabiaoji: not checked directly.
 

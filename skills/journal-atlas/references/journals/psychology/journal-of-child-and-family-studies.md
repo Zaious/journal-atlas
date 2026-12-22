@@ -218,16 +218,16 @@ Assessments are polarised. Positive (AJustPeer, 1 report): review comments 'deta
 - https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific)**: 未找到 JCFS 專屬 AI/生成式AI 政策頁面或聲明,僅能引用 Springer Nature 出版社通用政策;無法確認 JCFS 編輯部是否有額外限制或更嚴/更鬆規定
-- **experiential.desk_reject_pct**: SciRev 頁面該欄位顯示 n/a(樣本不足),無其他公開來源提供具體拒稿率數字,故留空避免捏造
-- **positioning special-issue CFP**: 搜尋未發現 JCFS 近期(2024-2026)公開徵稿專刊(special issue CFP),無法列出當前徵稿主題,仍缺此項證據
-- **cross_language: 小木虫/知乎具體審稿週期分享**: 搜尋未命中任何針對本刊之個人化中文審稿經驗發文,僅見期刊介紹型頁面,故該欄位以'0 results'誠實記錄而非填充通用敘述
+- **ai_policy (journal-specific)**: No AI/generative AI policy page or statement specific to JCFS was found; only the Springer Nature publisher-wide policy can be cited; whether the JCFS editorial office has additional restrictions or stricter/looser rules could not be confirmed
+- **experiential.desk_reject_pct**: This field on the SciRev page shows n/a (insufficient sample), and no other public source provides a specific rejection rate figure, so left blank to avoid fabrication
+- **positioning special-issue CFP**: The search found no recent (2024-2026) publicly open special issue CFP of JCFS, so current call themes cannot be listed; this evidence is still missing
+- **cross_language: specific review time sharing on 小木虫 (Muchong)/知乎 (Zhihu)**: The search matched no personal Chinese review experience post about this journal, only journal introduction pages, so the field is honestly recorded as '0 results' rather than filled with a generic description
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋未見 JCFS 專屬個人審稿經驗發文,僅索引到論壇分類頁(0 具體結果)
-- fabiaoji/letpub.com.cn (journalid=11495) — 有期刊資訊頁(IF、CiteScore、投稿系統連結),但'平均審稿速度'欄位僅為使用者填寫提示、無實際數據(0 quantitative 結果),頁面未提及AI政策
-- 知乎 zhihu — 搜尋查詢未返回針對本刊之獨立討論串(0 results,僅雷同期刊介紹頁重複出現)
-- Reddit r/AskAcademia — 搜尋未命中任何討論本刊的 Reddit 貼文(0 results,搜尋結果全為其他學術資料庫頁面)
+- 小木虫 (Muchong) muchong.com — the search saw no personal review experience post dedicated to JCFS, only indexed forum category pages (0 specific results)
+- fabiaoji/letpub.com.cn (journalid=11495) — there is a journal information page (IF, CiteScore, submission system link), but the 'average review speed' field is only a prompt for users to fill in, with no actual data (0 quantitative results), and the page does not mention AI policy
+- 知乎 (Zhihu) zhihu — the search query returned no independent thread about this journal (0 results, only near-identical journal introduction pages appearing repeatedly)
+- Reddit r/AskAcademia — the search matched no Reddit post discussing this journal (0 results; all search results were other academic database pages)
 
 ---
 

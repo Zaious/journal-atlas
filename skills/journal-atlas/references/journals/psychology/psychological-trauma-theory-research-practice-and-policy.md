@@ -214,16 +214,16 @@
 - https://www.apa.org/pubs/journals/tra/sample
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: APA 官方期刊頁未明載為 single-anonymous 或 double-anonymous,僅稱『peer-reviewed』;Editorial Manager 投稿系統頁亦未在可抓取內容中列出審查模式細節。
-- **experiential.desk_reject_pct**: SciRev 該刊頁面僅 2 筆回報且未提供 desk-reject 專項數據;無其他論壇討論可佐證。
-- **experiential.reviewer_culture**: 無足夠獨立來源(中文或英文論壇)描述審稿人文化/傾向;唯一 SciRev 案例僅涉及特刊客座編輯個案爭議,不足以概括為期刊常態審稿人文化,故留白避免以偏概全。
-- **preprint.allowed (journal-specific page)**: 本刊自身頁面未單獨列出預印本政策,此欄位facts來自 APA 期刊層級通用政策頁,已於 summary 中註明並非本刊獨立聲明。
+- **peer_review.type**: the official APA journal page does not state whether it is single-anonymous or double-anonymous, saying only 'peer-reviewed'; the Editorial Manager submission system page also lists no review mode details in the fetchable content.
+- **experiential.desk_reject_pct**: the SciRev page for this journal has only 2 reports and provides no desk-reject specific data; there is no other forum discussion to corroborate.
+- **experiential.reviewer_culture**: there are not enough independent sources (Chinese or English forums) describing reviewer culture/tendencies; the only SciRev case concerns just an individual dispute involving a special issue guest editor, not enough to generalize into the journal's usual reviewer culture, so it is left blank to avoid generalizing from a part.
+- **preprint.allowed (journal-specific page)**: the journal's own page does not separately list a preprint policy; the facts in this field come from APA's journal-level general policy page, and the summary notes that this is not a separate statement by this journal.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com — 站內搜尋(透過WebSearch)未取得任何本刊相關討論串,0 results
-- 知乎 zhihu — 搜尋未直接取得知乎內容,僅取得中文期刊資訊聚合站(好投稿/首發表等)之期刊基本指標頁,無投審稿經驗文
-- 好投稿 haotougao.com 本刊頁面 — 僅含 impact factor (figure not copied)、CiteScore(7.5)、分區(中科院三區)等量化指標,查無審稿時間/接受率/審稿人評論
-- Reddit r/AskAcademia — 搜尋未取得任何針對本刊的討論串,0 results
+- 小木虫 (Muchong) muchong.com — an on-site search (via web search) obtained no thread related to this journal, 0 results
+- 知乎 (Zhihu) zhihu — the search did not directly obtain Zhihu content, only basic journal metric pages from Chinese journal information aggregators (好投稿/首发表, etc.), with no submission and review experience articles
+- 好投稿 haotougao.com page for this journal — contains only quantitative metrics such as impact factor (figure not copied), CiteScore (7.5), zone ranking (CAS Zone 3); no review time/acceptance rate/reviewer comments found
+- Reddit r/AskAcademia — the search obtained no thread about this journal, 0 results
 
 ---
 

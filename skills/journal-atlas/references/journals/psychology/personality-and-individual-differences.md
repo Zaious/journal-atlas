@@ -213,11 +213,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 遵循 Elsevier 出版社通用 AI 政策(非期刊專屬):作者可在寫作前使用生成式 AI/AI 輔助工具,但僅限改善語言與可讀性,必須在稿件單獨章節揭露使用情形;AI 不得列為作者,不得用於生成科學內容或取代研究判斷。屬「有條件允許+強制揭露」,故 leniency=3、gate=conditional。
+**AI-research finding (policy):** Follows Elsevier's publisher-wide AI policy (not journal-specific): authors may use generative AI/AI-assisted tools before writing, but only to improve language and readability, and must disclose the use in a separate section of the manuscript; AI must not be listed as an author and must not be used to generate scientific content or replace research judgment. This is "conditionally allowed + mandatory disclosure", hence leniency=3, gate=conditional.
 
-**AI-research finding (positioning — what the journal accepts now):** 個性(personality)與各類個體差異(individual differences)之結構、成因歷程與實務應用研究。接受 experimental、correlational、theoretical、expository/review 四類文章。特別歡迎探討個體差異之遺傳、生物與環境基礎及其交互作用的稿件;並持續擴展至教育、社會/組織心理、臨床/健康心理等應用場域。2024-2026 近期實證主題集中於 Dark Triad(黑暗三合)與情緒智力(emotional intelligence)之關聯。
+**AI-research finding (positioning — what the journal accepts now):** Research on the structure, causal processes and practical applications of personality and various individual differences. It accepts four article types: experimental, correlational, theoretical, and expository/review. It particularly welcomes manuscripts exploring the genetic, biological and environmental bases of individual differences and their interactions; and continues to expand into applied areas such as education, social/organizational psychology, and clinical/health psychology. Recent empirical topics in 2024-2026 concentrate on the association between the Dark Triad and emotional intelligence.
 
-**AI-research finding (experiential):** 無版面費(不收 APC);年投稿量逾 2500 篇(中文論壇轉述);即使拒稿亦常給建設性意見與轉投建議。fabiaoji 11 筆中 3 接受/4 退稿/2 審查中。 審稿速度快、意見公允且具建設性(SciRev 報告品質 3.4/5、意見難度 3.3/5、整體處理 3.4/5;中文論壇多評『審稿速度快、意見中肯』)。通常 2-3 位審稿人、1-2 輪修改。無政治傾向相關具體來源,不作評述。
+**AI-research finding (experiential):** No page charges (no APC); over 2500 submissions a year (relayed from Chinese forums); even rejections often come with constructive comments and transfer suggestions. Of 11 fabiaoji entries, 3 accepted/4 rejected/2 under review. Review is fast, comments are fair and constructive (SciRev report quality 3.4/5, comment difficulty 3.3/5, overall handling 3.4/5; Chinese forums often remark 'fast review, pertinent comments'). Usually 2-3 reviewers and 1-2 rounds of revision. There is no specific source on political leaning, so no comment is made.
 
 **Sources cited in this pass:**
 - 2025 special issue CFP(South American research on individual differences; Assessing Emotional Intelligence; Differences in Wellbeing): https://www.sciencedirect.com/journal/personality-and-individual-differences/about/call-for-papers
@@ -225,21 +225,21 @@
 - aims&scope: https://www.sciencedirect.com/journal/personality-and-individual-differences
 - https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier
 - 中文 fabiaoji 發表記(11 筆自述): https://www.fabiaoji.com/periodicalDetail?id=84cd5f963c3f45938d6a858a18218793
-- 傳思論壇 papertrans(審稿週期分布): http://bbs.papertrans.cn/thread-17723-1-1.html
+- 传思 forum papertrans (review time distribution): http://bbs.papertrans.cn/thread-17723-1-1.html
 - 近期文章(2025 Dark Triad×EI): https://www.sciencedirect.com/science/article/abs/pii/S0191886925000911
 
 **Fields no evidence was found for:**
-- **ai_policy.journal_specific**: 本刊未見專屬 AI 政策頁,僅沿用 Elsevier 出版社通用政策;故 ai_policy signal_quality 設為 2
-- **experiential.desk_reject_pct**: 無官方公開 desk-reject 百分比;僅有 fabiaoji 11 筆小樣本自述(4/11 退稿),不足以推得整體比率,故留質性說明不作為代表性數字
-- **experiential.acceptance_rate**: SciRev 與 Editage 均標示 acceptance rate 為 n/a,無第一手公開接受率數據
-- **reviewer_culture.political_leaning**: 無任何具體來源可佐證政治傾向,依規則不作主觀評述
+- **ai_policy.journal_specific**: no dedicated AI policy page was found for this journal, which simply follows Elsevier's publisher-wide policy; ai_policy signal_quality is therefore set to 2
+- **experiential.desk_reject_pct**: there is no official public desk-reject percentage; only a small self-reported sample of 11 fabiaoji entries (4/11 rejected), not enough to infer an overall ratio, so a qualitative note is kept and it is not used as a representative figure
+- **experiential.acceptance_rate**: both SciRev and Editage mark the acceptance rate as n/a, with no first-hand public acceptance rate data
+- **reviewer_culture.political_leaning**: no specific source can corroborate any political leaning; under this atlas's sourcing rule no subjective comment is made
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com:搜尋僅命中一般聚合與無關版塊貼文,無專屬本刊、含具體數字的第一手投稿經驗串(0 則有效專屬討論)
-- fabiaoji 發表記:命中,11 筆使用者自述(3 接受/4 desk reject/2 審查中),含送審/接受時程與『無版面費、審稿快』評語
-- 傳思論壇 papertrans:命中,提供審稿週期分布百分比(2-10 週,樣本 1009)與編輯回饋常見問題分類
-- 知乎 zhihu:針對本刊之專屬投稿經驗貼文 0 則有效結果
-- Reddit r/AskAcademia:未搜得任何專屬本刊之討論貼文(0 則;搜尋僅回傳 SciRev)
+- 小木虫 (Muchong) muchong.com: the search matched only general aggregation and posts in unrelated boards, with no first-hand submission experience thread dedicated to this journal with specific figures (0 valid dedicated discussions)
+- fabiaoji publication records: matched, 11 user self-reports (3 accepted/4 desk reject/2 under review), with timelines for sending to review/acceptance and the comments 'no page charges, fast review'
+- 传思 forum papertrans: matched, providing the percentage distribution of review time (2-10 weeks, sample 1009) and categories of common editorial feedback issues
+- 知乎 (Zhihu) zhihu: 0 valid results for submission experience posts dedicated to this journal
+- Reddit r/AskAcademia: no discussion post dedicated to this journal was found (0; the search returned only SciRev)
 
 ---
 

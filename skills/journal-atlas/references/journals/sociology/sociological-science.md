@@ -270,7 +270,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Cross-language and forum checks performed:**
 - SciRev: journal and reviews pages read (editor-supplied 207 / 48 / 20%; immediate rejection 14 days).
-- One Chinese-language web search ("Sociological Science journal 投稿 经验 审稿 周期 知乎 OR 小木虫", 2026-11-23): 0 threads from 知乎 or 小木虫; one third-party page (iikx.com) with a title-only "submission experience" section, no content. One English web search naming this journal with "reddit", "review time" and "desk reject": 0 Reddit threads. LetPub and fabiaoji not checked (time box).
+- One Chinese-language web search ("Sociological Science journal submission experience review cycle Zhihu OR Muchong", in Chinese, 2026-11-23): 0 threads from 知乎 or 小木虫; one third-party page (iikx.com) with a title-only "submission experience" section, no content. One English web search naming this journal with "reddit", "review time" and "desk reject": 0 Reddit threads. LetPub and fabiaoji not checked (limited search).
 
 ---
 

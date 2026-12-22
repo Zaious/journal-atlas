@@ -358,7 +358,7 @@ Africa* :: \bafrica\w*
 
 **Cross-language and forum checks performed:**
 - SciRev (English): 2 reviews read directly (https://scirev.org/reviews/human-relations/); journal info fields empty.
-- 小木虫 (muchong), 知乎 (zhihu), fabiaoji: web search "Human Relations 期刊 Tavistock 投稿 经验 审稿周期 小木虫 OR 知乎 OR 发表记" returned no muchong or zhihu thread about this journal; fabiaoji was not reached by the search and not checked directly. The search returned one review-time figure that belongs to a different journal and was not used.
+- 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji: web search "Human Relations journal Tavistock submission experience review time Muchong OR Zhihu OR Fabiaoji" (Chinese search terms, translated) returned no muchong or zhihu thread about this journal; fabiaoji was not reached by the search and not checked directly. The search returned one review-time figure that belongs to a different journal and was not used.
 - Reddit: web search "reddit Human Relations journal Sage desk reject submission experience management" returned no Reddit thread about this journal.
 - Third-party submission guides seen in search results (not used as evidence): a commercial guide site and an AI-skill directory page.
 

@@ -331,7 +331,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports beyond the one SciRev entry):**
 - SciRev (English): journal page shows 1 review (an immediate rejection, 1 day); other fields n/a.
 - LetPub: web search for the journal name with LetPub returned no LetPub journal page for ASQ; a direct LetPub search URL returned a page without a journal row. Not located.
-- 小木虫 (muchong) / 知乎 (zhihu): web search "Administrative Science Quarterly ASQ 投稿 经验 审稿周期 拒稿 小木虫 知乎" returned no thread about this journal.
+- 小木虫 (Muchong) / 知乎 (Zhihu): web search "Administrative Science Quarterly ASQ submission experience review time rejection Muchong Zhihu" (Chinese search terms, translated) returned no thread about this journal.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "reddit", "desk reject", "submission experience", "review time" returned no Reddit thread.
 

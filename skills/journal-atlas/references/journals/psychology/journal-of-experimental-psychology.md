@@ -214,9 +214,9 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **0/5**.
 
-**AI-research finding (policy):** 期刊已於 1974/1975 停刊並分拆為多本後繼期刊,不存在現行 AI 使用政策(APA 現行政策掛在各後繼期刊 xge/xhp/xlm/xap/xan 名下,不適用於本 ISSN)。
+**AI-research finding (policy):** The journal ceased publication in 1974/1975 and split into several successor journals, so no current AI use policy exists (APA's current policy sits under the successor journals xge/xhp/xlm/xap/xan and does not apply to this ISSN).
 
-**AI-research finding (positioning — what the journal accepts now):** 否 — 此刊已停刊,不接受任何投稿
+**AI-research finding (positioning — what the journal accepts now):** No — this journal has ceased publication and accepts no submissions
 
 **AI-research finding (experiential):** *(not researched)* 
 
@@ -226,16 +226,16 @@
 - https://www.apa.org/pubs/databases/psycarticles/title-history.pdf
 
 **Fields no evidence was found for:**
-- **ai_policy.leniency_1_5 / gate / source_url**: 期刊已停刊逾50年,APA 未對此已停用刊名發布 AI 政策;現行 APA AI 政策掛在各後繼期刊(JEP:General 0096-3445, JEP:HPP 0096-1523, JEP:LMC, JEP:Applied, JEP:ABP)名下,套用到本 ISSN 屬張冠李戴,故留空。
-- **positioning.accepts_now / methods_welcome / framing_required**: 期刊自1975年起不再接受新投稿(已分拆為五本獨立編輯的後繼期刊),因此沒有2024-2026年的新文章題目或現行 aims&scope 可供分析。
-- **experiential.review_time_months / desk_reject_pct / acceptance_note / reviewer_culture**: SciRev 與論壇(小木虫/fabiaoji/知乎/r/AskAcademia)不會有針對此停刊刊名的投稿經驗討論,因為近50年沒有新投稿;查詢均為0結果或指向後繼期刊,不可張冠李戴。
-- **peer_review.type / preprint.allowed**: 同上,期刊已停刊,無現行同行評審或預印本政策可查證,历史政策已隨1975年分拆失效。
+- **ai_policy.leniency_1_5 / gate / source_url**: The journal has been discontinued for over 50 years and APA has published no AI policy for this retired title; APA's current AI policy sits under the successor journals (JEP:General 0096-3445, JEP:HPP 0096-1523, JEP:LMC, JEP:Applied, JEP:ABP), and applying it to this ISSN would be misattribution, so left blank.
+- **positioning.accepts_now / methods_welcome / framing_required**: The journal has accepted no new submissions since 1975 (it split into five independently edited successor journals), so there are no new 2024-2026 article titles or current aims&scope to analyze.
+- **experiential.review_time_months / desk_reject_pct / acceptance_note / reviewer_culture**: SciRev and forums (小木虫 (Muchong)/fabiaoji/知乎 (Zhihu)/r/AskAcademia) would not have submission experience discussion of this discontinued title, because there have been no new submissions for nearly 50 years; queries all gave 0 results or pointed to successor journals, which must not be misattributed.
+- **peer_review.type / preprint.allowed**: Same as above; the journal has ceased publication, there is no current peer review or preprint policy to verify, and historical policies lapsed with the 1975 split.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 未查(期刊已停刊50年,任何早期出現的'Journal of Experimental Psychology'討論實質指向現行分拆後繼期刊如JEP:General,非本ISSN,無法歸屬,故未計入0結果之外的資料)
-- 知乎 zhihu — 同上,未見針對此已停刊刊名本身的獨立討論
-- fabiaoji — 未見獨立針對本停刊ISSN的討論
-- Reddit r/AskAcademia — 未見針對此停刊刊名的獨立討論(該領域討論指向現行的JEP系列子刊)
+- 小木虫 (Muchong) muchong.com — not checked (the journal ceased publication 50 years ago; any discussion of 'Journal of Experimental Psychology' appearing early on in substance refers to the current successor journals after the split, such as JEP:General, not this ISSN, and cannot be attributed, so no material other than 0 results was counted)
+- 知乎 (Zhihu) — same as above; no separate discussion of this discontinued journal title itself was found
+- fabiaoji — no separate discussion of this discontinued ISSN was found
+- Reddit r/AskAcademia — no separate discussion of this discontinued journal title was found (discussion in the field points to the current JEP family of journals)
 
 ---
 

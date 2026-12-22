@@ -222,7 +222,7 @@
 **Cross-language checks performed:**
 - 小木虫 muchong.com journal detail page (jid=3630): 0 first-hand review/acceptance comments found — only a 2012 note that the article log updates in batches of ~50; no recent submission experiences.
 - LetPub 期刊库 (Chinese aggregator, not a discussion forum): lists review cycle '>12 weeks or by invitation' and a crowd-tag of acceptance difficulty '容易' (easy) with no sample size given — low-confidence, not first-hand forum testimony.
-- 知乎 zhihu.com: search for 'Interacting with Computers 知乎 期刊 投稿经验' returned no dedicated first-hand post about this journal, only generic CS-journal submission guides that do not mention it specifically — 0 relevant results.
+- 知乎 (Zhihu) zhihu.com: search for 'Interacting with Computers Zhihu journal submission experience' returned no dedicated first-hand post about this journal, only generic CS-journal submission guides that do not mention it specifically — 0 relevant results.
 - Reddit r/AskAcademia (via site:reddit.com search): 0 results mentioning this journal by name.
 
 ---

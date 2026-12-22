@@ -221,7 +221,7 @@
 - **preprint.allowed (BBS-specific embargo)**: Cambridge's general Green OA policy and 6-month standard embargo were confirmed, but the downloadable spreadsheet of non-standard per-journal exceptions was not accessed, so it is unconfirmed whether BBS deviates from the standard embargo.
 
 **Cross-language checks performed (mandatory per methodology):**
-- Zhihu (知乎): search found on-point thread https://www.zhihu.com/question/650220238 ('BBS 期刊建议投稿吗？你的经历如何？') but direct WebFetch returned HTTP 403 -- content not retrieved, not used as a source
+- Zhihu (知乎): search found on-point thread https://www.zhihu.com/question/650220238 ('Is the BBS journal recommended for submission? What was your experience?') but direct direct page read returned HTTP 403 -- content not retrieved, not used as a source
 - Zhihu: secondary search surfaced tangential thread on psychology-SCI acceptance rates generally, not BBS-specific -- not used
 - muchong.com (小木虫): no BBS-specific first-hand submission-experience thread found; results were third-party aggregator/directory pages (deeredit.com, xueshu.com, tougaozixun.com) restating impact factor and generic requirements, 0 first-hand forum posts located
 - ifabiao.com/fabiaoji-style aggregators: generic submission-requirement summaries only, no first-hand review-time or reviewer-culture reports

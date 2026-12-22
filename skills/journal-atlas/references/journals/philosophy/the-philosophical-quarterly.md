@@ -202,17 +202,17 @@
 - https://scirev.org/journal/philosophical-quarterly/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency/gate**: 找不到 The Philosophical Quarterly 期刊專屬的 AI 使用政策頁面或聲明;期刊自身 Author Guidelines 未提及 AI/LLM。僅能引用 OUP 出版社通用政策,可能與 PQ 編輯部實際執行的尺度有落差,故信度標低。
-- **experiential.desk_reject_pct**: SciRev 該欄位顯示 Not available;無其他第一手來源提供具體百分比,僅有「立即拒絕平均15天」的時間數字,無比例數字,故留空非填估計值。
-- **experiential.reviewer_culture**: 跨語言(小木虫/知乎/Reddit r/AskAcademia)搜尋均為0筆第一手討論,SciRev僅1則評論談編輯推翻審稿人決定的個案,不足以構成「審稿人文化」的普遍性描述,故不填寫主觀敘事,只在 acceptance_note 引用該單一個案並註明為單一評論者觀點。
-- **positioning.accepts_now (跨語言驗證)**: 定位分析主要基於官方期刊頁面(Why Submit、近期目錄、特刊徵稿),因中文學術論壇對此純理論哲學期刊(非社科/實證研究)討論量趨近於零,無法交叉驗證投稿人實際感受的接受偏好，僅能以官方公開資訊佐證。
+- **ai_policy.leniency/gate**: No AI use policy page or statement specific to The Philosophical Quarterly was found; the journal's own Author Guidelines do not mention AI/LLMs. Only OUP's publisher generic policy can be cited, which may differ from the standard actually applied by the PQ editorial office, so confidence is marked low.
+- **experiential.desk_reject_pct**: SciRev's field shows Not available; no other first-hand source provides a specific percentage, there is only the time figure 'immediate rejection averages 15 days', with no proportion figure, so it is left blank rather than filled with an estimate.
+- **experiential.reviewer_culture**: Cross-language searches (小木虫 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia) all gave 0 first-hand discussions, and SciRev has only 1 review about a case of an editor overturning a reviewer's decision, which is not enough to constitute a general description of 'reviewer culture', so no subjective narrative is filled in; the single case is only cited in acceptance_note and noted as one commenter's view.
+- **positioning.accepts_now (cross-language verification)**: The positioning analysis is based mainly on the official journal pages (Why Submit, recent tables of contents, special issue calls); because discussion of this purely theoretical philosophy journal (not social science / empirical research) on Chinese academic forums is close to zero, submitters' actual sense of acceptance preferences cannot be cross-verified and can only be supported by official public information.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內搜尋「Philosophical Quarterly」投稿相關討論:0 筆相關結果(僅出現無關內容)
-- 知乎 zhihu.com — 搜尋「Philosophical Quarterly」投稿/審稿經驗:僅出現書單/期刊列表提及此刊名,無第一手投稿經驗分享,0 筆可用
+- 小木虫 (Muchong) muchong.com — on-site search for submission discussion related to "Philosophical Quarterly": 0 relevant results (only irrelevant content appeared)
+- 知乎 (Zhihu) zhihu.com — search for "Philosophical Quarterly" submission/review experience: the journal name appeared only in book lists/journal lists, with no first-hand submission experience sharing, 0 usable
 - Reddit r/AskAcademia — 搜尋「Philosophical Quarterly」review/desk reject/experience:0 筆相關討論串
-- SciRev — 6 筆評價,有具體審稿時間數字與1則具體評論(已採用)
-- Daily Nous(英文哲學界部落格,非題目指定來源但屬第一手審稿經驗匯集地)— 找到1則具體個案分享(已採用作為補充)
+- SciRev — 6 ratings, with specific review time figures and 1 specific comment (used)
+- Daily Nous (an English-language philosophy community blog, a place where first-hand review experience gathers) — found 1 specific case account (used as a supplement)
 
 ---
 

@@ -235,7 +235,7 @@
 
 **Cross-language checks performed:**
 - muchong.com (小木虫) journal detail page (jid=692): found — but contains only impact-factor history (2007-2009) and indexing info, explicitly 0 results for review time/desk-reject/acceptance/reviewer-culture
-- zhihu.com (知乎) article 心理学综述期刊介绍《Annual Review Of Psychology》 (zhuanlan.zhihu.com/p/578971253): found via search snippet (direct fetch blocked, HTTP 403) — content is a generic journal introduction (scope, IF, indexing), 0 first-hand submission/review experience reported
+- zhihu.com (知乎) article Introduction to psychology review journals: Annual Review Of Psychology (zhuanlan.zhihu.com/p/578971253): found via search snippet (direct fetch blocked, HTTP 403) — content is a generic journal introduction (scope, IF, indexing), 0 first-hand submission/review experience reported
 - reddit.com r/AskAcademia: 0 results — search returned no on-topic Reddit threads about this journal's invited-review process
 - scirev.org: 0 results — no dedicated SciRev journal page/review-count exists for Annual Review of Psychology
 

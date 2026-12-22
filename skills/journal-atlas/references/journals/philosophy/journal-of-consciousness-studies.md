@@ -271,7 +271,7 @@ Counts of articles mentioning each topic in titles/abstracts, 310 articles with 
 - JCR impact factor: not stated by design.
 
 **Cross-language and forum checks performed (2026-11-23):**
-- 小木虫 / 知乎: one web search for "Journal of Consciousness Studies JCS 投稿 经验 审稿 周期 小木虫 知乎" returned 0 first-hand posts (aggregator pages only, such as iikx and LetPub, with 0 reviews). An earlier pass (2026-07-13) also recorded 0 results on muchong, zhihu and reddit.
+- 小木虫 (Muchong) / 知乎 (Zhihu): one web search for "Journal of Consciousness Studies JCS submission experience review cycle Muchong Zhihu" (Chinese search terms, translated) returned 0 first-hand posts (aggregator pages only, such as iikx and LetPub, with 0 reviews). An earlier pass (2026-07-13) also recorded 0 results on muchong, zhihu and reddit.
 - Reddit and blogs: one search for submission, review or acceptance reports returned 0 posts about this journal.
 - LetPub: the page shows 0 reviews (search summary only; not fetched this pass).
 - SciRev: page exists, 0 reviews. APA Journal Survey: 24 first verdicts, 0 comment texts.

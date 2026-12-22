@@ -202,16 +202,16 @@
 - https://scirev.org/journal/journal-for-the-theory-of-social-behaviour/ (0 reviews submitted; all fields n/a)
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 頁面顯示 'Duration first review round: n/a'，該期刊尚無任何 SciRev 使用者留下評論；中文論壇(小木虫/知乎/fabiaoji)及英文 Reddit r/AskAcademia 均搜尋不到任何一手討論或審稿時間回報，僅有官方頁面聲稱『初審決定約12週』（此為期刊自述，非投稿人一手經驗，故不採為 experiential 數字）
-- **experiential.desk_reject_pct**: SciRev 頁面顯示 '% immediately rejected last year: n/a'，無任何來源提供退稿率數據
-- **experiential.acceptance_note**: SciRev 顯示 '% accepted last year: n/a'；未找到任何投稿人分享接受/拒絕經驗的論壇貼文
-- **experiential.reviewer_culture**: 無任何中英文論壇一手討論可佐證審稿人風格或文化，不得憑空捏造敘事
-- **ai_policy (journal-specific confirmation)**: JTSB forauthors.html 直接讀取回傳 HTTP 402，無法確認是否有期刊層級加註條款，僅能引用 Wiley 出版社通用 AI 政策作為推斷
-- **preprint.allowed (exact embargo months)**: 期刊頁面 402 無法直接讀取逐字條款，僅能依 Wiley SSH 期刊通用規則(24個月)推斷，非 JTSB 頁面原文引用
+- **experiential.review_time_months**: The SciRev page shows 'Duration first review round: n/a', and no SciRev user has yet left a review of this journal; neither Chinese forums (小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji) nor the English Reddit r/AskAcademia yielded any first-hand discussion or review time report; there is only the official page's claim of 'first decision in about 12 weeks' (this is the journal's own statement, not a submitter's first-hand experience, so it is not adopted as an experiential figure)
+- **experiential.desk_reject_pct**: The SciRev page shows '% immediately rejected last year: n/a', and no source provides rejection rate data
+- **experiential.acceptance_note**: SciRev shows '% accepted last year: n/a'; no forum post by a submitter sharing an acceptance/rejection experience was found
+- **experiential.reviewer_culture**: There is no first-hand Chinese or English forum discussion to support reviewer style or culture, and a narrative must not be fabricated out of nothing
+- **ai_policy (journal-specific confirmation)**: A direct read of the JTSB forauthors.html returned HTTP 402, so it could not be confirmed whether there is a journal-level added clause; only Wiley's publisher generic AI policy can be cited as an inference
+- **preprint.allowed (exact embargo months)**: The journal page returned 402 and its verbatim terms could not be read directly; it can only be inferred from Wiley's general rule for SSH journals (24 months), not quoted from the JTSB page
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋 'JTSB 投稿'/'社會行為理論 期刊 審稿' 無相關一手討論結果 (0 results)
-- 知乎 zhihu — 搜尋 'Journal for the Theory of Social Behaviour JTSB 投稿' 無相關討論帖，僅出現中文書刊介紹網站 (0 first-hand results)
+- 小木虫 (Muchong, muchong.com) — searches for 'JTSB submission'/'social behaviour theory journal review' (Chinese terms in these searches translated) gave no relevant first-hand discussion (0 results)
+- 知乎 (Zhihu) — the search 'Journal for the Theory of Social Behaviour JTSB submission' (Chinese search terms, translated) found no related discussion post, only Chinese book and journal introduction sites (0 first-hand results)
 - fabiaoji — 搜尋 'fabiaoji Theory of Social Behaviour' 無任何匹配結果 (0 results)
 - Reddit r/AskAcademia — 搜尋 'Theory of Social Behaviour reddit AskAcademia review experience' 無任何結果 (0 results)
 

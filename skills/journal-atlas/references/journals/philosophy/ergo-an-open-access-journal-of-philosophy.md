@@ -202,18 +202,18 @@ In the comments on the Daily Nous post "Notably Good Experiences with Philosophy
 - https://quod.lib.umich.edu/e/ergo/submit/ (官方 About/Scope 敘述)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate / ai_policy.leniency_1_5**: 查無 Ergo 或 Michigan Publishing 期刊平台的生成式 AI 使用政策公開頁面；不套用其他出版社的制式政策推測，故留空。
-- **experiential.acceptance_note（精確接受率數字）**: 唯一提供數字（9.06%）的來源是第三方指標聚合網站 PJIP，未揭露統計方法且無作者一手佐證，不採信為硬事實。
-- **experiential — 小木虫/知乎 第一手投稿敘事**: 以「Ergo 哲学期刊 投稿」「知乎 Ergo」等關鍵字檢索 muchong.com 與 zhihu.com，僅找到期刊列表/百科式條目，未見任何使用者第一手投稿經驗貼文或回答，0 筆命中。
-- **experiential — Reddit r/AskAcademia**: 以 site:reddit.com 與一般關鍵字搜尋均未找到任何提及 Ergo 投稿/審稿經驗的討論串，0 筆命中。
-- **positioning.framing_required**: 未發現任何強制框架要求（例如必須連結特定理論或方法論）；僅有『特別歡迎哲學界代表性不足群體投稿』的多元價值聲明，非強制寫作框架，故留 null 而非填入猜測性內容。
+- **ai_policy.gate / ai_policy.leniency_1_5**: No public page stating a generative AI use policy for Ergo or the Michigan Publishing journal platform was found; no inference is drawn from other publishers' standard policies, so it is left blank.
+- **experiential.acceptance_note (exact acceptance rate figure)**: The only source giving a figure (9.06%) is PJIP, a third-party metrics aggregator site, which does not disclose its statistical method and has no first-hand author corroboration, so it is not accepted as hard fact.
+- **experiential — 小木虫/知乎 (Muchong/Zhihu) first-hand submission accounts**: Searches of muchong.com and zhihu.com with keywords such as "Ergo philosophy journal submission" and "Zhihu Ergo" (Chinese terms in these searches translated) found only journal lists / encyclopedia-style entries, with no first-hand submission experience post or answer from any user, 0 hits.
+- **experiential — Reddit r/AskAcademia**: Neither site:reddit.com nor general keyword searches found any thread mentioning Ergo submission/review experience, 0 hits.
+- **positioning.framing_required**: No mandatory framing requirement was found (such as having to link to a particular theory or methodology); there is only a diversity value statement that 'submissions from groups underrepresented in philosophy are especially welcome', which is not a mandatory writing frame, so it is left null rather than filled with speculative content.
 
 **Cross-language checks performed (mandatory per methodology):**
-- muchong.com（小木虫）— 以「Ergo 哲学期刊 投稿 经验」檢索，僅得論壇分類頁與無關投稿經驗帖，0 筆 Ergo 專屬結果
-- letpub.com.cn（中文學術社群聚合站，補充小木虫類數據）— 有期刊條目（評分 3.7/5，50 人評分；審稿週期 26 週），但『同領域作者分享投稿經驗』欄位 0 條
-- zhihu.com（知乎）— 以「知乎 Ergo 哲学期刊 投稿」檢索，僅得哲學期刊總覽/清單類文章提及 Ergo 為 OA 期刊，無第一手投稿經驗回答
-- reddit.com r/AskAcademia — 以 site:reddit.com 及一般關鍵字搜尋 Ergo 期刊投稿/審稿經驗，0 筆結果
-- dailynous.com（英文哲學學界部落格，非題目原列但屬同類第一手英文論壇證據）— 找到多則第一手投稿經驗留言，補足英文圈證據
+- muchong.com (小木虫) — a search for "Ergo philosophy journal submission experience" (Chinese search terms, translated) yielded only forum category pages and unrelated submission experience posts, 0 Ergo-specific results
+- letpub.com.cn (a Chinese academic community aggregator site, supplementing Muchong-type data) — there is a journal entry (score 3.7/5, rated by 50 people; review time 26 weeks), but the 'submission experience shared by authors in the same field' field has 0 entries
+- zhihu.com (知乎) — a search for "Zhihu Ergo philosophy journal submission" (Chinese search terms, translated) yielded only philosophy journal overview/list articles mentioning Ergo as an OA journal, with no first-hand submission experience answer
+- reddit.com r/AskAcademia — site:reddit.com and general keyword searches for submission/review experience at the journal Ergo, 0 results
+- dailynous.com (an English-language philosophy academia blog, the same kind of first-hand English forum evidence) — found several first-hand submission experience comments, which supplement the English-language evidence
 
 ---
 

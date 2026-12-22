@@ -203,9 +203,9 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **1/5**.
 
-**AI-research finding (policy):** 發布者(John Benjamins)層級政策,非期刊專屬頁面。明文:任何 AI 不得列為作者("no Artificial Intelligence qualifies as author"),此為 Author's Responsibilities 段落明載。審稿人明文禁止使用生成式 AI(如 ChatGPT)產生審稿意見,理由是上傳稿件內容到 AI 訓練/知識庫會破壞保密義務(此句取自搜尋引擎擷取之政策摘要,非逐字引用原文,原始頁面 'Statement on Artificial Intelligence' 完整章節內容因頁面渲染/交互限制未能直接讀取全文,僅讀到導覽錨點與旁註 '► See our statement on AI use')。未查到作者撰寫論文時使用生成式 AI 輔助寫作是否需要揭露的明確條款,故 permission_gate 標記為 conditional 且信心不高。
+**AI-research finding (policy):** Publisher-level (John Benjamins) policy, not a journal page. Explicit: no AI may be listed as an author ("no Artificial Intelligence qualifies as author"), stated in the Author's Responsibilities paragraph. Reviewers are explicitly prohibited from using generative AI (such as ChatGPT) to produce review comments, on the ground that uploading manuscript content to AI training/knowledge bases breaches the duty of confidentiality (this sentence is taken from a policy summary extracted by a search engine, not a verbatim quotation of the original; the full section of the original page 'Statement on Artificial Intelligence' could not be read directly because of page rendering/interaction limits, only the navigation anchor and the side note '► See our statement on AI use' were read). No explicit clause was found on whether authors need to disclose use of generative AI to assist writing, so permission_gate is marked conditional with low confidence.
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2025)刊出主題聚焦人機互動中的信任議題,如 human-AI team trust、生成式AI增能的倫理機器人顧問之可信度與道德能力(GenAI-enabled ethical robot advisor)。整體期刊定位涵蓋生物與人工系統中互動研究的跨學科主題:演化/發展/神經生物學面向的社會行為與溝通、互動的具身性、社會與敘事智能的起源、動態環境中的知覺與行動、社會學習與適應、人機互動中的社會行為、同理理解與行為、文化因素在社會行為與溝通中的角色。
+**AI-research finding (positioning — what the journal accepts now):** Recently (2025) published themes focus on trust issues in human-machine interaction, such as human-AI team trust and the trustworthiness and moral competence of a generative AI-enabled ethical robot advisor (GenAI-enabled ethical robot advisor). The journal's overall positioning covers interdisciplinary topics in the study of interaction in biological and artificial systems: social behavior and communication from evolutionary/developmental/neurobiological perspectives, the embodiment of interaction, the origins of social and narrative intelligence, perception and action in dynamic environments, social learning and adaptation, social behavior in human-machine interaction, empathic understanding and behavior, and the role of cultural factors in social behavior and communication.
 
 **AI-research finding (experiential):** *(not researched)* 
 
@@ -217,21 +217,21 @@
 - https://www.jbe-platform.com/content/journals/10.1075/is.25072.mom
 
 **Fields no evidence was found for:**
-- **peer_review.type**: 未能在 benjamins.com/catalog/is/guidelines 或 jbe-platform 頁面取得明確標示(如 double-blind/single-blind);WebFetch 對 benjamins.com 回傳 403,瀏覽器工具讀取該頁時內容未完整渲染出審稿類型說明,故留空。
-- **preprint.allowed**: John Benjamins 有「Author Rights Policy」提及預印本相關權利，但未能成功讀取該頁具體條款(WebFetch 403,瀏覽器渲染未完整),故留空避免臆測。
-- **experiential.review_time_months**: SciRev 期刊頁面顯示 0 筆使用者評論，所有時效與比例欄位皆為 n/a；跨語言論壇(小木虫/知乎/fabiaoji/Reddit)搜尋亦無任何一手經驗分享。
-- **experiential.desk_reject_pct**: 同上，SciRev 顯示「% immediately rejected last year」為 n/a，無其他來源提供數字。
-- **experiential.acceptance_note**: 無任何公開一手經驗描述接受/拒絕決策細節，避免套用通用期刊敘事。
-- **experiential.reviewer_culture**: 無具體來源支持任何審稿人文化描述(語氣嚴厲/寬鬆、地域偏好等),依規則不得無來源臆測。
-- **positioning.framing_required**: 未查到明確的投稿框架要求(如必須強調跨學科貢獻的具體格式規定),僅有一般 aims & scope 描述,故留空。
-- **ai_policy.gate 完整原文**: benjamins.com 的『Statement on Artificial Intelligence』完整章節內容因該頁 403(WebFetch)及瀏覽器渲染異常(computer 工具逾時、get_page_text 未能擷取該子章節全文)未能直接讀取,僅能依賴搜尋引擎摘要重建關鍵事實點,故此層 signal_quality 打折為 2。
+- **peer_review.type**: no explicit label (such as double-blind/single-blind) could be obtained on benjamins.com/catalog/is/guidelines or the jbe-platform page; direct page read returned 403 on benjamins.com, and when the browser tool read the page the content did not fully render a description of the review type, so left blank.
+- **preprint.allowed**: John Benjamins has an 'Author Rights Policy' mentioning preprint-related rights, but the specific clauses of that page could not be read (direct page read 403, incomplete browser rendering), so left blank to avoid speculation.
+- **experiential.review_time_months**: the SciRev journal page shows 0 user reviews, with all timing and ratio fields n/a; cross-language forum searches (Muchong/Zhihu/fabiaoji/Reddit) also found no first-hand experience account.
+- **experiential.desk_reject_pct**: same as above, SciRev shows '% immediately rejected last year' as n/a, and no other source provides a figure.
+- **experiential.acceptance_note**: no public first-hand experience describes details of acceptance/rejection decisions; applying a generic journal narrative was avoided.
+- **experiential.reviewer_culture**: no specific source supports any description of reviewer culture (harsh/lenient tone, regional preferences, etc.); under this atlas's sourcing rule, no unsourced speculation is allowed.
+- **positioning.framing_required**: no explicit submission framing requirement was found (such as a specific format rule requiring emphasis on interdisciplinary contribution), only the general aims & scope description, so left blank.
+- **ai_policy.gate full original text**: the full section of benjamins.com's 'Statement on Artificial Intelligence' could not be read directly because of a 403 on that page (direct page read) and abnormal browser rendering, so the key facts had to be reconstructed from search engine summaries, and this layer's signal_quality is discounted to 2.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 站內搜尋「Interaction Studies」無相關討論結果，僅返回論壇一般導覽頁與其他期刊(如 International Journal on Artificial Intelligence Tools)的點評頁，0 條與本刊直接相關
-- 知乎 zhihu — 未透過搜尋引擎索引到任何針對本刊的討論串,0 results
-- fabiaoji — 搜尋未返回任何專屬頁面或討論,0 results
-- Reddit r/AskAcademia — WebSearch 未返回任何提及本刊名稱的討論串,0 results
-- SciRev — 期刊頁面存在但顯示「尚無人提交評論」(No reviews have yet been submitted),所有量化欄位(審稿時長、拒稿率、通過率、審稿品質)均為 n/a
+- Muchong (小木虫) muchong.com — on-site search for 'Interaction Studies' had no related discussion results, returning only general forum navigation pages and review pages of other journals (such as International Journal on Artificial Intelligence Tools), 0 directly related to this journal
+- Zhihu (知乎) zhihu — no thread about this journal was found indexed by search engines, 0 results
+- fabiaoji — the search returned no dedicated page or discussion, 0 results
+- Reddit r/AskAcademia — web search returned no thread mentioning this journal's name, 0 results
+- SciRev — the journal page exists but shows 'no reviews submitted yet' (No reviews have yet been submitted), with all quantitative fields (review duration, rejection rate, acceptance rate, review quality) n/a
 
 ---
 

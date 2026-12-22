@@ -215,16 +215,16 @@
 - https://www.letpub.com.cn/index.php?journalid=11414&page=journalapp&view=detail
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency (journal-specific)**: JCLP 投稿指南頁全文未出現 'generative' 或期刊專屬 AI 政策段落;僅適用 Wiley 集團通用 AIGC 政策,非期刊獨有確認,故信心較低。
-- **experiential.desk_reject_pct**: SciRev 該刊頁面此欄位標示 n/a;LetPub、科研通(ablesci)頁面均為行銷/框架頁,無社群實際填報數據;未找到小木虫該刊專屬討論串;Reddit r/AskAcademia 對此刊搜尋 0 結果。
-- **experiential.reviewer_culture**: 唯一可用的第一手來源(SciRev 1 則評論)僅描述單一負面流程事件(審稿人中途更換、意見不一致),樣本過小且未涉及審稿人整體文化/風格,不足以支撐一般化描述,故留空避免以偏概全。
-- **positioning.accepts_now (current CFP)**: 本次搜尋未能定位到 JCLP 現行(2025-2026)的 special issue call for papers 頁面,僅有常態 aims & scope 描述,故該子項留空。
+- **ai_policy.leniency (journal-specific)**: The full text of the JCLP author guidelines page contains no 'generative' or journal-specific AI policy section; only the Wiley group's general AIGC policy applies, not journal-specific confirmation, so confidence is lower.
+- **experiential.desk_reject_pct**: This field on the journal's SciRev page is marked n/a; the LetPub and 科研通 (ablesci) pages are both marketing/framework pages with no actual community-entered data; no 小木虫 (Muchong) thread dedicated to the journal was found; the Reddit r/AskAcademia search on this journal had 0 results.
+- **experiential.reviewer_culture**: The only usable first-hand source (1 SciRev review) describes only a single negative process event (reviewer replaced midway, inconsistent opinions); the sample is too small and does not concern overall reviewer culture/style, not enough to support a generalized description, so left blank to avoid overgeneralizing.
+- **positioning.accepts_now (current CFP)**: This search could not locate a current (2025-2026) special issue call for papers page for JCLP, only the regular aims & scope description, so this sub-item is left blank.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com: 搜尋「Journal of Clinical Psychology 投稿」「审稿」未命中該刊專屬討論串,僅返回同名中文期刊《中国临床心理学杂志》(不同刊物,易混淆)及其他心理學刊物泛論帖 — 0 relevant results
-- fabiaoji/LetPub (www.letpub.com.cn): 該刊專屬頁面存在,但僅含影響因子/CiteScore 等靜態指標與 LetPub 行銷文案,無社群審稿週期/退稿率填報數據 — 0 substantive experiential results
-- 知乎 zhihu.com: 多篇「臨床心理學 SSCI 期刊匯總」「审稿效率高的心理学期刊」文章提及同類期刊(如 IJCHP 初審7天、Clinical Psychological Science 4-5個月)但未見 JCLP 專文或具體數據 — 0 direct results
-- 科研通 ablesci.com: 該刊頁面存在但標示「网友分享经验」欄位为空,無使用者實際填報 — 0 substantive results
+- 小木虫 (Muchong) muchong.com: the searches "Journal of Clinical Psychology submission" and "review" matched no thread dedicated to the journal, returning only the similarly named Chinese journal 中国临床心理学杂志 (Chinese Journal of Clinical Psychology; a different publication, easily confused) and general posts on other psychology publications — 0 relevant results
+- fabiaoji/LetPub (www.letpub.com.cn): a page dedicated to the journal exists, but contains only static indicators such as impact factor/CiteScore and LetPub marketing copy, with no community-entered review time/rejection rate data — 0 substantive experiential results
+- 知乎 (Zhihu) zhihu.com: several articles such as 'compilation of clinical psychology SSCI journals' and 'psychology journals with efficient review' mention journals of the same kind (such as IJCHP first review 7 days, Clinical Psychological Science 4-5 months) but no article or specific data on JCLP was seen — 0 direct results
+- 科研通 ablesci.com: the journal page exists but the 'user-shared experience' field is marked as empty, with no actual user entries — 0 substantive results
 - Reddit r/AskAcademia: site:reddit.com 搜尋「Journal of Clinical Psychology review」無結果 — 0 results
 
 ---

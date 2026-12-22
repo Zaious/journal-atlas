@@ -212,17 +212,17 @@
 - https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 該刊頁面 0 則評論,'Duration first review round' 與 'Tot. handling time' 皆顯示 n/a
-- **experiential.desk_reject_pct**: SciRev '% immediately rejected last year' 顯示 n/a；Editage 頁面亦未列出任何 acceptance rate/turnaround 數據
-- **experiential.acceptance_note**: 查無任何第一手投稿者經驗貼文
-- **experiential.reviewer_culture**: 查無具體來源支持任何審稿文化論述,依規則不得無來源杜撰
-- **ai_policy.gate/leniency (journal-specific)**: 未找到 Psychoanalytic Psychology 期刊獨有的 AI 政策頁,僅有 APA 全社通用政策,無法確認本刊是否有額外限制
+- **experiential.review_time_months**: the SciRev page for this journal has 0 reviews, and both 'Duration first review round' and 'Tot. handling time' show n/a
+- **experiential.desk_reject_pct**: SciRev '% immediately rejected last year' shows n/a; the Editage page also lists no acceptance rate/turnaround data
+- **experiential.acceptance_note**: no first-hand experience post from any submitter was found
+- **experiential.reviewer_culture**: no specific source supporting any account of review culture was found; under this atlas's sourcing rule it must not be fabricated without a source
+- **ai_policy.gate/leniency (journal-specific)**: no AI policy page unique to Psychoanalytic Psychology was found, only APA's publisher-wide general policy, so it could not be confirmed whether this journal has additional restrictions
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com：搜尋 "Psychoanalytic Psychology" 無相關討論結果（僅返回一般精神分析心理學科普頁）
-- 知乎 zhihu：搜尋 "Psychoanalytic Psychology 期刊" 僅得一篇泛論精神分析書籍/期刊清單的文章（提及 Psychoanalytic Quarterly、Psychoanalytic Study of the Child），未特別討論本刊投審稿經驗
-- Reddit r/AskAcademia：site:reddit.com 搜尋 "Psychoanalytic Psychology" journal review 無 Reddit 結果返回（僅得 PMC 學術文章）；另以 AskAcademia 關鍵字搜尋 desk reject/review time/acceptance 亦無本刊相關討論
-- fabiaoji：未搜到獨立結果（合併於一般查詢中無命中）
+- 小木虫 (Muchong) muchong.com: searching "Psychoanalytic Psychology" returned no relevant discussion (only general popular-science pages on psychoanalytic psychology)
+- 知乎 (Zhihu) zhihu: searching "Psychoanalytic Psychology journal" (in Chinese) returned only one article generally discussing psychoanalysis books/journal lists (mentioning Psychoanalytic Quarterly, Psychoanalytic Study of the Child), with no particular discussion of submission and review experience at this journal
+- Reddit r/AskAcademia: a site:reddit.com search for "Psychoanalytic Psychology" journal review returned no Reddit results (only PMC academic articles); a further search with the AskAcademia keyword for desk reject/review time/acceptance also found no discussion related to this journal
+- fabiaoji: no separate result was found (no match within the general queries)
 
 ---
 

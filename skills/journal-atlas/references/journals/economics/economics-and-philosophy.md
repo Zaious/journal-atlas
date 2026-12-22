@@ -283,7 +283,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists with 3 reviews (figures in Review Cycle Time and Reviewer Pool).
 - LetPub: the fetch of the search page returned a generic journal listing with no entry for this journal and no review data; no LetPub journal page was located (unverified, 0 data).
-- 小木虫 (muchong) and 知乎 (zhihu): one web search in Chinese (journal name with 投稿, 审稿周期, 经验, 小木虫, 知乎) returned no thread on this journal; a Chinese journal-index page (iikx.com) has an empty experience-sharing heading and no data.
+- Muchong (小木虫) and Zhihu (知乎): one web search in Chinese (journal name with submission, review time, experience, Muchong, Zhihu) returned no thread on this journal; a Chinese journal-index page (iikx.com) has an empty experience-sharing heading and no data.
 - Reddit, Daily Nous, Philosophers' Cocoon: one English web search returned no thread naming this journal.
 - fabiaoji: not checked directly.
 

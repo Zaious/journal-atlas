@@ -280,7 +280,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists with popularity score and 0 reviews (https://scirev.org/journal/ieee-transactions-on-games/, read 2026-11-23).
-- Web search (2026-11-23) "IEEE Transactions on Games 投稿 经验 审稿周期 OR reddit review time desk reject" returned the journal's own pages, a Wikipedia page, peeref.com, an arXiv paper unrelated to this journal and no Reddit, 小木虫 or 知乎 thread about this journal.
+- Web search (2026-11-23) "IEEE Transactions on Games submission experience review time OR reddit review time desk reject" (partly in Chinese) returned the journal's own pages, a Wikipedia page, peeref.com, an arXiv paper unrelated to this journal and no Reddit, Muchong (小木虫) or Zhihu (知乎) thread about this journal.
 - LetPub and fabiaoji: not checked.
 
 ---

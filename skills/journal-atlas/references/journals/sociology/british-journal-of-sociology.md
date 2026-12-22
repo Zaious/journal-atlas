@@ -283,7 +283,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists at /journal/british-journal-of-sociology/, 2 reviews, no timing figures except a 39-day immediate-rejection decision time (retrieved 2026-11-23). The slug /the-british-journal-of-sociology/ returns 404.
 - LetPub: not obtained (see above).
-- 小木虫 (muchong) and 知乎 (zhihu): web search "British Journal of Sociology 投稿 经验 审稿周期 小木虫 知乎" returned no muchong or zhihu thread about this journal (0 first-hand reports); an aggregator page was about a different journal.
+- 小木虫 (muchong) and 知乎 (zhihu): web search "British Journal of Sociology submission experience review cycle Muchong Zhihu" (in Chinese) returned no muchong or zhihu thread about this journal (0 first-hand reports); an aggregator page was about a different journal.
 - fabiaoji: not checked directly.
 - Reddit: web search "reddit British Journal of Sociology submission experience desk reject review time BJS" returned no Reddit thread (0 results); results were SciRev pages for other journals and a Mumsnet thread about a different journal.
 

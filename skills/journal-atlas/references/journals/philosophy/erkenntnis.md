@@ -202,20 +202,20 @@
 - https://scirev.org/reviews/erkenntnis/
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type (unambiguous)**: 來源衝突:投稿指南頁面文字直接引用為 'double-blind reviewing procedure'(一手、期刊專屬、當前),但 Daily Nous (2021) 二手文章將 Erkenntnis 列入採用 triple-anonymous review 的哲學期刊名單。未能取得可解決此衝突的第三方確認,故標記為存疑,以投稿指南頁一手來源為準但保留註記。
-- **preprint.allowed (journal-specific)**: Erkenntnis 投稿指南頁未見明文 preprint 條款;僅能引用 Springer Nature 出版商層級的通用政策(非期刊專屬確認),故信心中等。
-- **experiential.desk_reject_pct**: SciRev 僅 3 筆評論,'immediate rejection' 未給出百分比(listed n/a);APA Journal Survey Project 給出 initial-round rejection 65.00%(160 筆投稿),但此為『初輪拒絕率』非嚴格定義的 desk-reject(可能含送外審後拒絕),兩來源定義不一致,故未直接填入單一數字,改以說明呈現。
-- **positioning.accepts_now (recent CFP/special issue detail)**: 搜尋未找到 2025-2026 具體徵稿(CFP)或最新專題內容細節,僅查到期刊有『GAP 11』相關特刊出現於 2025年3月,但無法取得該特刊主題細節或近期文章清單(Springer Link 頁面被登入牆擋下,WebFetch 之 redirect 後仍要求 cookie),故此欄位證據薄弱。
-- **experiential.reviewer_culture**: 唯一具體引語來自 SciRev 一則對『桌拒(desk reject)流程』的編輯不滿描述(誤解論文主旨),屬單一個案而非普遍評價;APA Survey 兩則作者評論(一則稱決策較慢、一則稱審稿意見『helpful, supportive, constructive』)方向不一致,不足以概括『審稿文化』,故未做綜合性論斷,僅列出零散引語。
-- **cross_language (中文一手經驗)**: 小木虫/知乎/fabiaoji 搜尋僅返回平台介紹頁,未檢索到任何提及 Erkenntnis 期刊本身的中文投稿經驗貼文——Erkenntnis 屬分析哲學期刊,中文學術論壇(多聚焦理工/社科 SSCI)討論量趨近於零,誠實記為 0 results。
+- **peer_review.type (unambiguous)**: Sources conflict: the submission guidelines page text directly quotes a 'double-blind reviewing procedure' (first-hand, journal-specific, current), but a second-hand Daily Nous (2021) article lists Erkenntnis among philosophy journals using triple-anonymous review. No third-party confirmation that could resolve this conflict was obtained, so it is marked as doubtful; the first-hand source on the submission guidelines page is taken as authoritative, with the note retained.
+- **preprint.allowed (journal-specific)**: The Erkenntnis submission guidelines page shows no explicit preprint clause; only the Springer Nature publisher-level generic policy can be cited (not a journal-specific confirmation), so confidence is medium.
+- **experiential.desk_reject_pct**: SciRev has only 3 reviews, and 'immediate rejection' gives no percentage (listed n/a); the APA Journal Survey Project gives an initial-round rejection of 65.00% (160 submissions), but this is an 'initial-round rejection rate', not a desk-reject in the strict sense (it may include rejections after external review); the two sources define it differently, so no single figure is filled in directly and it is presented as an explanation instead.
+- **positioning.accepts_now (recent CFP/special issue detail)**: The search found no specific 2025-2026 call for papers (CFP) or details of the latest special topics; it only found that a special issue related to 'GAP 11' appeared in March 2025, but the details of its topic or a list of recent articles could not be obtained (the Springer Link page was blocked by a login wall, and direct page read was still asked for a cookie after the redirect), so the evidence for this field is weak.
+- **experiential.reviewer_culture**: The only specific quotation comes from one SciRev description of an editor's dissatisfaction with the 'desk reject process' (misunderstanding the paper's thesis), which is a single case rather than a general assessment; the two author comments in the APA Survey (one saying the decision was slow, one saying the review comments were 'helpful, supportive, constructive') point in different directions and are not enough to summarise a 'review culture', so no overall judgment is made and only the scattered quotations are listed.
+- **cross_language (Chinese first-hand experience)**: Searches of 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji returned only platform introduction pages and retrieved no Chinese submission experience post mentioning the journal Erkenntnis itself — Erkenntnis is an analytic philosophy journal, and discussion on Chinese academic forums (which focus mostly on science and engineering / social science SSCI) is close to zero; honestly recorded as 0 results.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內搜尋 'Erkenntnis 投稿/審稿' 僅返回論壇分區首頁與無關投稿討論,0 篇涉及 Erkenntnis 期刊本身的結果
-- fabiaoji 發表記 — 未直接檢索到平台內文章,僅知該平台存在,0 個 Erkenntnis 專屬結果
-- 知乎 zhihu — 搜尋僅返回『哪些學術期刊點評網站可靠』的泛用討論帖,未含 Erkenntnis 具體經驗,0 個相關結果
+- 小木虫 (Muchong, muchong.com) — on-site search for 'Erkenntnis submission / review' (Chinese search terms, translated) returned only the forum section home page and unrelated submission discussions, 0 results about the journal Erkenntnis itself
+- fabiaoji 發表記 — no article on the platform was retrieved directly; it is only known that the platform exists, 0 Erkenntnis-specific results
+- 知乎 (Zhihu) — the search returned only a general discussion post on 'which academic journal review sites are reliable', with no specific Erkenntnis experience, 0 relevant results
 - Reddit r/AskAcademia — 搜尋 'Erkenntnis journal reddit AskAcademia review experience' 無任何返回結果(No links found),0 results
-- SciRev scirev.org/journal/erkenntnis — 有效,3 則評論,取得 first-round 8.3 個月、總處理 9.6 個月、立即拒絕 11 天等具體數字
-- APA Journal Survey Project apasurvey.philx.org/journals/319 — 有效,160 筆初輪投稿與 49 筆修訂稿的完整分佈數字,含作者評論引語
+- SciRev scirev.org/journal/erkenntnis — working, 3 reviews, yielding specific figures such as first-round 8.3 months, total handling 9.6 months, and immediate rejection 11 days
+- APA Journal Survey Project apasurvey.philx.org/journals/319 — working, full distribution figures for 160 initial-round submissions and 49 revised manuscripts, including quoted author comments
 
 ---
 

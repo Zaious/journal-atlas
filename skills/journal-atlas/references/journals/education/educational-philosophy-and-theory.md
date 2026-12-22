@@ -292,8 +292,8 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists, 0 reviews, popularity score only.
 - LetPub: journal page exists, 0 reviews, no review-speed or competitiveness value.
-- 小木虫 (muchong): web search "Educational Philosophy and Theory 期刊 投稿 审稿周期 经验 小木虫" returned no muchong thread about this journal.
-- 知乎 (zhihu): web search "Educational Philosophy and Theory EPAT 知乎 投稿 教育哲学 期刊 录用 体验" returned no zhihu post.
+- Muchong (小木虫): web search "Educational Philosophy and Theory journal submission review time experience Muchong" (partly in Chinese) returned no muchong thread about this journal.
+- Zhihu (知乎): web search "Educational Philosophy and Theory EPAT Zhihu submission philosophy of education journal acceptance experience" (partly in Chinese) returned no zhihu post.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "reddit", "submission experience", "review", "desk reject" returned no Reddit thread; only Daily Nous threads about philosophy journals in general, none naming this journal in the excerpts.
 

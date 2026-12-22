@@ -216,16 +216,16 @@
 - https://tidsskriftet.no/en/2024/10/editorial/artificial-intelligence-medical-publishing
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 無此期刊條目(0 reviews/無頁面),小木虫、知乎、Reddit AskAcademia 均查無投稿者第一手經驗分享,無法取得審稿時長數據。
-- **experiential.desk_reject_pct**: 同上,無公開的退稿率一手資料來源,官方網站亦未公布統計數字。
-- **experiential.acceptance_note**: 無投稿者社群討論(中英文皆無),僅有期刊官方流程說明,不構成經驗性接受度描述。
-- **experiential.reviewer_culture**: 無具體來源支持任何審稿人文化/風格描述;僅知為 single-blind、通常2位審查者,但無關於審稿態度/嚴苛程度的第一手評論,依規則不得杜撰。
-- **positioning.accepts_now (specific 2024-2026 篇名清單)**: 未能取得站內近期文章標題清單或當前徵稿專題(CFP)頁面之完整檢索結果,僅能依文類頁面與投稿規範推論收稿範圍,故該層 signal_quality 僅列為2。
+- **experiential.review_time_months**: SciRev has no entry for this journal (0 reviews/no page), and 小木虫 (Muchong), 知乎 (Zhihu) and Reddit AskAcademia have no first-hand experience shared by submitters, so review duration data could not be obtained.
+- **experiential.desk_reject_pct**: same as above, there is no public first-hand source of rejection rate data, and the official website publishes no statistics either.
+- **experiential.acceptance_note**: no community discussion by submitters (none in Chinese or English), only the journal's official description of its process, which does not constitute an experience-based description of acceptance.
+- **experiential.reviewer_culture**: no specific source supports any description of reviewer culture/style; it is known only to be single-blind, usually with 2 reviewers, but there is no first-hand comment on review attitude/strictness, and under this atlas's sourcing rule it must not be fabricated.
+- **positioning.accepts_now (specific 2024-2026 article title list)**: a complete retrieval of the site's recent article title list or current call topic (CFP) page could not be obtained, so the scope of accepted manuscripts can only be inferred from the article type pages and submission rules, and signal_quality for that layer is therefore set at only 2.
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev: 查無此期刊條目 (scirev.org 該期刊頁面回傳404,搜尋亦無結果) — 0 results
-- 小木虫 muchong.com: 搜尋無此期刊相關投稿討論串 — 0 results
-- 知乎 zhihu: 搜尋無相關投稿經驗分享 — 0 results
+- SciRev: no entry for this journal was found (the journal page on scirev.org returned 404, and searching also gave no results) — 0 results
+- 小木虫 (Muchong) muchong.com: the search found no submission discussion thread related to this journal — 0 results
+- 知乎 (Zhihu) zhihu: the search found no related submission experience sharing — 0 results
 - Reddit r/AskAcademia: 搜尋無相關討論串 — 0 results
 
 ---

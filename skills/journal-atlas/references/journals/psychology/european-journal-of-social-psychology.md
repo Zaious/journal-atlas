@@ -203,11 +203,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** Publisher(Wiley)層級政策適用於此期刊(未見期刊自訂 AI 頁面)。允許用生成式AI輔助語言潤飾、結構調整、構想發展、文獻檢索,但禁止列AI為作者/共同作者、禁止用AI生成或竄改圖像/圖表/原始數據、禁止產出未經查核的內容;要求在Materials/Methods或同等章節揭露AI工具使用。leniency=3(允許輔助但門檻明確、需揭露,非全面禁止亦非完全開放)。gate=conditional(需揭露,非需要編輯部逐案批准)。
+**AI-research finding (policy):** The Publisher (Wiley)-level policy applies to this journal (no journal-written AI page seen). Generative AI is allowed to assist with language polishing, restructuring, idea development and literature search, but it is prohibited to list AI as author/co-author, to use AI to generate or alter images/figures/raw data, or to produce unchecked content; disclosure of AI tool use is required in Materials/Methods or an equivalent section. leniency=3 (assistance allowed but with clear thresholds and disclosure required, neither a total ban nor fully open). gate=conditional (disclosure required, not case-by-case editorial approval).
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2025)刊出文章涵蓋:跨群體接觸與社會凝聚力之縱貫研究(青少年,分裂社會脈絡,Belfast/Bradford)、社會認知、態度、群體歷程等傳統社會心理學主題。期刊明確歡迎「empirical, meta-analytical or theoretical research」以及「methodological contributions」,涵蓋跨群體關係、群體歷程、社會認知、態度、社會影響與說服、自我與認同、語言與思考、情感、具身認知、跨文化現象等。
+**AI-research finding (positioning — what the journal accepts now):** Recently (2025) published articles include: longitudinal research on intergroup contact and social cohesion (adolescents, divided society context, Belfast/Bradford), and traditional social psychology topics such as social cognition, attitudes and group processes. The journal explicitly welcomes "empirical, meta-analytical or theoretical research" and "methodological contributions", covering intergroup relations, group processes, social cognition, attitudes, social influence and persuasion, self and identity, language and thought, affect, embodied cognition, cross-cultural phenomena, etc.
 
-**AI-research finding (experiential):** SciRev 樣本量極小(僅5筆評論,1區間即2.3份審查報告、1.0輪審查),最近一筆記錄結果為「immediately rejected」;無足夠樣本推論整體拒稿率或接受率 
+**AI-research finding (experiential):** The SciRev sample is very small (only 5 reviews, 1 range being 2.3 review reports and 1.0 review rounds), and the most recent record's outcome is "immediately rejected"; there is not enough of a sample to infer an overall rejection or acceptance rate
 
 **Sources cited in this pass:**
 - https://onlinelibrary.wiley.com/doi/10.1002/ejsp.3121
@@ -225,7 +225,7 @@
 
 **Cross-language checks performed:**
 - 小木虫 muchong.com — 0 results for this journal (site-restricted search returned no muchong.com hits)
-- 知乎 zhihu.com — hits only in generic SSCI/CSSCI journal-ranking list articles (e.g. 心理學類SSCI期刊匯總); no first-hand submission/review-experience posts found
+- 知乎 (Zhihu) zhihu.com — hits only in generic SSCI/CSSCI journal-ranking list articles (e.g. compilations of psychology SSCI journals); no first-hand submission/review-experience posts found
 - fabiaoji — no results found (not indexed / not searched successfully)
 - Reddit r/AskAcademia — 0 threads found discussing this journal specifically
 

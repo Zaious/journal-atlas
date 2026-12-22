@@ -211,23 +211,23 @@
 - https://doi.org/10.1177/00110000251415226
 - https://journals.sagepub.com/author-instructions/tcp
 - https://journals.sagepub.com/doi/10.1177/00110000261447255
-- https://www.ablesci.com/journal/detail?id=DX0LaD (科研通,查詢結果顯示「暫無」審稿時間、接受率等網友分享數據)
+- https://www.ablesci.com/journal/detail?id=DX0LaD (科研通, the query result shows "none yet" for user-shared data such as review time and acceptance rate)
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
 
 **Fields deliberately left blank, and why:**
-- **experiential.review_time_months**: SciRev 無此期刊條目(404);科研通條目存在但審稿時間欄位為空;小木蟲/知乎/Reddit 均無相關第一手討論串,故留空。
-- **experiential.desk_reject_pct**: 同上,無任何查詢時點的公開第一手數據來源(SciRev 未收錄,科研通空白,跨語言論壇無結果)。
-- **experiential.acceptance_note**: 無作者第一手投稿經驗分享可查,不編造通用敘事。
-- **experiential.reviewer_culture**: 規則明確要求主觀性描述(審稿人文化)必須有具體來源佐證;查無任何論壇/社群第一手描述,故留空而非推測。
-- **ai_policy.gate / leniency**: 僅找到 SAGE 出版社通用 AI 政策頁面,未能取得 TCP 期刊專屬 AI 政策文字(投稿指南 PDF 亦未提及),故此欄位信心標記較低(layer signal_quality=2),數值為通用政策外推而非期刊專屬第一手證據。
-- **preprint.allowed**: SAGE 通用政策頁確認原則上支持 preprint,但期刊專屬細節頁(journals.sagepub.com/author-instructions/tcp)因動態渲染,WebFetch 僅取得導覽框架而非完整條款內文,故無法確認 TCP 是否有例外限制。
+- **experiential.review_time_months**: SciRev has no entry for this journal (404); a 科研通 entry exists but the review time field is empty; 小木虫 (Muchong)/知乎 (Zhihu)/Reddit have no relevant first-hand thread, so it is left blank.
+- **experiential.desk_reject_pct**: same as above, there is no public first-hand data source at any query time (not listed on SciRev, blank on 科研通, no results on cross-language forums).
+- **experiential.acceptance_note**: no first-hand submission experience shared by authors can be found, and no generic narrative is invented.
+- **experiential.reviewer_culture**: this atlas's sourcing rule requires that subjective descriptions (reviewer culture) be supported by a specific source; no first-hand description on any forum/community was found, so it is left blank rather than speculated.
+- **ai_policy.gate / leniency**: only SAGE's publisher-wide AI policy page was found, and no AI policy text specific to TCP could be obtained (the submission guidelines PDF does not mention it either), so this field is marked with lower confidence (layer signal_quality=2); the value is extrapolated from the general policy rather than journal-specific first-hand evidence.
+- **preprint.allowed**: the SAGE general policy page confirms support for preprints in principle, but because the journal-specific details page (journals.sagepub.com/author-instructions/tcp) is dynamically rendered, direct page read obtained only the navigation framework rather than the full clause text, so it could not be confirmed whether TCP has any exception or restriction.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com — 站內搜尋未定位到針對 The Counseling Psychologist 的具體投稿/審稿討論串(搜尋僅回傳論壇版面首頁與無關文章,0 條可用結果)
-- 科研通 ablesci.com — 有該期刊條目頁,但審稿時間、接受率、審稿人評論欄位均顯示「暫無」(0 筆網友分享數據)
-- 知乎 zhihu.com — 僅檢得中科院期刊分區資訊(心理學3區),以及與諮商心理學專業定義相關的無關討論,無審稿經驗分享(0 條相關結果)
+- 小木虫 (Muchong) muchong.com — the on-site search located no specific submission/review thread about The Counseling Psychologist (the search returned only forum board home pages and unrelated articles, 0 usable results)
+- 科研通 ablesci.com — there is an entry page for the journal, but the review time, acceptance rate and reviewer comment fields all show "none yet" (0 user-shared data)
+- 知乎 (Zhihu) zhihu.com — retrieved only CAS journal zone information (Psychology Zone 3) and unrelated discussion about the professional definition of counseling psychology, with no review experience sharing (0 relevant results)
 - Reddit r/AskAcademia — site:reddit.com 搜尋「Counseling Psychologist」journal 無任何結果(0 條)
-- SciRev — scirev.org/journal/the-counseling-psychologist/ 回傳 404,該期刊未收錄於 SciRev 資料庫
+- SciRev — scirev.org/journal/the-counseling-psychologist/ returned 404; the journal is not in the SciRev database
 
 ---
 

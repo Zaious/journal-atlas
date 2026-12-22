@@ -317,7 +317,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed:**
 - SciRev (English): journal page exists with 4 reviews (https://scirev.org/journal/journal-of-the-association-for-information-science-and-technology/).
 - LetPub: the search page for the journal name returned a generic journal list; no journal-specific page was identified, so 0 usable results.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "JASIST 投稿 审稿周期 经验 小木虫 OR 知乎" returned no muchong or zhihu thread about this journal (0 results). It returned two commercial metrics pages (editage, myhuiban) whose impact-factor figures disagreed with each other; both are secondary, unverified, and not used.
+- 小木虫 (Muchong) and 知乎 (Zhihu): web search "JASIST submission review time experience Muchong OR Zhihu" (Chinese search terms, translated) returned no muchong or zhihu thread about this journal (0 results). It returned two commercial metrics pages (editage, myhuiban) whose impact-factor figures disagreed with each other; both are secondary, unverified, and not used.
 - fabiaoji: not reached by web search; not checked directly.
 - Reddit: web search "JASIST submission experience review time desk reject reddit information science journal" returned no Reddit thread naming this journal (0 results).
 

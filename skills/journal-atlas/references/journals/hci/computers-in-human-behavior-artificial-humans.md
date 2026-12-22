@@ -275,7 +275,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev: two guessed page paths for this title (the title in lower case, with and without a trailing hyphen) returned HTTP 404, and a web search for "letpub OR scirev" with the journal title surfaced only the parent journal's SciRev page (https://scirev.org/journal/computers-in-human-behavior/), which is a different journal and is not used here.
 - LetPub: the same search surfaced no LetPub page for this title; LetPub page ids are not guessable, so a direct check was not possible.
-- 小木虫 (muchong) and 知乎 (zhihu): search "小木虫 OR 知乎 Computers in Human Behavior Artificial Humans 期刊 投稿 审稿 周期 经验" returned no thread or post about this journal (only DOAJ, library records and the parent journal).
+- Muchong (小木虫) and Zhihu (知乎): search "Muchong OR Zhihu Computers in Human Behavior Artificial Humans journal submission review turnaround experience" (partly in Chinese) returned no thread or post about this journal (only DOAJ, library records and the parent journal).
 - fabiaoji: not reached directly; no result surfaced in any search.
 - Reddit: search "reddit "Computers in Human Behavior: Artificial Humans" CHBAH journal submission experience review" returned no Reddit thread about this journal.
 - Search-engine summaries of third-party pages gave timing figures for the parent journal and a blog's quoted insight figures; they are secondary and unverified and are not used above.

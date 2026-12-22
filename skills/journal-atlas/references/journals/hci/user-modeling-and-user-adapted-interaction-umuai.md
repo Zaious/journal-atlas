@@ -223,7 +223,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org) -- journal page exists but shows '0 reviews have been submitted for this journal'; no quantitative data
-- 知乎 zhihu.com -- targeted searches ('UMUAI 期刊 投稿 经验 审稿', site:zhihu.com combos) returned 0 relevant results specific to this journal; only generic peer-review articles unrelated to UMUAI
+- 知乎 (Zhihu, zhihu.com) -- targeted searches ('UMUAI journal submission experience review' (Chinese search terms, translated), site:zhihu.com combos) returned 0 relevant results specific to this journal; only generic peer-review articles unrelated to UMUAI
 - 小木虫 muchong.com -- targeted search ('User Modeling and User-Adapted Interaction 小木虫') returned 0 relevant threads about this journal; only generic/other-journal forum pages
 - fabiaoji -- no distinct results found beyond the muchong/zhihu queries above; no fabiaoji-specific hits surfaced
 - Reddit r/AskAcademia -- searches ('reddit "User Modeling and User-Adapted Interaction" review', 'UMUAI journal desk reject site:reddit.com') returned 0 relevant threads

@@ -239,11 +239,11 @@ Counts are keyword matches over the 291 Crossref records (all titles; 59 abstrac
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 採 Elsevier 出版社通用政策(非期刊特化)。作者可在投稿前的寫作準備階段使用生成式 AI/AI 輔助工具,但僅限提升語言與可讀性,不得取代作者的批判思考與原創貢獻;必須在參考文獻前加註「Declaration of generative AI...」揭露聲明。AI 不得列為作者;不得直接把 AI 產出當作稿件正文。審稿人端另有更嚴格政策(禁止將稿件上傳至生成式 AI)。
+**AI-research finding (policy):** Adopts Elsevier's publisher-wide policy (not tailored to the journal). Authors may use generative AI/AI-assisted tools in the writing preparation stage before submission, but only to improve language and readability, and these must not replace the author's critical thinking and original contribution; a "Declaration of generative AI..." disclosure statement must be added before the references. AI must not be listed as an author; AI output must not be used directly as manuscript body text. There is a stricter policy on the reviewer side (uploading manuscripts to generative AI is prohibited).
 
-**AI-research finding (positioning — what the journal accepts now):** 理論/概念取向的心理學(最廣義的 theoretical psychology)。徵求心理學內部及跨領域帶入的新穎、原創理論觀點。文類:全長理論或方法論文(≤7500 字)、討論短文與訪談(≤2500 字)、同儕評論與反駁(≤1000 字)、批判性回顧、辯論、書評。經驗性/實驗性研究亦收,但必須展現理論新意。當前開放的特刊 CFP(2025-2026)顯示活躍徵稿:『Aesthetic Dis/interestedness and Affects』(截 2026-03-30)、『Control and Commitment: Philosophical, Psychological, and Neuroscientific Perspectives』(截 2026-02-23)、『Engendering Embodiment in Disability and Neurodiversity』(截 2025-09-15)、『Probabilistic nature of perception and cognition』(截 2025-05-05)。近期主題涵蓋 enactivism、具身認知、意識、能動性(agency)。
+**AI-research finding (positioning — what the journal accepts now):** Theoretically/conceptually oriented psychology (theoretical psychology in the broadest sense). It solicits novel, original theoretical ideas from within psychology and brought in across disciplines. Article types: full-length theoretical or methodological papers (≤7500 words), short discussion pieces and interviews (≤2500 words), peer commentaries and rebuttals (≤1000 words), critical reviews, debates, book reviews. Empirical/experimental research is also accepted, but must show theoretical novelty. The currently open special issue CFPs (2025-2026) show active solicitation: 'Aesthetic Dis/interestedness and Affects' (closes 2026-03-30), 'Control and Commitment: Philosophical, Psychological, and Neuroscientific Perspectives' (closes 2026-02-23), 'Engendering Embodiment in Disability and Neurodiversity' (closes 2025-09-15), 'Probabilistic nature of perception and cognition' (closes 2025-05-05). Recent topics cover enactivism, embodied cognition, consciousness, and agency.
 
-**AI-research finding (experiential):** 中文彙整來源(知乎專欄/CSDN,二手)稱錄用率約 17%,未經一手投稿實錄佐證;SciRev 唯一一筆(n=1)結果為 Rejected。 僅有 SciRev 單一評論(n=1)描述該次審稿意見『簡短且草率(short and careless)』,總評分 0/5;樣本過小,不足以概括審稿文化。
+**AI-research finding (experiential):** A Chinese compilation source (Zhihu column/CSDN, second-hand) states an acceptance rate of about 17%, not corroborated by first-hand submission records; the only entry on SciRev (n=1) has the outcome Rejected. Only a single SciRev review (n=1) describes the review comments on that occasion as 'short and careless', with an overall score of 0/5; the sample is too small to summarize review culture.
 
 **Sources cited in this pass:**
 - CSDN(同源二手彙整): https://blog.csdn.net/weixin_40052256/article/details/126899185
@@ -256,20 +256,20 @@ Counts are keyword matches over the 291 Crossref records (all titles; 59 abstrac
 - 科研通 ablesci(0 筆網友經驗): https://www.ablesci.com/journal/detail?id=52glyD
 
 **Fields no evidence was found for:**
-- **desk_reject_pct**: 無任何一手或公開來源;SciRev desk-reject 時間為 n/a,論壇 0 討論
-- **review_time_months (一手)**: SciRev 僅 n=1(4.7 週);中文/英文論壇無投稿實錄;科研通經驗欄 0 筆。3 個月數字僅來自二手彙整(知乎/CSDN),非投稿者實錄
-- **acceptance_note (可信錄用率)**: 17% 僅出自二手彙整來源,無一手投稿統計佐證;SciRev n=1 不具代表性
-- **reviewer_culture**: 僅 SciRev 單筆評論可據;樣本過小,依規不做概括性審稿文化敘述
-- **ai_policy (期刊特化)**: 查無期刊層級 AI 政策;僅能引用 Elsevier 出版社通用政策,故 policy 層 signal_quality 偏低
+- **desk_reject_pct**: no first-hand or public source; the SciRev desk-reject time is n/a, and forums have 0 discussion
+- **review_time_months (first-hand)**: SciRev has only n=1 (4.7 weeks); Chinese/English forums have no submission records; the 科研通 experience field has 0 entries. The 3-month figure comes only from a second-hand compilation (Zhihu/CSDN), not a submitter's record
+- **acceptance_note (credible acceptance rate)**: the 17% appears only in a second-hand compilation source, with no first-hand submission statistics to corroborate it; SciRev n=1 is not representative
+- **reviewer_culture**: only a single SciRev review can be relied on; the sample is too small, and under this atlas's sourcing rule no general description of review culture is made
+- **ai_policy (journal-specific)**: no journal-level AI policy was found; only Elsevier's publisher-wide policy can be cited, so signal_quality at the policy level is low
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com:0 相關投稿實錄(搜尋僅回傳指南/彙整頁,無論壇討論串)
+- 小木虫 (Muchong) muchong.com: 0 relevant submission records (the search returned only guide/compilation pages, no forum threads)
 - fabiaoji(發表吧):0 結果
-- 知乎 zhihu:無一手投稿實錄;僅一篇專欄介紹文(範疇/指標),其稱審稿約 3 個月、錄用率約 17%(二手)
-- CSDN:同源二手彙整(審稿週期/範疇),非投稿經驗
-- 科研通 ablesci:網友分享經驗欄位 0 筆(審稿週期與錄用率皆空白)
+- 知乎 (Zhihu) zhihu: no first-hand submission record; only one column introduction article (scope/metrics), which states review takes about 3 months and the acceptance rate is about 17% (second-hand)
+- CSDN: a second-hand compilation from the same source (review time/scope), not submission experience
+- 科研通 ablesci: the field for user-shared experience has 0 entries (review time and acceptance rate both blank)
 - Reddit r/AskAcademia:0 結果
-- SciRev(英文):僅 1 筆評論(首輪 4.7 週、1 輪、評分 0/5、Rejected、意見簡短草率)
+- SciRev (English): only 1 review (first round 4.7 weeks, 1 round, score 0/5, Rejected, comments short and careless)
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 

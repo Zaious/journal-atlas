@@ -258,7 +258,7 @@ Counts of articles mentioning each topic in titles/abstracts, 348 articles 2021-
 - OpenAlex `works` keyword counts: the free daily budget was exhausted (HTTP 429, retry after about 26,800 s); Crossref replaced them.
 
 **Cross-language and forum checks performed (2026-11-23):**
-- 小木虫 / 知乎 / 万维 / LetPub: one Chinese-language web search for "Educational Theory 期刊 投稿 审稿 周期 经验" returned 0 first-hand posts; only an aggregator listing (iikx.com) with a submission-experience section whose text was not shown. An earlier pass also recorded 0 results on 小木虫, 知乎, fabiaoji and Reddit.
+- 小木虫 (Muchong) / 知乎 (Zhihu) / 万维 (Wanwei) / LetPub: one Chinese-language web search for "Educational Theory journal submission review cycle experience" (Chinese search terms, translated) returned 0 first-hand posts; only an aggregator listing (iikx.com) with a submission-experience section whose text was not shown. An earlier pass also recorded 0 results on 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji and Reddit.
 - Forum/social search for review-time or desk-reject reports about this journal: 0 first-hand results.
 - SciRev: 0 reviews.
 

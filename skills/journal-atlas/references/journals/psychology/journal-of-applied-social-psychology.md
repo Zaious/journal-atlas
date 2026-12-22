@@ -202,11 +202,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Wiley 出版社通用政策(未能直接驗證 JASP 期刊專屬頁面,因 onlinelibrary.wiley.com 對本工具回傳 402/403)。政策要點:AI 不得列為作者;投稿時須揭露 AI Technology 之使用,包括用途、是否影響關鍵論點或結論、以及作者如何審核驗證 AI 產出內容;僅用於拼字/文法/一般編輯的 AI 工具豁免揭露;作者對全文內容(含引用、分析)負完全責任。未找到 JASP 期刊層級的加嚴或放寬版本,故列為 leniency=2(保守估計,屬揭露強制型而非開放型),並標記本層 signal_quality 低,因為無法直接抓取期刊官方頁面確認是否有期刊特化條款。
+**AI-research finding (policy):** This is Wiley's publisher-wide policy (JASP's journal-specific page could not be verified directly, because onlinelibrary.wiley.com returned 402/403). Key points: AI may not be listed as author; use of AI Technology must be disclosed at submission, including its purpose, whether it affects key arguments or conclusions, and how the authors reviewed and verified AI output; AI tools used only for spelling/grammar/general editing are exempt from disclosure; authors bear full responsibility for the whole content (including citations and analysis). No tightened or loosened version at JASP journal level was found, so it is listed as leniency=2 (a conservative estimate, a mandatory-disclosure type rather than an open type), and signal_quality of this layer is marked low, because the journal's official page could not be fetched directly to confirm whether there are journal-specific terms.
 
-**AI-research finding (positioning — what the journal accepts now):** 應用社會心理學實證研究,聚焦組織與領導心理、健康/安全/性別議題、戰爭與天災感知、陪審團審議、運動與表現、疾病(愛滋、癌症、心臟病)等社會問題之行為科學應用研究。近期(2026)刊出例:Hardacre 等人研究大學生食物不安全與社會階層、學生認同/歸屬感之中介效果。
+**AI-research finding (positioning — what the journal accepts now):** Empirical research in applied social psychology, focusing on behavioral science applied to social problems such as organizational and leadership psychology, health/safety/gender issues, perception of war and natural disasters, jury deliberation, sport and performance, and disease (AIDS, cancer, heart disease). Example of a recent (2026) publication: Hardacre et al. studying food insecurity and social class among university students and the mediating effects of student identification/belonging.
 
-**AI-research finding (experiential):** SciRev 樣本僅5則評論,不具統計代表性。最近一則評論提及:『編輯在作者做了大幅修改後直接拒稿,未再送審』,顯示編輯決策可能不完全遵循標準送審流程。審稿報告品質評分2.8/5(中下);整體投稿處理體驗評分2.2/5(中等偏下);審稿意見難度評分3.7/5(偏難);平均審稿輪數1.8輪;平均審稿人數1.8人。 
+**AI-research finding (experiential):** The SciRev sample is only 5 reviews and is not statistically representative. One recent review mentions: 'after the authors made major revisions, the editor rejected directly without sending it for review again', showing that editorial decisions may not fully follow the standard review process. Review report quality score 2.8/5 (lower-middle); overall manuscript handling experience score 2.2/5 (below middle); difficulty of review comments score 3.7/5 (on the hard side); average number of review rounds 1.8; average number of reviewers 1.8.
 
 **Sources cited in this pass:**
 - https://en.wikipedia.org/wiki/Journal_of_Applied_Social_Psychology
@@ -217,18 +217,18 @@
 - search snippet citing a 2026 article by Hardacre et al. on food insecurity (exact URL not retrieved)
 
 **Fields no evidence was found for:**
-- **ai_policy.gate / leniency journal-specific detail**: onlinelibrary.wiley.com 對本工具的直接抓取回傳 HTTP 402 Payment Required,無法驗證 JASP 是否有超越 Wiley 通用政策的期刊專屬 AI 條款。僅能引用 Wiley 集團層級政策作為代理(proxy),已標註於 summary。
-- **peer_review.type / preprint.allowed 的第一手驗證**: 同上,forauthors.html 頁面本身無法直接 WebFetch(402),事實來自 WebSearch 引擎對該頁的摘要描述,非本工具直接讀取原文,可信度打折。
-- **experiential.desk_reject_pct**: SciRev 該欄位顯示 n/a,無任何論壇(小木虫/fabiaoji/知乎/Reddit r/AskAcademia)提供具體拒稿率數字,故留空。
-- **experiential.reviewer_culture**: 沒有找到具體、可歸因來源的審稿人文化描述(如政治立場、審稿人風格等具體討論串)。SciRev 僅有評分數字與一則簡短評論,不足以構成『reviewer culture』敘事,依規則不可捏造,故留空。知乎相關文章(zhuanlan.zhihu.com/p/245047433, p/372192664)因 403 無法讀取內容,無法確認是否提及本刊。
-- **positioning.methods_welcome 的完整清單**: 無法直接讀取 Wiley 官方 aims&scope 全文(402)或近期目次頁(scilit.com 403),僅能依 search snippet 及單一 2026 篇文章範例推斷方法學傾向,清單可能不完整。
+- **ai_policy.gate / leniency journal-specific detail**: Direct fetching of onlinelibrary.wiley.com returned HTTP 402 Payment Required, so whether JASP has journal-specific AI terms beyond Wiley's general policy could not be verified. Only the Wiley group-level policy can be cited as a proxy, as noted in the summary.
+- **first-hand verification of peer_review.type / preprint.allowed**: Same as above; the forauthors.html page itself could not be read directly (402), and the facts come from the web search engine's summary description of the page rather than from the original, so credibility is discounted.
+- **experiential.desk_reject_pct**: This SciRev field shows n/a, and no forum (小木虫 (Muchong)/fabiaoji/知乎 (Zhihu)/Reddit r/AskAcademia) provides a specific rejection rate figure, so left blank.
+- **experiential.reviewer_culture**: No concrete, attributable description of reviewer culture (such as specific threads on political stance or reviewer style) was found. SciRev has only score figures and one short comment, not enough to form a 'reviewer culture' narrative; under this atlas's sourcing rule it must not be made up, so left blank. The content of related 知乎 (Zhihu) articles (zhuanlan.zhihu.com/p/245047433, p/372192664) could not be read because of 403, so whether they mention this journal could not be confirmed.
+- **complete list for positioning.methods_welcome**: The full text of Wiley's official aims&scope (402) or recent table of contents pages (scilit.com 403) could not be read directly; methodological tendencies can only be inferred from search snippets and a single 2026 article example, so the list may be incomplete.
 
 **Cross-language checks performed:**
-- SciRev (scirev.org): 抓到具體數字 — n=5 reviews, 第一輪審稿4.6個月, 總處理5.3個月, 品質評分2.8/5, 整體體驗2.2/5, 難度3.7/5
-- 小木虫/fabiaoji/letpub (letpub.com.cn): 找到期刊基本資料(中科院心理學3區)但『平均審稿速度』『平均錄用比例』欄位使用者未填寫任何數字 — 0 條具體審稿經驗分享
-- 知乎 (zhihu.com): 搜尋到疑似相關文章(SSCI期刊清單、好發期刊清單)但兩篇候選文章 zhuanlan.zhihu.com/p/245047433 與 p/372192664 皆回傳 HTTP 403,無法確認是否提及本刊或讀取內容 — 0 可用結果
+- SciRev (scirev.org): captured specific figures — n=5 reviews, first review round 4.6 months, total handling 5.3 months, quality score 2.8/5, overall experience 2.2/5, difficulty 3.7/5
+- 小木虫 (Muchong)/fabiaoji/letpub (letpub.com.cn): found basic journal data (Chinese Academy of Sciences psychology quartile 3) but users entered no figures in the 'average review speed' and 'average acceptance proportion' fields — 0 specific review experiences shared
+- 知乎 (Zhihu) (zhihu.com): the search found apparently related articles (SSCI journal lists, lists of easy-to-publish journals), but the two candidate articles zhuanlan.zhihu.com/p/245047433 and p/372192664 both returned HTTP 403, so whether they mention this journal could not be confirmed nor the content read — 0 usable results
 - Reddit r/AskAcademia: 站內搜尋「Journal of Applied Social Psychology」review 無任何結果 — 0 results
-- PTT: 未搜尋(此刊非台灣本地/中文社群常見討論主題,且已有小木虫/知乎管道涵蓋中文圈,判斷邊際效益低,故未執行)
+- PTT: not searched (this journal is not a common discussion topic in Chinese-language communities, and the muchong/zhihu channels already cover the Chinese-language sphere, so marginal benefit was judged low and it was not run)
 
 ---
 

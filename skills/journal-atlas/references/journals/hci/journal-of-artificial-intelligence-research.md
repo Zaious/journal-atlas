@@ -270,8 +270,8 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): page exists, no reviews, all duration fields n/a.
 - LetPub: searched; no JAIR page was found (the two candidate pages returned by search were other journals).
-- 小木虫 (muchong): search "小木虫 JAIR Journal of Artificial Intelligence Research 投稿 审稿 经验" returned no JAIR thread; one muchong link surfaced and was a deleted topic.
-- 知乎 (zhihu): search "知乎 JAIR 期刊 Journal of Artificial Intelligence Research 投稿 审稿周期 录用 体验" returned no zhihu post about this journal.
+- 小木虫 (Muchong): search "Muchong JAIR Journal of Artificial Intelligence Research submission review experience" (Chinese search terms, translated) returned no JAIR thread; one muchong link surfaced and was a deleted topic.
+- 知乎 (Zhihu): search "Zhihu JAIR journal Journal of Artificial Intelligence Research submission review time acceptance experience" (Chinese search terms, translated) returned no zhihu post about this journal.
 - fabiaoji: not reached directly; no result surfaced in any search.
 - Reddit: search for the journal name with "reddit", "submission experience", "review time" returned no Reddit thread; only the journal's own statistics page and SciRev pages for other journals.
 - Aggregator figures (impact factor, CAS tier) in search-engine summaries are secondary and unverified and are not used above.

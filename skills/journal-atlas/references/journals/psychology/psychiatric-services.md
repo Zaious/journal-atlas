@@ -223,7 +223,7 @@
 - **ai_policy exact current wording on journal's own live page**: Direct fetch of the journal's own Information for Contributors page was blocked (403); policy summary relies on WebSearch snippets rather than a verified live read
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — searched '"Psychiatric Services" 小木虫 投稿 审稿'; no dedicated muchong thread surfaced in results, only a LetPub listing page and generic muchong forum index pages — effectively 0 usable results from muchong itself
+- 小木虫 muchong.com — searched '"Psychiatric Services" Muchong submission review' (in Chinese); no dedicated muchong thread surfaced in results, only a LetPub listing page and generic muchong forum index pages — effectively 0 usable results from muchong itself
 - LetPub (letpub.com.cn, Chinese SCI-submission aggregator) — YIELDED DATA: IF (figure not copied), 2区, review cycle '3-8 weeks' rated fast 9.7/10, acceptance described as '容易' (easy), ~147 articles/year, no OA
 - 知乎 zhihu — not separately queried beyond general searches; no zhihu-specific result appeared in any search performed, 0 results
 - fabiaoji (ifabiao.com) — appeared only as an unrelated journal listing (Journal of Psychosocial Nursing) in search results, 0 results specific to Psychiatric Services

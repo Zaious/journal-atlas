@@ -287,7 +287,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - SciRev (English): the journal page exists and no reviews have been submitted (https://scirev.org/journal/journal-of-the-american-philosophical-association/).
 - APA Journal Survey: 58 reports (https://apasurvey.philx.org/journals/9783).
 - LetPub: returned the generic page only (see above).
-- 小木虫 / 知乎: a web search "Journal of the American Philosophical Association JAPA 期刊 投稿 审稿 经验 知乎 OR 小木虫" returned only a different journal with the same acronym (a planning journal) and general reviewing threads; no thread about this journal.
+- 小木虫 (Muchong) / 知乎 (Zhihu): a web search "Journal of the American Philosophical Association JAPA journal submission review experience Zhihu OR Muchong" (Chinese search terms, translated) returned only a different journal with the same acronym (a planning journal) and general reviewing threads; no thread about this journal.
 - Reddit and general philosophy forums: a web search with "reddit", "submission experience", "desk reject" and "triple anonymous review" returned only Daily Nous threads on philosophy journals in general; one commenter there mentions a positive revise-and-resubmit experience (a single anonymous anecdote, not used for any rating).
 - fabiaoji: not reached by the web searches; not checked directly.
 

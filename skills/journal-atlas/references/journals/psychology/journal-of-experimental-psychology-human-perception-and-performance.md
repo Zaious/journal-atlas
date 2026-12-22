@@ -203,11 +203,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 此為 APA 出版社統一政策(非本刊獨有頁面)。允許在撰稿/編修中使用生成式 AI,但須在方法或引言段落揭露並引用;AI 不得列為作者;作者需自行查核 AI 產出內容之正確性。無須事前向編輯申請許可,屬事後揭露制(gate=no)。另規定編輯與審稿人不得將投稿內容輸入生成式 AI 工具(保密考量)。政策最後更新 2025-08,原始發布 2023-11。此頁為 APA 全出版社通用政策,未見 XHP 期刊專頁另立特別條款。
+**AI-research finding (policy):** This is APA's publisher-wide policy (not a page unique to this journal). Generative AI use in writing/editing is allowed, but must be disclosed and cited in the methods or introduction section; AI may not be listed as author; authors must themselves check the accuracy of AI output. No prior permission from the editor is needed; it is an after-the-fact disclosure system (gate=no). It also stipulates that editors and reviewers may not enter submission content into generative AI tools (confidentiality). The policy was last updated 2025-08 and originally released 2023-11. This page is APA's general policy for the whole publisher; no separate special terms were seen on the XHP journal's own page.
 
-**AI-research finding (positioning — what the journal accepts now):** 以知覺(所有感官模態)、動作控制、語言處理的知覺面向及相關認知歷程為核心,近期(2025)刊出主題涵蓋:機器人/擬人化行為之知覺(vicarious agency)、物體所有權感與自我能動感(sense of agency/ownership)、視覺搜尋與注意力模板(attentional template)、個體與刺激特異性知覺差異等,顯示持續歡迎行為實驗典範(反應時、眼動、動作追蹤)結合認知神經科學觀點的研究。
+**AI-research finding (positioning — what the journal accepts now):** Centered on perception (all sensory modalities), motor control, perceptual aspects of language processing and related cognitive processes; topics published recently (2025) cover: perception of robot/anthropomorphic behavior (vicarious agency), sense of object ownership and self-agency (sense of agency/ownership), visual search and attentional templates, individual- and stimulus-specific perceptual differences, etc., showing continued welcome for research combining behavioral experimental paradigms (reaction time, eye movement, motion tracking) with cognitive neuroscience perspectives.
 
-**AI-research finding (experiential):** SciRev 樣本量極小(僅 3 筆評價),審查品質評分 4.0/5.0,整體處理評分 4.0/5.0,最新一筆評價結果為 immediate rejection、評語 'Very good process'。另有一篇 eScience Editing 期刊上,兩位曾任 JEP:HPP 初級編輯(junior editor)的第一手文章指出:期刊每月約收到 30 篇投稿,設有『外部審查前(pre-external review)』機制,初級編輯在 3 個工作天內給出稿件適配性初步意見,若判定不適合外審,會再經主編複核以確保公平;初級編輯每月最多處理 4 篇初審,每篇約花 1 小時。 
+**AI-research finding (experiential):** The SciRev sample is very small (only 3 ratings), review quality score 4.0/5.0, overall handling score 4.0/5.0; the latest rating's outcome is immediate rejection with the comment 'Very good process'. Separately, a first-hand article in the journal eScience Editing by two former junior editors of JEP:HPP states: the journal receives about 30 submissions a month and has a 'pre-external review' mechanism, in which a junior editor gives an initial opinion on manuscript suitability within 3 working days, and if judged unsuitable for external review it is re-checked by the editor-in-chief to ensure fairness; each junior editor handles at most 4 initial reviews a month, spending about 1 hour on each.
 
 **Sources cited in this pass:**
 - https://ooir.org/j.php?issn=0096-1523
@@ -218,17 +218,17 @@
 - https://www.ovid.com/journals/jephp/fulltext/10.1037/xhp0001335~beyond-uniform-perception-individual-and-stimulus-specific
 
 **Fields no evidence was found for:**
-- **peer_review.type**: APA 期刊頁面僅泛稱同儕審查,未明確標示是否為 masked/double-blind review;XHP 專屬提交頁未能取得詳細審查模式段落
-- **preprint.allowed**: 未在 APA/XHP 公開頁面找到明確 preprint 政策陳述,僅通用 APA 出版政策連結未實際核對到具體條文
-- **experiential.desk_reject_pct**: SciRev 僅 3 筆評價且未給出具體桌拒比例數字;無其他一手來源提供百分比
-- **experiential.reviewer_culture**: 跨語言查核(小木虫、知乎、Reddit r/AskAcademia)均未找到針對本刊審稿人風格/文化的第一手討論串,查無實質內容可用,不可捏造
+- **peer_review.type**: The APA journal page only refers generically to peer review, without clearly stating whether it is masked/double-blind review; a detailed review mode section of the XHP-specific submission page could not be obtained
+- **preprint.allowed**: No clear preprint policy statement was found on APA/XHP public pages, only a general APA publishing policy link whose specific clauses were not actually checked
+- **experiential.desk_reject_pct**: SciRev has only 3 ratings and gives no specific desk rejection proportion; no other first-hand source provides a percentage
+- **experiential.reviewer_culture**: Cross-language checks (小木虫 (Muchong), 知乎 (Zhihu), Reddit r/AskAcademia) found no first-hand thread on this journal's reviewer style/culture; no substantive content is available to use, and it must not be made up
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 未查到針對本刊的具體討論串(搜尋引擎未返回小木虫站內結果,0 results)
-- 知乎 zhihu.com: 未查到針對本刊投稿經驗的具體回答(僅查到期刊分區列表提及本刊,無投稿經驗文,視為 0 first-hand results)
-- fabiaoji: 未主動查得可用資料(未見於搜尋結果中,0 results)
-- Reddit r/AskAcademia: 搜尋未返回任何相關討論串(0 results)
-- eScience Editing (跨語言學術編輯期刊,韓國出版,英文寫作): 查得一手文章,兩位曾任本刊 junior editor 之作者描述期刊內部前置審查流程,視為有效一手經驗來源
+- 小木虫 (Muchong) muchong.com: no specific thread on this journal found (the search engine returned no on-site muchong results, 0 results)
+- 知乎 (Zhihu) zhihu.com: no specific answer on submission experience with this journal found (only journal quartile lists mentioning it, with no submission experience article, treated as 0 first-hand results)
+- fabiaoji: no usable material actively found (not seen in search results, 0 results)
+- Reddit r/AskAcademia: the search returned no relevant thread (0 results)
+- eScience Editing (cross-language academic editing journal, published in Korea, written in English): found a first-hand article whose authors, two former junior editors of this journal, describe the journal's internal pre-review process; regarded as a valid first-hand experience source
 
 ---
 

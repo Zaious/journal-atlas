@@ -216,16 +216,16 @@
 - https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev該期刊頁面桌拒相關欄位標示為n/a,且僅有1則審查紀錄,樣本量不足以推論
-- **experiential.acceptance_note (整體接受率)**: SciRev、Editage、Research.com等來源均未公開正式接受率數字,且無中文或Reddit一手投稿經驗貼文佐證,故不填入任何百分比
-- **experiential.reviewer_culture**: 跨語言檢索(小木虫/知乎/fabiaoji/Reddit)皆為0結果,無任何一手審稿人風格描述,依規則不得憑空推測
-- **ai_policy.gate 是否期刊層級加嚴**: 僅找到APA出版社整體AI政策頁面,未找到AJO期刊專屬公告或補充規範,無法確認AJO是否有額外限制,故policy欄位標註為publisher-wide而非期刊專屬一手來源
+- **experiential.desk_reject_pct**: The desk rejection field on the journal's SciRev page is marked n/a, and there is only 1 review record; the sample is too small to infer from
+- **experiential.acceptance_note (overall acceptance rate)**: Sources such as SciRev, Editage and Research.com publish no official acceptance rate figure, and there are no first-hand Chinese or Reddit submission experience posts to corroborate, so no percentage is entered
+- **experiential.reviewer_culture**: Cross-language searches (小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit) all gave 0 results, with no first-hand description of reviewer style; under this atlas's sourcing rule it must not be guessed without grounds
+- **ai_policy.gate whether tightened at journal level**: Only the APA publisher-wide AI policy page was found; no announcement or supplementary rules specific to AJO were found, so whether AJO has additional restrictions could not be confirmed; the policy field is therefore marked as publisher-wide rather than a journal-specific first-hand source
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 以中文關鍵字搜尋未見任何討論串(0 results via WebSearch)
-- 知乎 zhihu — 未見任何相關討論(0 results via WebSearch)
-- fabiaoji — 未執行到明確結果,搜尋未返回該站相關內容(0 results)
-- Reddit r/AskAcademia — site:reddit.com搜尋未返回任何關於此期刊的討論(0 results)
+- 小木虫 (Muchong) muchong.com — a search with Chinese keywords found no thread (0 results via web search)
+- 知乎 (Zhihu) zhihu — no related discussion seen (0 results via web search)
+- fabiaoji — no clear result obtained; the search returned no related content from the site (0 results)
+- Reddit r/AskAcademia — a site:reddit.com search returned no discussion of this journal (0 results)
 
 ---
 

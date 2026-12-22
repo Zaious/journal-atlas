@@ -214,16 +214,16 @@ Only a single recent SciRev review mentions that the interaction with the editor
 - https://scirev.org/journal/archives-of-sexual-behavior/
 
 **Fields deliberately left blank, and why:**
-- **desk_reject_pct**: SciRev頁面該欄位無數據(Not available);未找到小木虫/知乎/Reddit r/AskAcademia上針對本刊的具體退稿率討論
-- **ai_policy.leniency (期刊專屬版本)**: 未找到期刊自己的AI政策專頁或投稿系統中的AI揭露表單截圖/描述,僅有Springer通用政策+候任主編2025年展望文章中的關切表態,尚無2026-07當下生效的期刊專屬硬性條款文本
-- **reviewer_culture (跨語言驗證)**: 小木虫(muchong.com)站內搜尋、知乎搜尋、Reddit r/AskAcademia搜尋均未找到針對本刊的具體審稿經驗討論串,推測因本刊为性學小眾期刊,中文學術社群作者基數低
-- **acceptance_note**: 未找到期刊公開接受率數據,SciRev/Springer頁面均未提供,亦無查詢時效的第三方統計來源
+- **desk_reject_pct**: The field on the SciRev page has no data (Not available); no specific discussion of this journal's rejection rate was found on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia
+- **ai_policy.leniency (journal-specific version)**: No AI policy page of the journal's own, and no screenshot/description of an AI disclosure form in the submission system, was found; there are only Springer's general policy + the concerns expressed in the incoming editor-in-chief's 2025 outlook article, and no journal-specific mandatory text in force as of 2026-07
+- **reviewer_culture (cross-language verification)**: On-site search of 小木虫 (Muchong) (muchong.com), 知乎 (Zhihu) search and Reddit r/AskAcademia search found no specific review experience thread on this journal; presumably because this is a niche sexology journal with a small base of authors in the Chinese academic community
+- **acceptance_note**: No public acceptance rate data for the journal was found; neither the SciRev nor the Springer page provides it, and there is no current third-party statistical source to query
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 站內/site搜尋「Archives of Sexual Behavior」0筆相關審稿討論結果
-- 知乎 zhihu.com — 搜尋未找到針對本刊的投稿/審稿專門討論(僅泛用學術投稿經驗文章,非本刊)
-- fabiaoji — 未找到可存取的針對本刊資料,未執行進一步查詢(搜尋引擎未返回該站結果)
-- Reddit r/AskAcademia — 搜尋「Archives of Sexual Behavior review/reject/submitted」未找到相關討論串,僅有無關的peer review方法學論文
+- 小木虫 (Muchong) muchong.com — on-site/site search for "Archives of Sexual Behavior" gave 0 relevant review discussion results
+- 知乎 (Zhihu) zhihu.com — the search found no dedicated submission/review discussion of this journal (only generic academic submission experience articles, not about this journal)
+- fabiaoji — no accessible material on this journal was found; no further query was run (the search engine returned no results from this site)
+- Reddit r/AskAcademia — the search "Archives of Sexual Behavior review/reject/submitted" found no relevant thread, only unrelated papers on peer review methodology
 
 ---
 

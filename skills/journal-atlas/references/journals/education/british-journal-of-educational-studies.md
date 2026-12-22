@@ -270,7 +270,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): page exists, no reviews displayed.
 - LetPub: a search-results page was fetched but no entry for this journal could be extracted; unverified, nothing recorded.
-- 小木虫 / 知乎 / 发表记 (Chinese): one web search ("British Journal of Educational Studies 投稿 经验 审稿周期 小木虫 OR 知乎 OR 发表记") returned no thread on any of those sites; only publisher mirrors and journal-information aggregator pages.
+- Muchong (小木虫) / Zhihu (知乎) / Fabiaoji (发表记) (Chinese): one web search ("British Journal of Educational Studies submission experience review time Muchong OR Zhihu OR Fabiaoji", partly in Chinese) returned no thread on any of those sites; only publisher mirrors and journal-information aggregator pages.
 - fabiaoji: not checked directly.
 - Reddit / forums: one web search with "reddit", "submission", "desk reject", "review time" returned no thread naming this journal (only SciRev pages and a Mumsnet thread about other journals).
 

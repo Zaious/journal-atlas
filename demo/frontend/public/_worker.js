@@ -91,6 +91,8 @@ function cacheControl(url, response) {
 // Entry files that were renamed: old page name -> new.
 const RENAMED = {
   "computers-and-compositioncomputers-and-composition": "computers-and-composition",
+  "sophia-international-journal-of-philosophy-and-traditions-philosophy-and-traditions":
+    "sophia-international-journal-of-philosophy-and-traditions",
 };
 
 export default {

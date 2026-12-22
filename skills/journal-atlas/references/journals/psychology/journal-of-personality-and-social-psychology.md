@@ -230,7 +230,7 @@
 
 **Cross-language checks performed:**
 - SciRev (EN): 4 first-hand reviews WITH numbers — first-round 16.1/21.1/25.3 weeks, 1/4 immediate rejection, all 4 rejected, one 'outright offensive' reviewer comment flagged.
-- LetPub 投稿经验 (CN aggregator): '同领域作者分享投稿经验：共0条' — 0 first-hand Chinese experience entries.
+- LetPub 投稿经验 (CN aggregator): 'submission experience shared by authors in the same field: 0 entries' — 0 first-hand Chinese experience entries.
 - 知乎 zhihu (CN): only a general introductory article (zhuanlan.zhihu.com/p/595932523) describing scope/IF; NO first-hand submission-timeline or reviewer-culture data.
 - 小木虫 muchong.com (CN): no muchong-specific first-hand thread surfaced in search; 0 usable first-hand data.
 - Reddit r/AskAcademia (EN): no indexed JPSP-specific submission/review discussion found via site:reddit.com — 0 results.

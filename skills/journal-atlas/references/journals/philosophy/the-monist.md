@@ -205,17 +205,17 @@
 - https://scirev.org/journal/the-monist/
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type (single vs double blind 明確區分)**: 僅 CFP 頁面提及 anonymous peer review，未見任何頁面明確標示為 single-blind 或 double-blind
-- **preprint.allowed (期刊專屬確認)**: 找不到 Monist 專屬的 preprint/self-archiving 頁面，僅有 OUP 出版社層級通用政策，未經期刊頁面直接確認是否有例外規則
-- **experiential.desk_reject_pct**: SciRev 該刊 0 筆審稿人回報（n/a），APA Survey Project 頁面未提供拒稿(desk reject)比例欄位
-- **experiential.reviewer_culture**: 小木虫(muchong.com)、知乎(zhihu)搜尋均未檢得任何具體針對 The Monist 之審稿文化討論串；Reddit r/AskAcademia 搜尋亦無結果，僅檢得期刊基本介紹頁面，無第一手審稿人評論
-- **ai_policy (期刊專屬頁面)**: The Monist 的 General_Instructions 頁面本身未提及任何 AI 政策文字，僅能引用 OUP 出版社層級通用政策作為推論依據
+- **peer_review.type (clear single vs double blind distinction)**: Only the CFP page mentions anonymous peer review; no page was seen that explicitly labels it single-blind or double-blind
+- **preprint.allowed (journal-specific confirmation)**: No Monist-specific preprint/self-archiving page was found, only OUP's publisher-level generic policy, and it has not been confirmed directly on the journal page whether there are exception rules
+- **experiential.desk_reject_pct**: SciRev has 0 reviewer-experience reports for this journal (n/a), and the APA Survey Project page provides no field for the rejection (desk reject) proportion
+- **experiential.reviewer_culture**: Searches of 小木虫 (Muchong) (muchong.com) and 知乎 (Zhihu) retrieved no specific thread on the review culture of The Monist; a Reddit r/AskAcademia search also gave no results, retrieving only basic journal introduction pages, with no first-hand reviewer comments
+- **ai_policy (journal-specific page)**: The Monist's General_Instructions page itself contains no AI policy text; only OUP's publisher-level generic policy can be cited as the basis for inference
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「The Monist 期刊 审稿」與相關關鍵詞，未檢得任何針對此刊的討論串，0 results
-- 知乎 zhihu.com — 搜尋「The Monist 哲学期刊 投稿 审稿意见」，僅返回通用投稿/審稿意見回覆教學文章，無 Monist 專屬討論，0 results
-- Reddit r/AskAcademia — 搜尋「The Monist journal review」，僅返回期刊介紹型頁面（Wikipedia, JSTOR, OUP等），未見任何 Reddit 討論串，0 results
-- SciRev — 該刊頁面存在但顯示 0 筆使用者提交的審稿經驗回報
+- 小木虫 (Muchong) muchong.com — searched "The Monist journal review" (Chinese search terms, translated) and related keywords, no thread about this journal retrieved, 0 results
+- 知乎 (Zhihu) zhihu.com — searched "The Monist philosophy journal submission review comments" (Chinese search terms, translated), which returned only general tutorial articles on submission / responding to review comments, with no Monist-specific discussion, 0 results
+- Reddit r/AskAcademia — searched "The Monist journal review", which returned only introduction-type journal pages (Wikipedia, JSTOR, OUP etc.), with no Reddit thread seen, 0 results
+- SciRev — the journal page exists but shows 0 user-submitted review experience reports
 
 ---
 

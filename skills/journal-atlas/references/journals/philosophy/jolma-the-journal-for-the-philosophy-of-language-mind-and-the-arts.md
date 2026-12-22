@@ -208,7 +208,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev — no listing/reviews found for JoLMA under any search phrasing
-- 小木虫 muchong.com — searched '"JoLMA" 期刊 投稿 审稿' and site's SCI/中文期刊点评 boards; 0 results, no thread mentions JoLMA (niche Italian philosophy journal, not indexed in muchong's mainly STEM/social-science corpus)
+- 小木虫 (Muchong, muchong.com) — searched '"JoLMA" journal submission review' (Chinese search terms, translated) and site's SCI/Chinese-journal review boards; 0 results, no thread mentions JoLMA (niche Italian philosophy journal, not indexed in muchong's mainly STEM/social-science corpus)
 - 知乎 zhihu — searched philosophy-journal recommendation threads and 'JoLMA' directly; 0 results specific to this journal
 - Reddit r/AskAcademia — searched 'JoLMA journal reddit AskAcademia review time'; 0 results
 - fabiaoji — not separately queried after muchong/zhihu returned zero (same publication-experience ecosystem, journal too niche/non-SCI to expect indexing); treated as likely 0 results, flagged as a gap rather than confirmed

@@ -237,11 +237,11 @@ Counts are title-or-abstract keyword matches over the 311 journal articles with 
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 無 CSC 期刊專屬 AI 政策頁,套用 Sage 出版社通用 AI 政策(2024 版,搜尋當下未見 CSC 專頁覆寫)。Sage 三分法:(1) assistive 用途(文法/語言/結構潤飾)免揭露;(2) generative 用途(產出實質內容如文獻回顧輔助、翻譯、程式碼、資料視覺化、示意圖)須於投稿時揭露,作者須自行查核輸出正確性,引用須溯源原始文獻而非 GenAI 工具本身;(3) prohibitive 用途明文禁止,包括:產出錯誤內容、捏造資料或參考文獻、以 AI 取代真實研究參與者、將 AI 生成圖像呈現為原始研究、編輯/審稿人使用 AI 處理稿件。AI 不得列名作者(套用一般著作權規範,政策未針對此點明文特別規定)。因為找不到 CSC 期刊自己的獨立 AI 政策頁(journals.sagepub.com/author-instructions/csc 的 WebFetch 抓取失敗,僅能確認引用 ChatGPT/GenAI 政策存在但未取得逐條原文),此為 Sage 集團層級政策外推,非 CSC 期刊獨有驗證,故 leniency 標記為中等(3)並非高信度。
+**AI-research finding (policy):** There is no AI policy page specific to CSC, so Sage's publisher-wide AI policy applies (2024 version; at the time of searching no CSC page overriding it was seen). Sage's three categories: (1) assistive uses (grammar/language/structure polishing) are exempt from disclosure; (2) generative uses (producing substantive content such as literature review assistance, translation, code, data visualization, diagrams) must be disclosed at submission, authors must verify the correctness of the output themselves, and citations must trace back to the original literature rather than the GenAI tool itself; (3) prohibitive uses are expressly forbidden, including: producing erroneous content, fabricating data or references, replacing real research participants with AI, presenting AI-generated images as original research, and editors/reviewers using AI to process manuscripts. AI must not be listed as an author (general authorship rules apply; the policy makes no express special provision on this point). Because no separate AI policy page of CSC itself was found (direct page read of journals.sagepub.com/author-instructions/csc failed; it could only be confirmed that a reference to the ChatGPT/GenAI policy exists, without obtaining the clause-by-clause original), this is an extrapolation from the Sage group-level policy, not verification unique to CSC, so leniency is marked as moderate (3) and not high confidence.
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2023-2025)實際刊出主題明顯集中於:黑人研究方法論與民族誌(Black ethnography)、黑人女性主義與嘻哈方法論、黑人男性氣質與運動員心理健康、去殖民化知識分享與正義路徑、兒童期與批判質性探究、更多非人類感官/氛圍研究(air/atmosphere)。2025 年兩期為明確 Special Issue:Vol 25 Iss 1(2025-02)『Childhoods, Cultures, and Critical Qualitative Inquiry』、Vol 25 Iss 3(2025-06)『Paths to Justice: A Decolonizing Global Response through Knowledge Sharing and Inclusive Research Approaches』。未查得 2026 年新開放中的 CFP。
+**AI-research finding (positioning — what the journal accepts now):** Topics actually published recently (2023-2025) clearly concentrate on: Black research methodologies and ethnography (Black ethnography), Black feminism and hip-hop methodologies, Black masculinity and athletes' mental health, decolonial knowledge sharing and paths to justice, childhood and critical qualitative inquiry, and more non-human sensory/atmosphere research (air/atmosphere). Two issues in 2025 were explicit Special Issues: Vol 25 Iss 1 (2025-02) 'Childhoods, Cultures, and Critical Qualitative Inquiry' and Vol 25 Iss 3 (2025-06) 'Paths to Justice: A Decolonizing Global Response through Knowledge Sharing and Inclusive Research Approaches'. No newly open CFP for 2026 was found.
 
-**AI-research finding (experiential):** 唯一查得的第一手投稿者留言(萬維學術 wanweixueshu.com 使用者評論區)提及一則案例『一天就退稿了』(一天內桌拒),另有使用者提到該刊採用腳注引註格式(非常見期刊格式)、也有使用者回報獲得接受。樣本數極少(僅 2-3 則零星留言),無法據此推算平均審稿時間或桌拒率百分比,故此二欄位保持 null。 
+**AI-research finding (experiential):** The only first-hand submitter comments found (user comment section of 万维学术 wanweixueshu.com) mention one case of 'rejected in just one day' (desk rejection within a day); another user mentions that the journal uses a footnote citation format (not a common journal format), and some users report having been accepted. The sample is extremely small (only 2-3 scattered comments), so average review time or desk rejection percentage cannot be derived from it, and these two fields are therefore kept null.
 
 **Sources cited in this pass:**
 - https://journals.sagepub.com/loi/csca/group/d2020.y2025
@@ -252,20 +252,20 @@ Counts are title-or-abstract keyword matches over the 311 journal articles with 
 - https://www.wanweixueshu.com/sci/detail/57448
 
 **Fields no evidence was found for:**
-- **ai_policy (CSC 期刊專屬版本)**: journals.sagepub.com/author-instructions/csc 為 JS 動態頁面,WebFetch 兩次僅取得導覽選單/頁尾,未取得逐條政策原文;現有結論為 Sage 集團通用政策外推,非期刊獨有驗證
-- **peer_review.type 細節(如審稿人數、雙盲/單盲細節)**: 多方搜尋僅確認『open-peer reviewed』字樣重複出現於行銷文案,未找到官方審稿流程說明頁面的可直接抓取版本
-- **preprint.allowed**: 未查得 CSC 或 Sage 針對此刊的明確 preprint 條款頁面,只有集團層級 green/gold OA 通則,不足以判定
-- **experiential.review_time_months**: SciRev 無此刊條目(僅有 International Journal of Cultural Studies 等鄰近期刊);中文論壇(萬維學術)僅 2-3 則零星留言且未含具體月數;muchong.com 直接搜尋未取得可用結果;Reddit r/AskAcademia 搜尋無相關討論串
-- **experiential.desk_reject_pct**: 同上,僅有單一『一天退稿』軼事,無法換算比例
-- **experiential.reviewer_culture**: 無任何論壇或第一手資料描述審稿人風格/傾向,不願憑印象杜撰
+- **ai_policy (CSC journal-specific version)**: journals.sagepub.com/author-instructions/csc is a JS dynamic page; two direct page read attempts obtained only the navigation menu/footer, not the clause-by-clause original policy; the existing conclusion is an extrapolation from the Sage group's general policy, not verification unique to the journal
+- **peer_review.type details (such as number of reviewers, double-blind/single-blind details)**: several searches confirmed only that the wording 'open-peer reviewed' recurs in marketing copy; no directly fetchable version of an official review process description page was found
+- **preprint.allowed**: no clear preprint clause page from CSC or Sage for this journal was found, only the group-level green/gold OA general rules, which are not enough to decide
+- **experiential.review_time_months**: SciRev has no entry for this journal (only neighboring journals such as International Journal of Cultural Studies); a Chinese forum (万维学术) has only 2-3 scattered comments with no specific number of months; a direct muchong.com search obtained no usable result; a Reddit r/AskAcademia search found no relevant thread
+- **experiential.desk_reject_pct**: same as above, there is only the single 'rejected in one day' anecdote, which cannot be converted into a ratio
+- **experiential.reviewer_culture**: no forum or first-hand material describes reviewer style/tendencies, and nothing is invented from impressions
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 直接以期刊名搜尋未取得站內可用討論串結果(搜尋引擎未回傳 muchong.com 網域命中)
-- fabiaoji — 未查得該站對此刊的專屬頁面或討論,查詢中出現的是同性質站 ifabiao.com(非 fabiaoji),已列為獨立來源使用
-- 知乎 zhihu — 多篇文化研究 SSCI/AHCI 期刊列表文章提及本刊於列表中,但未找到針對本刊的個人投稿經驗貼文/回答
-- Reddit r/AskAcademia — 搜尋『reddit AskAcademia Cultural Studies Critical Methodologies』0 個相關討論串命中
-- 萬維學術 wanweixueshu.com — 命中,取得 2-3 則零星使用者留言(含一則一天內桌拒案例),為本次任務中唯一的第一手中文投稿者資料來源
-- ifabiao.com — 命中,僅有定性描述『過審相對不是特別難』,無具體審稿速度數字(頁面『平均審稿速度』欄位顯示為空)
+- 小木虫 (Muchong) muchong.com — a direct search by journal name obtained no usable thread results on the site (the search engine returned no muchong.com domain match)
+- fabiaoji — no page or discussion dedicated to this journal on that site was found; what appeared in the query was a site of the same kind, ifabiao.com (not fabiaoji), which is already listed and used as a separate source
+- 知乎 (Zhihu) zhihu — several articles listing SSCI/AHCI cultural studies journals include this journal in their lists, but no personal submission experience post/answer about this journal was found
+- Reddit r/AskAcademia — searching 'reddit AskAcademia Cultural Studies Critical Methodologies' matched 0 relevant threads
+- 万维学术 wanweixueshu.com — matched, obtaining 2-3 scattered user comments (including one case of desk rejection within a day), the only first-hand Chinese submitter source in this research
+- ifabiao.com — matched, with only the qualitative description 'passing review is relatively not especially hard' and no specific review speed figure (the page's 'average review speed' field shows empty)
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 

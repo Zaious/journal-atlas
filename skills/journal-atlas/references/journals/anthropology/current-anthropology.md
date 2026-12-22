@@ -284,7 +284,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists, 0 reviews, popularity score only.
 - LetPub: only a search listing (https://www.letpub.com/journal-selector/journal/11531); no review-speed or acceptance figure was reached.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Current Anthropology 期刊 投稿 审稿 周期 经验 小木虫 知乎" returned no thread or post about this journal.
+- Muchong (小木虫) and Zhihu (知乎): web search "Current Anthropology journal submission review time experience Muchong Zhihu" (in Chinese) returned no thread or post about this journal.
 - fabiaoji: a combined LetPub/fabiaoji search returned no fabiaoji page for this journal; not checked directly.
 - Reddit: web search with "submission experience", "review time", "desk reject" returned no Reddit thread; no first-hand account surfaced.
 - Aggregators (iikx.com, editage, researcher.life) print impact-factor and review-speed figures without a stated method; recorded as secondary and not used.

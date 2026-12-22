@@ -204,18 +204,18 @@ The only specific, attributable first-hand account comes from a reader letter on
 - https://www.wiley.com/en-us/publish/article/ai-guidelines/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (期刊專屬頁面)**: onlinelibrary.wiley.com 該刊 Author Guidelines 頁面回傳 402 Payment Required，無法直接確認期刊層級是否有超出 Wiley 集團通用 AI 政策的加註；改以 Wiley 2025 AI Guidelines 通用政策外推，故 ai_policy.signal_quality 僅 2。
-- **experiential.desk_reject_pct**: SciRev 該刊頁面顯示『No reviews have yet been submitted』（0 筆問卷），ablesci.com 中文學術資料庫頁面『網友分享經驗』欄位亦為空白；僅有期刊官方文字敘述『部分可行稿件會在無審稿意見下被 desk reject』，但未給出具體百分比數字，故此欄位留白，不可捏造數字。
-- **cross_language: 小木虫/知乎/fabiao 具體投稿經驗**: 多次以中文關鍵字（審稿速度、投稿經驗、muchong.com）搜尋，僅命中期刊指標型網站（xueshu.com、ablesci.com、fabiao.com 等）之期刊基本資料頁，這些頁面的『網友分享經驗』欄位均為空白，未見任何具體第一手中文投稿經驗貼文或討論串。
+- **ai_policy (journal-specific page)**: The journal's Author Guidelines page at onlinelibrary.wiley.com returned 402 Payment Required, so it could not be directly confirmed whether there is a journal-level note beyond the Wiley group's generic AI policy; the generic Wiley 2025 AI Guidelines are extrapolated instead, so ai_policy.signal_quality is only 2.
+- **experiential.desk_reject_pct**: The SciRev page for this journal shows 'No reviews have yet been submitted' (0 questionnaires), and the 'experience shared by users' field on the Chinese academic database page at ablesci.com is also blank; there is only the journal's official statement that 'some viable submissions are desk rejected without review comments', with no specific percentage given, so this field is left blank; a figure must not be fabricated.
+- **cross_language: 小木虫/知乎/fabiao (Muchong/Zhihu/fabiao) specific submission experience**: Repeated searches with Chinese keywords (review speed, submission experience, muchong.com) matched only basic journal information pages on journal metrics sites (xueshu.com, ablesci.com, fabiao.com etc.); the 'experience shared by users' fields on these pages are all blank, and no specific first-hand Chinese submission experience post or thread was seen.
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org/journal/european-journal-of-philosophy) — 0 筆使用者問卷，所有指標顯示 n/a
-- ablesci.com 科研通（中文學術社群）— 期刊基本資料存在，但『平均審稿週期』與『平均錄取率』欄位皆為『網友分享經驗：』空白佔位，無實際內容
-- muchong.com 小木虫 — 站內與一般 Google 搜尋皆未命中任何本刊相關討論串，0 results
-- zhihu.com 知乎 — 搜尋『European Journal of Philosophy 投稿 審稿』未命中知乎具體討論，僅回傳其他中文期刊指標網站，0 results
-- fabiao.com — 搜尋結果中出現的是同名近似刊物（European Journal For Philosophy Of Science）資料頁，非本刊；本刊本身無 fabiao.com 專頁命中
-- Reddit r/AskAcademia — 搜尋未命中任何 Reddit 討論串，0 results
-- Daily Nous（英文哲學學界部落格，非中文但屬論壇型第一手經驗來源）— 命中 2024/01/29 讀者投書一則，具體描述本刊 desk reject 經驗
+- SciRev (scirev.org/journal/european-journal-of-philosophy) — 0 user questionnaires, all indicators show n/a
+- ablesci.com 科研通 (Chinese academic community) — basic journal information exists, but the 'average review time' and 'average acceptance rate' fields are both blank 'experience shared by users:' placeholders with no actual content
+- muchong.com 小木虫 — neither the on-site search nor a general Google search matched any thread related to this journal, 0 results
+- zhihu.com 知乎 — a search for 'European Journal of Philosophy submission review' (Chinese search terms, translated) matched no specific Zhihu discussion, returning only other Chinese journal metrics sites, 0 results
+- fabiao.com — the search results showed the data page of a similarly named publication (European Journal For Philosophy Of Science), not this journal; no dedicated fabiao.com page for this journal itself was matched
+- Reddit r/AskAcademia — the search matched no Reddit thread, 0 results
+- Daily Nous (an English-language philosophy academia blog, not Chinese but a forum-type source of first-hand experience) — matched one reader letter of 2024/01/29, specifically describing a desk reject experience at this journal
 
 ---
 

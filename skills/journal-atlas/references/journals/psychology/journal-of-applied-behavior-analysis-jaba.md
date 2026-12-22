@@ -211,23 +211,23 @@
 **Sources cited across this entry:**
 - https://en.wikipedia.org/wiki/Journal_of_Applied_Behavior_Analysis
 - https://onlinelibrary.wiley.com/page/journal/19383703/homepage/society.html (via WebSearch snippet; direct fetch blocked/not accessible)
-- https://www.scirev.org/journal/journal-of-applied-behavior-analysis/ — 已查詢，頁面明確顯示「編輯尚未提供此資訊」且「尚無人對此期刊提交評論」，所有審稿時長/桌拒時間/審稿輪數欄位均為 n/a
+- https://www.scirev.org/journal/journal-of-applied-behavior-analysis/ — queried; the page clearly shows 'the editor has not yet provided this information' and 'no one has yet submitted a review for this journal', and all review duration/desk rejection time/review rounds fields are n/a
 - https://www.wiley.com/en-us/publish/article/ai-guidelines/ (403 on direct fetch, corroborated via WebSearch summaries) and https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html (JABA author guidelines page, 402 on direct fetch)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type 精確措辭**: 官方作者頁面 onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html 直接抓取回傳 402 Payment Required，僅能依賴 WebSearch 摘要層轉述，未能取得逐字原文確認是否為強制雙盲或作者可選雙盲
-- **experiential.review_time_months**: SciRev 頁面顯示此期刊 0 筆使用者提交資料，所有時間欄位為 n/a；未搜到任何論壇一手時間報告
-- **experiential.desk_reject_pct**: SciRev 無資料；官網僅公布籠統『26% acceptance rate 2024』整體接受率數字，非桌拒率，且該數字本身也僅能透過二手搜尋摘要引述，未能核實原始頁面
-- **experiential.reviewer_culture**: 小木虫、fabiaoji、知乎、Reddit r/AskAcademia 四個查核管道均為 0 results，無任何一手審稿人風格/文化描述可引用
-- **ai_policy 是否為 JABA 期刊專屬版本（相對於 Wiley 出版社通用版本）**: wiley.com/en-us/publish/article/ai-guidelines/ 回傳 403 Forbidden，JABA forauthors.html 回傳 402 Payment Required，兩個一手頁面皆無法直接讀取以確認 JABA 是否有加註期刊專屬 AI 條款
-- **positioning 近期(2024-2026) CFP / 特刊**: 搜尋僅找到姊妹期刊 Behavior Analysis in Practice 的動物行為特刊 CFP，未找到 JABA 本身有進行中的特刊徵稿
+- **peer_review.type exact wording**: Direct fetch of the official author page onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html returned 402 Payment Required; only the relay at web search summary level can be relied on, and no verbatim original was obtained to confirm whether double-blind is mandatory or optional for authors
+- **experiential.review_time_months**: The SciRev page shows 0 user-submitted data for this journal, all time fields n/a; no first-hand forum time report was found
+- **experiential.desk_reject_pct**: SciRev has no data; the journal's own site publishes only a general '26% acceptance rate 2024' overall acceptance figure, not a desk rejection rate, and even that figure could only be quoted from a second-hand search summary, without verifying the original page
+- **experiential.reviewer_culture**: The four check channels 小木虫 (Muchong), fabiaoji, 知乎 (Zhihu) and Reddit r/AskAcademia all gave 0 results, with no first-hand description of reviewer style/culture to cite
+- **whether ai_policy is a JABA journal-specific version (relative to Wiley's publisher-wide version)**: wiley.com/en-us/publish/article/ai-guidelines/ returned 403 Forbidden and JABA forauthors.html returned 402 Payment Required; neither first-hand page could be read directly to confirm whether JABA has added journal-specific AI terms
+- **positioning recent (2024-2026) CFP / special issue**: The search found only the animal behavior special issue CFP of the sister journal Behavior Analysis in Practice, and no ongoing special issue call for JABA itself
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 未找到任何針對 JABA 的討論串，0 條與 JABA 直接相關的一手經驗分享
-- fabiaoji — 搜尋未回傳任何 fabiaoji 上關於 JABA 的討論，0 results
-- 知乎 zhihu — 搜尋結果中出現的 zhihu 連結均與 JABA/應用行為分析期刊投稿經驗無關，0 results
-- Reddit r/AskAcademia — 搜尋未找到任何討論 JABA 投稿/審稿經驗的貼文，0 results
-- SciRev.org — 有 JABA 專屬頁面，但站方確認尚無任何使用者提交審稿時長/桌拒率資料，等同 0 reviews
+- 小木虫 (Muchong) muchong.com — no thread about JABA found, 0 first-hand experiences directly related to JABA
+- fabiaoji — the search returned no discussion about JABA on fabiaoji, 0 results
+- 知乎 (Zhihu) zhihu — the zhihu links appearing in search results were all unrelated to submission experience with JABA/applied behavior analysis journals, 0 results
+- Reddit r/AskAcademia — the search found no post discussing JABA submission/review experience, 0 results
+- SciRev.org — has a page dedicated to JABA, but the site confirms no user has yet submitted review duration/desk rejection rate data, equivalent to 0 reviews
 
 ---
 

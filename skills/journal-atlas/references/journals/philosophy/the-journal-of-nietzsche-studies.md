@@ -211,7 +211,7 @@
 - **preprint.allowed (pre-submission preprinting)**: Only publisher policy on POST-acceptance preprint/postprint deposit was found; no explicit statement on whether authors may post to a preprint server (e.g. PhilPapers, SSRN) before or during peer review was located for PSUP or JNS specifically.
 
 **Cross-language checks performed (mandatory per methodology):**
-- muchong.com (小木蟲): searched '"Journal of Nietzsche Studies" 投稿 审稿 小木蟲' — 0 relevant results; forum has no thread discussing this journal
+- muchong.com (小木蟲): searched '"Journal of Nietzsche Studies" submission review Muchong' (Chinese search terms, translated) — 0 relevant results; forum has no thread discussing this journal
 - zhihu (知乎): searched 'Journal of Nietzsche Studies 知乎 投稿' — 0 relevant results
 - Reddit r/AskAcademia: searched '"Journal of Nietzsche Studies" reddit AskAcademia review' — 0 relevant results
 - SciRev: fetched journal profile directly — 0 submitted reviews, all metrics n/a

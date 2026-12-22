@@ -193,17 +193,17 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** IEEE 出版總則(非本刊專屬):AI 不得列為作者;論文中使用生成式 AI 產生的內容(文字、圖表、程式碼等)須在 acknowledgments 揭露 AI 系統名稱與使用範圍;純文法/編輯用途建議揭露但非強制;審稿人不得將機密稿件輸入公開 AI 平台。未找到 IEEE Pervasive Computing 期刊專屬的 AI 政策頁,適用的是 IEEE 出版部門通則。
+**AI-research finding (policy):** IEEE publication general rules (not specific to the journal): AI must not be listed as an author; content produced with generative AI in a paper (text, figures, code, etc.) must disclose the AI system name and scope of use in the acknowledgments; disclosure for pure grammar/editing use is recommended but not mandatory; reviewers must not input confidential manuscripts into public AI platforms. No AI policy page specific to the journal IEEE Pervasive Computing was found; what applies is the general rules of IEEE's publishing division.
 
-**AI-research finding (positioning — what the journal accepts now):** 雙月刊,五大主題支柱持續徵稿:硬體(嵌入式/節能架構/邊緣運算)、軟體(中介軟體/雲邊系統)、物理互動(感測/情境建模/空間運算)、人本體驗(HCI/行為建模/倫理隱私)、系統與智慧(行動系統/機器學習/即時決策)。跨領域主題(健康、智慧基礎設施、永續、輔助科技)特別受歡迎。近期特刊 CFP 顯示方向持續在擴張:'Embodied Pervasive Computing Systems and Agents'(摘要截止 2026-07-01,全文 2026-07-08,預計刊出 2027 Q2)、'Mobility and Pervasive Computing'(摘要截止 2026-10-01)。
+**AI-research finding (positioning — what the journal accepts now):** Bimonthly, with ongoing calls under five thematic pillars: hardware (embedded/energy-efficient architectures/edge computing), software (middleware/cloud-edge systems), physical interaction (sensing/context modeling/spatial computing), human-centered experience (HCI/behavior modeling/ethics and privacy), systems and intelligence (mobile systems/machine learning/real-time decision making). Cross-domain themes (health, smart infrastructure, sustainability, assistive technology) are especially welcome. Recent special issue CFPs show the direction is still expanding: 'Embodied Pervasive Computing Systems and Agents' (abstract deadline 2026-07-01, full text 2026-07-08, expected publication 2027 Q2), 'Mobility and Pervasive Computing' (abstract deadline 2026-10-01).
 
 **AI-research finding (experiential):** *(not researched)* 
 
 **Sources cited in this pass:**
 - https://ieeexplore.ieee.org/document/10964479 (Call for Articles: Embodied Pervasive Computing Systems and Agents special issue)
 - https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/
-- https://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=3347 (聚合統計頁,未附可查證的單筆使用者評論)
-- https://muchong.com/bbs/journal.php?view=detail&jid=3362 (無具體審稿經歷貼文,僅期刊基本資料)
+- https://letpub.com.cn/index.php?page=journalapp&view=detail&journalid=3347 (aggregate statistics page, with no verifiable individual user comments attached)
+- https://muchong.com/bbs/journal.php?view=detail&jid=3362 (no specific review experience post, only basic journal data)
 - https://scirev.org/journal/ieee-pervasive-computing/ (SciRev: 0 筆評論,所有欄位顯示 n/a)
 - https://www.computer.org/digital-library/magazines/pvc/cfp-pervasive-computing
 

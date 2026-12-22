@@ -210,7 +210,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 (muchong.com): 0 results — no discussion threads found for Philosophers' Imprint submission/review experience
-- 知乎 (zhihu.com): hits only in generic 'philosophy journal directory/resource list' posts (e.g. 国际著名哲学期刊汇编, 有什么好的哲学期刊); no first-hand submission/review accounts found
+- 知乎 (zhihu.com): hits only in generic 'philosophy journal directory/resource list' posts (e.g. 'compilation of internationally renowned philosophy journals', 'what are some good philosophy journals'); no first-hand submission/review accounts found
 - fabiaoji: 0 results returned by search (no indexed content for this English-language niche philosophy journal)
 - Reddit r/AskAcademia: 0 specific threads found; general search returned only the Wikipedia page, no Reddit discussion of review experience with this journal
 

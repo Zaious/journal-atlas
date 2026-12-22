@@ -202,9 +202,9 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 APA 全出版社通用政策(非期刊專屬頁面另訂),要求:AI 不得列為作者;若用於草擬手稿需在 Methods 揭露並引用工具/提示;作者對 AI 產出內容之正確性負全責;不得將機密受試者資料輸入公開 AI 工具。屬「揭露制」而非「禁止制」或「事前核准制」,故評 3/5(中度寬容:允許但要揭露)。JOHP 期刊頁(apa.org/pubs/journals/ocp)僅連結到此通用政策頁,未見期刊專屬加嚴或放寬條款。
+**AI-research finding (policy):** This is APA's publisher-wide policy (no separate journal-specific page), requiring: AI must not be listed as an author; if used to draft a manuscript, the tool/prompts must be disclosed and cited in Methods; authors bear full responsibility for the accuracy of AI-generated content; confidential participant data must not be entered into public AI tools. It is a "disclosure system" rather than a "prohibition system" or a "prior approval system", hence rated 3/5 (moderately lenient: allowed but must be disclosed). The JOHP journal page (apa.org/pubs/journals/ocp) only links to this general policy page; no stricter or looser journal-specific clause was found.
 
-**AI-research finding (positioning — what the journal accepts now):** 無法從公開頁面直接取得 2024-2026 具體文章標題清單(APA PsycNet 目錄頁為 JS 動態載入,WebFetch 抓不到內容;多次搜尋僅取得期刊總覽介紹,未取得逐篇標題)。Aims & Scope 頁明確列出三大範疇:工作組織(organization of work)、個人心理特質(individual psychological attributes)、工作與非工作介面(work-nonwork interface),皆連結至員工健康/安全/福祉。徵稿類型分兩種:標準手稿(上限40頁雙倍行距)與 Research Notes 短文(上限20頁,暱稱'Kevin's Corner')。未查到現行 Special Issue CFP。
+**AI-research finding (positioning — what the journal accepts now):** A specific list of 2024-2026 article titles could not be obtained directly from public pages (the APA PsycNet contents page is loaded dynamically with JS and direct page read cannot capture it; repeated searches returned only general journal introductions, not article-by-article titles). The Aims & Scope page explicitly lists three main areas: organization of work, individual psychological attributes, and work-nonwork interface, all linked to employee health/safety/well-being. There are two submission types: standard manuscripts (limit 40 double-spaced pages) and short Research Notes (limit 20 pages, nicknamed 'Kevin's Corner'). No current Special Issue CFP was found.
 
 **AI-research finding (experiential):** *(not researched)* 
 
@@ -215,20 +215,20 @@
 - https://www.scirev.org/journal/journal-of-occupational-health-psychology/ (n=2 reviews)
 
 **Fields no evidence was found for:**
-- **positioning.accepts_now (逐篇文章標題)**: APA PsycNet 目次頁為動態載入頁面,WebFetch/WebSearch 均無法取得 2024-2026 實際發表文章標題清單,僅能取得期刊層級的 aims & scope 敘述,故 positioning.signal_quality 評為 1(僅有 scope 層級資訊,無實際近期文章佐證)。
-- **positioning.methods_welcome**: 因未能取得逐篇文章標題/摘要,無法歸納出期刊實際偏好的研究方法(量化/質化/縱貫/介入研究等),故留空避免臆測。
-- **experiential.desk_reject_pct**: SciRev 樣本僅2筆評論,未提供整體 desk-reject 比例統計;LetPub 頁面顯示「同領域作者分享投稿經驗:共0條」,即中文審稿經驗資料庫為零筆,查無可用數據。
-- **experiential.acceptance_note**: 無任何一手投稿經驗描述接受/拒稿決策細節(SciRev僅2筆無詳細敘述,LetPub 0筆,知乎/小木虫搜尋未命中具體討論串,Reddit r/AskAcademia 搜尋亦未命中)。
-- **experiential.reviewer_culture**: 未查到任何具體來源描述審稿人文化/風格(無政治傾向或審稿風格的具體一手證據),依規則不可用通用敘事填補,故留空。
-- **experiential.review_time_months (精確化)**: 唯一數字來源(SciRev)僅2筆評論,信度低,已如實標註樣本數,未把其當作穩定期刊常態值使用。
+- **positioning.accepts_now (individual article titles)**: the APA PsycNet table of contents is a dynamically loaded page, and neither direct page read nor web search could obtain a list of titles of articles actually published in 2024-2026; only the journal-level aims & scope description could be obtained, so positioning.signal_quality is rated 1 (scope-level information only, no support from actual recent articles).
+- **positioning.methods_welcome**: because article-by-article titles/abstracts could not be obtained, the research methods the journal actually prefers (quantitative/qualitative/longitudinal/intervention studies, etc.) could not be inferred, so it is left blank to avoid speculation.
+- **experiential.desk_reject_pct**: the SciRev sample has only 2 reviews and provides no overall desk-reject ratio statistic; the LetPub page shows "submission experience shared by authors in the same field: 0 entries", that is, the Chinese review experience database has zero entries and no usable data was found.
+- **experiential.acceptance_note**: no first-hand submission experience describes the details of acceptance/rejection decisions (SciRev has only 2 reviews with no detailed narrative, LetPub 0 entries, Zhihu/Muchong searches matched no specific thread, and a Reddit r/AskAcademia search also matched nothing).
+- **experiential.reviewer_culture**: no specific source describing reviewer culture/style was found (no specific first-hand evidence of political leaning or reviewing style); under this atlas's sourcing rule it must not be filled with generic narrative, so it is left blank.
+- **experiential.review_time_months (made precise)**: the only source of figures (SciRev) has just 2 reviews, so reliability is low; the sample size is noted as it is, and the figure is not used as a stable norm for the journal.
 
 **Cross-language checks performed:**
-- SciRev (scirev.org): 命中,但僅2筆評論 — 已擷取第一輪1.5個月/總處理3.1個月/最新6.6週/滿意度5.0等數字。
-- LetPub (letpub.com.cn，中文審稿經驗庫): 命中期刊頁,但「同領域作者分享投稿經驗:共0條」— 0 results，僅有期刊基本指標(影響因子/分區)無審稿經驗。
-- 小木虫 muchong.com: 搜尋未命中任何該期刊專屬討論串 — 0 results。
-- 知乎 zhihu.com: 搜尋未命中該期刊專屬投稿經驗討論 — 0 results（僅命中期刊介紹類聚合站）。
-- Reddit r/AskAcademia: 搜尋未命中該期刊專屬討論串 — 0 results。
-- fabiaoji/其他中文期刊資訊站 (haofabiao, xueshu.com, iikx.com, tougaozixun.com): 均僅提供影響因子/分區等聚合資訊，無一手審稿經驗敘述。
+- SciRev (scirev.org): matched, but only 2 reviews — retrieved figures such as first round 1.5 months/total handling 3.1 months/latest 6.6 weeks/satisfaction 5.0.
+- LetPub (letpub.com.cn, a Chinese review experience database): matched the journal page, but "submission experience shared by authors in the same field: 0 entries" — 0 results, only basic journal metrics (impact factor/zone ranking) and no review experience.
+- 小木虫 (Muchong) muchong.com: the search matched no thread dedicated to this journal — 0 results.
+- 知乎 (Zhihu) zhihu.com: the search matched no submission experience discussion dedicated to this journal — 0 results (only journal-introduction type aggregator sites were matched).
+- Reddit r/AskAcademia: the search matched no thread dedicated to this journal — 0 results.
+- fabiaoji/other Chinese journal information sites (haofabiao, xueshu.com, iikx.com, tougaozixun.com): all provide only aggregated information such as impact factor/zone ranking, with no first-hand account of review experience.
 
 ---
 

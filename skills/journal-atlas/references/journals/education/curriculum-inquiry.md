@@ -282,7 +282,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): journal page exists, no reviews (https://scirev.org/journal/curriculum-inquiry/).
 - LetPub: not located by search.
-- 小木虫 (muchong) and 知乎 (zhihu): web search "Curriculum Inquiry journal 投稿 审稿 经验 小木虫 OR 知乎 OR reddit review time" returned no muchong or zhihu thread; an aggregator page of metrics came back and was not used.
+- Muchong (小木虫) and Zhihu (知乎): web search "Curriculum Inquiry journal submission review experience Muchong OR Zhihu OR reddit review time" (partly in Chinese) returned no muchong or zhihu thread; an aggregator page of metrics came back and was not used.
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: the same search returned no Reddit thread for this journal. A BERA blog post quoting a 63 per cent desk-rejection rate (https://www.bera.ac.uk/?p=42570) is about a different journal and is not used.
 

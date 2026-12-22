@@ -215,17 +215,17 @@ SciRev quantitative indicators: overall manuscript handling rating 3.8/5 ("Very 
 - https://www.letpub.com.cn/index.php?journalid=11512&page=journalapp&view=detail
 - https://www.sciencedirect.com/journal/acta-psychologica (search snippet)
 - https://www.sciencedirect.com/journal/acta-psychologica/about/call-for-papers (search snippet)
-- https://zhuanlan.zhihu.com/p/671008711 (及知乎搜尋摘要中提及的其他匿名投稿經驗)
+- https://zhuanlan.zhihu.com/p/671008711 (and other anonymous submission experiences mentioned in 知乎 (Zhihu) search summaries)
 
 **Fields deliberately left blank, and why:**
-- **experiential.desk_reject_pct**: SciRev僅4筆評論未提供 desk-reject 比例;中文論壇亦無具體桌拒百分比數字,僅有質性描述(找不到審稿人、部分稿件先要求補方法論再送外審),故留null
-- **cross_language_checked: Reddit r/AskAcademia**: 多次搜尋(含 site:reddit.com)均無 Acta Psychologica 專屬討論串,誠實記錄為0結果而非留空未查
-- **peer_review.type / preprint (期刊專屬頁面驗證)**: ScienceDirect guide-for-authors 頁面與 Sherpa Romeo 期刊頁面本次抓取皆回傳 HTTP 403,僅能以第三方搜尋摘要及集團通則佐證,未能第一手核實期刊獨有條款細節
+- **experiential.desk_reject_pct**: SciRev has only 4 reviews and gives no desk-reject percentage; Chinese forums also have no specific desk rejection percentage, only qualitative descriptions (reviewers hard to find, some manuscripts first asked to add to the methodology before being sent to external review), so left null
+- **cross_language_checked: Reddit r/AskAcademia**: Several searches (including site:reddit.com) found no thread dedicated to Acta Psychologica; honestly recorded as 0 results rather than left blank unchecked
+- **peer_review.type / preprint (verification on journal-specific pages)**: Both the ScienceDirect guide-for-authors page and the Sherpa Romeo journal page returned HTTP 403 in this fetch; support comes only from third-party search summaries and the publisher group's general policy, and the journal's own specific terms could not be verified first-hand
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木蟲 muchong.com — 未搜尋到站內原生討論串(僅其他站點的轉載/聚合結果出現),記為未取得直接一手資料
-- fabiaoji.com 發表記 — 取得多筆具體審稿時長、接受率、編輯評語的一手使用者經驗
-- 知乎 zhihu.com — 取得至少2筆具體投稿時間軸案例(含審稿人難尋、修回接受時程)
+- 小木蟲 (Muchong) muchong.com — no native thread on the site was found (only reposts/aggregated results from other sites appeared); recorded as no direct first-hand material obtained
+- fabiaoji.com 發表記 — obtained several first-hand user accounts with specific review durations, acceptance rates and editor comments
+- 知乎 (Zhihu) zhihu.com — obtained at least 2 specific submission timeline cases (including difficulty finding reviewers and the timing from revision to acceptance)
 - Reddit r/AskAcademia — 0 results,查無相關討論
 
 ---

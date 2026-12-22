@@ -217,23 +217,23 @@
 - https://onlinelibrary.wiley.com/doi/10.1111/jmft.70104
 - https://onlinelibrary.wiley.com/doi/10.1111/jmft.70121
 - https://scirev.org/journal/journal-of-marital-and-family-therapy/ (0 reviews submitted)
-- https://www.xueshu.com/sci/54897/06.html (未查询到审稿周期相关数据，可能是数据未更新)
+- https://www.xueshu.com/sci/54897/06.html (no review time data found, possibly because the data has not been updated)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific)**: 僅查得 Wiley 出版社通用生成式 AI 政策；JMFT 期刊官網作者須知頁面 (onlinelibrary.wiley.com/page/journal/17520606/homepage/forauthors.html) 因工具端 402 錯誤無法直接存取以確認是否有期刊專屬加嚴/放寬條款，故未能標記期刊專屬來源。
-- **preprint (journal-specific exception)**: Wiley 通用政策允許 preprint，但未查得 JMFT 或 AAMFT 是否對此有例外聲明的第一手來源。
-- **experiential.review_time_months**: SciRev 該刊條目 0 筆評論（'No reviews have yet been submitted'）；中文審稿週期彙整站 xueshu.com 明確標示「未查询到审稿周期相关数据」；小木虫/知乎/fabiaoji/Reddit AskAcademia 搜尋均無此刊具體討論串命中。
-- **experiential.desk_reject_pct**: 同上，SciRev 與各中英論壇均無第一手數據。
-- **experiential.acceptance_note**: 無第一手作者經驗分享可查證，僅有期刊官方投稿格式規定（非接受率/經驗描述）。
-- **experiential.reviewer_culture**: 無具體來源支持任何審稿人風格/文化描述，依規則不可臆造，故留空。
+- **ai_policy (journal-specific)**: only Wiley's publisher-wide generative AI policy was found; the author guidelines page on the JMFT journal site (onlinelibrary.wiley.com/page/journal/17520606/homepage/forauthors.html) could not be accessed directly because of a tool-side 402 error, so it could not be confirmed whether there are stricter/looser journal-specific clauses, and no journal-specific source could be marked.
+- **preprint (journal-specific exception)**: Wiley's general policy allows preprints, but no first-hand source was found on whether JMFT or AAMFT states any exception to this.
+- **experiential.review_time_months**: the SciRev entry for this journal has 0 reviews ('No reviews have yet been submitted'); the Chinese review-time compilation site xueshu.com states explicitly that no review time data was found; searches of 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji/Reddit AskAcademia matched no specific thread on this journal.
+- **experiential.desk_reject_pct**: same as above; neither SciRev nor the Chinese and English forums have first-hand data.
+- **experiential.acceptance_note**: no first-hand author experience is available to verify; there are only the journal's official submission format rules (not a description of acceptance rate/experience).
+- **experiential.reviewer_culture**: no specific source supports any description of reviewer style/culture; under this atlas's sourcing rule it must not be invented, so it is left blank.
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org): 該刊 0 筆評論，n/a
-- 小木虫 muchong.com: 搜尋無該刊具體投稿/審稿討論串命中
-- 知乎 zhihu: 搜尋無該刊審稿經驗討論命中，僅期刊基本資料頁
+- 小木虫 (Muchong) muchong.com: the search matched no specific submission/review thread for this journal
+- 知乎 (Zhihu) zhihu: the search matched no discussion of review experience for this journal, only basic journal information pages
 - fabiaoji: 搜尋無結果
 - Reddit r/AskAcademia: 搜尋無結果
-- xueshu.com (中文 SCI 期刊資料站): 明確標示「未查询到审稿周期相关数据，可能是数据未更新」
+- xueshu.com (a Chinese SCI journal data site): states explicitly that "no review time data was found, possibly because the data has not been updated"
 
 ---
 

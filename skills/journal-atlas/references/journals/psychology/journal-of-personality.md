@@ -202,7 +202,7 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 未找到 Journal of Personality 專屬 AI 政策頁（作者指南頁 onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html 回傳 HTTP 402，無法直接讀取），故採用 Wiley 出版社通用 Generative AI Policy（2023-09）作為適用推定：允許使用生成式 AI 輔助文字潤飾、結構調整、構思與文獻檢索，但（1）AI/LLM 不得列為作者或共同作者，（2）實質性使用須在 Methods 或 Acknowledgements 中透明揭露工具名稱、版本/存取日期與用途，基礎文字校對可豁免揭露。因未能確認期刊是否有加嚴或加寬之特別條款，leniency 評分基於出版社層級政策，非期刊獨有證據。
+**AI-research finding (policy):** No AI policy page specific to Journal of Personality was found (the author guidelines page onlinelibrary.wiley.com/page/journal/14676494/homepage/forauthors.html returned HTTP 402 and could not be read directly), so Wiley's publisher-wide Generative AI Policy (2023-09) is presumed to apply: generative AI is allowed to assist with text polishing, restructuring, ideation and literature search, but (1) AI/LLMs must not be listed as authors or co-authors, (2) substantive use must be transparently disclosed in Methods or Acknowledgements with tool name, version/access date and purpose, and basic proofreading is exempt from disclosure. Because it could not be confirmed whether the journal has stricter or looser special clauses, the leniency score is based on the publisher-level policy, not evidence unique to the journal.
 
 **AI-research finding (positioning — what the journal accepts now):** *(not researched)*
 
@@ -214,16 +214,16 @@
 - https://scirev.org/journal/journal-of-personality/
 
 **Fields no evidence was found for:**
-- **positioning.accepts_now / methods_welcome / framing_required**: 無法讀取 Wiley 官方 Aims & Scope 頁（onlinelibrary.wiley.com/journal/14676494 回傳 HTTP 402 付費牆），也未找到 2024-2026 具體文章標題清單或可驗證的近期特刊 CFP（搜尋僅命中同名但不同刊物 Journal of Personality Assessment 的特刊，需排除避免混淆）。缺乏第一手選題證據，故留空。
-- **experiential.desk_reject_pct**: SciRev 頁面該欄位標示為 n/a，無其他公開數據來源。
-- **experiential.acceptance_note**: SciRev 僅顯示單筆最新結果為 Rejected，樣本過小不足以歸納 acceptance_note，且未找到小木虫/知乎/Reddit r/AskAcademia 上任何提及本刊的一手投稿經驗帖。
-- **experiential.reviewer_culture**: 無任何論壇（中文或英文）針對本刊審稿人風格的具體一手討論，僅有 SciRev 的量化評分（審稿報告品質 4.0/5.0、整體處理 3.5/5.0、意見苛刻度 3.0/5.0）而無敘事內容可轉述，為避免生成一般化敘事故留空。
-- **ai_policy (journal-specific page)**: 期刊自身 Author Guidelines 頁（含是否有比 Wiley 通用政策更嚴格的特別條款）因 402 付費牆無法讀取，僅能用出版社通用政策代補，已在 ai_policy.summary 中註明此為推定而非期刊自身頁面證據。
+- **positioning.accepts_now / methods_welcome / framing_required**: the official Wiley Aims & Scope page could not be read (onlinelibrary.wiley.com/journal/14676494 returned an HTTP 402 paywall), and no list of specific 2024-2026 article titles or verifiable recent special-issue CFP was found either (searches matched only a special issue of Journal of Personality Assessment, a similarly named but different journal, which had to be excluded to avoid confusion). First-hand evidence on topic selection is lacking, so it is left blank.
+- **experiential.desk_reject_pct**: this field is marked n/a on the SciRev page, and there is no other public data source.
+- **experiential.acceptance_note**: SciRev shows only that the single latest outcome was Rejected, a sample too small to derive an acceptance_note, and no first-hand submission experience post mentioning this journal was found on 小木虫 (Muchong)/知乎 (Zhihu)/Reddit r/AskAcademia.
+- **experiential.reviewer_culture**: no forum (Chinese or English) has specific first-hand discussion of this journal's reviewer style; there are only SciRev's quantitative scores (review report quality 4.0/5.0, overall handling 3.5/5.0, comment harshness 3.0/5.0) and no narrative content to relay, so it is left blank to avoid generating generic narrative.
+- **ai_policy (journal-specific page)**: the journal's own Author Guidelines page (including whether there are special clauses stricter than Wiley's general policy) could not be read because of the 402 paywall, so only the publisher-wide policy could be used in its place; ai_policy.summary notes that this is a presumption rather than evidence from the journal's own page.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com：搜尋「Journal of Personality」「0022-3506」「审稿周期」等關鍵詞，0 筆該刊專屬討論結果（僅命中論壇分類頁與無關帖）
-- 知乎 zhihu：與小木虫合併搜尋，0 筆該刊專屬結果
-- fabiaoji：未搜到任何專屬結果（搜尋引擎未返回該站命中）
+- 小木虫 (Muchong) muchong.com: searched keywords such as "Journal of Personality", "0022-3506", "review time" (in Chinese), 0 discussion results specific to this journal (only forum category pages and unrelated posts were matched)
+- 知乎 (Zhihu) zhihu: searched together with Muchong, 0 results specific to this journal
+- fabiaoji: no dedicated result was found (the search engine returned no match from this site)
 - Reddit r/AskAcademia：site:reddit.com 搜尋 "Journal of Personality" review desk reject 返回 0 筆結果
 
 ---

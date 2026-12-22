@@ -207,24 +207,24 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://link.springer.com/article/10.1007/s10329-024-01179-9 (2024 所有權移交公告,經 WebSearch 標題確認,未讀全文)
-- https://link.springer.com/journal/10329/aims-and-scope (內容經 WebSearch 摘要取得,非直接 WebFetch 全文,因 idp.springer.com 登入牆)
+- https://link.springer.com/article/10.1007/s10329-024-01179-9 (2024 announcement of ownership transfer, confirmed by title via web search, full text not read)
+- https://link.springer.com/journal/10329/aims-and-scope (content obtained via web search summary, not a direct direct page read of the full text, because of the idp.springer.com login wall)
 - https://scirev.org/journal/primates/ — 直接 WebFetch 確認:review time 'n/a'、'No reviews have yet been submitted for this journal'、desk-reject 'n/a'、acceptance rate 'n/a'
 - https://www.springernature.com/gp/policies/editorial-policies (Springer Nature group-wide AI policy; journal-specific submission-guidelines page for Primates could not be fetched directly due to idp.springer.com auth-wall redirect — confirmed only via search snippet referencing it)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: link.springer.com/journal/10329/submission-guidelines 兩次 WebFetch 均被 303 重導向至 idp.springer.com 登入牆,無法直接讀取原文確認 single-blind 或 double-blind;僅能引用 WebSearch 摘要片段,未見期刊明確聲明。
-- **experiential.review_time_months**: SciRev 該期刊頁面明確顯示 0 筆審稿人回報(n/a),無任何第一手審稿週期資料。
+- **peer_review.type**: two direct page read attempts on link.springer.com/journal/10329/submission-guidelines were both 303-redirected to the idp.springer.com login wall, so the original text could not be read directly to confirm single-blind or double-blind; only web search summary snippets could be cited, and no explicit statement by the journal was seen.
+- **experiential.review_time_months**: the SciRev page for this journal clearly shows 0 reviewer reports (n/a), with no first-hand review time data.
 - **experiential.desk_reject_pct**: SciRev 同上,0 筆資料,無 desk-reject 統計。
-- **experiential.acceptance_note**: SciRev 無資料;WebSearch 於小木虫(muchong.com)以 site: 限定搜尋 Primates/灵长类 期刊點評,查無任何討論串(返回結果全為無關的靈長類生物學論文);知乎搜尋 Primates 投稿/灵长类学 也僅返回其他期刊(如 International Journal of Primatology、American Journal of Primatology)的整理文章,未見针对 Primates(0032-8332)本刊的討論;Reddit AskAcademia 搜尋亦未命中相關討論串。
-- **experiential.reviewer_culture**: 跨語言查核(小木虫、知乎、Reddit AskAcademia)均未找到任何針對本刊審稿人文化/風格的第一手描述,故不編造敘事,留空。
-- **positioning.framing_required**: 未搜得 2024-2026 年任何具體特刊 CFP 或編輯部聲明的期刊定位收緊/放寬訊號,僅有治理權移交公告,關聯性不明確,故此欄位資訊薄弱。
+- **experiential.acceptance_note**: no data on SciRev; a web search on 小木虫 (Muchong) (muchong.com), restricted with site: to reviews of the journal Primates/灵长类 (primates), found no thread (all results returned were unrelated primate biology papers); a Zhihu search for Primates submission/primatology (in Chinese) likewise returned only compilation articles on other journals (such as International Journal of Primatology, American Journal of Primatology), with no discussion of Primates (0032-8332) itself; a Reddit AskAcademia search also matched no relevant thread.
+- **experiential.reviewer_culture**: cross-language checks (小木虫 (Muchong), 知乎 (Zhihu), Reddit AskAcademia) found no first-hand description of this journal's reviewer culture/style, so no narrative is invented and it is left blank.
+- **positioning.framing_required**: no specific 2024-2026 special issue CFP or editorial office statement signaling a tightening/loosening of the journal's positioning was found; there is only the governance transfer announcement, whose relevance is unclear, so the information in this field is thin.
 
 **Cross-language checks performed (mandatory per methodology):**
-- muchong.com(小木虫) — site: 限定搜尋 'Primates 灵长类 期刊点评' 及一般搜尋 'Primates journal 小木虫 投稿 审稿 灵长类':0 筆針對本刊(ISSN 0032-8332)的討論串,僅返回不相關的靈長類生物學論文或其他期刊(如 American Journal of Primatology、International Journal of Primatology)的資訊整理文章。
-- zhihu.com(知乎) — 搜尋 'Primates 期刊 投稿 灵长类学':0 筆針對本刊的第一手投稿/審稿經驗,結果均為其他期刊(International/American Journal of Primatology)彙整文,或不相關領域(昆蟲學、家禽科學等)SCI期刊清單文章。
-- reddit.com r/AskAcademia — 搜尋 'reddit AskAcademia Primates journal Japan Monkey Centre review':0 筆討論串命中,結果均為 Japan Monkey Centre 動物園/博物館的 Tripadvisor 評論及期刊官方公告,非 Reddit 論壇內容。
-- scirev.org — 直接 WebFetch 該刊頁面:確認 0 筆審稿人回報資料,所有指標顯示 'n/a'。
+- muchong.com (小木虫) — a site:-restricted search for 'Primates primates journal review' and a general search for 'Primates journal Muchong submission review primates' (in Chinese): 0 threads about this journal (ISSN 0032-8332), returning only unrelated primate biology papers or information compilation articles on other journals (such as American Journal of Primatology, International Journal of Primatology).
+- zhihu.com (知乎) — searching 'Primates journal submission primatology' (in Chinese): 0 first-hand submission/review experiences for this journal; the results were all compilation articles on other journals (International/American Journal of Primatology) or SCI journal list articles in unrelated fields (entomology, poultry science, etc.).
+- reddit.com r/AskAcademia — searching 'reddit AskAcademia Primates journal Japan Monkey Centre review': 0 threads matched; the results were all Tripadvisor reviews of the Japan Monkey Centre zoo/museum and official journal announcements, not Reddit forum content.
+- scirev.org — direct direct page read of the journal's page: confirmed 0 reviewer report data, all metrics showing 'n/a'.
 
 ---
 

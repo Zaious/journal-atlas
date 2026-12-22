@@ -267,7 +267,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev: 4 reviews; immediate-rejection time 31 days; every other review field n/a (January 2026 data).
 - LetPub: n=10 reviews, average peer review "Ordinary, 3-6 Week(s)", competitiveness label "Easy"; no comment text shown, and how the label is derived is not stated.
-- 小木虫 (muchong) and 知乎: search "Computers & Education 投稿 审稿周期 经验 小木虫 知乎" returned 0 posts about this journal; X-MOL shows no user-reported review time.
+- Muchong (小木虫) and Zhihu (知乎): search "Computers & Education submission review time experience Muchong Zhihu" (partly in Chinese) returned 0 posts about this journal; X-MOL shows no user-reported review time.
 - fabiaoji: not reached by the search; 0 results.
 - Reddit: no relevant thread was surfaced by the searches run (0 results).
 

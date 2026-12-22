@@ -285,7 +285,7 @@
 **Cross-language and experiential checks performed:**
 - SciRev: https://scirev.org/reviews/new-media-and-society/ shows 7 entries (6 with outcomes, 1 withdrawn), retrieved 2026-11-23; numbers above.
 - LetPub: no entry for this journal was reached in the searches run; 0.
-- 小木虫 (muchong), 知乎 and 发表记 (fabiaoji): one combined Chinese-language search with the journal name, 投稿, 审稿周期 and 经验 (retrieved 2026-11-23) returned 0 posts with submitter experience; only publisher pages and database listings appeared, one of which said no review-cycle data was found.
+- Muchong (小木虫), Zhihu (知乎) and Fabiaoji (发表记): one combined Chinese-language search with the journal name, submission, review time and experience (retrieved 2026-11-23) returned 0 posts with submitter experience; only publisher pages and database listings appeared, one of which said no review-cycle data was found.
 - LetPub and Reddit: a combined search for submission, review-time and desk-reject experience returned 0 relevant threads or LetPub entries for this journal.
 - Secondary, unverified (search-engine summary only, not counted as evidence): the journal's own page was reported to warn of slower turnaround while new Editors-in-Chief are onboarded. The editor named in this entry comes from a board page of archive 2025-06-30 and may be out of date; the live page returned HTTP 403 (https://journals.sagepub.com/home/nms).
 

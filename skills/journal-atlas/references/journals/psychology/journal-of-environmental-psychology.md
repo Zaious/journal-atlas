@@ -200,11 +200,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 遵循 Elsevier 集團通用 GenAI 政策(非期刊專屬頁面):寫作準備階段可用 AI/AI輔助工具(文獻整理、語言潤飾等),但投稿時須揭露使用情況;圖像/artwork 禁止用生成式AI創作或修改,除非AI本身是研究方法的一部分且須在方法段落詳述模型名稱/版本/廠商。未見 JEP 專屬(與集團政策不同)之加嚴或放寬條款。
+**AI-research finding (policy):** Follows the Elsevier group's general GenAI policy (not a journal-specific page): AI/AI-assisted tools may be used in the writing preparation stage (literature organization, language polishing, etc.), but use must be disclosed at submission; generative AI may not be used to create or alter images/artwork, unless the AI is itself part of the research method, in which case the model name/version/vendor must be detailed in the methods section. No tightened or loosened terms specific to JEP (differing from group policy) were seen.
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2024-2026)徵稿與期刊範疇顯示 JEP 目前積極徵求:建成環境與健康行為的自然實驗(natural experiments)、氣候變遷調適心理學(psychology of climate change adaptation)、特定族群/時期的家庭環境心理學(home environment for specific populations and times)等主題的實證研究。期刊長期範疇涵蓋人與建成/社會/自然/虛擬環境的心理互動:場所依附/認同、環境風險感知、親環境行為理論、永續與氣候心理、空間認知與尋路、擁擠/隱私/領域性等社會空間使用議題,聚焦個體與小群體層次分析。
+**AI-research finding (positioning — what the journal accepts now):** Recent (2024-2026) calls and the journal scope show JEP is currently actively soliciting empirical research on themes such as natural experiments on the built environment and health behavior, psychology of climate change adaptation, and home environment for specific populations and times. The journal's long-term scope covers psychological interaction between people and built/social/natural/virtual environments: place attachment/identity, environmental risk perception, pro-environmental behavior theory, sustainability and climate psychology, spatial cognition and wayfinding, social space use issues such as crowding/privacy/territoriality, focusing on analysis at the individual and small group level.
 
-**AI-research finding (experiential):** SciRev 上最新一筆審稿結果為「立即拒稿」，投稿人對處理流程評價 4.0/5(「Very good process」)，但整體接受/拒絕比例欄位皆為 n/a(樣本量僅 2 則，不具統計意義)。 SciRev 樣本顯示審稿意見「困難度」評為 5.0/5.0(極嚴格)，審稿報告品質評 4.0/5.0；但此僅基於單一評論者，不足以推論全期刊審稿文化。知乎與 Reddit r/AskAcademia 均未搜得任何針對本刊的實質討論串。
+**AI-research finding (experiential):** The latest review outcome on SciRev is "immediate rejection", with the submitter rating the handling process 4.0/5 ("Very good process"), but the overall acceptance/rejection proportion fields are all n/a (sample only 2 reviews, not statistically meaningful). The SciRev sample shows review comment "difficulty" rated 5.0/5.0 (extremely strict) and review report quality 4.0/5.0; but this is based on a single reviewer only and is not enough to infer the review culture of the whole journal. Neither 知乎 (Zhihu) nor Reddit r/AskAcademia turned up any substantive thread on this journal.
 
 **Sources cited in this pass:**
 - https://en.wikipedia.org/wiki/Journal_of_Environmental_Psychology
@@ -215,16 +215,16 @@
 - https://www.sciencedirect.com/journal/journal-of-environmental-psychology/special-issues
 
 **Fields no evidence was found for:**
-- **ai_policy.gate**: Elsevier集團政策要求揭露AI使用但未明訂「禁止/需editor批准/自由使用」的明確gate等級,故標記為conditional並將signal_quality壓低,無法確認JEP是否有超出集團標準的專屬規定
-- **experiential.desk_reject_pct**: SciRev該刊評論僅2則，接受/拒絕百分比欄位原始頁面即顯示 n/a，無其他公開來源(小木虫/知乎/Reddit)提供可引用的具體拒稿率數字
-- **experiential.reviewer_culture**: 唯一數據來源為SciRev單一評論者的主觀評分(difficulty 5.0/5.0)，跨語言來源(小木虫/知乎/Reddit)均未搜得可獨立佐證或補充的第一手審稿文化描述，故此欄位信心低
-- **peer_review.source_url policy detail beyond guide-for-authors**: Guide for authors原始頁面WebFetch回傳403,審稿類型資訊改由WebSearch聚合摘要取得，未能直接核對逐字原文，建議之後有機會時人工核實
+- **ai_policy.gate**: Elsevier group policy requires disclosure of AI use but does not set an explicit gate level of 'prohibited/editor approval needed/free use', so it is marked conditional with signal_quality pushed low, and whether JEP has specific rules beyond the group standard could not be confirmed
+- **experiential.desk_reject_pct**: SciRev has only 2 reviews of the journal, the acceptance/rejection percentage fields show n/a on the original page itself, and no other public source (小木虫 (Muchong)/知乎 (Zhihu)/Reddit) provides a citable specific rejection rate figure
+- **experiential.reviewer_culture**: The only data source is one SciRev reviewer's subjective score (difficulty 5.0/5.0); cross-language sources (小木虫 (Muchong)/知乎 (Zhihu)/Reddit) turned up no first-hand description of review culture that could independently support or supplement it, so confidence in this field is low
+- **peer_review.source_url policy detail beyond guide-for-authors**: direct page read of the original Guide for authors page returned 403, so review type information was obtained from web search-aggregated summaries instead, and the verbatim original could not be checked directly; manual verification when there is a chance is recommended
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 未直接抓到原始討論串,經WebSearch聚合摘要顯示零星貼文提及 1-2 天 desk reject 與數月審查案例並存,未取得可引用之逐字內容或URL
-- fabiaoji.com: 搜尋命中期刊介紹頁 (https://www.fabiaoji.com/periodicalDetail?id=8130e6ed90da4b8f817fd973c3bccbdc) 但WebSearch摘要未回傳審稿經驗數據,0 條具體經驗分享
-- 知乎 zhihu: 0 results — 搜尋未命中任何針對本刊審稿週期/拒稿的知乎討論
-- Reddit r/AskAcademia: 0 results — 未搜得任何針對本刊的討論串
+- 小木虫 (Muchong) muchong.com: the original thread was not fetched directly; web search-aggregated summaries show scattered posts mentioning both desk rejects in 1-2 days and review cases lasting several months, and no citable verbatim content or URL was obtained
+- fabiaoji.com: the search matched a journal introduction page (https://www.fabiaoji.com/periodicalDetail?id=8130e6ed90da4b8f817fd973c3bccbdc) but the web search summary returned no review experience data, 0 specific experiences shared
+- 知乎 (Zhihu) zhihu: 0 results — the search matched no Zhihu discussion of this journal's review time/rejection
+- Reddit r/AskAcademia: 0 results — no thread on this journal turned up
 
 ---
 

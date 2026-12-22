@@ -203,16 +203,16 @@
 - https://www.pjip.org/journal/1000008/analysis
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.gate/leniency**: Analysis 期刊自己的 General Instructions 頁面未提及 AI 政策,只能引用 OUP 出版社層級的通用政策,非期刊專屬確認,故 signal_quality 降為 2。
-- **preprint.allowed**: 期刊頁面提及有獨立 Self-Archiving Policy 頁面連結,但實際抓取未取得該頁具體條文(preprint 各版本是否允許、embargo 期限等),故留白。
-- **experiential.reviewer_culture**: 無任何具體、可歸屬來源的評審文化敘述(SciRev 幾乎無評論、Reddit r/AskAcademia 及中文論壇 小木虫/知乎 均查無此期刊相關討論),故不編造敘事,留 null。
-- **cross_language: 小木虫/知乎**: 此為純英文分析哲學期刊,中文學術社群幾乎不投稿此類期刊,搜尋後確認 0 筆相關討論結果,誠實記錄而非略過。
-- **experiential.acceptance rate (numeric %)**: 多筆搜尋摘要聲稱「8%」的整體接受率,但直接抓取 Daily Nous 及 PJIP/Weisberg 原始頁面均無法核實此確切數字(僅確認 desk-reject 31% 及初審天數統計來自 PJIP),為避免引用未經來源直接核實的數字,予以捨棄不寫入 acceptance_note 的量化部分。
+- **ai_policy.gate/leniency**: The journal Analysis's own General Instructions page does not mention an AI policy; only OUP's publisher-wide policy can be cited, with no journal-specific confirmation, so signal_quality is lowered to 2.
+- **preprint.allowed**: The journal page mentions a link to a separate Self-Archiving Policy page, but the actual fetch did not obtain that page's specific terms (whether each preprint version is allowed, embargo period, etc.), so it is left blank.
+- **experiential.reviewer_culture**: There is no specific, attributable account of review culture (SciRev has almost no reviews, and no discussion of this journal was found on Reddit r/AskAcademia or the Chinese forums 小木虫 (Muchong)/知乎 (Zhihu)), so no narrative is invented and it is left null.
+- **cross_language: 小木虫/知乎 (Muchong/Zhihu)**: This is an English-only analytic philosophy journal; the Chinese academic community rarely submits to journals of this kind, and searching confirmed 0 related discussion results, which is recorded honestly rather than skipped.
+- **experiential.acceptance rate (numeric %)**: Several search summaries claim an overall acceptance rate of "8%", but direct fetches of the original Daily Nous and PJIP/Weisberg pages could not verify this exact figure (only the 31% desk-reject and the first-round review day statistics were confirmed as coming from PJIP); to avoid citing a figure not directly verified against its source, it is discarded and not written into the quantitative part of acceptance_note.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 0 相關結果(搜尋「Analysis 期刊 哲学 投稿」「Analysis 牛津 投稿 哲学 拒稿」均無此刊專屬討論,僅返回論壇首頁/通用板塊)
-- 知乎 zhihu.com — 0 相關結果(同上關鍵字搜尋,僅返回知乎平台介紹或無關文章)
-- Reddit r/AskAcademia — 0 直接結果(多組關鍵字搜尋「Analysis journal philosophy desk reject/review time」均未返回 Reddit 討論串,可能因该刊為小眾純哲學期刊,英文論壇討論也稀少;找到的英文一手/半一手資料改為 The Brains Blog 與 SciRev)
+- 小木虫 (Muchong, muchong.com) — 0 relevant results (searches for "Analysis journal philosophy submission" and "Analysis Oxford submission philosophy rejection" (Chinese terms in these searches translated) showed no discussion specific to this journal, only the forum home page / general boards)
+- 知乎 (Zhihu, zhihu.com) — 0 relevant results (the same keyword searches returned only introductions to the Zhihu platform or unrelated articles)
+- Reddit r/AskAcademia — 0 direct results (several keyword searches for "Analysis journal philosophy desk reject/review time" returned no Reddit thread, possibly because this is a niche pure-philosophy journal with little discussion on English forums either; the English first-hand/semi-first-hand material found was instead from The Brains Blog and SciRev)
 
 ---
 

@@ -193,24 +193,24 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://philpapers.org/ (2025年線上文章題目,經 WebSearch 檢索得到單一篇例證,未能直接瀏覽完整 2024-2026 目錄)
-- https://www.pdcnet.org/ipq/International-Philosophical-Quarterly (經 WebFetch 摘要,原頁 403 直連失敗,以搜尋引擎快照文字為據)
+- https://philpapers.org/ (titles of 2025 online articles, a single example obtained through web search; the full 2024-2026 contents could not be browsed directly)
+- https://www.pdcnet.org/ipq/International-Philosophical-Quarterly (to a direct page read summary; direct access to the original page failed with 403, so the search engine snapshot text is relied on)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5 / gate / summary**: PDC/IPQ 未查得公開 AI 政策頁面;pdcnet.org 對自動抓取回傳 403,一般搜尋亦未命中任何具體聲明。
-- **peer_review.type**: 維基百科等二手來源僅稱『peer-reviewed』,未指明 single-blind/double-blind/open;PDC 官方 Submission Guidelines 頁面因 403 無法直接核實審稿制度細節。
-- **preprint.allowed**: 查無 IPQ 或 PDC 對 preprint(如 PhilPapers/PhilArchive 預印本)政策的公開聲明。
-- **experiential.review_time_months**: SciRev 未收錄 International Philosophical Quarterly 的評論(僅有同名但不同刊的 Oxford 'Philosophical Quarterly' 資料,兩者需嚴格區分,未混用)。Daily Nous 'Notably Good Experiences' 與 Philosophers' Cocoon 'quick turnaround' 兩篇熱門哲學期刊審稿經驗文皆未提及 IPQ。
-- **experiential.desk_reject_pct**: 同上,無任何第一手或論壇數據來源。
+- **ai_policy.leniency_1_5 / gate / summary**: No public AI policy page was found for PDC/IPQ; pdcnet.org returned 403 to automated fetching, and a general search also matched no specific statement.
+- **peer_review.type**: Second-hand sources such as Wikipedia say only 'peer-reviewed', without specifying single-blind/double-blind/open; the official PDC Submission Guidelines page could not be checked directly for review system details because of 403.
+- **preprint.allowed**: No public statement by IPQ or PDC on a preprint policy (such as PhilPapers/PhilArchive preprints) was found.
+- **experiential.review_time_months**: SciRev has no reviews of International Philosophical Quarterly (only data for Oxford's 'Philosophical Quarterly', a different journal with a similar name; the two must be strictly distinguished and were not mixed). Neither of two popular posts on philosophy journal review experience, Daily Nous 'Notably Good Experiences' and Philosophers' Cocoon 'quick turnaround', mentions IPQ.
+- **experiential.desk_reject_pct**: As above, there is no first-hand or forum data source.
 - **experiential.acceptance_note**: 同上。
-- **experiential.reviewer_culture**: 小木虫、知乎、Reddit r/AskAcademia 均搜尋不到任何提及 IPQ 的具體討論串(非泛用搜尋結果誤配到其他期刊)。
+- **experiential.reviewer_culture**: Searches of 小木虫 (Muchong), 知乎 (Zhihu), and Reddit r/AskAcademia found no specific thread mentioning IPQ (not a matter of generic search results being mismatched to other journals).
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 0 results(搜尋僅命中站台首頁與無關討論串,未見任何 IPQ 專屬討論)
-- 知乎 zhihu.com — 0 results(僅命中『小木虫』話題頁本身,無 IPQ 相關內容)
-- Reddit r/AskAcademia — 0 results(搜尋僅返回其他期刊如 The Philosophical Quarterly 的內容,IPQ 本身無討論)
-- SciRev scirev.org — 0 results for International Philosophical Quarterly(僅有同名相似但不同的 Oxford Philosophical Quarterly 頁面,兩刊嚴格區分,未採用)
-- fabiaoji — 未查得任何命中結果(搜尋工具未返回該站相關內容)
+- 小木虫 (Muchong, muchong.com) — 0 results (the search matched only the site's home page and unrelated threads; no IPQ-specific discussion was seen)
+- 知乎 (Zhihu, zhihu.com) — 0 results (only the '小木虫' (Muchong) topic page itself was matched, with no IPQ-related content)
+- Reddit r/AskAcademia — 0 results (the search returned only content on other journals such as The Philosophical Quarterly; no discussion of IPQ itself)
+- SciRev scirev.org — 0 results for International Philosophical Quarterly (there is only the page for Oxford's Philosophical Quarterly, similarly named but different; the two journals are strictly distinguished and it was not used)
+- fabiaoji — no hits were found (the search tool returned no related content from that site)
 
 ---
 

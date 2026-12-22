@@ -237,9 +237,9 @@ Counts are title-or-abstract keyword matches over the 633 journal articles with 
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
-**AI-research finding (policy):** 此為 Sage 出版社通用 AI 政策（非 Qualitative Inquiry 專屬頁面，未找到該刊獨立 AI 政策頁）。不需事前許可；區分 assistive AI（潤飾語言/文法，免揭露）與 generative AI（產生內容影響方法論、分析、結果或結論，須在投稿時揭露供編輯評估，並在正文引用+列入參考文獻）。允許的 generative 用途包括文獻回顧輔助、材料翻譯、程式碼生成、資料視覺化、示意圖、程式除錯、參考文獻整理，但作者須核實準確性、以原始來源為主要引用對象、AI 不得列名作者。未揭露的不當使用可能依 COPE 指引觸發調查甚至撤稿。
+**AI-research finding (policy):** This is Sage's publisher-wide AI policy (not a page specific to Qualitative Inquiry; no separate AI policy page of the journal was found). No prior permission is needed; it distinguishes assistive AI (polishing language/grammar, exempt from disclosure) from generative AI (producing content that affects methodology, analysis, results or conclusions, which must be disclosed at submission for editorial assessment, cited in the body text and listed in the references). Permitted generative uses include literature review assistance, translation of materials, code generation, data visualization, diagrams, code debugging and reference organization, but authors must verify accuracy and cite original sources primarily, and AI must not be listed as an author. Undisclosed improper use may, under COPE guidance, trigger an investigation or even retraction.
 
-**AI-research finding (positioning — what the journal accepts now):** 跨學科質性方法論論壇，聚焦方法論本身而非僅使用質性方法的研究內容/結果。近年主題涵蓋 ethnography、autoethnography、Indigenous methodologies、arts as research、reflexive thematic analysis、participatory action research，以及 postmodern、poststructural、new materialist、post-qualitative 相關的跨學科辯論。強調方法論發展本身，而非「僅是用了某個質性技巧來做研究」的論文。
+**AI-research finding (positioning — what the journal accepts now):** An interdisciplinary qualitative methodology forum, focusing on methodology itself rather than only the research content/results of studies that use qualitative methods. Topics in recent years cover ethnography, autoethnography, Indigenous methodologies, arts as research, reflexive thematic analysis, participatory action research, and interdisciplinary debates related to postmodern, poststructural, new materialist and post-qualitative work. It emphasizes methodological development itself, rather than papers that "merely used some qualitative technique to do research".
 
 **AI-research finding (experiential):** *(not researched)* 
 
@@ -249,17 +249,17 @@ Counts are title-or-abstract keyword matches over the 633 journal articles with 
 - https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy
 
 **Fields no evidence was found for:**
-- **review_time_months**: SciRev 該刊頁面顯示「No reviews have yet been submitted」；小木虫/xueshu.com/wdcsci 中文投稿經驗頁面明確寫出「未查询到审稿周期相关数据」；未搜尋到 Reddit r/AskAcademia 或知乎上的具體討論串。
-- **desk_reject_pct**: 同上，SciRev 無數據，中英文論壇皆無具體數字。
-- **acceptance_note**: 未找到任何一手投稿者對接受/拒絕流程的具體敘述（僅有二手期刊資訊聚合站的制式排版介紹）。
-- **reviewer_culture**: 無任何具體論壇貼文描述審稿人風格或文化，拒絕臆造通用敘述。
-- **preprint.allowed (journal-specific confirmation)**: WebFetch 無法擷取 journals.sagepub.com/author-instructions/QIX 的實際內文（僅回傳導覽列/頁首頁尾），故僅能以 Sage 集團層級政策代替，未能確認 QIX 是否有例外條款。
+- **review_time_months**: the SciRev page for this journal shows "No reviews have yet been submitted"; Chinese submission experience pages on 小木虫 (Muchong)/xueshu.com/wdcsci state explicitly that no review time data was found; no specific thread on Reddit r/AskAcademia or 知乎 (Zhihu) was found.
+- **desk_reject_pct**: same as above, SciRev has no data, and neither Chinese nor English forums have a specific figure.
+- **acceptance_note**: no specific first-hand account from any submitter of the acceptance/rejection process was found (only boilerplate-layout introductions from second-hand journal information aggregators).
+- **reviewer_culture**: no specific forum post describes reviewer style or culture; inventing a generic narrative is declined.
+- **preprint.allowed (journal-specific confirmation)**: direct page read could not retrieve the actual text of journals.sagepub.com/author-instructions/QIX (it returned only the navigation bar/header and footer), so only the Sage group-level policy could be substituted, and it could not be confirmed whether QIX has exception clauses.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 搜尋「Qualitative Inquiry 期刊 投稿 审稿 小木虫」僅返回論壇分類頁與第三方聚合站連結，未找到具體討論串內容
-- xueshu.com（学术之家）— 有一頁專門問「审稿周期是多久」，內文明說「未查询到审稿周期相关数据，可能是数据未更新」（0 具體結果）
-- wdcsci.com — 有專頁列出「审稿周期/时间」欄位但存取遭 403 Forbidden，無法確認是否含實質數字
-- 知乎 zhihu.com — 搜尋「Qualitative Inquiry 期刊 知乎 投稿经验」僅返回泛用 SSCI 投稿經驗文章與期刊清單分類文，未見針對本刊的具體投稿心得（0 具體結果）
+- 小木虫 (Muchong) muchong.com — searching "Qualitative Inquiry journal submission review Muchong" (in Chinese) returned only forum category pages and third-party aggregator links, with no specific thread content found
+- xueshu.com (学术之家) — there is a page specifically asking "how long is the review cycle", whose text states clearly that "no review time data was found, possibly because the data has not been updated" (0 specific results)
+- wdcsci.com — there is a dedicated page listing a "review cycle/time" field, but access got 403 Forbidden, so it could not be confirmed whether it contains substantive figures
+- 知乎 (Zhihu) zhihu.com — searching "Qualitative Inquiry journal Zhihu submission experience" (in Chinese) returned only generic SSCI submission experience articles and journal list/category articles, with no specific submission account about this journal (0 specific results)
 - Reddit r/AskAcademia — 搜尋「Qualitative Inquiry journal reddit AskAcademia review experience desk reject」無任何結果（0 results）
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)

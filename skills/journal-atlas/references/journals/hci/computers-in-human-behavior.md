@@ -263,11 +263,11 @@ Counts of Crossref titles mentioning each topic among 2,097 records, 2021-2026 (
 
 > Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 此為 Elsevier 出版社通用政策，非 CHB 期刊專屬頁面（guide-for-authors 頁被 403 擋下，無法確認是否有加碼條款）。核心事實：AI/AI輔助工具可用於文獻整理、內容組織、語言潤飾，但「實質性」使用須揭露（純文法/拼字檢查免揭露）；禁止將AI列為作者；AI不得用於生成或修改圖片（研究方法本身涉及AI者除外）；作者對內容正確性負全責。因為是允許＋揭露義務的中間態，非全禁也非完全開放，故 leniency 定為 3。(2026-11-23: the guide for authors was read via an archive snapshot and does contain a journal-page AI section, limiting writing-process use to readability and language.)
+**AI-research finding (policy):** This is Elsevier's publisher-wide policy, not a CHB journal page (the guide-for-authors page was blocked with 403, so it could not be confirmed whether there is an additional clause). Core facts: AI/AI-assisted tools may be used for organizing literature, structuring content and language polishing, but 'substantive' use must be disclosed (pure grammar/spelling checks need no disclosure); listing AI as an author is prohibited; AI must not be used to generate or modify images (except where the research method itself involves AI); authors are fully responsible for the correctness of the content. Because this is a middle state of allowed + disclosure duty, neither a full ban nor fully open, leniency is set at 3. (2026-11-23: the guide for authors was read via an archive snapshot and does contain a journal-page AI section, limiting writing-process use to readability and language.)
 
-**AI-research finding (positioning — what the journal accepts now):** 近年（2024-2026）大量收錄：生成式AI與社群媒體/內容創作者揭露效應、短影音中AI揭露對使用者互動的影響、AI驅動個人化與消費者社群媒體參與、線上心理健康社群（含Reddit）之參與者行為與社群回應等主題。期刊定位是「電腦使用之心理學視角」，涵蓋社群媒體、VR、線上學習平台、網路心理學（cyberpsychology）之心理效應研究。
+**AI-research finding (positioning — what the journal accepts now):** In recent years (2024-2026) it has published heavily on: generative AI and social media/content creator disclosure effects, the effect of AI disclosure in short videos on user engagement, AI-driven personalization and consumer social media engagement, participant behavior and community responses in online mental health communities (including Reddit), and similar topics. The journal positions itself as 'psychological perspectives on computer use', covering research on the psychological effects of social media, VR, online learning platforms and cyberpsychology.
 
-**AI-research finding (experiential):** SciRev 未提供具體 acceptance rate（列為 n/a）。知乎文章（662819355，標題含「審稿認真速度快、溝通愉快、可試投」）給出正面定性評價，但該頁原文 WebFetch 遭 403 擋下，僅能引用 WebSearch 摘要，未逐字核實。 SciRev量化評分（僅6筆樣本）：審稿報告品質 2.3/5.0，審稿意見理解難度 2.5/5.0（中等），整體稿件處理滿意度 1.7/5.0，平台標註製程品質為「Moderate process」。樣本數極小，不足以代表全貌，僅供參考；與知乎的正面評價存在落差，未能交叉驗證何者更具代表性。
+**AI-research finding (experiential):** SciRev provides no specific acceptance rate (listed as n/a). A Zhihu article (662819355, whose title includes 'careful and fast review, pleasant communication, worth trying') gives a positive qualitative assessment, but direct page read of the original page was blocked with 403, so only the web search summary can be cited, not verified verbatim. SciRev quantitative ratings (only 6 samples): review report quality 2.3/5.0, difficulty of understanding review comments 2.5/5.0 (medium), overall manuscript handling satisfaction 1.7/5.0, with the platform labelling process quality as 'Moderate process'. The sample is extremely small, not enough to represent the whole picture, for reference only; it differs from the positive assessment on Zhihu, and which is more representative could not be cross-validated.
 
 **Sources cited in this pass:**
 - https://dl.acm.org/doi/10.1016/j.chb.2024.108544
@@ -280,15 +280,15 @@ Counts of Crossref titles mentioning each topic among 2,097 records, 2021-2026 (
 - https://zhuanlan.zhihu.com/p/662819355
 
 **Fields no evidence was found for:**
-- **peer_review.type 及 ai_policy 是否有CHB專屬加碼條款**: sciencedirect.com guide-for-authors 原始頁面對WebFetch回傳403，僅能依賴WebSearch摘要間接查證，非直接讀取原文全文，信度打折（2026-11-23: now read via archive snapshot, see below）
-- **experiential.desk_reject_pct**: SciRev頁面該欄位本身列為 n/a；WebSearch摘要中出現的「desk-rejection 40-50%」數字在SciRev原頁面回填內容中查無對應出處，疑似AI摘要生成之非一手數字，予以捨棄不採用，留null
-- **positioning.accepts_now 的量化交叉驗證（如接受率、影響因子與收錄量統計）**: 未進行系統性文獻計量學查證，僅以近期文章標題/特刊主題做定性歸納，非量化統計結果
+- **peer_review.type and whether ai_policy has a CHB-specific additional clause**: the original sciencedirect.com guide-for-authors page returned 403 to a direct page read, so it could only be checked indirectly through web search summaries, not by reading the full original text directly; reliability is discounted (2026-11-23: now read via archive snapshot, see below)
+- **experiential.desk_reject_pct**: this field on the SciRev page is itself listed as n/a; the 'desk-rejection 40-50%' figure that appeared in a web search summary has no corresponding source in the content on the original SciRev page, appears to be a non-first-hand figure generated by an AI summary, and is discarded and not adopted, left null
+- **quantitative cross-validation of positioning.accepts_now (such as acceptance rate, impact factor and publication volume statistics)**: no systematic bibliometric check was done; only a qualitative summary from recent article titles/special issue themes, not a quantitative statistical result
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com — 找到1篇投稿心得帖（審稿週期4個月以上、與editor溝通有記錄），未找到2024-2026年新帖。(2026-11-23: the thread was opened; its replies are dated 2015-07, so the post is from 2015, not 2017.)
-- 知乎 zhihu.com — 找到2篇相關文章（662819355「審稿認真速度快、溝通愉快」定性評價；682913097 期刊排名/跨學科/低自引率介紹），惟662819355原頁WebFetch遭403擋下僅能引用WebSearch摘要
-- Reddit r/AskAcademia — 0 results，未找到針對本刊的具體討論串
-- PTT — 0 results，搜尋未命中相關看板文章
+- Muchong (小木虫) muchong.com — found 1 submission experience post (review time over 4 months, record of communication with the editor); no new 2024-2026 post was found. (2026-11-23: the thread was opened; its replies are dated 2015-07, so the post is from 2015, not 2017.)
+- Zhihu (知乎) zhihu.com — found 2 related articles (662819355, the qualitative assessment 'careful and fast review, pleasant communication'; 682913097, an introduction to journal ranking/interdisciplinarity/low self-citation rate), but direct page read of the original 662819355 page was blocked with 403, so only the web search summary can be cited
+- Reddit r/AskAcademia — 0 results, no specific thread about this journal found
+- PTT — 0 results, the search matched no related board article
 
 ### AI-Research Notes (upgrade pass, 2026-11-23)
 

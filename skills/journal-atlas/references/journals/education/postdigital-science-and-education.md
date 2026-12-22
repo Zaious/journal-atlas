@@ -265,7 +265,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports beyond SciRev):**
 - SciRev (English): 1 review (accepted manuscript; first round 2.0 weeks, total handling 3.6 weeks, 1 report).
 - LetPub: not checked for this journal.
-- 小木虫 / 知乎 (Chinese): one web search ("Postdigital Science and Education 期刊 投稿 经验 审稿周期 小木虫 OR 知乎") returned publisher pages and an aggregator, no thread on either site.
+- Muchong (小木虫) / Zhihu (知乎) (Chinese): one web search ("Postdigital Science and Education journal submission experience review time Muchong OR Zhihu", partly in Chinese) returned publisher pages and an aggregator, no thread on either site.
 - fabiaoji: not checked directly.
 - Reddit / forums: one web search with "reddit", "submission experience", "review time", "desk reject" returned no thread naming this journal.
 

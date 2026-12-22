@@ -200,17 +200,17 @@
 - https://www.spep.org/resources/journal-of-speculative-philosophy/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5 / gate**: PSUP（Penn State University Press）與本刊均無公開的 AI/生成式 AI 使用政策頁面；搜尋僅找到常被混淆的 University of Pennsylvania Press 政策（不同機構，不可誤用）。投稿指南 PDF 全文亦無 AI 相關字句。
-- **peer_review.type**: 官網（psupress.org）、Project MUSE、Wikipedia、投稿指南 PDF 均未明確標示 single/double-blind 或 open review 字樣；僅能確認是同行評審學術季刊，無法定型其審稿型態的第一手來源。
-- **preprint.allowed**: 投稿指南 PDF 與官網均無 preprint/預印本政策段落，人文哲學類期刊常見無正式政策但本次查證未能找到任何可引用來源，故留白而非臆測。
-- **experiential.review_time_months, desk_reject_pct, acceptance_note, reviewer_culture**: SciRev 查無此刊條目（0 reviews）；小木虫、知乎、fabiaoji、Reddit r/AskAcademia 跨語言搜尋均無任何第一手投稿經驗討論——此為小眾人文哲學季刊（IF (figure not copied), SJR 0.149, 每年僅出四期少量文章），投稿人基數小，論壇討論量近乎不存在，非查證疏漏。
+- **ai_policy.leniency_1_5 / gate**: Neither PSUP (Penn State University Press) nor this journal has a public AI/generative AI use policy page; the search found only the often-confused University of Pennsylvania Press policy (a different institution, which must not be misapplied). The full text of the submission guidelines PDF also has no AI-related wording.
+- **peer_review.type**: Neither the official site (psupress.org), Project MUSE, Wikipedia, nor the submission guidelines PDF explicitly uses the wording single/double-blind or open review; it can only be confirmed that it is a peer-reviewed academic quarterly, and there is no first-hand source that pins down its review model.
+- **preprint.allowed**: Neither the submission guidelines PDF nor the official site has a preprint policy paragraph; humanities philosophy journals often have no formal policy, but this check could not find any citable source, so it is left blank rather than speculated.
+- **experiential.review_time_months, desk_reject_pct, acceptance_note, reviewer_culture**: SciRev has no entry for this journal (0 reviews); cross-language searches of 小木虫 (Muchong), 知乎 (Zhihu), fabiaoji, and Reddit r/AskAcademia found no first-hand submission experience discussion at all — this is a niche humanities philosophy quarterly (IF (figure not copied), SJR 0.149, only four issues a year with a small number of articles), with a small submitter base and next to no forum discussion; this is not an oversight in checking.
 
 **Cross-language checks performed (mandatory per methodology):**
-- SciRev (scirev.org)：site 搜尋無此刊條目，0 reviews/查無資料
-- 小木虫 muchong.com：查無相關討論串，0 results
-- 知乎 zhihu：查無此刊專屬討論，僅命中同名但無關的心理學/其他期刊條目，0 results
-- fabiaoji：未搜尋到獨立結果（一般搜尋引擎對 fabiaoji.net 站內內容收錄極少，未找到本刊條目）
-- Reddit r/AskAcademia：無相關討論串，0 results（搜尋僅回傳期刊官方頁面與資料庫條目）
+- SciRev (scirev.org): the site search showed no entry for this journal, 0 reviews/nothing found
+- 小木虫 (Muchong, muchong.com): no related thread found, 0 results
+- 知乎 (Zhihu): no discussion specific to this journal found, only same-name but unrelated psychology/other journal entries matched, 0 results
+- fabiaoji: no separate result was found by searching (general search engines index very little of the on-site content of fabiaoji.net; no entry for this journal was found)
+- Reddit r/AskAcademia: no related thread, 0 results (the search returned only the journal's official page and database entries)
 
 ---
 

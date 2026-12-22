@@ -216,18 +216,18 @@
 - https://scirev.org/journal/european-eating-disorders-review/ (n=1 review, first round 5.7 weeks, quality of reports 4.0/5, overall handling 5.0/5, outcome: rejected)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: Wiley 期刊專屬頁面（forauthors.html、productinformation.html）皆回傳 HTTP 402 Payment Required 無法直接讀取原文確認是否為單盲/雙盲，僅能依同出版社同領域期刊慣例推定
-- **ai_policy (期刊專屬版本)**: EEDR 的 forauthors 頁面無法讀取（402），且找到的是 International Journal of Eating Disorders（姊妹刊）的AI研究者調查報告而非EEDR本刊政策；Wiley出版社層級PDF原文也回傳402/403無法確認細節，僅有二手摘要
-- **experiential.desk_reject_pct**: SciRev僅1筆紀錄且該欄位標示n/a；LetPub中文分享區0筆；未查到Reddit r/AskAcademia、小木虫、知乎、fabiaoji上針對本刊的具體討論串
-- **experiential.reviewer_culture**: 零手資料：小木虫搜尋無直接命中、知乎搜尋僅命中期刊資訊彙整帖非審稿經驗分享、fabiaoji無結果、reddit site搜尋無結果，無法支撐任何主觀敘述
-- **positioning.accepts_now special-issue CFP**: 未查到2025-2026年度EEDR當前公開徵稿的special issue CFP頁面（期刊官方頁面多次402無法直接讀取確認）
+- **peer_review.type**: The Wiley journal-specific pages (forauthors.html, productinformation.html) both returned HTTP 402 Payment Required, so the original text could not be read directly to confirm single-blind/double-blind; it can only be presumed from the practice of journals in the same field from the same publisher
+- **ai_policy (journal-specific version)**: EEDR's forauthors page could not be read (402), and what was found is an AI researcher survey report of the International Journal of Eating Disorders (sister journal) rather than EEDR's own policy; the original Wiley publisher-level PDF also returned 402/403 so details could not be confirmed, only second-hand summaries
+- **experiential.desk_reject_pct**: SciRev has only 1 record and the field is marked n/a; LetPub's Chinese sharing section has 0 entries; no specific thread on this journal was found on Reddit r/AskAcademia, 小木虫 (Muchong), 知乎 (Zhihu) or fabiaoji
+- **experiential.reviewer_culture**: Zero first-hand material: the 小木虫 (Muchong) search had no direct match, the 知乎 (Zhihu) search matched only journal information compilation posts rather than review experience sharing, fabiaoji had no results, the reddit site search had no results, so no subjective statement can be supported
+- **positioning.accepts_now special-issue CFP**: No special issue CFP page of EEDR currently open for submissions in 2025-2026 was found (the journal's official pages returned 402 several times and could not be read directly to confirm)
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 搜尋「小木虫 European Eating Disorders Review 审稿」：0 個直接命中，僅出現期刊基本介紹頁與無關文獻
-- 知乎 zhihu.com — 搜尋「知乎 European Eating Disorders Review 投稿 审稿周期」：0 個審稿經驗分享，命中LetPub期刊資訊頁及無關SCI期刊列表文章
+- 小木虫 (Muchong) muchong.com — the search "Muchong European Eating Disorders Review review": 0 direct matches, only basic journal introduction pages and unrelated literature appeared
+- 知乎 (Zhihu) zhihu.com — the search "Zhihu European Eating Disorders Review submission review time": 0 review experiences shared, matching a LetPub journal information page and unrelated SCI journal list articles
 - fabiaoji — 搜尋「fabiaoji European Eating Disorders Review」：0 個結果
-- Reddit r/AskAcademia — 搜尋「site:reddit.com European Eating Disorders Review」：0 個Reddit討論串命中，僅學術論文與臨床試驗頁面
-- LetPub letpub.com.cn（額外中文來源）— 期刊資訊頁存在但「同領域作者分享投稿經驗」欄位顯示 0 條
+- Reddit r/AskAcademia — the search "site:reddit.com European Eating Disorders Review": 0 Reddit threads matched, only academic papers and clinical trial pages
+- LetPub letpub.com.cn (additional Chinese source) — the journal information page exists but the "submission experience shared by authors in the same field" field shows 0 entries
 
 ---
 

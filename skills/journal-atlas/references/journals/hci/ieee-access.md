@@ -208,11 +208,11 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** IEEE 全刊通用政策(IEEE Access 適用): AI 生成內容(文字/圖/圖像/程式碼)須在 acknowledgments 揭露,需標明使用的 AI 系統、涉及段落與使用程度說明;文法/編輯用途的 AI 一般不在此揭露要求範圍內(但建議揭露);AI/AI輔助工具不得列為作者或共同作者;審稿人不得將待審稿件內容輸入公開 AI 平台(視為機密外洩)。此為 IEEE 出版社層級政策,未見 IEEE Access 期刊專屬加嚴版本,故標記為公司層級政策外推。
+**AI-research finding (policy):** IEEE's general policy for all its journals (applies to IEEE Access): AI-generated content (text/figures/images/code) must be disclosed in the acknowledgments, identifying the AI system used, the sections involved and the level of use; AI used for grammar/editing is generally outside this disclosure requirement (but disclosure is recommended); AI/AI-assisted tools must not be listed as authors or co-authors; reviewers must not input manuscript content under review into public AI platforms (treated as a confidentiality breach). This is IEEE publisher-level policy; no stricter IEEE Access journal-specific version was seen, so it is marked as extrapolated from company-level policy.
 
-**AI-research finding (positioning — what the journal accepts now):** IEEE Access 為跨領域(multidisciplinary)、線上開放取用金色 OA 期刊,涵蓋所有 IEEE 技術領域,強調應用導向與跨領域研究;近年併入依 IEEE 技術社群劃分的 discipline-specific sections。截至查詢時(2026-07),官方 Special Sections 頁面顯示目前無開放中的專刊徵稿(no Special Sections open for submission at this time),故無法引用近期(2024-2026)具體專刊 CFP 作為佐證。
+**AI-research finding (positioning — what the journal accepts now):** IEEE Access is a multidisciplinary, online open access gold OA journal covering all IEEE technical fields, emphasizing application-oriented and interdisciplinary research; in recent years it has incorporated discipline-specific sections divided by IEEE technical societies. As of the time of query (2026-07), the official Special Sections page shows no open special issue calls (no Special Sections open for submission at this time), so no recent (2024-2026) specific special issue CFP can be cited as support.
 
-**AI-research finding (experiential):** SciRev 未揭露 %accepted last year(n/a)。中文論壇(小木虫、知乎)普遍反映 IEEE Access 錄取門檻近年提升,不再像早年「幾乎照單全收」;常見拒稿理由為範疇不合與比較基準過舊,而非方法學致命缺陷。 小木虫討論串(muchong.com/t-13608696-1)一手發文者形容部分收到的審稿意見「潦草(sloppy)」,並質疑期刊對創新性/英文品質把關不夠嚴謹,但也有使用者指出審稿速度快、審稿人要求一週內完成審查。SciRev 量化評分:審查報告品質 3.4/5.0,整體稿件處理 3.4/5.0,審稿意見難度 3.0/5.0(中等)。未查到 Reddit r/AskAcademia 上的相關討論(搜尋 0 結果)。
+**AI-research finding (experiential):** SciRev does not disclose %accepted last year (n/a). Chinese forums (Muchong, Zhihu) generally report that IEEE Access's acceptance bar has risen in recent years and it no longer 'takes almost everything' as in early years; common reasons for rejection are out of scope and outdated comparison baselines rather than fatal methodological flaws. In a Muchong thread (muchong.com/t-13608696-1), the first-hand poster describes some of the review comments received as 'sloppy' and questions whether the journal gatekeeps novelty/English quality strictly enough, but other users note that review is fast and reviewers are asked to complete review within one week. SciRev quantitative ratings: review report quality 3.4/5.0, overall manuscript handling 3.4/5.0, difficulty of review comments 3.0/5.0 (medium). No related discussion was found on Reddit r/AskAcademia (search 0 results).
 
 **Sources cited in this pass:**
 - http://muchong.com/t-13608696-1
@@ -223,16 +223,16 @@
 - https://scirev.org/journal/ieee-access/
 
 **Fields no evidence was found for:**
-- **ai_policy.gate/leniency**: 查無 IEEE Access 期刊專屬的 AI 政策頁面,僅有 IEEE 出版社(journals.ieeeauthorcenter.ieee.org)通用政策,已標記為公司層級外推,非期刊專屬一手來源。
-- **positioning.accepts_now (2024-2026 具體文章/CFP)**: 官方 Special Sections 頁面顯示查詢當下(2026-07-13)無開放中專刊徵稿,且未取得可存取的近期期刊文章標題清單或已關閉專刊列表作為近期選題佐證,故 positioning 僅能依 aims & scope 泛層級描述,signal_quality 定為 2。
-- **experiential.desk_reject_pct (精確數字)**: 唯一數字來源為非一手部落格(manusights)估計值與中文論壇二手轉述,並非 SciRev 原始統計或作者一手發文的具體百分比,故列為軟性參考而非確定數字。
-- **experiential Reddit r/AskAcademia**: WebSearch 對 'IEEE Access reddit AskAcademia review experience' 查詢回傳 0 結果,英文論壇端交叉驗證缺失。
+- **ai_policy.gate/leniency**: no IEEE Access journal-specific AI policy page was found, only the IEEE publisher's (journals.ieeeauthorcenter.ieee.org) general policy; marked as extrapolation from company level, not a first-hand journal-specific source.
+- **positioning.accepts_now (specific 2024-2026 articles/CFPs)**: the official Special Sections page showed no open special issue calls at the time of query (2026-07-13), and no accessible list of recent journal article titles or closed special issues was obtained as support for recent topic choices, so positioning can only be described at the general aims & scope level, signal_quality set at 2.
+- **experiential.desk_reject_pct (exact figure)**: the only figure sources are an estimate from a non-first-hand blog (manusights) and second-hand relays on Chinese forums, not original SciRev statistics or a specific percentage posted first-hand by an author, so it is listed as a soft reference rather than a confirmed figure.
+- **experiential Reddit r/AskAcademia**: the web search query 'IEEE Access reddit AskAcademia review experience' returned 0 results, so cross-validation from the English forum side is missing.
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 找到討論串 t-13608696-1,一手發文者分享投稿到決定約25天、審稿意見品質參差、對創新性把關寬鬆之評論
-- 知乎 zhihu: 多篇文章討論 IEEE Access 審稿速度快、錄取率近年由約50%降至約30%、被稱為「水刊」「畢業神刊」
-- fabiaoji.com 發表記: 搜尋命中頁面存在但未逐條擷取一手評論(僅列為搜尋結果標題)
-- Reddit r/AskAcademia: 搜尋 0 結果,未找到相關討論
+- Muchong (小木虫) muchong.com: found thread t-13608696-1, where the first-hand poster shares remarks on about 25 days from submission to decision, uneven quality of review comments, and lax gatekeeping on novelty
+- Zhihu (知乎) zhihu: several articles discuss IEEE Access's fast review, an acceptance rate that has fallen in recent years from about 50% to about 30%, and its being called a 'low-bar journal' and a 'miracle journal for graduation'
+- fabiaoji.com Fabiaoji (发表记): the search hit shows the page exists, but first-hand comments were not extracted one by one (listed only as a search result title)
+- Reddit r/AskAcademia: the search had 0 results, no related discussion found
 
 ---
 

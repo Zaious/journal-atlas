@@ -209,26 +209,26 @@
 
 **Sources cited across this entry:**
 - https://en.wikipedia.org/wiki/Psychosomatic_Medicine_(journal)
-- https://scirev.org/journal/psychosomatic-medicine/ — 0則使用者回報，所有量化欄位皆為 n/a，頁面明載 'No reviews have yet been submitted for this journal.'
+- https://scirev.org/journal/psychosomatic-medicine/ — 0 user reports, all quantitative fields n/a, and the page states 'No reviews have yet been submitted for this journal.'
 - https://shop.lww.com/Biopsychosocial-Science-and-Medicine/p/0033-3174
 - https://thesbsm.org/sbsm-journal/
 - https://utsouthwestern.libguides.com/artificial-intelligence/ai-publishing-lww
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: 官方作者須知頁 journals.lww.com/bsam 與 /psychosomaticmedicine 均回傳 HTTP 402 付費牆；搜尋結果中僅有同名但不同刊物（如 Psychosomatic Medicine and General Practice、JCM 心身醫學特刊）之審稿制度描述，非本刊本身，不可採用，故留空。
-- **preprint.allowed**: 查無本刊或 APS/SBSM 對 preprint（medRxiv/bioRxiv/PsyArXiv 等）立場的公開頁面；thesbsm.org/aps-publication-policy 僅涉及學會官方立場文件（position paper）審核流程，非一般投稿之預印本政策，不適用。
-- **experiential.review_time_months**: SciRev 該刊頁面所有審稿時間欄位均為 n/a，0筆使用者評論。
+- **peer_review.type**: the official author guidelines pages journals.lww.com/bsam and /psychosomaticmedicine both returned an HTTP 402 paywall; the search results contained only review system descriptions of similarly named but different journals (such as Psychosomatic Medicine and General Practice, a JCM psychosomatic medicine special issue), not this journal itself, which cannot be used, so it is left blank.
+- **preprint.allowed**: no public page was found on the position of this journal or APS/SBSM on preprints (medRxiv/bioRxiv/PsyArXiv, etc.); thesbsm.org/aps-publication-policy only concerns the approval process for the society's official position papers, is not a preprint policy for ordinary submissions, and does not apply.
+- **experiential.review_time_months**: all review time fields on the SciRev page for this journal are n/a, 0 user reviews.
 - **experiential.desk_reject_pct**: SciRev 顯示 '% immediately rejected last year: n/a'。
-- **experiential.acceptance_note**: SciRev 無評論；Reddit r/AskAcademia（site:reddit.com 查詢）未命中任何本刊相關討論串。
-- **experiential.reviewer_culture**: 小木虫/知乎/fabiaoji 搜尋僅回傳制式 SCI 影響因子/投稿統計站（如 iikx.com、medsci.cn、youfabiao.com）的罐頭式資訊，無第一手審稿人文化描述；未採用此類站台的『一般性』審稿週期敘述（如4-8週）作為 reviewer_culture，因來源非第一手經驗、性質不明。
-- **ai_policy.gate/leniency**: 僅能確認 Wolters Kluwer 出版社層級通用政策，因期刊專屬作者須知頁面（journals.lww.com/bsam）回傳 402 付費牆，無法確認是否有期刊特化加嚴或放寬條款。
+- **experiential.acceptance_note**: no reviews on SciRev; Reddit r/AskAcademia (site:reddit.com query) matched no thread related to this journal.
+- **experiential.reviewer_culture**: 小木虫 (Muchong)/知乎 (Zhihu)/fabiaoji searches returned only canned information from boilerplate SCI impact factor/submission statistics sites (such as iikx.com, medsci.cn, youfabiao.com), with no first-hand description of reviewer culture; the 'general' review time statements from such sites (such as 4-8 weeks) were not adopted as reviewer_culture, because the source is not first-hand experience and its nature is unclear.
+- **ai_policy.gate/leniency**: only Wolters Kluwer's publisher-level general policy could be confirmed; because the journal-specific author guidelines page (journals.lww.com/bsam) returned a 402 paywall, it could not be confirmed whether there are stricter or looser journal-specific clauses.
 
 **Cross-language checks performed (mandatory per methodology):**
-- 小木虫 muchong.com — 查詢『Psychosomatic Medicine 心身醫學 期刊 投稿 審稿 小木虫』僅回傳制式 SCI 統計站（youfabiao.com、xueshu.com、iikx.com、medsci.cn），未見小木虫論壇原始貼文連結，視為 0 手 hits
-- fabiaoji — 0 results（未出現在任何搜尋結果中）
-- 知乎 zhihu — 0 results（未出現在任何搜尋結果中）
-- Reddit r/AskAcademia — 0 results（site:reddit.com 查詢僅回傳學術論文 PDF，無 Reddit 討論串命中）
-- SciRev — 命中該刊頁面但 0 則使用者評論，所有量化欄位為 n/a
+- 小木虫 (Muchong) muchong.com — the query 'Psychosomatic Medicine psychosomatic medicine journal submission review Muchong' (in Chinese) returned only boilerplate SCI statistics sites (youfabiao.com, xueshu.com, iikx.com, medsci.cn), with no link to original Muchong forum posts seen, regarded as 0 first-hand hits
+- fabiaoji — 0 results (did not appear in any search result)
+- 知乎 (Zhihu) zhihu — 0 results (did not appear in any search result)
+- Reddit r/AskAcademia — 0 results (the site:reddit.com query returned only academic paper PDFs, with no Reddit thread matched)
+- SciRev — matched the journal page but 0 user reviews, all quantitative fields n/a
 
 ---
 

@@ -203,29 +203,29 @@
 
 > The research pass of 2026-07-13 that this entry's AI-Researched fields rest on: its findings and sources are kept below, with the fields it found no evidence for. Key facts added on 2026-12-18 are newer readings of the publisher pages. Overall `signal_quality` for this pass: **3/5**.
 
-**AI-research finding (policy):** 允許使用生成式AI(如協助生成內容/圖片、寫程式、處理資料、翻譯),但強制要求在cover letter及Methods或Acknowledgements中揭露。AI不得列為作者,期刊會篩查作者名單。屬OUP集團政策在SCAN頁面的具體落地(非泛用集團page,是journal-specific author guidelines頁)。
+**AI-research finding (policy):** Use of generative AI is allowed (such as helping generate content/images, writing code, processing data, translation), but disclosure in the cover letter and in Methods or Acknowledgements is mandatory. AI must not be listed as an author, and the journal screens author lists. This is the concrete implementation of the OUP group policy on the SCAN page (not a generic group page; it is the journal-specific author guidelines page).
 
-**AI-research finding (positioning — what the journal accepts now):** 近期(2024-2026)持續徵稿主題聚焦於:社會認知與情感神經科學的跨學科交叉,包括「episodic memory與social cognition的交互作用」(現行公開徵稿的special issue,截稿2027-02-28)。過往special issues主題涵蓋:社會神經生物學與飲食(Social Neurobiology of Eating, Vol.18)、神經調控技術如tDCS/TMS(Neuromodulation, Vol.17)、計算方法與機器學習/網路科學結合(Computational Methods, Vol.16)、人際同步性跨學科研究(Interpersonal Synchrony, Vol.16)、健康神經科學(Health Neuroscience, Vol.15)。
+**AI-research finding (positioning — what the journal accepts now):** Recent (2024-2026) ongoing call topics focus on interdisciplinary intersections of social cognitive and affective neuroscience, including "interactions between episodic memory and social cognition" (a currently open special issue call, deadline 2027-02-28). Past special issue topics cover: Social Neurobiology of Eating (Vol.18), neuromodulation techniques such as tDCS/TMS (Neuromodulation, Vol.17), computational methods combined with machine learning/network science (Computational Methods, Vol.16), interdisciplinary research on interpersonal synchrony (Interpersonal Synchrony, Vol.16), and health neuroscience (Health Neuroscience, Vol.15).
 
-**AI-research finding (experiential):** SciRev近期一則評論指出稿件「handled well and swiftly」,送給2位審稿人並獲得建設性意見;另一則提到第一輪審稿尚可,但第二輪editorial team花了1個月才將修改稿送回審稿人,滿意度較低;另有一則desk reject案例形容「a pity, but the process was quick and clear」。 SciRev評分(n=5):審稿報告品質 3.3/5.0,審稿意見難度 3.7/5.0(偏難),整體稿件處理評分 3.0/5.0。無小木虫/知乎/Reddit等跨語言論壇的第一手審稿文化描述可佐證或補充,故不作額外主觀推論。
+**AI-research finding (experiential):** A recent SciRev review states that the manuscript was "handled well and swiftly", sent to 2 reviewers and received constructive comments; another mentions that the first review round was acceptable, but in the second round the editorial team took 1 month to send the revision back to the reviewers, with lower satisfaction; another desk reject case describes it as "a pity, but the process was quick and clear". SciRev scores (n=5): review report quality 3.3/5.0, review comment difficulty 3.7/5.0 (on the hard side), overall manuscript handling score 3.0/5.0. There is no first-hand description of review culture from cross-language forums such as Muchong/Zhihu/Reddit to corroborate or supplement it, so no additional subjective inference is made.
 
 **Sources cited in this pass:**
 - https://academic.oup.com/scan/pages/About (aims and scope)
 - https://academic.oup.com/scan/pages/author-guidelines
-- https://academic.oup.com/scan/pages/special-issues (special issue列表,含現行開放徵稿之episodic memory & social cognition special issue,截稿2027-02-28)
+- https://academic.oup.com/scan/pages/special-issues (special issue list, including the currently open episodic memory & social cognition special issue, deadline 2027-02-28)
 - https://scirev.org/journal/social-cognitive-and-affective-neuroscience/
 - https://zhuanlan.zhihu.com/p/643130626 (title/existence confirmed via search snippet only, full text inaccessible - HTTP 403)
 
 **Fields no evidence was found for:**
-- **experiential.desk_reject_pct**: SciRev僅5筆評論,未提供可靠的百分比統計,僅有零星敘述(如「desk rejected quickly, within 4 days」的個案),不足以推算穩定比例,故留空避免捏造數字
-- **cross_language sources: 小木虫/fabiaoji specific threads**: WebSearch未找到小木虫或fabiaoji上針對SCAN期刊的第一手投審稿討論串,僅有知乎一篇文章(且WebFetch被知乎403擋下無法取得原文,只能用搜尋引擎摘要)及zhihu期刊列表提及IF
-- **reddit r/AskAcademia**: WebSearch查詢「reddit AskAcademia Social Cognitive and Affective Neuroscience review time desk reject」未返回任何Reddit討論串連結,只有SciRev/PMC/Wikipedia等結果,判定0 results
+- **experiential.desk_reject_pct**: SciRev has only 5 reviews and provides no reliable percentage statistics, only scattered accounts (such as a case of "desk rejected quickly, within 4 days"), not enough to derive a stable ratio, so it is left blank to avoid inventing a figure
+- **cross_language sources: 小木虫 (Muchong)/fabiaoji specific threads**: web search found no first-hand submission and review thread about SCAN on Muchong or fabiaoji, only one Zhihu article (for which direct page read was blocked by Zhihu with 403 and the original could not be obtained, so only the search engine summary could be used) and a Zhihu journal list mentioning the IF
+- **reddit r/AskAcademia**: the web search query "reddit AskAcademia Social Cognitive and Affective Neuroscience review time desk reject" returned no Reddit thread link, only results such as SciRev/PMC/Wikipedia, judged 0 results
 
 **Cross-language checks performed:**
-- 小木虫 muchong.com: 站內搜尋未命中SCAN期刊專屬投審稿討論串,僅命中站內其他期刊(如Nature Communications審稿人心得)的無關結果 — 0 relevant results
-- 知乎 zhihu.com: 命中一篇《怎樣發表學術論文:SOCIAL COGNITIVE AND AFFECTIVE NEUROSCIENCE》(zhuanlan.zhihu.com/p/643130626),但WebFetch被知乎回傳HTTP 403無法取得原文內容,僅能從Google摘要得知該文存在及IF (figure not copied)等基本資訊,未能提取具體審稿時效/desk-reject等一手數據
-- fabiaoji (发表吧): 未執行獨立查詢(綜合搜尋詞未命中任何fabiaoji網域結果,判定與小木虫查詢結果重疊為0 results)
-- Reddit r/AskAcademia: WebSearch 0 results — 查無任何Reddit討論串提及此期刊
+- 小木虫 (Muchong) muchong.com: the on-site search matched no submission and review thread dedicated to SCAN, only unrelated results for other journals on the site (such as reviewer experiences with Nature Communications) — 0 relevant results
+- 知乎 (Zhihu) zhihu.com: matched an article "How to publish academic papers: SOCIAL COGNITIVE AND AFFECTIVE NEUROSCIENCE" (zhuanlan.zhihu.com/p/643130626), but Zhihu returned HTTP 403 to a direct page read and the original content could not be obtained; only basic information such as the article's existence and IF (figure not copied) could be learned from the Google summary, and no specific first-hand data such as review timeliness/desk-reject was extracted
+- fabiaoji (发表吧): no separate query was run (the combined search terms matched no result from any fabiaoji domain, judged as overlapping with the Muchong query results at 0 results)
+- Reddit r/AskAcademia: web search 0 results — no Reddit thread mentioning this journal was found
 
 ---
 

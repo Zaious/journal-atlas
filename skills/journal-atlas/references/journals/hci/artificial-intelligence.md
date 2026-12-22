@@ -276,8 +276,8 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports):**
 - SciRev (English): page exists with 2 reviews, immediate-rejection decision time 5 days, other fields n/a.
 - LetPub: page exists with 37 reviews and an "about 9.0 months" average; derivation not shown.
-- 小木虫 (muchong): search "小木虫 Artificial Intelligence AIJ 期刊 投稿 审稿 经验" returned no muchong thread about this journal; a second search restricted to muchong.com, fabiaoji.com and zhihu.com returned only unrelated pages.
-- 知乎 (zhihu): search "知乎 AIJ Artificial Intelligence 期刊 投稿 审稿周期 录用 经验" returned no zhihu post.
+- Muchong (小木虫): search "Muchong Artificial Intelligence AIJ journal submission review experience" (partly in Chinese) returned no muchong thread about this journal; a second search restricted to muchong.com, fabiaoji.com and zhihu.com returned only unrelated pages.
+- Zhihu (知乎): search "Zhihu AIJ Artificial Intelligence journal submission review time acceptance experience" (partly in Chinese) returned no zhihu post.
 - fabiaoji: not reached; the domain-restricted search above returned nothing from it.
 - Reddit: search for the journal name with "reddit", "submission", "review time", "desk" returned no Reddit thread about this journal.
 - Search-engine summaries of aggregator pages (editage, x-mol, peeref) gave review-time and quartile figures; they are secondary and unverified and are not used above.

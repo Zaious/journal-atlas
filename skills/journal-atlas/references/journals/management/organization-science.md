@@ -337,7 +337,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Cross-language and forum checks performed (all returned zero journal-specific first-hand reports beyond the two SciRev entries):**
 - SciRev (English): journal page shows 2 reviews, both immediate rejections after 2 and 13 days; other fields n/a.
 - LetPub: web search with the journal name returned no LetPub journal page; not located.
-- 小木虫 (muchong) / 知乎 (zhihu): web search "Organization Science INFORMS 投稿 经验 审稿 周期 小木虫 知乎 desk reject" returned no thread about this journal (only the journal's own pages and the Editor-in-Chief's reports).
+- 小木虫 (Muchong) / 知乎 (Zhihu): web search "Organization Science INFORMS submission experience review cycle Muchong Zhihu desk reject" (Chinese search terms, translated) returned no thread about this journal (only the journal's own pages and the Editor-in-Chief's reports).
 - fabiaoji: not reached by the web search; not checked directly.
 - Reddit: web search for the journal name with "reddit", "submission", "review time" returned no Reddit thread.
 

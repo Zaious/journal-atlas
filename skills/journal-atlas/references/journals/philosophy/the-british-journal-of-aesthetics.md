@@ -199,21 +199,21 @@
 - https://academic.oup.com/bjaesthetics/pages/general_instructions
 - https://academic.oup.com/bjaesthetics/pages/why-submit
 - https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence
-- https://scirev.org/journal/british-journal-of-aesthetics/ (顯示 0 reviews submitted，所有量化欄位皆為 n/a)
+- https://scirev.org/journal/british-journal-of-aesthetics/ (shows 0 reviews submitted, all quantitative fields n/a)
 
 **Fields deliberately left blank, and why:**
-- **peer_review.type**: BJA 官方頁面僅稱『高品質嚴謹同行評審』與要求匿名化投稿，未明確聲明 single-blind 或 double-blind
-- **experiential.review_time_months**: SciRev 該刊頁面 0 筆評論；muchong/知乎/Reddit 搜尋均無任何討論串命中，無第一手時間數據可用。刻意排除聚合網站(如journalsearches.com)上出現的通用樣板文字(如'40%決定於2個月內')，因其為跨期刊套版內容、非該刊專屬數據，符合誠實留白原則
-- **experiential.desk_reject_pct**: 無任何公開來源提供該刊退稿率數字，SciRev/中英論壇皆無討論
-- **experiential.acceptance_note**: 無第一手投稿者分享的接受/拒絕經驗描述
-- **experiential.reviewer_culture**: 無具體來源支持審稿人風格/文化的主觀描述，依規則不可臆造generic敘事
-- **ai_policy.leniency_1_5**: leniency=2 為依 OUP 集團層級政策推論，非 BJA 期刊頁面直接聲明的期刊專屬政策，故該層 signal_quality 僅 2
-- **preprint.allowed**: 同樣依 OUP 集團 self-archiving 政策外推；BJA 專屬 Open Policy Finder 頁面(openpolicyfinder.jisc.ac.uk/publication/717)回傳 403，無法直接確認該刊是否有例外條款
+- **peer_review.type**: The official BJA page says only 'high-quality rigorous peer review' and requires anonymized submissions, without explicitly stating single-blind or double-blind
+- **experiential.review_time_months**: The SciRev page for this journal has 0 reviews; muchong/知乎 (Zhihu)/Reddit searches matched no thread, and there is no first-hand timing data. Generic boilerplate text appearing on aggregator sites (such as journalsearches.com) (e.g. '40% decided within 2 months') was deliberately excluded, because it is templated content applied across journals, not data specific to this journal, consistent with the principle of honestly leaving blank
+- **experiential.desk_reject_pct**: No public source provides a rejection rate figure for this journal, and there is no discussion on SciRev or Chinese/English forums
+- **experiential.acceptance_note**: There is no first-hand submitter-shared description of acceptance/rejection experience
+- **experiential.reviewer_culture**: No specific source supports a subjective description of reviewer style/culture; under this atlas's sourcing rule, a generic narrative must not be invented
+- **ai_policy.leniency_1_5**: leniency=2 is inferred from the OUP group-level policy, not a journal-specific policy declared directly on the BJA journal page, so signal_quality for that layer is only 2
+- **preprint.allowed**: Likewise extrapolated from the OUP group self-archiving policy; the BJA-specific Open Policy Finder page (openpolicyfinder.jisc.ac.uk/publication/717) returned 403, so it could not be directly confirmed whether the journal has an exception clause
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org/journal/british-journal-of-aesthetics/) — 0 reviews submitted，全部量化欄位顯示 'n/a'
-- 小木虫 muchong.com — 搜尋 'muchong "British Journal of Aesthetics"' 無任何相關討論串命中
-- 知乎 zhihu — 搜尋『British Journal of Aesthetics 投稿 審稿 知乎』無知乎討論串命中，僅回傳官方頁面
+- 小木虫 (Muchong, muchong.com) — the search 'muchong "British Journal of Aesthetics"' matched no related thread
+- 知乎 (Zhihu) — the search "British Journal of Aesthetics submission review Zhihu" (Chinese search terms, translated) matched no Zhihu thread, returning only official pages
 - Reddit r/AskAcademia — 搜尋 site:reddit.com "British Journal of Aesthetics" 無任何結果
 
 ---

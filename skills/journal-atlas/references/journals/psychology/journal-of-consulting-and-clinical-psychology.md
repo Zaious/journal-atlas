@@ -234,7 +234,7 @@
 
 **Cross-language checks performed:**
 - muchong.com (小木虫) — searched 'JCCP 审稿' / 'Journal of Consulting and Clinical Psychology 审稿'; 0 relevant results, only generic journal-directory sites (万方, MedSci) returned, no forum threads
-- zhihu.com (知乎) — searched '"JCCP" 期刊 心理学 投稿 审稿周期'; 0 results specific to this journal (top hit concerned an unrelated journal, International Journal of Clinical and Health Psychology)
+- zhihu.com (知乎) — searched '"JCCP" journal psychology submission review time'; 0 results specific to this journal (top hit concerned an unrelated journal, International Journal of Clinical and Health Psychology)
 - fabiaoji / fabiao.com.cn — appeared only as an irrelevant result for a different journal (IJCHP); 0 results for JCCP itself
 - Reddit r/AskAcademia — searched 'Journal of Consulting and Clinical Psychology reddit AskAcademia review experience'; 0 relevant threads found, only a Wikipedia general-info result returned
 
