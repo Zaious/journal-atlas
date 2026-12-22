@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No formal pre-approval gate, but conditional/disclosure-based: authors may use AI/AI-assisted tools only to polish language/readability (not to generate original content) and must disclose such use; AI-generated/altered images are prohibited unless AI is the research method itself; reviewers/editors are currently barred from using AI during peer review |
 | **Leniency (1-5)** | 2 |
-| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in manuscript preparation on submission (the guide's Declaration of generative AI use section) ([source](https://www.sciencedirect.com/journal/computers-and-composition/publish/guide-for-authors), read 2026-12-18) |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in manuscript preparation on submission (the guide's Declaration of generative AI use section) ([source](https://www.sciencedirect.com/journal/computers-and-composition/publish/guide-for-authors), read 2026-12-18). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
 | **Source URL** | https://www.sciencedirect.com/journal/computers-and-composition/publish/guide-for-authors |
 ### Preprint Policy
 
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/computers-and-composition), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 4,130 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/computers-and-composition), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,130 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/computers-and-composition), read 2026-12-18); the publisher's price list has the same USD 4,130, with GBP 3,310 and EUR 3,770 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -270,3 +270,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

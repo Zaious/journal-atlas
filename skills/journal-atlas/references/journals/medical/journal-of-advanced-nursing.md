@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | Yes, in the author guidelines ([source](https://onlinelibrary.wiley.com/page/journal/13652648/homepage/forauthors.html), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | If AI tools were used to develop any part of a manuscript, this is described in detail in the methods or acknowledgements and named on the title page; spelling, grammar and general editing tools are exempt. AI cannot be an author ([source](https://onlinelibrary.wiley.com/page/journal/13652648/homepage/forauthors.html), read 2026-12-22) |
+| **Summary** | If AI tools were used to develop any part of a manuscript, this is described in detail in the methods or acknowledgements and named on the title page; spelling, grammar and general editing tools are exempt. AI cannot be an author ([source](https://onlinelibrary.wiley.com/page/journal/13652648/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/13652648/homepage/forauthors.html |
 
 ### Preprint Policy
@@ -242,3 +242,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

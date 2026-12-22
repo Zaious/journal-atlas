@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | Yes |
 | **Explicit permission gate?** | No: disclosure only |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal's own: all authors must disclose AI use, with the tool, its version and how it was used: in the Acknowledgments for drafting, editing, translation or formatting, in the Methods section for methods, data or literature work, and in the caption for AI-made or edited figures; on submission authors confirm that the work follows Wiley's AI policy ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley, reading of 2026-07-13): AI cannot be an author and must not generate or alter original research data or results |
+| **Summary** | Journal's own: all authors must disclose AI use, with the tool, its version and how it was used: in the Acknowledgments for drafting, editing, translation or formatting, in the Methods section for methods, data or literature work, and in the caption for AI-made or edited figures; on submission authors confirm that the work follows Wiley's AI policy ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley, reading of 2026-07-13): AI cannot be an author and must not generate or alter original research data or results. Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html |
 
 ### Preprint Policy
@@ -271,3 +271,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,630 to USD 3,190; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; the journal's own AI rule added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

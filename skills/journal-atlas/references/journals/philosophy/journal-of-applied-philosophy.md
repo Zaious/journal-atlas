@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | Yes ([source](https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html), read 2026-12-22) |
 | **Explicit permission gate?** | No gate: generative AI beyond basic grammar check is refused |
 | **Leniency (1-5)** | 1 |
-| **Summary** | The journal does not consider or accept papers that use generative AI, which it describes as technologies that go beyond basic grammar check and review. Authors whose second language is English may use AI to help edit a final paper that they first wrote in English themselves; papers translated by AI into English are not considered. Any assistive AI used is disclosed in the first endnote ([source](https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html), read 2026-12-22) |
+| **Summary** | The journal does not consider or accept papers that use generative AI, which it describes as technologies that go beyond basic grammar check and review. Authors whose second language is English may use AI to help edit a final paper that they first wrote in English themselves; papers translated by AI into English are not considered. Any assistive AI used is disclosed in the first endnote ([source](https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/14685930/homepage/forauthors.html |
 
 ### Preprint Policy
@@ -334,3 +334,4 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; the journal's own bar on generative AI added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | The guide says authors may use AI tools to support them in preparing a manuscript, not only for language, with a declaration of the use. Explanatory images made with AI are allowed in some cases; images that are primary research data are not ([source](https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/publish/guide-for-authors), read 2026-12-22). AI cannot replace the authors' own thinking and responsibility, and reviewers may not use generative AI for their review (Elsevier policy pages) |
+| **Summary** | The guide says authors may use AI tools to support them in preparing a manuscript, not only for language, with a declaration of the use. Explanatory images made with AI are allowed in some cases; images that are primary research data are not ([source](https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/publish/guide-for-authors), read 2026-12-22). AI cannot replace the authors' own thinking and responsibility, and reviewers may not use generative AI for their review (Elsevier policy pages). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
 | **Source URL** | https://www.sciencedirect.com/journal/international-journal-of-industrial-ergonomics/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -268,3 +268,4 @@ First-hand SciRev review (only 1 piece of concrete written feedback, n=2 on the 
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; AI rule and review type corrected from the guide; an acceptance rate without a traceable source removed; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

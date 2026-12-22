@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional (disclosure required; not journal-specific) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No Philosophical Forum-specific AI policy page could be located (its own forauthors.html could not be fetched directly, HTTP 402 on Wiley Online Library). Journal follows Wiley's publisher-wide Generative AI Guidelines: GenAI tools may not be listed as authors; any GenAI use in developing manuscript content must be disclosed transparently (Methods/disclosure/Acknowledgements); GenAI use to create/alter/manipulate original research data is prohibited; grammar/spelling tools are excluded from disclosure requirement. This is a publisher default, not confirmed as journal-tailored. |
+| **Summary** | No Philosophical Forum-specific AI policy page could be located (its own forauthors.html could not be fetched directly, HTTP 402 on Wiley Online Library). Journal follows Wiley's publisher-wide Generative AI Guidelines: GenAI tools may not be listed as authors; any GenAI use in developing manuscript content must be disclosed transparently (Methods/disclosure/Acknowledgements); GenAI use to create/alter/manipulate original research data is prohibited; grammar/spelling tools are excluded from disclosure requirement. This is a publisher default, not confirmed as journal-tailored. Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
@@ -248,3 +248,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

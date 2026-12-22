@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "Supports open access"; subscription route has no publication fee for authors (https://www.sciencedirect.com/journal/computers-in-human-behavior, snapshot 2026-10-19) |
-| **APC (if OA chosen)** | USD 4,840 excluding taxes, with a note that actual APCs may differ (same snapshot). Correction: the earlier value of USD 3,440 is replaced |
+| **APC (if OA chosen)** | USD 4,840 excluding taxes, with a note that actual APCs may differ (same snapshot). Correction: the earlier value of USD 3,440 is replaced; the publisher's price list has the same USD 4,840, with GBP 3,870 and EUR 4,410 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Subscription submission cost** | No publication fee charged to authors (same snapshot) |
 | **Waiver mechanism** | Not stated on the pages read; the page says institutions may have agreements covering the APC |
 | **Read & Publish agreements** | Institutional agreements are mentioned on the same page; participating institutions are not listed |
@@ -379,3 +379,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Highlight length and number of keywords updated to the current guide. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

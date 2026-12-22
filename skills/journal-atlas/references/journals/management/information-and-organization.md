@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: open access with an APC, or subscription with no publication fee ([source](https://www.sciencedirect.com/journal/information-and-organization/about/insights), read 2026-12-22) |
-| **APC (if OA chosen)** | US$3,590 excluding taxes for the open access option; no fee on the subscription route ([source](https://www.sciencedirect.com/journal/information-and-organization/about/insights), read 2026-12-22) |
+| **APC (if OA chosen)** | US$3,590 excluding taxes for the open access option; no fee on the subscription route ([source](https://www.sciencedirect.com/journal/information-and-organization/about/insights), read 2026-12-22); the publisher's price list has the same USD 3,590, with GBP 2,870 and EUR 3,270 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | Not found on the venue's own pages ([source](https://www.sciencedirect.com/journal/information-and-organization/publish/guide-for-authors), read 2026-12-22) |
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

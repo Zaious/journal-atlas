@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | Partly: the guide has a section on declaring generative AI use, which carries the publisher's rules ([source](https://www.sciencedirect.com/journal/journal-of-corporate-finance/publish/guide-for-authors), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal guidelines (the publisher's standard text, printed in the journal's own guide): AI tools may support authors but not replace their own thinking; their use in preparing the manuscript must be declared at first submission, in a section before the reference list; AI tools cannot be authors. Grammar, spelling and reference checkers need no statement ([source](https://www.sciencedirect.com/journal/journal-of-corporate-finance/publish/guide-for-authors), read 2026-12-22) |
+| **Summary** | Journal guidelines (the publisher's standard text, printed in the journal's own guide): AI tools may support authors but not replace their own thinking; their use in preparing the manuscript must be declared at first submission, in a section before the reference list; AI tools cannot be authors. Grammar, spelling and reference checkers need no statement ([source](https://www.sciencedirect.com/journal/journal-of-corporate-finance/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
 | **Source URL** | https://www.sciencedirect.com/journal/journal-of-corporate-finance/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -232,3 +232,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

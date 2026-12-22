@@ -106,7 +106,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the insights page copy (2024-04-22) says authors can publish by subscription without a charge or open access with a fee (https://web.archive.org/web/20240422014655/https://www.sciencedirect.com/journal/artificial-intelligence/about/insights). OpenAlex open-access status of the 540 articles dated 2021-11-23 to 2026-11-23: hybrid 254, closed 121, green 84, bronze 80, diamond 1 (OpenAlex works API, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | USD 3,650 excluding taxes (live publisher journal home, read 2026-11-23); older dated figures: USD 4,050 in the snapshot of 2026-03-21 and USD 4,070 in the snapshot of 2024-04-22. The OpenAlex source record shows USD 4,260 (retrieved 2026-11-23), which differs from all three publisher readings. The 2026 page says the amount may be reduced during submission |
+| **APC (if OA chosen)** | USD 3,650 excluding taxes (live publisher journal home, read 2026-11-23); older dated figures: USD 4,050 in the snapshot of 2026-03-21 and USD 4,070 in the snapshot of 2024-04-22. The OpenAlex source record shows USD 4,260 (retrieved 2026-11-23), which differs from all three publisher readings. The 2026 page says the amount may be reduced during submission; the publisher's price list has the same USD 3,650, with GBP 2,920 and EUR 3,330 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | Blank. The publisher page refers to institutional agreements; no list read |
 
 ---
@@ -378,3 +378,4 @@ i_my                      \b(I|my)\b   (case-sensitive; abstract only; 254 artic
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

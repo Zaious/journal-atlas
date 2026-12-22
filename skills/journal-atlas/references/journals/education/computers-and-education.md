@@ -106,7 +106,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: authors may publish via subscription with no charge or via open access; OpenAlex lists the journal as not fully OA and DOAJ membership as no (spine, 2026-07-13). Journal homepage 2026-10-19 reads "Supports open access". |
-| **APC (if OA chosen)** | USD 4,630 excluding taxes (journal homepage, archive 2026-10-19; the Insights page of archive 2024-04-14 showed USD 4,640); the page notes that actual APCs may differ by author circumstances. |
+| **APC (if OA chosen)** | USD 4,630 excluding taxes (journal homepage, archive 2026-10-19; the Insights page of archive 2024-04-14 showed USD 4,640); the page notes that actual APCs may differ by author circumstances; the publisher's price list has the same USD 4,630, with GBP 3,710 and EUR 4,220 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | The homepage says the author's institution may have an agreement covering the fee in participating journals; no list was read. |
 
 ---
@@ -324,3 +324,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Abstract limit of 250 words added and the AI permission row and its score corrected from the current guide. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

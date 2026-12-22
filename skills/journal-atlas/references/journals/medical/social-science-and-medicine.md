@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | The guide prints the Elsevier policy ([source](https://www.sciencedirect.com/journal/social-science-and-medicine/publish/guide-for-authors), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | AI tools may support the authors under human oversight and are declared in a statement at the end of the manuscript when it is first submitted; tools that only check grammar, spelling and references are exempt. AI may not create or alter images of primary data, and cannot be an author ([source](https://www.sciencedirect.com/journal/social-science-and-medicine/publish/guide-for-authors), read 2026-12-22) |
+| **Summary** | AI tools may support the authors under human oversight and are declared in a statement at the end of the manuscript when it is first submitted; tools that only check grammar, spelling and references are exempt. AI may not create or alter images of primary data, and cannot be an author ([source](https://www.sciencedirect.com/journal/social-science-and-medicine/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
 | **Source URL** | https://www.sciencedirect.com/journal/social-science-and-medicine/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -241,3 +241,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

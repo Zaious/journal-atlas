@@ -89,7 +89,7 @@
 | **Has journal-specific AI policy?** | Yes, a section "Declaration of generative AI in scientific writing" on the journal's guide for authors (Wayback copy dated 2024-02-27, link in Identity), written in line with the Elsevier AI policy for authors |
 | **Explicit permission gate?** | No gate; use is permitted only in a narrow form and with disclosure |
 | **Leniency (1-5)** | 2 (use in the writing process is limited to improving readability and language, with disclosure; stricter than the 3 given for general allow-with-disclosure rules in the Mind entry) |
-| **Summary** | Per the 2024-02-27 guide copy: generative AI and AI-assisted tools should be used in writing only to improve readability and language, with human oversight; they cannot be authors or co-authors; authors must disclose such use in a statement placed before the references, under the heading "Declaration of Generative AI and AI-assisted technologies in the writing process"; basic grammar, spelling and reference checking tools are exempt. The guidance says it covers the writing process and not AI used to analyse data. Retrieved 2026-11-23 from the archived copy |
+| **Summary** | Per the 2024-02-27 guide copy: generative AI and AI-assisted tools should be used in writing only to improve readability and language, with human oversight; they cannot be authors or co-authors; authors must disclose such use in a statement placed before the references, under the heading "Declaration of Generative AI and AI-assisted technologies in the writing process"; basic grammar, spelling and reference checking tools are exempt. The guidance says it covers the writing process and not AI used to analyse data. Retrieved 2026-11-23 from the archived copy. Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
 | **Source URL** | https://web.archive.org/web/20240227133414/https://www.sciencedirect.com/journal/studies-in-history-and-philosophy-of-science/publish/guide-for-authors |
 
 ### Preprint Policy
@@ -108,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (the home page copy dated 2026-10-17 says "Supports open access" and offers a subscription route with no publication fee). OpenAlex open-access status of the 442 articles dated 2021-11-23 to 2026-11-23: hybrid 213, closed 151, green 62, bronze 16 (https://api.openalex.org/works?filter=primary_location.source.id:S21220828), retrieved 2026-11-23 |
-| **APC (if OA chosen)** | USD 3,830 excluding taxes, with the note that actual APCs may differ by author circumstances (home page copy dated 2026-10-17, https://web.archive.org/web/20261017095855/https://www.sciencedirect.com/journal/studies-in-history-and-philosophy-of-science) |
+| **APC (if OA chosen)** | USD 3,830 excluding taxes, with the note that actual APCs may differ by author circumstances (home page copy dated 2026-10-17, https://web.archive.org/web/20261017095855/https://www.sciencedirect.com/journal/studies-in-history-and-philosophy-of-science); the publisher's price list has the same USD 3,830, with GBP 3,070 and EUR 3,490 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | The same page says an author's institution may have an agreement that fully or partially covers the APC; no list was read |
 
 ---
@@ -347,3 +347,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; article counts corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

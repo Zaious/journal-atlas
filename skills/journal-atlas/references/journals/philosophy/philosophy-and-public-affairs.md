@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | Yes ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
 | **Explicit permission gate?** | No gate: AI-written papers are refused, and a declaration is required |
 | **Leniency (1-5)** | 1 |
-| **Summary** | The journal prohibits AI-written content, meaning papers whose words are substantially written by AI. Light copy-editing with AI is acceptable. Authors must declare that they have not used AI to write the paper and describe how they used AI in the research; that second statement is printed with the paper, and detection software is used to check the first ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22) |
+| **Summary** | The journal prohibits AI-written content, meaning papers whose words are substantially written by AI. Light copy-editing with AI is acceptable. Authors must declare that they have not used AI to write the paper and describe how they used AI in the research; that second statement is printed with the paper, and detection software is used to check the first ([source](https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/10884963/homepage/forauthors.html |
 
 ### Preprint Policy
@@ -245,3 +245,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own bar on AI-written papers added; word limit added; abstract limit added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

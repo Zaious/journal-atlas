@@ -108,7 +108,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid. The insights page offers an open-access route with an APC alongside a subscription route with no author fee (https://www.sciencedirect.com/journal/teaching-and-teacher-education/about/insights, retrieved 2026-11-23). OpenAlex open-access status of the 1877 articles dated 2021-01-01 to 2026-11-23: closed 934, hybrid 778, green 115, bronze 50 (retrieved 2026-11-23) |
-| **APC (if OA chosen)** | USD 3,900 excluding taxes, with a note that the actual APC may differ by author circumstances (insights page, retrieved 2026-11-23). The scaffold's OpenAlex-derived figure of USD 3,380 differs and is not used |
+| **APC (if OA chosen)** | USD 3,900 excluding taxes, with a note that the actual APC may differ by author circumstances (insights page, retrieved 2026-11-23). The scaffold's OpenAlex-derived figure of USD 3,380 differs and is not used; the publisher's price list has the same USD 3,900, with GBP 3,120 and EUR 3,560 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | The insights page says institutional agreements may fully or partly cover the APC for eligible authors; no list was read. Eligibility is set by the corresponding author's affiliation (guide, retrieved 2026-11-23) |
 
 ---
@@ -358,3 +358,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

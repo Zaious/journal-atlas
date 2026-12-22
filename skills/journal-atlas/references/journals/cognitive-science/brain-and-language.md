@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: open access with a charge, or subscription with no publication fee ([source](https://www.sciencedirect.com/journal/brain-and-language/about/insights), read 2026-12-22) |
-| **APC (if OA chosen)** | US$2,990 excluding taxes for the open access option; no fee on the subscription route ([source](https://www.sciencedirect.com/journal/brain-and-language/about/insights), read 2026-12-22) |
+| **APC (if OA chosen)** | US$2,990 excluding taxes for the open access option; no fee on the subscription route ([source](https://www.sciencedirect.com/journal/brain-and-language/about/insights), read 2026-12-22); the publisher's price list has the same USD 2,990, with GBP 2,390 and EUR 2,730 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned in the guide ([source](https://www.sciencedirect.com/journal/brain-and-language/publish/guide-for-authors), read 2026-12-22) |
 
@@ -233,3 +233,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1: psychology and cognitive-science flagships): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

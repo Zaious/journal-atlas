@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | No; the guidelines carry the publisher's text ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22) |
 | **Explicit permission gate?** | No permission needed; a declaration at submission is ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Publisher's text in the journal's guidelines: any use of a generative AI tool to develop a portion of the manuscript must be described in detail in the AI Use Declaration Statement at submission; an incomplete statement may send the manuscript back ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22) |
+| **Summary** | Publisher's text in the journal's guidelines: any use of a generative AI tool to develop a portion of the manuscript must be described in detail in the AI Use Declaration Statement at submission; an incomplete statement may send the manuscript back ([source](https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/14680491/homepage/forauthors.html |
 
 ### Preprint Policy
@@ -236,3 +236,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P4: sociology and political science): key facts researched by Claude from the journal's and publisher's own pages, each cited; OpenAlex figures are under Metrics and Subject Density; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

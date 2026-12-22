@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal page says "Supports open access" and also lists a subscription route (home snapshot 2026-10-17). |
-| **APC (if OA chosen)** | USD 3,610 excluding taxes, "actual APCs may differ based on individual author circumstances" (home snapshot 2026-10-17). This replaces both earlier figures (USD 3,280 from OpenAlex, USD 3,420 from ScienceDirect), which are out of date. |
+| **APC (if OA chosen)** | USD 3,610 excluding taxes, "actual APCs may differ based on individual author circumstances" (home snapshot 2026-10-17). This replaces both earlier figures (USD 3,280 from OpenAlex, USD 3,420 from ScienceDirect), which are out of date; the publisher's price list has the same USD 3,610, with GBP 2,890 and EUR 3,290 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Subscription submission cost** | "No publication fee charged to authors" for the subscription route (home snapshot). |
 | **Waiver mechanism** | The earlier "best price promise" wording was not found on the pages read; not repeated. |
 | **Read & Publish agreements** | The home page says an institution may have an agreement covering the APC in participating journals. |
@@ -343,3 +343,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; topic names updated to OpenAlex's current ones; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit corrected from 150 to 250 words, here and in four other lines. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is Wiley's general publisher policy (not confirmed on a JTSB journal-specific page); a direct read of the journal's forauthors page returned HTTP 402, so it could not be confirmed whether there are added journal-level clauses. Wiley's general policy: authors are allowed to use generative AI to assist writing, but must explain the use transparently and specifically in Methods/Acknowledgements or a disclosure statement; AI tools may not be listed as authors or co-authors (citing the COPE position). This is conditional permission plus mandatory disclosure, neither a total ban nor fully open, so gate=conditional, leniency 3/5. |
+| **Summary** | This is Wiley's general publisher policy (not confirmed on a JTSB journal-specific page); a direct read of the journal's forauthors page returned HTTP 402, so it could not be confirmed whether there are added journal-level clauses. Wiley's general policy: authors are allowed to use generative AI to assist writing, but must explain the use transparently and specifically in Methods/Acknowledgements or a disclosure statement; AI tools may not be listed as authors or co-authors (citing the COPE position). This is conditional permission plus mandatory disclosure, neither a total ban nor fully open, so gate=conditional, leniency 3/5. Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
@@ -253,3 +253,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

@@ -99,7 +99,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: open access with a charge, or subscription with no publication fee ([source](https://www.sciencedirect.com/journal/telematics-and-informatics/about/insights), read 2026-12-22) |
-| **APC (if OA chosen)** | US$4,510, excluding taxes, for the open access option ([source](https://www.sciencedirect.com/journal/telematics-and-informatics/about/insights), read 2026-12-22) |
+| **APC (if OA chosen)** | US$4,510, excluding taxes, for the open access option ([source](https://www.sciencedirect.com/journal/telematics-and-informatics/about/insights), read 2026-12-22); the publisher's price list has the same USD 4,510, with GBP 3,610 and EUR 4,110 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned in the guide ([source](https://www.sciencedirect.com/journal/telematics-and-informatics/publish/guide-for-authors), read 2026-12-22) |
 
@@ -234,3 +234,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
