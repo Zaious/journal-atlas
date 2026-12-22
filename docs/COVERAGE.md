@@ -7,15 +7,15 @@ The headline numbers and the per-field table stay in the [README](../README.md#c
 
 On 2026-07-30 the corpus held **zero** entries for library and information
 science, sociology and anthropology. Library and information science now has
-<!--n:entries_library_science-->31<!--/n--> journals. Most other fields added since then are small, and have gaps
+<!--n:entries_library_science-->34<!--/n--> journals. Most other fields added since then are small, and have gaps
 that matter when you read a recommendation:
 
-- **Organization and management: <!--n:entries_management-->39<!--/n-->.** Organization studies and information systems
+- **Organization and management: <!--n:entries_management-->48<!--/n-->.** Organization studies and information systems
   only; no marketing, finance or accounting.
-- **Communication: <!--n:entries_communication-->24<!--/n-->.** Good first answers, few alternatives after a rejection.
-- **Economics: <!--n:entries_economics-->31<!--/n-->.** No finance journal.
-- **Game studies: <!--n:entries_game_studies-->6<!--/n-->. Sociology: <!--n:entries_sociology-->19<!--/n-->. Political science: <!--n:entries_political_science-->19<!--/n-->. Linguistics: <!--n:entries_linguistics-->29<!--/n-->.
-  Anthropology: <!--n:entries_anthropology-->24<!--/n-->**, all of these general, with no regional, medical or visual
+- **Communication: <!--n:entries_communication-->25<!--/n-->.** Good first answers, few alternatives after a rejection.
+- **Economics: <!--n:entries_economics-->34<!--/n-->.** No finance journal.
+- **Game studies: <!--n:entries_game_studies-->6<!--/n-->. Sociology: <!--n:entries_sociology-->24<!--/n-->. Political science: <!--n:entries_political_science-->26<!--/n-->. Linguistics: <!--n:entries_linguistics-->35<!--/n-->.
+  Anthropology: <!--n:entries_anthropology-->26<!--/n-->**, all of these general, with no regional, medical or visual
   anthropology journal.
 
 The older small fields are landmarks only: biology (<!--n:entries_biology-->15<!--/n-->) is cell and molecular biology
@@ -55,12 +55,12 @@ Measured 2026-12-22 with `python skills/journal-atlas/scripts/coverage_by_tier.p
 
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 60% (40–75).** Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->668<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->746<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See
   [SEED_DATA_QUALITY.md](../SEED_DATA_QUALITY.md).
-- **<!--n:skeleton-->8<!--/n--> Skeleton entries: 25%.** Structure only: they say nothing about reviewers.
+- **<!--n:skeleton-->10<!--/n--> Skeleton entries: 25%.** Structure only: they say nothing about reviewers.
 
 So `62.5/100 · 45% evidence` and `73.0/100 · 75% evidence` are different claims,
 and the interface shows you which one you got. A high score on thin evidence is
@@ -76,7 +76,7 @@ yours is listed before every venue without a match, whatever their scores, and a
 topic counts for more the larger its share of what the venue publishes
 ([the rules and how they were tested](status/TOPIC_SHARE_2026-12.md)).
 
-**Philosophy is the sharpest case: <!--n:philosophy-->144<!--/n--> entries, none human-verified.** It is the
-second-largest field in the corpus and, with <!--n:philosophy_ai-->120<!--/n--> AI-Researched entries still, the
+**Philosophy is the sharpest case: <!--n:philosophy-->145<!--/n--> entries, none human-verified.** It is the
+second-largest field in the corpus and, with <!--n:philosophy_ai-->121<!--/n--> AI-Researched entries still, the
 least substantiated. Treat those
 recommendations as leads to check, not as findings.

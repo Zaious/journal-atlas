@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "journal-atlas",
-      "description": "Choose where to submit a paper from cited soft metadata (reviewer culture, word limits, fees, AI policy), not model recall. Recommend, compare, query and plan rejection fallbacks over 790 venue profiles; scores come from code and show their evidence coverage. A second skill turns your experience with a journal into a contribution, with or without GitHub. Eight commands, /journal-atlas:ja-recommend and others.",
+      "description": "Choose where to submit a paper from cited soft metadata (reviewer culture, word limits, fees, AI policy), not model recall. Recommend, compare, query and plan rejection fallbacks over 870 venue profiles; scores come from code and show their evidence coverage. A second skill turns your experience with a journal into a contribution, with or without GitHub. Eight commands, /journal-atlas:ja-recommend and others.",
       "author": {
         "name": "Meng-Han Lee (Zaious)"
       },

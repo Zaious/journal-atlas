@@ -19,7 +19,7 @@
 | **ISSN (Print)** | *(pending)* |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)*: joemls.dils.tku.edu.tw answered 404 on 2026-12-22 |
+| **URL** | *(pending)* |
 | **Author Guidelines** | https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | Chinese, English ([source](https://www.airitilibrary.com/jnltitledo/1013090x-n.pdf), read 2026-12-22; no issue was opened to count languages) |
