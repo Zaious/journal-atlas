@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 358 papers of 5 editions (2021: 69, 2022: 65, 2023: 66, 2024: 61, 2025: 97): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Companion volumes left out; no official number of accepted papers was found.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Explainable Artificial Intelligence (XAI) | 42 | 42 of 358 (11.7%) |
+| Data Visualization and Analytics | 26 | 26 of 358 (7.3%) |
+| Human-Automation Interaction and Safety | 21 | 21 of 358 (5.9%) |
+| Usability and User Interface Design | 20 | 20 of 358 (5.6%) |
+| Recommender Systems and Techniques | 16 | 16 of 358 (4.5%) |
+| Hand Gesture Recognition Systems | 9 | 9 of 358 (2.5%) |
+| Innovative Human-Technology Interaction | 9 | 9 of 358 (2.5%) |
+| Digital Accessibility for Disabilities | 8 | 8 of 358 (2.2%) |
+| Interactive and Immersive Displays | 8 | 8 of 358 (2.2%) |
+| Music Technology and Sound Studies | 8 | 8 of 358 (2.2%) |
 
 ### Orientation
 
@@ -273,3 +282,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 358 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

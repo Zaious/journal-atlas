@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 7,948 papers of 5 editions (2021: 829, 2022: 872, 2023: 1,285, 2024: 1,899, 2025: 3,063): papers in the conference's own programme and proceedings lists ([list](https://proceedings.iclr.cc/)) that were matched to OpenAlex by title. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22. Coverage 84% (2021: 829 of 860, 2022: 872 of 1,095, 2023: 1,285 of 1,584, 2024: 1,899 of 2,260, 2025: 3,063 of 3,703); workshops are not in the lists.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Reinforcement Learning in Robotics | 796 | 796 of 7948 (10.0%) |
+| Topic Modeling | 755 | 755 of 7948 (9.5%) |
+| Domain Adaptation and Few-Shot Learning | 647 | 647 of 7948 (8.1%) |
+| Generative Adversarial Networks and Image Synthesis | 536 | 536 of 7948 (6.7%) |
+| Adversarial Robustness in Machine Learning | 459 | 459 of 7948 (5.8%) |
+| Advanced Neural Network Applications | 452 | 452 of 7948 (5.7%) |
+| Multimodal Machine Learning Applications | 359 | 359 of 7948 (4.5%) |
+| Stochastic Gradient Optimization Techniques | 332 | 332 of 7948 (4.2%) |
+| Advanced Graph Neural Networks | 252 | 252 of 7948 (3.2%) |
+| Privacy-Preserving Technologies in Data | 223 | 223 of 7948 (2.8%) |
 
 ### Orientation
 
@@ -272,3 +281,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 7,948 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

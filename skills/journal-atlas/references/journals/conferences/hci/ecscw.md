@@ -121,13 +121,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See the conference call for its topic areas.
+> 127 papers of 5 editions (2021: 17, 2022: 28, 2023: 25, 2024: 32, 2025: 25): exploratory papers, notes and conference papers in the EUSSET library, plus the journal papers in CSCW's [collection of ECSCW contributions](https://link.springer.com/collections/ejfghegaae). Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). Workshops, posters, panels and the doctoral colloquium left out; journal papers are filed by the year in their DOI.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(pending)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Information Systems Theories and Implementation | 19 | 19 of 127 (15.0%) |
+| Innovative Human-Technology Interaction | 6 | 6 of 127 (4.7%) |
+| Augmented Reality Applications | 4 | 4 of 127 (3.1%) |
+| Software Engineering Techniques and Practices | 4 | 4 of 127 (3.1%) |
+| Digital Economy and Work Transformation | 3 | 3 of 127 (2.4%) |
+| E-Government and Public Services | 3 | 3 of 127 (2.4%) |
+| Electronic Health Records Systems | 3 | 3 of 127 (2.4%) |
+| Human-Automation Interaction and Safety | 3 | 3 of 127 (2.4%) |
+| Interactive and Immersive Displays | 3 | 3 of 127 (2.4%) |
+| Team Dynamics and Performance | 3 | 3 of 127 (2.4%) |
 
 ### Orientation
 
@@ -273,3 +282,4 @@
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 127 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

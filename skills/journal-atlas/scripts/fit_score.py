@@ -1014,7 +1014,7 @@ def _extract_top_topics(content: str) -> list[tuple[str, int]]:
 # topic, which is not evidence and must stay out.
 _NAME_ONLY_COUNT = re.compile(r"^(n/?a\b|not stated\b)", re.I)
 # Placeholder rows that sit in the topic column but are not topics.
-_NOT_A_TOPIC = re.compile(r"^(\*|\(|not (tabulated|available)\b|topic\b)", re.I)
+_NOT_A_TOPIC = re.compile(r"^(\*|\(|not (tabulated|available)\b|topic\s*$)", re.I)
 
 
 # "15 of 47": the topic is on 15 of the 47 articles that were read.

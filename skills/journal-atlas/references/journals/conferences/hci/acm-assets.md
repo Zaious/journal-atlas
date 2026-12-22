@@ -117,13 +117,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 659 papers of 5 editions (2021: 104, 2022: 106, 2023: 109, 2024: 138, 2025: 202): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (97% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The volumes also hold posters and demonstrations, which cannot be separated by DOI: ACM lists 55 accepted papers for 2023.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Digital Accessibility for Disabilities | 198 | 198 of 639 (31.0%) |
+| Assistive Technology in Communication and Mobility | 121 | 121 of 639 (18.9%) |
+| Tactile and Sensory Interactions | 46 | 46 of 639 (7.2%) |
+| Subtitles and Audiovisual Media | 24 | 24 of 639 (3.8%) |
+| Disability Rights and Representation | 23 | 23 of 639 (3.6%) |
+| Technology Use by Older Adults | 22 | 22 of 639 (3.4%) |
+| Virtual Reality Applications and Impacts | 20 | 20 of 639 (3.1%) |
+| Hearing Impairment and Communication | 17 | 17 of 639 (2.7%) |
+| Hand Gesture Recognition Systems | 9 | 9 of 639 (1.4%) |
+| Ethics and Social Impacts of AI | 8 | 8 of 639 (1.3%) |
 
 ### Orientation
 
@@ -270,3 +279,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 659 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

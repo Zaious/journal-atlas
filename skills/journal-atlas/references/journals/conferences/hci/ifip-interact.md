@@ -119,13 +119,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See the conference call for its topic areas.
+> 649 papers of 3 editions (2021: 254, 2023: 211, 2025: 184): the Springer LNCS volumes. Each paper is counted once, under the primary topic OpenAlex gives it (all have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The conference reports 105 full and 72 short papers for 2021, 71 and 58 for 2023 ([source](https://link.springer.com/book/10.1007/978-3-031-42280-5)), and 69 and 34 for 2025; the volumes also hold demonstrations, posters, panels and workshop summaries. The conference is held every two years.
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(pending)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Usability and User Interface Design | 63 | 63 of 649 (9.7%) |
+| Innovative Human-Technology Interaction | 61 | 61 of 649 (9.4%) |
+| Interactive and Immersive Displays | 51 | 51 of 649 (7.9%) |
+| Virtual Reality Applications and Impacts | 35 | 35 of 649 (5.4%) |
+| Data Visualization and Analytics | 26 | 26 of 649 (4.0%) |
+| Digital Accessibility for Disabilities | 25 | 25 of 649 (3.9%) |
+| Social Robot Interaction and HRI | 19 | 19 of 649 (2.9%) |
+| Tactile and Sensory Interactions | 17 | 17 of 649 (2.6%) |
+| Augmented Reality Applications | 16 | 16 of 649 (2.5%) |
+| Ethics and Social Impacts of AI | 15 | 15 of 649 (2.3%) |
 
 ### Orientation
 
@@ -271,3 +280,4 @@
 |------|--------|----|
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the conference's own pages (calls for papers, conference sites) and its proceedings front matter (ACM Digital Library, IEEE Xplore, Springer), each cited; Conference Calendar filled; Soft Metadata, Strategic Notes and every unresearched cell left pending (no family-level text). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 649 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |

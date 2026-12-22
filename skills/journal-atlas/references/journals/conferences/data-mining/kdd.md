@@ -120,13 +120,22 @@
 
 ## Subject Density
 
-> Conference proceedings span many subtopics. See conference URL for topic areas list.
+> 3,064 papers of 5 editions (2021: 482, 2022: 534, 2023: 559, 2024: 643, 2025: 846): the main ACM volumes. Each paper is counted once, under the primary topic OpenAlex gives it (99.9% have one). Source: OpenAlex snapshot of 2026-10-14 ([documentation](https://help.openalex.org/access/snapshot/)), counted 2026-12-22 with [conference_topics.py](../../../../scripts/spine/conference_topics.py). The volumes also hold the applied data science track, invited talks and tutorial and workshop summaries, so they are larger than the research track (313 accepted for 2023).
 
 ### Top Topics (last 5 years)
 
-| Topic | Approximate share |
-|-------|-------------------|
-| *(see conference CFP for topic areas)* | |
+| Topic | Article Count | Share of papers |
+|-------|--------------|--------------|
+| Recommender Systems and Techniques | 390 | 390 of 3063 (12.7%) |
+| Advanced Graph Neural Networks | 377 | 377 of 3063 (12.3%) |
+| Privacy-Preserving Technologies in Data | 131 | 131 of 3063 (4.3%) |
+| Topic Modeling | 125 | 125 of 3063 (4.1%) |
+| Explainable Artificial Intelligence (XAI) | 89 | 89 of 3063 (2.9%) |
+| Information Retrieval and Search Behavior | 88 | 88 of 3063 (2.9%) |
+| Time Series Analysis and Forecasting | 84 | 84 of 3063 (2.7%) |
+| Adversarial Robustness in Machine Learning | 78 | 78 of 3063 (2.5%) |
+| Domain Adaptation and Few-Shot Learning | 64 | 64 of 3063 (2.1%) |
+| Anomaly Detection Techniques and Applications | 57 | 57 of 3063 (1.9%) |
 
 ### Orientation
 
@@ -273,3 +282,4 @@
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; a template abstract length without a source removed; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-22 | Subject Density: Top Topics counted from 3,064 papers of the 2021 to 2025 editions by OpenAlex primary topic. | @Zaious (AI-assisted) |
