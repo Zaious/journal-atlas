@@ -213,7 +213,7 @@ def test_language_editing_is_refused_only_where_the_entry_says_so(corpus):
     assert refused == {"american-catholic-philosophical-quarterly", "ancient-philosophy", "environmental-ethics",
                        "kennedy-institute-of-ethics-journal", "the-thomist-a-speculative-quarterly-review",
                        "nova-religio-the-journal-of-alternative-and-emergent-religions",
-                       "the-psychoanalytic-quarterly"}
+                       "the-psychoanalytic-quarterly", "isis"}
     for journal in corpus["fit"]:
         if journal["ai_text_rule"] == "banned" or journal["has_ai_permission_gate"]:
             assert (journal["ai_editing_banned"]
