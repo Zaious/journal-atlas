@@ -4,7 +4,8 @@
 
 # AI and Ethics
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 8 supported and 2 partial of 10 sampled pairs over two independent rounds. First-hand reports: see First-hand reports section; not human-verified.

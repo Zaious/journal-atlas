@@ -4,7 +4,8 @@
 
 # Technology in Society
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-24
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 4 supported and 1 partial of 5 sampled pairs in a real browser; board count and one wording corrected afterwards. First-hand reports: see First-hand reports section; not human-verified.

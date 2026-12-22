@@ -2,7 +2,8 @@
 
 # Theory & Psychology
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 
 ---

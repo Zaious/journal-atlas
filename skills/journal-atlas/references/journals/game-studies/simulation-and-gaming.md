@@ -4,7 +4,8 @@
 
 # Simulation & Gaming
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The publisher (SAGE) answered curl with HTTP 403, so the journal home was read as a Wayback copy; the author instructions, editorial board and SAGE's AI and archiving policies were then read live in a real browser on 2026-11-23. Counts are Crossref-based and OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).

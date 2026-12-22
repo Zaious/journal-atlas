@@ -4,7 +4,8 @@
 
 # IEEE Transactions on Games
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The journal runs its own site (https://transactions.games/), which answered curl with HTTP 200 and was read live on 2026-11-23; IEEE Xplore and IEEE Computational Intelligence Society pages are script-driven or absent and gave nothing usable. Crossref carries no abstracts for this journal, so counts are over titles only and are lower bounds. OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).

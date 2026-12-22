@@ -321,6 +321,9 @@ def publication_status(content: str, today: Optional[date] = None) -> tuple[Opti
     paused = re.match(r"paused\s*[—:-]+\s*(.+)", text, re.I)
     if paused:
         return PAUSED, re.sub(r"\s*\(\[[^\]]+\]\([^)]+\)[^)]*\)|\*", "", paused.group(1)).strip()
+    uncertain = re.match(r"uncertain\W+(.+)", text, re.I)
+    if uncertain:
+        return DORMANT, "its future is uncertain: " + re.sub(r"\s*\(\[[^\]]+\]\([^)]+\)[^)]*\)|\*", "", uncertain.group(1)).strip()
     if not re.match(r"appears to have ceased", text, re.I):
         return DORMANT, DORMANT_NOTE
     after = re.search(r"live submission target\*\*\.\s*(.*?)\s*(?:If this is an OpenAlex|$)", text)

@@ -2,7 +2,8 @@
 
 # Computers in Human Behavior
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-11-23
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 
 ---

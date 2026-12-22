@@ -3,7 +3,8 @@
 
 # Science and Engineering Ethics
 
-> **Last verified**: 2026-12-16
+> **Last verified**: 2026-12-15
+> **Metrics refreshed**: 2026-12-16
 > **Maintainer**: @Zaious
 > **Note**: Partial entry. Rows citing a page read on 2026-12-15 come from the journal's own Springer pages (AI model directed by the maintainer); every other row is OpenAlex auto-fill or blank.
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.

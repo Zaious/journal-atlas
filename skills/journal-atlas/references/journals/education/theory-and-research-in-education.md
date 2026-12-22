@@ -4,7 +4,8 @@
 
 # Theory and Research in Education
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-11-24
+> **Metrics refreshed**: 2026-12-15
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **3/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 7 supported and 1 partial of 8 sampled pairs. No first-hand human reports; not human-verified. Addendum 2026-11-24: the Sage author-instructions, journal overview and metrics, and editorial-board pages, which had returned HTTP 403 to the earlier tool, were read in a real browser; facts marked "read in a real browser on 2026-11-24" were added or corrected from them after the spot-check, and the spot-check does not cover them.
