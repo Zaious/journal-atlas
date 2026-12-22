@@ -19,10 +19,10 @@
 | **Publisher** | National Science Library, Chinese Academy of Sciences (governed by CAS); De Gruyter Brill hosts the journal's articles ([source](https://www.degruyterbrill.com/journal/key/jdis/html), read 2026-12-19) |
 | **ISSN (Print)** | 2096-157X — third-party (DOAJ); the journal's site shows "ISSN 2096-157X" without a medium ([source](https://doaj.org/toc/2543-683X), read 2026-12-19) |
 | **ISSN (Online)** | 2543-683X — third-party (DOAJ) ([source](https://doaj.org/toc/2543-683X), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.j-jdis.com/EN/home |
 | **Author Guidelines** | https://www.j-jdis.com/EN/column/column6.shtml |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | CN |
 | **OpenAlex ID** | https://openalex.org/S2764801193 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 29 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.65 | 2026-12-19 |
 | **i10-index** | 126 | 2026-12-19 |
 | **Total Works** | 372 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Usually five weeks from sending the article out for review to the first decision (undated) ([source](https://www.j-jdis.com/EN/column/column3.shtml), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 74 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 33 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Fostering SDGs Research through the Lens of Bibliometrics (deadline 31 December 2026); Questions & Data for Better Science and Innovation (ongoing; submissions before 31 December 2026 get priority) ([SDGs call](https://www.j-jdis.com/EN/news/news17.shtml); [Questions & Data call](https://www.j-jdis.com/EN/news/news13.shtml), read 2026-12-19) |
 
 ---
@@ -71,29 +71,29 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-blind; editor screening, then two or three external reviewers for research and review articles ([source](https://www.j-jdis.com/EN/column/column3.shtml), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | *(pending)* |
-| **Source URL** | *(fill manually)* |
+| **Source URL** | *(pending)* |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Fully open access since launch in 2016, CC BY 4.0 ([source](https://www.j-jdis.com/EN/column/column15.shtml), read 2026-12-19) |
 | **APC (if OA chosen)** | Full articles €1,300 (discounted rate €800 during 2026–2027); short articles €500 (discounted €300); fee page dated 2026-01-01 ([source](https://www.j-jdis.com/EN/column/column5.shtml), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Research Articles around 5,000 to 8,000 words (Review Articles around 5,000 to 10,000) ([source](https://www.j-jdis.com/EN/column/column6.shtml), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2764801193,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 158.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| scientometrics and bibliometrics research | 238 |
-| Web visibility and informetrics | 102 |
-| Psychology Research and Bibliometrics | 69 |
-| Research, Science, and Academia | 41 |
-| Publishing and Scholarly Communication | 33 |
-| Library Services and Librarianship | 33 |
-| Academic Publishing and Open Access | 28 |
-| Topic Modeling | 25 |
-| Computational and Text Analysis Methods | 25 |
-| Intellectual Property and Patents | 21 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| scientometrics and bibliometrics research | 82 | 82 of 158 |
+| Academic integrity and plagiarism | 11 | 11 of 158 |
+| Topic Modeling | 5 | 5 of 158 |
+| Intellectual Property and Patents | 5 | 5 of 158 |
+| Innovation and Knowledge Management | 3 | 3 of 158 |
+| Complex Network Analysis Techniques | 3 | 3 of 158 |
+| E-Government and Public Services | 3 | 3 of 158 |
+| Advanced Text Analysis Techniques | 3 | 3 of 158 |
+| Research, Science, and Academia | 3 | 3 of 158 |
+| Recommender Systems and Techniques | 2 | 2 of 158 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

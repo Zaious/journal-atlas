@@ -17,12 +17,12 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | Brill |
+| **Publisher** | Brill, part of De Gruyter Brill ([price list](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
 | **ISSN (Print)** | 0031-8868 |
 | **ISSN (Online)** | 1568-5284 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
-| **Author / Submission Guidelines** | https://www.degruyterbrill.com/publishing/for-authors/author-policies/artificial-intelligence ; https://brill.com/page/509467 |
+| **URL** | https://brill.com/view/journals/phro/phro-overview.xml |
+| **Author / Submission Guidelines** | https://brill.com/fileasset/downloads_products/Author_Instructions/PHRO.pdf |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English, French, German, Italian ([source](https://brill.com/view/journals/phro/phro-overview.xml), read 2026-12-22) |
 | **English Share of Research Articles** | 29 of 29 (100%), 2024–2025, counted from the journal's own contents pages; vols 69–70, book notes left out ([source](https://brill.com/view/journals/phro/phro-overview.xml), read 2026-12-22) |
@@ -43,7 +43,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [91/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [91/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -104,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | EUR 2,700 on the publisher's 2027 list ([source](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/Journal-Price-Lists/2027-DGB-Journal-Price-List.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -117,7 +117,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 100 words, in English, with 2 to 6 keywords ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/PHRO.pdf), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -250,3 +250,6 @@ No first-hand narrative source found. Only available data point: Endoxa.blog 201
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; abstract limit added; publisher name updated. | @Zaious (AI-assisted) |

@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1467-9833 |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/14679833 |
-| **Author / Submission Guidelines** | https://www.wiley.com/en-nl/publish/article/ai-guidelines/ |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | SciRev's single reported case ended in rejection after first review round; reviewer rated review-report quality 5.0/5.0 but overall manuscript handling 4.0/5.0, commenting the process 'could be a little bit shorter.' This is one data point, not a stable base rate. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [184/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [184/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Triple-blind per one secondary source (author, referees, and editor all blinded); Wiley's own author-guidelines snippet says 'blind review of articles not only by referees but also by the editor' -- consistent with triple-blind but the primary author-guidelines page itself could not be fetched to confirm the exact wording (HTTP 402 blocked). |
+| **Type** | Triple-anonymous ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | No Journal of Social Philosophy-specific AI policy page was found (author guidelines page at onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html returned HTTP 402/blocked on fetch, so could not confirm journal-level wording). Applying Wiley's publisher-wide policy as the presumed baseline: AI tools may assist manuscript drafting/editing but substantive AI use (drafting, editing, translation) must be disclosed (Methods/Acknowledgements); grammar/spelling tools are exempt from disclosure; AI must not be used to generate or manipulate research data/results; authors retain full accountability. This is a permission-with-disclosure gate, not journal-verified. |
-| **Source URL** | https://www.wiley.com/en-nl/publish/article/ai-guidelines/ |
+| **Has journal-specific AI policy?** | Yes ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html), read 2026-12-22) |
+| **Explicit permission gate?** | No gate: generative AI is refused |
+| **Leniency (1-5)** | 1 |
+| **Summary** | The journal does not consider or accept papers that use generative AI: to generate ideas, to structure the paper in whole or in part, or to contribute substantially to its writing. Assistive tools such as Grammarly may help with grammar and spelling in the final paper; papers translated by AI into English are not accepted. Any assistive AI used is disclosed in the first endnote ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html), read 2026-12-22) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3040 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,700 / GBP 2,450 / EUR 3,060 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | At most 10,000 words, including endnotes and references ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -199,7 +199,6 @@
 - https://www.wiley.com/en-nl/publish/article/ai-guidelines/
 
 **Fields deliberately left blank, and why:**
-- **ai_policy (journal-specific)**: onlinelibrary.wiley.com forauthors.html and productinformation.html both returned HTTP 402 Payment Required on WebFetch; no journal-specific AI clause found via search, only Wiley's generic publisher-wide policy could be sourced.
 - **preprint.allowed**: No Sherpa/RoMEO (Open Policy Finder) entry or Wiley preprint policy page for this specific journal was retrievable; general Wiley preprint policy exists but journal-level confirmation not obtained.
 - **experiential.desk_reject_pct**: SciRev has only 1 submitted review for this journal and it does not report a desk-reject rate; no forum discussion found.
 - **experiential.reviewer_culture**: Zero results on 小木虫 (muchong), 知乎, fabiao.com.cn author-experience pages, and Reddit r/AskAcademia specifically discussing reviewer culture/tone for this journal -- only generic journal-metrics/scope pages surfaced.
@@ -219,7 +218,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Papers that use generative AI for ideas, structure or writing, or that AI translated into English (AI Policy).
 
 ### Soft Tax
 
@@ -245,3 +244,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own bar on generative AI added; word limit added; review type now cited from the journal's own page. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0164-0291 |
 | **ISSN (Online)** | 1573-8604 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springer.com/life+sciences/journal/10764 |
+| **URL** | https://link.springer.com/journal/10764 |
 | **Author / Submission Guidelines** | https://www.springernature.com/gp/policies/editorial-policies |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +39,9 @@
 | **h-index** | 153 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.56 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 刊鹿論文編譯頁面標示接受難度為「較易」(relatively easy),但該站明確聲明數據「非官方,來自網友分享經驗」,可信度中等偏低。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | A 刊鹿论文编译 page marks acceptance difficulty as "较易" (relatively easy), but the site explicitly states that the data are "非官方,来自网友分享经验" (unofficial, from experiences shared by internet users); credibility is medium to low. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [354/1091] (生物学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [354/1091] (Biology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 審稿週期落於 1.5-3 個月區間(6-12週),來源為中國期刊資訊聚合站「刊鹿論文編譯」彙整之網友分享數據,非官方統計;SciRev 上該刊審稿時長數據為 0(無人提交)。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | The review cycle falls in the range of 1.5-3 months (6-12 weeks); the source is data shared by internet users compiled by the Chinese journal information aggregator "刊鹿论文编译", not official statistics; SciRev's review duration data for this journal is 0 (no one has submitted). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 此為 Springer Nature 集團通用政策(未查到 IJP 期刊專屬頁面,判定為套用集團政策)。核心規則:LLM/生成式AI 不得列為作者(無法承擔究責);允許用 AI 輔助文字潤飾/文法/語氣(此類「AI輔助校對」不需揭露);若AI用於內容生成或方法輔助,須在 Methods/致謝揭露;禁止生成式AI圖像用於出版;審稿人被要求不得將稿件上傳至生成式AI工具。未查到「完全禁止」或「完全開放」的明確表態,故列為 conditional/2(允許輔助校對,但內容生成需揭露且受限,圖像生成禁止)。 |
+| **Summary** | This is the Springer Nature group's general policy (no IJP journal-specific page was found; it is judged that the group policy applies). Core rules: LLMs/generative AI may not be listed as authors (cannot bear accountability); AI may be used to assist with text polishing/grammar/tone (such "AI-assisted copy editing" needs no disclosure); if AI is used for content generation or method assistance, it must be disclosed in Methods/acknowledgments; generative AI images are prohibited in publications; reviewers are required not to upload manuscripts to generative AI tools. No explicit statement of "completely banned" or "completely open" was found, so it is listed as conditional/2 (assisted copy editing allowed, but content generation requires disclosure and is restricted, and image generation is prohibited). |
 | **Source URL** | https://www.springernature.com/gp/policies/editorial-policies |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3390 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10764/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,890 / GBP 2,590 / EUR 2,990 excl. tax if open access is chosen ([source](https://link.springer.com/journal/10764/how-to-publish-with-us), read 2026-12-22); USD 3,990 / GBP 2,690 / EUR 3,090 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2024-2026)特刊/特輯主題顯示期刊目前積極徵稿方向包括:靈長類溝通與語言演化比較研究(2024特刊「Combinatoriality and Compositionality in Apes, Hominins, Humans, and Birds」)、非洲夜行性叢猴(bushbaby)生態與分類新視角(2024特刊)、狐尾猴(titi monkey)生態與保育現況及未來方向(2024特刊)。2026-09-01 截止的公開徵稿(guest-edited Special Issue/Section)機制持續開放,主題由客座編輯提案決定,故不代表固定接受方向。
+**Current positioning (what the journal accepts now):** Recent (2024-2026) special issue/collection themes show the journal's current active call directions include: comparative research on primate communication and language evolution (2024 special issue "Combinatoriality and Compositionality in Apes, Hominins, Humans, and Birds"), new perspectives on the ecology and taxonomy of African nocturnal bushbabies (bushbaby) (2024 special issue), and the ecology and conservation status and future directions of titi monkeys (titi monkey) (2024 special issue). A call for guest-edited Special Issues/Sections closed on 2026-09-01 (passed); themes are decided by guest editor proposals, so they do not represent a fixed direction of acceptance.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 野外行為生態學觀察研究, 保育生物學與族群現況調查, 比較認知與溝通/語言演化研究, 解剖學與型態學研究, 資料描述型論文(data descriptors), 文獻回顧與評論(review articles, commentaries), 簡短通訊(brief communications)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** field observational studies of behavioural ecology, conservation biology and population status surveys, comparative cognition and communication/language evolution research, anatomy and morphology research, data descriptor papers (data descriptors), literature reviews and commentaries (review articles, commentaries), brief communications
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿需符合『fundamental primatology』(基礎靈長類學)定位——實驗室與野外研究並重,跨人類學、解剖學、生態學、動物行為學、古生物學、心理學、社會學、動物學等學科皆可,但須以靈長類本身之演化/行為/生態/保育為核心,而非泛用AI/計算方法論文。
+- **Framing requirement noted by AI research:** Submissions must fit the 'fundamental primatology' (basic primatology) positioning: laboratory and field research are equally valued, and disciplines including anthropology, anatomy, ecology, ethology, palaeontology, psychology, sociology and zoology are all acceptable, but the core must be the evolution/behaviour/ecology/conservation of primates themselves, not generic AI/computational method papers.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -263,3 +263,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,390 to USD 3,890; open access model filled. | @Zaious (AI-assisted) |

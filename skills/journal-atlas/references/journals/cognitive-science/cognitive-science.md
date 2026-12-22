@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Wiley |
 | **ISSN (Print)** | 0364-0213 |
 | **ISSN (Online)** | 1551-6709 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/15516709 |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S78735424 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 254 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 15% ([source](https://onlinelibrary.wiley.com/journal/15516709), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | ~30% *(SciRev self-reported sample, n=5 reviews — low confidence; see AI-Research Notes)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.17 | 2026-12-15 |
 | **i10-index** | 1999 | 2026-12-16 |
 | **Total Works** | 4358 | 2026-12-16 |
@@ -53,14 +53,14 @@
 | **Time to first decision** | 10 days (median, submission to first decision) ([source](https://onlinelibrary.wiley.com/journal/15516709), read 2026-12-18) | |
 | **Time to first review** | ~3.0 months (~11.6 weeks) *(SciRev self-reported sample, n=5 reviews — low confidence)* | |
 | **Time to acceptance (total)** | ~4.7 months *(SciRev self-reported sample, n=5; site field label: "Tot. handling time acc. manuscripts" — i.e. total submission-to-acceptance duration for accepted manuscripts, distinct from the Time to first review row above — low confidence)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1125 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 148 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated special-issue call on the journal homepage ([source](https://onlinelibrary.wiley.com/journal/15516709), read 2026-12-18) |
 
 ---
@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (Wiley permits preprints on subject-specific servers) | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | No updates (per Wiley default) | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -99,7 +99,8 @@
 |--------|--------|
 | **Model** | Subscription journal with an open access option ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 4,200 / GBP 2,780 / EUR 3,470 if the open access option is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/fundedaccess.html), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +108,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Regular Articles 12,000 words; Extended Articles 18,000; Brief Reports 4,000; Letters to the Editor 1,000 (approximate upper bounds, excluding references) ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 150 to 250 words ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S78735424,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 669.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Child and Animal Learning Development | 789 |
-| Language, Metaphor, and Cognition | 544 |
-| Cognitive Science and Mapping | 425 |
-| Neurobiology of Language and Bilingualism | 405 |
-| Language and cultural evolution | 349 |
-| Natural Language Processing Techniques | 328 |
-| Reading and Literacy Development | 320 |
-| Language Development and Disorders | 310 |
-| Speech and dialogue systems | 303 |
-| Categorization, perception, and language | 295 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Categorization, perception, and language | 74 | 74 of 669 |
+| Neurobiology of Language and Bilingualism | 54 | 54 of 669 |
+| Language Development and Disorders | 52 | 52 of 669 |
+| Syntax, Semantics, Linguistic Variation | 33 | 33 of 669 |
+| Child and Animal Learning Development | 29 | 29 of 669 |
+| Phonetics and Phonology Research | 25 | 25 of 669 |
+| Decision-Making and Behavioral Economics | 23 | 23 of 669 |
+| Psychology of Moral and Emotional Judgment | 23 | 23 of 669 |
+| Language and cultural evolution | 22 | 22 of 669 |
+| Language, Discourse, Communication Strategies | 17 | 17 of 669 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -267,3 +268,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced; submission fee added. | @Zaious (AI-assisted) |

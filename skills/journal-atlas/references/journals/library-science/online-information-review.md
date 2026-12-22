@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Emerald Publishing Limited ([source](https://www.emerald.com/oir), read 2026-12-19) |
 | **ISSN (Print)** | 1468-4527 ([source](https://www.emerald.com/oir), read 2026-12-19) |
 | **ISSN (Online)** | 1468-4535 ([source](https://www.emerald.com/oir), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.emerald.com/oir |
 | **Author Guidelines** | https://www.emerald.com/oir/pages/author-guidelines |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S931548824 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 117 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 5.1% (period not stated) ([source](https://www.emerald.com/oir), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.76 | 2026-12-19 |
 | **i10-index** | 1170 | 2026-12-19 |
 | **Total Works** | 2307 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 63.1 days, "Time to first decision" (mean or median and period not stated) ([source](https://www.emerald.com/oir), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 461 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 76 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call: the homepage states there are currently no open calls for papers ([source](https://www.emerald.com/oir), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double anonymous; all submissions go to at least 2 independent anonymous reviewers ([source](https://www.emerald.com/oir), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (Emerald): generative AI may not be used to create, draft or write any part of a submission; AI copy-editing of the author's own text is permitted; AI use must be responsible and transparent ([source](https://www.emeraldgrouppublishing.com/publish-with-us/ethics-integrity/research-publishing-ethics), read 2026-12-19) |
 | **Source URL** | https://www.emeraldgrouppublishing.com/publish-with-us/ethics-integrity/research-publishing-ethics |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription journal with optional gold open access (APC) or free green self-archiving ([source](https://www.emerald.com/oir), read 2026-12-19) |
 | **APC (if OA chosen)** | £3,222 / $4,351 / €3,710 plus VAT where applicable for Emerald hybrid journals (publisher-wide; no year stated next to the hybrid rate) ([source](https://www.emeraldgrouppublishing.com/publish-with-us/publish-open-access/journal), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Research Paper up to 10,000 words, Editorial up to 3,000; the count includes all text, figures and tables (allow 280 words per figure or table) ([source](https://www.emerald.com/oir), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Structured abstract of at most 250 words including keywords and article classification (Emerald publisher-wide author guidelines) ([source](https://www.emerald.com/journals/author-guidance/1627/emerald-publishing-author-guidelines), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S931548824,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 368.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Services and Librarianship | 502 |
-| Information Retrieval and Search Behavior | 282 |
-| Web and Library Services | 274 |
-| Digital Marketing and Social Media | 253 |
-| Library Science and Information Literacy | 250 |
-| Technology Adoption and User Behaviour | 227 |
-| scientometrics and bibliometrics research | 213 |
-| Web visibility and informetrics | 180 |
-| Knowledge Management and Sharing | 153 |
-| Media and Digital Communication | 140 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Misinformation and Its Impacts | 54 | 54 of 368 |
+| Technology Adoption and User Behaviour | 24 | 24 of 368 |
+| scientometrics and bibliometrics research | 24 | 24 of 368 |
+| Digital Marketing and Social Media | 23 | 23 of 368 |
+| Social Media and Politics | 22 | 22 of 368 |
+| Health Literacy and Information Accessibility | 16 | 16 of 368 |
+| E-Government and Public Services | 14 | 14 of 368 |
+| Impact of Technology on Adolescents | 13 | 13 of 368 |
+| Public Relations and Crisis Communication | 13 | 13 of 368 |
+| Communication and COVID-19 Impact | 11 | 11 of 368 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

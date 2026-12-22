@@ -94,7 +94,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access ([source](https://academic.oup.com/nc/pages/journal_policies), read 2026-12-18) |
+| **Model** | Full OA ([source](https://academic.oup.com/nc/pages/journal_policies), read 2026-12-18) |
 | **APC (if OA chosen)** | $2,364 (CC BY or CC BY-NC licence) ([source](https://academic.oup.com/nc/pages/journal_policies), read 2026-12-18) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2735251646,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 183.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural dynamics and brain function | 128 |
-| Neural and Behavioral Psychology Studies | 100 |
-| Visual perception and processing mechanisms | 69 |
-| EEG and Brain-Computer Interfaces | 54 |
-| Functional Brain Connectivity Studies | 46 |
-| Embodied and Extended Cognition | 44 |
-| Face Recognition and Perception | 35 |
-| Action Observation and Synchronization | 33 |
-| Psychosomatic Disorders and Their Treatments | 28 |
-| Psychedelics and Drug Studies | 28 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophy and Theoretical Science | 66 | 66 of 183 |
+| Visual perception and processing mechanisms | 30 | 30 of 183 |
+| Embodied and Extended Cognition | 18 | 18 of 183 |
+| Psychedelics and Drug Studies | 8 | 8 of 183 |
+| Mindfulness and Compassion Interventions | 7 | 7 of 183 |
+| Face Recognition and Perception | 6 | 6 of 183 |
+| Neural dynamics and brain function | 5 | 5 of 183 |
+| Memory Processes and Influences | 4 | 4 of 183 |
+| Free Will and Agency | 4 | 4 of 183 |
+| Traumatic Brain Injury Research | 3 | 3 of 183 |
 
 ### Orientation
 
@@ -265,3 +265,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from neuroscience / cognitive-neuroscience family conventions (Cerebral Cortex / NeuroImage / J Cog Neurosci norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA". | @Zaious (AI-assisted) |

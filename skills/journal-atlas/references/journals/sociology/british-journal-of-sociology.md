@@ -39,7 +39,7 @@
 | **5-Year IF** | Not stated (JCR is paywalled) | |
 | **h-index** | 207 (OpenAlex) | 2026-12-16 |
 | **CiteScore** | 5, as printed on the Wiley home page (https://web.archive.org/web/20250606130634/https://onlinelibrary.wiley.com/journal/14684446, copy dated 2025-06-06); 4.9 for 2022 on the Wiley metrics page (https://web.archive.org/web/20240109005013/https://onlinelibrary.wiley.com/journal/14684446/journal-metrics, copy dated 2024-01-09). Scopus figures as printed by the publisher | 2022 and a later year not printed |
-| **Acceptance Rate** | 27% on the Wiley home page, year not printed (copy dated 2025-06-06); 24% for 2022 ("0.24") on the Wiley metrics page (copy dated 2024-01-09). The two are different years of a publisher-reported metric; the page does not define how it is computed | 2022 and a later year not printed |
+| **Acceptance Rate** | 20% for 2025 ([source](https://onlinelibrary.wiley.com/journal/14684446/journal-metrics), read 2026-12-22). Older: 27% on the Wiley home page, year not printed (copy dated 2025-06-06); 24% for 2022 ("0.24") on the Wiley metrics page (copy dated 2024-01-09). The two are different years of a publisher-reported metric; the page does not define how it is computed | 2025 |
 | **Desk Rejection Rate** | Blank. No journal-reported figure found. SciRev lists 2 reviews, one of them an immediate rejection, and a 39-day decision time for immediate rejection with no stated n (https://scirev.org/journal/british-journal-of-sociology/, retrieved 2026-11-23) | |
 | **Quartile (by field)** | Not stated (SJR not read). SciRev lists Sociology popularity quartile 62 (Q1), which is a SciRev popularity score, not a citation quartile | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.80 (OpenAlex proxy, not JCR) | 2026-12-15 |
@@ -50,7 +50,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | 17 days from submission to first decision (Wiley home page, copy dated 2025-06-06, https://web.archive.org/web/20250606130634/https://onlinelibrary.wiley.com/journal/14684446); 42 for 2022 on the Wiley metrics page, with no unit printed (copy dated 2024-01-09). The editors say they aim for a 60-day average review time for articles sent out for review (LSE page, news item dated from the 2023-07-01 editor change, read 2026-11-23). The short figure probably includes desk rejections; the pages do not say | Publisher-reported; years differ |
+| **Time to first decision** | 25 days, median, for 2025 ([source](https://onlinelibrary.wiley.com/journal/14684446/journal-metrics), read 2026-12-22). Older: 17 days from submission to first decision (Wiley home page, copy dated 2025-06-06, https://web.archive.org/web/20250606130634/https://onlinelibrary.wiley.com/journal/14684446); 42 for 2022 on the Wiley metrics page, with no unit printed (copy dated 2024-01-09). The editors say they aim for a 60-day average review time for articles sent out for review (LSE page, news item dated from the 2023-07-01 editor change, read 2026-11-23). The short figure probably includes desk rejections; the pages do not say | Publisher-reported; years differ |
 | **Time to first review** | Blank. No separate figure found | |
 | **Time to acceptance (total)** | 225 for 2022 ("submission to acceptance", unit not printed, Wiley metrics page copy dated 2024-01-09, https://web.archive.org/web/20240109005013/https://onlinelibrary.wiley.com/journal/14684446/journal-metrics). SciRev has no handling-time figures for accepted manuscripts (2 reviews, https://scirev.org/journal/british-journal-of-sociology/) | Publisher-reported, 2022 |
 | **Time to publication (after acceptance)** | Blank. No figure found on the pages read | |
@@ -61,7 +61,7 @@
 |--------|--------|
 | **Schedule** | Not stated on the pages read. Crossref lists 29 journal-issue records dated 2021 to 2026, with dates in January, March, June, September and December of each year (https://api.crossref.org/journals/0007-1315/works, retrieved 2026-11-23); the Wiley home copies show "Volume 75, Issue 3 June 2024" and "Volume 76, Issue 2 March 2025". The record dates do not by themselves show a schedule |
 | **Articles per year (approx.)** | Crossref journal-article records by year, all item kinds including book reviews and issue information: 2021 105, 2022 72, 2023 87, 2024 102, 2025 131, 2026 118 (to 2026-11-16); 615 in total. OpenAlex types for 2021-2026 (641 works): 465 articles, 96 book reviews, 66 paratext, 6 reviews, 3 editorials (OpenAlex works API group_by type, retrieved 2026-11-23). The scaffold's earlier 1410 per year (OpenAlex total works divided by 5) was not a count of articles and is withdrawn |
-| **Special issues?** | Yes. The LSE page says the journal "publishes occasional special issues" and lists calls: "The New Sociology of Propaganda" (full manuscripts due 2026-10-30), "The precarity of work and life" and "Scholarship as Struggle" (commentaries of up to 2,500 words) (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23). The Wiley home copy dated 2024-06-20 listed a "Families and Wealth" special-issue call with full papers due 2024-11-15 (https://web.archive.org/web/20240620141646/https://onlinelibrary.wiley.com/journal/14684446) |
+| **Special issues?** | Yes. The LSE page says the journal "publishes occasional special issues" and lists calls: "The New Sociology of Propaganda" (full manuscripts due 2026-10-30, passed), "The precarity of work and life" and "Scholarship as Struggle" (commentaries of up to 2,500 words) (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23). The Wiley home copy dated 2024-06-20 listed a "Families and Wealth" special-issue call with full papers due 2024-11-15 (https://web.archive.org/web/20240620141646/https://onlinelibrary.wiley.com/journal/14684446) |
 
 ---
 
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid. OpenAlex open-access status of the 641 works dated 2021-2026 (all types): hybrid 337, closed 185, bronze 77, green 42 (OpenAlex works API group_by open_access.oa_status, retrieved 2026-11-23). The guidelines offer CC BY, CC BY-NC and CC BY-NC-ND licences "if the open access option is selected" (copy dated 2022-08-02) |
-| **APC (if OA chosen)** | The OpenAlex source record lists 3840 US dollars (https://openalex.org/S173252385, retrieved 2026-11-23); not confirmed on a Wiley page, so treat it as unverified. The guidelines copy dated 2022-08-02 mentions no submission fee or charge (searched for "fee", "charge" and "APC": 0 hits outside HTML comments) |
+| **APC (if OA chosen)** | USD 4,230 / GBP 3,160 / EUR 3,570 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14684446/homepage/fundedaccess), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. The Wiley home copy dated 2025-06-06 links "OA Advantages" and "fundedaccess" pages, which were not read |
 
 ---
@@ -129,7 +129,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-11-23. The counts below are OpenAlex topic-assignment counts of unknown window; several exceed the 465 articles OpenAlex holds for 2021-2026 and a work can carry several topics, so they cannot be article counts. They are listed as received from the scaffold and are not used for any claim.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Topic-assignment count |
 |-------|--------------|
@@ -175,7 +177,7 @@
 - **Mandatory framing?** The stated aim is "original papers covering the entire span of sociological thought and research" and "high quality, peer-reviewed articles of the widest possible interest to a global general sociology audience"; the editor "is particularly keen to publish work on current developments in research and analysis" (guidelines copy dated 2022-08-02, https://web.archive.org/web/20220802160239/https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html).
 - **What kind of engagement?** The LSE page says the journal "features rigorous, original research that speaks to a general sociological audience" and has a tradition of work on "key social and political questions" (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23).
 - **Article type and length**: manuscripts of about 8,000 words including notes and bibliography; research notes and commentaries up to 2,500 words; commissioned book reviews (https://web.archive.org/web/20220802160239/https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html, copy dated 2022-08-02).
-- **Special-issue framing seen**: the "precarity of work and life" call asks how insecurity varies and invites "diverse methodological approaches" (qualitative or ethnographic, quantitative, mixed); the "New Sociology of Propaganda" call asks for abstracts of about 500 words to the guest editor by 2026-03-16, with full manuscripts due 2026-10-30 and standard peer review (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23).
+- **Special-issue framing seen**: the "precarity of work and life" call asks how insecurity varies and invites "diverse methodological approaches" (qualitative or ethnographic, quantitative, mixed); the "New Sociology of Propaganda" call asks for abstracts of about 500 words to the guest editor by 2026-03-16, with full manuscripts due 2026-10-30 (both passed) and standard peer review (https://www.lse.ac.uk/sociology/british-journal-of-sociology, read 2026-11-23).
 - **Consequences of ignoring it**: blank. No source states what happens to out-of-scope submissions, and no desk-rejection figure was found (SciRev: 2 reviews, https://scirev.org/journal/british-journal-of-sociology/). The guidelines say over-long papers "will be returned without review" and papers that appear to be early drafts will be returned and removed from assessment (copy dated 2022-08-02).
 
 ### Methodological Preferences
@@ -245,7 +247,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | The journal has adopted Wiley's "Expect" data-sharing policy: authors reporting original data are expected to archive it in a public repository where appropriate, must give a data availability statement, and are not required to share data to publish (guidelines copy dated 2022-08-02, https://web.archive.org/web/20220802160239/https://onlinelibrary.wiley.com/page/journal/14684446/homepage/forauthors.html) |
 | **OPSEC compatibility** | Double-blind: authors anonymise the manuscript and supply a separate title page (guidelines copy dated 2022-08-02). Preprint posting is allowed, yet the same page asks that submitted papers not appear on websites (see Preprint Policy) |
 | **AI use** | See AI Policy: Wiley guidance requires disclosure of AI use at submission (copy dated 2026-05-18); no journal-specific text found |
-| **Open access and cost** | Hybrid; no submission fee stated; APC unverified (OpenAlex lists 3840 dollars); see Open Access |
+| **Open access and cost** | Hybrid; no submission fee stated; APC USD 4,230; see Open Access |
 | **Authorship** | Authors must meet substantial-contribution, drafting and final-approval criteria and agree to be accountable; others go in the acknowledgments (guidelines copy dated 2022-08-02) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -366,11 +368,11 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 
 ### Soft Tax
 
-- **Time**: the publisher-reported first-decision figure is 17 days (home copy 2025-06-06) and 42 for 2022 (Review Cycle Time); submission to acceptance was 225 for 2022 (unit not printed). The editors aim at a 60-day average for papers sent out for review (LSE page). Figures differ by year and definition.
-- **Selectivity**: the publisher-reported acceptance rate is 27% (home copy 2025-06-06) and 24% for 2022 (Metrics). The definition is not printed.
+- **Time**: the publisher-reported first decision takes 25 days (median, 2025); older figures are 17 days (home copy 2025-06-06) and 42 for 2022 (Review Cycle Time); submission to acceptance was 225 for 2022 (unit not printed). The editors aim at a 60-day average for papers sent out for review (LSE page). Figures differ by year and definition.
+- **Selectivity**: the publisher-reported acceptance rate is 20% for 2025; older figures are 27% (home copy 2025-06-06) and 24% for 2022 (Metrics). The definition is not printed.
 - **Reviewer nomination**: three suggested assessors with positions and a justification each (Peer Review; 2022 copy).
 - **Preprint tension**: preprints are allowed, but the same page asks that the paper not be findable online (Preprint Policy), which a preprint would contradict.
-- **Open access cost**: the OpenAlex-listed APC is 3840 dollars, unverified (Open Access).
+- **Open access cost**: the APC is USD 4,230 (Open Access).
 
 ### Best Suited For
 
@@ -410,3 +412,5 @@ states/politics         \b(?:state|states|political|politics|democra\w+)\b
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years); passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; time to first decision and acceptance rate updated to the 2025 figures. | @Zaious (AI-assisted) |

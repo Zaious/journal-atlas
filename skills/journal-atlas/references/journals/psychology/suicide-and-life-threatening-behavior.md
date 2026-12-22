@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0363-0234 |
 | **ISSN (Online)** | 1943-278X |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1943-278X |
-| **Author / Submission Guidelines** | https://authors.wiley.com/ethics-guidelines/index.html |
+| **URL** | https://onlinelibrary.wiley.com/journal/1943278X |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [911/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [911/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-anonymous (single-blind): 作者身分對審稿人可見,審稿人身分對作者匿名。編輯部內部投稿(editor/editorial board 作者)會轉交無利益衝突之外部編輯處理以避免偏誤。 |
+| **Type** | Single-anonymous (single-blind): author identity is visible to reviewers, reviewer identity is anonymous to authors. Internal editorial submissions (authors who are editor/editorial board) are passed to an external editor without conflict of interest to avoid bias ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,17 +83,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此刊為 Wiley 旗下期刊,適用 Wiley 全站的 Generative AI 政策(未見 SLTB 專屬額外規範)。政策要點(轉述事實,非逐字):LLM(如 ChatGPT)不符合作者資格,因為 authorship 需承擔問責、AI 無法承擔;作者若使用生成式 AI 工具準備稿件,須在 Methods 段落(或無 Methods 時的適當替代處)揭露使用細節。屬「有條件允許+強制揭露」型政策,非全面禁止也非完全放任,故 leniency 定為 3/5。gate=conditional(揭露即可用,但不得列為作者;是否涉及審稿意見/reviewer 使用 AI 的規範未查得,故未定論)。 |
-| **Source URL** | https://authors.wiley.com/ethics-guidelines/index.html |
+| **Summary** | Wiley's standard paragraph, printed on the journal's author page: AI tools cannot be listed as an author; if an author has used such a tool to develop any portion of the manuscript, its use must be described, transparently and in detail, in the Methods or Acknowledgements section ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley): spelling and grammar tools need no disclosure; AI must not generate or alter original research data or results (reading of 2026-07-13); AI-made or edited visuals are disclosed in the figure caption ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。政策明文:會受理曾以 preprint 形式公開之稿件送審;作者亦可在任何時間(含投稿時)將投稿版本張貼至 preprint server。
+> AI-research note (not broken down per-stage): Allowed. The policy states: manuscripts previously made public as preprints will be considered for review; authors may also post the submitted version on a preprint server at any time (including at submission).
 > Source: https://onlinelibrary.wiley.com/page/journal/1943278x/homepage/forauthors.html
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3350 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,070 / GBP 2,750 / EUR 3,380 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/fundedaccess.html), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original articles: 5,000 words ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Structured, 200 words ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2024-2026)可查得的實際收錄主題包括:自殺矛盾心理(suicidal ambivalence)全過程研究(危機前/中/後)、EMA(生態瞬時評估)與機器學習/深度學習於自殺意念預測之應用、自殺行為的系統性文獻回顧(如 Suicide Crisis Syndrome systematic review, 2024)、跨學科(流行病學、人類學、社會學、精神醫學、心理學、社工、護理、神經科學、生物學、遺傳學)取向的自殺相關研究。
+**Current positioning (what the journal accepts now):** Actual topics found published recently (2024-2026) include: research on the whole process of suicidal ambivalence (before/during/after crisis), applications of EMA (ecological momentary assessment) and machine learning/deep learning to suicidal ideation prediction, systematic literature reviews of suicidal behaviour (e.g. Suicide Crisis Syndrome systematic review, 2024), and suicide-related research with interdisciplinary approaches (epidemiology, anthropology, sociology, psychiatry, psychology, social work, nursing, neuroscience, biology, genetics).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** ecological momentary assessment (EMA), network analysis, qualitative methods, machine learning / deep learning risk prediction, systematic review / scoping review, 生物、心理、社會學跨領域取向
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** ecological momentary assessment (EMA), network analysis, qualitative methods, machine learning / deep learning risk prediction, systematic review / scoping review, cross-disciplinary biological, psychological and sociological approaches
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 現行 Call for Papers(Suicidal Ambivalence and the Process Leading to a Suicide Decision,主編 Thomas Forkmann 與 Tobias Teismann)明確歡迎多元方法論,包含量化(EMA、network analysis)與質性研究,無強制特定 framing,但主題須扣合「自殺決策歷程/矛盾心理」。
+- **Framing requirement noted by AI research:** The current Call for Papers (Suicidal Ambivalence and the Process Leading to a Suicide Decision, editors-in-chief Thomas Forkmann and Tobias Teismann) explicitly welcomes diverse methodologies, including quantitative (EMA, network analysis) and qualitative research, with no mandatory specific framing, but the topic must tie to "the suicide decision process/ambivalence".
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -263,3 +264,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,350 to USD 4,070; open access model filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page; word and abstract limits filled. | @Zaious (AI-assisted) |

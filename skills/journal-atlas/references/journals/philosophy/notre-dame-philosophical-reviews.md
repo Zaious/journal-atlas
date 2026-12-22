@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1538-1617 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://ndpr.nd.edu/archives.cfm |
+| **URL** | https://ndpr.nd.edu/ |
 | **Author / Submission Guidelines** | https://ndpr.nd.edu/for-reviewers/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -134,7 +134,7 @@
 | Political Philosophy and Ethics | 58 |
 | Philosophical Ethics and Theory | 55 |
 | Critical Theory and Philosophy | 43 |
-| Philosophy and History of Science | 34 |
+| Philosophy of Biology and Scientific Explanation | 34 |
 | Philosophy and Theoretical Science | 33 |
 | Philosophy, Ethics, and Existentialism | 31 |
 | Epistemology, Ethics, and Metaphysics | 29 |
@@ -248,3 +248,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (article type (book reviews only), peer review, word limit, open access model, review deadline), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

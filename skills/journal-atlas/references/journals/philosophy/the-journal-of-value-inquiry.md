@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0022-5363 |
 | **ISSN (Online)** | 1573-0492 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springer.com/philosophy/journal/10790 |
+| **URL** | https://link.springer.com/journal/10790 |
 | **Author / Submission Guidelines** | https://www.springernature.com/gp/policies/editorial-policies |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://link.springer.com/journal/10790/submission-guidelines), read 2026-12-22) |
@@ -42,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [278/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [278/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -84,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 無期刊專屬 AI 政策，套用 Springer Nature 出版社統一規範：AI/LLM 不得列為作者；可用於語言潤飾/格式但不得用於生成或實質貢獻論文內容；若使用 LLM 需在 Methods（或替代章節）揭露；同儕審查者被要求不得將稿件上傳至生成式 AI 工具；不允許生成式 AI 圖像。此為 Springer 全站政策，未見 Journal of Value Inquiry 期刊層級的加嚴或放寬版本。 |
+| **Summary** | No journal-specific AI policy; the publisher Springer Nature's unified rules apply: AI/LLM may not be listed as an author; it may be used for language polishing/formatting but not to generate or substantively contribute paper content; if an LLM is used this must be disclosed in Methods (or an alternative section); peer reviewers are required not to upload manuscripts to generative AI tools; generative AI images are not allowed. This is Springer's site-wide policy; no stricter or looser version at the level of the Journal of Value Inquiry was seen. |
 | **Source URL** | https://www.springernature.com/gp/policies/editorial-policies |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（Springer Nature 全站政策鼓勵預印本分享，未見本刊專屬限制或聲明）
+> AI-research note (not broken down per-stage): Allowed (Springer Nature's site-wide policy encourages preprint sharing; no restriction or statement specific to this journal was seen)
 > Source: https://www.springernature.com/gp/policies/editorial-policies
 
 | Stage | Allowed? | Notes |
@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2990 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10790/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,290 / GBP 2,390 / EUR 2,690 excl. tax ([source](https://link.springer.com/journal/10790/how-to-publish-with-us), read 2026-12-22); USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -150,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以道德哲學、政治哲學、美學為核心的哲學季刊；亦收社會與法理論、倫理學史相關論文。目前優先方向（依 aims and scope 頁面）：女性主義倫理學(feminist ethics)、倫理學史(history of ethics)、道德心理學(moral psychology)、非西方倫理學進路(non-Western approaches to ethics)、德性倫理學(virtue ethics)。
+**Current positioning (what the journal accepts now):** A philosophy quarterly centred on moral philosophy, political philosophy and aesthetics; it also takes papers on social and legal theory and the history of ethics. Current priority directions (per the aims and scope page): feminist ethics, history of ethics, moral psychology, non-Western approaches to ethics, virtue ethics.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 純哲學論證/概念分析(analytic philosophical argument), 倫理學史文本詮釋(history of ethics textual interpretation), 德性倫理學理論建構(virtue ethics theorizing), 非西方倫理學比較研究(comparative/non-Western ethics), 女性主義倫理學批判分析(feminist ethics critique)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic philosophical argument/conceptual analysis, history of ethics textual interpretation, virtue ethics theorizing, comparative/non-Western ethics, feminist ethics critique
 
 ---
 
@@ -168,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須為原創哲學論文（Articles，打字稿上限約 25 頁），須以雙盲審查格式匿名處理（含資料集若有需一併匿名）；語言限英文。
+- **Framing requirement noted by AI research:** Submissions must be original philosophy papers (Articles, limit about 25 typed pages), anonymised for double-blind review (including datasets if any); language limited to English.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -248,3 +248,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

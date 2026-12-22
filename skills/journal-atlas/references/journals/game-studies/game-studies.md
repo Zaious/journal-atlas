@@ -4,10 +4,12 @@
 
 # Game Studies: The International Journal of Computer Game Research
 
-> **Last verified**: 2026-11-23
+> **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-fact source URLs with recorded blanks. The journal's own site (gamestudies.org) refused every curl connection and a WebFetch connection on 2026-11-23, so its about, submission-guideline, board and archive pages were read as Wayback copies of different dates (each dated where used). Crossref and the spine hold no usable record, so counts are over article titles from the archive page and are lower bounds. OpenAlex was not used. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+> **Publication status:** Not open to submissions — the guidelines page says submissions are closed for the time being because of an unusually high volume in 2025 ([source](https://gamestudies.org/2601/submission_guidelines), read 2026-12-22).
 
 ---
 
@@ -51,7 +53,7 @@
 
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
-| **Time to first decision** | Blank. No figure on the pages read; no SciRev page (https://scirev.org/journal/game-studies/ returned HTTP 404, 2026-11-23). The guidelines say the editors "set a deadline for you to do some re-writing if necessary" without a time | |
+| **Time to first decision** | Blank. No figure on the pages read; no SciRev page (HTTP 404, 2026-11-23). The guidelines say the editors "set a deadline for you to do some re-writing if necessary" without a time | |
 | **Time to first review** | Blank. No figure found | |
 | **Time to acceptance (total)** | Blank. No figure found | |
 | **Time to publication (after acceptance)** | Blank. The guidelines say accepted papers "go through a process of proof editing"; no time figure | |
@@ -129,29 +131,29 @@
 
 ## Subject Density
 
-> There is no OpenAlex scaffold for this entry, and Crossref holds no records. The table below counts keyword themes in the titles of the 98 article items listed in the journal's archive page for issues 21.1 to 26.1 (regexes G11 to G22 in AI-Research Notes), not OpenAlex topics.
+> There is no OpenAlex scaffold for this entry, and Crossref holds no records. The table below counts keyword themes in the titles of the 98 article items listed in the journal's archive page for issues 21.1 to 26.1 (search patterns in AI-Research Notes), not OpenAlex topics.
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count |
 |-------|--------------|
-| Gender, women, sexuality (G11) | 6 |
-| Politics, ideology, labour (G14) | 6 |
-| Design, designers or mechanics (G20) | 5 |
-| History, archives, preservation, nostalgia (G22) | 5 |
-| Players or player experience (G19) | 4 |
+| Gender, women, sexuality | 6 |
+| Politics, ideology, labour | 6 |
+| Design, designers or mechanics | 5 |
+| History, archives, preservation, nostalgia | 5 |
+| Players or player experience | 4 |
 
-Ordering: by count; History (G22) ties Design (G20) at 5 and sits above Players (G19) at 4. The five G22 title hits are "Why Flash Games Still Matter: ... Videogame History", "Video Games as Public History: Archives, Empathy and Affinity", "When Seeing is Playing: The History of the Videogame Camera", "Elden Ring: Subverting Heroic Nostalgia" and "'Actual history doesn't take place'".
+Ordering: by count; History ties Design at 5 and sits above Players at 4. The five History title hits are "Why Flash Games Still Matter: ... Videogame History", "Video Games as Public History: Archives, Empathy and Affinity", "When Seeing is Playing: The History of the Videogame Camera", "Elden Ring: Subverting Heroic Nostalgia" and "'Actual history doesn't take place'".
 
 ### Orientation
 
-> Counts below are word-boundary regex matches (case-insensitive) over the titles of 98 article items in issues 21.1 (May 2021) to 26.1 (February 2026) taken from the archive page copy of 2026-04-22; reviews, the call for papers and the editorial were excluded. No abstracts were available, so counts are low lower bounds. Denominator for shares: 98. Regexes are G1 to G22 in AI-Research Notes. Retrieved 2026-11-23.
+> Counts below are word-boundary regex matches (case-insensitive) over the titles of 98 article items in issues 21.1 (May 2021) to 26.1 (February 2026) taken from the archive page copy of 2026-04-22; reviews, the call for papers and the editorial were excluded. No abstracts were available, so counts are low lower bounds. Denominator for shares: 98. The search patterns are in AI-Research Notes. Retrieved 2026-11-23.
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | Titles rarely name a method: theoretical, conceptual or philosophical wording 3 of 98 (3.1%, G6); quantitative or survey wording 1 (1.0%, G1); interview or qualitative wording 0 (G3). The about page says the primary focus is "aesthetic, cultural and communicative aspects of computer games" (https://web.archive.org/web/20260102201450id_/https://gamestudies.org/2501/about) |
-| **Quantitative vs. Qualitative** | Neither is visible in titles: G1 1 (1.0%), G2 0, G3 0, ethnography wording G4 1 (1.0%); close reading, textual or discourse wording G9 4 (4.1%) |
-| **Cross-disciplinary openness** | The journal calls itself "crossdisciplinary" and welcomes any unpublished article focused on games, asking for work that sheds new light on games "rather than simply use games as metaphor" (about page copy 2026-01-02). Learning or education wording is G17 1 of 98 titles (1.0%) |
+| **Empirical vs. Theoretical** | Titles rarely name a method: theoretical, conceptual or philosophical wording 3 of 98 (3.1%); quantitative or survey wording 1 (1.0%); interview or qualitative wording 0. The about page says the primary focus is "aesthetic, cultural and communicative aspects of computer games" (https://web.archive.org/web/20260102201450id_/https://gamestudies.org/2501/about) |
+| **Quantitative vs. Qualitative** | Neither is visible in titles: quantitative or survey wording 1 (1.0%), experiment wording 0, interview or qualitative wording 0, ethnography wording 1 (1.0%); close reading, textual or discourse wording 4 (4.1%) |
+| **Cross-disciplinary openness** | The journal calls itself "crossdisciplinary" and welcomes any unpublished article focused on games, asking for work that sheds new light on games "rather than simply use games as metaphor" (about page copy 2026-01-02). Learning or education wording is 1 of 98 titles (1.0%) |
 
 ---
 
@@ -168,8 +170,8 @@ Ordering: by count; History (G22) ties Design (G20) at 5 and sits above Players 
 |-----------|------------|
 | **Cross-cultural friendliness** | Author countries were not counted: the archive lists authors without countries. The board of reviewers has 212 entries from many institutions, including ones in Hong Kong, Australia, Malta and India, but countries are printed for only some entries (for example Bond University, Australia, and Presidency University, India) and were not counted (https://web.archive.org/web/20250619052330id_/https://gamestudies.org/2501/board). The guidelines ask non-native English authors to have the text edited (guidelines copy 2025-12-04) |
 | **Editorial-board geography** | 8 entries on the editorial board copy of 2025-05-23 (https://web.archive.org/web/20250523074433id_/https://gamestudies.org/2501/ed_board): 3 editors (Editor-in-Chief at City University of Hong Kong, Managing Editor and Deputy Editor-in-Chief and Editorial Assistant both at Lund University) and 5 advisory editors (3+5 = 8); no countries are printed on this page and none were inferred beyond the institution names |
-| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 1 of 98 titles (1.0%, G12). No editorial statement on the topic was found on the pages read (https://web.archive.org/web/20260102201450id_/https://gamestudies.org/2501/about) |
-| **Diversity topic receptiveness** | Gender, women, feminist or queer wording in 6 of 98 titles (6.1%, G11); race or ethnicity wording 1 (1.0%, G12). The journal states no diversity position on the pages read |
+| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 1 of 98 titles (1.0%). No editorial statement on the topic was found on the pages read (https://web.archive.org/web/20260102201450id_/https://gamestudies.org/2501/about) |
+| **Diversity topic receptiveness** | Gender, women, feminist or queer wording in 6 of 98 titles (6.1%); race or ethnicity wording 1 (1.0%). The journal states no diversity position on the pages read |
 | **Dominant theoretical tradition** | Humanities-leaning games studies: aesthetic, cultural and communicative aspects (about page). Window titles that show the range: "How are Games Interpreted? Hermeneutics for Game Studies" (22.3; https://gamestudies.org/2203/articles/arjoranta_how_are_games_interpreted), "The Ontology of Game Spatiality" (23.3; https://gamestudies.org/2303/articles/bakkerud), "Why Flash Games Still Matter: Re-signifying Minor Platform Creators in Videogame History" (25.3; https://gamestudies.org/2503/articles/bahia), "Reverse Engineering North Korea's Gaming Economy" (22.1; https://gamestudies.org/2201/articles/anonymous), a Hellblade study of representations of mental illness (21.4; https://gamestudies.org/2104/articles/austin). The journal states no political position on the pages read |
 
 ### Framing Requirements
@@ -182,18 +184,18 @@ Ordering: by count; History (G22) ties Design (G20) at 5 and sits above Players 
 
 ### Methodological Preferences
 
-> Counts: regex matches over the titles of 98 article items listed in the archive page copy of 2026-04-22 (issues 21.1 to 26.1); no abstracts were available, so these are very low lower bounds. Shares use 98 as the denominator. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in titles, not how a reviewer would judge it, and titles seldom name methods, so a low score here is weak evidence. Regexes are G1 to G9 in AI-Research Notes.
+> Counts: regex matches over the titles of 98 article items listed in the archive page copy of 2026-04-22 (issues 21.1 to 26.1); no abstracts were available, so these are very low lower bounds. Shares use 98 as the denominator. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in titles, not how a reviewer would judge it, and titles seldom name methods, so a low score here is weak evidence. The search patterns are in AI-Research Notes.
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 2 | Quantitative, survey or statistical wording 1 of 98 titles (1.0%, G1); experiment or user-study wording 0 (G2) |
-| Qualitative interviews | 0 | Interview, focus-group or "qualitative" wording 0 of 98 (G3) |
-| Autoethnography | 0 | 0 of 98 (G5) |
-| Theoretical / Conceptual | 2 | Theoretical, conceptual, philosophical, ontological or phenomenological wording 3 of 98 (3.1%, G6); the journal's own focus on aesthetic and cultural aspects points the same way (about page copy 2026-01-02) |
-| Mixed methods | 0 | 0 of 98 (G7) |
-| Meta-analysis | 0 | Review, scoping or meta-analysis wording 0 of 98 (G8) |
-| Ethnography (added row) | 2 | Ethnography, participant observation or fieldwork wording 1 of 98 (1.0%, G4) |
-| Textual, discourse and content analysis (added row) | 2 | Close reading, textual, discourse, content or rhetorical analysis wording 4 of 98 (4.1%, G9); the call "Game Analysis Perspectives (GAP)" in issue 21.3 is a curated game-analysis collection (https://gamestudies.org/2103/articles/cfp_game_analysis_perspectives) |
+| Quantitative experimental | 2 | Quantitative, survey or statistical wording 1 of 98 titles (1.0%); experiment or user-study wording 0 |
+| Qualitative interviews | 0 | Interview, focus-group or "qualitative" wording 0 of 98 |
+| Autoethnography | 0 | 0 of 98 |
+| Theoretical / Conceptual | 2 | Theoretical, conceptual, philosophical, ontological or phenomenological wording 3 of 98 (3.1%); the journal's own focus on aesthetic and cultural aspects points the same way (about page copy 2026-01-02) |
+| Mixed methods | 0 | 0 of 98 |
+| Meta-analysis | 0 | Review, scoping or meta-analysis wording 0 of 98 |
+| Ethnography (added row) | 2 | Ethnography, participant observation or fieldwork wording 1 of 98 (1.0%) |
+| Textual, discourse and content analysis (added row) | 2 | Close reading, textual, discourse, content or rhetorical analysis wording 4 of 98 (4.1%); the call "Game Analysis Perspectives (GAP)" in issue 21.3 is a curated game-analysis collection (https://gamestudies.org/2103/articles/cfp_game_analysis_perspectives) |
 
 ### Voice & Style
 
@@ -214,7 +216,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Dominant tradition** | Editorial board copy of 2025-05-23: 8 entries = 3 editors (Editor-in-Chief, Managing Editor and Deputy Editor-in-Chief, Editorial Assistant) and 5 advisory editors; the page prints positions and institutions, not discipline labels, so no discipline count is possible | https://web.archive.org/web/20250523074433id_/https://gamestudies.org/2501/ed_board |
 | **Reviewer list size** | 212 names with institutions on the "Board of reviewers" page copy of 2025-06-19 (counted from the page text; a name without a comma-separated institution would be missed) | https://web.archive.org/web/20250619052330id_/https://gamestudies.org/2501/board |
 | **Review model** | Double-blind by the board of reviewers (guidelines copy 2025-12-04) | https://web.archive.org/web/20251204211103id_/https://gamestudies.org/2501/submission_guidelines |
-| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23); the 2015 editorial says it recorded "extremely few complaints about review quality" in the editor's words | https://scirev.org/journal/game-studies/ ; https://web.archive.org/web/20260115172922id_/https://gamestudies.org/1501/articles/editorial |
+| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23); the 2015 editorial says it recorded "extremely few complaints about review quality" in the editor's words | scirev.org ; https://web.archive.org/web/20260115172922id_/https://gamestudies.org/1501/articles/editorial |
 | **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; titles with quantitative wording are 1 of 98 and with qualitative wording 0, which is a publication fact from titles, not a reviewer fact | Title counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | Board of reviewers includes many Nordic institutions by name (Tampere University, University of Bergen, IT University of Copenhagen and University of Jyväskylä among them) alongside North American, British and Australian ones; no count by country was taken | https://web.archive.org/web/20250619052330id_/https://gamestudies.org/2501/board |
 
@@ -224,12 +226,12 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Gender, women, sexuality | Present | G11 6 of 98 titles (6.1%) |
-| Politics, ideology, labour and censorship | Present | G14 6 (6.1%); https://gamestudies.org/2201/articles/anonymous (North Korea's gaming economy, intellectual property, microtransactions and censorship) |
-| Mental health and well-being | Present | G18 3 (3.1%); https://gamestudies.org/2104/articles/austin |
-| Gambling and monetisation | Rare | G15 2 (2.0%) |
-| Race, ethnicity, colonialism | Rare | G12 1 (1.0%) |
-| Violence, toxicity, harassment | Rare | G13 0 of 98 |
+| Gender, women, sexuality | Present | 6 of 98 titles (6.1%) |
+| Politics, ideology, labour and censorship | Present | 6 (6.1%); https://gamestudies.org/2201/articles/anonymous (North Korea's gaming economy, intellectual property, microtransactions and censorship) |
+| Mental health and well-being | Present | 3 (3.1%); https://gamestudies.org/2104/articles/austin |
+| Gambling and monetisation | Rare | 2 (2.0%) |
+| Race, ethnicity, colonialism | Rare | 1 (1.0%) |
+| Violence, toxicity, harassment | Rare | 0 of 98 |
 
 ### Practical Concerns
 
@@ -251,7 +253,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Sources cited across this entry:**
 - Wayback copies of gamestudies.org pages fetched with `curl --compressed` and the `id_` route: about (2026-01-02), submission_guidelines (2025-12-04), ed_board (2025-05-23), board of reviewers (2025-06-19), archive (2026-04-22), issue 15.1 editorial (2026-01-15); each URL given where used. The live site refused every connection (curl returned no HTTP status on 5 tries each for the home and 2501/about pages and on 3 tries each for the 1501 editorial, the 2601/about page and /submission_guidelines; WebFetch reported a refused connection).
-- https://jufo-rest.csc.fi/v1.1/kanava/56455 ; https://scirev.org/journal/game-studies/ (HTTP 404)
+- https://jufo-rest.csc.fi/v1.1/kanava/56455 ; SciRev has no page for the journal (HTTP 404)
 - Local spine (OpenAlex snapshot 2026-07-13): rows inconsistent, not used (see Metrics)
 
 **Method notes:** the archive page copy of 2026-04-22 holds an alphabetical author index whose entries read: author names, "title", "Game Studies, Volume V, issue I" and a URI. Entries of volume 21 issue 1 onward were parsed with a regular expression: 108 items in 18 issues. Item type was read from the URI: a path containing "cfp" or "call" is a call for papers, "editorial" an editorial, "review" a review, anything else an article (98 articles). Titles of the 98 articles were counted with the regexes below (Python re, IGNORECASE). Share = hits / 98. Broad patterns over-count: G19 matches "player" in any sense, G20 matches "design", G14 matches "labour" and "politic-" stems, G22 matches "history" and "archive" in any sense. The window here (May 2021 to February 2026) differs from the 2021-11-23 start used in the other entries of this directory.
@@ -266,7 +268,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - G19 `\b(players?|player experience|playe?rs?hip)\b` ; G20 `\b(game design|designers?|mechanics|level design|design)\b` ; G22 `\b(histor(y|ies|ical)|archiv\w*|preservation|nostalgia|retro)\b`
 
 **Unreadable pages (never filled from memory):**
-- The live site https://gamestudies.org/ refused every connection on 2026-11-23; all facts come from dated Wayback copies and may be out of date, especially the closed-submissions notice.
+- The live site https://gamestudies.org/ refused every connection on 2026-11-23; all facts come from dated Wayback copies and may be out of date, especially the closed-submissions notice. On 2026-12-22 the guidelines page opened (https://gamestudies.org/2601/submission_guidelines) and still says that submissions are closed for the time being.
 - Real browser also failed (2026-11-23): https://gamestudies.org/2501/submission_guidelines and https://www.gamestudies.org/ both ended in Chrome error ERR_CONNECTION_TIMED_OUT, so the current submission status, AI policy, ethics rule, boards and issue list remain unread; all statements about them stay as recorded from the archived copies. Still needed: https://gamestudies.org/2501/ed_board , https://gamestudies.org/2501/board , https://gamestudies.org/2501/archive (not tried, same host)
 - The OpenAlex scaffold was not used (no OpenAlex request in this pass); OpenAlex ID, i10-index and OpenAlex topic counts are therefore not recorded.
 
@@ -333,3 +335,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | AI deep research pass; no first-hand human reports | AI-assisted (maintainer-directed) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (live site still unreachable: real browser also failed, connection timed out; no facts changed) | @Zaious |
 | 2026-11-24 | Corrections after independent verification (History topic count 4 to 5; reopening claim dropped, 2026-04-18 guidelines copy cited; board countries printed for only some entries) | @Zaious |
+| 2026-12-22 | Data audit: internal codes of the search patterns removed; banner added: closed to unsolicited submissions; submission status corrected. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

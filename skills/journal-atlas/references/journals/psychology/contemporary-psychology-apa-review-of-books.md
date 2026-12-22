@@ -25,7 +25,7 @@
 | **ISSN (Print)** | 0010-7549 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/databases/psyccritiques/index.aspx |
+| **URL** | https://web.archive.org/web/20261218042533/https://www.apa.org/pubs/databases/psyccritiques |
 | **Author / Submission Guidelines** | *(pending)* |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -251,3 +251,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (ceased) recorded from the APA press release and a university library guide. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

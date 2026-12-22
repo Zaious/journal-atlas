@@ -39,9 +39,9 @@
 | **h-index** | 84 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.40 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 科研通(ablesci)使用者經驗標記接受難度為「容易」，但樣本量與時間範圍不明，未見具體百分比或案例細節。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | A 科研通 (ablesci) user experience tag marks acceptance difficulty as "容易" (easy), but the sample size and time range are unknown, and no specific percentage or case detail was seen. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [419/1437] (工程技术); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [419/1437] (Engineering & Technology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 3個月以上(多個中文投稿經驗彙整站一致回報 '>12周,或約稿' / 平均審稿時間 >12 周);惟 letpub、gwyoo、ablesci/科研通 三個來源數字高度一致，很可能同源於同一批使用者自填問卷資料庫，非三個獨立樣本，可信度打折。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | More than 3 months (several Chinese sites compiling submission experiences consistently report '>12周,或约稿' (>12 weeks, or commissioned) / average review time >12 weeks); however, the figures from the three sources letpub, gwyoo and ablesci/科研通 are highly consistent and very likely come from the same user-filled questionnaire database rather than three independent samples, so credibility is discounted. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 期刊專屬 submission guidelines 頁面複述 Springer Nature 集團通用政策(非期刊獨有訂製):LLM/生成式AI 不得列為作者;若使用須在 Methods 章節(或替代章節)揭露;純粹的「AI輔助文字潤色」(文法/拼字/語氣修飾,不含生成式編輯或自主內容創作)不需揭露;生成式AI圖像不得用於出版。同一政策文字亦見於 Springer Nature 集團政策頁與其他多個 Springer 期刊(如 AI and Ethics、AI & SOCIETY)的 submission-guidelines 頁,顯示屬集團標準模板而非期刊客製條款。集團政策另要求審稿人不得將稿件上傳至生成式AI工具。 |
+| **Summary** | The journal-specific submission guidelines page restates the Springer Nature group's generic policy (not custom-made for this journal): LLMs/generative AI may not be listed as authors; if used, this must be disclosed in the Methods section (or an alternative section); purely "AI-assisted copy editing" (grammar/spelling/tone refinement, excluding generative editing or autonomous content creation) does not need disclosure; generative AI images may not be used for publication. The same policy text also appears on the Springer Nature group policy page and on the submission-guidelines pages of several other Springer journals (e.g. AI and Ethics, AI & SOCIETY), showing it is a group standard template rather than a journal-customised clause. The group policy also requires reviewers not to upload manuscripts to generative AI tools. |
 | **Source URL** | https://link.springer.com/journal/10111/submission-guidelines |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3090 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10111/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,490 / GBP 2,490 / EUR 2,790 excl. tax ([source](https://link.springer.com/journal/10111/how-to-publish-with-us), read 2026-12-22); USD 3,590 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 期刊定位聚焦人類與科技在工作情境中互動的認知系統工程(Cognitive Systems Engineering)與社會技術系統(socio-technical systems)取向研究:人們如何使用資訊科技、經驗與專業如何在工作中發展、事故如何源自個人-技術-組織因素的交互作用。涵蓋領域包括工業組織心理學、人機互動、知識管理、電腦安全。近期曾有專刊 Call for Papers「Home Office: Working from a Private Place」(遠距工作,2023)。未能取得 2024-2026 具體文章標題清單,因 link.springer.com 文章列表頁被重導向至需登入的 idp.springer.com 認證頁,WebFetch 無法繞過。
+**Current positioning (what the journal accepts now):** The journal focuses on research in the Cognitive Systems Engineering and socio-technical systems approach to human-technology interaction in work settings: how people use information technology, how experience and expertise develop at work, and how accidents arise from the interaction of individual, technical and organisational factors. Areas covered include industrial and organisational psychology, human-computer interaction, knowledge management, and computer security. There was a recent special issue Call for Papers "Home Office: Working from a Private Place" (remote work, 2023). A list of specific article titles for 2024-2026 could not be obtained, because the link.springer.com article list page was redirected to the idp.springer.com authentication page requiring login, which WebFetch cannot get past.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** *(pending)*
 
@@ -264,3 +264,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

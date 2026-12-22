@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 2469-7818 |
 | **ISSN (Online)** | 2469-7826 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://dl.acm.org/journal/tsc |
 | **Author / Submission Guidelines** | https://www.acm.org/publications/policies/new-acm-policy-on-authorship |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -68,13 +68,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single/double-anonymous per ACM Peer Review Policy (TSC-specific anonymity mode not separately confirmed) |
+| **Type** | Single-anonymous ([source](https://dl.acm.org/journal/tsc/author-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.acm.org/publications/policies/peer-review
+> Source: https://dl.acm.org/journal/tsc/author-guidelines
 
 ### AI Policy
 
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 期刊定位為「運算系統與社會科學交會」的跨學科刊物,涵蓋系統開發與評估、實證研究、系統性文獻回顧、理論建構、案例研究、研究轉譯實踐等多種文類。目前有進行中的徵稿專題 'Bridging AI and Social Science: Human–Algorithm Interaction at Scale'(2026年1月見於 INFORMS Open Forum 轉發),顯示近期選題偏向 AI 與社會科學交界的人機互動研究。因 dl.acm.org 期刊首頁被擋(403),未能直接核對 2024-2026 實際刊出文章標題清單,positioning 屬 scope+CFP 層級證據,非逐篇文章驗證。
+**Current positioning (what the journal accepts now):** The journal is positioned as an interdisciplinary publication at the intersection of computing systems and social science, covering several article types including system development and evaluation, empirical studies, systematic literature reviews, theory building, case studies, and research-to-practice translation. There is currently an ongoing call for papers on 'Bridging AI and Social Science: Human–Algorithm Interaction at Scale' (seen forwarded on INFORMS Open Forum in January 2026), indicating that recent topic selection leans toward human-computer interaction research at the boundary of AI and social science. Because the journal home page on dl.acm.org was blocked (403), the list of article titles actually published in 2024-2026 could not be checked directly; the positioning is scope+CFP-level evidence, not article-by-article verification.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** theoretical, algorithmic, empirical/quantitative, experimental, qualitative, ethnographic, design research, engineering/systems development & evaluation, case study, systematic literature review
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確扣連「computational systems ×social science」的交會點,單純技術貢獻或單純社會科學質性研究若無運算/社會計算連結,可能被視為不符範疇。
+- **Framing requirement noted by AI research:** Submissions must explicitly connect to the intersection of computational systems ×social science; a purely technical contribution, or purely qualitative social science research, without a computing/social computing link may be seen as out of scope.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -269,3 +269,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

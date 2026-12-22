@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1873-622X |
 | **Founded** | *(pending)* |
 | **URL** | https://www.journals.elsevier.com/behaviour-research-and-therapy |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
+| **Author / Submission Guidelines** | https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | One of the two SciRev reviews (rated 1/5 overall) reported the manuscript was rejected outright despite 'relatively positive reviews,' with the reviewer stating the editor 'claimed to have read the manuscript, but showed no signs of having knowledge of its content in the decision letter,' and flagging a possible conflict of interest (a reviewer from the author's own department) plus unresponsive editor communication. This is a single first-hand account, not a pattern. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [42/657] (心理学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [42/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Single anonymized; typically at least two reviewers ([source](https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No journal-specific AI policy page found for BRAT; the applicable policy is Elsevier's publisher-wide generative-AI policy (applies to all Elsevier/ScienceDirect journals including this one). Facts: AI tools may be used for tasks like improving readability, literature synthesis; basic grammar/spell-check tools need no disclosure. A mandatory disclosure statement ('Declaration of Generative AI and AI-assisted technologies in the writing process') must be placed above the references when AI beyond basic checking is used. Prohibited: crediting AI as author/co-author, using raw AI output directly as manuscript text, AI-generated/altered images (except within research methodology itself), uploading copyrighted/unpublished content to external AI tools without confirming data-privacy terms. Reviewers are separately barred from uploading manuscripts to generative AI tools. Because this is publisher-level (not confirmed journal-specific), confidence is capped. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
+| **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3480 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,110 / GBP 3,290 / EUR 3,750 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Full-length manuscripts: not more than 35 pages in total, including cover page, abstract, text, references, tables and figures (limit stated in pages) ([source](https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S186589312,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 674.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 2727 |
-| Child and Adolescent Psychosocial and Emotional Development | 1648 |
-| Mental Health Research Topics | 1061 |
-| Obsessive-Compulsive Spectrum Disorders | 803 |
-| Eating Disorders and Behaviors | 650 |
-| Behavioral and Psychological Studies | 555 |
-| Psychotherapy Techniques and Applications | 461 |
-| Psychosomatic Disorders and Their Treatments | 459 |
-| Diverse Scientific and Economic Studies | 373 |
-| Human auditory perception and evaluation | 371 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes | 173 | 173 of 674 |
+| Memory and Neural Mechanisms | 54 | 54 of 674 |
+| Posttraumatic Stress Disorder Research | 51 | 51 of 674 |
+| Digital Mental Health Interventions | 38 | 38 of 674 |
+| Mindfulness and Compassion Interventions | 30 | 30 of 674 |
+| Psychotherapy Techniques and Applications | 26 | 26 of 674 |
+| Eating Disorders and Behaviors | 26 | 26 of 674 |
+| Suicide and Self-Harm Studies | 24 | 24 of 674 |
+| Obsessive-Compulsive Spectrum Disorders | 22 | 22 of 674 |
+| Child and Adolescent Psychosocial and Emotional Development | 19 | 19 of 674 |
 
 ### Orientation
 
@@ -260,3 +260,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,480 to USD 4,110; open access model filled; peer review type filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

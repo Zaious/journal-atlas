@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S25741891,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 496.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Traumatic Brain Injury Research | 895 |
-| Dementia and Cognitive Impairment Research | 605 |
-| Cognitive Functions and Memory | 206 |
-| Traumatic Brain Injury and Neurovascular Disturbances | 201 |
-| Cardiac Arrest and Resuscitation | 170 |
-| Neurobiology of Language and Bilingualism | 156 |
-| Counseling Practices and Supervision | 155 |
-| Psychological Testing and Assessment | 153 |
-| Spatial Neglect and Hemispheric Dysfunction | 140 |
-| Cognitive Abilities and Testing | 120 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Dementia and Cognitive Impairment Research | 84 | 84 of 496 |
+| Traumatic Brain Injury Research | 60 | 60 of 496 |
+| Psychological Testing and Assessment | 54 | 54 of 496 |
+| Telemedicine and Telehealth Implementation | 22 | 22 of 496 |
+| Autism Spectrum Disorder Research | 18 | 18 of 496 |
+| Neuropsychological Assessment of Executive Functions | 17 | 17 of 496 |
+| Innovations in Medical Education | 13 | 13 of 496 |
+| Long-Term Effects of COVID-19 | 12 | 12 of 496 |
+| Parkinson's Disease Mechanisms and Treatments | 10 | 10 of 496 |
+| Cognitive Functions and Memory | 10 | 10 of 496 |
 
 ### Orientation
 
@@ -262,3 +262,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from neuroscience / cognitive-neuroscience family conventions (Cerebral Cortex / NeuroImage / J Cog Neurosci norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

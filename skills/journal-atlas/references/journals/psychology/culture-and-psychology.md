@@ -34,7 +34,7 @@
 | **i10-index** | 640 | 2026-12-16 2026-05 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.30 (OpenAlex proxy, not a JCR figure) | 2026-05 (OpenAlex) |
 | **Total Works** | 1219 (OpenAlex, 2026-05); Crossref lists 1,210 DOIs for the two ISSNs (https://api.crossref.org/journals/1354-067X , retrieved 2026-11-23) | 2026-12-15 (Crossref) |
-| **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and Sage-served page snapshots disagree (2024-12-08 guidelines page shows 1.0, 2025-10-10 board page shows 0.9). | 2026-11-23 |
+| **Impact Factor (JCR)** | Not recorded. The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here; the publisher's journal page may show it. | 2026-12-22 |
 | **CiteScore** | Not collected (Scopus-licensed; not retrieved in this pass) | 2026-11-23 |
 | **Acceptance Rate** | No figure found. SciRev shows "n/a" for % accepted (https://scirev.org/journal/culture-and-psychology/ , retrieved 2026-11-23). | 2026-11-23 |
 | **Desk Rejection Rate** | No figure found. The guidelines only say manuscripts may be desk rejected without peer review if out of scope or unsuitable (mirror URL above). | 2026-11-23 |
@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: access "Subscription", optional open access through Sage Choice and Sage open access agreements (key-information box and "Publishing fees and open access" section, mirror URL above, retrieved 2026-11-23). |
-| **APC (if OA chosen)** | Not stated on the guidelines page ("See article processing charge information below" and nothing follows). Amount not recorded. |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Subscription submission cost** | "There are no fees payable to submit or publish in this journal" (guidelines). |
 | **Read & Publish agreements** | Exist; eligibility is decided by the corresponding author's affiliation at acceptance (guidelines). |
 
@@ -135,7 +135,7 @@
 | Counseling, Therapy, and Family Dynamics | 67 |
 | Academic and Historical Perspectives in Psychology | 55 |
 | Social and Intergroup Psychology | 52 |
-| Social and Cultural Dynamics | 49 |
+| Cultural Capital and Social Class | 49 |
 | Innovative Education and Learning Practices | 43 |
 
 *(Top 10 OpenAlex topic ranking, 2026-05.)*
@@ -228,7 +228,7 @@ Counts are title-or-abstract keyword matches over 299 journal articles with abst
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 SAGE 出版社層級的通用 AI 政策(未查到 Culture & Psychology 期刊專屬版本，本刊網頁亦未見額外聲明)。輔助性 AI(文法/語言潤飾)免揭露；生成式 AI 產出主要內容(文字、參考文獻、圖像、方法段落)須於投稿時揭露使用之模型；禁止用生成式 AI 捏造資料、頂替研究參與者、產生虛假引用；編輯與審稿人禁止用 GenAI 撰寫決議信或審稿意見。政策未明確說明 AI 是否可列為作者。
 
@@ -335,3 +335,5 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910. | @Zaious (AI-assisted) |

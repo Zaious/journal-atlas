@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Johns Hopkins University Press ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
 | **ISSN (Print)** | 1531-2542 as given by the publisher; the ISSN Portal lists this number as an incorrect ISSN on its confirmed record for the journal — third-party (ISSN Portal) ([publisher](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines); [ISSN Portal](https://portal.issn.org/resource/ISSN/1530-7131), read 2026-12-19) |
 | **ISSN (Online)** | 1530-7131: the ISSN Portal's confirmed record (Medium: Online, ISSN-L 1530-7131) — third-party (ISSN Portal); the publisher gives the same number as online ([ISSN Portal](https://portal.issn.org/resource/ISSN/1530-7131); [publisher](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.press.jhu.edu/journals/portal-libraries-and-academy |
 | **Author Guidelines** | https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S158759456 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 71 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.25 | 2026-12-19 |
 | **i10-index** | 530 | 2026-12-19 |
 | **Total Works** | 1410 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Review may take six to nine weeks (a stated duration, not a measured median, from an older passage of the guidelines) ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 282 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 48 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call listed; the Global Perspectives feature stopped taking submissions on 1 September 2026 ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized; two referees, members of the portal Editorial Board ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Follows the JHU Press Generative AI policy: substantive generative-AI use (in the methodology or significant content creation) must be disclosed and fully described in the manuscript text ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
 | **Source URL** | https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Subscription (Project MUSE and print); authors may post manuscripts in personal or institutional repositories, and accepted copyedited articles are posted on a JHU Press preprint server ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
 | **APC (if OA chosen)** | No article submission fee (publisher-wide statement); the journal page states no open access option or APC ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No word limit; target length approximately 25 to 35 double-spaced pages ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Approximately 100 words ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy/author-guidelines), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S158759456,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 235.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Services and Librarianship | 896 |
-| Library Science and Information Literacy | 777 |
-| Web and Library Services | 362 |
-| Library Science and Administration | 195 |
-| Information Science, Archives and Information Policy | 167 |
-| Publishing and Scholarly Communication | 164 |
-| Library Collection Development and Digital Resources | 131 |
-| Digital and Traditional Archives Management | 105 |
-| Educational Strategies and Epistemologies | 87 |
-| scientometrics and bibliometrics research | 71 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Library Science and Information Literacy | 77 | 77 of 235 |
+| Library Services and Librarianship | 48 | 48 of 235 |
+| Library Science and Administration | 17 | 17 of 235 |
+| Digital and Traditional Archives Management | 10 | 10 of 235 |
+| Web and Library Services | 8 | 8 of 235 |
+| scientometrics and bibliometrics research | 7 | 7 of 235 |
+| Library Collection Development and Digital Resources | 7 | 7 of 235 |
+| Publishing and Scholarly Communication | 5 | 5 of 235 |
+| Open Education and E-Learning | 4 | 4 of 235 |
+| Higher Education Research Studies | 3 | 3 of 235 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -190,6 +190,10 @@
 
 ### Practical Concerns
 
+| Concern | Detail |
+|---------|--------|
+| **Article types not taken** | The Global Perspectives section has been paused since 1 September 2026; other articles are open ([source](https://www.press.jhu.edu/journals/portal-libraries-and-academy), read 2026-12-22) |
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
@@ -226,3 +230,5 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Article types not taken at present. | @Zaious (AI-assisted) |

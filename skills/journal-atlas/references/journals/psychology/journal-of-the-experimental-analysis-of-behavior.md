@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0022-5002 |
 | **ISSN (Online)** | 1938-3711 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1002/%28ISSN%291938-3711 |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **URL** | https://onlinelibrary.wiley.com/journal/19383711 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [420/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [420/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (double-blind) |
+| **Type** | Double anonymous ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,17 +83,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 找不到 JEAB 專屬 AI 政策頁面(forauthors.html 對 WebFetch 回 402,只能靠 WebSearch 摘要),故採用其出版社 Wiley 的通用生成式 AI 政策作為代理事實,並標註為出版社層級而非期刊專屬。Wiley 政策:允許作者用生成式 AI 輔助草擬內容,但須在 Methods 或 Acknowledgements 中具體揭露使用方式;拼字/文法類編輯工具免揭露;禁止用 AI 產生、竄改或操縱原始研究數據與結果;AI 不得列名為作者(依 COPE 立場)。因為是有條件允許(需揭露、有使用範圍限制),評為 leniency 3、gate=conditional。未能確認 JEAB 編輯部是否有比 Wiley 通用政策更嚴格或寬鬆的期刊層級補充規定。 |
-| **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Summary** | Wiley's standard paragraph, printed on the journal's author page: AI tools cannot be listed as an author; if an author has used such a tool to develop any portion of the manuscript, its use must be described, transparently and in detail, in the Methods or Acknowledgements section ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley): spelling and grammar tools need no disclosure; AI must not generate or alter original research data or results (reading of 2026-07-13); AI-made or edited visuals are disclosed in the figure caption ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許——WebSearch 摘要指出 JEAB 會受理曾以 preprint 形式公開過的稿件,作者也可隨時將投稿版本貼上 preprint 伺服器,但需注意這可能影響雙盲審查的匿名性。未能直接 WebFetch 該頁面確認逐字條款(402 錯誤),此為 WebSearch 對該頁面的摘要轉述,建議視為中等信度。
+> AI-research note (not broken down per-stage): Allowed — a WebSearch summary indicates that JEAB will consider manuscripts previously made public as preprints, and that authors may also post the submitted version on a preprint server at any time, but note that this may affect the anonymity of double-blind review. The exact wording could not be confirmed by fetching the page directly with WebFetch (402 error); this is a relay of WebSearch's summary of the page, and it is suggested to treat it as medium confidence.
 > Source: https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2940 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,480 / GBP 2,320 / EUR 2,920 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/fundedaccess.html), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Unstructured, 200 words or less ([source](https://onlinelibrary.wiley.com/page/journal/19383711/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** JEAB 核心維持其創刊宗旨:發表關於個體有機體行為的原創實驗、技術報告、理論與綜述文章(operant/experimental analysis of behavior 傳統)。一篇 2025 年發表於 JEAB 的自我盤點文章(Fernandez & Lattal, PMC12418149)分析 1958-2023 全部文獻後指出:約 94% 的受試者仍集中在四種「典型」物種(鴿、大鼠、人類、非人靈長類);但近年(2016-2023)出現「非典型受試者」（如狗、雞、貓、金魚、蜘蛛等,共 65 物種、204 篇文章）的第二波成長,主要由 2022-2023 犬類行為專刊、2016 蜘蛛認知研究等特刊帶動,顯示期刊近期對跨物種操作制約原理的類推研究、應用動物行為與福祉研究抱持歡迎態度。未查得 2026 現行 CFP 或最新一期完整目次(Wiley 頁面對 WebFetch 回 402,僅能靠 WebSearch 片段)。
+**Current positioning (what the journal accepts now):** JEAB's core keeps to its founding aim: publishing original experiments, technical reports, theoretical and review articles on the behaviour of individual organisms (operant/experimental analysis of behavior tradition). A self-review article published in JEAB in 2025 (Fernandez & Lattal, PMC12418149), after analysing the entire literature from 1958-2023, noted: about 94% of subjects are still concentrated in four "typical" species (pigeons, rats, humans, non-human primates); but in recent years (2016-2023) there has been a second wave of growth in "atypical subjects" (e.g. dogs, chickens, cats, goldfish, spiders, 65 species and 204 articles in total), driven mainly by special issues such as the 2022-2023 canine behaviour issue and the 2016 spider cognition research, showing that the journal has recently been welcoming to cross-species analogue research on operant conditioning principles and to applied animal behaviour and welfare research. No current 2026 CFP or complete table of contents of the latest issue was found (the Wiley page returned 402 to WebFetch, leaving only WebSearch fragments).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** operant conditioning 實驗典範(單一受試者/小樣本設計), 跨物種比較與非典型物種(犬、貓、雞、魚、無脊椎動物等)之操作制約類推研究, 應用動物行為與動物福祉相關的基礎研究, 理論性/綜述性文章(theoretical and review articles), technical notes
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** operant conditioning experimental paradigms (single-subject/small-sample designs), cross-species comparison and operant conditioning analogue research with atypical species (dogs, cats, chickens, fish, invertebrates etc.), basic research related to applied animal behaviour and animal welfare, theoretical and review articles, technical notes
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿仍須置於「行為的實驗分析」(individual-organism, operant/respondent conditioning 傳統)框架下;純物種新奇性不足以構成賣點,文章需展示原理的可行性(feasibility)與類推性(generality)。
+- **Framing requirement noted by AI research:** Submissions must still be placed within the "experimental analysis of behavior" (individual-organism, operant/respondent conditioning tradition) framework; species novelty alone is not enough of a selling point, and the article needs to show the feasibility and generality of the principle.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +262,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,940 to USD 3,480; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

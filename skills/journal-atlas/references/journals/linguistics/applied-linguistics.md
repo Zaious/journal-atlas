@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "a mix of Open Access and subscription content" (why-publish copy 2024-11-19); authors choose an open access licence in the online system after acceptance and pay an open access charge (instructions copy 2024-04-06) |
-| **APC (if OA chosen)** | Amount not readable: OUP's page gives the charge through an interactive form (journal and article category selected by the user), not as text (https://web.archive.org/web/20260518115828/https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving). Real browser also failed to give the amount: the page, read 2026-11-24, offers only a form ("What is the OA charge for my article?") that needs journal and article details entered, and form entry was outside the rules of this read. The live instructions say the licence is chosen after acceptance and the charge paid then. No submission fee: the instructions copy states none, and a secondary review summary says the same (https://journalreviews.princeton.edu/2022/09/17/applied-linguistics, written 2022) |
+| **APC (if OA chosen)** | USD 5,985 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22). The licence is chosen after acceptance and the charge is paid then |
 | **Gold OA offered?** | Yes (see Model) |
 | **Read & Publish agreements** | OUP has agreements with institutions and consortia that can cover the charge; the live instructions (read 2026-11-24) say authors from participating institutions can publish open access and the institution may pay the charge; the participating-institution list itself was not read |
 
@@ -130,24 +130,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis, retrieved 2026-11-23 when the scaffold was written.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S183798913,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 383.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts as given by the scaffold, not article counts: a work can carry several topics, and the largest value (1382) is of the order of the journal's all-years total of 3064 works rather than of the 471 records of the last five years, so the counts probably span all years. They could not be recomputed for the window because the OpenAlex daily budget ran out (HTTP 429). Read them as a ranking of themes, not as counts.
-
-| Topic | Article Count |
-|-------|--------------|
-| EFL/ESL Teaching and Learning | 1382 |
-| Second Language Acquisition and Learning | 749 |
-| Multilingual Education and Policy | 517 |
-| Discourse Analysis in Language Studies | 460 |
-| Linguistics and Language Analysis | 402 |
-| Language, Discourse, Communication Strategies | 368 |
-| Linguistic and Sociocultural Studies | 363 |
-| Second Language Learning and Teaching | 264 |
-| Linguistic research and analysis | 166 |
-| Linguistics and Discourse Analysis | 161 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| EFL/ESL Teaching and Learning | 95 | 95 of 383 |
+| Multilingual Education and Policy | 69 | 69 of 383 |
+| Discourse Analysis in Language Studies | 39 | 39 of 383 |
+| Second Language Acquisition and Learning | 33 | 33 of 383 |
+| Language, Discourse, Communication Strategies | 30 | 30 of 383 |
+| Second Language Learning and Teaching | 9 | 9 of 383 |
+| Linguistic and Sociocultural Studies | 7 | 7 of 383 |
+| Linguistic Variation and Morphology | 6 | 6 of 383 |
+| Linguistics and Language Analysis | 6 | 6 of 383 |
+| Translation Studies and Practices | 5 | 5 of 383 |
 
 ### Orientation
 
@@ -246,7 +244,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Where ethically feasible, the journal "strongly encourages" making data and code available and requires publicly available datasets to be cited with an identifier such as a DOI, following the Force 11 data citation principles (instructions copy 2024-04-06, https://web.archive.org/web/20240406044740id_/https://academic.oup.com/applij/pages/General_Instructions) |
 | **OPSEC compatibility** | Double-blind: anonymise text and files, cover sheet separate, replace self-references with "author", do not list own works under "Author" in the references (instructions copy). Preprints are allowed and do not prevent submission; authors of accepted papers must update the status of any preprint with the published DOI (same copy, https://web.archive.org/web/20240406044740id_/https://academic.oup.com/applij/pages/General_Instructions) |
 | **AI use** | Follows the OUP journals disclosure policy with no journal-specific variation (see AI Policy); a permanent "AI in Applied Linguistics" section exists |
-| **Open access and cost** | Hybrid; OA charge chosen after acceptance, amount not readable (see Open Access) |
+| **Open access and cost** | Hybrid; open access is chosen after acceptance and costs USD 5,985 (see Open Access) |
 | **Funding and permissions** | Authors must name their funding sources, or state there are none, during submission; authors are asked to obtain permission from rights holders before submitting extracts, figures or tables from other works; accepted authors sign a copyright assignment form and confirm the article is original (instructions copy 2024-04-06, https://web.archive.org/web/20240406044740id_/https://academic.oup.com/applij/pages/General_Instructions) |
 | **Prior and parallel publication** | The editors assume the article is unpublished and not under consideration elsewhere in the submitted form or a modified version (instructions copy) |
 
@@ -280,7 +278,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Unreadable pages (never filled from memory):**
 - Read in a real browser 2026-11-24: https://academic.oup.com/applij/pages/General_Instructions, https://academic.oup.com/applij/pages/About, https://academic.oup.com/applij/pages/Editorial_Board, the OUP journals AI policy page, and the OUP accepted-manuscript embargo list (12 months for this journal, same as the earlier copy). Not re-read: the journal home page (the Wayback copy of 2026-11-17 stands).
-- Real browser also failed to give the APC: https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving shows it only through an interactive form, which was not filled in (no forms in this read).
 - The separate page https://academic.oup.com/applij/pages/ai-in-applied-linguistics-section was not opened; the section's scope is taken from the live instructions page.
 - Needs real-browser read: https://www.letpub.com/journal-selector/journal/11682 (LetPub lists 1 review; the review text loads dynamically and is not in the static page)
 - The journal's own self-archiving policy page and the Read and Publish agreement list were not read.
@@ -289,7 +286,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 **Fields deliberately left blank, and why:**
 - Acceptance rate, desk rejection rate, abbreviation, time to first review, transfer and cascade, reviewer reports published, reviewer recommendations, reviewer list: no source on the pages read.
 - AI policy (journal-specific) and leniency: the live instructions could not be read.
-- APC amount: interactive form.
 - Reviewer culture, competence variance, quantitative mindset bias: only SciRev n = 5 exists.
 - Author countries: OpenAlex budget exhausted; Crossref has no country field.
 - Impact factor and quartile: paywalled, not stated by policy.
@@ -319,7 +315,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: the publisher prints medians of 25 and 27.5 days for first and final decision in 2025, while SciRev entries (n = 5) report first rounds of 11.7 to 26 weeks and a desk rejection after 117 days (Review Cycle Time). The two are not reconciled.
-- **Cost**: hybrid journal; the OA charge was not readable and is chosen after acceptance (Open Access). Funder-mandated immediate open access would require the OA route (instructions copy).
+- **Cost**: hybrid journal; open access costs USD 5,985 and is chosen after acceptance (Open Access). Funder-mandated immediate open access would require the OA route (instructions copy).
 - **Self-archiving**: on the non-OA route the accepted manuscript can be placed in a repository after a 12-month embargo (Preprint Policy).
 - **Anonymisation work**: self-citations must be neutralised and the references purged of own works under "Author" (Peer Review).
 
@@ -332,7 +328,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Not Recommended For
 
 - Purely theoretical or methodological contributions without applied discussion: the instructions list these among poor fits (Framing Requirements).
-- Authors who need the APC amount or an acceptance rate before choosing: neither could be read (the APC is behind an interactive form; Open Access, Metrics).
+- Authors who need an acceptance rate before choosing: it could not be read (Metrics).
 - Formal-linguistic analysis without an applied setting; this follows from the framing rule above, not from a count (Framing Requirements).
 
 ### Rejection Fallback Chain
@@ -358,3 +354,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported before its pages were re-read in a real browser (the browser-read facts were not separately re-checked); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

@@ -19,7 +19,7 @@
 | **Publisher** | CILIP (journal of the CILIP Information Literacy Group); hosted by the University of Edinburgh's Open Hosting Service ([source](https://journals.cilip.org.uk/jil/about), read 2026-12-19) |
 | **ISSN (Print)** | None: the journal states an online ISSN only ([source](https://journals.cilip.org.uk/jil/about), read 2026-12-19) |
 | **ISSN (Online)** | 1750-5968 ([source](https://journals.cilip.org.uk/jil/about), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://journals.cilip.org.uk/jil |
 | **Author Guidelines** | https://journals.cilip.org.uk/jil/about/submissions |
 | **Society / Association** | CILIP Information Literacy Group ([source](https://journals.cilip.org.uk/jil/about), read 2026-12-19) |
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 39 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Around 30% of articles submitted (undated) ([source](https://journals.cilip.org.uk/jil/about), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.80 | 2026-12-19 |
 | **i10-index** | 183 | 2026-12-19 |
 | **Total Works** | 592 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
 | **Schedule** | Twice a year (June and December) ([source](https://journals.cilip.org.uk/jil), read 2026-12-19) |
-| **Articles per year (approx.)** | 118 *(based on total works / 5 — verify)* |
+| **Articles per year (approx.)** | 33 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Information literacy and Generation Alpha: Preparing children and young people for the 2030s and beyond — full papers due 1 June 2027 (December 2027 issue) ([source](https://journals.cilip.org.uk/jil/announcement), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymous; at least two reviewers ([source](https://journals.cilip.org.uk/jil/about/submissions), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | AI tools are not authors, and AI content may not be cited (except in papers about AI); any AI use in writing or images must be disclosed in the Methods and Declarations ([source](https://journals.cilip.org.uk/jil/policies), read 2026-12-19) |
 | **Source URL** | https://journals.cilip.org.uk/jil/policies |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Diamond (platinum) open access, CC BY-SA ([source](https://journals.cilip.org.uk/jil/policies), read 2026-12-19) |
 | **APC (if OA chosen)** | No APC (diamond open access) ([source](https://journals.cilip.org.uk/jil/policies), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,36 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Research articles 3,000 to 8,000 words, excluding references ([source](https://journals.cilip.org.uk/jil/about/submissions), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2738112162,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 132.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Science and Information Literacy | 575 |
-| Literacy, Media, and Education | 183 |
-| Library Services and Librarianship | 170 |
-| Information Science, Archives and Information Policy | 167 |
-| Educational Strategies and Epistemologies | 130 |
-| Web and Library Services | 109 |
-| Library Science and Administration | 99 |
-| Health Literacy and Information Accessibility | 59 |
-| Digital literacy in education | 24 |
-| Information Retrieval and Search Behavior | 23 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Library Science and Information Literacy | 115 | 115 of 132 |
+| Misinformation and Its Impacts | 4 | 4 of 132 |
+| Library Science and Administration | 4 | 4 of 132 |
+| Wikis in Education and Collaboration | 2 | 2 of 132 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +220,4 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

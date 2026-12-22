@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0034-4125 |
 | **ISSN (Online)** | 1469-901X |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/action/displayJournal?jid=RES |
+| **URL** | https://www.cambridge.org/core/journals/religious-studies |
 | **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/religious-studies/information/author-instructions/preparing-your-materials |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.cambridge.org/core/journals/religious-studies/information/author-instructions/preparing-your-materials), read 2026-12-22) |
@@ -42,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | SciRev's most recent logged submission for this journal was withdrawn by the author ("drawn back") rather than accepted or rejected; that submitter rated the overall process 4.0/5 ("very good process") but rated manuscript feedback difficulty 5.0/5 ("very difficult"), with review-report quality rated 4.0/5, averaging ~2.0 reviewers and ~2.0 rounds. This is a single data point, not a stable acceptance-rate figure. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [148/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [148/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -69,13 +69,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double-blind ([source](https://www.cambridge.org/core/journals/religious-studies/information/peer-review-information), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.cambridge.org/core/journals/religious-studies/information/author-instructions
+> Source: https://www.cambridge.org/core/journals/religious-studies/information/peer-review-information
 
 ### AI Policy
 
@@ -103,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Full OA for research articles ([source](https://www.cambridge.org/core/journals/religious-studies/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax ([source](https://www.cambridge.org/core/journals/religious-studies/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -125,22 +125,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S124201077,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 358.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Theology and Philosophy of Evil | 1562 |
-| Religion and Society Interactions | 512 |
-| Biblical Studies and Interpretation | 472 |
-| Karl Barth and Christian Theology | 396 |
-| Diverse Scientific and Economic Studies | 389 |
-| Medieval Philosophy and Theology | 355 |
-| American Constitutional Law and Politics | 303 |
-| Legal case studies and regulations | 283 |
-| Philosophy and Theoretical Science | 259 |
-| War, Ethics, and Justification | 237 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Study and Philosophy of Religion | 99 | 99 of 358 |
+| Theology and Philosophy of Evil | 64 | 64 of 358 |
+| Karl Barth and Christian Theology | 32 | 32 of 358 |
+| Epistemology, Ethics, and Metaphysics | 24 | 24 of 358 |
+| Philosophy and Theoretical Science | 12 | 12 of 358 |
+| Medieval Philosophy and Theology | 10 | 10 of 358 |
+| Indian and Buddhist Studies | 9 | 9 of 358 |
+| Philosophical Ethics and Theory | 7 | 7 of 358 |
+| Medieval and Classical Philosophy | 7 | 7 of 358 |
+| Islamic Thought and Society Studies | 5 | 5 of 358 |
 
 ### Orientation
 
@@ -247,3 +247,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

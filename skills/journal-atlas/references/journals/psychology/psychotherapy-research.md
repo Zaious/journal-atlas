@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1468-4381 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/tpsr20/current |
-| **Author / Submission Guidelines** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tpsr20 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 26% (Taylor & Francis journal page) ([source](https://www.tandfonline.com/journals/tpsr20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [72/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [72/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymized peer review, minimum two independent referees, plus initial editor screening (desk-review stage exists but no published rate) |
+| **Type** | Single anonymous, by two independent reviewers, after an editor has checked that the paper is suitable ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tpsr20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure only |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 無法直接抓取 tandfonline.com 上該刊專屬的 Instructions for Authors 頁面(反覆 403),故本欄僅能依 Taylor & Francis 出版社層級的公開 AI 政策(非期刊專屬,未見期刊另立更嚴格條款的公開證據)。政策要點:允許使用生成式 AI 做語言潤色、文獻分類式搜尋、輔助程式撰寫;禁止用 AI 產生或竄改圖片/圖表/原始研究數據;AI 不得列名作者;作者須在 Methods 或 Acknowledgments 揭露工具全名、用途與理由。判定為條件式放行(gate=conditional,需揭露),寬容度中等(3/5:非全面禁止,但核心寫作與分析仍要求人類把關與揭露)。 |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Journal's own instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript; if none was used, say so ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tpsr20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tpsr20 |
 
 ### Preprint Policy
 
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | 35 pages in APA 7 format, including tables, references, captions and endnotes; longer manuscripts need a rationale in the cover letter — third-party (Livewrite; limit stated in pages) ([source](https://livewrite.app/journals/psychotherapy-research), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 200 words, structured (Objective, Method, Results, Conclusion) — third-party (Articlo) ([source](https://www.getarticlo.com/journals/psychotherapy-research), read 2026-12-18) |
+| **Abstract limit** | Structured, 200 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tpsr20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -264,3 +264,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (length limit and abstract limit (third-party), open access model, APC, time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit now cites the journal; the journal's own AI rule added. | @Zaious (AI-assisted) |

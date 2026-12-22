@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S196734849,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 145,445.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Cancer-related molecular mechanisms research | 3478 |
-| MicroRNA in disease regulation | 3218 |
-| RNA modifications and cancer | 3147 |
-| Gut microbiota and health | 3123 |
-| Neural dynamics and brain function | 3001 |
-| Liver Disease Diagnosis and Treatment | 2882 |
-| Plant and animal studies | 2629 |
-| Epigenetics and DNA Methylation | 2596 |
-| Genomics and Phylogenetic Studies | 2578 |
-| Functional Brain Connectivity Studies | 2413 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Gut microbiota and health | 806 | 806 of 145445 |
+| Computational Drug Discovery Methods | 778 | 778 of 145445 |
+| Adsorption and biosorption for pollutant removal | 772 | 772 of 145445 |
+| SARS-CoV-2 and COVID-19 Research | 755 | 755 of 145445 |
+| COVID-19 epidemiological studies | 647 | 647 of 145445 |
+| COVID-19 Clinical Research Studies | 617 | 617 of 145445 |
+| Advanced Neural Network Applications | 602 | 602 of 145445 |
+| Nanoparticles: synthesis and applications | 587 | 587 of 145445 |
+| AI in cancer detection | 567 | 567 of 145445 |
+| Retinal Diseases and Treatments | 555 | 555 of 145445 |
 
 ### Orientation
 
@@ -224,3 +224,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from OA generalist family conventions (Scientific Reports / PLOS ONE / Heliyon norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

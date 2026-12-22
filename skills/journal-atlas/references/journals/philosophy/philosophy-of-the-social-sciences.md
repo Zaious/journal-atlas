@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the guidelines page. SciRev has 0 reviews (https://scirev.org/journal/philosophy-of-the-social-sciences/, retrieved 2026-11-23) and the APA Journal Survey (https://apasurvey.philx.org/journals, 108 journals listed on 4 pages, checked 2026-11-23) has no entry for this journal | 2026-11-23 |
 | **Desk Rejection Rate** | Not published; no source reports it (same checks) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [171/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [171/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -102,7 +102,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: authors may opt into gold open access through Sage Choice for a publication fee, with the peer-review process unchanged (guidelines, Sage-hosted copy retrieved 2026-11-23). Sage's journal homepage lists both "Open Access" and "Restricted access" articles side by side (Wayback snapshot 2025-06-29) |
-| **APC (if OA chosen)** | Not stated on the guidelines page; the guidelines point to Sage's Sage Choice page and price list, which returned 403 or had no archived copy. No figure is recorded |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Not stated on the pages read |
 
 ---
@@ -131,7 +131,7 @@ Source for this section: https://sage.cnpereading.com/storage/ext/submission-gui
 
 | Topic | Article Count |
 |-------|--------------|
-| Philosophy and History of Science | 384 |
+| Philosophy of Biology and Scientific Explanation | 384 |
 | Contemporary Sociological Theory and Practice | 247 |
 | Economic Theory and Institutions | 226 |
 | Critical Realism in Sociology | 178 |
@@ -140,7 +140,7 @@ Source for this section: https://sage.cnpereading.com/storage/ext/submission-gui
 | Political Economy and Marxism | 133 |
 | Political Philosophy and Ethics | 123 |
 | Pragmatism in Philosophy and Education | 95 |
-| Philosophy, Science, and History | 89 |
+| Logic and Philosophy of Science | 89 |
 
 ### Orientation
 
@@ -255,7 +255,6 @@ Counts of articles mentioning each topic in titles/abstracts, 138 articles with 
 **Deliberately blank, and why:**
 - Peer-review type (blind or open), transfer policy, reviewer-report publication, R+R rounds: not stated in the guide text; no other source read.
 - Word limit and its negotiability: not stated in the guide.
-- APC: the Sage Choice page and price list returned 403 and had no archived copy; the generic Sage range seen in a search summary is not specific to this journal and is not recorded.
 - Acceptance rate, desk-rejection rate, total handling time, reviewer culture: no source reports them (SciRev 0 reviews, no APA survey entry, no forum posts).
 - Current editorial board: only a 2022 snapshot was readable.
 - Post-acceptance embargo for the accepted manuscript: Sage's author-archiving policy page was not readable.
@@ -286,7 +285,7 @@ Counts of articles mentioning each topic in titles/abstracts, 138 articles with 
 - House style: Chicago "B" references, American spelling, no contractions, fully spelled-out dates, double-spaced final copy (Voice & Style).
 - Timeline: the only figure is the journal's own norm of 2 to 4 months for refereeing; no observed times exist (Review Cycle Time).
 - Unknown review model: the guide does not say whether review is blind, so anonymisation requirements need checking in the submission system (Peer Review table).
-- OA cost is not recorded: Sage Choice fee not read (Open Access table).
+- Open access costs USD 3,910 (Open Access table).
 
 ### Best Suited For
 
@@ -322,3 +321,5 @@ Counts of articles mentioning each topic in titles/abstracts, 138 articles with 
 | 2026-11-23 | Verifier corrections: Schedule sentence corrected from a per-volume Crossref recount (volume 51 issues 2-6 in the 2021 window, volume 52 issue "1-2" combined, volumes 53-56 issues 1-6) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0011-0000 |
 | **ISSN (Online)** | 1552-3861 |
 | **Founded** | *(pending)* |
-| **URL** | http://tcp.sagepub.com/ |
-| **Author / Submission Guidelines** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **URL** | https://journals.sagepub.com/home/tcp |
+| **Author / Submission Guidelines** | https://journals.sagepub.com/author-instructions/TCP |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 28.1% — third-party (JournalCompass, publisher-reported, 2026-12-03) ([source](https://journalcompass.com/en/journals/counseling-psychologist-00110000.html), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [212/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [212/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (Sage submission guidelines) ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
+| **Type** | The page names two models: its summary box says double anonymized, its text says single-anonymized (the reviewer's name is hidden from the author) ([source](https://journals.sagepub.com/author-instructions/TCP), read 2026-12-22). Double-anonymized (Sage submission guidelines) ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,17 +83,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 SAGE 出版社通用 AI 政策(未找到 TCP 期刊專屬版本)。分三類:輔助性 AI(文法/語言潤飾)免揭露;生成性 AI(影響研究方法、分析、結果或結論的內容生成,如文獻回顧輔助、翻譯、程式碼、資料視覺化)須於投稿時揭露並經編輯團隊評估;禁止用 AI 捏造文字/數據/引用、取代真實研究參與者、將 AI 生成圖像充當原創研究成果,LLM 不得列為作者。無需事前正式編輯核准,但揭露後的使用受編輯評估,未揭露使用可能依 COPE 準則觸發調查——故標記為 conditional gate。TCP 期刊投稿指南(SAGE PDF)未提及任何期刊專屬 AI 條款,故 leniency 分數基於通用 SAGE 政策外推,非 TCP 專屬第一手資料。 |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Summary** | Journal's guidelines: AI chatbots such as ChatGPT should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/TCP), read 2026-12-22). Publisher-wide (SAGE, reading of 2026-07-13): Three classes: assistive AI (grammar/language polishing) need not be disclosed; generative AI (content generation affecting research method, analysis, results or conclusions, such as literature review assistance, translation, code, data visualisation) must be disclosed at submission and assessed by the editorial team; using AI to fabricate text/data/citations, replace real research participants, or pass off AI-generated images as original research results is prohibited, and LLMs may not be listed as authors. No formal prior editorial approval is needed, but use after disclosure is subject to editorial assessment, and undisclosed use may trigger an investigation under COPE guidelines |
+| **Source URL** | https://journals.sagepub.com/author-instructions/TCP |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): SAGE 一般政策支持發布 preprint(於 preprint 平台/學術協作網路),但具體允許哪個版本(投稿前/接受前)因期刊而異,官方文件建議查閱該期刊具體指南;TCP 期刊專屬 preprint 條款未在可存取頁面中找到明確文字(WebFetch 對 journals.sagepub.com/author-instructions/tcp 動態頁面僅回傳導覽框架,未能取得完整內文)。
+> AI-research note (not broken down per-stage): SAGE's general policy supports releasing preprints (on preprint platforms/academic collaboration networks), but which version is specifically allowed (pre-submission/pre-acceptance) varies by journal, and the official documents advise checking the journal's specific guidelines; no clear wording of a TCP journal-specific preprint clause was found on accessible pages (WebFetch of the dynamic page journals.sagepub.com/author-instructions/tcp returned only the navigation frame, and the full body text could not be obtained).
 > Source: https://www.sagepub.com/journals/publication-ethics-policies/prior-publication
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/TCP), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -103,7 +103,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: optional open access for a fee via Sage Choice ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
-| **APC (if OA chosen)** | $3,650 if open access is chosen — third-party (OpenAlex via JournalCompass, observed 2026-11-01); no fees to submit or publish otherwise ([Sage](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3); [JournalCompass](https://journalcompass.com/en/journals/counseling-psychologist-00110000.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no fees to submit or publish otherwise ([Sage](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/TCP), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** TCP 持續發表以下主題(依近期 2025-2026 文章標題/摘要佐證):多元文化與跨文化能力、社會正義(如 2026 年 Vera & Speight 之 Delphi 研究《The Future of Social Justice in Counseling Psychology》)、諮商心理學價值觀與願景聲明(2026 Pieterse et al.《Enacting the Values of the Society of Counseling Psychology》)、職業心理學、評估、國際諮商與研究、預防與介入、健康、訓練與督導。期刊設有 International Forum 與 Legacies and Tradition Forum 兩個常態專欄。
+**Current positioning (what the journal accepts now):** TCP keeps publishing the following topics (supported by recent 2025-2026 article titles/abstracts): multicultural and cross-cultural competence, social justice (e.g. Vera & Speight's 2026 Delphi study "The Future of Social Justice in Counseling Psychology"), counseling psychology values and vision statements (2026 Pieterse et al. "Enacting the Values of the Society of Counseling Psychology"), vocational psychology, assessment, international counseling and research, prevention and intervention, health, training and supervision. The journal has two standing columns, International Forum and Legacies and Tradition Forum.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 概念性/理論性論文, 整合性文獻回顧, 質性研究, 量化實證研究, 歷史性論文, Delphi 法研究, 多元文化/社會正義取向研究, 國際/跨文化比較研究
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** conceptual/theoretical papers, integrative literature reviews, qualitative research, quantitative empirical research, historical papers, Delphi method research, multicultural/social justice oriented research, international/cross-cultural comparative research
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 多數 TCP 文章屬於「Major Contributions」(針對特定主題的深度概念性/整合性論述,常附帶多篇回應評論)或「Articles」(較廣泛主題,含歷史性文章、跨群體與國際視角文章);純量化實證研究須明確扣連諮商心理學理論或實務意涵才易獲青睞,但此為概述推論非逐字政策引用。
+- **Framing requirement noted by AI research:** Most TCP articles are "Major Contributions" (in-depth conceptual/integrative treatments of a specific topic, often with several response commentaries) or "Articles" (broader topics, including historical articles and articles with cross-group and international perspectives); purely quantitative empirical research must tie clearly to counseling psychology theory or practice implications to be favoured, but this is a summarising inference, not a verbatim policy quotation.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -264,3 +265,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review (corrected to double-anonymized), length limit, abstract limit, open access model, APC/decision time/acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page; peer review type: the page names two models, both now given. | @Zaious (AI-assisted) |

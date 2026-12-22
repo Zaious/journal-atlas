@@ -104,7 +104,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access: "now a fully open access journal", for articles accepted from 1 August 2020 (guidelines copy 2026-02-15; about copy 2026-02-08). OpenAlex labels all 198 works dated 2021-01-01 to 2026-11-23 as diamond open access, i.e. open with no author fee (https://api.openalex.org/works?filter=primary_location.source.id:S30594836,from_publication_date:2021-01-01,to_publication_date:2026-11-23&group_by=open_access.oa_status, retrieved 2026-11-23). OpenAlex's DOAJ flag for the source is false (https://api.openalex.org/sources/S30594836); DOAJ itself was not queried |
+| **Model** | Full OA: fully open access: "now a fully open access journal", for articles accepted from 1 August 2020 (guidelines copy 2026-02-15; about copy 2026-02-08). OpenAlex labels all 198 works dated 2021-01-01 to 2026-11-23 as diamond open access, i.e. open with no author fee (https://api.openalex.org/works?filter=primary_location.source.id:S30594836,from_publication_date:2021-01-01,to_publication_date:2026-11-23&group_by=open_access.oa_status, retrieved 2026-11-23). OpenAlex's DOAJ flag for the source is false (https://api.openalex.org/sources/S30594836); DOAJ itself was not queried |
 | **APC (if OA chosen)** | Currently waived: "Article processing charges (APCs) are currently being waived" (about copy 2026-02-08, https://web.archive.org/web/20260208082331/https://academic.oup.com/jcmc/pages/About; the same sentence is in the guidelines copy 2026-02-15, with a "CC BY licence - $0" line). The live about page (https://academic.oup.com/jcmc/pages/About, read in a real browser 2026-11-24) repeats "Article processing charges (APCs) are currently being waived". Whether and when charges will start is not stated. The live guidelines also embed OUP's charge calculator (manuscript category and corresponding-author country choices, a Low and Middle Income Countries discount) as a form; it was not filled in, so no future figure was read (real browser also failed on this point: form entry was outside the rules of this read) |
 | **Read & Publish agreements** | The live guidelines (2026-11-24) describe OUP Read and Publish agreements in general (the corresponding author's primary affiliation at submission decides eligibility and changing the corresponding author afterwards to reach funding is not permitted), although the APC is currently waived for this journal |
 
@@ -129,24 +129,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S30594836,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 164.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts from the source record (https://api.openalex.org/sources/S30594836), not article counts: a work can carry several topics, and the first row (266) is not a count of articles. The scaffold labels them "last 5 years", but 1206 works are on the record in all, so the period is not verified.
-
-| Topic | Article Count |
-|-------|--------------|
-| Media and Digital Communication | 266 |
-| Social Media and Politics | 191 |
-| Digital Communication and Language | 172 |
-| Impact of Technology on Adolescents | 134 |
-| News Media Framing and Political Communication | 104 |
-| Digital Marketing and Social Media | 70 |
-| Knowledge Management and Sharing | 64 |
-| Misinformation and Its Impacts | 57 |
-| Technology Adoption and User Behaviour | 56 |
-| Online and Blended Learning | 55 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Impact of Technology on Adolescents | 25 | 25 of 164 |
+| Social Media and Politics | 11 | 11 of 164 |
+| Misinformation and Its Impacts | 10 | 10 of 164 |
+| Hate Speech and Cyberbullying Detection | 9 | 9 of 164 |
+| Media and Digital Communication | 8 | 8 of 164 |
+| Privacy, Security, and Data Protection | 6 | 6 of 164 |
+| News Media Framing and Political Communication | 4 | 4 of 164 |
+| Social Robot Interaction and HRI | 4 | 4 of 164 |
+| Ethics and Social Impacts of AI | 4 | 4 of 164 |
+| Information Systems Theories and Implementation | 4 | 4 of 164 |
 
 ### Orientation
 
@@ -199,7 +197,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **First-person voice acceptance (0-5)** | Not scored. Sample (abstract-only text; titles and full texts not searched): in Crossref abstracts, 128 of 191 (67.0%) contain a first-person word (pattern `\b(?:I\|[Ww]e\|[Mm]y\|[Oo]ur)\b`, case-sensitive; plural "we" may be generic or authorial); among the 10 most recent abstracts by publication date, 6 contain one (DOIs ending zmag024, zmag019, zmag020, zmag022, zmag012, zmag014 contain it; zmag025, zmag016, zmag021, zmag023 do not; all under https://doi.org/10.1093/jcmc/). Abstracts only: full texts were not read; the guidelines give no first-person rule except that self-citations must not use "our"-style wording that reveals identity |
+| **First-person voice acceptance (0-5)** | Not scored. Sample (abstract-only text; titles and full texts not searched): in Crossref abstracts, 128 of 191 (67.0%) contain a first-person word (pattern `\b(?:I\|[Ww]e\|[Mm]y\|[Oo]ur)\b`, case-sensitive; plural "we" may be generic or authorial); among the 10 most recent abstracts by publication date, 6 contain one (DOIs ending zmag024, zmag019, zmag020, zmag022, zmag012, zmag014 contain it; zmag025, zmag016, zmag021, zmag023 do not; all under the DOI prefix 10.1093/jcmc/). Abstracts only: full texts were not read; the guidelines give no first-person rule except that self-citations must not use "our"-style wording that reveals identity |
 | **Expected density** | Length ceiling 10,000 words including references and endnotes (guidelines copy 2026-02-15). Crossref author lists for 192 of 200 records: 1 author 27, 2 authors 67, 3 authors 47, 4 or more 51 |
 | **Abstract and keywords** | Maximum 250 words; 5-7 keywords; abstract on page 1; lay summary up to 200 words after acceptance, avoiding citations and abbreviations, with a Flesch Reading Ease above 65 recommended (guidelines copy 2026-02-15) |
 | **Writing style notes** | APA 7th edition; headings in title case; alt text required for figures; own work cited in normal citation style, with no "Authors" placeholder (guidelines copy 2026-02-15, https://web.archive.org/web/20260215021251/https://academic.oup.com/jcmc/pages/General_Instructions). The editor asks for "clear and compelling writing" (call-for-papers copy 2024-05-29) |
@@ -350,3 +348,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; the partial wording was corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (author guidelines, about page APC waiver, editorial board 112 entries, AI policy, embargo list; future APC still behind a form) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access model put first in its row; dead link replaced by plain text. | @Zaious (AI-assisted) |

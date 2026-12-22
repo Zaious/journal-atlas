@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1534-7362 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://journalofvision.org/ |
+| **URL** | https://jov.arvojournals.org/ |
 | **Author / Submission Guidelines** | https://www.arvo.org/uploads/files/general/Annual-Meeting/Abstracts/2026/2026-Abstract-Submission-Policies-Procedures.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +39,9 @@
 | **h-index** | 182 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.39 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 整體評價 4.5/5.0(審稿報告品質與稿件處理),最新一筆評論標註『Excellent process』,審稿意見嚴苛度評為 3.0/5.0(中等);惟 SciRev 樣本量極小(僅約 2 筆評論),不足以代表普遍經驗。中文學術論壇(小木虫該期刊詞條頁)未提供任何審稿速度、接受率或審稿人評論等實測資料;Reddit r/AskAcademia 搜尋『Journal of Vision』相關審稿經驗查無結果;知乎/fabiaoji 亦未查得針對本刊的具體討論串。 | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | 約 16%(SciRev 標示為『imm. rejected 立即拒絕』)[樣本數極小] | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [279/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Acceptance Rate** | SciRev overall rating 4.5/5.0 (review report quality and manuscript handling), the latest review notes "Excellent process", and the harshness of review comments is rated 3.0/5.0 (medium); but the SciRev sample is very small (only about 2 reviews), not enough to represent general experience. The Chinese academic forum (小木虫 entry page for this journal) provides no measured data on review speed, acceptance rate or reviewer comments; a Reddit r/AskAcademia search for review experiences related to "Journal of Vision" found none; no discussion thread specifically about this journal was found on 知乎/fabiaoji either. | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | About 16% (labelled by SciRev as "imm. rejected", immediately rejected) [very small sample] | AI research |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [279/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 第一輪決定約 1.8 個月;整體(投稿至接受)平均 5.9 個月 [SciRev,樣本數極小,僅少量評論] | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 5.9 months in total (SciRev). Detail: First-round decision about 1.8 months; overall (submission to acceptance) average 5.9 months [SciRev, very small sample, only a few reviews] | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 只找到 ARVO 年會摘要投稿的生成式 AI 政策(明確禁止 AI 列名作者,要求揭露 AI 產生/編輯之文字或圖像內容,註明工具名稱/版本/來源與使用日期),此政策明確涵蓋 ARVO 年會摘要;JOV 的『ForAuthors』頁面列出獨立的『ARVO Artificial Intelligence Policy』項目,顯示該政策也適用/連結至期刊投稿流程,但該頁面(jov.arvojournals.org/ss/forauthors.aspx)對 WebFetch 回傳 403,無法直接讀取期刊專屬條文全文,故未能確認 JOV 稿件層級是否有額外/不同細節。 |
+| **Summary** | Only a generative AI policy for ARVO annual meeting abstract submissions was found (it explicitly prohibits listing AI as an author and requires disclosure of AI-generated/edited text or image content, stating tool name/version/source and date of use), and this policy explicitly covers ARVO annual meeting abstracts; JOV's "ForAuthors" page lists a separate "ARVO Artificial Intelligence Policy" item, showing that the policy also applies to/is linked from the journal submission process, but that page (jov.arvojournals.org/ss/forauthors.aspx) returned 403 to WebFetch and the full journal-specific wording could not be read directly, so it could not be confirmed whether there are extra/different details at the JOV manuscript level. |
 | **Source URL** | https://www.arvo.org/uploads/files/general/Annual-Meeting/Abstracts/2026/2026-Abstract-Submission-Policies-Procedures.pdf |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。ARVO 出版倫理聲明指出:只要期刊考慮的稿件是首次以完整形式發表,先前以非同行評審之預印本伺服器(如 bioRxiv、arXiv)形式張貼草稿並不構成『重複發表』,不影響投稿資格;作者須在投稿時揭露任何先前版本的存在,並確保 ARVO 出版政策與原始資料庫政策不衝突;正式發表後須更新預印本伺服器上的版本並連結至期刊網站正式版。
+> AI-research note (not broken down per-stage): Allowed. The ARVO publication ethics statement says: as long as the manuscript the journal is considering is being published in full form for the first time, earlier posting of a draft on a non-peer-reviewed preprint server (e.g. bioRxiv, arXiv) does not constitute "duplicate publication" and does not affect eligibility to submit; authors must disclose the existence of any previous version at submission and make sure ARVO publication policy does not conflict with the original repository's policy; after formal publication the version on the preprint server must be updated and linked to the official version on the journal website.
 > Source: https://www.arvo.org/About/policies/arvo-publications-ethics-statement/
 
 | Stage | Allowed? | Notes |
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | 1850 USD |
+| **APC (if OA chosen)** | USD 1,850 — third-party (OpenAlex; no figure was read on a page of the journal) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 根據可查得的少量摘要與期刊介紹,JOV 目前收稿範圍涵蓋空間視覺(spatial vision)、眼動與知覺的交互(eye movements and perception)、視覺搜尋之計算建模、色彩視覺之神經計算建模等主題,顯示期刊持續接受心理物理實驗研究與計算/建模取向的視覺科學論文。
+**Current positioning (what the journal accepts now):** Based on the small number of abstracts and journal descriptions that could be found, JOV's current scope covers topics such as spatial vision, the interaction of eye movements and perception, computational modelling of visual search, and neural computational modelling of colour vision, showing that the journal continues to accept vision science papers with psychophysics experimental and computational/modelling approaches.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** psychophysics 心理物理實驗, eye-tracking / oculomotor 眼動研究, computational/neural modeling 計算與神經建模
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** psychophysics experiments, eye-tracking / oculomotor research, computational/neural modeling
 
 ---
 
@@ -260,3 +260,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee marked as a third-party figure. | @Zaious (AI-assisted) |

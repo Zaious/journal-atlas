@@ -101,7 +101,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access with immediate access; authors keep copyright; CC BY-NC 4.0 from volume 30, CC BY-NC-ND for volumes 1 to 29 (open-access page, Wayback copy 2026-05-19, https://web.archive.org/web/20260519125033id_/https://publicera.kb.se/ir/openaccess) |
+| **Model** | Full OA: fully open access with immediate access; authors keep copyright; CC BY-NC 4.0 from volume 30, CC BY-NC-ND for volumes 1 to 29 (open-access page, Wayback copy 2026-05-19, https://web.archive.org/web/20260519125033id_/https://publicera.kb.se/ir/openaccess) |
 | **APC (if OA chosen)** | None: "does not charge author or publication fees" (same page copy) |
 | **Gold OA offered?** | Yes, the only route |
 | **Read & Publish agreements** | Not applicable (no charge) |
@@ -325,3 +325,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; pages wrongly recorded as unreadable were read from archive copies and used afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
+| 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |

@@ -90,7 +90,7 @@
 |-------|----------|-------|
 | Pre-submission | Not stated | Nothing already published or under submission elsewhere; preprints are not mentioned ([source](https://thinker.nccu.edu.tw/PageDoc?fid=11813), read 2026-12-21) |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | Embargo: __ months |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
 | Version of Record | *(pending)* | |
 
 ### Open Access
@@ -220,3 +220,4 @@
 |------|--------|----|
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |

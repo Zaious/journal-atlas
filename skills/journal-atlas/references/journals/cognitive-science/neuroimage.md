@@ -116,22 +116,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S103225281,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 3,419.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Functional Brain Connectivity Studies | 9255 |
-| Neural dynamics and brain function | 5815 |
-| Advanced MRI Techniques and Applications | 5201 |
-| Advanced Neuroimaging Techniques and Applications | 4961 |
-| Neural and Behavioral Psychology Studies | 3661 |
-| EEG and Brain-Computer Interfaces | 3444 |
-| Visual perception and processing mechanisms | 1772 |
-| Memory and Neural Mechanisms | 1283 |
-| Neurobiology of Language and Bilingualism | 1266 |
-| Face Recognition and Perception | 1249 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Functional Brain Connectivity Studies | 666 | 666 of 3419 |
+| Advanced MRI Techniques and Applications | 329 | 329 of 3419 |
+| Advanced Neuroimaging Techniques and Applications | 238 | 238 of 3419 |
+| Neural and Behavioral Psychology Studies | 209 | 209 of 3419 |
+| Neural dynamics and brain function | 146 | 146 of 3419 |
+| EEG and Brain-Computer Interfaces | 116 | 116 of 3419 |
+| Visual perception and processing mechanisms | 111 | 111 of 3419 |
+| Transcranial Magnetic Stimulation Studies | 110 | 110 of 3419 |
+| Action Observation and Synchronization | 98 | 98 of 3419 |
+| Neurobiology of Language and Bilingualism | 93 | 93 of 3419 |
 
 ### Orientation
 
@@ -257,3 +257,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from neuroscience / cognitive-neuroscience family conventions (Cerebral Cortex / NeuroImage / J Cog Neurosci norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

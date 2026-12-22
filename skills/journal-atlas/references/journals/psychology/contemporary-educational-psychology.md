@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier BV |
 | **ISSN (Print)** | 0361-476X |
 | **ISSN (Online)** | 1090-2384 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.journals.elsevier.com/contemporary-educational-psychology |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.sciencedirect.com/journal/contemporary-educational-psychology/publish/guide-for-authors |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S64506217 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 222 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.93 | 2026-12-15 |
 | **i10-index** | 1617 | 2026-12-16 |
 | **Total Works** | 2381 | 2026-12-15 |
@@ -53,15 +53,15 @@
 | **Time to first decision** | 23 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology), read 2026-12-18) | |
 | **Time to first review** | ~4.4 months avg (17.3 weeks in latest logged case) | Per SciRev self-reported data (n=2 reviews only) — low confidence, small sample |
 | **Time to acceptance (total)** | ~7.7 months (accepted case) | Per SciRev self-reported data (n=2 reviews, average 2.5 review rounds) — low confidence, single data point |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 469 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 75 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (Elsevier article sharing policy permits preprints) | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | Recommended no updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 24 months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 4,030 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +107,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Not more than 37 double-spaced pages including title page, abstract, references, tables, figures and notes; multi-study or qualitative manuscripts may exceed 37 but should generally not exceed 52 (limit stated in pages) ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology/publish/guide-for-authors), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/contemporary-educational-psychology/publish/guide-for-authors), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -121,7 +121,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -140,9 +142,9 @@
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -265,3 +267,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

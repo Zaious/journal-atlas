@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0031-8205 |
 | **ISSN (Online)** | 1933-1592 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.blackwellpublishing.com/journal.asp?ref=0031-8205 |
-| **Author / Submission Guidelines** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
+| **URL** | https://onlinelibrary.wiley.com/journal/19331592 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/19331592/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | A ~15% overall acceptance rate figure appeared in one AI-summarized search result but could not be traced to a primary/first-hand source (not SciRev, not a forum post) - treated as unverified and excluded from the confident record per the facts-only rule. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [44/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [44/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2630 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/19331592/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/19331592/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Papers over 15,000 words, all words included, cannot be considered ([source](https://onlinelibrary.wiley.com/page/journal/19331592/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -134,7 +134,7 @@
 | Philosophy and Theoretical Science | 1717 |
 | Philosophical Ethics and Theory | 919 |
 | Classical Philosophy and Thought | 729 |
-| Philosophy and History of Science | 642 |
+| Philosophy of Biology and Scientific Explanation | 642 |
 | Free Will and Agency | 454 |
 | Phenomenology and Existential Philosophy | 430 |
 | Political Philosophy and Ethics | 388 |
@@ -246,3 +246,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added. | @Zaious (AI-assisted) |

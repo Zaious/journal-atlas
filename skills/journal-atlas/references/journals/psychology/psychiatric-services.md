@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1075-2730 |
 | **ISSN (Online)** | 1557-9700 |
 | **Founded** | *(pending)* |
-| **URL** | http://psychservices.psychiatryonline.org/ |
+| **URL** | https://psychiatryonline.org/journal/ps |
 | **Author / Submission Guidelines** | https://psychiatryonline.org/ps/ps_ifora (page fetch blocked 403; facts triangulated via WebSearch snippets of this same page, plus general APA Publishing generative-AI policy referenced across APA journals) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | LetPub Chinese-author aggregate describes acceptance as '容易' (relatively easy/favorable), but this is a small, self-selected sample with no numeric acceptance rate given and no listed recent Chinese-author publications in the same database entry, so treat as low-confidence directional signal only. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [1058/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [1058/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
 | **Leniency (1-5)** | 2 |
-| **Summary** | APA Publishing (covers Psychiatric Services as an APA journal) requires full disclosure of any generative-AI use in the manuscript text/methods and in the cover letter. Generative-AI tools cannot be listed as authors; authors remain fully responsible for all AI-assisted content; AI-generated images are prohibited; AI output may not be cited as a primary source. This is a disclosure-and-restriction policy (not an outright ban, not fully open) — hence leniency 2 (permitted only under disclosure + real restrictions on images/citation). Could not directly load the live ps_ifora page (403 Forbidden to WebFetch) to confirm this exact page still states the same wording as of 2026-07-13, so treat leniency/gate as APA-Publishing-wide policy inferred to apply to this journal, not independently verified on the journal's own current page. |
-| **Source URL** | https://psychiatryonline.org/ps/ps_ifora (page fetch blocked 403; facts triangulated via WebSearch snippets of this same page, plus general APA Publishing generative-AI policy referenced across APA journals) |
+| **Summary** | Journal's own instructions: AI may not be used to draft opinion pieces or letters to the editor, or in peer review ([source](https://psychiatryonline.org/ps/ps_ifora), read 2026-12-22). Also, per the reading of 2026-07-13: full disclosure of generative AI use in the manuscript and the cover letter; AI cannot be an author; no AI-generated images; AI output may not be cited as a primary source |
+| **Source URL** | https://psychiatryonline.org/ps/ps_ifora |
 
 ### Preprint Policy
 
@@ -264,3 +264,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal's own AI rule added. | @Zaious (AI-assisted) |

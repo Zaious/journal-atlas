@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0925-0166 |
 | **ISSN (Online)** | 1879-5811 |
 | **Founded** | *(pending)* |
-| **URL** | http://library.nlx.com/Journals/fst.htm |
+| **URL** | https://www.pdcnet.org/fichte |
 | **Author / Submission Guidelines** | https://brill.com/page/509467 |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | German, English, French ([source](https://brill.com/fileasset/downloads_products/Author_Instructions/FIS.pdf), read 2026-12-22) |
@@ -134,14 +134,14 @@
 |-------|--------------|
 | Philosophy and Historical Thought | 866 |
 | Kantian Philosophy and Modern Interpretations | 732 |
-| Humanities and Social Sciences | 416 |
+| Social Acceleration and Temporality | 416 |
 | Philosophical Ethics and Theory | 365 |
 | German Literature and Culture Studies | 331 |
 | Philosophical Thought and Analysis | 287 |
 | Nietzsche, Schopenhauer, and Hegel | 281 |
 | Psychoanalysis and Social Critique | 184 |
 | Seventeenth-Century Political and Philosophical Thought | 144 |
-| Philosophy, Science, and History | 131 |
+| Logic and Philosophy of Science | 131 |
 
 ### Orientation
 
@@ -251,3 +251,5 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

@@ -22,7 +22,8 @@
 | **ISSN (Online)** | 2167-4086 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/journals/upaq20 |
-| **Author / Submission Guidelines** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 24% (Taylor & Francis journal page) ([source](https://www.tandfonline.com/journals/upaq20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [125/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [125/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) peer review, with editorial screening; invited articles and invited discussions are exempt from peer review |
+| **Type** | The journal's pages disagree: its instructions say triple blind ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22); its home page says double anonymized ([about page](https://www.tandfonline.com/journals/upaq20/about-this-journal)). Editorial screening first; invited articles and invited discussions are exempt from peer review |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,15 +81,15 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | 此期刊未見自己獨立公開的 AI 政策頁面,適用 Taylor & Francis 集團通用政策:允許 Generative AI 輔助用途(語言潤飾、文獻分類整理、程式協助、LLM 加強搜尋等),但 AI 工具不得列為作者,作者需在 Methods 或 Acknowledgments 揭露工具全名、用途與理由。集團政策明確提示『部分期刊可能限制 AI 使用僅限語言潤飾,投稿前應查閱該刊 Instructions for Authors』——但已查核 The Psychoanalytic Quarterly 官方投稿頁(thepsychoanalyticquarterly.org/submission-information)與 T&F 期刊頁,均未提及 AI 政策字樣,故無法確認本刊是否有更嚴格的期刊層級限制。leniency 標記為集團預設值(3),非本刊確認值。 |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: a full bar, not a permission rule |
+| **Leniency (1-5)** | 1 |
+| **Summary** | Journal's own: forbids the use of AI in any part of the writing process (generative AI): papers that use it for drafting, editing, language refinement or translation are not accepted ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22). This is stricter than the policy of Taylor & Francis, under which AI cannot be an author |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20 |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 遵循 T&F/Routledge 集團通用政策:作者可自由分享 Author's Original Manuscript(即 preprint);Accepted Manuscript(AM)可於文章正式發表後,張貼於個人網站(Green OA 通常有 embargo 期)。未見本刊獨立的、更嚴格或更寬鬆的期刊層級聲明。
+> AI-research note (not broken down per-stage): Follows the T&F/Routledge group generic policy: authors may freely share the Author's Original Manuscript (i.e. preprint); the Accepted Manuscript (AM) may be posted on a personal website after the article is formally published (Green OA usually has an embargo period). No independent, stricter or looser journal-level statement from this journal was seen.
 > Source: https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/
 
 | Stage | Allowed? | Notes |
@@ -104,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid: open access optional, with an APC if chosen ([source](https://www.tandfonline.com/journals/upaq20/about-this-journal), read 2026-12-18) |
 | **APC (if OA chosen)** | $3,565 if open access is chosen — third-party (JournalFees, from the Taylor & Francis price list, checked 2026-10-14) ([publisher page](https://www.tandfonline.com/journals/upaq20/about-this-journal); [JournalFees](https://journalfees.com/prices/taylor-francis/), read 2026-12-18) |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +151,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 持續發表以精神分析臨床理論與案例為主的原創論文(Original Articles)、影片評論(Film Essays)、簡短交流(Brief Communications)、書評與書評論文。近期(2025-2026)實際刊出主題涵蓋:治療終止與『未完成的結束』(On Terminating, Ending, and Not Ending, Vol 94(3), 2025)、慰藉/哀悼的分析功能(Solace, Vol 95(2), 2026)、享樂/性/受苦與滿足(Jouissance: Sexuality, Suffering And Satisfaction, Vol 95(2), 2026)。均為理論-臨床論文形式,非量化實證研究。
+**Current positioning (what the journal accepts now):** Keeps publishing original articles centred on psychoanalytic clinical theory and cases (Original Articles), Film Essays, brief exchanges (Brief Communications), book reviews and review essays. Recent (2025-2026) topics actually published cover: termination of treatment and "unfinished endings" (On Terminating, Ending, and Not Ending, Vol 94(3), 2025), the analytic function of consolation/mourning (Solace, Vol 95(2), 2026), pleasure/sexuality/suffering and satisfaction (Jouissance: Sexuality, Suffering And Satisfaction, Vol 95(2), 2026). All are in the form of theoretical-clinical papers, not quantitative empirical research.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 臨床案例研究/案例報告, 理論性論文(不限特定精神分析學派), 書評與書評論文, 電影評論(Film Essays), 簡短臨床交流(Brief Communications), 特邀文章/特邀討論(不經同行評審)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** clinical case studies/case reports, theoretical papers (not limited to a particular psychoanalytic school), book reviews and review essays, Film Essays, Brief Communications, invited articles/invited discussions (not peer reviewed)
 
 ---
 
@@ -167,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿指南明確要求:若手稿含臨床案例材料,作者必須採取一切必要措施確保案主無法被第三方識別(去識別化 checklist 與聲明);雖然不再強制要求病患書面同意,但鼓勵盡量取得同意。手稿需以匿名方式撰寫供雙盲審查(作者姓名僅可出現在標題頁)。
+- **Framing requirement noted by AI research:** The submission guidelines explicitly require: if a manuscript contains clinical case material, authors must take all necessary measures to ensure the patient cannot be identified by third parties (de-identification checklist and statement); written patient consent is no longer mandatory, but obtaining consent as far as possible is encouraged. Manuscripts must be written anonymously for double-blind review (author names may appear only on the title page).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -237,7 +239,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Any use of generative AI in the writing process: drafting, editing, language refinement or translation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22)
 
 ### Soft Tax
 
@@ -265,3 +267,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (abstract limit, open access model, APC (third-party), time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: submission fee added; submission language added; the journal's own AI rule added; peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |

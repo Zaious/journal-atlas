@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier BV |
 | **ISSN (Print)** | 1534-5807 |
 | **ISSN (Online)** | 1878-1551 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.cell.com/developmental-cell/home |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.cell.com/developmental-cell/information-for-authors |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S83804233 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 390 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 12% (Elsevier journal catalog figure; the catalog states no period) ([source](https://www.elsevier.com/products/journals?page=1&query=developmental%20cell&sortBy=relevance), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.79 | 2026-12-15 |
 | **i10-index** | 4802 | 2026-12-15 |
 | **Total Works** | 6446 | 2026-12-15 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 7 days (median, submission to first decision) ([source](https://www.cell.com/developmental-cell/information-for-authors), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1279 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 257 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Open calls: Aging and healthy longevity (deadline 28 February 2027); Abiotic stress in plants: response and adaptation (31 May 2027), both joint Cell Press calls ([aging call](https://www.cell.com/cp/special-issues/call-for-papers/aging-and-healthy-longevity); [plant call](https://www.cell.com/cp/special-issues/call-for-papers/plant-abiotic-stress), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymous (Cell Press standard across all journals) ([source](https://www.cell.com/information-for-authors/after-you-submit), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | A declaration section is required for any paper in which generative AI and AI-assisted technologies were used in preparing the manuscript ([source](https://www.cell.com/developmental-cell/information-for-authors/revise-manuscript), read 2026-12-19) |
 | **Source URL** | https://www.cell.com/developmental-cell/information-for-authors/revise-manuscript |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: authors may choose to publish open access by paying an article publishing charge ([source](https://www.cell.com/developmental-cell/home), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 10,400 (no year stated) ([source](https://www.cell.com/developmental-cell/home), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles, Reviews, Perspectives, Previews (Cell Press family) |
 | **Word limit** | Research articles under 7,000 words; short articles under 4,000; reviews 5,000–7,000 at most; previews 1,500; spotlights at most 1,500 ([source](https://www.cell.com/developmental-cell/information-for-authors/article-types), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Summary: a single paragraph of no more than 150 words ([source](https://www.cell.com/developmental-cell/information-for-authors/revise-manuscript#summary), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S83804233,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,264.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Microtubule and mitosis dynamics | 785 |
-| Developmental Biology and Gene Regulation | 645 |
-| Cellular Mechanics and Interactions | 608 |
-| Cellular transport and secretion | 530 |
-| Plant Molecular Biology Research | 470 |
-| Genomics and Chromatin Dynamics | 451 |
-| RNA Research and Splicing | 432 |
-| Hippo pathway signaling and YAP/TAZ | 398 |
-| Epigenetics and DNA Methylation | 397 |
-| Congenital heart defects research | 377 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Developmental Biology and Gene Regulation | 113 | 113 of 1264 |
+| Cellular Mechanics and Interactions | 78 | 78 of 1264 |
+| Plant Molecular Biology Research | 69 | 69 of 1264 |
+| Microtubule and mitosis dynamics | 48 | 48 of 1264 |
+| Autophagy in Disease and Therapy | 47 | 47 of 1264 |
+| Pluripotent Stem Cells Research | 41 | 41 of 1264 |
+| Genomics and Chromatin Dynamics | 35 | 35 of 1264 |
+| Single-cell and spatial transcriptomics | 34 | 34 of 1264 |
+| Cellular transport and secretion | 32 | 32 of 1264 |
+| Congenital heart defects research | 30 | 30 of 1264 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -229,3 +229,5 @@
 | 2026-05-16 | Soft Metadata adapted at family level (Reviewer Pool / Framing / Voice / Hard Blockers / Best & Not Recommended For) — data adapted from ScienceClaw venue-templates reviewer_expectations.md + cell_press_style.md (MIT) | @cardinal |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0031-8256 |
 | **ISSN (Online)** | 2329-8596 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.pdcnet.org/philtoday |
+| **URL** | https://www.pdcnet.org/philtoday |
 | **Author / Submission Guidelines** | https://www.pdcnet.org/philtoday/Submission-Guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [394/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [394/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -88,7 +88,7 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): Open Policy Finder(Jisc)紀錄顯示: Submitted(投稿前)版本可自我典藏,且「no embargo」(無禁運期);Accepted(接受版)則「No accepted version policy in place」(未訂政策,推定不可典藏或未公開規範);Published(出版版)需透過付費 OA 選項(CC BY-NC-ND,無禁運期)。故 preprint(投稿前版本)明確允許且無需等待。
+> AI-research note (not broken down per-stage): The Open Policy Finder (Jisc) record shows: the Submitted (pre-submission) version may be self-archived, with "no embargo"; for the Accepted version, "No accepted version policy in place" (no policy set; presumed not archivable or rules not published); the Published version requires the paid OA option (CC BY-NC-ND, no embargo). So preprints (pre-submission version) are clearly allowed with no waiting.
 > Source: https://openpolicyfinder.jisc.ac.uk/publication/29738
 
 | Stage | Allowed? | Notes |
@@ -136,7 +136,7 @@
 | Nietzsche, Schopenhauer, and Hegel | 137 |
 | Hermeneutics and Narrative Identity | 132 |
 | Classical Philosophy and Thought | 126 |
-| Philosophy, Science, and History | 114 |
+| Logic and Philosophy of Science | 114 |
 | Philosophy and Historical Thought | 114 |
 | Hannah Arendt's Political Philosophy | 109 |
 | Psychoanalysis, Philosophy, and Politics | 109 |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以歐陸哲學(continental philosophy)為主軸的當代哲學國際期刊,徵求政治理論、比較文學、文化研究交會處的原創研究;近年(2024-2025)專題涵蓋:Reiner Schürmann研究、Stiegler思想、政治神學(political theology)、Black Studies與歐陸哲學交會、關係存有論(synontology/on the ontology of relations)、「Informing Life」(生命資訊化/生物政治與技術哲學)。歷史上並長期與 SPEP(現象學與存在哲學學會)合作出版專題增刊。
+**Current positioning (what the journal accepts now):** An international journal of contemporary philosophy centred on continental philosophy, seeking original research where political theory, comparative literature and cultural studies meet; themed issues in recent years (2024-2025) cover: research on Reiner Schürmann, the thought of Stiegler, political theology, the meeting of Black Studies and continental philosophy, relational ontology (synontology/on the ontology of relations), and "Informing Life" (the informationalisation of life/biopolitics and philosophy of technology). Historically it has also long cooperated with SPEP (Society for Phenomenology and Existential Philosophy) on themed supplements.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 歐陸哲學式文本詮釋與批判理論分析, 跨學科交會研究(哲學×政治理論×比較文學×文化研究), 書籍討論(book discussion,含作者回應), 書評(book review), 客座主編之專題徵稿(special issue,常與特定思想家或主題掛鉤)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** continental-style textual interpretation and critical theory analysis, interdisciplinary research (philosophy × political theory × comparative literature × cultural studies), book discussion (including author responses), book review, special issues with calls from guest editors (often tied to a particular thinker or theme)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 文章需扣連歐陸哲學傳統(批判理論、現象學、詮釋學、女性主義、精神分析等)進行論述框架;書籍格式需依 Chicago Manual of Style 18th ed.;文章上限 8000字(含摘要/關鍵詞/引註),書評 2000字;摘要150字、關鍵詞至多10個。
+- **Framing requirement noted by AI research:** Articles need to connect to the continental philosophy tradition (critical theory, phenomenology, hermeneutics, feminism, psychoanalysis etc.) as their framework of discussion; book format must follow Chicago Manual of Style 18th ed.; articles up to 8000 words (including abstract/keywords/citations), book reviews 2000 words; abstract 150 words, up to 10 keywords.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -246,3 +246,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

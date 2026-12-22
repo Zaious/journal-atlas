@@ -5,6 +5,8 @@ from __future__ import annotations
 
 import os
 import sys
+
+import pytest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -472,3 +474,48 @@ def test_first_hand_report_without_venue_signal_flagged():
                    for p in lint_content.check_first_hand_items(_fh(base.format(o=o)))), o
     for o in ("desk rejection", "published | notes: submitted 2026-01-02, accepted 2026-04-01"):
         assert not any("says nothing" in p for p in lint_content.check_first_hand_items(_fh(base.format(o=o)))), o
+
+
+# The lines an audit found in entries on 2026-12-22, which the first version of check 9 let through.
+JCR_LINES = [
+    "| **Quartile (by field)** | Q1, Computer Science, Artificial Intelligence, rank 6/210 (June 2026 JCR release); CiteScore Q1 | 2026-12-16 |",
+    "- Impact-factor figures differ slightly by source vintage: publisher 18.8 (2025) vs LetPub 18.77; older pages show 13.9.",
+    "| **Quartile (by field)** | ESCI, JCR Q2, Information Science & Library Science, 72/172 (June 2026 release) | 2026-12-16 |",
+    "- 知乎 zhihu: 中科院三區、JCR Q2、影響因子約3、審稿週期約3個月",
+    "- 稱審稿認真、速度快，IF (figure not copied)、JCR Q3）",
+    "| **Impact Factor** | *(pending — JCR-indexed, IF ~5 estimated)* | |",
+    "- 簡短分類描述(中科院四區/JCR Q3/影響因子(數字不轉錄))",
+    "- 分區(中科院4區/JCR Q4)等制式資料",
+    "- 基本資料(IF (figure not copied), JCR Q3, 中科院心理學3區)",
+    "- CiteScore(7.5)、分區(中科院三區、JCR Q2)等量化指標",
+    "consistent metadata: bimonthly, IF (figure not copied), JCR Q1, CAS 分区2, review speed",
+    "impact factor (figure not copied), ranked 38/184 in the Clinical Psychology category.",
+    "- 該刊為JCR二區、中科院SSCI三區",
+    "titles ('影響因子為4+，中科院3區') could not be opened",
+    '| **Impact Factor (JCR)** | Not recorded. The about page shows "3.8" with no year. | 2026-11-23 |',
+    "a snippet mentioned the journal has slipped from JCR Tier 1 to Tier 2 in recent years",
+]
+
+
+@pytest.mark.parametrize("line", JCR_LINES)
+def test_clarivate_values_found_by_the_audit_fail(line):
+    assert lint_content.check_no_impact_factor_figures(line + "\n")
+
+
+ALLOWED_LINES = [
+    "| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [15/795] (Philosophy); JUFO (Finland): level 3 | 2026-07-13 |",
+    "| **Quartile (by field)** | CiteScore Q1 in Artificial Intelligence (7/570, 98th percentile) | 2026-12-16 |",
+    "| **Quartile (by field)** | Q1 Philosophy; Q2 Psychology (SCImago 2025) | 2026-12-16 |",
+    "| **Impact Factor** | *(pending — not baked in; JCR is subscription-only, see docs/ATLAS_V2_DESIGN.md §6.1)* | |",
+    "- 僅含 impact factor (figure not copied)、CiteScore(7.5)、分區(中科院三區)等量化指標",
+    "- consistent metadata: IF (figure not copied), CAS 分区2, review speed 4-8 weeks",
+    "- JCR-indexed (SSCI); SCImago Q1",
+    "- JCR data are not copied here; the CiteScore is 6.1.",
+    "- Different impact factors are given (observed 2026-12-05). Neither figure is copied here.",
+    "- If 2 of 3 reviewers agree, the editor decides.",
+]
+
+
+@pytest.mark.parametrize("line", ALLOWED_LINES)
+def test_allowed_metric_text_passes(line):
+    assert not lint_content.check_no_impact_factor_figures(line + "\n")

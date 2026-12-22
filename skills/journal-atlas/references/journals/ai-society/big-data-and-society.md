@@ -43,7 +43,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate; its FAQ gives none (https://bigdatasoc.blogspot.com/p/faqs.html, retrieved 2026-11-23). | 2026-11-23 |
 | **Desk Rejection Rate** | not published on the pages read | |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [41/2039] (社会学), flagged as a top journal; JUFO (Finland): level 2; Norwegian Register: level 1; listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [41/2039] (Sociology), flagged as a top journal; JUFO (Finland): level 2; Norwegian Register: level 1; listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -103,9 +103,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full (gold) open access: all accepted articles are free on publication under a Creative Commons licence (guidelines, archive 2025-06-05); DOAJ-derived licence field in the spine lists CC BY, CC BY-NC and CC BY-NC-ND (snapshot 2026-07-13). |
-| **APC (if OA chosen)** | The stated figure changed between pages and a current value is unverified: the journal description page of archive 2023-04-22 says 1,750 USD (https://web.archive.org/web/20230422194504/https://journals.sagepub.com/description/BDS); the guidelines of archive 2023-12-07 say 2,000 USD (https://web.archive.org/web/20231207202700/https://journals.sagepub.com/author-instructions/BDS); the guidelines of archive 2025-06-05 say 2,100 USD, in a block that also contains unfilled template placeholders; the spine's OpenAlex-derived field shows 800 USD with no source for how it was derived. The APC is payable on acceptance, waivers can be requested from Sage for original research articles, and commentaries, editorials, demos and research articles commissioned by the Editor have the APC waived (description page, archive 2023-04-22, re-read raw on 2026-11-23; later pages not checked). |
+| **Model** | Full OA: full (gold) open access: all accepted articles are free on publication under a Creative Commons licence (guidelines, archive 2025-06-05); DOAJ-derived licence field in the spine lists CC BY, CC BY-NC and CC BY-NC-ND (snapshot 2026-07-13). |
+| **APC (if OA chosen)** | USD 2,400 for research articles excl. tax; USD 1,920 for commentaries ([source](https://journals.sagepub.com/author-instructions/BDS), read 2026-12-22). Waivers can be requested from Sage for original research articles (journal description page, archived copy of 2023-04-22) |
 | **Read & Publish agreements** | not stated on the pages read |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/BDS), read 2026-12-22) |
 
 ---
 
@@ -244,7 +245,7 @@
 | **Independent scholar friendliness** | not stated on the pages read; no affiliation requirement appears in the guidelines. |
 | **Data transparency requirement** | Sharing data in a public repository and a data availability statement are encouraged; where data cannot be shared the statement should say why (https://web.archive.org/web/20250605065718/https://journals.sagepub.com/author-instructions/BDS, archive 2025-06-05). |
 | **OPSEC compatibility** | The manuscript must be fully anonymised with identifying details on a separate title page, no author names in file names or headers; preprints are accepted but an updated version must not be posted during review (https://web.archive.org/web/20250605065718/https://journals.sagepub.com/author-instructions/BDS, archive 2025-06-05). |
-| **Fees and OA** | Gold open access with an APC payable on acceptance; the amount is unverified (1,750 to 2,100 USD across archived pages, see Open Access); waivers on request; commentaries, editorials, demos and Editor-commissioned research articles have the APC waived (description page, archive 2023-04-22, re-read 2026-11-23; later pages not checked: https://web.archive.org/web/20230422194504/https://journals.sagepub.com/description/BDS). |
+| **Fees and OA** | Gold open access with an APC of USD 2,400 for research articles and USD 1,920 for commentaries, payable on acceptance (see Open Access); waivers on request; an older page waived the APC for commentaries, editorials, demos and Editor-commissioned research articles, while the current author page gives a price for commentaries (description page, archive 2023-04-22, re-read 2026-11-23; later pages not checked: https://web.archive.org/web/20230422194504/https://journals.sagepub.com/description/BDS). |
 | **Competing interests** | A "Declaration of conflicting interest" statement is required (https://web.archive.org/web/20250605065718/https://journals.sagepub.com/author-instructions/BDS, archive 2025-06-05). |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -275,7 +276,6 @@ Regexes used for every keyword count (case-insensitive, run over title plus abst
 **Fields deliberately left blank, and why:**
 - **Review times, acceptance rate, desk-rejection rate, transferability, reviewer-report publication, R+R rounds:** not published; Crossref has no received or accepted dates for this publisher.
 - **Impact factor, CiteScore, quartile:** paywalled.
-- **Current APC:** conflicting archived values (1,750, 2,000, 2,100 USD) and an unexplained 800 USD in the spine; no current page was readable.
 - **Special-theme content and the live guidelines:** live pages not fetched; only archived copies were used.
 
 **Unreadable pages:** unreadable: https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai live (HTTP 403 Cloudflare; archive copy of 2024-12-13 used); the Sage publication-ethics and research-data pages linked from the guidelines were not read; the live journal pages were not tried.
@@ -303,7 +303,7 @@ Regexes used for every keyword count (case-insensitive, run over title plus abst
 
 ### Soft Tax
 
-- An APC is payable on acceptance and the current amount could not be verified (1,750 to 2,100 USD across archived pages); waivers must be requested [Open Access].
+- An APC of USD 2,400 for a research article is payable on acceptance; waivers must be requested [Open Access].
 - No review-time information exists to plan around: the journal publishes none and SciRev has 0 reviews [Review Cycle Time].
 - Disclosure of generative-AI content is required, naming model and purpose, while language-only help is free of disclosure [AI Policy].
 - Competing against a topic mix with large shares in governance or accountability wording (147 of 695 abstracts, 21.2%) and sociotechnical framing (178, 25.6%) [Epistemological & Political Leanings].
@@ -341,3 +341,5 @@ Regexes used for every keyword count (case-insensitive, run over title plus abst
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 supported and 3 partial of 11 sampled pairs over two independent rounds; two defects found and corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; submission fee added; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

@@ -99,8 +99,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription, with an open access option through Sage Choice (publisher-wide statement that nearly all Sage journals offer it; not on the journal's own page) ([source](https://www.sagepub.com/journals/information-for-authors/publishing-options/hybrid-open-access-sage-choice), read 2026-12-22) |
-| **APC (if OA chosen)** | Not verified: the Sage Choice price list could not be read. Third-party (OpenAlex): USD 3,910 ([source 1](https://www.sagepub.com/journals/information-for-authors/publishing-options/hybrid-open-access-sage-choice); [source 2](https://api.openalex.org/sources/issn:0891-2416), read 2026-12-22) |
+| **Model** | Hybrid: subscription, with an open access option through Sage Choice (publisher-wide statement that nearly all Sage journals offer it; not on the journal's own page) ([source](https://www.sagepub.com/journals/information-for-authors/publishing-options/hybrid-open-access-sage-choice), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned in the guidelines ([source](https://journals.sagepub.com/author-instructions/JCE), read 2026-12-22) |
 
@@ -124,7 +124,9 @@
 
 > Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:0891-2416), retrieved 2026-12-22).
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -226,3 +228,5 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

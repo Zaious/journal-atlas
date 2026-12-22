@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ("Dao is a hybrid journal"; https://link.springer.com/journal/11712/how-to-publish-with-us, 2026-11-23). OpenAlex open-access status of the 321 records dated 2021-01-01 to 2026-11-23: closed 253, hybrid 39, green 23, bronze 5, diamond 1 (OpenAlex works API group_by=open_access.oa_status). The journal page says 54 open access articles in total (https://link.springer.com/journal/11712) |
-| **APC (if OA chosen)** | 2,390 GBP, 3,290 USD or 2,690 EUR, excluding VAT or local taxes; the price is fixed at the acceptance date, and the choice between open access and subscription is offered after acceptance (https://link.springer.com/journal/11712/how-to-publish-with-us, 2026-11-23). The scaffold's earlier 3190 USD came from OpenAlex and is superseded |
+| **APC (if OA chosen)** | 2,390 GBP, 3,290 USD or 2,690 EUR, excluding VAT or local taxes; the price is fixed at the acceptance date, and the choice between open access and subscription is offered after acceptance (https://link.springer.com/journal/11712/how-to-publish-with-us, 2026-11-23). The scaffold's earlier 3190 USD came from OpenAlex and is superseded; USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. The page links to Springer Nature agreements; whether this journal is covered was not read |
 
 ---
@@ -129,24 +129,19 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis, retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S193913637,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 147.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts as scaffolded, not article counts: a work can carry several topics, and the first row (1135) exceeds three times the journal's 321 records in the 2021-2026 window, so the scaffold's "last 5 years" window cannot be trusted. Use the rank order only.
-
-| Topic | Article Count |
-|-------|--------------|
-| Chinese history and philosophy | 1135 |
-| Classical Philosophy and Thought | 322 |
-| Philosophical Ethics and Theory | 321 |
-| Philosophy and Historical Thought | 223 |
-| Political Philosophy and Ethics | 131 |
-| Study and Philosophy of Religion | 129 |
-| Indian and Buddhist Studies | 115 |
-| Philosophical Thought and Analysis | 94 |
-| Classical Studies and Philology | 76 |
-| Epistemology, Ethics, and Metaphysics | 74 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Chinese history and philosophy | 111 | 111 of 147 |
+| Philosophical Ethics and Theory | 6 | 6 of 147 |
+| Political Theory and Democracy | 5 | 5 of 147 |
+| Indian and Buddhist Studies | 4 | 4 of 147 |
+| Political Philosophy and Ethics | 3 | 3 of 147 |
+| Epistemology, Ethics, and Metaphysics | 2 | 2 of 147 |
+| Kantian Philosophy and Modern Interpretations | 2 | 2 of 147 |
 
 ### Orientation
 
@@ -251,15 +246,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 2/4 (one dated statement)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -289,7 +276,7 @@ Open special issues as of 2026-12-16: none found — no calls-for-papers section
 
 **Unreadable pages (never filled from memory):**
 - unreadable live: https://phil.arts.cuhk.edu.hk/~Dao/oldsite/daosubmissions.htm and https://phil.arts.cuhk.edu.hk/~Dao/about.html (403 to the research tool); Wayback copies of 2017-05-03 and 2026-02-07 were read instead.
-- unreadable: https://link.springer.com/journal/11712/about and /editorial-policies and /how-to-publish-with-us/fees-and-funding (404); the fees text was found on /how-to-publish-with-us and the policies on the Springer Nature pages above.
+- unreadable: the pages /about and /editorial-policies of link.springer.com/journal/11712 and /how-to-publish-with-us/fees-and-funding (404); the fees text was found on /how-to-publish-with-us and the policies on the Springer Nature pages above.
 - The Springer "Submit your manuscript" system and the supplementary-information section details were not opened.
 
 **Fields deliberately left blank, and why:**
@@ -367,3 +354,5 @@ Open special issues as of 2026-12-16: none found — no calls-for-papers section
 | 2026-12-16 | Pilot batch 1 bake-in: LetPub direct check 2026-12-16, 0 reviews; APA n=15 re-verified unchanged; experiential signal_quality 1/5 → 2/5 in revision 3 per Claude review: bare APA survey rows (n=15) cap at 2, aligned with Topoi (APA n=5) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 2/4 — one dated 2025-12-10 Fudan profile interview plus scope/procedure text; 0 open special issues found); rewrote ### AI Policy with the journal's old template text and the current publisher guidance listed separately (conflict, unresolved, on copy-editing disclosure); removed the stale "suitability normally within 2 months" statement — no longer on the live guidelines page (find for "month" returned 0 hits, 2026-12-16). No experiential score, overall signal_quality, or other PR #17 content changed | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); template wording and copy-editing conflict kept in the Summary | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added; dead link replaced by plain text. | @Zaious (AI-assisted) |

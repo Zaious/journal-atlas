@@ -21,9 +21,10 @@
 | **ISSN (Print)** | 0968-8005 |
 | **ISSN (Online)** | 1538-4594 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.hunter.cuny.edu/jns/ |
-| **Author / Submission Guidelines** | https://www.psupress.org/journals/jnls_ethics_policies.html |
+| **URL** | https://www.psupress.org/journals/jnls_nietzsche.html |
+| **Author / Submission Guidelines** | https://www.psupress.org/journals/jnls_nietzsche.html |
 | **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.psupress.org/journals/jnls_nietzsche.html), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
 
 ---
@@ -41,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 10% of manuscripts submitted for blind review (journal-stated) ([source](https://philosophy.gsu.edu/jns/about/), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [41/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [41/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -113,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | Suggested length 8,000 words including notes; longer works of exceptional quality are considered; submissions over 10,000 words (including notes) may be sent back ([source](https://philosophy.gsu.edu/jns/about/), read 2026-12-18) |
+| **Word limit** | Suggested length 8,000 words including notes; longer works of exceptional quality are considered; submissions over 10,000 words (including notes) may be sent back ([source](https://philosophy.gsu.edu/jns/about/), read 2026-12-18); the publisher's page gives a different limit, 30 pages ([source](https://www.psupress.org/journals/jnls_nietzsche.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 150–200 words, with 3–5 keywords ([source](https://philosophy.gsu.edu/jns/style-guide/), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -134,7 +135,7 @@
 | Philosophy, Ethics, and Existentialism | 321 |
 | Philosophical Ethics and Theory | 233 |
 | Education, Literature, Philosophy Research | 130 |
-| Hume's philosophy and hair distribution | 90 |
+| David Hume Studies | 90 |
 | German Literature and Culture Studies | 77 |
 | Philosophy and Historical Thought | 36 |
 | Psychoanalysis, Philosophy, and Politics | 35 |
@@ -250,3 +251,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model (publisher-wide), time to decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | The second length limit, on the publisher's page, added; submission language added. | @Zaious (AI-assisted) |

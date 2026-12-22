@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0002-9432 |
 | **ISSN (Online)** | 1939-0025 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.apa.org/pubs/journals/ort |
+| **URL** | https://www.apa.org/pubs/journals/ort |
 | **Author / Submission Guidelines** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +39,9 @@
 | **h-index** | 210 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.42 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev該筆案例最終結果為Rejected;審查報告品質評5.0/5.0,整體編輯處理滿意度4.0/5.0。無法從單一樣本推論一般接受率或桌拒率。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The final outcome of that SciRev case was Rejected; review report quality rated 5.0/5.0, overall satisfaction with editorial handling 4.0/5.0. No general acceptance rate or desk rejection rate can be inferred from a single sample. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [1307/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [1307/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev單筆有效資料(僅1則評論,信度低):第一輪審查耗時2.8個月(12週),1.0輪審查,4則審查報告 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: SciRev single valid data point (only 1 review, low reliability): first-round review took 2.8 months (12 weeks), 1.0 round of review, 4 review reports | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | masked (blind) peer review — 依APA/AJO投稿頁明載: 稿件須刪除可辨識作者身分之敘述以利masked review |
+| **Type** | Masked review: anything that identifies the authors must be removed from the manuscript ([archived copy of 2025-12-10](https://web.archive.org/web/20251210212227/https://www.apa.org/pubs/journals/ort), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | no |
 | **Leniency (1-5)** | 4 |
-| **Summary** | publisher-wide APA政策(非期刊專屬):允許使用生成式AI於草稿撰寫、編輯、文獻檢索輔助、程式碼、資料分析與視覺化,但須在方法或最相關章節揭露並引用所用之AI模型;AI不得列為作者;作者須自行查核AI產出資訊的正確性;審稿人與編輯不得將投稿內容輸入生成式AI(保密考量)。未見AJO期刊專屬加嚴條款,故視為採用APA通用政策。 |
+| **Summary** | Publisher-wide APA policy (not journal-specific): generative AI is allowed for drafting, editing, literature search assistance, code, data analysis and visualisation, but the AI model used must be disclosed and cited in the Methods or most relevant section; AI may not be listed as an author; authors must themselves check the accuracy of AI output; reviewers and editors may not enter submission content into generative AI (confidentiality). No AJO journal-specific tightening clause was seen, so APA's general policy is taken to apply. |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許(APA一般政策允許preprint張貼),但作者須在author note揭露先前已公開發布之情形
+> AI-research note (not broken down per-stage): Allowed (APA general policy allows preprint posting), but authors must disclose prior public release in the author note
 > Source: https://www.apa.org/pubs/journals/ort/submit
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 for the open access option (APA price for all its subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words, on a separate page ([archived copy of 2025-12-10](https://web.archive.org/web/20251210212227/https://www.apa.org/pubs/journals/ort), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2024-2026)實際刊出主題集中於:創傷與虐待(童年性虐待、人口販運/性剝削康復)、青少年與居家/寄養照護(residential care、行為問題)、自殺防治(完成自殺案例之精神診斷)、種族歧視與心理困擾(線上種族歧視、酸民行為對少數族群心理影響)、LGBTQ+污名化與霸凌、移民適應、槍枝暴力之心理衝擊、以及方法學反思型文章(如Photovoice在精神醫學研究中30年再現落差之回顧)。
+**Current positioning (what the journal accepts now):** Recent (2024-2026) actually published topics concentrate on: trauma and abuse (childhood sexual abuse, recovery from human trafficking/sexual exploitation), adolescents and residential/foster care (residential care, behaviour problems), suicide prevention (psychiatric diagnoses in completed suicide cases), racial discrimination and psychological distress (online racial discrimination, the psychological effects of trolling on minority groups), LGBTQ+ stigma and bullying, immigrant adaptation, the psychological impact of gun violence, and methodological reflection articles (such as a review of 30 years of the reproduction gap of Photovoice in psychiatric research).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative, qualitative, mixed-methods, theoretical/policy-analytic articles, empirical research
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確扣連social justice意涵,並清楚說明對臨床實務、預防、公共衛生或社會政策之意涵(期刊明文要求,非推測)。
+- **Framing requirement noted by AI research:** Submissions must explicitly connect to social justice implications and clearly state the implications for clinical practice, prevention, public health or social policy (explicitly required by the journal, not inferred).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +262,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; abstract limit filled; peer review type checked and sourced. | @Zaious (AI-assisted) |

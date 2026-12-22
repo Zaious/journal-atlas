@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0894-9867 |
 | **ISSN (Online)** | 1573-6598 |
 | **Founded** | *(pending)* |
-| **URL** | http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1573-6598 |
-| **Author / Submission Guidelines** | https://scipubplus.com/hub/blog/comparing-ai-policies-for-academic-authors-elsevier-vs-wiley/ ; https://www.wiley.com/en-us/publish/book/resources/ai-guidelines/ |
+| **URL** | https://onlinelibrary.wiley.com/journal/15736598 |
+| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/page/journal/15736598/homepage/forauthors.html |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +39,9 @@
 | **h-index** | 233 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.86 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 中文論壇(LetPub)頁面雖設有「網友分享經驗:平均審稿速度」「錄用比例」欄位,但目前欄位皆為空,無實際數據。另一中文行銷性質頁面(klxksci.com)聲稱「審稿週期短」但為軟文性質、無可查核具體天數,且該頁 403 無法直接驗證原文,故不採信為事實。SciRev 頁面明確標示「尚無人提交評論」,所有指標(首輪審稿時長、總處理時間、拒稿決定時間、平均審稿輪數、去年接受率/立即拒絕率)均為 n/a。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The Chinese forum (LetPub) page has fields for "網友分享經驗:平均審稿速度" (user-shared experience: average review speed) and "錄用比例" (acceptance rate), but the fields are currently all empty, with no actual data. Another Chinese page of a marketing nature (klxksci.com) claims "審稿週期短" (short review cycle), but it is promotional copy with no checkable number of days, and the page returned 403 so the original could not be verified directly; it is therefore not taken as fact. The SciRev page clearly states "尚無人提交評論" (no one has submitted a review yet), and all indicators (first-round review duration, total handling time, rejection decision time, average number of review rounds, last year's acceptance rate/immediate rejection rate) are n/a. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [1716/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [1716/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double blind ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,17 +83,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 找不到 JTS 期刊專屬 AI 政策頁面(onlinelibrary.wiley.com 的 forauthors.html 與 aims.htm 均回傳 HTTP 402,無法直接驗證)。以下為 Wiley 出版社通用 GenAI 政策(適用於旗下期刊,除非期刊另有規定):GenAI 可用於語言潤飾、結構調整、構思發展、文獻搜尋輔助、程式碼撰寫協助,但使用須在 Methods 或 Acknowledgements 揭露;禁止列 AI 為作者、禁止用 AI 生成/篡改圖表原始數據、禁止生成未經查核的摘要/結果/結論段落。leniency=3(允許輔助性使用但要求揭露與人工查核,非全面禁止也非完全開放);gate=conditional(需揭露,非強制許可但有使用邊界)。此為出版社層級政策,非 JTS 期刊獨有頁面驗證結果。 |
+| **Summary** | No JTS journal-specific AI policy page was found (forauthors.html and aims.htm on onlinelibrary.wiley.com both returned HTTP 402 and could not be verified directly). The following is the Wiley publisher-wide GenAI policy (applies to its journals unless a journal provides otherwise): GenAI may be used for language polishing, restructuring, idea development, literature search assistance and help with writing code, but use must be disclosed in Methods or Acknowledgements; listing AI as an author is prohibited, using AI to generate/alter original data in figures is prohibited, and generating unverified abstract/results/conclusion passages is prohibited. leniency=3 (assistive use allowed but disclosure and human checking required; neither a total ban nor fully open); gate=conditional (disclosure required, no mandatory permission but there are limits on use). This is a publisher-level policy, not the result of verifying a page unique to the journal JTS. |
 | **Source URL** | https://scipubplus.com/hub/blog/comparing-ai-policies-for-academic-authors-elsevier-vs-wiley/ ; https://www.wiley.com/en-us/publish/book/resources/ai-guidelines/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許:作者可隨時將投稿版本(preprint)張貼至預印本伺服器;期刊亦接受先前已作為預印本發表的稿件送審。接受版(peer-reviewed accepted version)可於標準 Wiley STM 期刊 12 個月禁運期後自我典藏。
+> AI-research note (not broken down per-stage): Allowed: authors may post the submitted version (preprint) to a preprint server at any time; the journal also accepts for review manuscripts previously published as preprints. The accepted version (peer-reviewed accepted version) may be self-archived after the standard Wiley STM journal 12-month embargo.
 > Source: https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html ; https://authorservices.wiley.com/author-resources/Journal-Authors/licensing-open-access/open-access/self-archiving.html
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2830 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,440 / GBP 2,240 / EUR 2,870 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/fundedaccess.html), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Research articles: 7,500 words, including abstract, references, tables and figures ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 250 words, in one paragraph ([source](https://onlinelibrary.wiley.com/page/journal/15736598/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 維持一貫的創傷/PTSD 生物心理社會研究路線:理論建構、實證研究(量化/質化/混合方法)、系統性回顧、治療、預防、教育訓練、法律與政策議題。近期主動徵稿方向聚焦於特定受創族群的交織性經驗(見 methods_welcome)。
+**Current positioning (what the journal accepts now):** Keeps its consistent biopsychosocial line of trauma/PTSD research: theory building, empirical research (quantitative/qualitative/mixed methods), systematic reviews, treatment, prevention, education and training, law and policy issues. Recent active calls for papers focus on the intersectional experiences of particular trauma-exposed groups (see methods_welcome).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative research, qualitative research, mixed methods research, systematic reviews, 理論/概念性論文(有限度,須證明顯著推進意義)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative research, qualitative research, mixed methods research, systematic reviews, theoretical/conceptual papers (to a limited degree; must demonstrate significant advancement)
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 特刊徵稿明確歡迎量化、質化、混合方法研究與系統性回顧;理論/概念性論文僅在能顯著推進該領域理解或治療時「有限度」受理——即需明確論證其增量貢獻,非泛泛理論文章。
+- **Framing requirement noted by AI research:** Special issue calls explicitly welcome quantitative, qualitative and mixed methods research and systematic reviews; theoretical/conceptual papers are accepted "to a limited degree" only when they can significantly advance understanding or treatment in the field — that is, the incremental contribution must be clearly argued, not a general theoretical article.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -263,3 +264,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,830 to USD 3,440; open access model filled; peer review type filled; abstract limit filled; preprint rule filled; submission fee added; word limit filled. | @Zaious (AI-assisted) |

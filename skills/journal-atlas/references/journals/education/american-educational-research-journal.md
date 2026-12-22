@@ -129,24 +129,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis (scaffold) and local keyword counts. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S185455288,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 165.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the first row (579) exceeds the 233 records the journal has in 2021-01-01 to 2026-11-23.
-
-| Topic | Article Count |
-|-------|--------------|
-| School Choice and Performance | 579 |
-| Teacher Education and Leadership Studies | 292 |
-| Education, Achievement, and Giftedness | 292 |
-| Critical Race Theory in Education | 250 |
-| Early Childhood Education and Development | 249 |
-| Higher Education Research Studies | 213 |
-| Reading and Literacy Development | 199 |
-| Educational Assessment and Improvement | 191 |
-| Educational Environments and Student Outcomes | 178 |
-| Psychometric Methodologies and Testing | 170 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| School Choice and Performance | 32 | 32 of 165 |
+| Higher Education Research Studies | 18 | 18 of 165 |
+| Critical Race Theory in Education | 10 | 10 of 165 |
+| Education Discipline and Inequality | 8 | 8 of 165 |
+| Educational Assessment and Improvement | 6 | 6 of 165 |
+| Multilingual Education and Policy | 5 | 5 of 165 |
+| Early Childhood Education and Development | 5 | 5 of 165 |
+| Teacher Professional Development and Motivation | 5 | 5 of 165 |
+| Teacher Education and Assessments | 5 | 5 of 165 |
+| Teacher Education and Leadership Studies | 3 | 3 of 165 |
 
 ### Orientation
 
@@ -179,7 +177,7 @@
 - **Mandatory framing?** Partly stated. The archived guidelines list the criteria by which fitness is judged: scope and relevance to the field of education, conceptual framework connected to relevant constructs in the literature, methods (appropriateness, description of data collection, samples and analysis, rigor), findings drawn from the literature or data, overall contribution, and writing (http://web.archive.org/web/20250716143943/https://journals.sagepub.com/author-instructions/AER, archived 2025-07-16).
 - **What kind of engagement?** Empirical, theoretical or methodological advance on education and learning, any level, any subfield or discipline (aims, https://www.aera.net/Publications/Journals/American-Educational-Research-Journal, retrieved 2026-11-23). The association page also records the 2015 invitation to international scholars on globally pressing issues.
 - **Article type and length**: up to 50 double-spaced pages including references; abstract 100-120 words; APA 7th edition (archived guidelines).
-- **Scope signals in the data**: OpenAlex topic-assignment counts are led by school choice and performance (579), teacher education and leadership (292), achievement (292) and critical race theory in education (250) (Subject Density); `school` appears in 132 of 219 abstracts (60.27%) and `polic(y|ies)` in 64 (29.22%).
+- **Scope signals in the data**: OpenAlex topic-assignment counts over all years are led by school choice and performance (579), teacher education and leadership (292), achievement (292) and critical race theory in education (250); `school` appears in 132 of 219 abstracts (60.27%) and `polic(y|ies)` in 64 (29.22%).
 - **Consequences of ignoring it**: the archived guidelines say submissions not conforming to the guidelines may be returned. No first-hand rejection report was found (SciRev: no reviews, https://scirev.org/journal/american-educational-research-journal/).
 
 ### Methodological Preferences
@@ -349,3 +347,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Pages unreadable by curl re-read in a real browser (Sage author guidelines and editorial board, 131 entries) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

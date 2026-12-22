@@ -21,7 +21,7 @@
 | **Series ID** | ISBN 979-8-89176-390-6 (ACL 2026 long-papers volume); ISSN 0736-587X (print) — third-party (university repository) ([proceedings front matter](https://aclanthology.org/2026.acl-long.0.pdf); [university repository](https://eprints.whiterose.ac.uk/id/eprint/247726/), read 2026-12-19) |
 | **Founded** | 1963 |
 | **URL** | https://www.aclweb.org/ |
-| **Author / Submission Guidelines** | https://2026.aclweb.org/calls/main_conference/ |
+| **Author / Submission Guidelines** | https://2027.aclweb.org/calls/main/ |
 | **Society / Association** | Association for Computational Linguistics |
 | **Editorial Board Location** | *(varies by year; international rotating chairs)* |
 
@@ -96,7 +96,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No per-paper open access charge stated on the pages read ([source](https://2026.aclweb.org/calls/main_conference_papers/), read 2026-12-19) |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
 ---
@@ -271,3 +271,5 @@
 | 2026-12-18 | Acceptance Rate: three most recent years in the community-maintained Conference-Acceptance-Rate list (MIT licence), each figure checked against the organisers' own statistics where found; 2 of 3 written from an official source; where official and list differ, the official figure is written and the list figure noted. | @Zaious (AI-assisted) |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the conference's own pages (calls for papers, conference sites, proceedings front matter, the ACM Digital Library), third-party figures labelled; the latest acceptance rate put in front of the earlier years'; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (no source, and this is not an ACM venue) | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list. | @Zaious (AI-assisted) |

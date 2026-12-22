@@ -99,7 +99,7 @@
 |-------|----------|-------|
 | Pre-submission | Yes | The guide says authors may share preprints in line with Elsevier's article sharing policy and that this does not count as prior publication. The sharing page says preprints may be shared anywhere at any time, and adds that journals running double-anonymized review may have different preprint policies to be checked in the guide; this guide states no such restriction |
 | Under review | Blank | The pages read do not address the under-review stage separately |
-| Post-acceptance (AAM) | Yes, with embargo | Immediately: personal homepage or blog, updating an arXiv or RePEc preprint, scholarly sharing; publicly in a repository only after the embargo. Embargo: __ months. Not read for this journal (blank) |
+| Post-acceptance (AAM) | Yes, with embargo | Immediately: personal homepage or blog, updating an arXiv or RePEc preprint, scholarly sharing; publicly in a repository only after the embargo. Embargo: *(pending)*. Not read for this journal (blank) |
 | Version of Record | Open-access articles may be shared under their licence; subscription articles under the publisher's rules | Per the sharing page; details not recorded here |
 
 ### Open Access
@@ -131,24 +131,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis (scaffold) and the local keyword counts below. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S94618750,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,502.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the first row (4006) exceeds the 2053 records the journal has in 2021-01-01 to 2026-11-23.
-
-| Topic | Article Count |
-|-------|--------------|
-| Teacher Education and Leadership Studies | 4006 |
-| Mathematics Education and Teaching Techniques | 787 |
-| Evaluation of Teaching Practices | 738 |
-| Teacher Professional Development and Motivation | 665 |
-| Teacher Education and Assessments | 612 |
-| Reflective Practices in Education | 524 |
-| Education Pedagogy and Practices | 387 |
-| Science Education and Pedagogy | 363 |
-| Global Education and Multiculturalism | 294 |
-| Student Assessment and Feedback | 257 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Teacher Education and Leadership Studies | 529 | 529 of 1502 |
+| Teacher Professional Development and Motivation | 88 | 88 of 1502 |
+| Mathematics Education and Teaching Techniques | 64 | 64 of 1502 |
+| Science Education and Pedagogy | 38 | 38 of 1502 |
+| Student Assessment and Feedback | 36 | 36 of 1502 |
+| Physical Education and Pedagogy | 28 | 28 of 1502 |
+| Occupational Health and Burnout | 28 | 28 of 1502 |
+| Early Childhood Education and Development | 24 | 24 of 1502 |
+| Critical Race Theory in Education | 24 | 24 of 1502 |
+| Global Education and Multiculturalism | 24 | 24 of 1502 |
 
 ### Orientation
 
@@ -181,7 +179,7 @@
 - **Mandatory framing?** Yes, stated by the journal. Submissions must be firmly grounded in current international teaching and teacher education research, show significant originality, have robust theoretical grounding, and take an international perspective or address globally relevant issues; manuscripts not meeting this "will not be forwarded for review" (aims page, https://www.sciencedirect.com/journal/teaching-and-teacher-education/about/aims-and-scope, retrieved 2026-11-23).
 - **If yes, what kind?** Engagement with the international teacher-education literature and a theoretical contribution, with the teacher and the act of teaching central; themes named on the page include identity, well-being, motivation and professional learning (same page). The aims list nine submission types that will not be considered (see Format).
 - **Article type and length**: empirical or review studies of 5,000-9,000 words, abstract at most 150 words, highlights required (https://www.sciencedirect.com/journal/teaching-and-teacher-education/publish/guide-for-authors, retrieved 2026-11-23).
-- **Scope signals in the data**: OpenAlex topic-assignment counts are led by teacher education and leadership studies (4006), mathematics education (787) and evaluation of teaching practices (738) (see Subject Density); preservice, student-teacher or initial-teacher-education terms appear in 201 of 771 abstracts (26.07%, regex below).
+- **Scope signals in the data**: OpenAlex topic-assignment counts over all years are led by teacher education and leadership studies (4006), mathematics education (787) and evaluation of teaching practices (738); preservice, student-teacher or initial-teacher-education terms appear in 201 of 771 abstracts (26.07%, regex below).
 - **Consequences of ignoring it**: the aims page says non-conforming manuscripts will not be forwarded for review. SciRev holds 2 reviews, both immediate rejections (27 and 21 days; https://scirev.org/reviews/teaching-and-teacher-education/); one reviewer-supplied rejection letter, paraphrased, says the editors checked the conceptual framework, literature review, methodological clarity, findings and how the study sits within the international research community. n=2, not a rate.
 
 ### Methodological Preferences
@@ -358,3 +356,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Page unreadable by curl re-read in a real browser (the open-access page is a genuine 404, not a block) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

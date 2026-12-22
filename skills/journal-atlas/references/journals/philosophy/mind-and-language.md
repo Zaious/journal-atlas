@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Wiley's journal homepage shows 15% (publisher-stated, method not given; Wayback snapshot 2025-06-19, https://onlinelibrary.wiley.com/journal/14680017). APA Journal Survey (PhilX), self-reported by submitters, all years: 15.28% overall; 72 initial verdicts (2 acceptances, 1 conditional acceptance, 15 revise-and-resubmit, 53 rejections = 73.6%), https://apasurvey.philx.org/journals/683, retrieved 2026-11-23. Self-selected sample, not a journal statistic | 2025-06-19 and 2026-11-23 |
 | **Desk Rejection Rate** | Not published by the journal. The APA survey's 53 rejections are first verdicts of any kind and cannot be split into desk vs post-review; SciRev lists n/a for immediate rejection (https://scirev.org/journal/mind-and-language/, retrieved 2026-11-23) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [169/657] (心理学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [169/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -102,7 +102,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: standard copyright agreement or OnlineOpen under CC BY, CC BY-NC or CC BY-NC-ND (guidelines, snapshot 2022-02-20). Crossref records dated 2024-01 onward carry 83 CC licences (54 CC BY, 23 CC BY-NC-ND, 6 CC BY-NC) next to 149 article records for 2024-2026 in my fetch (the licence facet counts all record types), https://api.crossref.org/works?filter=issn:0268-1064,from-pub-date:2024-01&rows=0&facet=license:*, retrieved 2026-11-23 |
-| **APC (if OA chosen)** | 3760 USD per the spine snapshot of 2026-07-13; the journal pages read do not state an APC, so this figure is not re-verified |
+| **APC (if OA chosen)** | USD 4,580 / GBP 3,070 / EUR 3,830 excl. tax ([source](https://onlinelibrary.wiley.com/page/journal/14680017/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | Not stated on the pages read |
 
 ---
@@ -137,7 +137,7 @@ Source for this section: guidelines page via Wayback snapshot 2022-02-20 (https:
 | Child and Animal Learning Development | 211 |
 | Language, Metaphor, and Cognition | 196 |
 | Psychology of Moral and Emotional Judgment | 186 |
-| Philosophy and History of Science | 151 |
+| Philosophy of Biology and Scientific Explanation | 151 |
 | Embodied and Extended Cognition | 133 |
 | Language and cultural evolution | 109 |
 | Language, Discourse, Communication Strategies | 87 |
@@ -236,7 +236,7 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 - Authorship and identifiers: all authors must have contributed substantially and agreed to the final version; ORCID is required (https://onlinelibrary.wiley.com/page/journal/14680017/homepage/forauthors.html).
 - Submission: via ScholarOne (mc.manuscriptcentral.com/mila); free-format submission accepted; the journal does not charge submission fees; a manuscript in poor English may be returned (https://onlinelibrary.wiley.com/page/journal/14680017/homepage/forauthors.html).
 - Preprints: allowed at any time, link the final article afterwards (same page).
-- OA and charges: hybrid with OnlineOpen; APC figure unverified (see Open Access table).
+- OA and charges: hybrid with OnlineOpen; APC USD 4,580 (see Open Access table).
 - AI: disclosure per Wiley policy (URL in the AI Policy table).
 - Anonymisation: all identifying information, including acknowledgements, goes on a separate page (same page).
 - Independent-scholar rules and fee waivers: not stated on the pages read.
@@ -256,7 +256,7 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 - https://apasurvey.philx.org/journals/683 (APA Journal Survey; self-reported)
 
 **Deliberately blank, and why:**
-- Abbreviation, society, transfer/cascade policy, reviewer-report publication, abstract word limit, figure/table limits, APC verification, read-and-publish: not stated on the pages that could be read.
+- Abbreviation, society, transfer/cascade policy, reviewer-report publication, abstract word limit, figure/table limits, read-and-publish: not stated on the pages that could be read.
 - Reviewer culture: no systematic first-hand account found; SciRev has one review (about handling time) and the APA survey has one submitter comment among its listed entries (see Reviewer Pool Characteristics).
 - Current (post-2022) author-guidelines text: the live Wiley page returns HTTP 403 and the newest archived copy is from 2022-02-20; the previously cited https://onlinelibrary.wiley.com/page/journal/14680017/homepage/forauthors.html content is consistent with it but could not be re-read live.
 - Wiley journal-metrics page (https://onlinelibrary.wiley.com/journal/14680017/journal-metrics) and the editor's "word from the editor" page: unreadable, no archived copy returned. The JCR impact factor shown on the Wiley homepage is deliberately not reproduced.
@@ -320,3 +320,5 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled all seven Soft Metadata subsections and Strategic Notes from Wayback copies of the Wiley pages, Crossref records, SciRev and the APA Journal Survey; Format, Peer Review, Preprint, Open Access, Review Cycle Time and Publication Frequency filled. Corrections: AI-policy source replaced by the Wiley AI guidelines page; the previous "Early View" positioning claims (search-snippet based, including a March 2026 LLM-representation piece) replaced by Crossref-verified titles; previous statement that no SciRev page existed corrected (page exists, n=1). | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

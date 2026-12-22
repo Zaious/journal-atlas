@@ -9,6 +9,8 @@
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **3/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
+> **Publication status:** Paused — closed to submissions until 2027-02-08 (the editorial office closes every year from early December to early February) ([source](https://www.tandfonline.com/journals/rajp20), read 2026-12-22).
+
 ---
 
 ## Identity
@@ -19,9 +21,9 @@
 | **Venue type** | Journal |
 | **Publisher** | Routledge |
 | **ISSN (Print)** | 0004-8402 |
-| **ISSN (Online)** | 1470-6828 |
+| **ISSN (Online)** | 1471-6828 ([Crossref](https://api.crossref.org/journals/1471-6828), read 2026-12-22) |
 | **Founded** | *(pending)* |
-| **URL** | http://www.aap.org.au/AJP |
+| **URL** | https://www.tandfonline.com/journals/rajp20 |
 | **Author / Submission Guidelines** | https://aap.org.au/submissions |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://aap.org.au/submissions), read 2026-12-22) |
@@ -42,7 +44,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | APA Journal Survey Project: acceptance rate computed at 13.25%; of 81 revise-and-resubmit cases, 75.31% were ultimately accepted after resubmission (23.46% rejected post-R&R). AAP page: journal receives 750+ submissions/year, publishes ~60 articles/discussion notes per volume. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | No single source cleanly isolates a pure desk-reject-only percentage. APA Journal Survey Project: of 468 logged initial verdicts, 81.62% were rejected at the initial-verdict stage (mixes desk rejects and post-review rejects), 17.09% got revise-and-resubmit, 0.21% accepted outright. Daily Nous commenters separately describe desk rejects specifically as 'very few' with most submissions going to referees and getting a verdict with comments within ~3 months. AAP's own journal page states ~750 submissions/year yield ~60 published articles+discussion notes/year (~8% output ratio, not a true acceptance-rate figure since publication counts lag intake year). | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [30/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [30/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -133,13 +135,13 @@
 |-------|--------------|
 | Philosophy and Theoretical Science | 919 |
 | Epistemology, Ethics, and Metaphysics | 782 |
-| Philosophy and History of Science | 473 |
+| Philosophy of Biology and Scientific Explanation | 473 |
 | Philosophical Ethics and Theory | 389 |
 | Classical Philosophy and Thought | 275 |
 | Free Will and Agency | 264 |
 | Political Philosophy and Ethics | 194 |
 | Psychology of Moral and Emotional Judgment | 185 |
-| Philosophy, Science, and History | 138 |
+| Logic and Philosophy of Science | 138 |
 | Logic, Reasoning, and Knowledge | 127 |
 
 ### Orientation
@@ -181,7 +183,7 @@
 
 ### Reviewer Pool Characteristics
 
-Daily Nous 2024 crowd-sourced thread (English-language, first-hand author reports): editor praised for exceptional responsiveness and fairness, e.g. giving 'balanced and fair explanations... even when it's a reject,' and mediating between referees with divergent views by including 'advice on how to steer between them' in the decision letter. Historic editor Stephen Hetherington was singled out by name for responsiveness in a 2015 Daily Nous thread; current editor per AAP is Antony Eagle (Adelaide), since 2022 - the 2024 praise may reflect either editor's tenure and is not attributed to a named individual in that thread. AAP's own referee guidance instructs reviewers to judge papers on quality of argumentation rather than agreement with the paper's conclusions. No Chinese-language (小木虫/知乎/fabiaoji) or Reddit r/AskAcademia discussion of this journal was found.
+Daily Nous 2024 crowd-sourced thread (English-language, first-hand author reports): authors report that decision letters explain rejections and, where referees disagreed, say how to handle the difference. AAP's own referee guidance instructs reviewers to judge papers on quality of argumentation rather than agreement with the paper's conclusions. No Chinese-language (小木虫/知乎/fabiaoji) or Reddit r/AskAcademia discussion of this journal was found.
 
 ### Sensitive Topics
 
@@ -251,3 +253,6 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; an editor's characterisation by name removed, the reported fact kept; online ISSN corrected (the old number fails its check digit); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publication status added: closed to submissions until 2027-02-08. | @Zaious (AI-assisted) |

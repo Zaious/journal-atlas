@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1573-7721 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.springer.com/journal/11042 |
-| **Author / Submission Guidelines** | https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 |
+| **Author / Submission Guidelines** | https://link.springer.com/journal/11042/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,7 +39,7 @@
 | **h-index** | 182 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 5.12 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 顯示整體滿意度 3.7/5.0,平均審查輪數 2.4 輪,平均每篇收到 4.3 份審查報告,審查意見品質評分 3.3/5.0,審稿意見「難度」評分 3.7/5.0(偏難);僅 7 筆自願回報樣本,統計量小。小木虫使用者評論此刊「不建議忙碌者投稿」,暗示修改要求耗時、投入門檻不低,但未見具體拒稿率數字。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | SciRev shows overall satisfaction 3.7/5.0, average 2.4 review rounds, average 4.3 review reports received per paper, review comment quality rating 3.3/5.0, review comment "difficulty" rating 3.7/5.0 (on the hard side); only a sample of 7 voluntary reports, statistically small. A 小木虫 user commented that this journal is "不建议忙碌者投稿" (submission not advised for busy people), implying that revision requests are time-consuming and the investment threshold is not low, but no specific rejection rate figure was seen. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 首輪平均 6.4 個月(約28週);全程平均 9.9 個月(約43週);最新一筆個案首輪耗時 81 週(接受)。小木虫論壇個案分歧甚大:有使用者稱投稿到接受約1年(2017/09-2018/08,含多輪修改與拒絕重投),另有使用者稱審稿週期約6個月(依研究方向而異),亦有使用者稱約12個月;另有一則2012年案例描述初審後桌拒(desk reject,要求小修)、二次投稿後又經歷數月「under review」且editor兩次回信仍稱已分配審稿人但遲遲未收到報告,顯示編輯溝通與追蹤存在延遲問題。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 9.9 months in total. Detail: First round averages 6.4 months (about 28 weeks); whole process averages 9.9 months (about 43 weeks); the most recent case took 81 weeks for the first round (accepted). Cases on the 小木虫 forum diverge widely: one user reports about 1 year from submission to acceptance (2017/09-2018/08, including several rounds of revision and rejection-and-resubmission), another reports a review cycle of about 6 months (varies by research direction), and another reports about 12 months; a 2012 case describes a desk rejection after initial review (desk reject, asking for minor revision), then after resubmission several more months "under review", with the editor twice replying that reviewers had been assigned but reports had still not arrived, showing delays in editorial communication and follow-up. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-blind (Springer 期刊頁面所述,ISSN 1380-7501 / e-ISSN 1573-7721;因目前 SpringerLink 頁面需要登入 cookie 故本結論來自搜尋引擎摘要而非直接截圖) |
+| **Type** | Single-blind ([source](https://link.springer.com/journal/11042/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 未查到 MTAP 期刊專屬 AI 政策頁,以下為 Springer 出版社通用政策(適用全體 Springer 期刊,非期刊獨有實測)。LLM 使用須於 Methods 章節揭露;「AI 輔助校對潤稿」(改善可讀性/文法)免揭露。AI 不得列為作者(不符合作者資格標準)。生成式 AI 產生的圖像/影片不允許用於發表(僅限以 AI 為研究主題的文章可 case-by-case 審查)。審稿人被要求不得將稿件上傳至生成式 AI 工具;若審查意見的形成有藉助 AI 工具,審稿人須在審查報告中透明揭露。虛構/幻覺引用視為出版倫理違規。 |
+| **Summary** | No MTAP journal-specific AI policy page was found; the following is Springer's generic publisher policy (applies to all Springer journals, not a measurement unique to this journal). LLM use must be disclosed in the Methods section; "AI-assisted copy editing" (improving readability/grammar) needs no disclosure. AI may not be listed as an author (does not meet authorship criteria). Images/videos produced by generative AI are not permitted for publication (only articles with AI as the research subject may be reviewed case-by-case). Reviewers are asked not to upload manuscripts to generative AI tools; if AI tools helped form the review comments, the reviewer must disclose this transparently in the review report. Fabricated/hallucinated citations are regarded as a publication ethics violation. |
 | **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 未取得 MTAP 期刊專屬確認頁(SpringerLink aims-and-scope / submission-guidelines 頁面均被登入牆擋下,WebFetch 導向 idp.springer.com 登入頁)。Springer 集團通用政策一般允許作者於 arXiv 等非商業性 preprint 伺服器發布,投稿前後皆可(Green/Yellow 類);但未能就 MTAP 本刊逐字核實,故此欄信心低。
+> AI-research note (not broken down per-stage): No MTAP journal-specific confirmation page was obtained (the SpringerLink aims-and-scope / submission-guidelines pages were both blocked by a login wall; WebFetch was redirected to the idp.springer.com login page). The Springer group's generic policy generally allows authors to post on non-commercial preprint servers such as arXiv, both before and after submission (Green/Yellow category); but this could not be verified verbatim for MTAP itself, so confidence in this field is low.
 > Source: *(pending)*
 
 | Stage | Allowed? | Notes |
@@ -102,9 +102,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/11042/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,290 / EUR 2,590 excl. tax ([source](https://link.springer.com/journal/11042/how-to-publish-with-us), read 2026-12-22); USD 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://link.springer.com/journal/11042/submission-guidelines), read 2026-12-22) |
 
 ---
 
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/11042/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2024-2026)刊出/徵稿主題集中於:生成式 AI 與多媒體結合(Rich Media with Generative AI 特刊,承接 ACM Multimedia 2025 RichMediaGAI Workshop 延伸稿)、基礎模型/多模態影片理解(Multimodal Video Understanding with Foundation Models,徵稿截止 2025-06-20)、綠色學習/多媒體運算(Green Learning for Multimedia Computing,截止 2025-04-15)、醫學影像分割與大模型(Medical Segmentation with Deep Learning Architectures and Large Models)、影像/視訊壓縮與視覺品質評估(Deep Learning for Image/Video Compression and Visual Quality Assessment)、生醫資料深度學習(Biomedical Data Analysis)、元宇宙時代多模態訊號處理(Metaverse-era AI-Powered Multimedia)。一般刊出文章亦涵蓋醫療影像(攝護腺癌診斷)、自由視點視訊(FVV)、植物病害偵測、穿戴式裝置腦中風預測等應用型深度學習研究。
+**Current positioning (what the journal accepts now):** Recently (2024-2026) published/call-for-papers topics centre on: combining generative AI with multimedia (Rich Media with Generative AI special issue, following on with extended papers from the ACM Multimedia 2025 RichMediaGAI Workshop), foundation models/multimodal video understanding (Multimodal Video Understanding with Foundation Models, submission deadline 2025-06-20), green learning/multimedia computing (Green Learning for Multimedia Computing, deadline 2025-04-15), medical image segmentation and large models (Medical Segmentation with Deep Learning Architectures and Large Models), image/video compression and visual quality assessment (Deep Learning for Image/Video Compression and Visual Quality Assessment), deep learning on biomedical data (Biomedical Data Analysis), and multimodal signal processing in the metaverse era (Metaverse-era AI-Powered Multimedia). Regular published articles also cover applied deep learning research such as medical imaging (prostate cancer diagnosis), free viewpoint video (FVV), plant disease detection, and stroke prediction with wearable devices.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 深度學習/機器學習應用於多媒體(影像、視訊、音訊), 生成式 AI 內容創作與控制(Generative AI for rich media), 多模態基礎模型(foundation models)與視訊理解, 醫學影像/生醫多媒體資料的深度學習分析, 視訊與影像壓縮、視覺品質評估, 綠色/高效能多媒體運算(green learning), 元宇宙、AR/VR 相關多模態訊號處理, 案例研究型(case study)多媒體應用論文,期刊 aims and scope 明確歡迎
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** deep learning/machine learning applied to multimedia (image, video, audio), generative AI content creation and control (Generative AI for rich media), multimodal foundation models and video understanding, deep learning analysis of medical image/biomedical multimedia data, video and image compression, visual quality assessment, green/high-performance multimedia computing (green learning), multimodal signal processing related to the metaverse and AR/VR, case study type multimedia application papers, explicitly welcomed by the journal's aims and scope
 
 ---
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 多數當期特刊要求投稿框定為「與生成式 AI/深度學習/基礎模型結合之多媒體系統或應用」,單純理論方法論文若無多媒體應用場景包裝,較難對應現行徵稿方向。
+- **Framing requirement noted by AI research:** Most current special issues require submissions to be framed as "multimedia systems or applications combined with generative AI/deep learning/foundation models"; purely theoretical methods papers without a multimedia application scenario packaging are harder to match to current call directions.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +188,7 @@
 
 ### Reviewer Pool Characteristics
 
-僅有零星、非系統性描述:小木虫論壇一則個案抱怨編輯溝通不透明(信件回覆與實際進度不符,審稿人分配後遲遲無報告);SciRev 審查意見難度評分偏高(3.7/5)暗示審稿人要求較嚴格,但無法歸納出具體傾向(例如是否嚴審方法論、是否偏好特定地區作者等),不足以形成可信的「審稿人文化」敘述。Reddit r/AskAcademia 站內搜尋(site:reddit.com + 期刊名)零筆相關結果。
+Only scattered, unsystematic descriptions: one case on the 小木虫 forum complains of opaque editorial communication (email replies did not match actual progress, no report long after reviewers were assigned); the SciRev review comment difficulty rating is on the high side (3.7/5), suggesting reviewers are fairly demanding, but no specific tendency can be drawn (such as whether methodology is strictly reviewed, or whether authors from particular regions are preferred), which is not enough to form a credible account of "reviewer culture". An in-site search of Reddit r/AskAcademia (site:reddit.com + journal name) returned zero relevant results.
 
 ### Sensitive Topics
 
@@ -226,7 +227,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com: 有多筆相關討論串(t-3357264, t-5654182, 期刊點評頁jid=6040),涵蓋審稿速度分歧、桌拒個案、編輯溝通延遲、'不建議忙碌者投稿'評語
-- 知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區/JCR Q3/影響因子(數字不轉錄)),及LaTeX模板討論串,未見詳細審稿經驗長文
+- 知乎 zhihu.com: 查得對本刊的簡短分類描述(中科院四區),及LaTeX模板討論串,未見詳細審稿經驗長文
 - fabiaoji: 未執行獨立查詢(WebSearch未返回該站專屬結果,受限於搜尋引擎覆蓋),此來源留白
 - Reddit r/AskAcademia: site:reddit.com 搜尋 0 筆相關結果,確認無可用討論
 
@@ -265,3 +266,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; abstract limit added; recorded that there is no submission fee. | @Zaious (AI-assisted) |

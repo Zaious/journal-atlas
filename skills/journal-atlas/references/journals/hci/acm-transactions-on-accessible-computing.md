@@ -118,22 +118,22 @@
 
 ## Subject Density
 
-> Subject coverage per journal scope statement. Retrieved 2026-05-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S79551877,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 119.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Tactile and Sensory Interactions | 141 |
-| Digital Accessibility for Disabilities | 87 |
-| Assistive Technology in Communication and Mobility | 84 |
-| Technology Use by Older Adults | 45 |
-| Interactive and Immersive Displays | 42 |
-| Gaze Tracking and Assistive Technology | 42 |
-| Autism Spectrum Disorder Research | 37 |
-| Hearing Impairment and Communication | 34 |
-| Innovative Human-Technology Interaction | 30 |
-| Hand Gesture Recognition Systems | 28 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Digital Accessibility for Disabilities | 42 | 42 of 119 |
+| Assistive Technology in Communication and Mobility | 15 | 15 of 119 |
+| Tactile and Sensory Interactions | 11 | 11 of 119 |
+| Technology Use by Older Adults | 8 | 8 of 119 |
+| Usability and User Interface Design | 5 | 5 of 119 |
+| Subtitles and Audiovisual Media | 3 | 3 of 119 |
+| Autism Spectrum Disorder Research | 2 | 2 of 119 |
+| Stroke Rehabilitation and Recovery | 2 | 2 of 119 |
+| Social Robot Interaction and HRI | 2 | 2 of 119 |
+| Interactive and Immersive Displays | 2 | 2 of 119 |
 
 ### Orientation
 
@@ -263,3 +263,4 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata family-adapted from ACM HCI Transactions family conventions (TOHRI / TACCESS / TOCHI editorial norms). Identity / Metrics / Format authored from publisher / society / community knowledge. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

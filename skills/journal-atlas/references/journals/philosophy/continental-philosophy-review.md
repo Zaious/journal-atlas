@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published by the journal. APA Journal Survey Project (self-reported, https://apasurvey.philx.org/journals/248): 18 initial verdicts, 2 acceptances, 14 rejections, 2 revise-and-resubmit; the page also shows an "overall acceptance rate" of 22.22%. Self-selected; 16 of the 18 entries are dated 2016 or earlier | 2026-11-23 |
 | **Desk Rejection Rate** | Not published by the journal; SciRev has no figure (https://scirev.org/journal/continental-philosophy-review/, 0 reviews, retrieved 2026-11-23) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [101/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [101/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription publishing (no charge) or open access with an article processing charge, chosen after acceptance (https://link.springer.com/journal/11007/how-to-publish-with-us, Wayback snapshot 2025-12-04) |
-| **APC (if OA chosen)** | GBP 2,190 / USD 3,090 / EUR 2,490, subject to VAT, as stated for articles accepted from the snapshot date (same page). The spine's earlier figure of USD 2,790 is superseded by this page figure |
+| **APC (if OA chosen)** | GBP 2,190 / USD 3,090 / EUR 2,490, subject to VAT, as stated for articles accepted from the snapshot date (same page). The spine's earlier figure of USD 2,790 is superseded by this page figure; USD 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Springer Nature open-access agreements for institutions exist (same page); the list of participating institutions was not read |
 
 ---
@@ -138,7 +138,7 @@ Source for this section: https://link.springer.com/journal/11007/submission-guid
 | Critical Theory and Philosophy | 135 |
 | Philosophy and Historical Thought | 105 |
 | Nietzsche, Schopenhauer, and Hegel | 97 |
-| Philosophy, Science, and History | 86 |
+| Logic and Philosophy of Science | 86 |
 | Hermeneutics and Narrative Identity | 79 |
 | Hannah Arendt's Political Philosophy | 73 |
 | Simone de Beauvoir and Sartre | 63 |
@@ -325,3 +325,5 @@ Counts of articles mentioning each topic in titles/abstracts, 88 records with ab
 | 2026-11-23 | Verifier corrections: Springer redirect description corrected (cookie handshake, not a login; a cookie-aware client reads the live page; guideline facts re-read live) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

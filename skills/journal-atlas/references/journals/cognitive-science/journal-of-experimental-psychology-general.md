@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | American Psychological Association |
 | **ISSN (Print)** | 0096-3445 |
 | **ISSN (Online)** | 1939-2222 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.apa.org/pubs/journals/xge |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | *(pending)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(country only — verify)* |
 | **OpenAlex ID** | https://openalex.org/S62013203 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 319 | 2026-12-16 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Rejection rate 60.2% (no year stated); acceptance rate not stated ([source](https://www.apa.org/pubs/journals/xge/about), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 3.78 | 2026-12-15 |
 | **i10-index** | 2714 | 2026-12-16 |
 | **Total Works** | 4732 | 2026-12-16 |
@@ -53,14 +53,14 @@
 | **Time to first decision** | 46 days (average time to first decision; no year stated) ([source](https://www.apa.org/pubs/journals/xge/about), read 2026-12-19) | |
 | **Time to first review** | ~3.0 months (median, self-reported) | Per SciRev (n=6 self-reported submissions); small sample, low confidence — scirev.org |
 | **Time to acceptance (total)** | ~6.6 months (median, submission to final decision) | Per SciRev (n=6 self-reported submissions); small sample, low confidence — scirev.org |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1086 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 306 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No specific open call; general submissions welcomed ([source](https://www.apa.org/pubs/journals/xge/calls-for-papers), read 2026-12-18) |
 
 ---
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: APC open access is offered for all APA subscription-based journals (publisher-wide) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,500 (publisher-wide APA APC for subscription-based journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +107,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No fixed limit: articles may be longer than usual if necessary; Brief Reports up to 3,000 words (including the abstract; excluding title, references, author affiliations, acknowledgments, figures and figure legends) ([source](https://www.apa.org/pubs/journals/xge), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 250 words ([source](https://www.apa.org/pubs/journals/xge/submit), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S62013203,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 932.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Neural and Behavioral Psychology Studies | 659 |
-| Memory Processes and Influences | 504 |
-| Child and Animal Learning Development | 454 |
-| Decision-Making and Behavioral Economics | 444 |
-| Psychology of Moral and Emotional Judgment | 325 |
-| Social and Intergroup Psychology | 314 |
-| Visual perception and processing mechanisms | 293 |
-| Behavioral Health and Interventions | 256 |
-| Face Recognition and Perception | 228 |
-| Mental Health Research Topics | 216 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Decision-Making and Behavioral Economics | 101 | 101 of 932 |
+| Memory Processes and Influences | 87 | 87 of 932 |
+| Social and Intergroup Psychology | 76 | 76 of 932 |
+| Neural and Behavioral Psychology Studies | 65 | 65 of 932 |
+| Visual perception and processing mechanisms | 62 | 62 of 932 |
+| Child and Animal Learning Development | 37 | 37 of 932 |
+| Neurobiology of Language and Bilingualism | 28 | 28 of 932 |
+| Psychology of Moral and Emotional Judgment | 27 | 27 of 932 |
+| Face Recognition and Perception | 25 | 25 of 932 |
+| Cognitive Abilities and Testing | 25 | 25 of 932 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -158,7 +158,7 @@
 | **Cross-cultural friendliness** | *(pending)* |
 | **Non-Western epistemology openness** | *(pending)* |
 | **Diversity topic receptiveness** | *(pending)* |
-| **Dominant theoretical tradition** | General experimental psychology — neural/behavioral (659 articles), memory processes (504), child/animal learning (454), decision-making (444), moral/emotional judgment (325), social/intergroup (314), visual perception (293) per OpenAlex |
+| **Dominant theoretical tradition** | General experimental psychology — neural/behavioral (659), memory processes (504), child/animal learning (454), decision-making (444), moral/emotional judgment (325), social/intergroup (314), visual perception (293) per OpenAlex (topic counts over all years, not recent articles) |
 
 ### Framing Requirements
 
@@ -278,3 +278,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |

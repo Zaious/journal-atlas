@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | LetPub Chinese-author aggregator rates overall acceptance likelihood as '容易' (relatively favorable/easy) with only 0.8% of published authors being China-affiliated (low representation, not necessarily low acceptance odds); no acceptance-rate percentage found from any source. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [585/5603] (医学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [585/5603] (Medicine); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | ~4-8 weeks per Chinese-author aggregator LetPub (average '偏慢, 4-8周'), consistent with an independent third-party estimate of ~7.2 weeks to first decision; SciRev shows 0 submitted reviews for this journal so no independent confirmation from that source. Only concrete SciRev data point: immediate-rejection decisions reported within 7 days (based on presumably very limited/no real sample). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | ~4-8 weeks per Chinese-author aggregator LetPub (average '偏慢, 4-8周' (on the slow side, 4-8 weeks)), consistent with an independent third-party estimate of ~7.2 weeks to first decision; SciRev shows 0 submitted reviews for this journal so no independent confirmation from that source. Only concrete SciRev data point: immediate-rejection decisions reported within 7 days (based on presumably very limited/no real sample). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 4940 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/1098108X/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,370 / GBP 2,910 / EUR 3,640 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/1098108X/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** Clinical/treatment-outcome studies (CBT, pharmacotherapy trials e.g. binge-eating disorder), screening/assessment scale validation, body dissatisfaction and sociocultural research, prevention research, basic science, implementation/dissemination studies, cross-cultural and global submissions (journal explicitly solicits under-represented regions), registered reports (dedicated guidelines page exists), systematic reviews/meta-analyses (letter-of-intent gated, deadline 2026-03-01, full ms 2026-07-10), review articles (letter-of-intent deadline 2026-04-01), and a live special issue titled 'Artificial Intelligence Applications in Eating Disorder Research, Treatment and Practice' plus one on 'Program-Led and Focused Psychological Interventions' (general submission deadline 2026-07-01 for non-invited-commentary articles).
+**Current positioning (what the journal accepts now):** Clinical/treatment-outcome studies (CBT, pharmacotherapy trials e.g. binge-eating disorder), screening/assessment scale validation, body dissatisfaction and sociocultural research, prevention research, basic science, implementation/dissemination studies, cross-cultural and global submissions (journal explicitly solicits under-represented regions), registered reports (dedicated guidelines page exists), systematic reviews/meta-analyses (letter-of-intent gated; the 2026 deadlines, 2026-03-01 and 2026-07-10 for the full manuscript, have passed), review articles (letter-of-intent deadline 2026-04-01, passed), and a special issue titled 'Artificial Intelligence Applications in Eating Disorder Research, Treatment and Practice' plus one on 'Program-Led and Focused Psychological Interventions' (general submission deadline 2026-07-01 for non-invited-commentary articles, passed).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** randomized controlled trials, pharmacotherapy trials, CBT/psychotherapy outcome studies, psychometric/scale validation, prevention research, implementation & dissemination science, basic/biological science, registered reports, systematic reviews & meta-analyses (LOI required), AI/ML applications in ED research (active special issue), cross-cultural and global epidemiology
 
@@ -221,7 +221,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com: no dedicated muchong thread surfaced in search results for this journal; query returned only aggregator/mirror sites (xueshu.com, iikx.com, LetPub, sfabiao, haofabiao) rather than muchong forum posts — effectively 0 first-hand muchong results.
-- LetPub (Chinese aggregator, muchong-adjacent audience): yielded concrete data — review speed '4-8周/偏慢' (~7.2 weeks independent estimate), acceptance difficulty tagged '容易', 0.8% Chinese-author share, Gold OA share 55.88%, APC $4,940.
+- LetPub (Chinese aggregator, muchong-adjacent audience): yielded concrete data — review speed '4-8周/偏慢' (~7.2 weeks independent estimate), acceptance difficulty tagged '容易', 0.8% Chinese-author share, Gold OA share 55.88%, APC $4,940 (LetPub's figure; the publisher's own is in Open Access above).
 - 知乎 zhihu: 0 relevant results — search returned only the same aggregator/mirror pages, no zhihu answer or discussion thread found.
 - Reddit r/AskAcademia (and general reddit.com search): 0 results — site:reddit.com query returned no Reddit threads about this journal's review process.
 
@@ -260,3 +260,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,940 to USD 4,370; open access model filled. | @Zaious (AI-assisted) |

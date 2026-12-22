@@ -63,7 +63,7 @@
 |--------|--------|
 | **Schedule** | 8 issues per year (journal information page, Wayback copy 2025-11-19). The home-page copy of 2025-12-15 shows volume 30 issue 8 (2025) as the current issue |
 | **Articles per year (approx.)** | Crossref journal-article records by published year, window 2021-11-23 to 2026-11-23 (https://api.crossref.org/works?filter=issn:1470-1294,from-pub-date:2021-11-23; 440 records, all typed journal-article, so comments and Points of Departure pieces are included): 2021 = 12 (December only), 2022 = 81, 2023 = 63, 2024 = 68, 2025 = 104, 2026 = 112 (partial year). The 2020 editor blog post says "around 50" published per year plus special issues. Retrieved 2026-11-23 |
-| **Special issues?** | Yes. The journal states it runs special issues and "virtual" special issues of past articles (journal information page, Wayback copy 2025-11-19). Calls listed on that copy: Plural Values in Humanities Education, https://think.taylorandfrancis.com/special_issues/plural-values-in-humanities-education/ ; and Teaching and Marginalised Communities: Participatory Approaches, Pedagogies and Power, https://think.taylorandfrancis.com/special_issues/teaching-and-marginalised-communities-participatory-approaches-pedagogies-and-power/ (call pages themselves not read; whether they are still open is not known) |
+| **Special issues?** | Yes. The journal states it runs special issues and "virtual" special issues of past articles (journal information page, Wayback copy 2025-11-19). Calls listed on that copy: Plural Values in Humanities Education, https://web.archive.org/web/20260302104900/https://think.taylorandfrancis.com/special_issues/plural-values-in-humanities-education/ ; and Teaching and Marginalised Communities: Participatory Approaches, Pedagogies and Power (call page gone, 2026-12-22) (call pages themselves not read; whether they are still open is not known) |
 
 ---
 
@@ -285,7 +285,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Unreadable pages (never filled from memory):**
 - None among the journal's own main pages as of 2026-11-24: the instructions page (https://www.tandfonline.com/action/authorSubmission?journalCode=cthe20&page=instructions) and the about page with metrics and board (https://www.tandfonline.com/journals/cthe20/about-this-journal), both HTTP 403 to curl on 2026-11-23, were read in a real browser; nothing was clicked. The live instructions changed the word-limit basis (references now excluded), the article types (three, not one) and the review wording (double anonymous). The about page prints Clarivate impact-factor and quartile figures, which are deliberately not recorded. The home page https://www.tandfonline.com/journals/cthe20 was not opened. Notes: chrome2/the-pages.txt in the researcher's scratch folder.
-- https://think.taylorandfrancis.com/special_issues/ call pages: not read.
+- Taylor & Francis call pages for special issues: not read.
 
 **Fields deliberately left blank, and why:**
 - Desk rejection rate (as a rate), total time to acceptance, reviewer culture, reviewer competence, quantitative bias: no first-hand source (SciRev 0 reviews, LetPub 0 reviews).
@@ -363,3 +363,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

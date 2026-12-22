@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: authors choose subscription or open access after acceptance (https://link.springer.com/journal/799/how-to-publish-with-us, read 2026-11-23). The home page says the journal has 108 open-access articles. OpenAlex open-access status of the 119 articles in the window: hybrid 67, closed 39, green 11, bronze 2 (OpenAlex works API, retrieved 2026-11-23) |
-| **APC (if OA chosen)** | GBP 2190, USD 3090 or EUR 2490, subject to tax, fixed at the date of acceptance (https://link.springer.com/journal/799/how-to-publish-with-us, read 2026-11-23). OpenAlex lists USD 2990, an older figure (https://openalex.org/S110615584); the publisher page is used. Articles are published under CC BY-NC-ND or CC BY |
+| **APC (if OA chosen)** | GBP 2190, USD 3090 or EUR 2490, subject to tax, fixed at the date of acceptance (https://link.springer.com/journal/799/how-to-publish-with-us, read 2026-11-23). OpenAlex lists USD 2990, an older figure (https://openalex.org/S110615584); the publisher page is used. Articles are published under CC BY-NC-ND or CC BY; USD 3,190 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. The page says Springer Nature has agreements through which institutions can cover open-access costs and offers an institution look-up; no list read |
 
 ---
@@ -128,24 +128,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-11-23.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S110615584,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 120.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the first row (190) exceeds the 138 records the journal has in the window.
-
-| Topic | Article Count |
-|-------|--------------|
-| Library Science and Information | 190 |
-| Library Science and Information Systems | 182 |
-| Digital Humanities and Scholarship | 137 |
-| Digital and Traditional Archives Management | 110 |
-| Information Retrieval and Search Behavior | 104 |
-| Semantic Web and Ontologies | 92 |
-| Topic Modeling | 61 |
-| Research Data Management Practices | 53 |
-| scientometrics and bibliometrics research | 45 |
-| Advanced Text Analysis Techniques | 44 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Digital Humanities and Scholarship | 13 | 13 of 120 |
+| Topic Modeling | 12 | 12 of 120 |
+| Information Retrieval and Search Behavior | 10 | 10 of 120 |
+| Recommender Systems and Techniques | 9 | 9 of 120 |
+| Library Science and Information Systems | 9 | 9 of 120 |
+| Semantic Web and Ontologies | 6 | 6 of 120 |
+| Handwritten Text Recognition Techniques | 6 | 6 of 120 |
+| scientometrics and bibliometrics research | 5 | 5 of 120 |
+| Data Quality and Management | 5 | 5 of 120 |
+| Advanced Text Analysis Techniques | 5 | 5 of 120 |
 
 ### Orientation
 
@@ -387,3 +385,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after independent verification (must/should wording against the guidelines and collection pages) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 sampled pairs checked independently; none contradicted by its source; wording slips and defects found were corrected afterwards (group of 4 entries: 20 supported, 4 partial of 24 pairs); banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

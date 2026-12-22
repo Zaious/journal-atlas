@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0265-4075 |
 | **ISSN (Online)** | 1460-3608 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.sagepub.com/journals/Journal200790/title |
-| **Author / Submission Guidelines** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **URL** | https://journals.sagepub.com/home/spr |
+| **Author / Submission Guidelines** | https://journals.sagepub.com/author-instructions/SPR |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [191/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [191/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 第一輪審查時間中位數約 2.0 個月;錄取稿件總處理時間約 2.9 個月;立即退稿(desk reject)決定時間約 1 天(SciRev 自報數據,樣本僅 5 筆評論,信度有限) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 2.9 months in total (SciRev, n=5). Detail: Median first review round about 2.0 months; total handling time for accepted manuscripts about 2.9 months; immediate rejection (desk reject) decision time about 1 day (SciRev self-reported data, sample of only 5 reviews, limited reliability) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (double-blind) |
+| **Type** | Double anonymized ([source](https://journals.sagepub.com/author-instructions/SPR), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,17 +83,17 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | publisher層級政策(SAGE 通用,非期刊專屬頁面):區分「輔助型 AI」(潤飾自己文字,免揭露)與「生成型 AI」(直接生成內容,如文獻回顧/翻譯/程式碼,須於投稿時揭露並在方法或致謝中說明)。AI 不得列為作者。若編輯發現未揭露的生成式 AI 使用,保留隨時退稿的權利。未查到 JSPR 期刊專屬的加嚴或放寬條款,判斷為沿用 SAGE 通用政策(FACT,非逐字引用)。 |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Summary** | Journal's guidelines: AI chatbots such as ChatGPT should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/SPR), read 2026-12-22). Publisher-wide (SAGE, reading of 2026-07-13): distinguishes "assistive AI" (polishing one's own text, no disclosure needed) from "generative AI" (directly generating content, such as literature review/translation/code, which must be disclosed at submission and explained in the methods or acknowledgements). AI may not be listed as an author. If an editor finds undisclosed use of generative AI, the right to reject at any time is reserved |
+| **Source URL** | https://journals.sagepub.com/author-instructions/SPR |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。可投稿已上傳至 preprint server 的手稿;投稿時需填寫 preprint DOI 並通知編輯部;審稿期間不得上傳更新版本;接受後須將 preprint 連結至正式發表版本。
+> AI-research note (not broken down per-stage): Allowed. Manuscripts already uploaded to a preprint server may be submitted; at submission the preprint DOI must be entered and the editorial office notified; no updated versions may be uploaded during review; after acceptance the preprint must be linked to the formally published version.
 > Source: https://journals.sagepub.com/author-instructions/SPR
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/SPR), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/SPR), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Full papers: at most 9,000 words, including title page, abstract, notes, references, tables and figures ([source](https://journals.sagepub.com/author-instructions/SPR), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -149,7 +150,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以人際/伴侶/家庭關係為核心的實證與理論論文,涵蓋傳播學、家庭研究、性別研究、人類發展、心理學(含畢生發展心理學)、社會學、社工、老年學等跨學科取向。近期(2026 Vol.43)出版含手足關係歷程特刊(Issue 1)、浪漫關係測量工具開發與驗證(如 'Learning through romantic experiences: Development and validation of a new measure', 2026)。
+**Current positioning (what the journal accepts now):** Empirical and theoretical papers centred on interpersonal/couple/family relationships, spanning interdisciplinary approaches such as communication, family studies, gender studies, human development, psychology (including lifespan developmental psychology), sociology, social work, gerontology. Recent publications (2026 Vol.43) include a special issue on sibling relationship processes (Issue 1) and development and validation of romantic relationship measures (e.g. 'Learning through romantic experiences: Development and validation of a new measure', 2026).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative (survey, experimental), qualitative, mixed-methods, systematic review / meta-analysis, scale/measure development and validation
 
@@ -167,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿需明確定位在「社會與個人關係」框架下(非泛社會心理學或泛家庭研究),量表開發類論文需含信效度驗證。
+- **Framing requirement noted by AI research:** Submissions must be clearly positioned within a "social and personal relationships" framework (not general social psychology or general family research); scale development papers must include reliability and validity evidence.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +262,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; peer review type checked and sourced; preprint rule filled; submission fee added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

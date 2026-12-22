@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: publisher-wide (SAGE Choice) option to publish open access in hybrid SAGE subscription journals ([source](https://www.sagepub.com/journals/information-for-authors/publishing-options/hybrid-open-access-sage-choice), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,900 — third-party (OpenAlex figure via JournalCompass); SAGE's own pages give no journal-specific figure ([source](https://journalcompass.com/en/journals/environment-and-behavior-00139165.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,170 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -118,12 +118,14 @@
 
 > Subject coverage per journal scope. Retrieved 2026-05-17.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
 | Urban Green Space and Health | 506 |
-| Environmental Education and Sustainability | 501 |
+| Pro-Environmental Behavior and Attitudes | 501 |
 | Place Attachment and Urban Studies | 271 |
 | Urban Transport and Accessibility | 181 |
 | Climate Change Communication and Perception | 172 |
@@ -259,3 +261,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170. | @Zaious (AI-assisted) |

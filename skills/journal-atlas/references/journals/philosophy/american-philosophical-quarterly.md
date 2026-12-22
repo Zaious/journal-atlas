@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0003-0481 |
 | **ISSN (Online)** | 2152-1123 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.press.uillinois.edu/journals/apq.html |
+| **URL** | https://www.press.uillinois.edu/journals/?id=apq |
 | **Author / Submission Guidelines** | https://www.press.uillinois.edu/journals/?id=apq&tab=Submissions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +39,9 @@
 | **h-index** | 83 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 30.07 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | APA Journal Survey Project 樣本（n=155）：初次裁決 接受 5.16%、拒絕 76.77%、修改再投 14.84%、有條件接受 3.23%；整體接受率 18.06%。修改再投／有條件接受後最終接受率達 83.33%（24 件中 20 件），顯示若能進入 R&R，通過機率大幅提升。平均審稿人數 1.2 人／篇，83.87% 投稿獲得審稿意見。SciRev 唯一一則評論描述：兩位審稿人給出意見，速度不慢，其中一位提出對論證的重要方法論質疑，最終仍被拒。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | APA Journal Survey Project sample (n=155): initial decision accept 5.16%, reject 76.77%, revise and resubmit 14.84%, conditional accept 3.23%; overall acceptance rate 18.06%. The final acceptance rate after revise and resubmit/conditional accept reached 83.33% (20 of 24), showing that if a paper gets to R&R the chance of passing rises greatly. Average number of reviewers 1.2 per paper, 83.87% of submissions received review comments. The only SciRev review describes: two reviewers gave comments, not slowly, one of them raised an important methodological challenge to the argument, and the paper was ultimately rejected. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [110/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [110/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev：僅 1 筆評論，第一輪審查 6.7 週（約 1.5 個月），最終結果為拒絕；APA Journal Survey Project（155 筆投稿的較大樣本）：平均回覆時間 2.8 個月，平均到刊出時間 7.6 個月。兩來源量級不同（SciRev 樣本極小），APA Survey 數字較可信。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: SciRev: only 1 review, first review round 6.7 weeks (about 1.5 months), final result rejection; APA Journal Survey Project (the larger sample of 155 submissions): average reply time 2.8 months, average time to publication 7.6 months. The two sources differ in magnitude (SciRev sample is very small); the APA Survey figures are more credible. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Blind review（官方原文僅稱 blind review，未明確標示單盲或雙盲；要求作者移除檔案屬性中的身分資訊） |
+| **Type** | Blind review (the official text only says blind review and does not clearly state single- or double-blind; authors are required to remove identifying information from file properties) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,15 +80,15 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | APQ 的公開投稿頁（University of Illinois Press / Scholastica 系統）未列出任何專屬的生成式 AI 使用政策（無論是撰稿用途或審稿用途）。搜尋 Illinois Press 各期刊、APA 通用指引均無法找到 APQ 專屬條文；唯一與 AI 相關的內容是 2023 年關於「AI 倫理」與「AI 能否為道德行為者」兩期特刊徵稿（研究主題徵稿，非投稿政策）。因此 leniency 與 permission gate 皆留空，不可用其他出版社（如 APA、UT Press）的通用政策替代。 |
-| **Source URL** | https://www.press.uillinois.edu/journals/?id=apq&tab=Submissions |
+| **Has journal-specific AI policy?** | Yes ([source](https://www.press.uillinois.edu/journals/?id=apq), read 2026-12-22) |
+| **Explicit permission gate?** | No gate: use is declared, no permission is asked for |
+| **Leniency (1-5)** | 3 |
+| **Summary** | Authors must disclose to the editors any use of generative AI, including for text, images, translation, text editing and bibliographies; they are solely accountable for the whole work, and AI tools cannot be listed as authors ([source](https://www.press.uillinois.edu/journals/?id=apq), read 2026-12-22) |
+| **Source URL** | https://www.press.uillinois.edu/journals/?id=apq |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許存放於大學機構典藏（university repositories），但需附出版聲明；官方頁面提醒作者應自行核實個別期刊政策細節
+> AI-research note (not broken down per-stage): Deposit in university repositories is allowed, but a publication statement must be attached; the official page reminds authors to check individual journal policy details themselves
 > Source: https://www.press.uillinois.edu/journals/?id=apq&tab=Submissions
 
 | Stage | Allowed? | Notes |
@@ -135,7 +135,7 @@
 | Philosophical Ethics and Theory | 121 |
 | Free Will and Agency | 106 |
 | Political Philosophy and Ethics | 79 |
-| Philosophy and History of Science | 70 |
+| Philosophy of Biology and Scientific Explanation | 70 |
 | Psychology of Moral and Emotional Judgment | 54 |
 | Theology and Philosophy of Evil | 54 |
 | Classical Philosophy and Thought | 50 |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** APQ 是純哲學系統性論文期刊（不含歷史哲學、不含書評/討論筆記），2000–7000 字，需通過匿名（blind）審查。近期（2023）曾徵求兩期 AI 倫理相關特刊稿件，顯示期刊近年對 AI 倫理／能動性等應用倫理主題持開放態度，但常規欄目仍以傳統分析哲學論證文章為主。
+**Current positioning (what the journal accepts now):** APQ is a purely philosophical journal of systematic papers (no history of philosophy, no book reviews/discussion notes), 2000–7000 words, subject to anonymous (blind) review. Recently (2023) it called for papers for two AI ethics special issues, showing that in recent years the journal has been open to applied ethics topics such as AI ethics/agency, but the regular sections are still mainly traditional analytic-philosophy argument articles.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 分析哲學式論證, 應用倫理學（含 AI 倫理、能動性、公平性、隱私等特刊主題）, state-of-the-art 文獻回顧型長文（期刊自述會不定期刊登）
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic-philosophy style argument, applied ethics (including special issue themes such as AI ethics, agency, fairness, privacy), long state-of-the-art literature review articles (the journal says it publishes them from time to time)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 特刊徵稿要求論文必須「specifically and deeply wrestle with」該期驅動問題（如：AI 是否可為真正的道德行為者），而非泛泛而談或純歷史性文章；徵稿頁明白說「purely speculative or historical articles are discouraged」。常規投稿則需移除作者身分資訊以維持匿名審查。
+- **Framing requirement noted by AI research:** The special issue calls require papers to "specifically and deeply wrestle with" that issue's driving question (e.g. whether AI can be a genuine moral agent), rather than speaking in generalities or being purely historical; the call page says plainly "purely speculative or historical articles are discouraged". Regular submissions must remove author identity information to keep review anonymous.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -200,8 +200,6 @@
 - https://www.press.uillinois.edu/wordpress/call-for-papers-special-issues-of-american-philosophy-quarterly-on-ai/ (2023 CFP，截止日已過，僅作近年定位參考)
 
 **Fields deliberately left blank, and why:**
-- **ai_policy.leniency_1_5**: 找不到 APQ 或 Illinois Press 針對該刊的公開 AI 使用政策頁面；不可用其他出版社通用政策替代填寫。
-- **ai_policy.gate**: 同上，無公開的允許/需揭露/禁止聲明可查證。
 - **experiential.desk_reject_pct**: SciRev 僅 1 筆評論、APA Survey 未拆分「桌拒」與「送外審後拒絕」，兩來源皆未提供明確的 desk-reject 百分比。
 - **experiential.reviewer_culture**: 跨語言查核（小木虫 muchong.com、fabiaoji、知乎、Reddit r/AskAcademia）均未找到針對 APQ 本刊（非同名天主教哲學季刊 American Catholic Philosophical Quarterly）的第一手審稿文化討論，故不編造敘事。
 
@@ -245,3 +243,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | The journal's own AI rule added. | @Zaious (AI-assisted) |

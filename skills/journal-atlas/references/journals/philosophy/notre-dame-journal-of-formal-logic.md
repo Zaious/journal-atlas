@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1939-0726 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.dukeupress.edu/Notre-Dame-Journal-of-Formal-Logic/ |
-| **Author / Submission Guidelines** | https://dukeupress.edu/journals/journal-authors-editors/ethics-statement-for-journals |
+| **Author / Submission Guidelines** | https://ndjfl.nd.edu/for-authors/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [153/815] (数学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [153/815] (Mathematics); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 無 NDJFL 專屬 AI 政策頁面;適用出版社 Duke University Press 全站政策(2024起):禁止「實質上由生成式 AI/LLM 撰寫」的稿件,但允許有限度輔助使用,須在文章開頭以一般聲明揭露每一項具體使用(文字/圖像/表格等)。個別期刊可加嚴,但未查到 NDJFL 加嚴或放寬的獨立聲明,故以出版社預設政策為準,信心中等。 |
+| **Summary** | No NDJFL-specific AI policy page; the site-wide policy of the publisher, Duke University Press, applies (from 2024): manuscripts substantially written by generative AI/LLMs are prohibited, but limited assistive use is allowed, and each specific use (text/images/tables etc.) must be disclosed in a general statement at the start of the article. Individual journals may be stricter, but no separate statement by NDJFL tightening or loosening it was found, so the publisher's default policy is relied on, with medium confidence. |
 | **Source URL** | https://dukeupress.edu/journals/journal-authors-editors/ethics-statement-for-journals |
 
 ### Preprint Policy
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2026年最新一期(Vol. 67, Issue 2, 2026-05)實際刊登主題:模態代數簇(varieties of modal algebras)、無窮邏輯的布林完備性(infinitary logic completeness)、半群上的無窮著色/Ramsey理論、良序原理與組合定理的化約、認知反事實可能主義(epistemic counterpossibilism,哲學邏輯)、齊性D-集的模型論、透過接觸關係的不可定義性(布林接觸代數)。顯示期刊同時接受純數學邏輯(模型論、遞迴論、證明論、組合集合論)與哲學邏輯論文,與官方 scope 描述一致。未查到近期特刊徵稿(CFP)。
+**Current positioning (what the journal accepts now):** Topics actually published in the latest 2026 issue (Vol. 67, Issue 2, 2026-05): varieties of modal algebras, Boolean completeness in infinitary logic, infinitary colouring/Ramsey theory on semigroups, reductions between well-ordering principles and combinatorial theorems, epistemic counterpossibilism (philosophical logic), model theory of homogeneous D-sets, and undefinability via contact relations (Boolean contact algebras). This shows the journal accepts both pure mathematical logic (model theory, recursion theory, proof theory, combinatorial set theory) and philosophical logic papers, consistent with the official scope description. No recent special issue call for papers (CFP) was found.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 純數學形式證明(模型論/遞迴論/證明論/集合論組合), 哲學邏輯分析論文(如反事實邏輯、模態形上學), 邏輯史/邏輯哲學交叉論文, 形式語意學、模態邏輯、構造邏輯
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** pure mathematical formal proof (model theory/recursion theory/proof theory/set-theoretic combinatorics), philosophical logic analysis papers (e.g. counterfactual logic, modal metaphysics), papers crossing history of logic and philosophy of logic, formal semantics, modal logic, constructive logic
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 數學稿件需符合形式化嚴謹度並附2010 Mathematics Subject Classification碼;哲學稿件需通過雙盲審,故論文本文需去識別化(anonymize)。
+- **Framing requirement noted by AI research:** Mathematics manuscripts need to meet standards of formal rigour and include 2010 Mathematics Subject Classification codes; philosophy manuscripts need to pass double-blind review, so the paper text must be anonymised.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -247,3 +247,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

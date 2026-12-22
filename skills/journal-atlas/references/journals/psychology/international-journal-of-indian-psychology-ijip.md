@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 2348-5396 |
 | **ISSN (Online)** | 2349-3429 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.ijip.in |
+| **URL** | https://ijip.in/ |
 | **Author / Submission Guidelines** | https://ijip.in/submission-criteria/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2024-2026)可見刊出主題涵蓋:AI 與人格障礙偵測("Neural Signature Drift: Can AI Detect Early Personality Disorder Onset?")、AI 對年輕成人創造力的影響、及一般社會/教育/家政心理學跨領域實證研究。範疇聲明明確排除純意見/社論、缺乏理論基礎的研究、書評、偏法律評論性質的文章。
+**Current positioning (what the journal accepts now):** Topics visibly published recently (2024-2026) include: AI and personality disorder detection ("Neural Signature Drift: Can AI Detect Early Personality Disorder Onset?"), the effect of AI on young adults' creativity, and general interdisciplinary empirical research in social/educational/home science psychology. The scope statement explicitly excludes pure opinion/editorials, research lacking a theoretical basis, book reviews, and articles of a legal commentary nature.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 實證量化研究 (empirical quantitative studies), 跨領域研究 (psychology × social science × education × home science), 應用情境研究 (applied societal settings 的心理與社會行為研究), 近期亦接受涉及 AI/心理健康交叉主題的研究
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** empirical quantitative research (empirical quantitative studies), interdisciplinary research (psychology × social science × education × home science), applied-context research (psychological and social behaviour research in applied societal settings), and recently also research on topics where AI and mental health meet
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確扣連『Indian psychology』脈絡(印度社會情境下的心理/社會/教育/家政議題)，且須具理論根基(theoretically grounded)的實證研究，非純意見或編輯性文章。
+- **Framing requirement noted by AI research:** Submissions must explicitly connect to the 'Indian psychology' context (psychological/social/educational/home science issues in Indian social settings), and must be theoretically grounded empirical research, not pure opinion or editorial articles.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +262,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (third-party), abstract limit, decision timeline, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

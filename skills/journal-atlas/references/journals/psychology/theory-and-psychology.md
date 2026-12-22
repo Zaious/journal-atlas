@@ -30,7 +30,7 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor (JCR)** | Not recorded. JCR is paywalled, and two Sage-served pages from June 2025 disagree with each other (guidelines-page snapshot of 2025-06-15 shows 1.1; home-page snapshot of 2025-06-26 shows 1.9). The previous entry's "~1.9 / 5-year 1.5" matches only the home-page snapshot. | 2026-11-23 |
+| **Impact Factor (JCR)** | Not recorded. The Journal Impact Factor is Clarivate (JCR) subscription data and is not copied here; the publisher's journal page may show it. | 2026-12-22 |
 | **h-index** | 115 | 2026-12-15 (OpenAlex) |
 | **i10-index** | 1017 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.66 (OpenAlex proxy, not a JCR figure) | 2026-05-13 (OpenAlex) |
@@ -94,7 +94,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: access is "Subscription" with an optional open access route via Sage Choice and institutional agreements (guidelines key-information box) |
-| **APC (if OA chosen)** | Not verified on 2026-11-23. The 2026-05-13 entry recorded "$3,910 USD / £2,867 GBP (2026 Sage Choice OA)", but that figure does not appear in the guidelines snapshot, which only says "See article processing charge information"; treat as unverified. |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Subscription submission cost** | No fees payable to submit or publish in this journal (guidelines) |
 | **Read & Publish agreements** | Sage open access agreements exist; eligibility is decided by the corresponding author's affiliation at acceptance (guidelines) |
 | **Source URL** | https://journals.sagepub.com/author-instructions/TAP (via the Wayback URL above) |
@@ -126,13 +126,15 @@
 > Source: OpenAlex topic analysis, retrieved 2026-05-13 (not refreshed: OpenAlex returned HTTP 429 on 2026-11-23).
 > **Caution found on 2026-11-23:** the table below is labelled "last 5 years", but its largest counts (556 and 475) exceed the 315 total works OpenAlex lists for this journal from 2021-01-01 onward (https://api.openalex.org/works?filter=primary_location.source.issn:0959-3543,from_publication_date:2021-01-01 , count field). The window or counting basis of these figures is therefore unverified; read them as relative topic ranking, not as article counts.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count | Field |
 |-------|--------------|-------|
 | Social Representations and Identity | 556 | Social Psychology |
 | Academic and Historical Perspectives in Psychology | 475 | General Psychology |
-| Philosophy and History of Science | 189 | History & Philosophy of Science |
+| Philosophy of Biology and Scientific Explanation | 189 | History & Philosophy of Science |
 | Psychotherapy Techniques and Applications | 153 | Clinical Psychology |
 | Counseling, Therapy, and Family Dynamics | 137 | Clinical Psychology |
 | Cultural Differences and Values | 123 | Social Psychology |
@@ -229,7 +231,7 @@ Counts are title-or-abstract keyword matches over the 273 journal articles with 
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 採用 SAGE 全社 AI 政策(期刊投稿須知亦重述)。三層制:輔助型 AI(改善語言、文法、結構)免揭露;生成型 AI 若產出直接影響研究方法、分析、結果或結論的內容(文字、參考文獻、圖像等)須於投稿時揭露供編輯評估;AI 不得列為作者,禁止用 AI 進行同儕審查、捏造資料或不當影像處理。未揭露的濫用可於出版流程任何階段導致退稿。
 
@@ -329,3 +331,5 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Schema upgraded v1.0 → v1.2: added Desk Rejection Rate, Review Cycle Time, Publication Frequency (Metrics); Peer Review (Policies); Word limit negotiability (Format); Rejection Fallback Chain (Strategic Notes). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled; Subject Density Quantitative/Qualitative axis populated. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data); topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910. | @Zaious (AI-assisted) |

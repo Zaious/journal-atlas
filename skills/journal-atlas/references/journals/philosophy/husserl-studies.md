@@ -43,7 +43,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [18/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [18/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -85,12 +85,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 未見期刊自訂 AI 政策頁面；適用 Springer Nature 集團通用規範（經 fetch 該刊 submission-guidelines 頁面確認套用同一套文字）：LLM 不得列為作者（無法承擔問責）；若使用 LLM 協助寫作內容需在 Methods 或適當章節揭露；純粹的 AI 輔助文字潤飾（文法/拼字/風格）不需申報；生成式 AI 圖像需另遵守 Springer 圖像政策。屬集團層級政策，非該刊特有客製條款，故信號強度中等偏低。 |
+| **Summary** | No journal-specific AI policy page was seen; the Springer Nature group's general rules apply (a fetch of the journal's submission-guidelines page confirmed that the same text is used): an LLM may not be listed as an author (it cannot bear accountability); if an LLM is used to help write content, this must be disclosed in Methods or a suitable section; purely AI-assisted text polishing (grammar/spelling/style) need not be declared; generative AI images must also follow Springer's image policy. This is group-level policy, not a clause tailored to this journal, so signal strength is medium-low. |
 | **Source URL** | https://link.springer.com/journal/10743/submission-guidelines |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（Springer Nature 集團統一政策：投稿前後皆可將手稿以 preprint 形式張貼於任何 preprint server 或機構網站，不視為重複發表，審稿中可引用）
+> AI-research note (not broken down per-stage): Allowed (Springer Nature group-wide policy: the manuscript may be posted as a preprint on any preprint server or institutional website before or after submission; it is not treated as duplicate publication and may be cited while under review)
 > Source: https://www.springer.com/us/editorial-policies/preprint-sharing
 
 | Stage | Allowed? | Notes |
@@ -104,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2990 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10743/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,290 / GBP 2,390 / EUR 2,690 excl. tax ([source](https://link.springer.com/journal/10743/how-to-publish-with-us), read 2026-12-22); USD 3,490 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -135,7 +135,7 @@
 | Phenomenology and Existential Philosophy | 481 |
 | Philosophy, Ethics, and Existentialism | 226 |
 | Philosophy and Historical Thought | 206 |
-| Philosophy, Science, and History | 74 |
+| Logic and Philosophy of Science | 74 |
 | Kantian Philosophy and Modern Interpretations | 69 |
 | Philosophy and Theoretical Science | 66 |
 | Psychoanalysis and Social Critique | 62 |
@@ -151,9 +151,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 純粹現象學文本詮釋與系統性哲學論證為主：胡塞爾已刊/未刊文本的細讀與詮釋、意向性理論、意義理論、倫理與行動理論、現象學與詮釋學/批判理論/分析哲學的對話。近期(2025)實例：'Husserl's Theory of Experience in Genetic Phenomenology: Passivity, Rationality, and Normativity' (Vol.41, 2025)，聚焦被動性/理性/規範性的發生現象學分析——顯示期刊持續接受嚴格文本-概念分析型論文，而非實證研究。
+**Current positioning (what the journal accepts now):** Mainly pure phenomenological textual interpretation and systematic philosophical argument: close reading and interpretation of Husserl's published and unpublished texts, theory of intentionality, theory of meaning, ethics and theory of action, and dialogue between phenomenology and hermeneutics/critical theory/analytic philosophy. A recent (2025) example: 'Husserl's Theory of Experience in Genetic Phenomenology: Passivity, Rationality, and Normativity' (Vol.41, 2025), a genetic phenomenological analysis focused on passivity/rationality/normativity; this shows the journal continues to accept rigorous textual-conceptual analysis papers rather than empirical research.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 胡塞爾文本細讀與詮釋(含未刊手稿), 系統性現象學概念分析(意向性、意義、被動綜合等), 現象學與其他哲學傳統的比較/對話(詮釋學、批判理論、分析哲學), 書評/文獻評論, 偶爾刊登胡塞爾本人或現象學運動人物的原始材料
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** close reading and interpretation of Husserl's texts (including unpublished manuscripts), systematic phenomenological conceptual analysis (intentionality, meaning, passive synthesis etc.), comparison/dialogue between phenomenology and other philosophical traditions (hermeneutics, critical theory, analytic philosophy), book reviews/literature reviews, and occasionally original material by Husserl himself or figures of the phenomenological movement
 
 ---
 
@@ -169,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 論證需明確錨定於胡塞爾文本或胡塞爾式現象學方法論，並展現'透過具體問題的處理證明現象學是一種反思的、方法論上有紀律的哲學探究'（期刊自述宗旨）；歷史文獻學/系統性哲學論證皆可，但需與胡塞爾直接相關或構成批判性延伸。
+- **Framing requirement noted by AI research:** Arguments need to be clearly anchored in Husserl's texts or Husserlian phenomenological method, and to show that phenomenology is a reflective, methodologically disciplined philosophical inquiry by working through concrete problems (the journal's own statement of aims); both historical-philological and systematic philosophical argument are acceptable, but they must relate directly to Husserl or form a critical extension.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -249,3 +249,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

@@ -118,7 +118,9 @@
 
 > Subject coverage per journal scope. Retrieved 2026-05-17.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -204,7 +206,7 @@
 - WebSearch aggregation of research.com/journal listing and Springer article search
 - https://link.springer.com/article/10.3758/s13421-025-01755-4
 - https://scirev.org/journal/memory-and-cognition/
-- https://www.springernature.com/gp/authors/campaigns/generative-ai-policy-for-authors
+- https://www.springernature.com/gp/policies/editorial-policies
 
 **Fields no evidence was found for:**
 - **ai_policy.journal_specific_page**: Could not locate a Memory & Cognition or Psychonomic Society-specific generative-AI policy page distinct from the generic Springer Nature group policy; psychonomic.org/page/MC returned 403 Forbidden so could not verify whether Psychonomic Society layers additional rules.
@@ -258,3 +260,5 @@
 | 2026-05-17 | Initial entry — v1.3 schema, Tier 2 (community estimate). Soft Metadata adapted from psychology society-flagship family conventions (APA / SAGE / Psychonomic Society / specialty-society norms). | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

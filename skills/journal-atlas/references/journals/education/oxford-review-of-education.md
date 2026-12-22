@@ -128,24 +128,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis (scaffold, retrieved 2026-11-23).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S55586218,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 269.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-> These are OpenAlex topic-assignment counts, not article counts: a work can carry several topics, so the first row (352) exceeds the 261 records the journal has in the 2021-11-23 to 2026-11-23 window.
-
-| Topic | Article Count |
-|-------|--------------|
-| Global Educational Policies and Reforms | 352 |
-| School Choice and Performance | 336 |
-| Historical Education Studies Worldwide | 276 |
-| Education, Philosophy, and Society | 230 |
-| Educational Theory and Curriculum Studies | 200 |
-| Higher Education Governance and Development | 186 |
-| Teacher Education and Leadership Studies | 168 |
-| Education Pedagogy and Practices | 148 |
-| Educational Assessment and Improvement | 131 |
-| Intergenerational and Educational Inequality Studies | 103 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Global Educational Policies and Reforms | 19 | 19 of 269 |
+| School Choice and Performance | 17 | 17 of 269 |
+| Teacher Education and Leadership Studies | 14 | 14 of 269 |
+| Higher Education Governance and Development | 13 | 13 of 269 |
+| Early Childhood Education and Development | 10 | 10 of 269 |
+| Educational Theory and Curriculum Studies | 9 | 9 of 269 |
+| Higher Education Research Studies | 8 | 8 of 269 |
+| Student Assessment and Feedback | 8 | 8 of 269 |
+| Intergenerational and Educational Inequality Studies | 7 | 7 of 269 |
+| Children's Rights and Participation | 6 | 6 of 269 |
 
 ### Orientation
 
@@ -340,3 +338,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 supported and 1 partial of 7 sampled pairs; mislabelled data year corrected; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-11-24 | Live T&F pages read in a real browser: instructions (6,000 to 8,000-word typical range, 100-200-word abstract, 4 to 6 keywords, double blind, generative-AI declaration, no submission or page charges) and about page (acceptance 18%, first decision 41 days, 90 days to first post-review decision, CiteScore 5.9 as labelled); the figures that had only a search summary are now read on the page and the older 12%, 14-day and 154-day figures kept as older; board recounted to 30 (3 + 1 + 1 + 9 + 6 + 10, was 23); 'unreadable' statements replaced; Clarivate figures on the page not recorded | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0014-1704 |
 | **ISSN (Online)** | 1539-297X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.journals.uchicago.edu/et |
-| **Author / Submission Guidelines** | https://dailynous.com/2025/12/03/ethics-announces-ai-policy/ |
+| **URL** | https://www.journals.uchicago.edu/toc/et/current |
+| **Author / Submission Guidelines** | https://www.journals.uchicago.edu/journals/et/instruct |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Very low acceptance rate (~4% cited in secondary commentary, not the journal's own headline figure) is consistent with Ethics's status as one of the most selective general philosophy journals; the journal's Editor-in-Chief reportedly publishes an annual (October) editorial with statistical breakdowns of the process, per Daily Nous commentary, but that annual editorial itself was not directly located/fetched in this search. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | ~50% of submissions are rejected without comment at the Editor's first screening stage (publisher's own author-instructions page); additional submissions are desk-rejected without comment at the subsequent Associate Editor stage on top of that. Overall acceptance rate for original articles cited elsewhere (Daily Nous commentary) as roughly 4%. | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [5/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [5/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Discouraged | Allowed on non-commercial archives of the discipline, with credit to the journal ([source](https://www.journals.uchicago.edu/journals/et/instruct), read 2026-12-22) |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.journals.uchicago.edu/journals/et/instruct), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 2,500 for gold open access when a funder mandates it ([source](https://www.journals.uchicago.edu/journals/et/instruct), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original articles: 5,000 to 12,000 words preferred, not a hard limit ([source](https://www.journals.uchicago.edu/journals/et/instruct), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Less than 250 words ([source](https://www.journals.uchicago.edu/journals/et/instruct), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -246,3 +246,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added; preprint rule added. | @Zaious (AI-assisted) |

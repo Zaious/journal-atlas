@@ -25,8 +25,8 @@
 | **ISSN (Print)** | 0095-8891 |
 | **ISSN (Online)** | 1946-1887 |
 | **Founded** | *(pending)* |
-| **URL** | http://rave.ohiolink.edu/ejournals/issn/00958891 |
-| **Author / Submission Guidelines** | https://en.wikipedia.org/wiki/Journal_of_Consulting_and_Clinical_Psychology |
+| **URL** | None: a former title that takes no manuscripts; its successor is the [Journal of Consulting and Clinical Psychology](https://www.apa.org/pubs/journals/ccp) |
+| **Author / Submission Guidelines** | None: a former title that takes no manuscripts; its successor is the [Journal of Consulting and Clinical Psychology](https://www.apa.org/pubs/journals/ccp) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -87,7 +87,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 此刊已於1968年停刊/更名為 Journal of Consulting and Clinical Psychology（ISSN不同），非現行可投稿期刊，故無任何現行AI使用政策可查。 |
+| **Summary** | This journal ceased/was renamed in 1968 to Journal of Consulting and Clinical Psychology (different ISSN) and is not a journal currently open to submissions, so there is no current AI use policy to look up. |
 | **Source URL** | https://en.wikipedia.org/wiki/Journal_of_Consulting_and_Clinical_Psychology |
 
 ### Preprint Policy
@@ -153,7 +153,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 此刊不存在現行投稿管道——1937年由 Association of Consulting Psychologists 創刊，1946-67由APA發行，1968年與 Journal of Abnormal Psychology 合併/更名為 Journal of Consulting and Clinical Psychology（現行刊,不同ISSN）。無2024-2026文章可查。
+**Current positioning (what the journal accepts now):** This journal has no current submission channel; it was founded in 1937 by the Association of Consulting Psychologists, published by APA from 1946-67, and in 1968 merged with Journal of Abnormal Psychology/was renamed Journal of Consulting and Clinical Psychology (the current journal, a different ISSN). There are no 2024-2026 articles to check.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** *(pending)*
 
@@ -251,3 +251,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 0/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (renamed 1968) recorded from the APA title-history list. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: dead library link and Wikipedia link replaced by the successor. | @Zaious (AI-assisted) |

@@ -4,10 +4,12 @@
 
 # dialectica
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+
+> **Publication status:** Not open to submissions — no way to submit was found: the association that published the journal until 2024 says the two have been separate since early 2026 and that the submission system has been shut down ([source](https://www.philosophie.ch/dialectica), read 2026-12-22).
 
 ---
 
@@ -17,11 +19,11 @@
 |-------|-------|
 | **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
-| **Publisher** | Wiley |
+| **Publisher** | *(pending; the association Philosophie.ch published it from 2020 to 2024 and says it has not been affiliated with the journal since early 2026; Blackwell-Wiley published it from 2004 to 2019 ([source](https://www.philosophie.ch/dialectica), read 2026-12-22))* |
 | **ISSN (Print)** | 0012-2017 |
 | **ISSN (Online)** | 1746-8361 |
 | **Founded** | *(pending)* |
-| **URL** | https://dialectica.philosophie.ch/dialectica |
+| **URL** | *(pending; the former address now leads to a page of the former publisher, https://www.philosophie.ch/dialectica)* |
 | **Author / Submission Guidelines** | https://scirev.org/journal/dialectica/ |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -102,7 +104,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
+| **Model** | *(pending; articles published up to 2024 are open access ([source](https://www.philosophie.ch/dialectica), read 2026-12-22), and the present model was not found)* |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -131,14 +133,14 @@
 | Topic | Article Count |
 |-------|--------------|
 | Philosophy and Theoretical Science | 546 |
-| Philosophy, Science, and History | 420 |
-| Philosophy and History of Science | 386 |
+| Logic and Philosophy of Science | 420 |
+| Philosophy of Biology and Scientific Explanation | 386 |
 | Epistemology, Ethics, and Metaphysics | 304 |
 | Linguistics and Discourse Analysis | 177 |
 | Classical Philosophy and Thought | 176 |
 | Philosophical Ethics and Theory | 118 |
 | Logic, Reasoning, and Knowledge | 113 |
-| French Urban and Social Studies | 98 |
+| French Territorial Governance | 98 |
 | Historical Linguistics and Language Studies | 95 |
 
 ### Orientation
@@ -244,3 +246,4 @@ SciRev respondents rated review-report quality 4.0/5 and rated the review commen
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: publisher corrected; submission status added; topic names updated to OpenAlex's current ones; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |

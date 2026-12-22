@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1527-5418 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
+| **Author / Submission Guidelines** | https://www.jaacap.org/content/authorinfo |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [167/5603] (医学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [167/5603] (Medicine); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev 群組數據(僅 6 筆評論,樣本極小):投稿至第一次決定約 2.4 個月;投稿至接受約 2.4 個月;審稿階段本身約 10 天;平均審稿輪數 1.0 輪,平均 2.0 份審稿報告。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | SciRev group data (only 6 reviews, very small sample): submission to first decision about 2.4 months; submission to acceptance about 2.4 months; the review stage itself about 10 days; average number of review rounds 1.0, average 2.0 review reports. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind (依 JAACAP 官方 Guide for Reviewers PDF 明載,審稿全程作者與審稿人身分互相保密) |
+| **Type** | Double-blind (as stated in the official JAACAP Guide for Reviewers PDF, author and reviewer identities are kept confidential from each other throughout review) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 找不到 JAACAP 期刊專屬 AI 政策頁；JAACAP 為 Elsevier 出版,適用 Elsevier 通用生成式 AI 政策(通稿層級,非期刊層級證據)。政策要點:AI 工具不得列為作者/共同作者;投稿時須在方法或聲明段落揭露生成式 AI 於寫作輔助的使用(文法/語言潤飾除外,不需聲明);圖像類生成式 AI 原則禁止使用,除非是研究方法本身的一部分且需在方法段落可重現地說明工具名稱/版本/廠商;審稿人使用 AI 需受 Elsevier 審稿流程政策規範(見 https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process )。因為只查到 Elsevier 集團通稿,未見 JAACAP guide-for-authors 頁面本身列出 AI 專章(ScienceDirect guide-for-authors 頁面因 403 無法直接驗證是否有期刊特化條款),故 leniency 評分為集團政策的合理估計(3=有條件開放,需揭露,寫作輔助可,作者列名/圖像生成不可),signal_quality 偏低。 |
+| **Summary** | No JAACAP journal-specific AI policy page was found; JAACAP is published by Elsevier, and Elsevier's generic generative AI policy applies (corporate-wide statement level, not journal-level evidence). Policy points: AI tools may not be listed as author/co-author; use of generative AI to assist writing must be disclosed at submission in the methods or a declaration section (except grammar/language polishing, which needs no statement); AI may support some explanatory images, but not create or alter primary research images, unless it is part of the research method and described in the methods section ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22); reviewers' use of AI is governed by Elsevier's review process policy (see https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process ). Because only the Elsevier group statement was found, and the JAACAP guide-for-authors page itself was not seen to list an AI section (the ScienceDirect guide-for-authors page returned 403, so whether there is a journal-specific clause could not be verified directly), the leniency score is a reasonable estimate from the group policy (3=conditionally open, disclosure required, writing assistance allowed, AI authorship and AI-made research images not allowed), and signal_quality is on the low side. |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。屬 Elsevier 標準政策:於 preprint server 公開不視為重複發表(prior publication),投稿時聲明即可;作者亦可依 Elsevier article-sharing 政策分享 preprint。
+> AI-research note (not broken down per-stage): Allowed. Standard Elsevier policy: making work public on a preprint server is not treated as duplicate publication (prior publication), and it only needs to be declared at submission; authors may also share preprints under Elsevier's article-sharing policy.
 > Source: https://www.sciencedirect.com/journal/journal-of-the-american-academy-of-child-and-adolescent-psychiatry/publish/guide-for-authors
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3000 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,910 / GBP 3,930 / EUR 4,480 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2024-2026)JAACAP 家族(含姊妹刊 JAACAP Connect/JAACAP Open)明顯納入 AI 與數位心理健康主題,例如 JAACAP Connect 2026 年文章「Navigating Adolescent Mental Health in the Age of Artificial Intelligence」討論生成式 AI 對青少年的機會與風險,以及「AI and psychiatric genomics」臨床觀點文章。JAACAP Open 明確接受 hypothesis-testing / hypothesis-generating / mixed-methods 研究、統合分析(meta-analyses)、回顧(reviews)、與 pre-registered reports,領域涵蓋基礎、轉譯、臨床、流行病學、健康政策、族群科學與全球健康研究。
+**Current positioning (what the journal accepts now):** Recently (2024-2026) the JAACAP family (including the sister journals JAACAP Connect/JAACAP Open) has clearly taken in AI and digital mental health topics, e.g. the 2026 JAACAP Connect article "Navigating Adolescent Mental Health in the Age of Artificial Intelligence", which discusses the opportunities and risks of generative AI for adolescents, and the clinical perspective article "AI and psychiatric genomics". JAACAP Open explicitly accepts hypothesis-testing / hypothesis-generating / mixed-methods research, meta-analyses, reviews, and pre-registered reports, with fields covering basic, translational, clinical, epidemiological, health policy, population science and global health research.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 原創實證研究(hypothesis-testing/generating), 混合方法研究(mixed methods), 統合分析(meta-analyses), 系統性回顧(reviews), 預註冊報告(pre-registered reports), 觀察性研究, 介入型研究(intervention studies)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Original empirical research (hypothesis-testing/generating), mixed methods research, meta-analyses, systematic reviews, pre-registered reports, observational research, intervention studies
 
 ---
 
@@ -261,3 +261,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,000 to USD 4,910; open access model filled; AI image rule corrected. | @Zaious (AI-assisted) |

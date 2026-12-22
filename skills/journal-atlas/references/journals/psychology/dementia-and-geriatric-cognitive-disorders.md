@@ -15,15 +15,16 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Karger Publishers |
 | **ISSN (Print)** | 1420-8008 |
 | **ISSN (Online)** | 1421-9824 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.karger.com/Journal/Home/224226 |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://karger.com/dem/pages/guidelines |
+| **Submission Languages** | English ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-22) |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | CH |
 | **OpenAlex ID** | https://openalex.org/S195598543 |
 
@@ -35,13 +36,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 159 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 26.10% (journal page; no year stated) ([source](https://www.karger.com/Journal/Home/224226), read 2026-12-18) | 2026-12-18 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 2.97 | 2026-12-15 |
 | **i10-index** | 2304 | 2026-12-15 |
 | **Total Works** | 3202 | 2026-12-15 |
@@ -51,17 +52,17 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 27 days (average, submission to first decision; no year stated) ([source](https://www.karger.com/Journal/Home/224226), read 2026-12-18) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 638 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 59 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -89,7 +90,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (*(verify per journal)*) | |
+| Pre-submission | Yes ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-22) | The cover letter must disclose the preprint, with a copy |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 (varies) months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -99,7 +100,7 @@
 |--------|--------|
 | **Model** | Hybrid: a standard (non-open-access) licence or an open access (Creative Commons) licence ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
 | **APC (if OA chosen)** | Publisher-wide (Karger hybrid journals): CHF 3,600 / USD 3,950 / EUR 3,750; no journal-specific amount on the journal's pages — third-party (OASPA member page) ([source](https://www.oaspa.org/membership/current-members/karger-publishers/), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +108,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No hard limit stated: for guidance, a Research Article is typically 5,000 words with 4 to 8 tables and figures ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
-| **Abstract limit** | *(fill manually)* |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
+| **Abstract limit** | Not more than 250 words, in plain English ([archived copy of 2023-04-09](https://web.archive.org/web/20230409171551/https://www.karger.com/Journal/Guidelines/224226), read 2026-12-22) |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -121,7 +122,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -133,16 +136,16 @@
 | Parkinson's Disease Mechanisms and Treatments | 166 |
 | Intensive Care Unit Cognitive Disorders | 159 |
 | Cholinesterase and Neurodegenerative Diseases | 148 |
-| Neurological Disorders and Treatments | 135 |
+| Neuroprotection in Cerebral Ischemia | 135 |
 | Traumatic Brain Injury Research | 128 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -272,3 +275,6 @@
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from Karger publisher + clinical dementia / geriatric cognitive disorders editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; preprint rule sourced; submission language added. | @Zaious (AI-assisted) |

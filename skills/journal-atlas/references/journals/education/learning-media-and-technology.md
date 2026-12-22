@@ -41,7 +41,7 @@
 | **CiteScore** | 10.5 (2025), a Scopus figure printed on the publisher's journal-metrics block (https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24). SNIP 2.228 and SJR 1.578 (2025) are printed there too. The impact factor and quartiles printed on that page are not recorded here by policy | 2025 (per page) |
 | **Acceptance Rate** | 5% (publisher's journal-metrics block, https://www.tandfonline.com/journals/cjem20/about-this-journal, read in a real browser on 2026-11-24); the page says usage and acceptance-rate data are for the last full calendar year, and the year is not printed beside the figure. Annual usage printed: 435K downloads/views | 2026-11-24 |
 | **Desk Rejection Rate** | No desk-rejection percentage is published. The publisher's block gives 6 days average from submission to first decision (see Review Cycle Time); the page does not say how many of those decisions are desk rejections. SciRev lists no reviews (https://scirev.org/reviews/learning-media-and-technology/) | 2026-11-24 |
-| **Quartile (by field)** | Not stated (JCR paywalled; SJR not read). The spine carries a third-party CAS-zone entry "1 [24/840]" (Chinese Academy of Sciences partition via a GitHub dataset, https://raw.githubusercontent.com/hitfyd/ShowJCR/master/); not independently checked | 2026-07-13 |
+| **Quartile (by field)** | Not stated (JCR paywalled; SJR not read). The spine carries a third-party CAS-zone entry "1 [24/840]" (Chinese Academy of Sciences partition via a GitHub dataset, https://github.com/hitfyd/ShowJCR); not independently checked | 2026-07-13 |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 9.07 (OpenAlex; proxy, not JCR) | 2026-12-15 |
 | **i10-index** | 625 | 2026-12-16|
 | **Total Works** | 914 (OpenAlex, all years and work types); Crossref lists 886 DOIs (https://api.crossref.org/journals/1743-9884) | 2026-12-16 / 2026-11-23 |
@@ -327,3 +327,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 of 5 sampled pairs supported in a real browser, board count recounted and matching; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
+| 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |

@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier BV |
 | **ISSN (Print)** | 0191-8869 |
 | **ISSN (Online)** | 1873-3549 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/personality-and-individual-differences |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S151331055 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 360 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 20% — third-party (CountryOfPapers; year and basis not stated) ([source](https://countryofpapers.com/journal/personality-and-individual-differences), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(no official figure; only a tiny self-reported sample exists — fabiaoji n=11, ≈36% desk-reject — too small to generalize; checked 2026-07)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.26 | 2026-12-15 |
 | **i10-index** | 11482 | 2026-12-16 |
 | **Total Works** | 17323 | 2026-12-15 |
@@ -53,15 +53,15 @@
 | **Time to first decision** | 7 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences), read 2026-12-18) | |
 | **Time to first review** | ~1 month | Chinese-forum self-reported estimate; review-cycle distribution per papertrans (n=1009): 2-4wk 17.9%, 4-6wk 29.2%, 6-8wk 29.2%, 8-10wk 14.2% |
 | **Time to acceptance (total)** | ~3.3 months | SciRev (n=13) average full cycle for accepted manuscripts; desk-reject-only average ~17 days |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 3418 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 503 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (Elsevier article sharing policy permits preprints) | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | Recommended no updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 24 months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -99,7 +99,7 @@
 |--------|--------|
 | **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 3,780 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +107,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Single-study research articles not more than 5,000 words; multiple-study articles 10,000 words ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 200 words ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -121,7 +121,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -140,9 +142,9 @@
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -158,7 +160,7 @@
 | **Cross-cultural friendliness** | *(pending)* |
 | **Non-Western epistemology openness** | *(pending)* |
 | **Diversity topic receptiveness** | *(pending)* |
-| **Dominant theoretical tradition** | Personality + individual differences — personality traits (3,131 articles), evolutionary psychology (1,479), personality disorders (1,254), cognitive abilities (1,102), psychological well-being (1,086) per OpenAlex |
+| **Dominant theoretical tradition** | Personality + individual differences — personality traits (3,131), evolutionary psychology (1,479), personality disorders (1,254), cognitive abilities (1,102), psychological well-being (1,086) per OpenAlex (topic counts over all years, not recent articles) |
 
 ### Framing Requirements
 
@@ -279,3 +281,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

@@ -249,15 +249,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 3/4 (several statements, or one long interview)
 
 Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex Academic interview with the Editor-in-Chief (late 2021), the two-way fit rule on the aims page, and the BPA/SWIP and Barcelona Principles adoption (since 2021-01).
 
@@ -363,3 +355,4 @@ Evidence for this score: two editorials (2022-01 and 2022-12-29) plus a long Lex
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 7 rows — two 2022 editorials, the late-2021 Lex Academic interview, two-way fit rule, inclusion schemes, two expired 2026 special-issue CFPs); updated ### AI Policy (journal page silent in this pass, publisher policy only, with the Instructions-for-Authors caveat; Taylor & Francis rules written separately from the journal's own rules) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: kept the journal-level "Declaration of generative AI use" requirement (Instructions for Authors, read in a real browser 2026-11-24); Has policy Partly; Taylor & Francis publisher rules kept alongside; dropped the "journal page silent" wording | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |

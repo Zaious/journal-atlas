@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1077-2626 |
 | **ISSN (Online)** | 1941-0506 |
 | **Founded** | *(pending)* |
-| **URL** | http://ieeexplore.ieee.org/servlet/opac?punumber=2945 |
-| **Author / Submission Guidelines** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
+| **URL** | https://www.computer.org/csdl/journal/tg |
+| **Author / Submission Guidelines** | https://www.computer.org/publications/author-resources |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,9 +41,9 @@
 | **h-index** | 239 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.43 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | LetPub 頁面標示「約 25%」錄取率量級（competitiveness 指標，非官方發布之正式 acceptance rate，需謹慎視為粗略參考）。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The LetPub page shows an acceptance rate on the order of "约 25%" (about 25%) (a competitiveness indicator, not a formal acceptance rate released officially; should be treated cautiously as a rough reference). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [66/758] (计算机科学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [66/758] (Computer Science); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -51,7 +51,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev：首輪審查約 3.9 個月，總審查時間（含修改）約 6.9 個月，平均 2 輪審查，每輪約 3 份審稿報告（樣本量小，SciRev 僅少量回報）。LetPub 另列「平均 3 個月」審稿週期，與小木虫論壇搜尋摘要提到的「初審約 8-12 週」量級大致吻合，三個獨立來源方向一致但非同一次調查，故取範圍陳述而非單一精確值。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 6.9 months in total (SciRev). Detail: SciRev: first review round about 3.9 months, total review time (including revisions) about 6.9 months, average 2 review rounds, about 3 review reports per round (small sample; only a few reports on SciRev). LetPub separately lists an "平均 3 个月" (average 3 months) review cycle, broadly matching the magnitude of the "初审约 8-12 週" (initial review about 8-12 weeks) mentioned in a search summary of the 小木虫 forum; three independent sources point the same way but are not from the same survey, so a range is stated rather than a single precise value. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -70,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-blind 為預設，作者可選擇 double-blind（author-optional anonymization）；每篇至少 3 位審稿人（IEEE VIS/TVCG 共用審稿流程，至少 2 位 PC 成員 + 1 位外部審稿人） |
+| **Type** | single-blind is the default, authors may choose double-blind (author-optional anonymization); at least 3 reviewers per paper (IEEE VIS/TVCG shared review process, at least 2 PC members + 1 external reviewer) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -85,12 +85,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 IEEE 出版社層級（非 TVCG 期刊專屬頁面）政策，適用於所有 IEEE 出版品，未見 TVCG/IEEE Computer Society 有更嚴格的獨立版本。FACT：AI 產生內容（文字/圖/圖像/程式碼）須於 Acknowledgments 揭露使用的 AI 系統名稱及使用範圍說明；AI 不得列為共同作者，人類作者對全文負完全責任；純文法/編輯用途的 AI 使用建議揭露但非強制。另有審稿保密規定：審稿中的稿件內容不得輸入公開 AI 平台（避免資料外洩），此規則對作者與審稿人皆有拘束力。未找到 TVCG 或 IEEE Computer Society 專屬頁面覆寫此政策，故信心中等（來源為 IEEE Open/IEEE Author Center 通則頁，非 TVCG 官網逐字確認）。 |
+| **Summary** | This is an IEEE publisher-level (not TVCG journal-specific page) policy, applying to all IEEE publications; no stricter separate TVCG/IEEE Computer Society version was seen. FACT: AI-generated content (text/figures/images/code) requires the name of the AI system used and a description of the scope of use to be disclosed in Acknowledgments; AI may not be listed as a co-author, and human authors bear full responsibility for the whole text; disclosure of AI use purely for grammar/editing is recommended but not mandatory. There is also a review confidentiality rule: content of manuscripts under review must not be entered into public AI platforms (to avoid data leakage), and this rule binds both authors and reviewers. No TVCG or IEEE Computer Society dedicated page overriding this policy was found, hence medium confidence (the sources are IEEE Open/IEEE Author Center general pages, not verbatim confirmation on the TVCG official site). |
 | **Source URL** | https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。IEEE 政策明確排除 arXiv 預印本視為「已發表」；作者可在投稿前後於 arXiv.org 或 TechRxiv.org 保留預印本，正式接受後須加註 IEEE 版權聲明。此為 IEEE 通則，未見 TVCG 專屬額外限制。
+> AI-research note (not broken down per-stage): Allowed. IEEE policy explicitly excludes arXiv preprints from being treated as prior publication; authors may keep preprints on arXiv.org or TechRxiv.org before and after submission, and after formal acceptance an IEEE copyright notice must be added. This is an IEEE general rule; no additional TVCG-specific restriction was seen.
 > Source: https://www.ieee.org/content/dam/ieee-org/ieee/web/org/pubs/author_version_faq.pdf
 
 | Stage | Allowed? | Notes |
@@ -104,8 +104,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 2,800 in 2026 excl. tax; USD 2,995 in 2027 ([source](https://open.ieee.org/for-authors/article-processing-charges/), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -209,7 +209,7 @@
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://muchong.com/html/201907/13552520.html
+- a 2019 thread on muchong.com (no longer opens on 2026-12-22, no archived copy)
 - https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/
 - https://scirev.org/journal/ieee-transactions-on-visualization-and-computer-graphics/
 - https://www.letpub.com/index.php?page=journalapp&view=detail&journalid=3427
@@ -222,7 +222,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - SciRev (scirev.org) - 英文期刊評論平台：取得首輪/總審查時間數字與少量審稿難度評分，樣本量小
-- 小木虫 muchong.com - 搜尋到相關討論串（如 https://muchong.com/html/201907/13552520.html），但頁面編碼亂碼導致內容無法可靠擷取，僅能確認討論串存在且主題相關；另一筆搜尋摘要提到『初審約8-12周，單盲評審，至少三位審稿人』但未能逐字核實原文
+- 小木虫 muchong.com - 搜尋到相關討論串（連結已失效），但頁面編碼亂碼導致內容無法可靠擷取，僅能確認討論串存在且主題相關；另一筆搜尋摘要提到『初審約8-12周，單盲評審，至少三位審稿人』但未能逐字核實原文
 - 知乎 zhihu.com - 搜尋到多篇介紹 TVCG 期刊地位/投稿經驗的文章（如 zhuanlan.zhihu.com/p/675240803, zhihu.com/question/331830587），但未逐篇 WebFetch 核實具體審稿週期/文化描述數字，故未採用其量化聲稱
 - Reddit r/AskAcademia - 0 results，搜尋未命中任何 TVCG 相關討論串
 - LetPub (中文期刊選擇平台) - 取得審稿週期(3個月)、約25%量級的競爭度指標、CiteScore、Gold OA比例等，未含具體審稿文化評論
@@ -264,3 +264,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Added links to the new IEEE VIS and IEEE VR conference entries, whose papers are published here (batch 10). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; dead link to a forum thread removed. | @Zaious (AI-assisted) |

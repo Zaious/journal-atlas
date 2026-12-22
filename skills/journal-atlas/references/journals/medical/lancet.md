@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Elsevier BV |
 | **ISSN (Print)** | 0140-6736 |
 | **ISSN (Online)** | 1474-547X |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/the-lancet |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.thelancet.com/submission-guidelines?journal=lancet |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **OpenAlex ID** | https://openalex.org/S49861241 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 1312 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | About 5% overall ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors.pdf), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 20.04 | 2026-12-16 |
 | **i10-index** | 68257 | 2026-12-16 |
 | **Total Works** | 475172 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 8 days (submission to first decision) ([source](https://www.sciencedirect.com/journal/the-lancet), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 95092 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 1,565 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No dated open call found; the homepage announces an Ebola Collection (a collection, not a call) ([source](https://www.thelancet.com/journals/lancet/home), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-anonymised; at least two reviewers and a statistician ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors.pdf), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | AI use in manuscript preparation must be disclosed in a separate AI declaration statement at the end of the manuscript ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors.pdf), read 2026-12-19) |
 | **Source URL** | https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors.pdf |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid: gold open access, or subscription with green open access for eligible funded research ([source](https://www.thelancet.com/lancet/information-for-authors), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 9,550 (as of 1 January 2026) ([source](https://www.thelancet.com/open-access), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles, Reviews, Seminars, Comments, Correspondence |
 | **Word limit** | Articles up to 3,500 words (4,500 for randomised controlled trials), manuscript text only ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors.pdf), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Semistructured summary in five paragraphs, at most 300 words ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tl-info-for-authors.pdf), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S49861241,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 5,676.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Human auditory perception and evaluation | 18133 |
-| Diverse Scientific and Economic Studies | 14393 |
-| Earthquake and Disaster Impact Studies | 13263 |
-| Primary Care and Health Outcomes | 9003 |
-| Medical History and Innovations | 8843 |
-| Healthcare Policy and Management | 8803 |
-| History of Medical Practice | 8760 |
-| Educational Leadership and Practices | 8328 |
-| Legal case studies and regulations | 8264 |
-| Child and Adolescent Health | 6196 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Health and Conflict Studies | 281 | 281 of 5676 |
+| SARS-CoV-2 and COVID-19 Research | 150 | 150 of 5676 |
+| History of Science and Medicine | 131 | 131 of 5676 |
+| Vaccine Coverage and Hesitancy | 85 | 85 of 5676 |
+| HIV/AIDS Research and Interventions | 78 | 78 of 5676 |
+| Climate Change and Health Impacts | 69 | 69 of 5676 |
+| Poxvirus research and outbreaks | 63 | 63 of 5676 |
+| Legal, Health, Environmental and COVID-19 Challenges | 62 | 62 of 5676 |
+| Healthcare Systems and Reforms | 59 | 59 of 5676 |
+| Coronary Interventions and Diagnostics | 58 | 58 of 5676 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -230,3 +230,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

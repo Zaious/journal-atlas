@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Springer Nature, co-published with Akadémiai Kiadó (Budapest, Hungary) ([source](https://link.springer.com/journal/11192), read 2026-12-19) |
 | **ISSN (Print)** | 0138-9130 ([source](https://link.springer.com/journal/11192), read 2026-12-19) |
 | **ISSN (Online)** | 1588-2861 ([source](https://link.springer.com/journal/11192), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://link.springer.com/journal/11192 |
 | **Author Guidelines** | https://link.springer.com/journal/11192/submission-guidelines |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | HU |
 | **OpenAlex ID** | https://openalex.org/S148561398 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 228 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.64 | 2026-12-19 |
 | **i10-index** | 5843 | 2026-12-19 |
 | **Total Works** | 8573 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 26 days, submission to first decision (median; period not stated) ([source](https://link.springer.com/journal/11192), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 1714 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 340 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | One open call: Bibliometric Measures of Epistemic Change (submission deadline 31 December 2026) ([source](https://link.springer.com/journal/11192/collections?filter=Open), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Single-blind; number of reviewers not stated ([source](https://link.springer.com/journal/11192/submission-guidelines), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | LLMs cannot be authors; LLM use must be documented in the Methods section (or a suitable alternative part); AI-assisted copy editing need not be declared (Springer Nature policy) ([source](https://link.springer.com/journal/11192/submission-guidelines), read 2026-12-19) |
 | **Source URL** | https://link.springer.com/journal/11192/submission-guidelines |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Hybrid (subscription, with an open access option) ([source](https://link.springer.com/journal/11192/how-to-publish-with-us), read 2026-12-19) |
 | **APC (if OA chosen)** | £2,390 / $3,290 / €2,690 for the open access option ("current APC", no year stated); no APC on the subscription route ([source](https://link.springer.com/journal/11192/how-to-publish-with-us), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/11192/submission-guidelines), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S148561398,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,623.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| scientometrics and bibliometrics research | 7972 |
-| Web visibility and informetrics | 3489 |
-| Psychology Research and Bibliometrics | 3445 |
-| Library Services and Librarianship | 1050 |
-| Research, Science, and Academia | 931 |
-| Intellectual Property and Patents | 781 |
-| Academic Writing and Publishing | 620 |
-| Publishing and Scholarly Communication | 614 |
-| Academic Publishing and Open Access | 519 |
-| Complex Network Analysis Techniques | 500 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| scientometrics and bibliometrics research | 1153 | 1153 of 1623 |
+| Intellectual Property and Patents | 90 | 90 of 1623 |
+| Recommender Systems and Techniques | 30 | 30 of 1623 |
+| Academic Publishing and Open Access | 26 | 26 of 1623 |
+| Discourse Analysis in Language Studies | 24 | 24 of 1623 |
+| Publishing and Scholarly Communication | 23 | 23 of 1623 |
+| Academic integrity and plagiarism | 22 | 22 of 1623 |
+| Research, Science, and Academia | 16 | 16 of 1623 |
+| University-Industry-Government Innovation Models | 15 | 15 of 1623 |
+| Innovation and Knowledge Management | 14 | 14 of 1623 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,4 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

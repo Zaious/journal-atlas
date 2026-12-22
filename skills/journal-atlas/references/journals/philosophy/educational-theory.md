@@ -41,7 +41,7 @@
 | **CiteScore** | 1.8 (2025), a Scopus figure printed on the journal's Wiley metrics page (https://onlinelibrary.wiley.com/journal/17415446/journal-metrics, read in a real browser on 2026-11-24). The page also prints a Clarivate impact factor and Journal Citation Indicator; those are not recorded here by policy | 2025 (per page) |
 | **Acceptance Rate** | 27% for 2025 (journal-metrics page, https://onlinelibrary.wiley.com/journal/17415446/journal-metrics, read in a real browser on 2026-11-24). The earlier secondary, unverified 'about 80% rejected' search summary of the now-404 Illinois reviewer page differs from this publisher figure and is withdrawn | 2025 (per page) |
 | **Desk Rejection Rate** | Not stated on any page that could be read; SciRev has 0 reviews (https://scirev.org/journal/educational-theory/, 2026-11-23) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [324/840] (教育学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [324/840] (Education); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -252,7 +252,7 @@ Counts of articles mentioning each topic in titles/abstracts, 348 articles 2021-
 
 **Unreadable pages (recorded, not filled from memory):**
 - https://onlinelibrary.wiley.com/page/journal/17415446/homepage/forauthors.html and https://onlinelibrary.wiley.com/journal/17415446: HTTP 403 to the earlier research tool on 2026-11-23; both were read in a real browser on 2026-11-24 (see the browser-pass note above).
-- https://edtheory.education.illinois.edu/for-authors, /for-authors/how-to-submit-a-manuscript, /for-reviewers, /about-us, and https://educationjournal.web.illinois.edu/educational-theory/authorojs.html and /reviewersojs.html: HTTP 404 (the home page now redirects to Wiley). Web Archive fetches were refused by the tool.
+- edtheory.education.illinois.edu/for-authors (page gone), /for-authors/how-to-submit-a-manuscript, /for-reviewers, /about-us, and educationjournal.web.illinois.edu/educational-theory/authorojs.html (page gone) and /reviewersojs.html: HTTP 404 (the home page now redirects to Wiley). Web Archive fetches were refused by the tool.
 - The Wiley PDF cited by the previous entry (Generative%20AI%20Policy_September%202023) was read and is the Journal of Product Innovation Management's guideline, so it is no longer used.
 - OpenAlex `works` keyword counts: the free daily budget was exhausted (HTTP 429, retry after about 26,800 s); Crossref replaced them.
 
@@ -312,3 +312,5 @@ Counts of articles mentioning each topic in titles/abstracts, 348 articles 2021-
 | 2026-11-23 | Corrections after Chrome verification (board total stated as 55 = 52 with affiliation + 3 society liaisons, no 'plus' reading as 58) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 4 supported and 1 partial of 5 sampled pairs in a real browser; the partial wording corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead addresses of old author pages no longer linked; the current page is the Wiley one. | @Zaious (AI-assisted) |

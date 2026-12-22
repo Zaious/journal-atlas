@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 2296-9144 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://www.frontiersin.org/Robotics_and_AI |
+| **URL** | https://www.frontiersin.org/journals/robotics-and-ai |
 | **Author / Submission Guidelines** | https://www.frontiersin.org/journals/robotics-and-ai/for-authors/author-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +39,9 @@
 | **h-index** | 114 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.93 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 唯一評論者形容為「Good process」,互動式審稿系統讓修訂核准較快,但對高額 APC(版面費,約 USD $2,125,依 LetPub)有疑慮。知乎一則個人經驗(機器人期刊定位問答下的回答)描述:初稿一個月內完成、經指導教授六次修改、兩輪審稿與三次背書後由編輯接受,審稿人「嚴格但具建設性」,技術討論詳盡,過程中無技術以外的不愉快互動。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The only SciRev reviewer describes it as "Good process", with the interactive review system making revision approval quicker, but has concerns about the high APC (publication fee, about USD $2,125 at the time, per LetPub). One personal experience on 知乎 (an answer under a question on the positioning of robotics journals) describes: first draft completed within a month, six revisions with the supervisor, acceptance by the editor after two review rounds and three endorsements; reviewers were "嚴格但具建設性" (strict but constructive), technical discussion was detailed, and there was no unpleasant interaction outside the technical matters. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [361/758] (计算机科学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [361/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(僅 1 筆評論,樣本極小):首輪審稿 2.9 個月(約 12.7 週),總處理時間 3.9 個月,平均 2.0 輪審稿。期刊官方宣稱目標為投稿到接受平均 90 天(約 13 週),多個中文比價站(LetPub、爱发表、gwyoo)一致引用「審稿速度 14 週」之官方/社群共識數字。惟 SciRev 該唯一評論者提到「審稿過程比預期長,儘管收到的審稿意見篇幅短且較寬鬆」。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 3.9 months in total (one SciRev report). Detail: SciRev (only 1 review, very small sample): first review round 2.9 months (about 12.7 weeks), total handling time 3.9 months, average 2.0 review rounds. The journal officially states a target of 90 days on average (about 13 weeks) from submission to acceptance, and several Chinese comparison sites (LetPub, 爱发表, gwyoo) consistently cite an official/community consensus figure of "审稿速度 14 週" (review speed 14 weeks). However, that sole SciRev reviewer mentions that the review process took longer than expected, although the review comments received were short and fairly lenient. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Frontiers 特有之「互動式協作審稿」(interactive/collaborative review):作者、Associate Editor 與 Community Reviewer 在平台上直接互動修訂,審稿人身分於接受後公開(非傳統雙盲)。中國作者社群(知乎)描述為 double-blind during review, identities revealed after acceptance。 |
+| **Type** | Frontiers' distinctive "interactive/collaborative review": authors, Associate Editor and Community Reviewer interact directly on the platform to revise, and reviewer identities are made public after acceptance (not traditional double-blind). The Chinese author community (知乎) describes it as double-blind during review, identities revealed after acceptance. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Frontiers 出版社統一政策(適用全部 200+ 期刊,非本刊特有):禁止將生成式 AI(LLM 如 ChatGPT、圖像生成如 DALL-E/Midjourney/Stable Diffusion)列為作者;若手稿文字或圖像由 AI 產生/編輯,須在 Acknowledgements(及 Methods,如適用)揭露 AI 名稱、版本、來源;鼓勵(非強制)將 prompt 與輸出上傳為補充材料;作者對 AI 產生內容之事實正確性、抄襲檢查、圖表準確性負全責;AI 生成之圖像/插圖/視覺化不得用於正文。屬有條件許可(揭露即可用),非禁止亦非完全開放,故評 3/5。 |
+| **Summary** | This is Frontiers' uniform publisher policy (applies to all 200+ journals, not specific to this journal): listing generative AI (LLMs such as ChatGPT, image generators such as DALL-E/Midjourney/Stable Diffusion) as an author is prohibited; if manuscript text or images are generated/edited by AI, the AI's name, version and source must be disclosed in Acknowledgements (and Methods, if applicable); uploading prompts and outputs as supplementary material is encouraged (not mandatory); authors bear full responsibility for the factual correctness, plagiarism checking and figure accuracy of AI-generated content; AI-generated images/illustrations/visualisations may not be used in the main text. It is conditional permission (usable with disclosure), neither prohibited nor fully open, hence rated 3/5. |
 | **Source URL** | https://www.frontiersin.org/journals/robotics-and-ai/for-authors/author-guidelines |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。Frontiers 政策允許引用 preprint(需有 DOI 或典藏 URL 且註明為 preprint);未明文禁止作者於投稿前將手稿放上 preprint 伺服器(Frontiers 出版社整體對 preprint 立場友善),但此頁面主要規範的是「引用」preprint 而非「投稿前公開」政策細節,故此為推論非直接條文。
+> AI-research note (not broken down per-stage): Allowed. Frontiers policy permits citing preprints (a DOI or archive URL is required and it must be marked as a preprint); authors are not expressly prohibited from putting the manuscript on a preprint server before submission (Frontiers as a publisher is generally friendly to preprints), but this page mainly governs "citing" preprints rather than the details of "posting before submission" policy, so this is an inference, not a direct provision.
 > Source: https://www.frontiersin.org/journals/robotics-and-ai/for-authors/author-guidelines
 
 | Stage | Allowed? | Notes |
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | 1900 USD |
+| **APC (if OA chosen)** | CHF 2,495 (A-type), CHF 2,000 (B-type), free (C-type) ([source](https://www.frontiersin.org/journals/robotics-and-ai/for-authors/publishing-fees), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2024-2026)實際刊出內容顯示:基礎模型(foundation models)於機器人設計、VLM-based 自然語言規劃之具身智能(embodied AI)代理、視覺-語言監控之主動安全、人機協作（ROS 2 框架）之疲勞感知、軟體機器人與具身智能、多技能學習框架(復健機器人)、零樣本語義地標視覺里程計(行星探索)、軟性致動器機構設計、機器人站立恢復之型態與控制研究。橫跨 16 個 Specialty Section(如 Bio-Inspired Robotics, Biomedical Robotics, Computational Intelligence in Robotics, Human-Robot Interaction, Soft Robotics, Space Robotics, Industrial Robotics and Automation, Robot Learning and Evolution, Field Robotics 等)。
+**Current positioning (what the journal accepts now):** Recently (2024-2026) published content shows: foundation models in robot design, embodied AI agents with VLM-based natural language planning, active safety with vision-language monitoring, fatigue sensing in human-robot collaboration (ROS 2 framework), soft robotics and embodied intelligence, multi-skill learning frameworks (rehabilitation robots), zero-shot semantic landmark visual odometry (planetary exploration), soft actuator mechanism design, and research on morphology and control of robot stand-up recovery. It spans 16 Specialty Sections (e.g. Bio-Inspired Robotics, Biomedical Robotics, Computational Intelligence in Robotics, Human-Robot Interaction, Soft Robotics, Space Robotics, Industrial Robotics and Automation, Robot Learning and Evolution, Field Robotics, etc.).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Original Research, Review / Systematic Review / Mini Review, Methods, Hypothesis and Theory, Perspective / Opinion, Brief Research Report, Technology and Code, Registered Report, Case Report / Data Report / FAIR² Data
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須直接指定投至某一 Specialty Section,由該 Section 之 Associate Editor 與 Community Reviewer 審稿,而非期刊層級單一投稿口;文章型態涵蓋 Original Research、Review、Methods、Hypothesis and Theory、Perspective、Mini Review 等多種類型,建議依內容選對型態與 Section 以符合該 Section 現行徵稿範疇。
+- **Framing requirement noted by AI research:** Submissions must be addressed directly to a particular Specialty Section and are reviewed by that Section's Associate Editor and Community Reviewers, rather than through a single journal-level submission point; article types include Original Research, Review, Methods, Hypothesis and Theory, Perspective, Mini Review and others; it is advisable to choose the type and Section according to content so as to fit that Section's current call scope.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-僅有單一知乎個人經驗與單一 SciRev 評論可徵,不足以構成可靠的「審稿人文化」通論。知乎樣本描述審稿人嚴謹、聚焦技術細節、態度專業;SciRev 樣本則描述審稿意見「篇幅短、較寬鬆」(difficulty 2.0/5.0,quality of review reports 3.0/5.0)。兩者部分矛盾(嚴格 vs 寬鬆),因樣本量各僅 1,不可視為代表性結論。
+Only a single personal experience on 知乎 and a single SciRev review are available, not enough to form a reliable general account of "reviewer culture". The 知乎 sample describes reviewers as rigorous, focused on technical detail and professional in attitude; the SciRev sample describes the review comments as short and fairly lenient (difficulty 2.0/5.0, quality of review reports 3.0/5.0). The two partly contradict each other (strict vs lenient); since each sample size is only 1, they cannot be treated as representative conclusions.
 
 ### Sensitive Topics
 
@@ -262,3 +262,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

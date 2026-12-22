@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1873-2402 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/biological-psychiatry |
-| **Author / Submission Guidelines** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
+| **Author / Submission Guidelines** | https://www.biologicalpsychiatryjournal.com/content/authorinfo |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +39,9 @@
 | **h-index** | 466 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.12 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 進入同儕審查的約 40% 稿件,通常由 3 位以上獨立審稿人(必要時另加統計審查)評估;審稿人不得來自作者同一機構或有明顯利益衝突。SciRev 使用者對審稿報告品質評分 3.6/5.0,對整體稿件處理滿意度評分 3.9/5.0,並有一則近期評論寫『Very good process』(未進一步展開具體理由)。 | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | 約 60% 稿件在投稿後約 5 天內於編輯部審查階段即被拒(未進入同儕審查);整體拒稿率約 90%。此數字同時見於中文 Editage 中國站與英文 Editage.com 兩個獨立語言版本,具跨語言互證,可信度較高。 | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [177/5603] (医学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Acceptance Rate** | About 40% of manuscripts that enter peer review, usually assessed by 3 or more independent reviewers (plus statistical review when necessary); reviewers may not come from the same institution as the authors or have an obvious conflict of interest. SciRev users rate review report quality 3.6/5.0 and overall satisfaction with manuscript handling 3.9/5.0, and one recent review says "Very good process" (without elaborating specific reasons). | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | About 60% of manuscripts are rejected at the editorial office review stage about 5 days after submission (without entering peer review); the overall rejection rate is about 90%. This figure appears in two independent language versions, the Chinese Editage China site and the English Editage.com; with cross-language corroboration, credibility is relatively high. | AI research |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [177/5603] (Medicine); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(19 筆評論,樣本小):首輪審稿時間平均 1.0 個月,平均 2.7 份審稿報告,1.0 輪審查;即時拒稿(desk reject)平均決定時間 38 天。中文論壇(小木虫/LetPub 二手整理)：首次決定平均 2.4 週,同儕審查階段平均 4.7 週,整體從投稿到接受平均 3-5 個月。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 3-5 months from submission to acceptance (second-hand compilation). Detail: SciRev (19 reviews, small sample): first-round review time averages 1.0 month, average 2.7 review reports, 1.0 round of review; immediate rejection (desk reject) decisions take 38 days on average. Chinese forums (secondhand compilation from 小木虫/LetPub): first decision averages 2.4 weeks, the peer review stage averages 4.7 weeks, and overall submission to acceptance averages 3-5 months. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-blind (審稿人知曉作者身分,作者不知審稿人身分),通常 3 位以上獨立審稿人 |
+| **Type** | single-blind (reviewers know the authors' identity, authors do not know the reviewers'), usually 3 or more independent reviewers |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 適用 Elsevier 通用政策(未見 Biological Psychiatry 專屬加嚴條款,BPS Guide for Authors PDF 為掃描/亂碼無法逐字核對)。作者:僅可用生成式 AI 潤飾語言/文法,不得用於生成論文內容、資料或圖像;須在正文參考文獻前以「Declaration of generative AI and AI-assisted technologies in the writing process」聲明揭露使用細節。審稿人/編輯:不得將投稿全文或部分上傳至 AI 工具(保密考量),僅能用私有 AI 工具做語言潤飾/文獻檢索,且審稿意見中須揭露使用。WebSearch 摘要另指出 Biological Psychiatry 明確要求論文須代表作者自身的想法、分析、詮釋與專業判斷,不得由 AI 生成全部或部分論文——但此句摘自 AI 搜尋引擎聚合結果,未能定位到期刊官方頁面逐字確認,故信心中等(leniency 定為 2,較嚴格,偏向僅允許語言潤飾)。 |
+| **Summary** | Elsevier's general policy applies (no Biological Psychiatry-specific tightening clause seen; the BPS Guide for Authors PDF is scanned/garbled and could not be checked word for word). Authors: may use generative AI only to polish language/grammar, not to generate paper content, data or images; the details of use must be disclosed before the references in the main text with a "Declaration of generative AI and AI-assisted technologies in the writing process" statement. Reviewers/editors: may not upload all or part of a submission to AI tools (confidentiality), may only use private AI tools for language polishing/literature search, and must disclose such use in the review comments. A WebSearch summary also says Biological Psychiatry explicitly requires that papers represent the authors' own ideas, analysis, interpretation and professional judgment and may not be wholly or partly generated by AI; but this sentence comes from aggregated AI search engine results and could not be located and confirmed word for word on an official journal page, so confidence is medium (leniency set to 2, stricter, leaning to allowing language polishing only). |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許投稿前已張貼於 bioRxiv 等預印本平台之稿件;但张贴后不得依審稿意見修改預印本內容,須在 Acknowledgments/Disclosures 揭露預印本張貼事實,編輯可能要求提供額外文件說明。（medRxiv 是否比照未見明文,原始 Guide for Authors PDF 因編碼問題無法逐字核對）
+> AI-research note (not broken down per-stage): Manuscripts already posted on preprint platforms such as bioRxiv before submission are allowed; but after posting, the preprint content may not be revised according to review comments, the preprint posting must be disclosed in Acknowledgments/Disclosures, and editors may ask for extra documentation. (Whether medRxiv is treated the same is not stated; the original Guide for Authors PDF could not be checked word for word because of encoding problems.)
 > Source: https://www.biologicalpsychiatryjournal.com/article/S0006-3223(20)31560-2/fulltext
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 4990 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 5,489 / GBP 4,390 / EUR 5,010 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S205482884,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 1,644.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Functional Brain Connectivity Studies | 3283 |
-| Stress Responses and Cortisol | 3228 |
-| Neurotransmitter Receptor Influence on Behavior | 2980 |
-| Schizophrenia research and treatment | 2977 |
-| Tryptophan and brain disorders | 2833 |
-| Diverse Scientific and Economic Studies | 2219 |
-| Bipolar Disorder and Treatment | 2107 |
-| Treatment of Major Depression | 2027 |
-| Mental Health Research Topics | 1865 |
-| Neuroscience and Neuropharmacology Research | 1560 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Schizophrenia research and treatment | 147 | 147 of 1644 |
+| Functional Brain Connectivity Studies | 101 | 101 of 1644 |
+| Neurotransmitter Receptor Influence on Behavior | 99 | 99 of 1644 |
+| Treatment of Major Depression | 71 | 71 of 1644 |
+| Genetic Associations and Epidemiology | 58 | 58 of 1644 |
+| Neuroscience and Neuropharmacology Research | 38 | 38 of 1644 |
+| Autism Spectrum Disorder Research | 38 | 38 of 1644 |
+| Memory and Neural Mechanisms | 38 | 38 of 1644 |
+| Stress Responses and Cortisol | 38 | 38 of 1644 |
+| Obsessive-Compulsive Spectrum Disorders | 38 | 38 of 1644 |
 
 ### Orientation
 
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 官方 Aims & Scope(透過搜尋引擎摘要取得,原頁面回傳 403 無法直接讀取全文)：期刊快速發表關於重大精神疾病(major neuropsychiatric/psychiatric disorders)病理生理學與治療之廣泛主題新結果,鼓勵基礎與臨床神經科學投稿,特別聚焦遺傳與環境風險因子、神經迴路與神經化學、以及重要新治療方法。姊妹刊 Biological Psychiatry: Global Open Science 另有獨立 Aims and Scope 頁面,顯示期刊集團持續營運中。
+**Current positioning (what the journal accepts now):** Official Aims & Scope (obtained via a search engine summary; the original page returned 403 and the full text could not be read directly): the journal rapidly publishes new results on a broad range of topics in the pathophysiology and treatment of major neuropsychiatric/psychiatric disorders (major neuropsychiatric/psychiatric disorders), encourages basic and clinical neuroscience submissions, and focuses particularly on genetic and environmental risk factors, neural circuits and neurochemistry, and important new treatments. The sister journal Biological Psychiatry: Global Open Science has its own separate Aims and Scope page, showing the journal group continues to operate.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 基礎神經科學(分子、細胞、動物模型), 臨床神經科學, 遺傳學與環境風險因子研究, 神經影像/神經迴路研究, 神經化學研究, 新治療方法/介入研究(含臨床試驗)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** basic neuroscience (molecular, cellular, animal models), clinical neuroscience, research on genetics and environmental risk factors, neuroimaging/neural circuit research, neurochemistry research, new treatment/intervention research (including clinical trials)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿需框架為對重大精神疾病病理生理機制或治療的『新穎結果』(novel results),偏好具生物/神經機制解釋力的研究,而非純臨床描述性報告。
+- **Framing requirement noted by AI research:** Submissions must be framed as "novel results" on the pathophysiological mechanisms or treatment of major mental illness, with a preference for research with biological/neural explanatory power rather than purely clinical descriptive reports.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +262,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,990 to USD 5,489; open access model filled. | @Zaious (AI-assisted) |

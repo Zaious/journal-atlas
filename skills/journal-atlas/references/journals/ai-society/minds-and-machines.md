@@ -43,7 +43,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal page reports a median of 45 days from submission to first decision (archive 2026-05-21: https://web.archive.org/web/20260521202358/https://link.springer.com/journal/11023) | archive 2026-05-21 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [90/758] (计算机科学); JUFO (Finland): level 1; Norwegian Register: level 1; Retraction Watch via spine: 1 retraction record (reasons listed as "Date of Article and/or Notice Unknown" and "Duplication of/in Article"); not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [90/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1; Retraction Watch via spine: 1 retraction record (reasons listed as "Date of Article and/or Notice Unknown" and "Duplication of/in Article"); not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: "Publishing model: Hybrid" (journal page, archive 2026-05-21), with Open Choice in which authors keep copyright and publish under a Creative Commons Attribution licence (submission guidelines, archive 2024-03-13). The journal page counts 220 open access articles in total. Crossref records for the window show a Creative Commons licence URL on 171 of 239 article records. |
-| **APC (if OA chosen)** | The Springer fee page for this journal was not readable (no archived copy found). OpenAlex snapshot 2026-07-13 via spine records 2990 USD; this figure was not checked against Springer and is unverified. |
+| **APC (if OA chosen)** | USD 3,390 / GBP 2,490 / EUR 2,790 excl. tax ([source](https://link.springer.com/journal/11023/how-to-publish-with-us), read 2026-12-22); USD 3,590 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | not stated on the pages read; no agreement list was read |
 
 ---
@@ -137,7 +137,7 @@
 | Philosophy and Theoretical Science | 218 |
 | Embodied and Extended Cognition | 186 |
 | Ethics and Social Impacts of AI | 160 |
-| Philosophy and History of Science | 159 |
+| Philosophy of Biology and Scientific Explanation | 159 |
 | Logic, Reasoning, and Knowledge | 119 |
 | Epistemology, Ethics, and Metaphysics | 74 |
 | Language and cultural evolution | 65 |
@@ -239,20 +239,12 @@
 | **Independent scholar friendliness** | The title-page rules say that for "(temporarily) unaffiliated" authors only city and country of residence are captured (guidelines, archive 2024-03-13); no affiliation requirement appears. |
 | **Data transparency requirement** | The journal "operates a type 1 research data policy": depositing supporting data in a public repository is encouraged, not required (guidelines, archive 2024-03-13). |
 | **OPSEC compatibility** | Double-blind review requires removing names, affiliations and identifying self-citation from the manuscript and files and using a separate title page (same page); Springer Nature allows preprints during review (https://www.springer.com/gp/editorial-policies/preprint-sharing), which can reveal authorship. |
-| **Fees and OA** | Hybrid; open access under Open Choice with a Creative Commons Attribution licence and author-retained copyright (guidelines, archive 2024-03-13); the journal's APC page was unreadable (see Open Access). |
+| **Fees and OA** | Hybrid; open access under Open Choice with a Creative Commons Attribution licence and author-retained copyright (guidelines, archive 2024-03-13); open access costs USD 3,390 (see Open Access). |
 | **Competing interests** | A conflict-of-interest policy applies and a declaration is required (ethics page; guidelines, archive 2024-03-13). |
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 2/4 (one dated statement)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -263,14 +255,6 @@ raise the experiential score.
 | Undated | Editors (submission guidelines) | Guidelines | Explicit scope exclusion: the journal generally does not publish critiques of articles that have appeared in other journals; it looks with interest at critical replies to articles appearing in Minds and Machines itself and encourages threads of constructive critical discussion | https://link.springer.com/journal/11023/submission-guidelines (read 2026-12-16) | Current |
 
 ### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
 
 - year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 1 | verified: no
 
@@ -298,7 +282,6 @@ raise the experiential score.
 - https://muchong.com/bbs/journal.php?view=detail&jid=5927
 
 **Fields deliberately left blank, and why:**
-- **APC amount:** the Springer fee page was not readable; the OpenAlex figure is recorded as unverified.
 - **Transferable or cascade, reviewer reports, R+R rounds, number of reviewers, word limit for research articles, word-limit negotiability, anonymisation file-by-file instructions beyond the general rule, post-acceptance preprint rule:** not stated on the pages read.
 - **Impact factor, CiteScore, quartile:** paywalled.
 - **Current special-issue calls:** the collections page copy (2025-09-29) was empty; the updates pages read are dated 2021 and 2024.
@@ -331,7 +314,7 @@ raise the experiential score.
 - Time: publisher dates for accepted papers show a median of 221 days from received to accepted and 22 more days to first online publication (Review Cycle Time); the journal's own first-decision median is 45 days.
 - Documentation of any LLM use in the Methods (AI Policy), plus the Springer Nature disclosure rules for AI-assisted drafting.
 - Suggesting up to six independent reviewers in the submission system (Peer Review > Reviewer recommendations).
-- Open access, if wanted, depends on an APC not confirmed here (Open Access).
+- Open access, if wanted, costs USD 3,390 (Open Access).
 
 ### Best Suited For
 
@@ -369,3 +352,5 @@ raise the experiential score.
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=3) accessed 2026-12-16; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 1/5 → 2/5 (re-scored 2026-12-16 against the repo signal_quality table; LetPub crowdsourced labels and the APA 0.00% rate dropped in revision 2 — 0 visible reports back the labels, n=3 too small for a rate; 小木虫 wording fixed to distinguish journal-page ratings from forum posts) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added Editorial Statements (2/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); split the combined 2017 editor-letters row into two rows with individual DOIs — "Data Philanthropy and Individual Rights" 10.1007/s11023-017-9429-2 and "Cyber Conflicts and Political Power in Information Societies" 10.1007/s11023-017-9436-3; the DOI previously cited on that row, 10.1007/s11023-017-9450-5, is the "Trusting Digital Technologies Correctly" letter and is now cited on that row | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [150/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [150/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,13 +68,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind peer review (Springer 期刊慣例,未在期刊頁面查得逐字聲明,依 Wikipedia/期刊描述確認為 peer-reviewed,審稿制度細節未能自 submission-guidelines 頁面取得,因該頁重導向至需登入的 idp.springer.com) |
+| **Type** | Double-blind ([source](https://link.springer.com/journal/11153/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://en.wikipedia.org/wiki/International_Journal_for_Philosophy_of_Religion
+> Source: https://link.springer.com/journal/11153/submission-guidelines
 
 ### AI Policy
 
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 跟隨 Springer Nature 集團通用 AI/LLM 政策(非期刊專屬頁面,submission-guidelines 頁需登入未能直接讀取,但集團政策明確適用):不允許 LLM 列為作者(因無法承擔究責);若使用 LLM 需在 Methods 章節(或適當替代處)揭露;唯獨「AI輔助校對」(AI-assisted copy editing,僅限文法/拼字/標點/語氣潤飾,不含生成性編輯或自主內容創作)不需揭露。屬有條件許可(gate=conditional:需揭露,除潤飾例外)。 |
+| **Summary** | Follows the Springer Nature group's general AI/LLM policy (not a journal-specific page; the submission-guidelines page requires login and could not be read directly, but the group policy clearly applies): an LLM may not be listed as an author (because it cannot bear accountability); if an LLM is used, this must be disclosed in the Methods section (or a suitable alternative); only AI-assisted copy editing (limited to grammar/spelling/punctuation/tone polishing, not including generative editing or autonomous content creation) need not be disclosed. It is conditional permission (gate=conditional: disclosure required, with the polishing exception). |
 | **Source URL** | https://link.springer.com/article/10.1007/s11019-023-10176-6 |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。依 Springer Nature 集團通用政策,鼓勵作者將主要研究手稿的預印本張貼於 preprint server(如 arXiv、PhilSci-Archive 等)、機構網站,預印本張貼不構成「已發表」而危及本刊審稿資格;投稿時應揭露預印本 DOI 與授權條款。此為集團層級政策,未見期刊專屬條款覆寫。
+> AI-research note (not broken down per-stage): Allowed. Under the Springer Nature group's general policy, authors are encouraged to post preprints of primary research manuscripts on preprint servers (e.g. arXiv, PhilSci-Archive etc.) or institutional websites; posting a preprint does not count as prior publication that would jeopardise eligibility for review at this journal; the preprint DOI and licence terms should be disclosed at submission. This is group-level policy; no journal-specific clause overriding it was seen.
 > Source: https://www.springer.com/gp/editorial-policies/preprint-sharing
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2990 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/11153/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,290 / GBP 2,390 / EUR 2,690 excl. tax ([source](https://link.springer.com/journal/11153/how-to-publish-with-us), read 2026-12-22); USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 當前偏重分析哲學取向的宗教哲學(analytic philosophy of religion),核心議題含惡的問題/神義論(theodicy)、神之屬性、有神論論證等傳統議題。2025年出版36篇文章(Issue 1-3),並於2025年10月推出 Richard Swinburne 神義論(Theodicy)專題特刊(Special Issue),含對 Swinburne 論證的批評性文章。
+**Current positioning (what the journal accepts now):** Currently weighted towards analytic philosophy of religion, with core topics including traditional ones such as the problem of evil/theodicy, divine attributes and arguments for theism. It published 36 articles in 2025 (Issue 1-3), and in October 2025 released a Special Issue on Richard Swinburne's theodicy, including articles critical of Swinburne's arguments.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 分析哲學論證(analytic argumentation), 神義論/惡的問題探討, 宗教知識論, 形上學論證, 批判性回應/評論既有理論(如針對 Swinburne)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic argumentation, discussion of theodicy/the problem of evil, religious epistemology, metaphysical argument, critical responses to/reviews of existing theories (e.g. of Swinburne)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 偏好嚴謹分析哲學寫作風格,非教派/非單一機構立場(non-sectarian);較少見大陸哲學或純神學取向論文,依 Philosophers' Cocoon 討論串,該刊被歸類為與 Religious Studies、Faith and Philosophy、Sophia 並列之核心/第二梯隊(Tier 2)宗教哲學期刊,區別於偏「哲學神學」取向的 Journal of Analytic Theology / TheoLogica。
+- **Framing requirement noted by AI research:** Prefers a rigorous analytic philosophy writing style and a non-sectarian, non-single-institution stance; continental philosophy or purely theological papers are less common; per a Philosophers' Cocoon discussion thread, the journal is classed as a core/second-tier (Tier 2) philosophy of religion journal alongside Religious Studies, Faith and Philosophy and Sophia, as distinct from the Journal of Analytic Theology / TheoLogica, which lean towards philosophical theology.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -245,3 +245,5 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

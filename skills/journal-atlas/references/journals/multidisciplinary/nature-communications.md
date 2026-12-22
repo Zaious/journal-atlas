@@ -14,15 +14,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Nature Portfolio |
 | **ISSN (Print)** | None: online-only journal (ISSN Portal record: Medium: Online) ([source](https://portal.issn.org/resource/ISSN/2041-1723), read 2026-12-19) |
 | **ISSN (Online)** | 2041-1723 ([source](https://portal.issn.org/resource/ISSN/2041-1723), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://www.nature.com/ncomms |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.nature.com/ncomms/submit |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S64187185 |
 
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 790 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 20.81 | 2026-12-15 |
 | **i10-index** | 76510 | 2026-12-16 |
 | **Total Works** | 94974 | 2026-12-16 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 9 days (median, submission to first editorial decision, 2025) ([source](https://www.nature.com/ncomms/journal-impact), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 17667 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 9,487 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | Many open Collections on the calls page (page 1 of 20: 10 open, deadlines 28 January 2027 to 24 August 2027), e.g. Peptide drug design (deadline 28 January 2027) ([source](https://www.nature.com/ncomms/calls-for-papers), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Reviewers anonymous: identities of reviewers are not released; manuscripts are typically sent to two or three reviewers (Nature Portfolio-wide policy) ([source](https://www.nature.com/nature-portfolio/editorial-policies/peer-review), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Nature Portfolio-wide policy: AI is treated as a supporting technology; scholarly judgement, accountability and responsibility always remain human ([source](https://www.nature.com/nature-portfolio/editorial-policies/ai), read 2026-12-19) |
 | **Source URL** | https://www.nature.com/nature-portfolio/editorial-policies/ai |
 
@@ -90,10 +90,10 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
@@ -101,7 +101,7 @@
 |--------|--------|
 | **Model** | Fully open access ([source](https://www.nature.com/ncomms/journal-information), read 2026-12-19) |
 | **APC (if OA chosen)** | £5,490 / $7,350 / €6,150 (no year stated) ([source](https://www.nature.com/ncomms/open-access), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -111,40 +111,40 @@
 |--------|--------|
 | **Article types accepted** | Articles, Reviews, Comments, Perspectives |
 | **Word limit** | Article main text ideally at most 5,000 words, excluding Abstract, Methods, References and figure legends ([source](https://www.nature.com/ncomms/submit/article), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 200 words, no references ([source](https://www.nature.com/ncomms/submit/article), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S64187185,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 45,244.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| RNA and protein synthesis mechanisms | 2677 |
-| RNA modifications and cancer | 2459 |
-| RNA Research and Splicing | 2450 |
-| CRISPR and Genetic Engineering | 2278 |
-| Epigenetics and DNA Methylation | 2072 |
-| Genomics and Chromatin Dynamics | 1912 |
-| Neural dynamics and brain function | 1806 |
-| Immune Cell Function and Interaction | 1620 |
-| Topological Materials and Phenomena | 1614 |
-| Single-cell and spatial transcriptomics | 1605 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| SARS-CoV-2 and COVID-19 Research | 741 | 741 of 45244 |
+| Genomics and Chromatin Dynamics | 606 | 606 of 45244 |
+| Electrocatalysts for Energy Conversion | 555 | 555 of 45244 |
+| Single-cell and spatial transcriptomics | 525 | 525 of 45244 |
+| 2D Materials and Applications | 448 | 448 of 45244 |
+| CRISPR and Genetic Engineering | 436 | 436 of 45244 |
+| DNA Repair Mechanisms | 389 | 389 of 45244 |
+| Topological Materials and Phenomena | 388 | 388 of 45244 |
+| RNA and protein synthesis mechanisms | 379 | 379 of 45244 |
+| Genetic Associations and Epidemiology | 378 | 378 of 45244 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -230,3 +230,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

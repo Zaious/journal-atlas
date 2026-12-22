@@ -121,22 +121,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:0360-3989), retrieved 2026-12-22).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S195553305,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 162.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Attachment and Relationship Dynamics | 257 |
-| Media Influence and Health | 238 |
-| Social and Intergroup Psychology | 230 |
-| Interpersonal and Organizational Communication | 227 |
-| Language, Discourse, Communication Strategies | 199 |
-| News Media Framing and Political Communication | 186 |
-| Psychology of Social Influence | 142 |
-| Social Power and Status Dynamics | 79 |
-| Behavioral Health and Interventions | 73 |
-| Team Dynamics and Performance | 71 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Media Influence and Health | 19 | 19 of 162 |
+| Misinformation and Its Impacts | 15 | 15 of 162 |
+| Attachment and Relationship Dynamics | 13 | 13 of 162 |
+| Social Media and Politics | 11 | 11 of 162 |
+| News Media Framing and Political Communication | 9 | 9 of 162 |
+| Social and Intergroup Psychology | 8 | 8 of 162 |
+| Interpersonal and Organizational Communication | 7 | 7 of 162 |
+| Social Robot Interaction and HRI | 3 | 3 of 162 |
+| Patient-Provider Communication in Healthcare | 3 | 3 of 162 |
+| Information Systems Theories and Implementation | 3 | 3 of 162 |
 
 ### Orientation
 
@@ -226,3 +226,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

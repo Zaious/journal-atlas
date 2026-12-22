@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [59/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [59/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,13 +68,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 雙盲（double-blind）— 依中文 SCI 投稿經驗彙整站 fabiao.com/gwyoo.com 描述；未能以 Springer 官方提交指南頁原文（登入牆阻擋）交叉確認，可信度中等 |
+| **Type** | Double-blind ([source](https://link.springer.com/journal/13194/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.gwyoo.com/sci/773892.html
+> Source: https://link.springer.com/journal/13194/submission-guidelines
 
 ### AI Policy
 
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 無此期刊專屬 AI 政策頁；適用 Springer Nature 集團通用政策：AI/LLM 不得列為作者（no authorship attribution to AI），生成式 AI 影像不得用於出版品。政策未明文要求「事前許可」，而是採用「使用後於 Methods 或適當章節揭露」的事後揭露模式（單純文字潤飾/copy-editing 可免揭露）。因未找到 EJPS（journal 13194）自身的 AI 政策頁（Springer 提交指南頁需登入跳轉，WebFetch 被導向 idp.springer.com 登入頁，無法直接讀取期刊專屬條款），故 leniency 以集團預設政策估計，非期刊實測值。 |
+| **Summary** | No AI policy page specific to this journal; the Springer Nature group generic policy applies: AI/LLMs may not be listed as authors (no authorship attribution to AI), and generative AI images may not be used in publications. The policy does not expressly require "prior permission" but uses a post-hoc disclosure model of "disclose in Methods or a suitable section after use" (pure text polishing/copy-editing may go undisclosed). Because no AI policy page of EJPS (journal 13194) itself was found (the Springer submission guidelines page requires a login redirect; WebFetch was redirected to the idp.springer.com login page and could not read the journal-specific clauses directly), leniency is estimated from the group default policy, not measured for the journal. |
 | **Source URL** | https://www.springernature.com/gp/policies/editorial-policies |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 未在期刊專屬頁面確認；Springer Nature 集團層級政策為「鼓勵於 preprint 伺服器發表」的統一政策（unified policy encouraging preprint posting）。哲學科學領域慣例上 PhilSci-Archive 為常見預印本平台，EJPS 論文常見於 PhilSci-Archive 索引，但未找到 EJPS 官方明文允許/限制條款
+> AI-research note (not broken down per-stage): Not confirmed on a journal-specific page; the Springer Nature group-level policy is a "unified policy encouraging preprint posting" on preprint servers. By convention in the philosophy of science field, PhilSci-Archive is a common preprint platform and EJPS papers are often indexed on PhilSci-Archive, but no express EJPS official clause allowing/restricting this was found
 > Source: https://www.springernature.com/gp/policies/editorial-policies
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2780 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/13194/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,290 / EUR 2,590 excl. tax ([source](https://link.springer.com/journal/13194/how-to-publish-with-us), read 2026-12-22); USD 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -130,7 +130,7 @@
 
 | Topic | Article Count |
 |-------|--------------|
-| Philosophy and History of Science | 420 |
+| Philosophy of Biology and Scientific Explanation | 420 |
 | Quantum Mechanics and Applications | 129 |
 | Epistemology, Ethics, and Metaphysics | 99 |
 | Philosophy and Theoretical Science | 74 |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 科學哲學各領域之一流研究（"first-rate research in all areas of philosophy of science"），並收錄 EPSA（European Philosophy of Science Association，歐洲科學哲學學會）雙年會精選論文
+**Current positioning (what the journal accepts now):** Top research in the various areas of philosophy of science ("first-rate research in all areas of philosophy of science"), and it includes selected papers from the biennial meeting of EPSA (European Philosophy of Science Association)
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 科學哲學一般理論性論文（無法從公開來源確認具體方法論偏好或近期特刊主題，未找到 2024-2026 具體文章標題清單或現行 CFP）
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** General theoretical papers in philosophy of science (specific methodological preferences or recent special issue topics could not be confirmed from public sources; no list of specific article titles from 2024-2026 or current CFP was found)
 
 ---
 
@@ -248,3 +248,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

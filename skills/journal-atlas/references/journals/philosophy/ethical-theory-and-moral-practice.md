@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 1386-2820 |
 | **ISSN (Online)** | 1572-8447 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springer.com/social+sciences/applied+ethics/journal/10677 |
+| **URL** | https://link.springer.com/journal/10677 |
 | **Author / Submission Guidelines** | https://link.springer.com/journal/10677/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +39,9 @@
 | **h-index** | 76 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.75 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | APA Journal Survey (n=119): 初審結果為拒絕 65.55%、修改再投 29.41%、直接接受 2.52%、有條件接受 2.52%;經修改再投的 33 筆中最終 81.82% 獲接受、6.06% 拒絕、12.12% 撤稿。整體換算接受率約 25.21%。平均審稿人數 1.9 人,78.99% 投稿有收到審稿意見。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | APA Journal Survey (n=119): initial review results were reject 65.55%, revise and resubmit 29.41%, direct accept 2.52%, conditional accept 2.52%; of the 33 revise-and-resubmit cases, 81.82% were eventually accepted, 6.06% rejected, 12.12% withdrawn. The overall converted acceptance rate is about 25.21%. Average number of reviewers 1.9, 78.99% of submissions received review comments. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [108/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [108/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 平均回覆(initial decision)約 3.2 個月;平均到出版約 3.5 個月(來源:APA Journal Survey, n=119 筆投稿記錄, 2014年調查頁面持續彙整)。SciRev 僅 1 筆資料:立即拒稿耗時 9 天,樣本過小不具代表性。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: Average reply (initial decision) about 3.2 months; average time to publication about 3.5 months (source: APA Journal Survey, n=119 submission records, continuously compiled on the 2014 survey page). SciRev has only 1 record: immediate rejection took 9 days, sample too small to be representative. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (雙盲),審稿人僅與編輯互動,審稿資訊不公開;期刊有參與 NISO/STM peer review terminology 透明化試驗 |
+| **Type** | double-anonymized (double-blind), reviewers interact only with editors, review information is not public; the journal takes part in the NISO/STM peer review terminology transparency pilot |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 期刊沿用 Springer 通用政策:LLM(如 ChatGPT)不得列為作者(問責性問題),若用於研究/寫作須在 Methods 段落揭露;僅用於文法/文字潤飾之「AI 輔助校對」則免揭露(人類仍須對最終文字負責)。生成式 AI 圖像/影片依 Springer 一般政策原則上不接受,案例個別審查。此為 Springer 集團通用規則套用到本刊投稿頁,非本刊獨有嚴格條款。 |
+| **Summary** | The journal follows Springer's generic policy: LLMs (such as ChatGPT) may not be listed as authors (accountability), and use in research/writing must be disclosed in the Methods section; "AI-assisted copy editing" used only for grammar/text polishing needs no disclosure (humans must still be responsible for the final text). Generative AI images/video are in principle not accepted under Springer's general policy, with cases reviewed individually. This is the Springer group general rule applied to this journal's submission page, not a strict clause unique to this journal. |
 | **Source URL** | https://link.springer.com/journal/10677/submission-guidelines |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 適用 Springer Nature 集團通用政策:允許作者在任何時間(含審稿期間)於 preprint 伺服器(如 arXiv)、機構網站或個人網站張貼預印本,不視為重複發表;預印本可選用任何授權條款(含 CC)。本刊投稿頁未列出期刊專屬預印本條款,故此為集團層級推定,非本刊逐字聲明。
+> AI-research note (not broken down per-stage): The Springer Nature group generic policy applies: authors are allowed to post preprints on preprint servers (such as arXiv), institutional websites or personal websites at any time (including during review), which is not treated as duplicate publication; preprints may use any licence (including CC). The journal's submission page lists no journal-specific preprint clause, so this is a group-level inference, not a verbatim statement by this journal.
 > Source: https://www.springer.com/gp/editorial-policies/preprint-sharing
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2990 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10677/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,290 / GBP 2,390 / EUR 2,690 excl. tax ([source](https://link.springer.com/journal/10677/how-to-publish-with-us), read 2026-12-22); USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(online-first, 2025-2026)實際刊出主題以分析式/規範性道德與政治哲學為主:民主平等與投票權、脅迫與性倫理、家長主義與尤利西斯契約、氣候排放的道德責任分配、教師業務自動化與道德責任轉移、演算法信用評等透明度、公開資訊的非自願推論倫理,並定期刊登書評(如 Global Sweatshops、Defending the Political Constitution 等書評)。
+**Current positioning (what the journal accepts now):** Recently (online-first, 2025-2026) actually published topics are mainly analytic/normative moral and political philosophy: democratic equality and voting rights, coercion and sexual ethics, paternalism and Ulysses contracts, allocation of moral responsibility for climate emissions, automation of teachers' work and transfer of moral responsibility, transparency of algorithmic credit scoring, the ethics of non-consensual inference from public information, with regular book reviews (e.g. of Global Sweatshops, Defending the Political Constitution).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 規範性/分析式倫理理論論證, 應用倫理個案分析(醫療、政治、氣候、教育、科技等), 政治哲學與民主理論, 書評/評論文章, 跨學科但需連結理論貢獻的實證發現討論
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** normative/analytic ethical theory argument, applied ethics case analysis (medicine, politics, climate, education, technology, etc.), political philosophy and democratic theory, book reviews/critical articles, discussion of empirical findings that is interdisciplinary but must connect to a theoretical contribution
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 偏好嚴謹的理論/規範性哲學論證;SciRev 唯一一筆審稿留言顯示曾以「對哲學期刊而言屬於實證分析(empirical analysis)」為由拒稿,暗示純實證取向若缺乏理論貢獻框架可能較不受青睞,但僅單一樣本,不宜過度推論。
+- **Framing requirement noted by AI research:** Rigorous theoretical/normative philosophical argument is preferred; the only SciRev review comment shows a rejection on the grounds that, for a philosophy journal, the work was empirical analysis, suggesting that a purely empirical approach lacking a theoretical contribution framework may be less favoured, but this is a single sample and should not be over-generalised.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -244,3 +244,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

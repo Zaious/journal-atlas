@@ -14,12 +14,12 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Sage (Sage Journals); the copyright line names the Chartered Institute of Library and Information Professionals (CILIP) ([source](https://journals.sagepub.com/author-instructions/JIS), read 2026-12-19) |
 | **ISSN (Print)** | 0165-5515 (ISSN Portal record, Medium: Print) ([source](https://portal.issn.org/resource/ISSN/0165-5515), read 2026-12-19) |
 | **ISSN (Online)** | 1741-6485 ([source](https://journals.sagepub.com/author-instructions/JIS), read 2026-12-19) |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://journals.sagepub.com/home/jis |
 | **Author Guidelines** | https://journals.sagepub.com/author-instructions/JIS |
 | **Society / Association** | Chartered Institute of Library and Information Professionals (CILIP), named in the copyright line ([source](https://journals.sagepub.com/author-instructions/JIS), read 2026-12-19) |
@@ -34,13 +34,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 127 | 2026-12-19 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 3.9% (period not stated) ([source](https://journals.sagepub.com/description/JIS), read 2026-12-19) | 2026-12-19 |
-| **Desk Rejection Rate** | *(fill manually if known)* | |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Desk Rejection Rate** | *(pending)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 5.05 | 2026-12-19 |
 | **i10-index** | 1425 | 2026-12-19 |
 | **Total Works** | 3069 | 2026-12-19 |
@@ -50,16 +50,16 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | 2 days (median, "First decision"; period not stated) ([source](https://journals.sagepub.com/description/JIS), read 2026-12-19) | |
-| **Time to first review** | *(fill manually)* | |
-| **Time to acceptance (total)** | *(fill manually)* | |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
+| **Time to acceptance (total)** | *(pending)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 613 *(based on total works / 5 — verify)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 98 (OpenAlex, mean 2021-2025, read 2026-12-22) |
 | **Special issues?** | No open call for papers: the homepage shows only a Call for Editors ([source](https://journals.sagepub.com/home/jis), read 2026-12-19) |
 
 ---
@@ -71,18 +71,18 @@
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Double-anonymized; each manuscript is reviewed by at least two referees, and five reviews are sought for most (especially technical) papers ([source](https://journals.sagepub.com/author-instructions/JIS), read 2026-12-19) |
-| **Transferable / Cascade?** | *(fill manually)* |
-| **Reviewer reports published?** | *(fill manually)* |
-| **Typical R+R rounds** | *(fill manually)* |
-| **Reviewer recommendations** | *(fill manually)* |
+| **Transferable / Cascade?** | *(pending)* |
+| **Reviewer reports published?** | *(pending)* |
+| **Typical R+R rounds** | *(pending)* |
+| **Reviewer recommendations** | *(pending)* |
 
 ### AI Policy
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(fill manually — check author guidelines)* |
-| **Explicit permission gate?** | *(fill manually)* |
-| **Leniency (1-5)** | *(fill manually)* |
+| **Has journal-specific AI policy?** | *(pending)* |
+| **Explicit permission gate?** | *(pending)* |
+| **Leniency (1-5)** | *(pending)* |
 | **Summary** | Publisher-wide (Sage): AI cannot be an author; material AI use must be disclosed on the title page and in the manuscript; the journal's guidelines link Sage's AI disclosure rules and prohibited uses ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-19) |
 | **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
 
@@ -90,18 +90,18 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(fill manually)* | |
-| Under review | *(fill manually)* | |
-| Post-acceptance (AAM) | *(fill manually)* | Embargo: __ months |
-| Version of Record | *(fill manually)* | |
+| Pre-submission | *(pending)* | |
+| Under review | *(pending)* | |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
+| Version of Record | *(pending)* | |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription (hybrid): no fees to submit or publish; optional open access for a fee via Sage Choice or via Open Access agreements ([source](https://journals.sagepub.com/author-instructions/JIS), read 2026-12-19) |
-| **APC (if OA chosen)** | No fee for subscription publication; the Sage Choice open access fee is set per title in Sage's price list (the title-level amount is pending) ([source](https://www.sagepub.com/journals/information-for-authors/publishing-options/hybrid-open-access-sage-choice), read 2026-12-19) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Model** | Hybrid: subscription (hybrid): no fees to submit or publish; optional open access for a fee via Sage Choice or via Open Access agreements ([source](https://journals.sagepub.com/author-instructions/JIS), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -109,42 +109,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No hard cap stated; papers average 5,000–7,500 words (8–12 printed pages); Brief Communications of 1,500 words or less ([source](https://journals.sagepub.com/author-instructions/JIS), read 2026-12-19) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Unstructured abstract of up to 150 words ([source](https://journals.sagepub.com/author-instructions/JIS), read 2026-12-19) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-19.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S68913162,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 482.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Library Services and Librarianship | 932 |
-| scientometrics and bibliometrics research | 584 |
-| Information Science, Archives and Information Policy | 531 |
-| Information Retrieval and Search Behavior | 496 |
-| Library Science and Information Literacy | 350 |
-| Web visibility and informetrics | 228 |
-| Library Science and Information Systems | 198 |
-| Topic Modeling | 178 |
-| Semantic Web and Ontologies | 160 |
-| Recommender Systems and Techniques | 139 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| scientometrics and bibliometrics research | 108 | 108 of 482 |
+| Information Retrieval and Search Behavior | 33 | 33 of 482 |
+| Sentiment Analysis and Opinion Mining | 29 | 29 of 482 |
+| Misinformation and Its Impacts | 20 | 20 of 482 |
+| Recommender Systems and Techniques | 19 | 19 of 482 |
+| Library Science and Information Literacy | 15 | 15 of 482 |
+| Topic Modeling | 13 | 13 of 482 |
+| Semantic Web and Ontologies | 13 | 13 of 482 |
+| Technology Adoption and User Behaviour | 10 | 10 of 482 |
+| Research Data Management Practices | 9 | 9 of 482 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -226,3 +226,5 @@
 |------|--------|----|
 | 2026-12-19 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |

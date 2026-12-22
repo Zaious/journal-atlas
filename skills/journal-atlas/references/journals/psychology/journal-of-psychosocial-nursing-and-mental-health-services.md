@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0279-3695 |
 | **ISSN (Online)** | 1938-2413 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.psychnurse.org |
+| **URL** | https://journals.healio.com/journal/jpn |
 | **Author / Submission Guidelines** | https://journals.healio.com/slack-author-hub |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | LetPub characterizes competitiveness as "Easy" (crowdsourced, no methodology disclosed); no numeric acceptance rate found on SciRev or elsewhere. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [4304/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [4304/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure only |
 | **Leniency (1-5)** | 2 |
-| **Summary** | publisher-level (SLACK Incorporated/Healio, covers this journal): AI tools/chatbots do not qualify for authorship (no AI as author/coauthor), consistent with COPE position; permitted uses in manuscript preparation require disclosure per the SLACK Author Hub's AI policy chart. No journal-specific (JPN-only) AI policy page found separate from the shared SLACK Author Hub policy — direct fetch of journals.healio.com returned HTTP 403, so this is reconstructed from indexed search snippets of that page plus a corroborating cross-sectional publisher-policy audit (PMC11869395) confirming SLACK Incorporated has a publicly available AI policy (existence only, not detail). |
-| **Source URL** | https://journals.healio.com/slack-author-hub |
+| **Summary** | Journal's own: acceptance can be withdrawn when 25% or more of a manuscript's references are inaccurate and appear to be AI-generated ([source](https://journals.healio.com/journal/jpn/submit-an-article), read 2026-12-22). Publisher-wide (SLACK, from search summaries, 2026-07-13): AI tools cannot be authors; permitted uses in manuscript preparation must be disclosed |
+| **Source URL** | https://journals.healio.com/journal/jpn/submit-an-article |
 
 ### Preprint Policy
 
@@ -202,6 +202,8 @@
 
 ### Practical Concerns
 
+**What can be submitted:** at this time the journal does not consider manuscripts on mental health aspects of specific medical conditions, on the development or validation of research measurement tools, or on nurses or nursing students and their mental health ([source](https://journals.healio.com/journal/jpn/submit-an-article), read 2026-12-22).
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -263,3 +265,6 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal's own AI rule added; a line on what the journal takes now added. | @Zaious (AI-assisted) |

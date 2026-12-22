@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0007-0904 |
 | **ISSN (Online)** | 1468-2842 |
 | **Founded** | *(pending)* |
-| **URL** | http://bjaesthetics.oxfordjournals.org/ |
-| **Author / Submission Guidelines** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
+| **URL** | https://academic.oup.com/bjaesthetics |
+| **Author / Submission Guidelines** | https://academic.oup.com/bjaesthetics/pages/General_Instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [12/484] (艺术学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [12/484] (Arts); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 頁面僅稱『高品質嚴謹同行評審』並要求稿件匿名化，未明確聲明 single-blind 或 double-blind |
+| **Type** | The page only says high-quality rigorous peer review and requires manuscripts to be anonymised; it does not state clearly whether it is single-blind or double-blind |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 無 BJA 專屬 AI 政策頁——'Instructions to Authors' (academic.oup.com/bjaesthetics/pages/general_instructions) 全文檢索無 ChatGPT/generative AI/LLM 字樣，僅要求稿件匿名化。因此本欄依 OUP 出版社通用政策外推：生成式 AI 不得列為作者、不得承擔『主要著作責任』（提出論證、寫分析、下結論），使用須於投稿時揭露（部分 OUP 期刊要求在 cover letter 與 Methods/Acknowledgements 中說明工具、版本、用途與查核方式）；容許用途限於文法校對、翻譯核對、生成摘要關鍵字等輔助性工作。此為集團層級政策外推，非 BJA 期刊頁面直接聲明，故 signal_quality 偏低。 |
+| **Summary** | No BJA-specific AI policy page: a full-text search of 'Instructions to Authors' (academic.oup.com/bjaesthetics/pages/general_instructions) finds no mention of ChatGPT/generative AI/LLM, only a requirement to anonymise manuscripts. So this field is extrapolated from OUP's general publisher policy: generative AI may not be listed as an author or take on primary authorship responsibility (making arguments, writing analysis, drawing conclusions), and use must be disclosed at submission (some OUP journals require the tool, version, purpose and checking method to be explained in the cover letter and Methods/Acknowledgements); permitted uses are limited to supporting work such as grammar proofreading, translation checking and generating abstract keywords. This is extrapolated group-level policy, not stated directly on the BJA journal page, so signal_quality is low. |
 | **Source URL** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): BJA 期刊頁面本身無明文 preprint 政策；依 OUP 通用 self-archiving 政策外推，作者原始版本(preprint)可隨時張貼於個人網站、機構或學科典藏庫、商業平台或社群媒體；已接受未排版之 postprint 可於線上發表後 24 個月存入機構典藏庫。BJA 專屬 Open Policy Finder 頁面(publication/717)因 403 無法直接讀取確認是否有例外。
+> AI-research note (not broken down per-stage): The BJA journal page itself has no explicit preprint policy; extrapolating from OUP's general self-archiving policy, the author's original version (preprint) may be posted at any time on a personal website, in an institutional or subject repository, on commercial platforms or on social media; the accepted but not typeset postprint may be deposited in an institutional repository 24 months after online publication. BJA's own Open Policy Finder page (publication/717) returned 403 and could not be read directly to confirm whether there are exceptions.
 > Source: https://academic.oup.com/journals/pages/self_archiving_policy_b
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3167 USD |
+| **Model** | Hybrid ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | GBP 3,138 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Normally at most 8,500 words ([source](https://academic.oup.com/bjaesthetics/pages/General_Instructions), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 150 words ([source](https://academic.oup.com/bjaesthetics/pages/General_Instructions), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 純哲學美學／藝術哲學論文為主。2025年出刊(Vol 65 Issue 1)實際刊出內容含：小說虛構與假裝理論、假設意圖主義、流行歌曲倫理學、劇場作為柏拉圖式戲劇、動機內在論與去利害關係、時尚的觸覺體驗、舞蹈的運動美學、意識的崇高感等。另設 Book Reviews 與 Critical Notices 專欄，2026年有 Transnational Feminist Aesthetics 特刊徵稿(截止2026/6/15)。
+**Current positioning (what the journal accepts now):** Mainly pure philosophical aesthetics/philosophy of art papers. Content actually published in 2025 (Vol 65 Issue 1) includes: fiction and pretence theory in the novel, hypothetical intentionalism, the ethics of popular songs, theatre as Platonic drama, motivational internalism and disinterestedness, the tactile experience of fashion, the kinetic aesthetics of dance, and the sense of the sublime of consciousness, among others. There are also Book Reviews and Critical Notices columns, and in 2026 a call for papers for a Transnational Feminist Aesthetics special issue (deadline 2026/6/15).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 純哲學論證型 Research Article（美學/藝術哲學任何主題）, State-of-the-art survey article, Critical notice（書評型深度論文）, 藝術作品評論（電影、錄音、表演、小說、詩、數位作品、展覽的 Reviews）, Symposium papers（專題研討論文）
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** pure philosophical argument Research Article (any topic in aesthetics/philosophy of art), State-of-the-art survey article, Critical notice (in-depth paper in book review form), reviews of artworks (Reviews of films, recordings, performances, novels, poetry, digital works, exhibitions), Symposium papers
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須嚴格匿名化（移除自我指涉與致謝，第三人稱引用自己著作）；期刊明確鼓勵『主動尋找女性或弱勢群體較不知名但具重要性的既有研究』並納入引用。
+- **Framing requirement noted by AI research:** Submissions must be strictly anonymised (remove self-references and acknowledgements, cite your own works in the third person); the journal expressly encourages authors to actively look for less well-known but important existing research by women or disadvantaged groups and to cite it.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -249,3 +249,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; word limit added; abstract limit added. | @Zaious (AI-assisted) |

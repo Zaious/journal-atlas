@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0300-211X |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://www.radicalphilosophy.com/ |
+| **URL** | https://www.radicalphilosophy.com/ |
 | **Author / Submission Guidelines** | https://www.radicalphilosophy.com/submissions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [85/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [85/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | no explicit policy found |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Radical Philosophy的公開投稿指引(radicalphilosophy.com/submissions)未提及任何 AI/生成式 AI 使用政策,也查無獨立聲明頁面。該刊為小型獨立左翼哲學雜誌(非大型出版社如 Elsevier/Sage/T&F 旗下),沒有集團層級 AI 政策可援引。 |
+| **Summary** | Radical Philosophy's public submission guidelines (radicalphilosophy.com/submissions) do not mention any AI/generative AI use policy, and no separate statement page was found. The journal is a small independent left-wing philosophy magazine (not under a large publisher such as Elsevier/Sage/T&F), so there is no group-level AI policy to invoke. |
 | **Source URL** | https://www.radicalphilosophy.com/submissions |
 
 ### Preprint Policy
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(Winter 2026, issue 220)實際刊出內容:Fanon-Tosquelles 專題論文集(Frantz Fanon 與精神醫學/機構治療史)、巴勒斯坦國族地位分析、意識形態空間理論、訃聞(Sandra Harding、Antonio Negri)、書評(涵蓋布爾喬亞哲學批判、後殖民理論、女性主義思想、雙性人歷史、當代藝術與政治)。整體延續批判理論/社會主義-女性主義哲學傳統,無 STEM/量化方法。
+**Current positioning (what the journal accepts now):** Content actually published recently (Winter 2026, issue 220): a themed set of papers on Fanon-Tosquelles (Frantz Fanon and the history of psychiatry/institutional therapy), an analysis of Palestinian national status, a theory of ideological space, obituaries (Sandra Harding, Antonio Negri), and book reviews (covering critique of bourgeois philosophy, postcolonial theory, feminist thought, intersex history, contemporary art and politics). Overall it continues the critical theory/socialist-feminist philosophy tradition, with no STEM/quantitative methods.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 哲學論文 (articles, 7000-9000字), 評論 (commentaries, 3000-4000字), 訪談 (interviews, 5000-7000字), 書評/書評論文 (reviews ~1800字, review essays), 會議報告 (conference reports), 訃聞 (obituaries)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** philosophy papers (articles, 7000-9000 words), commentaries (3000-4000 words), interviews (5000-7000 words), book reviews/review essays (reviews ~1800 words, review essays), conference reports, obituaries
 
 ---
 
@@ -248,3 +248,5 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |

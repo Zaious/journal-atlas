@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0165-0106 |
 | **ISSN (Online)** | 1572-8420 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springer.com/philosophy/journal/10670 |
+| **URL** | https://link.springer.com/journal/10670 |
 | **Author / Submission Guidelines** | https://link.springer.com/journal/10670/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +39,9 @@
 | **h-index** | 106 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.76 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | APA Journal Survey Project(160筆初次投稿樣本):初輪拒絕 65.00%、修訂再投 28.75%、直接接受僅 1.88%、有條件接受 3.13%;進入修訂/有條件接受階段後(49筆樣本)最終接受率達 77.55%。整體接受率約 25.63%。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | APA Journal Survey Project (sample of 160 initial submissions): first-round rejection 65.00%, revise and resubmit 28.75%, direct acceptance only 1.88%, conditional acceptance 3.13%; after entering the revision/conditional acceptance stage (sample of 49) the final acceptance rate reached 77.55%. Overall acceptance rate about 25.63%. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [140/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [140/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 首輪審查約 5.6~8.3 個月(兩來源不同抽樣期間有差異);至決定總時長約 6.4~9.6 個月 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 6.4-9.6 months in total to a decision. Detail: First review round about 5.6~8.3 months (the two sources differ across sampling periods); total time to decision about 6.4~9.6 months | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 投稿指南頁一手文字明載為 double-blind(作者對審稿人匿名);但 Daily Nous 2021 二手報導將本刊列入 triple-anonymous 期刊名單(https://dailynous.com/2021/04/07/transitioning-a-journal-to-triple-anonymous-review/)——兩來源用詞不一致,未能交叉確認何者為現行(2026)實際做法。 |
+| **Type** | Double-blind ([source](https://link.springer.com/journal/10670/submission-guidelines), read 2026-12-22). A 2021 second-hand list names the journal as triple-anonymous (https://dailynous.com/2021/04/07/transitioning-a-journal-to-triple-anonymous-review/) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 期刊採用 Springer Nature 通用 AI 政策(non-journal-bespoke,但確認顯示於該刊投稿指南頁):LLM 不得列為作者(無法承擔究責);若用於內容生成/實質寫作需在 Methods 或替代章節揭露;僅供『潤色可讀性/文法』的 AI 輔助編輯不需揭露,但作者需對最終文字負全責。屬有條件許可(disclosure gate),非全面禁止也非完全開放。 |
+| **Summary** | The journal uses Springer Nature's generic AI policy (non-journal-bespoke, but confirmed as shown on the journal's submission guidelines page): LLMs may not be listed as authors (cannot bear accountability); use for content generation/substantive writing must be disclosed in Methods or an alternative section; AI-assisted editing only for "polishing readability/grammar" needs no disclosure, but authors must take full responsibility for the final text. It is conditional permission (disclosure gate), neither a total ban nor fully open. |
 | **Source URL** | https://link.springer.com/journal/10670/submission-guidelines |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 是(依 Springer Nature 出版商層級通用政策):preprint 張貼不構成『事前發表』,不影響審稿資格;可張貼於任一合法 preprint 平台(如 arXiv、PhilPapers)於審稿期間任何時候。此為出版商層級政策,非 Erkenntnis 期刊專屬頁面明文確認。
+> AI-research note (not broken down per-stage): Yes (under Springer Nature's publisher-level generic policy): posting a preprint does not constitute prior publication and does not affect eligibility for review; it may be posted on any legitimate preprint platform (such as arXiv, PhilPapers) at any time during review. This is publisher-level policy, not expressly confirmed on an Erkenntnis journal-specific page.
 > Source: https://support.springernature.com/en/support/solutions/articles/6000258807-preprints
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2780 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10670/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,290 / GBP 2,390 / EUR 2,690 excl. tax ([source](https://link.springer.com/journal/10670/how-to-publish-with-us), read 2026-12-22); USD 3,390 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -131,10 +131,10 @@
 | Topic | Article Count |
 |-------|--------------|
 | Philosophy and Theoretical Science | 1297 |
-| Philosophy and History of Science | 1082 |
+| Philosophy of Biology and Scientific Explanation | 1082 |
 | Epistemology, Ethics, and Metaphysics | 1015 |
 | Logic, Reasoning, and Knowledge | 348 |
-| Philosophy, Science, and History | 267 |
+| Logic and Philosophy of Science | 267 |
 | Free Will and Agency | 265 |
 | Philosophical Ethics and Theory | 233 |
 | Psychology of Moral and Emotional Judgment | 201 |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 分析哲學/科學哲學全譜:知識論、科學哲學(含物理/生物/心理/經濟/社會科學之基礎與方法論)、數學哲學、邏輯與哲學邏輯、語言哲學、心靈哲學、形上學與存有論、道德哲學與倫理學。官方立場宣稱『系統性分析哲學的任何次領域皆不排除在外』。
+**Current positioning (what the journal accepts now):** The full spectrum of analytic philosophy/philosophy of science: epistemology, philosophy of science (including foundations and methodology of physics/biology/psychology/economics/social sciences), philosophy of mathematics, logic and philosophical logic, philosophy of language, philosophy of mind, metaphysics and ontology, moral philosophy and ethics. The official position states that no subfield of systematic analytic philosophy is excluded.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** formal/數理邏輯論證, 經驗方法與科學案例分析(物理、生物、心理、經濟、社會科學), 傳統分析哲學論證(概念分析、論證重構), 書評(重要出版品之即時評論)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** formal/mathematical-logical argument, empirical methods and analysis of scientific cases (physics, biology, psychology, economics, social sciences), traditional analytic-philosophy argument (conceptual analysis, argument reconstruction), book reviews (timely commentary on important publications)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 需符合『scientific philosophy(科學哲學態度)』精神——即偏好運用數理與經驗方法的分析哲學論證取徑,而非純詮釋學/大陸哲學式論述。
+- **Framing requirement noted by AI research:** Needs to match the spirit of "scientific philosophy (the scientific-philosophy attitude)", that is, a preference for analytic-philosophy argument that uses mathematical and empirical methods, rather than purely hermeneutic/continental-style discourse.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -250,3 +250,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |

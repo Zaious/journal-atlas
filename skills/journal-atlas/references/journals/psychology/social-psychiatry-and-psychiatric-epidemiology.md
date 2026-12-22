@@ -39,9 +39,9 @@
 | **h-index** | 228 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.64 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 未提供接受率數字(標示 n/a)。整體稿件處理評分 2.0/5.0(偏低),審稿意見品質評分 3.0/5.0,審稿意見難度評分 4.0/5.0(偏難)。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | SciRev gives no acceptance rate figure (marked n/a). Overall manuscript handling rated 2.0/5.0 (on the low side), review comment quality rated 3.0/5.0, difficulty of review comments rated 4.0/5.0 (on the hard side). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [726/5603] (医学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [726/5603] (Medicine); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(7筆評論): 首輪審稿平均 4.3 個月;獲接受稿件之總處理時間平均 7.0 個月;直接拒稿(desk reject)決定平均 31 天;平均審稿輪數 1.5 輪。註:期刊網站自稱首次決定中位數為 28 天,但至少一名 SciRev 評論者實際等待超過100天(3.5個月)才收到無說明的拒稿,顯示官方中位數與實際經驗落差大。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 7.0 months in total (SciRev, n=7). Detail: SciRev (7 reviews): first review round average 4.3 months; total handling time for accepted manuscripts average 7.0 months; desk reject decision average 31 days; average review rounds 1.5. Note: the journal website states a median of 28 days to first decision, but at least one SciRev reviewer actually waited more than 100 days (3.5 months) before receiving an unexplained rejection, showing a large gap between the official median and actual experience. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-blind (審稿人知作者身份,作者不知審稿人身份) |
+| **Type** | single-blind (reviewers know the author's identity, authors do not know the reviewers' identities) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 期刊投稿指引(引用 Springer 集團政策):LLM 不得列為作者(無法承擔究責)。作者可用 AI 做純文字潤飾(文法/拼字/可讀性)無需聲明;若 LLM 用途超出潤飾(例如協助生成內容/分析),須在 Methods 章節揭露說明。生成式 AI 圖像須遵守 Springer 的 AI 圖像政策。此為 Springer 集團通用政策套用於本刊頁面,非本刊獨有客製條款。 |
+| **Summary** | Journal submission guidelines (citing the Springer group policy): LLMs may not be listed as authors (cannot bear accountability). Authors may use AI for pure text polishing (grammar/spelling/readability) without a statement; if LLM use goes beyond polishing (e.g. helping to generate content/analysis), it must be disclosed and explained in the Methods section. Generative AI images must comply with Springer's AI image policy. This is the Springer group generic policy applied to this journal's page, not a customised clause unique to this journal. |
 | **Source URL** | https://link.springer.com/journal/127/submission-guidelines |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。屬 Springer Nature 集團通用政策:可將稿件放在 arXiv 或其他預印本伺服器,可自選授權條款(含CC授權),預印本可被引用於投稿稿件參考文獻中;投稿或審稿過程中需揭露預印本細節(DOI、授權條款)。本刊投稿指引本身未見刊物專屬額外限制文字。
+> AI-research note (not broken down per-stage): Allowed. Springer Nature group generic policy: manuscripts may be put on arXiv or other preprint servers, the licence terms may be chosen by the author (including CC licences), and preprints may be cited in the reference list of submitted manuscripts; preprint details (DOI, licence terms) must be disclosed during submission or review. No additional journal-specific restrictive wording was seen in this journal's own submission guidelines.
 > Source: https://www.springernature.com/gp/researchers/the-researchers-source/open-science-blogpost/four-things-to-know-about-springer-natures-new-preprint-policy/16747974
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3990 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/127/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,590 / GBP 2,890 / EUR 3,490 excl. tax if open access is chosen ([source](https://link.springer.com/journal/127/how-to-publish-with-us), read 2026-12-22); USD 4,790 / GBP 2,990 / EUR 3,590 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以量化流行病學/世代研究(cohort)、橫斷/縱貫調查資料分析為主流,涵蓋兒少心理健康、COVID-19後心理韌性、跨世代/家庭因素、全球疾病負擔(GBD)分析、特定人群(難民/災區/低收入國家)心理困擾等主題,亦收 scoping review、多國/多世代長期追蹤研究。近期(V61I1, 2026年1月)15篇文章多為世代研究、橫斷調查、GBD建模、長期追蹤分析,顯示高度偏好大型資料庫/流行病學方法。
+**Current positioning (what the journal accepts now):** Mainly quantitative epidemiological/cohort studies and analyses of cross-sectional/longitudinal survey data, covering topics such as child and adolescent mental health, post-COVID-19 psychological resilience, intergenerational/family factors, Global Burden of Disease (GBD) analyses, psychological distress in specific populations (refugees/disaster areas/low-income countries), and also takes scoping reviews and multi-country/multigenerational long-term follow-up studies. The 15 recent articles (V61I1, January 2026) are mostly cohort studies, cross-sectional surveys, GBD modelling and long-term follow-up analyses, showing a strong preference for large database/epidemiological methods.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** cohort/longitudinal 世代追蹤研究, 全國代表性調查次級資料分析 (nationally representative survey secondary analysis), Global Burden of Disease (GBD) 建模分析, scoping review / 系統性回顧, cross-lagged panel / network analysis, 多世代 (multigenerational) 研究, 混合方法之社會理論/概念性論文 (限 Social Theory Corner 專欄)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** cohort/longitudinal follow-up studies, nationally representative survey secondary analysis, Global Burden of Disease (GBD) modelling analysis, scoping review / systematic review, cross-lagged panel / network analysis, multigenerational research, mixed-methods social theory/conceptual papers (limited to the Social Theory Corner column)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 一般實證論文需緊扣「社會面向與精神疾病/心理健康之關聯」此刊物核心定位(流行病學、社會決定因素);純理論/概念性文章需投至現正開放徵稿的 'Social Theory Corner' 專欄,方能符合期刊對此類稿件的收件框架。
+- **Framing requirement noted by AI research:** General empirical papers must tie closely to the journal's core positioning of "the association between social aspects and mental illness/mental health" (epidemiology, social determinants); purely theoretical/conceptual articles must be submitted to the 'Social Theory Corner' column, currently open for submissions, to fit the journal's framework for receiving such manuscripts.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -260,3 +260,5 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,990 to USD 4,590; open access model filled. | @Zaious (AI-assisted) |

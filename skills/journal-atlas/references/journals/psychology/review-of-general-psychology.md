@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: access is "Subscription" with optional open access for a fee via Sage Choice and Open Access agreements (guide snapshot above). |
-| **APC (if OA chosen)** | The guide says "See article processing charge information below" and gives no amount in the archived text; the amount was not found. The earlier entry's "institution-dependent" is also not in the text. |
+| **APC (if OA chosen)** | USD 4,170 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Subscription submission cost** | "There are no fees payable to submit or publish in this journal" (guide snapshot). |
 | **Read & Publish agreements** | Sage open access agreements exist; eligibility is decided by the corresponding author's affiliation at acceptance (guide snapshot). |
 
@@ -228,7 +228,7 @@ Counts are keyword matches over the 173 Crossref records (168 abstracts), 2021 t
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 生成式 AI 允許使用但須強制揭露 (disclose AI use);ChatGPT 等聊天機器人不得列為作者;附有禁止用途清單。屬「有條件開放」——揭露為前置門檻,非全禁亦非全開。政策見於 Sage 出版商作者須知頁 (期刊已由 APA 移至 Sage 平台),非期刊獨有客製政策。
 
@@ -330,3 +330,5 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Schema upgraded v1.0 → v1.2: added Desk Rejection Rate, Review Cycle Time, Publication Frequency (Metrics); Peer Review (Policies); Word limit negotiability (Format); Hard Blockers / Soft Tax / Best Suited For / Not Recommended For / Rejection Fallback Chain (Strategic Notes). | @Zaious |
 | 2026-11-23 | Verifier corrections: Publication Frequency schedule recounted from Crossref (volume 30 has issues 1-4; volume 28 issue 1 is dated 2023) | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170. | @Zaious (AI-assisted) |

@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0306-6800 |
 | **ISSN (Online)** | 1473-4257 |
 | **Founded** | *(pending)* |
-| **URL** | http://jme.bmj.com/ |
-| **Author / Submission Guidelines** | https://authors.bmj.com/policies/ai-use/ |
+| **URL** | https://jme.bmj.com/ |
+| **Author / Submission Guidelines** | https://jme.bmj.com/pages/authors |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +39,9 @@
 | **h-index** | 142 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.78 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 頁面之 acceptance/rejection 百分比欄位顯示 n/a(未提供) | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 22% ([source](https://jme.bmj.com/pages/about), read 2026-12-22) | 2026-12-22 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [82/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [82/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev 資料(僅 2 筆評論,樣本極小):首輪審稿約 4.0 個月,平均總審稿週期約 9.0 個月,平均 2.0 輪審稿,首輪約 3.0 份審稿報告;另一中文二手站(xueshu.com,來源不明確、非一手)稱「4-8週,偏慢」— 兩來源數字不一致,予以並列而非合併採信 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 9.0 months in total (SciRev, n=2). Detail: SciRev data (only 2 reviews, very small sample): first review round about 4.0 months, average total review cycle about 9.0 months, average 2.0 review rounds, about 3.0 referee reports in the first round; another Chinese second-hand site (xueshu.com, unclear source, not first-hand) says "4-8週,偏慢" (4-8 weeks, on the slow side). The figures from the two sources disagree, so they are listed side by side rather than merged | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 未能確認 JME 專屬類型(BMJ 集團官方頁面說明四種模式並存:open / single-anonymised / double-anonymised / triple-anonymised,並明示「各期刊採用類型不同,須查該期刊網站」;JME 的 instructions-for-authors 專頁多次連結至 editorial policies,但可抓取內容未列出具體選用哪一種);BMJ 集團預設多數期刊為 single-anonymised(reviewer 對 author 匿名),但此為推論非 JME 確認事實 |
+| **Type** | The type specific to JME could not be confirmed (the BMJ group's official page explains that four models coexist: open / single-anonymised / double-anonymised / triple-anonymised, and states that journals use different types and the journal's website must be checked; JME's instructions-for-authors page links to the editorial policies several times, but the content that could be fetched does not say which one is used); the BMJ group's default for most journals is single-anonymised (reviewer anonymous to author), but this is an inference, not a confirmed fact about JME |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 4 |
-| **Summary** | 此為 BMJ 集團通用政策(未見 JME 專屬頁面):允許使用生成式 AI 工具,但須在投稿的 Methods/貢獻者章節具體揭露所用技術名稱、用途、方式與人工審核過程;AI 不得列為作者,作者須對 AI 產出內容之準確性與原創性負全責。審稿人若使用 AI 需申報,且不得將未發表稿件輸入公開 AI 工具(保密要求)。未找到 Journal of Medical Ethics 專屬 AI 政策頁,推定沿用 BMJ 集團政策(journal-specific 未確認,故 signal_quality 打低)。 |
+| **Summary** | This is the BMJ group's general policy (no JME-specific page was seen): use of generative AI tools is allowed, but the name of the technology used, its purpose, how it was used and the human review process must be specifically disclosed in the Methods/contributors section of the submission; AI may not be listed as an author, and authors bear full responsibility for the accuracy and originality of AI output. Referees who use AI must declare it, and may not enter unpublished manuscripts into public AI tools (confidentiality requirement). No AI policy page specific to the Journal of Medical Ethics was found; it is presumed to follow the BMJ group policy (journal-specific not confirmed, so signal_quality is set low). |
 | **Source URL** | https://authors.bmj.com/policies/ai-use/ |
 
 ### Preprint Policy
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025-2026 出刊內容顯示涵蓋:規範性/概念性生命倫理論證(如 IVF 認親爭議、資源分配公平性)、質性實證倫理學研究(訪談法探討病人自我判斷)、演算法與AI輔助醫療決策的倫理分析、案例式評論(Response 對他人文章之回應)、學生論文專欄(Student Essays)、時事倫理簡報(Ethics Briefing)、詞彙/敘事類短文(Words)。
+**Current positioning (what the journal accepts now):** Content published in 2025-2026 covers: normative/conceptual bioethical argument (e.g. disputes over recognition of parentage in IVF, fairness in resource allocation), qualitative empirical ethics research (interview methods exploring patients' self-judgement), ethical analysis of algorithms and AI-assisted medical decisions, case-based commentary (responses to others' articles), a student essay column (Student Essays), briefings on current ethics (Ethics Briefing), and short vocabulary/narrative pieces (Words).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 概念性/規範性哲學論證 (normative/conceptual argument), 質性實證倫理學研究 (qualitative empirical bioethics, e.g. 訪談), 案例評論與回應文章 (case commentary / reply to published article), AI與演算法倫理分析 (實質內容而非方法本身)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** normative/conceptual argument, qualitative empirical bioethics (e.g. interviews), case commentary / reply to published article, AI and algorithm ethics analysis (the substance rather than the methods themselves)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿需明確定位於既有欄目(Editorial/Current Controversy/Original Research/Extended Essays/Student Essays/Response/Ethics Briefing/Words),且偏好具規範論證力度或實證資料支持的倫理分析,而非單純描述性報告
+- **Framing requirement noted by AI research:** Submissions need to be clearly positioned in an existing section (Editorial/Current Controversy/Original Research/Extended Essays/Student Essays/Response/Ethics Briefing/Words), and ethical analysis with normative argumentative force or support from empirical data is preferred over purely descriptive reports
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -245,3 +245,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Acceptance rate added. | @Zaious (AI-assisted) |

@@ -9,6 +9,8 @@
 > **Venue type**: Journal
 > **Evidence basis**: AI-researched, overall signal_quality **2/5** — per-journal sourced facts with honest blanks, distinct from "Sourced" (deeper per-journal research, every claim cites a source) and "Estimated" (family-level estimate). See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
 
+> **Publication status:** Not open to submissions — the main papers are written by invitation; only discussion notes and replies, up to 2,000 words, may be sent in without one ([source](https://academic.oup.com/aristotelian/pages/General_Instructions), read 2026-12-22).
+
 ---
 
 ## Identity
@@ -22,7 +24,7 @@
 | **ISSN (Online)** | 1467-9264 |
 | **Founded** | *(pending)* |
 | **URL** | https://academic.oup.com/aristotelian/issue/3/1 |
-| **Author / Submission Guidelines** | https://academic.oup.com/pages/for-authors/publishing-policies/author-use-of-artificial-intelligence |
+| **Author / Submission Guidelines** | https://academic.oup.com/aristotelian/pages/General_Instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -135,8 +137,8 @@
 | Philosophy and Theoretical Science | 442 |
 | Epistemology, Ethics, and Metaphysics | 357 |
 | Political Philosophy and Ethics | 192 |
-| Philosophy, Science, and History | 176 |
-| Philosophy and History of Science | 147 |
+| Logic and Philosophy of Science | 176 |
+| Philosophy of Biology and Scientific Explanation | 147 |
 | Historical Philosophy and Science | 105 |
 | Free Will and Agency | 95 |
 | Wittgensteinian philosophy and applications | 66 |
@@ -247,3 +249,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Publication status added: papers by invitation, discussion notes open. | @Zaious (AI-assisted) |

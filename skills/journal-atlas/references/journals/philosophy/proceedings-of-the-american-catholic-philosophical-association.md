@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0065-7638 |
 | **ISSN (Online)** | 2153-7925 |
 | **Founded** | *(pending)* |
-| **URL** | *(pending)* |
+| **URL** | https://www.pdcnet.org/acpaproc |
 | **Author / Submission Guidelines** | https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -137,7 +137,7 @@
 | Phenomenology and Existential Philosophy | 161 |
 | Wittgensteinian philosophy and applications | 159 |
 | American Constitutional Law and Politics | 116 |
-| Philosophy and History of Science | 102 |
+| Philosophy of Biology and Scientific Explanation | 102 |
 | Medieval and Classical Philosophy | 86 |
 | Political Philosophy and Ethics | 83 |
 
@@ -187,6 +187,10 @@
 *(pending — no evidentiary basis collected)*
 
 ### Practical Concerns
+
+| Concern | Detail |
+|---------|--------|
+| **Submission windows** | One deadline a year, for conference papers by members; the 2026 deadline of 30 April has passed and no call for 2027 was found ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-22) |
 
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
@@ -245,3 +249,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract limit (call for papers), open access model, decision date), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission dates. | @Zaious (AI-assisted) |

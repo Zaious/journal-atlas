@@ -15,15 +15,16 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | Institute of Electrical and Electronics Engineers |
 | **ISSN (Print)** | 2168-2291 |
 | **ISSN (Online)** | 2168-2305 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037 |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/ |
+| **Society / Association** | *(pending)* |
+| **Submission Languages** | English ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-22) |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S2476799526 |
 
@@ -35,13 +36,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 100 | 2026-12-16 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
-| **Acceptance Rate** | *(fill manually if known)* | |
+| **CiteScore** | *(pending)* | |
+| **Acceptance Rate** | *(pending)* | |
 | **Desk Rejection Rate** | ~0% (low-confidence, single unverified data point) | AI-research finding: cited as 0% per one muchong.com forum post (no sample size disclosed); SciRev lists rejection rate as "n/a" (0 usable reviews, n=1 journal-wide). Signal quality 2/5 — not a settled figure, treat with caution. |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 4.66 | 2026-12-15 |
 | **i10-index** | 804 | 2026-12-15 |
 | **Total Works** | 1691 | 2026-12-15 |
@@ -51,17 +52,17 @@
 | Stage | Typical Time | Notes |
 |-------|-------------|-------|
 | **Time to first decision** | Goal of review results in approximately ten weeks (stated goal, not an average) ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-18) | |
-| **Time to first review** | *(fill manually)* | |
+| **Time to first review** | *(pending)* | |
 | **Time to acceptance (total)** | Contested: ~10–12.4 months per limited/unverified sources (publisher target elsewhere cited as ~3 months) | SciRev (n=1) reports 12.4 months total handling; one unverified secondhand Chinese-language source (Zhihu, 403 on fetch) cites a 10-12 month total cycle. LetPub states a publisher target of ~3 months but no user-submitted numeric data surfaced on this fetch. AI-research signal_quality 2/5 — treat with caution. |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 325 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 130 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -71,7 +72,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single and/or double anonymous peer review ([source](https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=6221037), read 2026-12-18) |
+| **Type** | Single-anonymous, at least two independent reviewers ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per IEEE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -99,7 +100,7 @@
 |--------|--------|
 | **Model** | Hybrid: supported by subscriptions and applicable article processing charges ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037), read 2026-12-18) |
 | **APC (if OA chosen)** | USD 2,800 if open access is chosen ([source](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221037), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,42 +108,42 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | No word limit stated; regular papers 10 Transactions pages, technical correspondences 5 Transactions pages (limits stated in pages) ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | 100 to 250 words ([source](https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors-2/), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-05-16.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2476799526,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 525.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Human-Automation Interaction and Safety | 385 |
-| EEG and Brain-Computer Interfaces | 121 |
-| Gaze Tracking and Assistive Technology | 112 |
-| Cognitive Computing and Networks | 110 |
-| Tactile and Sensory Interactions | 100 |
-| Diverse Scientific and Economic Studies | 90 |
-| Muscle activation and electromyography studies | 89 |
-| Hand Gesture Recognition Systems | 87 |
-| Ferroelectric and Negative Capacitance Devices | 82 |
-| Big Data and Digital Economy | 77 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Human-Automation Interaction and Safety | 79 | 79 of 525 |
+| EEG and Brain-Computer Interfaces | 33 | 33 of 525 |
+| Hand Gesture Recognition Systems | 28 | 28 of 525 |
+| Muscle activation and electromyography studies | 23 | 23 of 525 |
+| Prosthetics and Rehabilitation Robotics | 22 | 22 of 525 |
+| Academic Publishing and Open Access | 21 | 21 of 525 |
+| Context-Aware Activity Recognition Systems | 19 | 19 of 525 |
+| Teleoperation and Haptic Systems | 19 | 19 of 525 |
+| Social Robot Interaction and HRI | 17 | 17 of 525 |
+| Human Pose and Action Recognition | 14 | 14 of 525 |
 
 ### Orientation
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -265,3 +266,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Submission language added; review type corrected. | @Zaious (AI-assisted) |

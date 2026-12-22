@@ -124,22 +124,16 @@ Process as stated: Editors-in-Chief scan for relevance and coherence; in-scope m
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Retrieved 2026-12-17.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4387289482,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 35.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Cybernetics and Technology in Society | 33 |
-| Ethics and Social Impacts of AI | 20 |
-| Innovative Human-Technology Interaction | 9 |
-| Posthumanist Ethics and Activism | 8 |
-| Explainable Artificial Intelligence (XAI) | 8 |
-| Information Systems Theories and Implementation | 7 |
-| Phenomenology and Existential Philosophy | 6 |
-| Embodied and Extended Cognition | 4 |
-| Digital Education and Society | 4 |
-| Digital Media and Philosophy | 4 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Cybernetics and Technology in Society | 12 | 12 of 35 |
+| Ethics and Social Impacts of AI | 4 | 4 of 35 |
+| Innovative Human-Technology Interaction | 2 | 2 of 35 |
+| Explainable Artificial Intelligence (XAI) | 2 | 2 of 35 |
 
 ### Orientation
 
@@ -224,15 +218,7 @@ Double-anonymous review by at least two external reviewers, handled by an Associ
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 2/4 (one dated statement)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -297,3 +283,4 @@ raise the experiential score.
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-17 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 0/5). OpenAlex metrics and topics; identity, policies, format and editorials from the journal's own pages read 2026-12-17 (facts collected by Muse (Meta), entry written from them). Blanks recorded in AI-Research Notes. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: template instructions removed; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

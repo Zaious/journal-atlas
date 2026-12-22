@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal offers publication under either a standard licence or an open access licence, chosen in the online system after acceptance, and an open access charge applies (instructions copy dated 2026-05-07). OpenAlex open-access status of the 335 records of 2021-2026: closed 161, hybrid 100, green 67, bronze 7 (https://api.openalex.org/works?filter=primary_location.source.issn:0309-166X,publication_year:2021-2026&group_by=open_access.oa_status), retrieved 2026-11-23 |
-| **APC (if OA chosen)** | Blank for a verified figure. The scaffold's OpenAlex source record carries an APC value of USD 4514, undated and not confirmed on the publisher's own page, which was not read (the instructions point to a separate charges page). For the Economics and Philosophy entry, the scaffold's OpenAlex APC (USD 3550) differed from the figure on the journal's own fees page (USD 3655), so OpenAlex APC values can be out of date and this one is not relied on |
+| **APC (if OA chosen)** | GBP 3,738 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | Yes, the instructions state OUP has a growing number of Read and Publish agreements with institutions and consortia, under which the institution may pay the charge; the list of participating institutions was not read (instructions copy) |
 
 ---
@@ -254,7 +254,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Encouraged for accepted papers (data sets and programs as supplementary data), not required; submitters must name funding sources (instructions copy dated 2026-05-07) |
 | **OPSEC compatibility** | Double-anonymized review; manuscripts must be suitably anonymised; the Editors know authors' identities (instructions copy). Working papers in a series may be posted before acceptance and may stay online (Preprint Policy). The publisher allows the author's original version to be posted anywhere at any time (https://academic.oup.com/pages/self_archiving_policy_b, read from the Wayback copy of 2026-11-02, https://web.archive.org/web/20261102215712/https://academic.oup.com/pages/self_archiving_policy_b), retrieved 2026-11-23 |
 | **AI use** | Disclosure required in the cover letter and in the Methods or Acknowledgments; AI cannot be an author (instructions copy dated 2026-05-07) |
-| **Open access and cost** | Hybrid; an open access charge applies if chosen (amount not read); printed colour figures cost GBP 350 each; no submission fee is stated in the instructions copy. Authors exclusively license copyright to the Cambridge Political Economy Society and may reuse their own material non-commercially with acknowledgment (instructions copy) |
+| **Open access and cost** | Hybrid; open access costs GBP 3,738 if chosen; printed colour figures cost GBP 350 each; no submission fee is stated in the instructions copy. Authors exclusively license copyright to the Cambridge Political Economy Society and may reuse their own material non-commercially with acknowledgment (instructions copy) |
 | **Appeals** | One appeal per article is possible after rejection following peer review, by letter to the Managing Editor (instructions copy) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -316,7 +316,7 @@ The case-sensitive `marx_keynes_tradition` pattern misses variants such as "Sraf
 
 **Unreadable pages (never filled from memory):**
 - unreadable live: https://academic.oup.com/cje , /cje/pages/About , /cje/pages/General_Instructions , /cje/pages/editorial_board: all HTTP 403 with a browser user agent and a cookie jar. The Wayback copies above were readable (the first Wayback request for the instructions returned HTTP 429, a retry after a pause succeeded).
-- No Wayback copy exists for /cje/pages/Open_Access and /cje/pages/Ethics; /cje/pages/why-publish returned a 718-byte page with no text. The publisher's open access charges page and per-journal embargo page were not read, so the APC and the embargo length are blank.
+- No Wayback copy exists for /cje/pages/Open_Access and /cje/pages/Ethics; /cje/pages/why-publish returned a 718-byte page with no text. The publisher's per-journal embargo page was not read, so the embargo length is blank.
 - Current editorial board: not readable; the 2023 copy is the only roster read.
 
 **Fields deliberately left blank, and why:**
@@ -392,3 +392,4 @@ The case-sensitive `marx_keynes_tradition` pattern misses variants such as "Sraf
 | 2026-11-23 | Correction after independent check: the publisher self-archiving page was said to be read live but returns a Cloudflare 403; it was read from the Wayback copy of 2026-11-02, which supports the content | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

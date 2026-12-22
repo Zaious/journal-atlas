@@ -46,6 +46,8 @@ Checks:
      Journal Citation Reports data, sold by subscription. Entries link to
      the publisher's journal page, which may display it, and copy no figure:
      not in the Impact Factor rows, not quoted from an aggregator in notes.
+     JCR quartiles and ranks are the same data and fail too; SCImago and
+     CiteScore quartiles and the CAS list pass.
  10. **No long quotations.** A quotation of 200 characters or more fails.
      Summarise the source in your own words, link it, and quote only the
      few words that have to be exact.
@@ -467,32 +469,69 @@ def check_editorial_statements_score(content: str) -> list[str]:
 
 # --- Check 9: no Impact Factor figures
 
-_IF_FIGURE = re.compile(
-    r"(?i)(?:impact factor|(?<![a-z])j?if(?![a-z])|影[響响]因子|五年期)[^|\n]{0,12}?\d+\.\d+")
-_IF_ROW = re.compile(r"^\|\s*\*\*(?:Impact Factor|5-Year IF)\*\*\s*\|\s*([^|]*)\|")
+_IF_NAME = r"(?:impact[- ]factor|(?<![a-z])j?if(?![a-z])|影[響响]因子|五年期)"
+_IF_FIGURE = re.compile(rf"(?i){_IF_NAME}[^|\n]{{0,12}}?\d+\.\d+")
+# A whole number needs a sign or word that makes it a value ("IF ~5",
+# "影響因子約3"), so that "if 2 reviewers agree" is left alone.
+_IF_WHOLE_FIGURE = re.compile(
+    rf"(?i){_IF_NAME}\s*(?:[=:：~≈約约為为]|of |is |about |around )\s*(?:about |around |[~≈約约])?\d{{1,3}}(?![\d-])")
+# "Impact-factor figures differ slightly by source: publisher 18.8 (2025)"
+_IF_FIGURE_LIST = re.compile(r"(?i)impact[- ]factor (?:figures?|values?)\b[^|\n]*?\d+\.\d+")
+_IF_ROW = re.compile(r"^\|\s*\*\*(?:Impact Factor|5-Year IF)[^*|]*\*\*\s*\|\s*([^|]*)\|")
+_IF_RANK = re.compile(rf"(?i){_IF_NAME}[^|\n]{{0,30}}?\branked?\s+#?\d+")
+_JCR_NAME = re.compile(r"(?<![A-Za-z])JCR(?![A-Za-z])|\bClarivate\b|Journal Citation Reports")
+_JCR_STANDING = re.compile(
+    r"\bQ[1-4](?![\w])|(?i:\brank(?:ed)?\s+#?\d+)|\b\d{1,3}\s*/\s*\d{2,3}\b|\b[Tt]ier[ -]?[1-4]\b|[一二三四]\s?[區区]")
+_OTHER_INDEX = re.compile(r"(?i)CiteScore|Scopus|SCImago|\bSJR\b|中科院|\bCAS\b")
+
+
+def _jcr_standings(line: str):
+    """Clauses that give a JCR quartile, rank or tier. A standing named after
+    CiteScore, Scopus, SCImago or the CAS list is that list's own."""
+    for clause in re.split(r"[|;；。]", line):
+        if not _JCR_NAME.search(clause):
+            continue
+        for m in _JCR_STANDING.finditer(clause):
+            names = [(n.start(), True) for n in _JCR_NAME.finditer(clause) if n.start() < m.start()]
+            names += [(n.start(), False) for n in _OTHER_INDEX.finditer(clause) if n.start() < m.start()]
+            if not names or max(names)[1]:
+                yield clause.strip()
+                break
 
 
 def check_no_impact_factor_figures(content: str) -> list[str]:
-    """No Journal Impact Factor figure anywhere in an entry.
+    """No Journal Impact Factor figure, JCR quartile or JCR rank in an entry.
 
-    JIF is Clarivate's Journal Citation Reports data, sold by subscription;
-    the Atlas links to the publisher's journal page instead of copying it.
+    They are Clarivate's Journal Citation Reports data, sold by subscription;
+    the Atlas links to the publisher's journal page instead of copying them.
     The Impact Factor rows may hold a link, a pending marker or prose, but no
-    number other than a date or one inside a URL; elsewhere, no decimal may
-    follow "impact factor", "IF", "JIF" or "影響因子" closely.
+    number other than a date or one inside a URL; elsewhere, no figure may
+    follow "impact factor", "IF", "JIF" or "影響因子" closely. SCImago and
+    CiteScore quartiles and the CAS list are public and allowed.
+
+    2026-12-22: an audit found ten entries that the first version let through:
+    a whole number ("IF ~5"), a quartile ("JCR Q2"), a rank and a list of
+    figures some words after "Impact-factor figures".
     """
     problems = []
-    for line in content.splitlines():
+    for line in content.split("\n## Changelog")[0].splitlines():
         row = _IF_ROW.match(line)
         if row:
-            cell = re.sub(r"\([^)]*\)|https?://\S+|\b\d{4}(?:-\d{2}){0,2}\b", "", row.group(1))
+            cell = re.sub(r"\]\([^)]*\)|https?://\S+|\S+\.md|§[\d.]+|\bQ[1-4]\b|\b(?:19|20)\d{2}(?:-\d{2}){0,2}\b", "", row.group(1))
             if re.search(r"\d", cell):
                 problems.append(f"Impact Factor row holds a figure: '{row.group(1).strip()[:60]}' — "
                                 f"link the publisher's journal page instead (JCR is subscription data)")
-            continue
-        for m in _IF_FIGURE.finditer(line):
-            problems.append(f"impact factor figure in prose: '{m.group(0)[:60]}' — drop the number "
-                            f"(JCR is subscription data)")
+                continue
+        text = re.sub(r"https?://[^\s)]+", "", line)
+        for pattern in (_IF_FIGURE, _IF_WHOLE_FIGURE, _IF_FIGURE_LIST, _IF_RANK):
+            m = pattern.search(text)
+            if m:
+                problems.append(f"impact factor figure in prose: '{m.group(0)[:60]}' — drop the number "
+                                f"(JCR is subscription data)")
+                break
+        for clause in _jcr_standings(text):
+            problems.append(f"JCR quartile or rank: '{clause[:60]}' — drop it (JCR is subscription data; "
+                            f"a SCImago or CiteScore quartile is allowed)")
     return problems
 
 

@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1572-8730 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.springer.com/journal/11225 |
-| **Author / Submission Guidelines** | https://www.springer.com/de/editorial-policies/artificial-intelligence--ai-/25428500 |
+| **Author / Submission Guidelines** | https://link.springer.com/journal/11225/submission-guidelines |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://link.springer.com/journal/11225/submission-guidelines), read 2026-12-18) |
 | **Editorial Board Location** | *(pending)* |
@@ -42,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [281/815] (数学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [281/815] (Mathematics); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -138,7 +138,7 @@
 | Semantic Web and Ontologies | 254 |
 | Legal and Regulatory Analysis | 215 |
 | Linguistic, Cultural, and Literary Studies | 214 |
-| Military Technology and Strategies | 214 |
+| Military Weapons and Equipment | 214 |
 | Computability, Logic, AI Algorithms | 204 |
 | semigroups and automata theory | 203 |
 
@@ -259,3 +259,5 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |

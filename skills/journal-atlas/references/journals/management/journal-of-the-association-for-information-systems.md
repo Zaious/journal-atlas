@@ -123,22 +123,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis ([source](https://api.openalex.org/sources/issn:1536-9323), retrieved 2026-12-22).
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S30879505,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 279.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Information Systems Theories and Implementation | 388 |
-| Technology Adoption and User Behaviour | 171 |
-| Information Technology Governance and Strategy | 151 |
-| Software Engineering Techniques and Practices | 72 |
-| Information Systems Education and Curriculum Development | 72 |
-| Knowledge Management and Sharing | 63 |
-| Digital Marketing and Social Media | 61 |
-| Information and Cyber Security | 60 |
-| Digital Platforms and Economics | 57 |
-| Privacy, Security, and Data Protection | 54 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Information Systems Theories and Implementation | 37 | 37 of 279 |
+| Digital Marketing and Social Media | 17 | 17 of 279 |
+| Information and Cyber Security | 15 | 15 of 279 |
+| Technology Adoption and User Behaviour | 13 | 13 of 279 |
+| Information Technology Governance and Strategy | 11 | 11 of 279 |
+| Ethics and Social Impacts of AI | 9 | 9 of 279 |
+| FinTech, Crowdfunding, Digital Finance | 9 | 9 of 279 |
+| Publishing and Scholarly Communication | 8 | 8 of 279 |
+| Innovation and Knowledge Management | 7 | 7 of 279 |
+| Privacy, Security, and Data Protection | 7 | 7 of 279 |
 
 ### Orientation
 
@@ -231,3 +231,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch 12: information systems, communication and related venues): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending, except hard blockers the journal itself states. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |

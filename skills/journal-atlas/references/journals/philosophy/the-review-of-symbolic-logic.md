@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 1755-0203 |
 | **ISSN (Online)** | 1755-0211 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/RSL |
-| **Author / Submission Guidelines** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
+| **URL** | https://www.cambridge.org/core/journals/review-of-symbolic-logic |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/review-of-symbolic-logic/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -39,9 +39,9 @@
 | **h-index** | 52 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.10 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 上僅有 1 筆自陳報告(樣本量極小,不足以代表常態):第一輪審查耗時 6.7 個月,1.0 輪、2 份審稿意見,最終該稿被拒(整體評分 2/5「Moderate process」);審稿人提到其中一位審稿者對該領域不熟悉、對稿件內容的參與度有限。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | There is only 1 self-reported record on SciRev (tiny sample, not enough to represent the norm): the first review round took 6.7 months, 1.0 rounds, 2 referee reports, and the manuscript was finally rejected (overall score 2/5, 'Moderate process'); the reviewer mentioned that one of the referees was unfamiliar with the field and engaged only to a limited extent with the manuscript's content. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [86/815] (数学); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [86/815] (Mathematics); JUFO (Finland): level 1; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,13 +68,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Single-anonymized ([source](https://www.cambridge.org/core/journals/review-of-symbolic-logic/information/peer-review-information/review-process), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://www.cambridge.org/core/journals/review-of-symbolic-logic/information/journal-policies
+> Source: https://www.cambridge.org/core/journals/review-of-symbolic-logic/information/peer-review-information/review-process
 
 ### AI Policy
 
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Cambridge University Press 出版社層級的通用 AI 倫理政策(非本刊專屬頁面):允許作者/審稿人/編輯在揭露前提下使用生成式 AI 工具,但 AI/LLM 不得列為作者,使用需符合原創性與抄襲規範,作者對內容準確性負全責。本刊(RSL)官網的 author-instructions / journal-policies 頁面經查未見期刊專屬 AI 條款,故適用出版社通則,允許度評為中等(3/5)且信心不高。 |
+| **Summary** | This is Cambridge University Press's general publisher-level AI ethics policy (not a journal-specific page): authors/reviewers/editors may use generative AI tools on condition of disclosure, but AI/LLMs may not be listed as authors, use must comply with originality and plagiarism rules, and authors are fully responsible for the accuracy of the content. A check of the author-instructions / journal-policies pages on this journal's (RSL) official site found no journal-specific AI clause, so the publisher's general rules apply; permissiveness is rated medium (3/5), and confidence is not high. |
 | **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許(Green OA):Cambridge 出版社通用政策明確指出,將 preprint 存放於作者個人網站、機構典藏庫或 preprint archive(如 arXiv)不視為重複發表,可在投稿前後任何時間張貼,建議連結至最終出版版本並可用 CC BY 等授權釋出。此為 Cambridge Core 平台通則頁面,非本刊專屬頁面,但本刊 Open Access 頁面亦導向此通則且未見任何期刊專屬例外。
+> AI-research note (not broken down per-stage): Allowed (Green OA): Cambridge's general publisher policy states explicitly that depositing a preprint on the author's personal website, in an institutional repository or on a preprint archive (such as arXiv) is not considered duplicate publication; it may be posted at any time before or after submission, a link to the final published version is recommended, and it may be released under licences such as CC BY. This is a general policy page of the Cambridge Core platform, not a journal-specific page, but this journal's Open Access page also points to this general policy, and no journal-specific exception was seen.
 > Source: https://www.cambridge.org/core/services/open-research/preprint-policy
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.cambridge.org/core/journals/review-of-symbolic-logic/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,655 / GBP 2,610 excl. tax ([source](https://www.cambridge.org/core/journals/review-of-symbolic-logic/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 300 words ([source](https://www.cambridge.org/core/journals/review-of-symbolic-logic/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -124,22 +124,22 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S24077076,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 200.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Logic, Reasoning, and Knowledge | 433 |
-| Advanced Algebra and Logic | 276 |
-| Philosophy and Theoretical Science | 225 |
-| Logic, programming, and type systems | 186 |
-| Diverse Scientific and Economic Studies | 137 |
-| Legal case studies and regulations | 124 |
-| Computability, Logic, AI Algorithms | 101 |
-| Philosophy and History of Science | 89 |
-| Epistemology, Ethics, and Metaphysics | 67 |
-| History and Theory of Mathematics | 52 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Logic, Reasoning, and Knowledge | 57 | 57 of 200 |
+| Advanced Algebra and Logic | 36 | 36 of 200 |
+| Advanced Topology and Set Theory | 27 | 27 of 200 |
+| History and Theory of Mathematics | 12 | 12 of 200 |
+| Epistemology, Ethics, and Metaphysics | 6 | 6 of 200 |
+| Logic, programming, and type systems | 5 | 5 of 200 |
+| Computability, Logic, AI Algorithms | 5 | 5 of 200 |
+| Philosophy and Theoretical Science | 2 | 2 of 200 |
+| Bayesian Modeling and Causal Inference | 2 | 2 of 200 |
+| Mathematical and Theoretical Analysis | 2 | 2 of 200 |
 
 ### Orientation
 
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025 年(Vol.18)刊出主題涵蓋:非古典邏輯與模態邏輯(RN-matrices for modal logics、Minimal/Constructive modal logics)、相干邏輯(relevant logics)一階可容許性證明、反事實條件句的代數化(Lewis's counterfactuals)、時間連續體的建構性處理、社會選擇理論與邏輯(Arrow's Theorem 的逆向數學處理)、蘊涵的模型論(entailment models)、「邏輯的邏輯」(logics of logics)等後設邏輯與跨學科論文持續刊出。
+**Current positioning (what the journal accepts now):** Topics published in 2025 (Vol.18) include: non-classical and modal logic (RN-matrices for modal logics, Minimal/Constructive modal logics), first-order admissibility proofs for relevant logics, algebraization of counterfactual conditionals (Lewis's counterfactuals), constructive treatment of the temporal continuum, social choice theory and logic (a reverse-mathematics treatment of Arrow's Theorem), models of entailment (entailment models), and metalogical and interdisciplinary papers such as "logics of logics", which continue to appear.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** formal/mathematical logic (proof theory, model theory, algebraic logic), non-classical and modal logics, philosophical logic and formal epistemology, history and philosophy of logic and mathematics, applications of logic to computer science, cognitive science, linguistics, reverse mathematics / foundational results
 
@@ -245,3 +245,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model; review type now cited from the journal or publisher page; abstract limit added. | @Zaious (AI-assisted) |

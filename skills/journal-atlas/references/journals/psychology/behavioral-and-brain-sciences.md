@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0140-525X |
 | **ISSN (Online)** | 1469-1825 |
 | **Founded** | *(pending)* |
-| **URL** | http://journals.cambridge.org/action/displayJournal?jid=BBS |
+| **URL** | https://www.cambridge.org/core/journals/behavioral-and-brain-sciences |
 | **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | LetPub (Chinese author-experience aggregator) rates it '投稿难度: 很难' (acceptance difficulty: very high) and '周期不定' (review cycle: undefined/unpredictable), but gives no numeric time-to-decision or acceptance-rate figures -- this is an aggregator's qualitative label, not a first-hand reviewed data point; low confidence. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [27/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [27/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Target article peer review (4+ referees) followed by structured Open Peer Commentary (10-30 invited commentaries + author response) |
+| **Type** | Single-anonymous ([source](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/peer-review-information), read 2026-12-22). Target article peer review (4+ referees) followed by structured Open Peer Commentary (10-30 invited commentaries + author response) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | AI tools may be used for writing assistance, data analysis, or generating images, but disclosure is mandatory: tool name/version, dates and access info, and a full description of use (acknowledgments/footnote for text, methods section for data analysis, figure captions for images). AI cannot be listed as an author (cannot meet accountability requirements). Minor uses (spelling/language check, single words/brief phrases, minor formatting) are exempt from declaration. This is BBS's own author-instructions page but its language overlaps heavily with Cambridge University Press's generic Research Publishing Ethics Guidelines (Cambridge was first major publisher to set AI ethics policy, March 2023) -- treat as journal-adopted-generic rather than BBS-bespoke. |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
+| **Leniency (1-5)** | 2 |
+| **Summary** | Journal's own: AI may not generate the arguments, the ideas or substantial portions of the text; some help, such as language editing, translation and literature searches, is acceptable but must be described on submission; the journal may screen submissions with AI-detection tools, and authors who submit unacknowledged AI-generated work may be barred from future submissions ([source](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials), read 2026-12-22). This adds to the policy of Cambridge University Press, under which AI cannot be an author |
 | **Source URL** | https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None: no fees or charges for publishing ([source](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -136,7 +136,7 @@
 | Language and cultural evolution | 1207 |
 | Evolutionary Psychology and Human Behavior | 1073 |
 | Action Observation and Synchronization | 1022 |
-| Philosophy and History of Science | 940 |
+| Philosophy of Biology and Scientific Explanation | 940 |
 | Memory and Neural Mechanisms | 886 |
 | Psychology of Moral and Emotional Judgment | 849 |
 | Visual perception and processing mechanisms | 833 |
@@ -263,3 +263,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to none; the journal's own AI rule added; peer review type checked and sourced. | @Zaious (AI-assisted) |

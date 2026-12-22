@@ -91,7 +91,7 @@
 |-------|----------|-------|
 | Pre-submission | Not stated | Nothing published or under review elsewhere; the Chinese guidelines at Airiti except abstracts, theses and papers published only in electronic form (電子形式出版), the English page has no such exception; preprints are not named ([source 1](https://www.airitilibrary.com/jnltitledo/10213058-n.pdf); [source 2](https://euramerica.ea.sinica.edu.tw/submission), read 2026-12-21) |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | Embargo: __ months |
+| Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
 | Version of Record | *(pending)* | |
 
 ### Open Access
@@ -219,3 +219,4 @@
 |------|--------|----|
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |

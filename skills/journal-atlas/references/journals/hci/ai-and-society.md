@@ -243,15 +243,7 @@ Counts of articles mentioning each topic in titles/abstracts, 2,232 articles 202
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 3/4 (several statements, or one long interview)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -261,19 +253,11 @@ raise the experiential score.
 
 ### First-hand reports
 
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
-
 - year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/16_loss_of_external_evaluability.html | public: yes | submissions: 3 | verified: no | also: https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html; https://frankgahl.com/research_portfolio/05_monetary_credibility_verification_architecture.html | notes: Paper 03's early submission path included AI & Society (Paper 03 page: https://frankgahl.com/research_portfolio/03_preserving_attribution_and_accountability.html), but with no submission ID, date or decision on the log it is not counted as a submission here
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13; updated 2026-11-23)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` after the 2026-11-23 pass: **4/5** (was 2/5): journal pages were read directly this time; per layer: policy 4, format 4, methodological counts 3 (titles/abstracts, abstracts for about 40% of records), reviewer pool 4 (board page counted), experiential 2 (one SciRev review, n=1; APA n=1; LetPub 2 reviews verified, neither giving a usable time).
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` after the 2026-11-23 pass: **4/5** (was 2/5): journal pages were read directly this time; per layer: policy 4, format 4, methodological counts 3 (titles/abstracts, abstracts for about 40% of records), reviewer pool 4 (board page counted), experiential 2 (one SciRev review, n=1; APA n=1; LetPub 2 reviews verified, neither giving a usable time).
 
 **AI-research finding (positioning — what the journal accepts now):** the aims page covers the societal, cultural, cognitive, economic, ethical and philosophical implications of AI and ICT; 2024 articles on generative AI and authorship (e.g. DOIs 10.1007/s00146-024-02081-0 and 10.1007/s00146-024-02174-w) were recorded by the earlier pass.
 
@@ -370,3 +354,4 @@ raise the experiential score.
 | 2026-12-16 | Added Editorial Statements (3/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: note added that Paper 03's early path included AI & Society but is not counted (no submission ID, date or decision on the log); count stays at 3 | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Reviewer-culture blank now notes that the public-log report records desk rejections only | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: old tier wording removed; template instructions removed. | @Zaious (AI-assisted) |

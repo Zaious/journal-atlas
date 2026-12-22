@@ -40,7 +40,7 @@
 | **CiteScore** | 3.7 (Scopus) — via JournalCompass, read 2026-12-16 | 2026-12-16 |
 | **Acceptance Rate** | *(pending — no figure found from the journal or LetPub/JournalCompass 2026-12-16)* | 2026-12-16 |
 | **Desk Rejection Rate** | Well over 50% of submissions desk rejected — the editors' own statement (Meijer & Webster, editorial, 2024, Information Polity 29(4), 377–378, DOI 10.1177/15701255241302781). Not a measured rate; the editors' wording. | 2026-12-16 |
-| **Quartile (by field)** | ESCI, JCR Q2, Information Science & Library Science, 72/172 (June 2026 release) — via JournalCompass, read 2026-12-16 | 2026-12-16 |
+| **Quartile (by field)** | *(pending)* | |
 
 ### Review Cycle Time
 
@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid — optional open access via the Sage Choice program (SAGE guidelines PDF, read 2026-12-16) |
-| **APC (if OA chosen)** | $3,650 USD / GBP 2,676 (OpenAlex figure, observed 2026-11-01, via JournalCompass). SAGE's own guidelines do NOT publish an amount ("Optional open access publishing is available for a fee via the Sage Choice program"). |
+| **APC (if OA chosen)** | USD 4,170 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | SAGE Open Access agreements: authors "can publish open access either discounted or free of charge depending on the agreement with Sage"; eligibility determined by the corresponding author's affiliation at acceptance (SAGE guidelines PDF, read 2026-12-16). No journal-specific waiver stated. |
 
 ---
@@ -118,11 +118,22 @@
 
 ## Subject Density
 
-> Based on OpenAlex topic analysis. Include retrieval date.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S2764374723,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 149.
 
-### Top Topics (last 5 years)
+### Top Topics (2021-2025)
 
-*(pending — no OpenAlex topic analysis was run for this entry 2026-12-16)*
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| E-Government and Public Services | 83 | 83 of 149 |
+| Social Media and Politics | 8 | 8 of 149 |
+| Digitalization, Law, and Regulation | 8 | 8 of 149 |
+| Ethics and Social Impacts of AI | 5 | 5 of 149 |
+| Privacy, Security, and Data Protection | 4 | 4 of 149 |
+| Public Policy and Administration Research | 3 | 3 of 149 |
+| Information Systems Theories and Implementation | 2 | 2 of 149 |
+| Public Relations and Crisis Communication | 2 | 2 of 149 |
+| Gender Politics and Representation | 2 | 2 of 149 |
+| Academic integrity and plagiarism | 2 | 2 of 149 |
 
 ### Orientation
 
@@ -207,15 +218,7 @@ Double-anonymised review; reviewers interact with the editor; no review informat
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 3/4 (several statements, or one long interview)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -228,14 +231,6 @@ raise the experiential score.
 | 2027-01 | Editors (call for papers) | Special issue CFP (no open deadline) | HICSS-60 "Digital Government for a Better Society": best papers from the HICSS-60 Digital Government Track (conference January 2027) to be selected for a special issue in Information Polity — invitation/selection route only, not an open call (direction signal, not a stance) | https://hicssdg.ctg.albany.edu/60/Special%20Topics%20in%20Digital%20Government%20Minitrack/ (read 2026-12-16) | Current |
 
 ### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
 
 - year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/10_verification_in_ai_mediated_information_systems.html | public: yes | submissions: 1 | verified: no | notes: submitted 2026-03-22 (IPO-26-0032), desk rejected 2026-06-19 — 89 days; editorial note: limited contribution to the literature
 
@@ -255,7 +250,6 @@ raise the experiential score.
 - Acceptance rate: no figure found from the journal or LetPub/JournalCompass.
 - LetPub review-time figure: no LetPub page for this journal was retrievable (LetPub title search requires login); JournalCompass, which mirrors LetPub data, reports no LetPub review-time figure for this journal.
 - SciRev review-time figures (first review round duration, immediate-rejection time, total handling time, n of reports): the journal is listed on SciRev (popularity score only); no review statistics were retrievable.
-- APC amount on SAGE's own pages: SAGE states an open-access fee exists (Sage Choice) but publishes no amount for this journal; the only amount (USD 3,650 / GBP 2,676) comes from OpenAlex via JournalCompass.
 - Journal-specific APC waiver/discount policy: none stated beyond SAGE's general Open Access agreements.
 - Currently open special issue with a future deadline: none found as of 2026-12-16. The two 2025–26 calls found are closed; the HICSS-60 special issue is selection-only with no open deadline. Caveat: the SAGE journal homepage (journals.sagepub.com/home/ipo) could not be read in full — it returned only a stub page — so an open special collection listed only there cannot be ruled out.
 - Standalone IOS Press publisher-level AI policy page: none found; IOS Press AI rules appear journal-specific.
@@ -304,3 +298,5 @@ raise the experiential score.
 |------|--------|----|
 | 2026-12-16 | Initial entry — AI-researched (overall signal_quality 2/5; experiential 2/5). Identity, metrics, policies and editorial statements from journal and publisher pages read 2026-12-16; review times honestly blank (no numeric figure published); first-hand report via public log (Frank C. Gahl, 1 submission, desk rejected in 89 days with editorial note). Blanks recorded in AI-Research Notes. | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Revision per Claude review on PR #26: APC rewritten as $3,650 USD / GBP 2,676 so fit_score.py::_extract_listed_apc reads it (source note kept); Autoethnography 0 → *(pending)* (no evidence either way) | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; template instructions removed; Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |

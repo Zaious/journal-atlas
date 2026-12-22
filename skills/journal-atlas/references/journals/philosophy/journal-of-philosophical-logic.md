@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0022-3611 |
 | **ISSN (Online)** | 1573-0433 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.springer.com/philosophy/logic/journal/10992 |
+| **URL** | https://link.springer.com/journal/10992 |
 | **Author / Submission Guidelines** | https://link.springer.com/journal/10992/submission-guidelines ; https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -39,9 +39,9 @@
 | **h-index** | 110 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.22 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 該筆評論(結果為 accepted)評語提及「意見詳細有幫助、處理迅速」,整體評分 5/5,審稿意見難度評 5.0/5.0(非常嚴格)、報告品質 4.0/5.0。樣本數為 1,不足以代表期刊整體。中文學術中介網站(愛發表 ifabiao.com)描述其為「TOP 期刊、過審難度很高」,但未提供具體審稿時間或退稿率數字。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The comment in that SciRev review (outcome accepted) mentions that the feedback was detailed and helpful and handling was fast; overall score 5/5, difficulty of referee comments rated 5.0/5.0 (very strict), report quality 4.0/5.0. The sample size is 1, not enough to represent the journal as a whole. A Chinese academic intermediary site (愛發表 ifabiao.com) describes it as "TOP 期刊、過審難度很高" (a TOP journal that is very hard to get through review), but gives no specific review time or rejection rate figures. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [65/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [65/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(僅 1 筆評論,樣本量極小):首次決定平均 2.9 個月,總處理時間平均 4.3 個月,平均 3.0 輪審查;該單筆評論記載最新一輪耗時 12.6 週。另有 Philosophers' Cocoon 部落格(英文哲學界社群平台,非正式論壇)提及該刊以「revise-and-resubmit 決定僅需 2-3 週」聞名,兩個數字來源不完全一致,並陳但不合併宣稱。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 4.3 months in total (one SciRev report). Detail: SciRev (only 1 review, very small sample): first decision averaged 2.9 months, total handling time averaged 4.3 months, average 3.0 review rounds; that single review records that the latest round took 12.6 weeks. Separately, the Philosophers' Cocoon blog (a community platform for English-language philosophy, not a formal forum) mentions that the journal is known for revise-and-resubmit decisions taking only 2-3 weeks; the two figures' sources do not fully agree; both are given but not merged into one claim. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | JPL 的投稿指南本身沒有期刊專屬 AI 條款,只連結到 Springer 集團通用政策(publisher-level, 非 journal-specific)。該通用政策:LLM 不符合作者資格(無法承擔問責),使用須在 Methods 或適當段落揭露；純粹的 AI 輔助文字潤飾(readability/style)不需揭露,但生成式編輯/自動內容生成需揭露；AI 生成圖像與影片目前一律不允許用於發表。因為是集團政策套用、非期刊自訂細則,寬容度評為中等偏嚴(2/5),permission gate 標記為 conditional(可用但要揭露+圖像/影片硬性禁止)。 |
+| **Summary** | JPL's submission guidelines themselves have no journal-specific AI clause and only link to the Springer group's general policy (publisher-level, not journal-specific). That general policy: an LLM does not qualify for authorship (it cannot bear accountability), and its use must be disclosed in Methods or a suitable section; purely AI-assisted text polishing (readability/style) need not be disclosed, but generative editing/automated content generation must be; AI-generated images and video are currently not allowed for publication at all. Because this is group policy applied here, not detailed rules set by the journal, leniency is rated medium-strict (2/5), and the permission gate is marked conditional (usable, but disclosure required + a hard ban on images/video). |
 | **Source URL** | https://link.springer.com/journal/10992/submission-guidelines ; https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。Springer Nature 集團政策明確表示:作者可以在投稿前(甚至更早)就把原始版本貼到 arXiv 或其他預印本平台/個人網站,不算「重複發表」,不影響審稿。JPL 頁面未見期刊專屬額外限制,適用集團通用政策。
+> AI-research note (not broken down per-stage): Allowed. The Springer Nature group policy states clearly that authors may post the original version on arXiv or another preprint platform/personal website before submission (or even earlier); this does not count as duplicate publication and does not affect review. No additional journal-specific restriction was seen on the JPL page; the group's general policy applies.
 > Source: https://www.springernature.com/gp/researchers/the-researchers-source/open-science-blogpost/four-things-to-know-about-springer-natures-new-preprint-policy/16747974
 
 | Stage | Allowed? | Notes |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2780 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10992/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,190 / EUR 2,590 excl. tax ([source](https://link.springer.com/journal/10992/how-to-publish-with-us), read 2026-12-22); USD 3,290 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -136,7 +136,7 @@
 | Logic, programming, and type systems | 344 |
 | Semantic Web and Ontologies | 183 |
 | Epistemology, Ethics, and Metaphysics | 174 |
-| Philosophy and History of Science | 168 |
+| Philosophy of Biology and Scientific Explanation | 168 |
 | Computability, Logic, AI Algorithms | 152 |
 | Multi-Agent Systems and Negotiation | 132 |
 | Bayesian Modeling and Causal Inference | 90 |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 根據 Aims & Scope(未能取得 2024-2026 實際目錄頁面,Springer 頁面重導向登入牆,故以官方 aims & scope 頁面為準):傳統哲學邏輯全領域(模態、時態、知態、規範邏輯;建構邏輯;相關及次古典邏輯;多值邏輯;條件句邏輯;量子邏輯;決策論、歸納邏輯、信念修正邏輯、形式知識論;非單調邏輯;形式語言哲學;模糊性;真理與有效性理論),以及邏輯延伸應用到電腦科學、AI、認知科學、語言學等新領域與由此引發的哲學議題。未找到近期(2024-2026)具體文章標題清單或現行 CFP,因此「accepts_now」是根據官方 scope 頁面推論,非近期實際發表清單驗證。
+**Current positioning (what the journal accepts now):** According to Aims & Scope (the actual 2024-2026 table of contents pages could not be obtained, as the Springer page redirects to a login wall, so the official aims & scope page is relied on): all areas of traditional philosophical logic (modal, temporal, epistemic and deontic logic; constructive logic; relevance and subclassical logics; many-valued logic; conditional logic; quantum logic; decision theory, inductive logic, belief revision logic, formal epistemology; non-monotonic logic; philosophy of formal languages; vagueness; theories of truth and validity), and extensions of logic into new fields such as computer science, AI, cognitive science and linguistics, with the philosophical questions these raise. No list of specific recent (2024-2026) article titles or current CFP was found, so "accepts_now" is inferred from the official scope page, not verified against a list of actual recent publications.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 技術性符號邏輯論文, 概念/哲學分析論文, 邏輯在電腦科學/AI/認知科學/語言學之應用研究
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** technical symbolic logic papers, conceptual/philosophical analysis papers, applied research on logic in computer science/AI/cognitive science/linguistics
 
 ---
 
@@ -248,3 +248,6 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model. | @Zaious (AI-assisted) |

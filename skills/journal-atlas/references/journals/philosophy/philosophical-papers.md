@@ -22,7 +22,7 @@
 | **ISSN (Online)** | 1996-8523 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/rppa20/current |
-| **Author / Submission Guidelines** | https://www.enago.com/responsible-ai-movement/publisher-ai-guidelines/tandf-ai-guidelines |
+| **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20 |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) |
 | **Editorial Board Location** | *(pending)* |
@@ -42,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 3% (journal page) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [282/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [282/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -69,13 +69,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Initial editor screening, then refereeing by usually two referees (journal-stated); double-blind — third-party (Articlo summary of the author instructions) ([journal](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions); [Articlo](https://www.getarticlo.com/journals/philosophical-papers), read 2026-12-18) |
+| **Type** | Double-blind ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22). Initial editor screening, then usually two referees ([journal page](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: *(pending)*
+> Source: https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20
 
 ### AI Policy
 
@@ -84,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
+| **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22). Publisher-wide (Taylor & Francis): authors must clearly acknowledge any use of generative AI tools within the article ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（出版社層級通用政策，非期刊專屬確認）。T&F 政策：作者可自由分享 Author's Original Manuscript（即 preprint），且即使文章已上傳至 repository 或非同行評審平台（如 figshare、academia.edu）仍可投稿。Accepted Manuscript 可在出版後隨時放上個人網站；Green OA 通常有 embargo 期。
+> AI-research note (not broken down per-stage): Allowed (general publisher-level policy, not confirmed as journal-specific). T&F policy: authors may freely share the Author's Original Manuscript (i.e. preprint), and may still submit even if the article has been uploaded to a repository or a non-peer-reviewed platform (e.g. figshare, academia.edu). The Accepted Manuscript may be posted on a personal website at any time after publication; Green OA usually has an embargo period.
 > Source: https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/oa-green-gold/
 
 | Stage | Allowed? | Notes |
@@ -106,6 +106,7 @@
 | **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions), read 2026-12-18) |
 | **APC (if OA chosen)** | An Article Publishing Charge may be asked if open access is chosen; amount not stated on the journal page; USD 2,950 — third-party (JournalsFinder) ([journal](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions); [JournalsFinder](https://journalsfinder.com/journal/philosophical-papers), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22); no page charges either |
 
 ---
 
@@ -116,7 +117,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | No limit stated for original articles; unsolicited re-readings of 4,000–7,000 words; essays of 6,000–9,000 words as stated in the call for papers for the Essay Prize for Emerging Scholars from Africa ([journal](https://www.tandfonline.com/action/journalInformation?journalCode=rppa20&show=instructions); [call for papers](https://callforpapers.taylorandfrancis.com/special_issues/philosophical-papers-essay-prize-for-emerging-scholars-from-africa/), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | No more than 200 words (100–200 words) — third-party (Articlo summary of the author instructions) ([source](https://www.getarticlo.com/journals/philosophical-papers), read 2026-12-18) |
+| **Abstract limit** | 100 to 200 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rppa20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -125,22 +126,21 @@
 
 ## Subject Density
 
-> Source: OpenAlex per-source topics (spine, CC0, no LLM inference — see docs/ATLAS_V2_DESIGN.md §2 Layer P). Snapshot 2026-07-13.
+> Source: OpenAlex works API, articles and reviews published 2021-2025, counted by primary topic, so each article counts once ([query](https://api.openalex.org/works?filter=primary_location.source.id:S4210209058,type:article%7Creview,is_paratext:false,publication_year:2021-2025&group_by=primary_topic.id), read 2026-12-22). Articles in this period: 52.
 
-### Top Topics
+### Top Topics (2021-2025)
 
-| Topic | Article Count |
-|-------|--------------|
-| Philosophy and Theoretical Science | 203 |
-| Epistemology, Ethics, and Metaphysics | 175 |
-| Philosophical Ethics and Theory | 120 |
-| Political Philosophy and Ethics | 103 |
-| Free Will and Agency | 85 |
-| Philosophy and History of Science | 83 |
-| Diverse Scientific and Economic Studies | 74 |
-| Classical Philosophy and Thought | 68 |
-| Theology and Philosophy of Evil | 61 |
-| Legal case studies and regulations | 52 |
+| Topic | Article Count | Articles 2021–2025 |
+|-------|--------------|--------------|
+| Philosophical Ethics and Theory | 7 | 7 of 52 |
+| Free Will and Agency | 4 | 4 of 52 |
+| African cultural and philosophical studies | 4 | 4 of 52 |
+| Political Philosophy and Ethics | 3 | 3 of 52 |
+| Epistemology, Ethics, and Metaphysics | 3 | 3 of 52 |
+| Wittgensteinian philosophy and applications | 3 | 3 of 52 |
+| Political Theory and Democracy | 3 | 3 of 52 |
+| Logic and Philosophy of Science | 3 | 3 of 52 |
+| Philosophy and Theoretical Science | 2 | 2 of 52 |
 
 ### Orientation
 
@@ -252,3 +252,6 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit (third-party), open access model, APC, time to first decision, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Review type now cited from the journal or publisher page; abstract limit now cited from the journal's own page; recorded that there is no submission fee; the journal's request for an AI statement added. | @Zaious (AI-assisted) |

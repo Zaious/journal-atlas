@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (the journal pages show "Publishing model: Hybrid" and an Open Choice section); the home page counts 305 open access articles (https://link.springer.com/journal/11423), retrieved 2026-11-23 |
-| **APC (if OA chosen)** | GBP 2590, USD 3590 or EUR 2890, subject to VAT or local taxes, per the journal's how-to-publish page (https://link.springer.com/journal/11423/how-to-publish-with-us), retrieved 2026-11-23; the price is set from the acceptance date. The local spine snapshot lists USD 3090, which differs from this page and is not used |
+| **APC (if OA chosen)** | GBP 2590, USD 3590 or EUR 2890, subject to VAT or local taxes, per the journal's how-to-publish page (https://link.springer.com/journal/11423/how-to-publish-with-us), retrieved 2026-11-23; the price is set from the acceptance date. The local spine snapshot lists USD 3090, which differs from this page and is not used; USD 3,790 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | Blank. The guidelines page says institutional agreements may apply; no list read |
 
 ---
@@ -362,3 +362,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Publisher's 2027 open access price added. | @Zaious (AI-assisted) |

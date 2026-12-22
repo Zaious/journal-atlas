@@ -26,7 +26,7 @@
 | **ISSN (Online)** | 2514-9946 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/past-title/journal-of-mental-science/all-issues/4F51B1E4B3F81774A5D21EE614CDFD45 |
-| **Author / Submission Guidelines** | *(pending)* |
+| **Author / Submission Guidelines** | https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -72,7 +72,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Single anonymous (rule of the successor, The British Journal of Psychiatry) ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/peer-review-information/review-process), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -87,8 +87,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal of Mental Science (ISSN 0368-315X) is a defunct historical journal title, published 1858-1962; it is not an active submission venue and has no current AI-use policy. |
-| **Source URL** | *(pending)* |
+| **Summary** | AI and LLM tools may not be listed as an author on any work published by Cambridge; authors are accountable for any use of AI, which must not replace human critical thinking, judgement and oversight (rules of the successor, The British Journal of Psychiatry) ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/journal-policies/publishing-ethics), read 2026-12-22) |
+| **Source URL** | https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/journal-policies/publishing-ethics |
 
 ### Preprint Policy
 
@@ -97,7 +97,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Under the Cambridge University Press preprint policy ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22) | Rule of the successor title |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -106,8 +106,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/fees-and-pricing), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 5,070 / GBP 3,145 excl. tax if open access is chosen ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/fees-and-pricing), read 2026-12-22); printed colour figures cost USD 320 / GBP 200 (prices of the successor, The British Journal of Psychiatry) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -117,9 +117,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Papers: 3,000 to 4,000 words, excluding references, tables and figure legends; reviews 6,000 words (rules of the successor, The British Journal of Psychiatry) ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Structured, up to 250-300 words (rules of the successor, The British Journal of Psychiatry) ([source](https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/information/author-instructions/preparing-your-materials), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -242,3 +242,5 @@
 | 2026-07-30 | Flagged as ceased: OpenAlex shows 0 publication(s) in the last 5 years (last active 1962). Entry retained for historical/fallback context but marked not-a-live-target; see scripts/spine/detect_defunct.py. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-18 | Status (renamed 1963) recorded from Cambridge Core pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 5,070; open access model filled; abstract limit filled; peer review type filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

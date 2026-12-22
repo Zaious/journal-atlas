@@ -4,10 +4,12 @@
 
 # Transactions of the Digital Games Research Association
 
-> **Last verified**: 2026-12-15
+> **Last verified**: 2026-12-22
 > **Maintainer**: @Zaious
 > **Venue type**: Journal
 > **Evidence basis**: Sourced under the written rule (SEED_DATA_QUALITY.md): deeper per-journal research by an AI model, directed by the maintainer, 2026-11-23; overall signal_quality **2/5**. Claims cite source URLs or counts; blanks are recorded with reasons. Independent spot-check on 2026-11-23: 6 of 6 sampled pairs supported; a wrongly 'needs real-browser read' archive page was read and used afterwards. No first-hand human reports; not human-verified.
+
+> **Publication status:** Not open to submissions — the journal takes no unsolicited papers, only papers that answer a specific call ([source](https://todigra.org/index.php/todigra/about/submissions), read 2026-12-22).
 
 ---
 
@@ -40,7 +42,7 @@
 | **5-Year IF** | Not stated (JCR is paywalled) | |
 | **h-index** | 21 (OpenAlex, all years) | 2026-12-15 |
 | **CiteScore** | Not stated (Scopus, not read) | |
-| **Acceptance Rate** | Blank. No source: not on the pages read; no SciRev page exists (https://scirev.org/journal/transactions-of-the-digital-games-research-association/ returned HTTP 404, 2026-11-23) | 2026-11-23 |
+| **Acceptance Rate** | Blank. No source: not on the pages read; no SciRev page exists (HTTP 404, 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Blank. No source | 2026-11-23 |
 | **Quartile (by field)** | Not stated (SJR quartile not read) | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 0.90 (OpenAlex; proxy, not JCR) | 2026-12-15 |
@@ -129,27 +131,27 @@
 
 ## Subject Density
 
-> There is no OpenAlex scaffold for this entry. The table below counts keyword themes in Crossref title-plus-abstract text (regexes G17 to G22 in AI-Research Notes), not OpenAlex topics; one record can carry several themes.
+> There is no OpenAlex scaffold for this entry. The table below counts keyword themes in Crossref title-plus-abstract text (search patterns in AI-Research Notes), not OpenAlex topics; one record can carry several themes.
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count |
 |-------|--------------|
-| Design, designers or mechanics (G20) | 12 |
-| Players or player experience (G19) | 10 |
-| Learning, education, gamification (G17) | 5 |
-| Gender, women, sexuality (G11) | 3 |
-| History, archives, preservation, nostalgia (G22) | 3 |
+| Design, designers or mechanics | 12 |
+| Players or player experience | 10 |
+| Learning, education, gamification | 5 |
+| Gender, women, sexuality | 3 |
+| History, archives, preservation, nostalgia | 3 |
 
 ### Orientation
 
-> Counts below are word-boundary regex matches (case-insensitive) over title plus abstract of Crossref journal-article records dated 2021-11-23 to 2026-11-23: 42 records, 42 with an abstract (100%). Denominator for shares: 42, a small sample. Regexes are G1 to G22 in AI-Research Notes. Retrieved 2026-11-23.
+> Counts below are word-boundary regex matches (case-insensitive) over title plus abstract of Crossref journal-article records dated 2021-11-23 to 2026-11-23: 42 records, 42 with an abstract (100%). Denominator for shares: 42, a small sample. The search patterns are in AI-Research Notes. Retrieved 2026-11-23.
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | Mostly neither named: quantitative or statistical wording 0 of 42 (G1); interview or qualitative wording 4 (9.5%, G3); theoretical or conceptual wording 1 (2.4%, G6); close reading, textual or discourse wording 4 (9.5%, G9). The home page describes "research on and practice in all aspects of games" (https://todigra.org/index.php/todigra/index) |
-| **Quantitative vs. Qualitative** | Qualitative wording only: G3 4 (9.5%) and ethnography wording G4 2 (4.8%) against 0 for quantitative or experiment wording (G1, G2); with 42 records these are small numbers |
-| **Cross-disciplinary openness** | The home page calls the journal "multidisciplinary"; design or mechanics wording 12 of 42 (28.6%, G20), player wording 10 (23.8%, G19). Two of the eight most-cited window records have Spanish-language titles, with 3 and 2 Crossref citations (https://doi.org/10.26503/todigra.v6i2.140 and https://doi.org/10.26503/todigra.v6i2.138), a thin base |
+| **Empirical vs. Theoretical** | Mostly neither named: quantitative or statistical wording 0 of 42; interview or qualitative wording 4 (9.5%); theoretical or conceptual wording 1 (2.4%); close reading, textual or discourse wording 4 (9.5%). The home page describes "research on and practice in all aspects of games" (https://todigra.org/index.php/todigra/index) |
+| **Quantitative vs. Qualitative** | Qualitative wording only: interview or qualitative wording 4 (9.5%) and ethnography wording 2 (4.8%) against 0 for quantitative or experiment wording; with 42 records these are small numbers |
+| **Cross-disciplinary openness** | The home page calls the journal "multidisciplinary"; design or mechanics wording 12 of 42 (28.6%), player wording 10 (23.8%). Two of the eight most-cited window records have Spanish-language titles, with 3 and 2 Crossref citations (https://doi.org/10.26503/todigra.v6i2.140 and https://doi.org/10.26503/todigra.v6i2.138), a thin base |
 
 ---
 
@@ -163,32 +165,32 @@
 |-----------|------------|
 | **Cross-cultural friendliness** | Author countries were not counted: Crossref records carry no country field and OpenAlex was not used. The current issue is a Chinese DiGRA special issue whose editorial covers Chinese game research (https://todigra.org/index.php/todigra/article/view/3167), and two of the eight most-cited window records have Spanish titles (https://doi.org/10.26503/todigra.v6i2.140) |
 | **Editorial-board geography** | 4 entries on https://todigra.org/index.php/todigra/about/editorialTeam (read live 2026-11-23): Editor-in-Chief at the Rochester Institute of Technology, United States; Documentalist at the University of Vic, which the page gives without a country; Copyeditor and Webmaster with no affiliation printed (1+1+2 = 4). No reviewer or section-editor list is on the page |
-| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 0 of 42 abstract-records (G12); the Chinese DiGRA special issue and Spanish-language items (above) are the only signals, and no editorial statement on the topic was read |
-| **Diversity topic receptiveness** | Gender, women or sexuality wording 3 of 42 (7.1%, G11); race or ethnicity wording 0 (G12). One of the eight most-cited window records is "Orientations in Queer Game Studies" (3 citations, https://doi.org/10.26503/todigra.v6i3.2174) |
+| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 0 of 42 abstract-records; the Chinese DiGRA special issue and Spanish-language items (above) are the only signals, and no editorial statement on the topic was read |
+| **Diversity topic receptiveness** | Gender, women or sexuality wording 3 of 42 (7.1%); race or ethnicity wording 0. One of the eight most-cited window records is "Orientations in Queer Game Studies" (3 citations, https://doi.org/10.26503/todigra.v6i3.2174) |
 | **Dominant theoretical tradition** | No single school. Most-cited window records in Crossref have low counts (citation counts as of 2026-11-23): Embracing Global and Local (4; https://doi.org/10.26503/todigra.v7i1.2183), Endure, Join Them, or Leave? (4; https://doi.org/10.26503/todigra.v6i3.2178), The Fictional Incompleteness of Digital Gameworlds (3; https://doi.org/10.26503/todigra.v6i1.130), Orientations in Queer Game Studies (3; https://doi.org/10.26503/todigra.v6i3.2174). The journal states no political position on the pages read |
 
 ### Framing Requirements
 
 - **Mandatory framing?** Yes, as a submission rule: the journal "does not currently accept unsolicited submissions" and submissions "must be directed towards a specific call for paper and conform to the specific focus of that call" (https://todigra.org/index.php/todigra/information/authors, read live 2026-11-23).
-- **What kind of engagement?** Scope is "research on and practice in all aspects of games" (https://todigra.org/index.php/todigra/index); 12 of 42 abstract-records (28.6%) carry design or mechanics wording (G20).
+- **What kind of engagement?** Scope is "research on and practice in all aspects of games" (https://todigra.org/index.php/todigra/index); 12 of 42 abstract-records (28.6%) carry design or mechanics wording.
 - **Article type and length**: no types or limits on the pages read (see Format).
 - **Special-issue framing seen**: the current issue is the Chinese DiGRA Special Issue (Vol. 7 No. 3, 2026-11-06, https://todigra.org/index.php/todigra/index); no open call for papers was found on the pages read.
 - **Consequences of ignoring it**: the checklist says submissions "may be returned" to authors who do not meet it (https://todigra.org/index.php/todigra/about/submissions).
 
 ### Methodological Preferences
 
-> Counts: regex matches over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23; 42 of 42 records have an abstract; shares use 42 as the denominator. With so few records one article moves a share by 2.4 points. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in abstracts, not how a reviewer would judge it. Regexes are G1 to G9 in AI-Research Notes.
+> Counts: regex matches over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23; 42 of 42 records have an abstract; shares use 42 as the denominator. With so few records one article moves a share by 2.4 points. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in abstracts, not how a reviewer would judge it. The search patterns are in AI-Research Notes.
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 0 | Quantitative, survey or statistical wording 0 of 42 (G1); experiment or user-study wording 0 (G2) |
-| Qualitative interviews | 3 | Interview, focus-group, thematic, grounded-theory or "qualitative" wording 4 of 42 (9.5%, G3) |
-| Autoethnography | 0 | 0 of 42 (G5) |
-| Theoretical / Conceptual | 2 | Theoretical, conceptual, philosophical or ontological wording 1 of 42 (2.4%, G6) |
-| Mixed methods | 0 | 0 of 42 (G7) |
-| Meta-analysis | 2 | Review, scoping or meta-analysis wording 1 of 42 (2.4%, G8) |
-| Ethnography (added row) | 2 | Ethnography, participant observation or fieldwork wording 2 of 42 (4.8%, G4) |
-| Textual, discourse and content analysis (added row) | 3 | Close reading, textual, discourse, content or rhetorical analysis wording 4 of 42 (9.5%, G9) |
+| Quantitative experimental | 0 | Quantitative, survey or statistical wording 0 of 42; experiment or user-study wording 0 |
+| Qualitative interviews | 3 | Interview, focus-group, thematic, grounded-theory or "qualitative" wording 4 of 42 (9.5%) |
+| Autoethnography | 0 | 0 of 42 |
+| Theoretical / Conceptual | 2 | Theoretical, conceptual, philosophical or ontological wording 1 of 42 (2.4%) |
+| Mixed methods | 0 | 0 of 42 |
+| Meta-analysis | 2 | Review, scoping or meta-analysis wording 1 of 42 (2.4%) |
+| Ethnography (added row) | 2 | Ethnography, participant observation or fieldwork wording 2 of 42 (4.8%) |
+| Textual, discourse and content analysis (added row) | 3 | Close reading, textual, discourse, content or rhetorical analysis wording 4 of 42 (9.5%) |
 
 ### Voice & Style
 
@@ -209,8 +211,8 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Dominant tradition** | The team page lists 4 roles: Editor-in-Chief, Copyeditor, Webmaster and Documentalist (1+1+1+1 = 4); no reviewers, no associate editors and no discipline labels | https://todigra.org/index.php/todigra/about/editorialTeam |
 | **Reviewer list size** | Blank. No public reviewer list was found on the pages read | https://todigra.org/index.php/todigra/about/editorialTeam |
 | **Review model** | Blank beyond "refereed" on the home page; no anonymisation rule found | https://todigra.org/index.php/todigra/index |
-| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23) | https://scirev.org/journal/transactions-of-the-digital-games-research-association/ |
-| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; quantitative or experiment wording appears in 0 of 42 records (G1, G2), which reflects what was published, not how review works | Crossref counts, see Methodological Preferences |
+| **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23) | scirev.org |
+| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; quantitative or experiment wording appears in 0 of 42 records, which reflects what was published, not how review works | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | The Editor-in-Chief is at the Rochester Institute of Technology (United States) and the Documentalist at the University of Vic; the journal belongs to DiGRA | https://todigra.org/index.php/todigra/about/editorialTeam |
 
 ### Sensitive Topics
@@ -219,12 +221,12 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Gender, women, sexuality | Present | G11 3 of 42 (7.1%); a queer game studies article is among the most cited (https://doi.org/10.26503/todigra.v6i3.2174) |
-| Violence, toxicity, harassment | Rare | G13 1 of 42 (2.4%) |
-| Politics, ideology, labour | Rare | G14 1 (2.4%) |
-| Race, ethnicity, colonialism | Rare | G12 0 of 42 |
-| Esports and streaming | Rare | G16 1 (2.4%) |
-| History and preservation | Present | G22 3 (7.1%) |
+| Gender, women, sexuality | Present | 3 of 42 (7.1%); a queer game studies article is among the most cited (https://doi.org/10.26503/todigra.v6i3.2174) |
+| Violence, toxicity, harassment | Rare | 1 of 42 (2.4%) |
+| Politics, ideology, labour | Rare | 1 (2.4%) |
+| Race, ethnicity, colonialism | Rare | 0 of 42 |
+| Esports and streaming | Rare | 1 (2.4%) |
+| History and preservation | Present | 3 (7.1%) |
 
 ### Practical Concerns
 
@@ -326,3 +328,5 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (issue archive read and issue list added; non-English claim softened to two low-cited records) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 of 6 sampled pairs supported; a wrongly 'needs real-browser read' archive page was read and used afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: internal codes of the search patterns removed; banner added: closed to unsolicited submissions. | @Zaious (AI-assisted) |
+| 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |

@@ -21,8 +21,8 @@
 | **ISSN (Print)** | 0960-8788 |
 | **ISSN (Online)** | 1469-3526 |
 | **Founded** | *(pending)* |
-| **URL** | http://www.tandfonline.com/rbjh |
-| **Author / Submission Guidelines** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **URL** | https://www.tandfonline.com/journals/rbjh20 |
+| **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20 |
 | **Society / Association** | *(pending)* |
 | **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22) |
 | **Editorial Board Location** | *(pending)* |
@@ -40,9 +40,9 @@
 | **h-index** | 57 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.86 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | APA Journal Surveys 彙整數據顯示整體接受率約 7–8%。另外 Daily Nous 2024年'Notably Good Experiences with Philosophy Journals'一文的讀者留言(第一手作者經驗)指出該刊'幾乎不 desk reject，且審稿仍能保持效率'，並提到編輯部會'溫和但非常堅持地'提醒逾期(約10週)未交報告的審稿人；該留言作者表示對此刊'只有過好的經驗'。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | APA Journal Surveys compiled data show an overall acceptance rate of about 7–8%. In addition, a reader comment (first-hand author experience) on the Daily Nous 2024 article 'Notably Good Experiences with Philosophy Journals' says this journal it hardly ever desk rejects, and review still stays efficient, and mentions that the editorial office gently but very persistently reminds reviewers whose reports are overdue (about 10 weeks); the commenter says they have had only good experiences with this journal. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [26/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [26/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -50,7 +50,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 約 1.7 個月(50餘天)到初審決定，約2個月(60餘天)到最終決定，95%以上初審決定於3個月內完成 — 來源為 APA Journal Surveys(作者自填問卷彙整,2014年調查)，非本次查詢時點的即時資料，僅供參考。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 2 months to a final decision (2014 survey). Detail: About 1.7 months (50-odd days) to initial decision, about 2 months (60-odd days) to final decision, over 95% of initial decisions completed within 3 months; source is APA Journal Surveys (compiled author-completed questionnaires, 2014 survey), not live data as of this query, for reference only. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -69,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 雙向匿名審稿(double-anonymized/double-blind)，初審由編輯篩選，通過後送兩位以上審稿人，需至少兩份正面報告才能刊登 |
+| **Type** | Double anonymous, by one independent expert, after a first check by the editor ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22). An earlier version of this entry said two or more reviewers and two positive reports; the page read now does not |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -84,12 +84,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 未能直接抓取本刊專屬 Instructions for Authors 頁(403)，故此為 Taylor & Francis 集團通用 AI 政策，推定適用於本刊(T&F newsroom 聲明適用旗下所有期刊，個別期刊如有更嚴格規定需查該刊 Instructions for Authors)。政策要點：允許生成式 AI 用於語言潤飾、文獻分類、輔助程式撰寫、LLM 增強型文獻檢索等輔助性用途；禁止列 AI 為作者；要求在 Methods 或 Acknowledgments 揭露使用的工具全名、用途與原因；作者對內容原創性與正確性負全責。未見本刊有更嚴格的加註規定。 |
+| **Summary** | The journal's instructions ask for a statement on whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22). The journal-specific Instructions for Authors page could not be fetched directly (403), so this is the Taylor & Francis group generic AI policy, presumed to apply to this journal (the T&F newsroom states it applies to all its journals; for any stricter rules at individual journals, that journal's Instructions for Authors must be checked). Policy points: generative AI is allowed for supporting uses such as language polishing, literature classification, programming assistance and LLM-enhanced literature search; listing AI as an author is prohibited; the full name of the tool used, its purpose and the reason must be disclosed in Methods or Acknowledgments; authors bear full responsibility for the originality and correctness of the content. No stricter additional rule for this journal was seen. |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 適用 Taylor & Francis 通用 Green OA 政策：作者可隨時公開已提交版本(preprint)，已接受版本(AAM)需等待出版商規定的禁運期(embargo)後才可自存於機構典藏或個人網站；本刊專屬 embargo 天數未能直接確認(SHERPA/RoMEO 該刊頁面回傳 403，未能查證)。
+> AI-research note (not broken down per-stage): Taylor & Francis's generic Green OA policy applies: authors may make the submitted version (preprint) public at any time; the accepted version (AAM) may be self-archived in an institutional repository or personal website only after the publisher's embargo period; the journal-specific number of embargo days could not be confirmed directly (the SHERPA/RoMEO page for this journal returned 403, so it could not be verified).
 > Source: https://authorservices.taylorandfrancis.com/choose-open/publishing-open-access/zero-embargo-green-open-access/
 
 | Stage | Allowed? | Notes |
@@ -106,6 +106,7 @@
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22); no page charges either |
 
 ---
 
@@ -114,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Research articles at most 10,000 words, including references, footnotes and endnotes ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 200 words, unstructured ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rbjh20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -136,10 +137,10 @@
 | Philosophical Ethics and Theory | 343 |
 | Seventeenth-Century Political and Philosophical Thought | 264 |
 | Medieval and Classical Philosophy | 196 |
-| Philosophy, Science, and History | 179 |
+| Logic and Philosophy of Science | 179 |
 | Philosophy and Theoretical Science | 178 |
 | History of Science and Medicine | 135 |
-| Philosophy and History of Science | 90 |
+| Philosophy of Biology and Scientific Explanation | 90 |
 | Political Philosophy and Ethics | 89 |
 
 ### Orientation
@@ -150,9 +151,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以西方哲學史為主(古代至二十世紀末)，鼓勵探討與非西方傳統之關聯的比較哲學史稿件；近期(2026)有主題特刊'Economy and Philosophy in the Long Nineteenth Century'(Vol 34, No 3, 2026)，顯示該刊亦歡迎跨學科(哲學史×經濟思想史)專題徵稿。
+**Current positioning (what the journal accepts now):** Mainly history of Western philosophy (antiquity to the end of the twentieth century), encouraging comparative history of philosophy manuscripts that explore connections with non-Western traditions; recently (2026) there is a themed special issue 'Economy and Philosophy in the Long Nineteenth Century' (Vol 34, No 3, 2026), showing that the journal also welcomes interdisciplinary (history of philosophy × history of economic thought) themed calls.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 文本詮釋與思想史研究(intellectual history / history of ideas), 比較哲學史(西方與非西方傳統之關聯), 針對邊緣化人物與傳統的挖掘性研究, 跨學科主題特刊(如經濟史×哲學史)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** textual interpretation and intellectual history / history of ideas, comparative history of philosophy (connections between Western and non-Western traditions), recovery research on marginalised figures and traditions, interdisciplinary themed special issues (e.g. economic history × history of philosophy)
 
 ---
 
@@ -168,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 需以歷史脈絡(historical context)與哲學論證敏感度並重的方式處理過去哲學家文本；偏好對被忽視的次要人物、影響與關係的研究，而非泛論式的當代哲學論文。
+- **Framing requirement noted by AI research:** Texts of past philosophers need to be handled with equal weight on historical context and sensitivity to philosophical argument; research on neglected minor figures, influences and relationships is preferred over generalising contemporary philosophy papers.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -181,7 +182,7 @@
 
 ### Reviewer Pool Characteristics
 
-僅有單一則 Daily Nous 讀者留言可作為第一手佐證，指出編輯部對審稿進度控管積極、跟催審稿人態度堅持但有禮；樣本量僅一則留言，不足以概括整體審稿人文化，故此描述應視為個案而非普遍結論。
+Only a single Daily Nous reader comment is available as first-hand support, noting that the editorial office actively controls review progress and follows up with reviewers persistently but politely; the sample is only one comment, not enough to summarise the overall reviewer culture, so this description should be treated as an individual case rather than a general conclusion.
 
 ### Sensitive Topics
 
@@ -250,3 +251,6 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Word limit added; abstract limit added; recorded that there is no submission fee; number of reviewers corrected to the journal's own page; the journal's request for an AI statement added. | @Zaious (AI-assisted) |

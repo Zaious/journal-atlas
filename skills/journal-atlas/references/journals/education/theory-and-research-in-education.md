@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Subscription journal with an optional open-access route (Sage Choice); the live key-information box says 'Access: Subscription' and the live guidelines say 'Optional open access publishing is available for a fee via the Sage Choice program' (https://journals.sagepub.com/author-instructions/TRE, read in a real browser on 2026-11-24). The home-page copy of 2025-06-20 labels some recent articles 'Open Access' and others 'Restricted access' (https://journals.sagepub.com/home/tre) |
-| **APC (if OA chosen)** | Blank. The live guidelines say there are no fees payable to submit or publish, that open access is for a fee via Sage Choice, and that open-access fees do not cover page or colour charges; no amount is given (https://journals.sagepub.com/author-instructions/TRE, read in a real browser on 2026-11-24). The spine row has no APC |
+| **Model** | Hybrid: subscription journal with an optional open-access route (Sage Choice); the live key-information box says 'Access: Subscription' and the live guidelines say 'Optional open access publishing is available for a fee via the Sage Choice program' (https://journals.sagepub.com/author-instructions/TRE, read in a real browser on 2026-11-24). The home-page copy of 2025-06-20 labels some recent articles 'Open Access' and others 'Restricted access' (https://journals.sagepub.com/home/tre) |
+| **APC (if OA chosen)** | USD 3,910 ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22). No fee to submit or publish on the subscription route |
 | **Read & Publish agreements** | Blank. The guidelines say institutional agreements may discount or waive the fee, decided by the corresponding author's affiliation at acceptance; no list read |
 
 ---
@@ -234,7 +234,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Data transparency requirement** | Data sharing is encouraged, not required: subject to ethical and legal considerations authors are encouraged to share data in a relevant public repository, include a data availability statement, or use it to say why data cannot be shared (live guidelines, https://journals.sagepub.com/author-instructions/TRE, read in a real browser on 2026-11-24) |
 | **OPSEC compatibility** | Double-anonymised: the manuscript must be fully anonymised, with identifying information moved to a separate title page and no author names in file names or headers (guidelines URL above). The preprint rule is contradictory on the same page (see Preprint Policy), so check with the editor before posting a preprint |
 | **AI use** | Chatbots cannot be authors; generative-AI use is disclosed, assistive language tools need not be (https://us.sagepub.com/en-us/nam/chatgpt-and-generative-ai, Wayback copy of 2024-12-13) |
-| **Open access and cost** | No fee to submit or publish; open access optional for a fee, amount not read (https://journals.sagepub.com/author-instructions/TRE, Wayback copy of 2025-06-12). Accepted manuscripts may be shared by the author at any time after acceptance (https://us.sagepub.com/en-us/nam/journal-author-archiving-policies-and-re-use, Wayback copy of 2025-07-06) |
+| **Open access and cost** | No fee to submit or publish; open access optional for USD 3,910 (see Open Access; https://journals.sagepub.com/author-instructions/TRE, Wayback copy of 2025-06-12). Accepted manuscripts may be shared by the author at any time after acceptance (https://us.sagepub.com/en-us/nam/journal-author-archiving-policies-and-re-use, Wayback copy of 2025-07-06) |
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
@@ -260,7 +260,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 **Fields deliberately left blank, and why:**
 - Desk rejection rate, reviewer culture, reviewer competence variance, quantitative bias: no first-hand or publisher source; SciRev shows no reviews. The year behind the metrics page's acceptance rate and median days is not printed.
-- Word limit (none stated in the live text), negotiability, reference limit, APC amount, named special issues: not stated on the pages read.
+- Word limit (none stated in the live text), negotiability, reference limit, named special issues: not stated on the pages read.
 - Preprint stage rows: the guidelines contradict themselves; no stage is recorded as settled.
 - OpenAlex ID, i10-index: OpenAlex over its daily budget on 2026-11-23; no estimate given. OpenAlex topics: retrieved on 2026-11-25 (see Subject Density).
 - Impact factor, quartile: paywalled, not stated by policy.
@@ -292,7 +292,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 ### Soft Tax
 
 - **Time**: the journal's metrics page prints medians of 34 days to first decision, 148 days for 'peer review' and 254 days from submission to acceptance, with no year and no definition of the 148-day interval (Review Cycle Time); the journal says two independent reviews are needed before a revise or accept decision (Peer Review), and the page gives a 5.0% acceptance rate (Metrics).
-- **Open access cost**: open access is for a fee whose amount was not read (Open Access); accepted manuscripts can be shared by the author after acceptance (Preprint Policy).
+- **Open access cost**: open access costs USD 3,910 (Open Access); accepted manuscripts can be shared by the author after acceptance (Preprint Policy).
 - **Preprint ambiguity**: the journal's own guidelines contradict each other on preprints (Preprint Policy), so authors would need to ask the editor first.
 
 ### Best Suited For
@@ -331,3 +331,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-23 | Corrections after Chrome verification (word-limit row: the page mentions 'words' three times, none a manuscript limit; core claim of no manuscript word limit kept) | @Zaious |
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index) | @bot |
+| 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row; the old price replaced where the entry repeats it; "amount not read" replaced by the price in the summary lines. | @Zaious (AI-assisted) |

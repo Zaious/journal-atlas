@@ -15,15 +15,15 @@
 
 | Field | Value |
 |-------|-------|
-| **Abbreviation** | *(fill manually)* |
+| **Abbreviation** | *(pending)* |
 | **Venue type** | Journal |
 | **Publisher** | SAGE Publishing |
 | **ISSN (Print)** | 0890-2070 |
 | **ISSN (Online)** | 1099-0984 |
-| **Founded** | *(fill manually — not in OpenAlex)* |
+| **Founded** | *(pending)* |
 | **URL** | https://journals.sagepub.com/home/erp |
-| **Author Guidelines** | *(fill manually)* |
-| **Society / Association** | *(fill manually if applicable)* |
+| **Author Guidelines** | https://journals.sagepub.com/author-instructions/erp |
+| **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S13823553 |
 
@@ -35,13 +35,13 @@
 
 | Metric | Value | Date |
 |--------|-------|------|
-| **Impact Factor** | *(JCR — fill manually if available)* | |
-| **5-Year IF** | *(JCR — fill manually if available)* | |
+| **Impact Factor** | *(pending)* | |
+| **5-Year IF** | *(pending)* | |
 | **h-index** | 175 | 2026-12-15 |
-| **CiteScore** | *(Scopus — fill manually if available)* | |
+| **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 18.0% (previous calendar year) ([source](https://journals.sagepub.com/metrics/erp), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | ~55% (journal self-report via WebSearch summary of publisher "For Authors" page; original page blocked by 402 paywall, not independently verified — see Soft Metadata > AI-Research Notes) | 2026-07-13 (AI-research pass) |
-| **Quartile (by field)** | *(SCImago — fill manually)* | |
+| **Quartile (by field)** | *(pending)* | |
 | **2-yr Mean Citedness (OpenAlex IF proxy)** | 6.91 | 2026-12-15 |
 | **i10-index** | 1253 | 2026-12-15 |
 | **Total Works** | 1750 | 2026-12-15 |
@@ -53,15 +53,15 @@
 | **Time to first decision** | 10 days (median, submission to first decision, previous 12 months); a 2018 editorial gave a mean of around 20 days ([SAGE metrics](https://journals.sagepub.com/metrics/erp); [2018 editorial](https://eapp.org/wp-content/uploads/2018/05/eapp_editorial_2018.pdf), read 2026-12-18) | |
 | **Time to first review** | ~44–64 days (Chinese journal-aggregator sites, e.g. fabiao.com); SciRev (n=1 review): ~1.4 months (~6 weeks) for first review round | Small sample / secondary sources — low confidence, see Soft Metadata > AI-Research Notes |
 | **Time to acceptance (total)** | ~54–82 days (Chinese journal-aggregator sites); SciRev (n=1 review): ~1.5 months total handling time to accepted manuscripts | Small sample / secondary sources — low confidence, see Soft Metadata > AI-Research Notes |
-| **Time to publication (after acceptance)** | *(fill manually)* | |
+| **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
 
 | Aspect | Detail |
 |--------|--------|
-| **Schedule** | *(fill manually)* |
-| **Articles per year (approx.)** | 388 *(based on total works / 5 — verify)* |
-| **Special issues?** | *(fill manually)* |
+| **Schedule** | *(pending)* |
+| **Articles per year (approx.)** | 55 (OpenAlex, mean 2021-2025, read 2026-12-22) |
+| **Special issues?** | *(pending)* |
 
 ---
 
@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymized: the reviewers' and authors' names are withheld from each other; the page's key-information box says "All identities visible" (conflict on the page) ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18) |
+| **Type** | Anonymized: the reviewers' and authors' names are withheld from each other; the page's key-information box says "All identities visible" (conflict on the page) ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18). Authors may choose transparent review: reviews, responses and decision letters are published with the article ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — SAGE has cascade for some title families)* |
 | **Reviewer reports published?** | No (per SAGE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -81,7 +81,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Has journal-specific AI policy?** | No (follows SAGE publisher default) |
-| **Explicit permission gate?** | No — disclosure-based (conditional：揭露為強制義務，但非「需先取得許可」的許可制；SAGE 明文表示僅因已揭露之 AI 使用不會導致拒稿) |
+| **Explicit permission gate?** | No — disclosure-based (conditional: disclosure is a mandatory obligation, but it is not a permission system that requires "obtaining permission first"; SAGE states explicitly that disclosed AI use alone will not lead to rejection) |
 | **Leniency (1-5)** | 4 |
 | **Summary** | Publisher-wide (SAGE): AI cannot be an author; AI uses that materially influence the work should be disclosed on the title page and in the main manuscript; minor language or formatting help does not normally need disclosure ([source](https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy), read 2026-12-18) |
 | **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (PsyArXiv / SSRN / SocArXiv permitted) | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/erp), read 2026-12-22) | |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 0 (no embargo — SAGE default) months |
 | Version of Record | Restricted unless SAGE Choice OA paid | |
@@ -98,8 +98,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: charged only for open access articles — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/european-journal-of-personality-08902070.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,900 — third-party (OpenAlex figure via JournalCompass) ([source](https://journalcompass.com/en/journals/european-journal-of-personality-08902070.html), read 2026-12-18) |
-| **Read & Publish agreements** | *(fill manually)* |
+| **APC (if OA chosen)** | USD 4,170 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/erp), read 2026-12-22) |
+| **Read & Publish agreements** | *(pending)* |
 
 ---
 
@@ -107,13 +108,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(fill manually)* |
+| **Article types accepted** | *(pending)* |
 | **Word limit** | Regular empirical articles not more than 10,000 words; multi-study articles, theoretical articles and meta-analyses not more than 12,500 words; replications not more than 5,000 words ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18) |
-| **Word limit negotiability** | *(fill manually)* |
+| **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Up to 200 words ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18) |
-| **Reference limit** | *(fill manually)* |
-| **Supplementary material** | *(fill manually)* |
-| **Figure/Table limits** | *(fill manually)* |
+| **Reference limit** | *(pending)* |
+| **Supplementary material** | *(pending)* |
+| **Figure/Table limits** | *(pending)* |
 
 ---
 
@@ -121,7 +122,9 @@
 
 > Based on OpenAlex topic analysis. Retrieved 2026-05-16.
 
-### Top Topics (last 5 years)
+> The counts cover all years OpenAlex holds, not recent years, and one article can count under several topics.
+
+### Top Topics (all years)
 
 | Topic | Article Count |
 |-------|--------------|
@@ -140,9 +143,9 @@
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | *(fill manually based on browsing recent issues)* |
-| **Quantitative vs. Qualitative** | *(fill manually)* |
-| **Cross-disciplinary openness** | *(fill manually)* |
+| **Empirical vs. Theoretical** | *(pending)* |
+| **Quantitative vs. Qualitative** | *(pending)* |
+| **Cross-disciplinary openness** | *(pending)* |
 
 ---
 
@@ -267,3 +270,6 @@
 | 2026-05-17 | Soft Metadata filled at Tier 2 — adapted from SAGE/EAPP publisher + European personality psychology editorial culture domain knowledge | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule sourced; submission fee added; optional transparent review added. | @Zaious (AI-assisted) |

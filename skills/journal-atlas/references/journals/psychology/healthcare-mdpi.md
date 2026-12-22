@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 2227-9032 |
 | **ISSN (Online)** | *(pending)* |
 | **Founded** | *(pending)* |
-| **URL** | http://www.mdpi.com/journal/healthcare |
+| **URL** | https://www.mdpi.com/journal/healthcare |
 | **Author / Submission Guidelines** | https://www.mdpi.com/about/announcements/5687 |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | First-hand Chinese forum accounts (fabiaoji.com aggregator) report mixed outcomes: one user had 3 desk rejections within a 2-month window (Jan 2025), another was desk-rejected within 4 days of submission, another was desk-rejected after ~1 month (2021); separately, a Zhihu first-hand post describes one manuscript accepted after ~2 months with 3 reviewers giving 40 revision comments (submitted Oct 2023, accepted Dec 2023). No numeric desk-reject percentage could be sourced. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [2332/5603] (医学); JUFO (Finland): level 0; Norwegian Register: level 0 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [2332/5603] (Medicine); JUFO (Finland): level 0; Norwegian Register: level 0 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | 1949 USD |
+| **Model** | Full OA ([source](https://www.mdpi.com/journal/healthcare/apc), read 2026-12-22) |
+| **APC (if OA chosen)** | CHF 2,700 excl. tax ([source](https://www.mdpi.com/journal/healthcare/apc), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -264,3 +264,6 @@ Sparse, mixed, low-confidence. fabiaoji.com aggregator describes reviewers givin
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
+| 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,949 to CHF 2,700; open access model sourced. | @Zaious (AI-assisted) |
