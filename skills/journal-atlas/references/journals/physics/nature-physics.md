@@ -65,7 +65,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Reviewers anonymous: identities of reviewers are not released; manuscripts are typically sent to two or three reviewers (Nature Portfolio-wide policy) ([source](https://www.nature.com/nature-portfolio/editorial-policies/peer-review), read 2026-12-19) |
+| **Type** | Reviewers anonymous: identities of reviewers are not released; manuscripts are typically sent to two or three reviewers (Nature Portfolio-wide policy) ([source](https://www.nature.com/nature-portfolio/editorial-policies/peer-review), read 2026-12-19). Authors may choose double-anonymized review ([source](https://www.nature.com/nphys/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(varies by publisher)* |
 | **Reviewer reports published?** | *(varies; some journals offer transparent review)* |
 | **Typical R+R rounds** | 1-2 |
@@ -228,3 +228,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: optional double-anonymized review added. | @Zaious (AI-assisted) |

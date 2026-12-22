@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/child-abuse-and-neglect/publish/guide-for-authors), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal's own Guide for Authors page (sciencedirect.com/journal/child-abuse-and-neglect/publish/guide-for-authors, confirmed via search snippet, direct fetch 403'd) explicitly points authors to Elsevier's group-wide generative-AI policy rather than stating a journal-specific one. Elsevier policy: AI tools may be used for literature synthesis, structuring, language polishing, and figure/data-visualization generation, but never as a substitute for human judgment; use must be disclosed in a declaration statement (exemptions: grammar/spell-check, reference managers, accessibility tech); AI cannot be listed as author; authors remain fully accountable and must vet the AI tool's data-privacy/training terms before use. Moderate, disclosure-gated policy -- not a ban, not fully open, hence 3/5. Leniency and gate are inherited from the Elsevier-wide policy, not journal-specific customization. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/child-abuse-and-neglect/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/child-abuse-and-neglect/publish/guide-for-authors |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/child-abuse-and-neglect/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3980 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,950 / GBP 3,160 / EUR 3,600 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Full-length manuscripts: not more than 35 double-spaced pages in total, including abstract, text, references, tables and figures (limit stated in pages) ([source](https://www.sciencedirect.com/journal/child-abuse-and-neglect/publish/guide-for-authors), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/child-abuse-and-neglect/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -261,3 +261,4 @@ One SciRev reviewer comment (accepted manuscript, most recent entry) characteriz
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,980 to USD 3,950; open access model filled; peer review type filled; abstract limit filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

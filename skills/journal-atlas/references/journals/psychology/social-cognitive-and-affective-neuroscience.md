@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (per Oxford UP default) (Permitted on subject-specific preprint servers) | |
+| Pre-submission | Yes ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-22) | The cover letter must disclose the preprint, with a copy |
 | Under review | No updates | |
 | Post-acceptance (AAM) | *(pending)* | The 12-month embargo noted earlier was the publisher's usual rule for subscription journals; this journal is fully open access (Open Access below) |
 | Version of Record | Yes | The journal is fully open access (Open Access below) |
@@ -97,8 +97,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 2,265 — third-party (DOAJ figure via PeerQuantis) ([source](https://peerquantis.org/journals/social-cognitive-and-affective-neuroscience), read 2026-12-18) |
+| **Model** | Full OA ([source](https://academic.oup.com/scan/pages/author-guidelines), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 2,610 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22); letters and editorials are free; 20% off for society members |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -268,3 +268,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); contradiction inside the entry settled. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 2,610; open access model worded as "Full OA"; preprint rule sourced. | @Zaious (AI-assisted) |

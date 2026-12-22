@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (Sage submission guidelines) ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
+| **Type** | The page names two models: its summary box says double anonymized, its text says single-anonymized (the reviewer's name is hidden from the author) ([source](https://journals.sagepub.com/author-instructions/TCP), read 2026-12-22). Double-anonymized (Sage submission guidelines) ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is SAGE's generic publisher AI policy (no TCP journal-specific version found). Three classes: assistive AI (grammar/language polishing) need not be disclosed; generative AI (content generation affecting research method, analysis, results or conclusions, such as literature review assistance, translation, code, data visualisation) must be disclosed at submission and assessed by the editorial team; using AI to fabricate text/data/citations, replace real research participants, or pass off AI-generated images as original research results is prohibited, and LLMs may not be listed as authors. No formal prior editorial approval is needed, but use after disclosure is subject to editorial assessment, and undisclosed use may trigger an investigation under COPE guidelines — hence marked as a conditional gate. The TCP journal submission guidelines (SAGE PDF) mention no journal-specific AI clause, so the leniency score is extrapolated from the generic SAGE policy, not TCP-specific first-hand material. |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Summary** | Journal's guidelines: AI chatbots such as ChatGPT should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/TCP), read 2026-12-22). Publisher-wide (SAGE, reading of 2026-07-13): Three classes: assistive AI (grammar/language polishing) need not be disclosed; generative AI (content generation affecting research method, analysis, results or conclusions, such as literature review assistance, translation, code, data visualisation) must be disclosed at submission and assessed by the editorial team; using AI to fabricate text/data/citations, replace real research participants, or pass off AI-generated images as original research results is prohibited, and LLMs may not be listed as authors. No formal prior editorial approval is needed, but use after disclosure is subject to editorial assessment, and undisclosed use may trigger an investigation under COPE guidelines |
+| **Source URL** | https://journals.sagepub.com/author-instructions/TCP |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/TCP), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -103,7 +103,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: optional open access for a fee via Sage Choice ([source](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
-| **APC (if OA chosen)** | $3,650 if open access is chosen — third-party (OpenAlex via JournalCompass, observed 2026-11-01); no fees to submit or publish otherwise ([Sage](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3); [JournalCompass](https://journalcompass.com/en/journals/counseling-psychologist-00110000.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no fees to submit or publish otherwise ([Sage](https://sagepub.com/docs/default-source/msg/submission-guidelines_-counseling-psychologist-the_-sage-journals.pdf?sfvrsn=1e20286_3), read 2026-12-18) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/TCP), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -266,3 +267,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review (corrected to double-anonymized), length limit, abstract limit, open access model, APC/decision time/acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page; peer review type: the page names two models, both now given. | @Zaious (AI-assisted) |

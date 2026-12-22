@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (per APA default) |
+| **Type** | Masked review for all submissions: the identities of both authors and reviewers are masked ([archived copy of 2025-12-09](https://web.archive.org/web/20251209083729/https://www.apa.org/pubs/journals/edu), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -108,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Generally not more than 12,000 words (about 40 double-spaced pages), not including references, tables, figures and appendixes ([archived copy of 2025-12-09](https://web.archive.org/web/20251209083729/https://www.apa.org/pubs/journals/edu), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words, on a separate page ([archived copy of 2025-12-09](https://web.archive.org/web/20251209083729/https://www.apa.org/pubs/journals/edu), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -277,3 +277,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit filled; word limit filled. | @Zaious (AI-assisted) |

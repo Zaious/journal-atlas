@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (PsyArXiv permitted) | |
+| Pre-submission | Yes ([archived copy of 2026-10-14](https://web.archive.org/web/20261014104001/https://www.apa.org/pubs/journals/pag/submit), read 2026-12-22) | |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 months |
 | Version of Record | Restricted unless APA Open Access paid | |
@@ -276,3 +276,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Blind review: the journal does only blind reviews ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
+| **Type** | Double anonymous ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per Springer default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | No (follows Springer Nature publisher default) |
-| **Explicit permission gate?** | No pre-approval required — disclosure is conditional on use type (content-affecting AI use must be disclosed; AI-assisted language polishing alone is exempt) |
-| **Leniency (1-5)** | 4 |
-| **Summary** | Journal's own: LLM use should be documented in the Methods section; AI-assisted copy editing does not need to be declared ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-18) |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure only |
+| **Leniency (1-5)** | 3 |
+| **Summary** | Journal's own: authors must declare AI use in the research (Methods section), in preparing the manuscript (an AI Use Disclosure statement) and in visual content (caption), with the tool, its contribution and how the output was checked; if no AI was used, the statement must say so ([source](https://link.springer.com/journal/10608/submission-guidelines), read 2026-12-22) |
 | **Source URL** | https://link.springer.com/journal/10608/submission-guidelines |
 ### Preprint Policy
 
@@ -270,3 +270,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; the journal's own AI rule added. | @Zaious (AI-assisted) |

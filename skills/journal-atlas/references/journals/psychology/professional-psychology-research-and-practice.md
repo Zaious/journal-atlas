@@ -39,7 +39,7 @@
 | **h-index** | 169 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.33 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev has only 1 review (overall process rating 1.0/5.0, "bad process"); that author was eventually accepted but complained that the review cycle was too long (the first round took 11 months) and that delays in communication caused frustration; review report quality was rated 4.0/5.0, difficulty of review comments 2.0/5.0 (on the easy side). The sample is very small (n=1) and must not be treated as representative data. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 42.2%, from a stated rejection rate of 57.8% (no year stated) ([source](https://www.apa.org/pubs/journals/pro/about), read 2026-12-22). Other notes: SciRev has only 1 review (overall process rating 1.0/5.0, "bad process"); that author was eventually accepted but complained that the review cycle was too long (the first round took 11 months) and that delays in communication caused frustration; review report quality was rated 4.0/5.0, difficulty of review comments 2.0/5.0 (on the easy side). The sample is very small (n=1) and must not be treated as representative data. | 2026-12-22 (rate); AI research (other notes) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [362/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Masked review ([archived copy of 2026-12-07](https://web.archive.org/web/20261207120618/https://www.apa.org/pubs/journals/pro/submit), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([archived copy of 2026-12-07](https://web.archive.org/web/20261207120618/https://www.apa.org/pubs/journals/pro/submit), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 for the open access option (APA price for all its subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Not more than 30 pages, including cover page, abstract, text, references, tables and figures (limit stated in pages) ([archived copy of 2026-12-07](https://web.archive.org/web/20261207120618/https://www.apa.org/pubs/journals/pro/submit), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words, on a separate page ([archived copy of 2026-12-07](https://web.archive.org/web/20261207120618/https://www.apa.org/pubs/journals/pro/submit), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; peer review type filled; abstract limit filled; preprint rule filled; word limit filled; acceptance rate added. | @Zaious (AI-assisted) |

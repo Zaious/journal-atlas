@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/journals/udst20 |
 | **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) peer review by at least two referees |
+| **Type** | Single anonymous, by one independent reviewer, after an editor has checked that the paper is suitable ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal-specific AI policy page for Death Studies (tandfonline udst20 Instructions for Authors) returned 403/redirect errors and could not be directly confirmed; facts below are from Taylor & Francis's publisher-wide AI Policy, which the publisher states individual journals may narrow further. Generative AI must not be listed as author (no authorship, no accountability capacity). Permitted uses: idea generation/exploration, copyediting/language improvement/translation, LLM-enhanced literature search, literature classification, coding assistance -- all require author review for accuracy. Disclosure required: submissions must include a statement naming the tool (with version), how it was used, and why. Prohibited: text/code generation without rigorous revision, synthetic data generation to substitute missing data, AI-generated/manipulated research-data images (figures, clinical samples, diagnostic images); these may trigger editorial investigation. Peer reviewers/editors are barred from uploading unpublished manuscripts into generative AI tools. |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20 |
 
 ### Preprint Policy
 
@@ -104,6 +105,7 @@
 |--------|--------|
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(pending)* |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No standard word or page limit; most accepted articles have 6,000 to 10,000 words, or 20 to 32 double-spaced pages ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Structured, 250 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=udst20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -262,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type corrected; abstract limit filled; submission fee added; submission language added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

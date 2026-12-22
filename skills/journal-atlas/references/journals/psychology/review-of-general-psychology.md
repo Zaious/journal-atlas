@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: access is "Subscription" with optional open access for a fee via Sage Choice and Open Access agreements (guide snapshot above). |
-| **APC (if OA chosen)** | The guide says "See article processing charge information below" and gives no amount in the archived text; the amount was not found. The earlier entry's "institution-dependent" is also not in the text. |
+| **APC (if OA chosen)** | USD 4,170 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Subscription submission cost** | "There are no fees payable to submit or publish in this journal" (guide snapshot). |
 | **Read & Publish agreements** | Sage open access agreements exist; eligibility is decided by the corresponding author's affiliation at acceptance (guide snapshot). |
 
@@ -331,3 +331,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-11-23 | Verifier corrections: Publication Frequency schedule recounted from Crossref (volume 30 has issues 1-4; volume 28 issue 1 is dated 2023) | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170. | @Zaious (AI-assisted) |

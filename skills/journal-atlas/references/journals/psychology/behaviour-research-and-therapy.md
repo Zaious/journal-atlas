@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Single anonymized; typically at least two reviewers ([source](https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No journal-specific AI policy page found for BRAT; the applicable policy is Elsevier's publisher-wide generative-AI policy (applies to all Elsevier/ScienceDirect journals including this one). Facts: AI tools may be used for tasks like improving readability, literature synthesis; basic grammar/spell-check tools need no disclosure. A mandatory disclosure statement ('Declaration of Generative AI and AI-assisted technologies in the writing process') must be placed above the references when AI beyond basic checking is used. Prohibited: crediting AI as author/co-author, using raw AI output directly as manuscript text, AI-generated/altered images (except within research methodology itself), uploading copyrighted/unpublished content to external AI tools without confirming data-privacy terms. Reviewers are separately barred from uploading manuscripts to generative AI tools. Because this is publisher-level (not confirmed journal-specific), confidence is capped. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
+| **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3480 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,110 / GBP 3,290 / EUR 3,750 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Full-length manuscripts: not more than 35 pages in total, including cover page, abstract, text, references, tables and figures (limit stated in pages) ([source](https://www.sciencedirect.com/journal/behaviour-research-and-therapy/publish/guide-for-authors), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -262,3 +262,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,480 to USD 4,110; open access model filled; peer review type filled; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

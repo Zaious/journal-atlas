@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | 1515 USD |
+| **Model** | Full OA ([source](https://www.mdpi.com/journal/behavsci/apc), read 2026-12-22) |
+| **APC (if OA chosen)** | CHF 2,400 excl. tax ([source](https://www.mdpi.com/journal/behavsci/apc), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -266,3 +266,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data); passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,515 to CHF 2,400; open access model sourced. | @Zaious (AI-assisted) |

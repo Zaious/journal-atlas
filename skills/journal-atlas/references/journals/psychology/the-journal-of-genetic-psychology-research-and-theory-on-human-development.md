@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/vgnt20/current |
 | **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) review |
+| **Type** | Single anonymous, by one independent reviewer, after an editor has checked that the paper is suitable ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -104,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select): open access optional ([source](https://www.tandfonline.com/journals/vgnt20/about-this-journal), read 2026-12-18) |
 | **APC (if OA chosen)** | $3,940 if open access is chosen — third-party (JournalFees, from the Taylor & Francis price list, checked 2026-10-14); no APC if you do not publish open access ([publisher page](https://www.tandfonline.com/journals/vgnt20/about-this-journal); [JournalFees](https://journalfees.com/prices/taylor-francis/), read 2026-12-18) |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Not more than 35 pages (limit stated in pages) ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 250 words — third-party (Articlo) ([source](https://www.getarticlo.com/journals/the-journal-of-genetic-psychology), read 2026-12-18) |
+| **Abstract limit** | Unstructured, 250 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgnt20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -264,3 +266,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (abstract limit (third-party), open access model, APC (third-party), time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type corrected; abstract limit now cites the journal; submission fee added; submission language added; word limit filled. | @Zaious (AI-assisted) |

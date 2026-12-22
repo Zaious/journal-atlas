@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/terg20/current |
 | **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | External peer review: first an initial editor screening, then assessment by anonymous reviewers (anonymous refereeing by independent expert referees). It could not be confirmed whether it is single-blind or double-anonymous (T&F journals commonly have both; the Ergonomics page does not state it clearly, and the publisher's official page returned 403 and could not be verified directly). |
+| **Type** | Single anonymous, by two independent reviewers, after an editor has checked that the paper is suitable ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is Taylor & Francis's uniform publisher policy, not a page specific to the journal Ergonomics (the journal's own AI policy page could not be fetched directly, 403). Policy points: generative AI may not be listed as an author; authors who use generative AI tools (ChatGPT, Copilot, Gemini, Claude, etc.) to assist writing must disclose the tool's full name (including version), purpose and reason in the Methods or Acknowledgments section of the submission. Editors may not upload unpublished manuscripts to generative AI tools; reviewers may not use generative AI to analyse or summarise submission content (confidentiality principle). No Ergonomics journal-level clause tightening or relaxing this was found, so signal quality is on the low side, and leniency is an estimate (allowed but disclosure required = medium leniency), not a score stated by the journal. |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20 |
 
 ### Preprint Policy
 
@@ -104,6 +105,7 @@
 |--------|--------|
 | **Model** | *(pending)* |
 | **APC (if OA chosen)** | *(pending)* |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +115,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | A typical paper: no more than 8,000 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Unstructured, 150 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=terg20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -264,3 +266,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit filled; submission fee added; submission language added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

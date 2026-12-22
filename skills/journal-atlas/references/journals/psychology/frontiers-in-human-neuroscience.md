@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | 2950 USD |
+| **Model** | Full OA ([source](https://www.frontiersin.org/journals/human-neuroscience/for-authors/publishing-fees), read 2026-12-22) |
+| **APC (if OA chosen)** | CHF 3,250 (A-type), CHF 2,600 (B-type), free (C-type) ([source](https://www.frontiersin.org/journals/human-neuroscience/for-authors/publishing-fees), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -262,3 +262,4 @@ SciRev respondents rate reviewer-comment difficulty 3.7/5 ('difficult') and revi
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,950 to CHF 3,250; open access model sourced. | @Zaious (AI-assisted) |

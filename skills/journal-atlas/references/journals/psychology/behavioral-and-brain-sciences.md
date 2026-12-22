@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Target article peer review (4+ referees) followed by structured Open Peer Commentary (10-30 invited commentaries + author response) |
+| **Type** | Single-anonymous ([source](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/peer-review-information), read 2026-12-22). Target article peer review (4+ referees) followed by structured Open Peer Commentary (10-30 invited commentaries + author response) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | AI tools may be used for writing assistance, data analysis, or generating images, but disclosure is mandatory: tool name/version, dates and access info, and a full description of use (acknowledgments/footnote for text, methods section for data analysis, figure captions for images). AI cannot be listed as an author (cannot meet accountability requirements). Minor uses (spelling/language check, single words/brief phrases, minor formatting) are exempt from declaration. This is BBS's own author-instructions page but its language overlaps heavily with Cambridge University Press's generic Research Publishing Ethics Guidelines (Cambridge was first major publisher to set AI ethics policy, March 2023) -- treat as journal-adopted-generic rather than BBS-bespoke. |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
+| **Leniency (1-5)** | 2 |
+| **Summary** | Journal's own: AI may not generate the arguments, the ideas or substantial portions of the text; some help, such as language editing, translation and literature searches, is acceptable but must be described on submission; the journal may screen submissions with AI-detection tools, and authors who submit unacknowledged AI-generated work may be barred from future submissions ([source](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials), read 2026-12-22). This adds to the policy of Cambridge University Press, under which AI cannot be an author |
 | **Source URL** | https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None: no fees or charges for publishing ([source](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/author-instructions/fees-and-pricing), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -265,3 +265,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to none; the journal's own AI rule added; peer review type checked and sourced. | @Zaious (AI-assisted) |

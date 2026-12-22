@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind |
+| **Type** | Double anonymous ([source](https://onlinelibrary.wiley.com/page/journal/17520606/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/17520606/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2730 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/17520606/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,320 / GBP 2,190 / EUR 2,830 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/17520606/homepage/fundedaccess.html), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/17520606/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Up to 150 words ([source](https://onlinelibrary.wiley.com/page/journal/17520606/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -270,3 +271,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,730 to USD 3,320; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added. | @Zaious (AI-assisted) |

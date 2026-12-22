@@ -94,7 +94,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: access is "Subscription" with an optional open access route via Sage Choice and institutional agreements (guidelines key-information box) |
-| **APC (if OA chosen)** | Not verified on 2026-11-23. The 2026-05-13 entry recorded "$3,910 USD / £2,867 GBP (2026 Sage Choice OA)", but that figure does not appear in the guidelines snapshot, which only says "See article processing charge information"; treat as unverified. |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Subscription submission cost** | No fees payable to submit or publish in this journal (guidelines) |
 | **Read & Publish agreements** | Sage open access agreements exist; eligibility is decided by the corresponding author's affiliation at acceptance (guidelines) |
 | **Source URL** | https://journals.sagepub.com/author-instructions/TAP (via the Wayback URL above) |
@@ -332,3 +332,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Soft Metadata + Strategic Notes filled; Subject Density Quantitative/Qualitative axis populated. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data); topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910. | @Zaious (AI-assisted) |

@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Open (unmasked) review by default; masked/double-masked review available on author request (author must supply anonymized manuscript + identify names/affiliations only in cover letter) |
+| **Type** | Open (unmasked) review by default; masked/double-masked review available on author request (author must supply anonymized manuscript + identify names/affiliations only in cover letter) ([archived copy of 2026-10-12](https://web.archive.org/web/20261012044409/https://www.apa.org/pubs/journals/rev/submit), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([archived copy of 2026-10-12](https://web.archive.org/web/20261012044409/https://www.apa.org/pubs/journals/rev/submit), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 for the open access option (APA price for all its subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No upper limit; authors must justify a text longer than 15,000 words ([archived copy of 2026-12-19](https://web.archive.org/web/20261219092544/https://www.apa.org/pubs/journals/rev/), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words, on a separate page ([archived copy of 2026-10-12](https://web.archive.org/web/20261012044409/https://www.apa.org/pubs/journals/rev/submit), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; word limit filled. | @Zaious (AI-assisted) |

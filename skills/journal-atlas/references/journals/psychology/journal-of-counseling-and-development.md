@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Peer reviewed (external reviewers); one search snippet claimed "double-blind" but this could not be verified against a primary Wiley/JCD source (ForAuthors page returned HTTP 402 paywall) — treat as unconfirmed. |
+| **Type** | Double anonymized ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure only |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No AI policy page set by Journal of Counseling & Development itself was found (the ForAuthors page needs a subscription/is paywalled, 402 error, and could not be read directly). This is Wiley's general publisher-level policy: listing generative AI as an author is prohibited; assistive uses such as language polishing, structural adjustment, idea development, literature sorting and code writing are allowed; if AI is used to "substantively" edit/develop/translate manuscript content, the tool name, version and manner of use must be disclosed in Methods or Acknowledgements; use only for spelling/grammar/general polishing needs no disclosure; using AI to generate or alter original research data and results is prohibited. This is a publisher-level rule, and no JCD journal-specific tightened or relaxed version was found, so signal_quality is on the low side. |
-| **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Summary** | Journal's own: all authors must disclose AI use, with the tool, its version and how it was used: in the Acknowledgments for drafting, editing, translation or formatting, in the Methods section for methods, data or literature work, and in the caption for AI-made or edited figures; on submission authors confirm that the work follows Wiley's AI policy ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley, reading of 2026-07-13): AI cannot be an author and must not generate or alter original research data or results |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2630 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,190 / GBP 2,120 / EUR 2,700 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/fundedaccess.html), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 150 words ([source](https://onlinelibrary.wiley.com/page/journal/15566676/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -268,3 +269,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,630 to USD 3,190; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; the journal's own AI rule added. | @Zaious (AI-assisted) |

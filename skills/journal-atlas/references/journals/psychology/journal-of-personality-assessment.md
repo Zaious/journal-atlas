@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/journals/hjpa20 |
 | **Author Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hjpa20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hjpa20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S40137911 |
@@ -71,7 +72,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymous review by two referees, after initial editor screening ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) |
+| **Type** | Double anonymous, by two independent referees, after an editor has checked that the paper is suitable ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hjpa20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | No (per T&F default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -99,6 +100,7 @@
 |--------|--------|
 | **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) |
 | **APC (if OA chosen)** | An APC may be charged if open access is chosen; amount not published on the journal's page ([source](https://www.tandfonline.com/journals/hjpa20/about-this-journal), read 2026-12-18) |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hjpa20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -108,9 +110,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | No word limit stated; a typical paper should be no more than 40 pages (limit stated in pages) — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/journal-of-personality-assessment), read 2026-12-18) |
+| **Word limit** | No word limit stated; a typical paper has no more than 40 pages (limit stated in pages) ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hjpa20), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | No more than 200 words — third-party (Articlo summary of the instructions) ([source](https://www.getarticlo.com/journals/journal-of-personality-assessment), read 2026-12-18) |
+| **Abstract limit** | 200 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=hjpa20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -276,3 +278,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; abstract limit now cites the journal; submission fee added; submission language added; word limit now cites the journal. | @Zaious (AI-assisted) |

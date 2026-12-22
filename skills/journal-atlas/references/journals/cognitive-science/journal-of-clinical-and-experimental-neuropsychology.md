@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/loi/ncen20 |
 | **Author Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S35508115 |
@@ -99,6 +100,7 @@
 |--------|--------|
 | **Model** | Hybrid open access (Taylor & Francis Open Select) ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) |
 | **APC (if OA chosen)** | An APC may apply to open access; no fixed amount is stated on the journal's pages (T&F APC finder) ([source](https://www.tandfonline.com/journals/ncen20/about-this-journal), read 2026-12-18) |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -269,3 +271,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: submission fee added; submission language added. | @Zaious (AI-assisted) |

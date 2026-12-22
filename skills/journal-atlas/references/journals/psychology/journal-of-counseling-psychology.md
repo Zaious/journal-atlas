@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (masked review) — confirmed directly on JCP's own Reviewer Guidelines page ("Although *JCP* uses a masked review process..."), not merely inferred from the APA-wide default as previously written. Source: https://www.apa.org/pubs/journals/cou/reviewer-guidelines |
+| **Type** | Double anonymized (masked review), also stated on the journal's reviewer guidelines page (https://www.apa.org/pubs/journals/cou/reviewer-guidelines) ([archived copy of 2025-11-24](https://web.archive.org/web/20251124162057/https://www.apa.org/pubs/journals/cou), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -108,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Counted in pages: a single quantitative study generally not more than 35 pages in total, a qualitative study 45 pages, all inclusive; longer papers must give a rationale; brief reports 20-25 pages ([archived copy of 2025-11-24](https://web.archive.org/web/20251124162057/https://www.apa.org/pubs/journals/cou), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | No more than 250 words ([archived copy of 2025-11-24](https://web.archive.org/web/20251124162057/https://www.apa.org/pubs/journals/cou), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -272,3 +272,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |

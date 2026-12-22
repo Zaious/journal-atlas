@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/ujgp20/current |
 | **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double anonymous, by two independent referees ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No journal-specific AI policy page is available for this journal (the tandfonline journal page returned 403 and could not be fetched directly), so only the Taylor & Francis group-level general publisher policy can be cited: GenAI/LLMs may not be listed as authors or co-authors; authors must disclose in the text the full names of tools used; allowed for idea generation, language polishing, literature sorting, assisting with code writing, etc.; using AI to generate or tamper with research data, figures or images is prohibited. The policy explicitly notes that "some journals may be stricter than the group policy; check the journal's Instructions for Authors", but that page of this journal could not be accessed to verify whether there are tighter clauses, so the leniency rating is the group default, not confirmed for this journal. |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20 |
 
 ### Preprint Policy
 
@@ -104,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid (Taylor & Francis Open Select): open access optional ([source](https://agpa.org/publications/international-journal-of-group-psychotherapy/), read 2026-12-18) |
 | **APC (if OA chosen)** | Charged only if you choose open access; the journal page points to the T&F APC finder for the amount ([source](https://agpa.org/publications/international-journal-of-group-psychotherapy/), read 2026-12-18) |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +117,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | Research Articles 25 pages; Brief Reports 10 pages — third-party (Scraiber, from the official guidelines; limit stated in pages) ([source](https://scraiber.com/journals/international-journal-of-group-psychotherapy), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 125 words maximum — third-party (Articlo and Scraiber, from the official guidelines) ([source](https://www.getarticlo.com/journals/international-journal-of-group-psychotherapy), read 2026-12-18) |
+| **Abstract limit** | 125 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ujgp20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -265,3 +267,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (word limit and abstract limit (third-party), open access model, APC, time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type filled; abstract limit now cites the journal; submission fee added; submission language added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

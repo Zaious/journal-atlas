@@ -23,7 +23,7 @@
 | **ISSN (Online)** | 1556-7583 |
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/15567583 |
-| **Author / Submission Guidelines** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
+| **Author / Submission Guidelines** | None: a subscription newsletter; the publisher's page shows no submission route ([source](https://onlinelibrary.wiley.com/journal/15567583), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status recorded from the publisher/source page. Key submission facts from publisher pages (status (newsletter), word limit for reader submissions, open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: author guidelines link removed: it led to a general Wiley AI policy. | @Zaious (AI-assisted) |

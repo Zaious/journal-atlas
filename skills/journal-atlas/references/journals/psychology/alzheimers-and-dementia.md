@@ -94,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access since 1 January 2024 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 4,850 / GBP 3,700 / EUR 4,120 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18) |
+| **Model** | Full OA since 1 January 2024 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,850 / GBP 3,700 / EUR 4,120 ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-18). Perspectives and Short Reports: USD 2,425; Practice and Policy: USD 1,213; Letters to the Editor and replies: free ([source](https://alz-journals.onlinelibrary.wiley.com/hub/journal/15525279/homepage/open-access), read 2026-12-22) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -264,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; open access fees of the cheaper article types added. | @Zaious (AI-assisted) |

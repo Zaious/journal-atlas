@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (ACM permits arXiv / institutional repositories) | |
+| Pre-submission | Yes ([source](https://dl.acm.org/journal/tiis/author-guidelines), read 2026-12-22) | |
 | Under review | Not prohibited, but discouraged | Since the 2025-07-01 double-anonymous review policy took effect, authors are 'encouraged to refrain from' posting submitted-version preprints to arXiv or other public forums during the active review period, to preserve reviewer anonymity/blinding. |
 | Post-acceptance (AAM) | Yes | Embargo: 0 (no embargo — ACM permits AAM) months |
 | Version of Record | Restricted unless ACM Open paid | |
@@ -97,7 +97,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access: publisher-wide (ACM), all ACM publications are published fully open access as of 1 January 2026, through ACM Open, an APC or a waiver ([source](https://authors.acm.org/open-access/initiatives-services-authors-site), read 2026-12-18) |
+| **Model** | Full OA: publisher-wide (ACM), all ACM publications are published fully open access as of 1 January 2026, through ACM Open, an APC or a waiver ([source](https://authors.acm.org/open-access/initiatives-services-authors-site), read 2026-12-18) |
 | **APC (if OA chosen)** | Publisher-wide (ACM) list pricing for journal articles: USD 1,800, or USD 1,300 with an ACM / SIG member, for articles processed after 1 January 2027 ([source](https://libraries.acm.org/acmopen/apc-list-pricing), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -271,3 +271,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; preprint rule sourced. | @Zaious (AI-assisted) |

@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (standard MDPI external peer review, minimum two independent reviewers per manuscript); could not directly confirm IJERPH-specific wording since mdpi.com/journal/ijerph/about and /ethics returned HTTP 403 on fetch - inferred from general MDPI peer-review process description surfaced via WebSearch, not read first-hand on an IJERPH-specific page. |
+| **Type** | Single anonymized: reviewers know who the authors are ([source](https://www.mdpi.com/journal/ijerph/instructions), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | 2707 USD |
+| **Model** | Full OA ([source](https://www.mdpi.com/journal/ijerph/apc), read 2026-12-22) |
+| **APC (if OA chosen)** | CHF 2,500 excl. tax ([source](https://www.mdpi.com/journal/ijerph/apc), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -266,3 +266,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,707 to CHF 2,500; open access model sourced; peer review type checked and sourced. | @Zaious (AI-assisted) |

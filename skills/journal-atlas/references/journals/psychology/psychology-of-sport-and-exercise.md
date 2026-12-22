@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-anonymous (single-blind) peer review, standard Elsevier model for this journal — could not independently re-confirm on the guide-for-authors page itself due to a 403 on direct fetch; inferred from Elsevier's standard practice for this journal family and third-party aggregator descriptions (no site explicitly stated 'double-blind' for PSE, which would be flagged if present). |
+| **Type** | Double anonymized ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | Elsevier group-wide policy applies (journal-specific guide-for-authors page returned 403 on direct fetch, but WebSearch snippet of that same page corroborates). Generative AI/AI-assisted tools may NOT be used to create or alter images, except where AI is itself part of the research design/methods (e.g. biomedical imaging) — must then be disclosed in Methods with model name, version, manufacturer. Text-generation use by authors is allowed under Elsevier's general policy but must be disclosed; AI tools may NOT be listed as an author. Reviewers/editors are currently NOT permitted to upload manuscripts to generative AI tools during peer review (Elsevier is evaluating compliant AI tools, policy may change). This is Elsevier's standard cross-journal policy, not a Psychology of Sport and Exercise-specific variant — no PSE-specific AI clause found beyond this. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals |
+| **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3550 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,850 / GBP 3,080 / EUR 3,510 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | About 30 pages (8,000 words), including references, tables and figures; longer papers must give a rationale in the cover letter; Short Communications at most 15 pages ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 250 words; Short Communications at most 150 words ([source](https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise/publish/guide-for-authors), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -264,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,550 to USD 3,850; open access model filled; abstract limit filled; peer review type corrected; preprint rule filled; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

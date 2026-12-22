@@ -39,7 +39,7 @@
 | **h-index** | 111 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.24 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | Editors state they 'strive to come to a decision about a manuscript within twelve weeks of submission' but note full peer review may extend beyond that window; reviewers are given roughly 6 weeks to complete review. These are publisher-stated targets, not first-hand author-reported outcomes. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 56.5% (no year stated) ([source](https://journals.sagepub.com/description/APA), read 2026-12-22). Other notes: Editors state they 'strive to come to a decision about a manuscript within twelve weeks of submission' but note full peer review may extend beyond that window; reviewers are given roughly 6 weeks to complete review. These are publisher-stated targets, not first-hand author-reported outcomes. | 2026-12-22 (rate); AI research (other notes) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [108/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (double-blind), 3+ reviewers per manuscript |
+| **Type** | Double-anonymized (double-blind), 3+ reviewers per manuscript ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | No JAPA journal-specific AI policy page was found; only the publisher SAGE's generic AI policy can be cited (applies to all its journals unless a journal states otherwise). SAGE distinguishes "assistive AI" (grammar/language polishing, no disclosure needed) from "generative AI" (producing content or affecting methodology/analysis/conclusions, which must be disclosed at submission); AI authorship is not allowed, AI may not carry out peer review, and using AI to generate fabricated data or citations is prohibited. Medium leniency (3/5): a broad range of uses is allowed but disclosure is required and prohibited uses are clearly listed; neither a total ban nor fully open. JAPA's own Submission Guidelines PDF (sagepub.com/docs/...) contains no journal-specific AI policy text, so this field is a publisher-level inference, not a journal-specific first-hand source. |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: a bar on AI-written text, not a permission rule |
+| **Leniency (1-5)** | 2 |
+| **Summary** | Journal's own: AI must not generate text or other content that needs original, creative, analytical or critical thought, and the journal does not publish AI-generated content, though it may invite authors to resubmit that part in their own words; LLMs may be used solely to improve the readability and language of text that the author has already written; tools that take ownership of the material are prohibited; authors must disclose whether and how AI was used, and attest to these rules on submission; AI cannot be an author ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22) |
+| **Source URL** | https://journals.sagepub.com/author-instructions/APA |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original Papers: not more than 11,000 words ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Original Papers: one paragraph, not more than 200 words ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -236,7 +236,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Text written by AI: LLMs may only improve the language of text the author has already written ([source](https://journals.sagepub.com/author-instructions/APA), read 2026-12-22)
 
 ### Soft Tax
 
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; abstract limit filled; peer review type checked and sourced; word limit filled; the journal's own AI rule added; acceptance rate added. | @Zaious (AI-assisted) |

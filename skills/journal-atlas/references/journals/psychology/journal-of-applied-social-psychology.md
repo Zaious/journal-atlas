@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: the journal's standard copyright agreement, or OnlineOpen under a Creative Commons licence ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,150 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,940 / GBP 2,630 / EUR 3,310 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15591816/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -271,3 +271,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,940. | @Zaious (AI-assisted) |

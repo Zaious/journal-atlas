@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.sciencedirect.com/journal/physiology-and-behavior |
 | **Author / Submission Guidelines** | https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors |
+| **Submission Languages** | English ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind (reviewer identities hidden from authors; authors' identities known to reviewers), minimum two independent reviewers after initial editorial scope/quality screen. |
+| **Type** | Single-blind (reviewer identities hidden from authors; authors' identities known to reviewers), minimum two independent reviewers after initial editorial scope/quality screen ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is Elsevier's generic publisher policy applied to this journal (not a journal-specific customised clause). Authors may use AI tools to assist writing (literature organisation, language polishing, producing flowcharts/figures, help with code and data analysis), but may not use AI to generate body passages lacking the authors' substantive intellectual contribution, may not tamper with research data, and may not use AI to generate or modify original research images (microscopy images, western blot, patient scans). Use must be disclosed at submission in the "Declaration of generative AI and AI-assisted technologies" statement (pure grammar/spelling checks and disability assistive technology are excepted and need no disclosure). Editors and reviewers are prohibited from using generative AI (e.g. ChatGPT) during peer review and manuscript evaluation, to protect the confidentiality of authors' research content — this is the Elsevier platform's generic review policy; no journal-specific exception statement has been seen. |
-| **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier ; https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals ; https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process |
+| **Summary** | Journal's guide: authors may use AI tools to support them in preparing the manuscript, with human oversight and never in place of human critical thinking, and must declare generative AI use on submission; editors and reviewers may not upload an unpublished manuscript to a generative AI tool ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22). Publisher-wide (Elsevier): AI cannot be an author; checks of grammar, spelling and punctuation need no declaration; AI may support explanatory images such as flow charts, disclosed in the caption, but must not invent or alter data or create or alter primary research images, and general-purpose image tools should not be used for graphical abstracts ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22) |
+| **Source URL** | https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors |
 
 ### Preprint Policy
 
@@ -93,7 +94,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22) | In line with Elsevier's article sharing policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +103,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3170 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,530 / GBP 2,830 / EUR 3,220 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +114,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit read for research articles. Short Communications: 3,000 words and at most two figures or tables ([source](https://www.sciencedirect.com/journal/physiology-and-behavior/publish/guide-for-authors), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -265,3 +266,4 @@ Chinese communities (journalship, zhihu, letpub title summaries) repeatedly desc
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,170 to USD 3,530; open access model filled; peer review type checked and sourced; preprint rule filled; submission language added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

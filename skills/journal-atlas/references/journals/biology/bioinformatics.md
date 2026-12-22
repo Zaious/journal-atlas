@@ -75,11 +75,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | Yes (follows publisher default + may have journal-specific overlay) |
-| **Explicit permission gate?** | No — disclosure-based |
-| **Leniency (1-5)** | 3-4 |
-| **Summary** | Authors must follow OUP's central Policy on AI Use & Disclosure for OUP Journals Authors ([source](https://academic.oup.com/bioinformatics/pages/author-guidelines), read 2026-12-19) |
-| **Source URL** | https://academic.oup.com/bioinformatics/pages/author-guidelines |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
+| **Leniency (1-5)** | 2 |
+| **Summary** | Journal's own (it follows the policy of the International Society for Computational Biology): LLMs may not be used to draft papers, including text, figures, tables and references, from a prompt; LLMs cannot be authors; any acceptable use that helps to produce part of the paper must be explained in it ([source](https://academic.oup.com/bioinformatics/pages/General_Instructions), read 2026-12-22). Authors must also follow OUP's central Policy on AI Use & Disclosure ([source](https://academic.oup.com/bioinformatics/pages/author-guidelines), read 2026-12-19) |
+| **Source URL** | https://academic.oup.com/bioinformatics/pages/General_Instructions |
 
 ### Preprint Policy
 
@@ -94,8 +94,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access ([source](https://academic.oup.com/bioinformatics/pages/author-guidelines), read 2026-12-19) |
-| **APC (if OA chosen)** | Not stated on the journal's pages, which point to OUP's APC tool; USD 3,989 — third-party (OpenAlex) ([author guidelines](https://academic.oup.com/bioinformatics/pages/author-guidelines); [OpenAlex](https://api.openalex.org/sources/issn:1367-4811), read 2026-12-19) |
+| **Model** | Full OA ([source](https://academic.oup.com/bioinformatics/pages/author-guidelines), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 4,376 excl. tax ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22); letters, editorials and corrections are free; 15% off for society members |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -228,3 +228,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,376; open access model worded as "Full OA"; the journal's own AI rule added. | @Zaious (AI-assisted) |

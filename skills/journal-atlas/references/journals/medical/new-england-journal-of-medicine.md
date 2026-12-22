@@ -80,17 +80,17 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | Authors must disclose at submission whether AI-assisted technologies were used to produce the work (ICMJE policy adopted by NEJM); AI tools cannot be authors ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
-| **Source URL** | https://www.nejm.org/about-nejm/editorial-policies |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
+| **Leniency (1-5)** | 3 |
+| **Summary** | Journal's own: generative AI may not create, alter, add, remove or fabricate visual content within scientific or medical images ([source](https://www.nejm.org/author-center/new-manuscripts), read 2026-12-22). Authors must disclose at submission whether AI-assisted technologies were used to produce the work; AI tools cannot be authors ([source](https://www.nejm.org/about-nejm/editorial-policies), read 2026-12-19) |
+| **Source URL** | https://www.nejm.org/author-center/new-manuscripts |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* | |
+| Pre-submission | Yes ([source](https://www.nejm.org/author-center/new-manuscripts), read 2026-12-22) | On a nonprofit preprint server |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
 | Version of Record | *(pending)* | |
@@ -232,3 +232,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule filled; the journal's own AI rule added. | @Zaious (AI-assisted) |

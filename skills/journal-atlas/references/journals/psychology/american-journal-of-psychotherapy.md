@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (American Psychiatric Association): any generative-AI use must be fully identified in both the manuscript text and the cover letter, including the tool and its output; no generative-AI images; AI cannot be an author. ([source](https://psychiatryonline.org/ajp/ajp_ifora), read 2026-12-18) |
-| **Source URL** | https://psychiatryonline.org/ajp/ajp_ifora |
+| **Summary** | Journal's own instructions: AI may not be used to draft opinion pieces or letters to the editor, or in peer review; no images made with generative AI; AI cannot be an author; chatbots should not generate or format references; AI used in creating, revising or formatting content must be reported with tool, version, dates and purpose ([source](https://psychiatryonline.org/apt/psychotherapy_ifora), read 2026-12-22). Publisher-wide (American Psychiatric Association): AI use is also stated in the cover letter ([source](https://psychiatryonline.org/ajp/ajp_ifora), read 2026-12-18) |
+| **Source URL** | https://psychiatryonline.org/apt/psychotherapy_ifora |
 
 ### Preprint Policy
 
@@ -264,3 +264,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit and abstract limit (third-party), open access model, time to first decision, acceptance rate, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal's own AI rule added. | @Zaious (AI-assisted) |

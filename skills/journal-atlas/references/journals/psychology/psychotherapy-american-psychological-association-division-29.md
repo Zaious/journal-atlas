@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | No fixed limit stated; accepted manuscripts average 25–35 pages, all inclusive; Brief Reports up to 20 pages including text, references, tables and figures, excluding abstract and title page ([source](https://www.apa.org/pubs/journals/pst/submit), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 250 words maximum — third-party (Livewrite) ([source](https://livewrite.app/journals/psychotherapy), read 2026-12-18) |
+| **Abstract limit** | At most 250 words ([archived copy of 2025-09-20](https://web.archive.org/web/20250920192326/https://www.apa.org/pubs/journals/pst), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -266,3 +266,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract limit (third-party), open access model, APC, rejection rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; entry title without a working note; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit now cites the journal. | @Zaious (AI-assisted) |

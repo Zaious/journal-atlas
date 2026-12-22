@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: a subscription journal in which authors can pay to publish open access — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/assessment-10731911.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,900 — third-party (OpenAlex figure via JournalCompass); the publisher's own APC for this title was not verified ([source](https://journalcompass.com/en/journals/assessment-10731911.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,170 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -262,3 +262,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170. | @Zaious (AI-assisted) |

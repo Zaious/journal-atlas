@@ -101,9 +101,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access (APC-funded; https://www.frontiersin.org/journals/psychology/for-authors/publishing-fees , read 2026-11-23). |
-| **APC (A-Type)** | **CHF 3,150**: e.g., Original Research, Systematic Review, Clinical Trial, Registered Report (fees page). The earlier USD conversion rested on an unrecorded exchange rate and is dropped. |
-| **APC (B-Type)** | CHF 2,500: e.g., Mini Review, Perspective, Case Report, Brief Research Report, Opinion (fees page). |
+| **Model** | Full OA (APC-funded; https://www.frontiersin.org/journals/psychology/for-authors/publishing-fees , read 2026-11-23). |
+| **APC (A-Type)** | **CHF 3,250** ([source](https://www.frontiersin.org/journals/psychology/for-authors/publishing-fees), read 2026-12-22): e.g., Original Research, Systematic Review, Clinical Trial, Registered Report (fees page). The earlier USD conversion rested on an unrecorded exchange rate and is dropped. |
+| **APC (B-Type)** | CHF 2,600 ([source](https://www.frontiersin.org/journals/psychology/for-authors/publishing-fees), read 2026-12-22): e.g., Mini Review, Perspective, Case Report, Brief Research Report, Opinion (fees page). |
 | **APC (C-Type)** | CHF 0: e.g., Correction, Editorial, Addendum (fees page). |
 | **Subscription submission cost** | N/A: fully open access; the section page says charges apply only to articles accepted after peer review. |
 | **Currency risk** | Invoices in CHF per the earlier entry; not re-verified in the fees page text read. |
@@ -239,7 +239,7 @@ Counts are title-or-abstract keyword matches over the random sample of 1,090 abs
 |---------|--------|
 | **IRB requirement strictness** | Stated rule: research must follow the Declaration of Helsinki and local rules; prior approval from an institutional ethics committee is required and its details are entered at submission; informed consent must be written unless a committee waived it or local law does not require it; exempt studies must state their reasons (policies page: https://www.frontiersin.org/guidelines/policies-and-publication-ethics , read 2026-11-23). The page does not mention IRBs by that name. |
 | **Single-author acceptance** | 97 of 1,185 sampled journal-article records (8.2%) list one author (Crossref random sample, whole journal, 2026-11-23). Single-author work is published but uncommon. |
-| **Independent scholar friendliness** | Not addressed by the pages read: the policies page (https://www.frontiersin.org/guidelines/policies-and-publication-ethics, re-read live 2026-11-23) says the primary affiliation must be the institution at the time the research was conducted, with further affiliations addable in the submission system, and that institutional email addresses are preferable, with possible verification requests and a linked ORCID profile advised for authors without one (paraphrase). The APC (CHF 3,150 for A-type articles) applies without institutional cover; reduced fees exist for low and lower-middle income countries (fees page). |
+| **Independent scholar friendliness** | Not addressed by the pages read: the policies page (https://www.frontiersin.org/guidelines/policies-and-publication-ethics, re-read live 2026-11-23) says the primary affiliation must be the institution at the time the research was conducted, with further affiliations addable in the submission system, and that institutional email addresses are preferable, with possible verification requests and a linked ORCID profile advised for authors without one (paraphrase). The APC (CHF 3,250 for A-type articles) applies without institutional cover; reduced fees exist for low and lower-middle income countries (fees page). |
 | **Data transparency requirement** | Required: every article needs a data availability statement and the minimal dataset must be available following FAIR principles; some data types must be deposited publicly before publication; exceptions for ethical, legal or privacy reasons must be explained with an access contact; code sharing is "strongly encouraged" but not mandatory (policies page). Incomplete statements prevent the submission from entering review. |
 | **OPSEC compatibility** | The policies page allows omitting identifying details and keeping consent forms with the authors; case reports of fewer than three individuals are exempt from the data deposit rule. Open access visibility is the default (fees page); how often privacy exceptions are granted is not observable. |
 
@@ -251,7 +251,7 @@ Counts are title-or-abstract keyword matches over the random sample of 1,090 abs
 
 **AI-research finding (positioning — what the journal accepts now):** 心理學全領域，分 30 個 specialty sections，涵蓋認知心理、社會心理、臨床心理、發展心理、知覺、意識、人因、動物認知、組織心理等。每篇必須有明確的心理學核心基礎 (fundamental psychological basis)。明確排除：教育學/語言學/商業/經濟/管理/AI/環境等無心理學基礎的稿件、純技術性 (數位科技、神經網路分析) 研究、以及單純的文獻計量 (bibliometric) 研究。(2026-11-23 更正:期刊 about 頁現列 33 個 specialty sections。)
 
-**AI-research finding (experiential):** 知乎資料：2024 年接受率約 37%，近年拒稿率上升、審查趨嚴，非「易發」期刊 (儘管發文量大)。APC：Original Research 約 US$2,950、B 類 (如 case report) 約 US$1,850。 SciRev 綜合評分 3.8/5、審稿難度 3.2/5、報告品質 3.7/5；多數描述為速度快、互動式線上審稿論壇、審稿建設性。負評：有作者收到冷淡制式拒信、編輯中途退出後久候替補。聲譽爭議 (有具體來源)：Frontiers Media 曾列入 Beall 潛在掠奪性出版商清單；挪威科學索引 2023 年將其下調至 X 名單 (存疑渠道)；社群有『Frontiers 系列水刊』之辯。(2026-11-23:USD APC 與聲譽來源未重讀;期刊費用頁現列 A 類 CHF 3,150、B 類 CHF 2,500。)
+**AI-research finding (experiential):** 知乎資料：2024 年接受率約 37%，近年拒稿率上升、審查趨嚴，非「易發」期刊 (儘管發文量大)。APC：Original Research 約 US$2,950、B 類 (如 case report) 約 US$1,850。 SciRev 綜合評分 3.8/5、審稿難度 3.2/5、報告品質 3.7/5；多數描述為速度快、互動式線上審稿論壇、審稿建設性。負評：有作者收到冷淡制式拒信、編輯中途退出後久候替補。聲譽爭議 (有具體來源)：Frontiers Media 曾列入 Beall 潛在掠奪性出版商清單；挪威科學索引 2023 年將其下調至 X 名單 (存疑渠道)；社群有『Frontiers 系列水刊』之辯。(2026-11-23:USD APC 與聲譽來源未重讀;期刊費用頁現列 A 類 CHF 3,150、B 類 CHF 2,500。 2026-12-22: the fees page now lists CHF 3,250 for A-type and CHF 2,600 for B-type articles.)
 
 **Sources cited in this pass:**
 - SciRev journal stats (n=33): https://scirev.org/journal/frontiers-in-psychology/
@@ -262,7 +262,7 @@ Counts are title-or-abstract keyword matches over the random sample of 1,090 abs
 - publisher aims&scope: https://www.frontiersin.org/journals/psychology/about
 - recent-topics + scope synthesis (research.com): https://research.com/journal/frontiers-in-psychology
 - reputation/predatory 爭議 (Wikipedia, 引 Beall/挪威索引): https://en.wikipedia.org/wiki/Frontiers_in_Psychology
-- 小木虫 muchong 投稿討論串: https://muchong.com/html/201605/10326757.html
+- 小木虫 muchong 投稿討論串: https://muchong.com/html/201605/10326757.html (2026-12-22: only the page shell opens; what this line rests on could not be confirmed)
 - 知乎投稿攻略 (接受率/審稿人數/APC): https://zhuanlan.zhihu.com/p/501241722
 
 **Fields no evidence was found for:**
@@ -303,12 +303,12 @@ Each line names the recorded fact it rests on.
 - Missing or incomplete data availability statement: "prevent[s] submission from entering review" (Soft Metadata > Practical Concerns).
 - Human-participant research without institutional ethics approval and consent (Practical Concerns > IRB).
 - Undisclosed AI-generated text or figures (Policies > AI Policy).
-- A non-payable APC: A-type articles cost CHF 3,150 unless covered by an institution, reduced for low or lower-middle income countries, or supported by fee support (Policies > Open Access).
+- A non-payable APC: A-type articles cost CHF 3,250 unless covered by an institution, reduced for low or lower-middle income countries, or supported by fee support (Policies > Open Access).
 - Over the word limit of the chosen article type, e.g. 12,000 for Original Research, 2,000 for Opinion (Format > Word limit).
 
 ### Soft Tax
 
-Cost: CHF 3,150 for A-type articles, CHF 2,500 for B-type (Open Access). Disclosure and data burden: a data availability statement on every article, FAIR-aligned minimal dataset, ethics statement, AI disclosure in acknowledgments and methods (Practical Concerns; AI Policy). Review: 2.3 rounds and 3.1 months total from n=33 SciRev reviews (Review Cycle Time). Scope: section-level fit could not be checked, since the section page showed no scope text (Subject Density); the journal-level exclusions apply (Format > Article Types).
+Cost: CHF 3,250 for A-type articles, CHF 2,600 for B-type (Open Access). Disclosure and data burden: a data availability statement on every article, FAIR-aligned minimal dataset, ethics statement, AI disclosure in acknowledgments and methods (Practical Concerns; AI Policy). Review: 2.3 rounds and 3.1 months total from n=33 SciRev reviews (Review Cycle Time). Scope: section-level fit could not be checked, since the section page showed no scope text (Subject Density); the journal-level exclusions apply (Format > Article Types).
 
 ### Best Suited For
 
@@ -332,7 +332,7 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 
 | Rank | Journal | Why this fallback works |
 |------|---------|------------------------|
-| 1 | [Collabra: Psychology](./collabra-psychology.md) | Its entry now records a fully open access model with a $1,450 APC, a mandatory open data policy and no numeric word limit; relevant if the paper is rigorous and the data can be shared. |
+| 1 | [Collabra: Psychology](./collabra-psychology.md) | Its entry now records a fully open access model with an APC of USD 1,450 (USD 1,494 from January 2027), a mandatory open data policy and no numeric word limit; relevant if the paper is rigorous and the data can be shared. |
 | 2 | [Self and Identity](./self-and-identity.md) | Its entry records a Taylor & Francis single-anonymized journal publishing predominantly quantitative or experimental work; relevant only for self- and identity-focused papers. |
 | 3 | [Review of General Psychology](./review-of-general-psychology.md) | Its entry records a scope of "historical, theoretical, or critical studies of psychology" and a 5,000–10,000-word limit; relevant if a Hypothesis and Theory paper is integrative rather than empirical. |
 
@@ -355,3 +355,4 @@ Fallbacks are chosen from what the corpus entries record; none was re-verified i
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; Clarivate figures removed (subscription data). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; publishing fees corrected from CHF 3,150 to CHF 3,250 (A-type) and from CHF 2,500 to CHF 2,600 (B-type); a forum link that no longer shows its thread marked. | @Zaious (AI-assisted) |

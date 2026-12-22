@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (per Oxford UP default) (Permitted on subject-specific preprint servers) | |
+| Pre-submission | Yes ([source](https://academic.oup.com/acn/pages/author-guidelines), read 2026-12-22) | The cover letter must disclose the preprint, with a copy |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 (varies by journal — Oxford typical) months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: optional open access for a charge ([source](https://academic.oup.com/acn/pages/why-publish), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 4,823 — third-party (OpenAlex); the journal's pages give no amount and point to OUP's APC tool ([source](https://academic.oup.com/acn/pages/author-guidelines); [source](https://api.openalex.org/sources/issn:0887-6177), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 4,968 excl. tax if open access is chosen ([source](https://global.oup.com/fdscontent/academic/xls/openaccess/charges.xlsx), read 2026-12-22); 20% off for society members |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -272,3 +272,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,968; preprint rule sourced. | @Zaious (AI-assisted) |

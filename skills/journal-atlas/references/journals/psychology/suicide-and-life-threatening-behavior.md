@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-anonymous (single-blind): author identity is visible to reviewers, reviewer identity is anonymous to authors. Internal editorial submissions (authors who are editor/editorial board) are passed to an external editor without conflict of interest to avoid bias. |
+| **Type** | Single-anonymous (single-blind): author identity is visible to reviewers, reviewer identity is anonymous to authors. Internal editorial submissions (authors who are editor/editorial board) are passed to an external editor without conflict of interest to avoid bias ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is a Wiley journal and Wiley's site-wide Generative AI policy applies (no additional SLTB-specific rules seen). Policy points (relayed facts, not verbatim): LLMs (such as ChatGPT) do not qualify for authorship, because authorship requires accountability and AI cannot bear it; authors who use generative AI tools to prepare a manuscript must disclose details of use in the Methods section (or an appropriate alternative place where there is no Methods). It is a "conditionally allowed + mandatory disclosure" type of policy, neither a total ban nor completely hands-off, so leniency is set at 3/5. gate=conditional (usable once disclosed, but may not be listed as author; no rules were found on whether it covers review comments/reviewers' use of AI, so this is undetermined). |
-| **Source URL** | https://authors.wiley.com/ethics-guidelines/index.html |
+| **Summary** | Wiley's standard paragraph, printed on the journal's author page: AI tools cannot be listed as an author; if an author has used such a tool to develop any portion of the manuscript, its use must be described, transparently and in detail, in the Methods or Acknowledgements section ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley): spelling and grammar tools need no disclosure; AI must not generate or alter original research data or results (reading of 2026-07-13); AI-made or edited visuals are disclosed in the figure caption ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3350 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,070 / GBP 2,750 / EUR 3,380 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/fundedaccess.html), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Original articles: 5,000 words ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Structured, 200 words ([source](https://onlinelibrary.wiley.com/page/journal/1943278X/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -265,3 +266,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,350 to USD 4,070; open access model filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page; word and abstract limits filled. | @Zaious (AI-assisted) |

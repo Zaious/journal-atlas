@@ -39,7 +39,7 @@
 | **h-index** | 233 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.13 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The only SciRev review describes a manuscript overturned from minor revision to rejection in the third round, because a new reviewer was added midway whose opinion conflicted with the other two reviewers' yet was adopted by the editor; the author expressed dissatisfaction with the consistency of the process, and publication was delayed by about a year and a half overall. The sample size is only 1 and cannot be extrapolated as a general phenomenon. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | 16% (2025) ([source](https://onlinelibrary.wiley.com/journal/10974679/journal-metrics), read 2026-12-22). Other notes: The only SciRev review describes a manuscript overturned from minor revision to rejection in the third round, because a new reviewer was added midway whose opinion conflicted with the other two reviewers' yet was adopted by the editor; the author expressed dissatisfaction with the consistency of the process, and publication was delayed by about a year and a half overall. The sample size is only 1 and cannot be extrapolated as a general phenomenon. | 2026-12-22 (rate); AI research (other notes) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [168/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind |
+| **Type** | Double anonymous ([source](https://onlinelibrary.wiley.com/page/journal/10974679/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/10974679/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3450 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10974679/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,850 / GBP 2,580 / EUR 3,220 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10974679/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 250 words or less ([source](https://onlinelibrary.wiley.com/page/journal/10974679/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,450 to USD 3,850; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; acceptance rate added. | @Zaious (AI-assisted) |

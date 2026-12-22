@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Double anonymized ([source](https://journals.sagepub.com/author-instructions/PRX), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | SAGE group-wide unified policy (not journal-specific): AI tools fall into three classes — assistive (improving language/grammar/structure) need no disclosure; generative (producing content, directly affecting methodology/analysis/results/conclusions) must be disclosed at submission for editors to assess; prohibited (fabricating data, replacing human research participants, presenting undisclosed generated content as original findings). SAGE states that it "will not reject a manuscript solely because use of GenAI tools is disclosed", but undisclosed improper use can lead to rejection at any stage of the publication process. No stricter or looser journal-specific clause for Psychological Reports was seen. |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Summary** | Journal's guidelines: AI chatbots such as ChatGPT should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/PRX), read 2026-12-22). Publisher-wide (SAGE, reading of 2026-07-13): AI tools fall into three classes — assistive (improving language/grammar/structure) need no disclosure; generative (producing content, directly affecting methodology/analysis/results/conclusions) must be disclosed at submission for editors to assess; prohibited (fabricating data, replacing human research participants, presenting undisclosed generated content as original findings). SAGE states that it "will not reject a manuscript solely because use of GenAI tools is disclosed", but undisclosed improper use can lead to rejection at any stage of the publication process |
+| **Source URL** | https://journals.sagepub.com/author-instructions/PRX |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/PRX), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/PRX), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -263,3 +264,4 @@ According to 知乎 search summaries (the original could not be verified directl
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; home link corrected (the old address redirects to advertising sites). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; peer review type filled; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

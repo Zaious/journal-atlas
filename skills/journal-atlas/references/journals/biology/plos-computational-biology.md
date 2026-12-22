@@ -22,6 +22,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://journals.plos.org/ploscompbiol/ |
 | **Author Guidelines** | https://journals.plos.org/ploscompbiol/s/submission-guidelines |
+| **Submission Languages** | English ([source](https://journals.plos.org/ploscompbiol/s/submission-guidelines), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S86033158 |
@@ -99,7 +100,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access, CC BY licence ([source](https://journals.plos.org/ploscompbiol/s/journal-information), read 2026-12-19) |
+| **Model** | Full OA, CC BY licence ([source](https://journals.plos.org/ploscompbiol/s/journal-information), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 3,165 (research article) ([source](https://plos.org/publish/fees/), read 2026-12-19) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -246,3 +247,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA"; submission language added. | @Zaious (AI-assisted) |

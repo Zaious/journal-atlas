@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 4940 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/1098108X/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,370 / GBP 2,910 / EUR 3,640 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/1098108X/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -221,7 +221,7 @@
 
 **Cross-language checks performed (mandatory per methodology):**
 - 小木虫 muchong.com: no dedicated muchong thread surfaced in search results for this journal; query returned only aggregator/mirror sites (xueshu.com, iikx.com, LetPub, sfabiao, haofabiao) rather than muchong forum posts — effectively 0 first-hand muchong results.
-- LetPub (Chinese aggregator, muchong-adjacent audience): yielded concrete data — review speed '4-8周/偏慢' (~7.2 weeks independent estimate), acceptance difficulty tagged '容易', 0.8% Chinese-author share, Gold OA share 55.88%, APC $4,940.
+- LetPub (Chinese aggregator, muchong-adjacent audience): yielded concrete data — review speed '4-8周/偏慢' (~7.2 weeks independent estimate), acceptance difficulty tagged '容易', 0.8% Chinese-author share, Gold OA share 55.88%, APC $4,940 (LetPub's figure; the publisher's own is in Open Access above).
 - 知乎 zhihu: 0 relevant results — search returned only the same aggregator/mirror pages, no zhihu answer or discussion thread found.
 - Reddit r/AskAcademia (and general reddit.com search): 0 results — site:reddit.com query returned no Reddit threads about this journal's review process.
 
@@ -261,3 +261,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,940 to USD 4,370; open access model filled. | @Zaious (AI-assisted) |

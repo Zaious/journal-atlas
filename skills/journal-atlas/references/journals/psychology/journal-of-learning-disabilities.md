@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid via Sage Choice, Sage's open access option for hybrid subscription journals (publisher-wide; not confirmed on a JLD-specific page) ([source](https://www.sagepub.com/journals/information-for-authors/publishing-options/hybrid-open-access-sage-choice), read 2026-12-18) |
-| **APC (if OA chosen)** | $3,650 if open access is chosen — third-party (OpenAlex via JournalCompass, observed 2026-11-01) ([source](https://journalcompass.com/en/journals/journal-of-learning-disabilities-00222194.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -265,3 +265,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC/decision time/acceptance rate (third-party)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910. | @Zaious (AI-assisted) |

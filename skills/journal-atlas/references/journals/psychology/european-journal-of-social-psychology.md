@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (Wiley permits preprints on subject-specific servers) | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/10990992/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | No updates (per Wiley default) | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -269,3 +269,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

@@ -112,7 +112,7 @@
 | **Word limit (Discussion papers / Interviews)** | 2,500 words |
 | **Word limit (Rebuttals / Commentaries)** | 1,000 words |
 | **Word limit negotiability** | The guide says "exceptions to these length guidelines can be granted in special cases". The earlier "hard limit, strictly enforced" is not what the guide says. |
-| **Abstract limit** | 150 words (guide). The earlier entry said 250; that does not match the guide snapshot. |
+| **Abstract limit** | Not more than 250 words ([source](https://www.sciencedirect.com/journal/new-ideas-in-psychology/publish/guide-for-authors), read 2026-12-22). The copy of the guide archived on 2024-03-14 said 150 |
 | **Highlights** | Mandatory: 3–5 bullets, at most 85 characters each, including spaces (guide). |
 | **Reference limit** | No numeric limit stated. Style: APA 7th edition (guide). |
 | **Supplementary material** | The guide has a Supplementary material section; its rules were not read in detail. |
@@ -176,7 +176,7 @@ Evidence base: the Crossref/Semantic Scholar counts described under Orientation 
 ### Framing Requirements
 
 - **Mandatory framing?** Stated as scope, not as a numbered submission rule. The journal asks for "new and seminal ideas" and says empirical papers are accepted "only as long as they focus on conceptual issues and are theoretically creative" (aims page, Wayback snapshot 2023-08-03: https://web.archive.org/web/20230803002427/https://www.sciencedirect.com/journal/new-ideas-in-psychology/about/aims-and-scope ). The 2026-10-17 home snapshot describes "innovative, conceptual and theoretical contributions across all fields of Psychology" (https://web.archive.org/web/20261017152109/https://www.sciencedirect.com/journal/new-ideas-in-psychology ).
-- **What the guide requires of a submission:** the introduction should state the objectives and background "avoiding a detailed literature survey"; a Theory section "should extend, not repeat" the introduction; mandatory Highlights (3–5 bullets) and an abstract of at most 150 words; accepted types are full-length theory or method articles, discussion papers, interviews and peer commentaries or rebuttals (Guide for Authors, Wayback snapshot 2024-03-14: https://web.archive.org/web/20240314042246/https://www.sciencedirect.com/journal/new-ideas-in-psychology/publish/guide-for-authors ).
+- **What the guide requires of a submission:** the introduction should state the objectives and background "avoiding a detailed literature survey"; a Theory section "should extend, not repeat" the introduction; mandatory Highlights (3–5 bullets) and an abstract (now not more than 250 words; 150 in this copy); accepted types are full-length theory or method articles, discussion papers, interviews and peer commentaries or rebuttals (Guide for Authors, Wayback snapshot 2024-03-14: https://web.archive.org/web/20240314042246/https://www.sciencedirect.com/journal/new-ideas-in-psychology/publish/guide-for-authors ).
 - **Consequences of ignoring it:** the only stated consequence is that papers are first assessed by the editor "for suitability" and only suitable ones go to reviewers (guide, Peer review). Whether a routine empirical report is turned away at that stage is an inference from the aims sentence; no page read says so. Context count: experiment/experimental vocabulary appears in 12 of 291 records (4.1%), so empirical work is published but is a minority in the counted records.
 
 ### Methodological Preferences
@@ -198,7 +198,7 @@ Scores follow this pass's own count convention (not a publisher rule): hits ÷ 2
 |--------|--------|
 | **First-person voice acceptance (0-5)** | 3 — measured on the 59 available abstracts only (Semantic Scholar text for Crossref DOIs; skewed toward 2021: 39 of the 59). 43 of 59 (73%) contain a first-person pronoun (I, we, my, our) and 28 of 59 (47%) contain "I" or "we" followed by a reporting verb such as argue, examine, show or propose. Examples of abstracts with first person (DOIs): 10.1016/j.newideapsych.2020.100822 ("I argue"), 10.1016/j.newideapsych.2021.100856 ("We argue"), 10.1016/j.newideapsych.2021.100857 ("we draw"), 10.1016/j.newideapsych.2022.100986 ("I argue"). Not 4-5: the sample is small and no editorial statement was found. The earlier "2, third-person is the norm" is not what these abstracts show. |
 | **Expected density** | Main-text density not measured: full texts are paywalled and ScienceDirect returns 403. The guide contains no first-person guidance (searched the guide text, snapshot 2024-03-14). |
-| **Writing style notes** | From the guide (https://web.archive.org/web/20240314042246/https://www.sciencedirect.com/journal/new-ideas-in-psychology/publish/guide-for-authors ): APA 7th edition; numbered sections (1, 1.1, ...); abstract of at most 150 words; at most 6 keywords; mandatory Highlights of 3–5 bullets under 85 characters each; the introduction should avoid a detailed literature survey. The earlier note about "4E vocabulary and jargon tolerance" is not supported by the counts (embodied/enactive in 5 of 291 records). |
+| **Writing style notes** | From the guide (https://web.archive.org/web/20240314042246/https://www.sciencedirect.com/journal/new-ideas-in-psychology/publish/guide-for-authors ): APA 7th edition; numbered sections (1, 1.1, ...); abstract of not more than 250 words (150 in this copy); at most 6 keywords; mandatory Highlights of 3–5 bullets under 85 characters each; the introduction should avoid a detailed literature survey. The earlier note about "4E vocabulary and jargon tolerance" is not supported by the counts (embodied/enactive in 5 of 291 records). |
 
 ### Reviewer Pool Characteristics
 
@@ -282,7 +282,7 @@ Overall `signal_quality` for this pass: **3/5**. Per layer: policy and format 3/
 - SciRev re-read 2026-11-23: 1 review, first round 4.7 weeks, 1 round, outcome rejected, rating 0/5; other fields n/a. LetPub reviewer-rating section: 0 reviews (https://www.letpub.com/journal-selector/journal/13151 , via search summary). A Chinese-language and an English search on 2026-11-23 for 小木虫, 知乎, Reddit and LetPub experience reports: 0 journal-specific posts. Editage publishes a time-to-publication distribution (secondary, unverified, not used as evidence): https://editage.com/research-solutions/journal/new-ideas-in-psychology/17770
 - Not re-checked: SCImago quartile, JCR, CiteScore, the current editorial board, the live Guide for Authors.
 
-**Open problems recorded, not resolved:** abstract limit (150 words per the 2024 guide snapshot) and word-limit scope should be re-read on the live guide; whether the 24-month embargo still applies in 2026; Subject Density counts are topic-assignment counts of unstated window.
+**Open problems recorded, not resolved:** word-limit scope should be re-read on the live guide; whether the 24-month embargo still applies in 2026; Subject Density counts are topic-assignment counts of unstated window.
 
 ---
 
@@ -298,7 +298,7 @@ Each line names the recorded fact it rests on.
 
 ### Soft Tax
 
-Trimming burden: a 7,500-word ceiling against the normally 5,000–8,000, up to 10,000 range recorded for Theory & Psychology (Format; that entry's Format table). Formatting burden: APA 7th edition, numbered sections, Highlights of 3–5 bullets, an abstract of at most 150 words, CRediT roles, an anonymized manuscript plus a separate title page (Format). Visibility burden: public repository posting of the accepted manuscript waits 24 months, although a preprint may be shared at any time under Elsevier's sharing page (Policies > Preprint Policy). Scope risk, inferred: the aims page accepts empirical papers only if they focus on conceptual issues and are theoretically creative, and only 12 of 291 counted records mention experiments (Orientation); this inference is mine, no page states a rejection pattern.
+Trimming burden: a 7,500-word ceiling against the normally 5,000–8,000, up to 10,000 range recorded for Theory & Psychology (Format; that entry's Format table). Formatting burden: APA 7th edition, numbered sections, Highlights of 3–5 bullets, an abstract of not more than 250 words, CRediT roles, an anonymized manuscript plus a separate title page (Format). Visibility burden: public repository posting of the accepted manuscript waits 24 months, although a preprint may be shared at any time under Elsevier's sharing page (Policies > Preprint Policy). Scope risk, inferred: the aims page accepts empirical papers only if they focus on conceptual issues and are theoretically creative, and only 12 of 291 counted records mention experiments (Orientation); this inference is mine, no page states a rejection pattern.
 
 ### Best Suited For
 
@@ -343,3 +343,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-11-23 | Verifier corrections: editorial-board counts recounted per entry from the 2023-08-03 archive (United States 9, Turkey 2, one each in 12 other countries; Canada 5, Poland 2 unchanged) | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: old tier wording removed; topic names updated to OpenAlex's current ones; passed deadlines marked. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit corrected from 150 to 250 words, here and in four other lines. | @Zaious (AI-assisted) |

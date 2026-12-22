@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2890 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10826/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,290 / GBP 2,390 / EUR 2,690 excl. tax if open access is chosen ([source](https://link.springer.com/journal/10826/how-to-publish-with-us), read 2026-12-22); USD 3,490 / GBP 2,590 / EUR 2,890 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
+| **Submission fee** | No page charges; the page read does not name a submission fee ([source](https://link.springer.com/journal/10826/submission-guidelines), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Not more than 30 pages, including all tables, figures and references (limit stated in pages) ([source](https://link.springer.com/journal/10826/submission-guidelines), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Single paragraph, not more than 250 words ([source](https://link.springer.com/journal/10826/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -264,3 +265,4 @@ Assessments are polarised. Positive (AJustPeer, 1 report): review comments 'deta
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,890 to USD 3,290; open access model filled; abstract limit filled; submission fee added; word limit filled. | @Zaious (AI-assisted) |

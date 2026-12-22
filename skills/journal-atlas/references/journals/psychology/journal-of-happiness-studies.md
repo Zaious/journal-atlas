@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Authors are anonymous to reviewers (at least two reviewers); the author guidelines state that authors remain anonymous to reviewers throughout peer review and that authors must de-identify the manuscript themselves; this is author-anonymized (double-blind/single-blind leaning to double-blind). At least 2 reviewers per original research article. |
+| **Type** | Double blind: authors stay anonymous to the reviewers and must remove identifying details from the manuscript; at least two reviewers for an original research article ([source](https://link.springer.com/journal/10902/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Springer Nature's company-wide standard AI policy applies (not a clause specific to this journal): LLMs may not be listed as authors; LLM use in research must be recorded in Methods (or a suitable alternative section); pure "AI-assisted copy editing" (improving readability/grammar/spelling) need not be declared; AI-generated images may not be published; reviewers may not upload manuscripts to generative AI tools; zero tolerance for deliberate and non-transparent misuse. Use is allowed but on condition of "disclosure/documentation", so gate=conditional, leniency=4. |
+| **Summary** | Journal's guidelines: LLMs such as ChatGPT do not meet the authorship criteria; LLM use should be documented in the Methods section (or a suitable other part); AI-assisted copy editing of human-written text need not be declared ([source](https://link.springer.com/journal/10902/submission-guidelines), read 2026-12-22). Publisher-wide (Springer Nature, reading of 2026-07-13): AI-generated images are not accepted |
 | **Source URL** | https://link.springer.com/journal/10902/submission-guidelines |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3090 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10902/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,590 / GBP 2,590 / EUR 2,890 excl. tax if open access is chosen ([source](https://link.springer.com/journal/10902/how-to-publish-with-us), read 2026-12-22); USD 3,590 / GBP 2,590 / EUR 2,890 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Not more than 10,000 words and not less than 5,000; the average article has about 7,500 words ([source](https://link.springer.com/journal/10902/submission-guidelines), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/10902/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -266,3 +266,4 @@ Review difficulty rated 3.8/5.0 (on the hard side), review report quality 3.1/5.
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,090 to USD 3,590; open access model filled; abstract limit filled; peer review type checked and sourced; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

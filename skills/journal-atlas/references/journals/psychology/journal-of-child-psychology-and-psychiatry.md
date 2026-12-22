@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://acamh.onlinelibrary.wiley.com/journal/14697610 |
 | **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/14697610/homepage/forauthors.html |
+| **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/14697610/homepage/forauthors.html), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S177929781 |
@@ -108,7 +109,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | Original articles not more than 5,000 words, including title page and abstract, not including references and tables ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) |
+| **Word limit** | Original articles: not more than 5,000 words, including title page and abstract, not including references and tables ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-22). Another live Wiley page of the journal says 6,000 words, including references, tables and figures ([source](https://onlinelibrary.wiley.com/page/journal/14697610/homepage/forauthors.html), read 2026-12-22): ask the editorial office |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | Not more than 300 words, structured (Background, Methods, Results, Conclusions) ([source](https://acamh.onlinelibrary.wiley.com/hub/journal/14697610/forauthors.html), read 2026-12-18) |
 | **Reference limit** | *(pending)* |
@@ -289,3 +290,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: submission language added; word limit: two live author pages disagree, both now given. | @Zaious (AI-assisted) |

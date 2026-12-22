@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3390 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/10764/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,890 / GBP 2,590 / EUR 2,990 excl. tax if open access is chosen ([source](https://link.springer.com/journal/10764/how-to-publish-with-us), read 2026-12-22); USD 3,990 / GBP 2,690 / EUR 3,090 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,390 to USD 3,890; open access model filled. | @Zaious (AI-assisted) |

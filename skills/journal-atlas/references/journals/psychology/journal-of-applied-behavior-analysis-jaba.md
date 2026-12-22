@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous (blind) peer review — JABA requires authors to anonymise the manuscript and attach a separate author information page; search summaries mention some discussion indicating that most submissions still default to double-blind, but the official page text could not be read directly to confirm the details (the page returned 402). |
+| **Type** | Double anonymous: authors anonymise the manuscript and send a separate page with author information ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | JABA's specific author page (returned 402 Payment Required) and Wiley's AI guidelines page (403 Forbidden) could not be fetched directly; what follows is Wiley's general publisher policy, cross-checked through search summaries but not verified on a first-hand page, and the search summary of the JABA page shows it adopts the same framework: AI may not be listed as an author and is not responsible for the research; if GenAI tools are used to produce manuscript content, it must be disclosed in Methods or Acknowledgements; AI tools for pure grammar/spelling editing need no disclosure; using GenAI to generate or alter original research data/figures is prohibited; reviewers may only use GenAI to polish report wording and must disclose this to the editor, and may not upload the full unpublished manuscript to public AI tools. This is a Wiley publisher-level policy; no tightened or relaxed version set by JABA itself was found, so it is marked conditional (usable with disclosure, neither a total ban nor completely unrestricted). The leniency score of 2 is because generating research data/results with AI is explicitly prohibited and disclosure is required, which is medium-low leniency. |
-| **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ (403 on direct fetch, corroborated via WebSearch summaries) and https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html (JABA author guidelines page, 402 on direct fetch) |
+| **Summary** | Wiley's standard paragraph, printed on the journal's author page: AI tools cannot be listed as an author; if an author has used such a tool to develop any portion of the manuscript, its use must be described, transparently and in detail, in the Methods or Acknowledgements section ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley): spelling and grammar tools need no disclosure; AI must not generate or alter original research data or results (reading of 2026-07-13); AI-made or edited visuals are disclosed in the figure caption ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3140 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,600 / GBP 2,360 / EUR 3,010 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/fundedaccess.html), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit read for the whole article; the introduction and discussion sections together have at most 3,000 words ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 words or fewer, structured or unstructured ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -264,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,140 to USD 3,600; open access model filled; peer review type checked and sourced; abstract limit filled; preprint rule filled; submission fee added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

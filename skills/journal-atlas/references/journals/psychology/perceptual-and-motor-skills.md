@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (double-blind) |
+| **Type** | Double anonymized ([source](https://journals.sagepub.com/author-instructions/PMS), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | publisher-level (SAGE) policy, not a journal-specific page. Assistive AI (grammar/proofreading/structure suggestions) need not be disclosed; generative AI (literature review, translation, code generation, data visualisation, image generation, citation compilation etc.) must be disclosed in methods or acknowledgements, with authors verifying the correctness of the output. Prohibited: undisclosed use of generative AI, AI-generated fabricated content/data, using GenAI to replace qualitative research respondents, AI-generated images passed off as original research results, GenAI-generated editorial decision letters or review comments. AI may not be listed as an author. Reviewers who misuse GenAI will no longer be invited to review. This is SAGE's site-wide policy; no journal-specific AI policy page or stricter clause for Perceptual and Motor Skills was found. |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Summary** | Journal's guidelines: AI chatbots such as ChatGPT should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/PMS), read 2026-12-22). Publisher-wide (SAGE, reading of 2026-07-13): Assistive AI (grammar/proofreading/structure suggestions) need not be disclosed; generative AI (literature review, translation, code generation, data visualisation, image generation, citation compilation etc.) must be disclosed in methods or acknowledgements, with authors verifying the correctness of the output. Prohibited: undisclosed use of generative AI, AI-generated fabricated content/data, using GenAI to replace qualitative research respondents, AI-generated images passed off as original research results, GenAI-generated editorial decision letters or review comments. AI may not be listed as an author. Reviewers who misuse GenAI will no longer be invited to review |
+| **Source URL** | https://journals.sagepub.com/author-instructions/PMS |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/PMS), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/PMS), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Unstructured, 150-250 words ([source](https://journals.sagepub.com/author-instructions/PMS), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -262,3 +263,4 @@ The only 1 review outcome recorded on SciRev is a rejection, with the review com
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

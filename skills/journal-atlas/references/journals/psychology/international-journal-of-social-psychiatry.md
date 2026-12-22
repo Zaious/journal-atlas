@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is SAGE's publisher-wide AI policy (no journal-specific ISP addendum found). Assistive AI (grammar/language/structural editing) needs no disclosure. Generative AI whose output affects methodology, analysis, results, or conclusions must be disclosed at submission for editorial evaluation. AI tools cannot be credited as an author. Undisclosed GenAI use is grounds for rejection; fabricating data, AI-conducted interviews, and AI-generated images presented as original data are explicitly prohibited. Policy text found is the generic SAGE corporate policy page, not a page naming International Journal of Social Psychiatry specifically, so confidence that it applies unmodified to this journal is moderate, not confirmed first-hand. |
-| **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
+| **Summary** | Journal's guidelines: AI chatbots such as ChatGPT should not be listed as authors ([source](https://journals.sagepub.com/author-instructions/ISP), read 2026-12-22). Publisher-wide (SAGE, reading of 2026-07-13): Assistive AI (grammar/language/structural editing) needs no disclosure. Generative AI whose output affects methodology, analysis, results, or conclusions must be disclosed at submission for editorial evaluation. AI tools cannot be credited as an author. Undisclosed GenAI use is grounds for rejection; fabricating data, AI-conducted interviews, and AI-generated images presented as original data are explicitly prohibited |
+| **Source URL** | https://journals.sagepub.com/author-instructions/ISP |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/ISP), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -103,7 +103,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: optional open access for a fee via the Sage Choice program ([source](https://journals.sagepub.com/author-instructions/ISP), read 2026-12-18) |
-| **APC (if OA chosen)** | $3,900 if open access is chosen — third-party (OpenAlex list price via OpenJournalRank, snapshot 2026-09-23); no fees to submit or publish otherwise ([Sage](https://journals.sagepub.com/author-instructions/ISP); [OpenJournalRank](https://openjournalrank.com/en/journals/S92508993/), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,170 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no fees to submit or publish otherwise ([Sage](https://journals.sagepub.com/author-instructions/ISP), read 2026-12-18) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/ISP), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -266,3 +267,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review (corrected to double-anonymized), word limit, open access model, APC), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

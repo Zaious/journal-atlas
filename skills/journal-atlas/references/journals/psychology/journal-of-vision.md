@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | 1850 USD |
+| **APC (if OA chosen)** | USD 1,850 — third-party (OpenAlex; no figure was read on a page of the journal) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -262,3 +262,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee marked as a third-party figure. | @Zaious (AI-assisted) |

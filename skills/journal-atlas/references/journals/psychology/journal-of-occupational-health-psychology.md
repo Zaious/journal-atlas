@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized — APA's official term is "masked review"; author name/affiliation appear only on a separate title page, not in the manuscript body (verified via apa.org/pubs/journals/ocp/submit, 2026-07-20). |
+| **Type** | Double anonymized (APA calls it "masked review"): author names and affiliations appear only on a separate title page ([archived copy of 2025-11-29](https://web.archive.org/web/20251129144512/https://www.apa.org/pubs/journals/ocp), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | No (per APA default) |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -108,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Standard manuscripts: not more than 40 double-spaced pages, excluding figures, tables, references and appendices (limit stated in pages); Research Notes 20 pages ([archived copy of 2025-11-29](https://web.archive.org/web/20251129144512/https://www.apa.org/pubs/journals/ocp), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words, on a separate page ([archived copy of 2025-11-29](https://web.archive.org/web/20251129144512/https://www.apa.org/pubs/journals/ocp), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -271,3 +271,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |

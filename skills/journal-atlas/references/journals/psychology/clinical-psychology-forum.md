@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Not conventional double-blind academic peer review. CPF has a named 'Reviewer Panel and Editorial Board' drawn from current DCP (Division of Clinical Psychology) members with 5+ years post-qualification experience; panel meets virtually ~3x/year and reviewers are credited by name monthly inside the cover. This reads as a practitioner/editorial-collective review model for a professional bulletin, not blinded external academic refereeing. A joint Clinical Editor + Managing Editor model is also mentioned in passing (source: WebSearch snippet of bps.org.uk page, page itself returned HTTP 403 on direct fetch so this is a secondary-source paraphrase, not primary-text confirmation). |
+| **Type** | Peer reviewed; the journal was working towards double-blind review ([archived copy of 2022-08-03](https://web.archive.org/web/20220803003318/https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf), read 2026-12-22). Not conventional double-blind academic peer review. CPF has a named 'Reviewer Panel and Editorial Board' drawn from current DCP (Division of Clinical Psychology) members with 5+ years post-qualification experience; panel meets virtually ~3x/year and reviewers are credited by name monthly inside the cover. This reads as a practitioner/editorial-collective review model for a professional bulletin, not blinded external academic refereeing. A joint Clinical Editor + Managing Editor model is also mentioned in passing (source: WebSearch snippet of bps.org.uk page, page itself returned HTTP 403 on direct fetch so this is a secondary-source paraphrase, not primary-text confirmation). |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | Reflective articles: no more than 2,000 words (BPS-hosted special-issue call; the general contributor guidelines were not read) ([source](https://cms.bps.org.uk/sites/default/files/2023-09/Clinical%20Psychology%20Forum%20354%20-%20Special%20Issue.%20Interrogating%20Disability,%20Part%202.pdf), read 2026-12-18) |
+| **Word limit** | Research articles: up to 3,000 words; reflective articles 2,000 words; opinion articles 3,500 words ([archived copy of 2022-08-03](https://web.archive.org/web/20220803003318/https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Under 250 words ([archived copy of 2022-08-03](https://web.archive.org/web/20220803003318/https://cms.bps.org.uk/sites/default/files/2022-07/Clinical%20Psychology%20Forum%20-%20Guidelines%20for%20Contributors.pdf), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -264,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit (reflective articles), open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |

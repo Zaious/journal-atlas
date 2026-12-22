@@ -68,13 +68,13 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Transparent peer review (if the article is published, the review reports are published with it, but reviewers are not named; at least 2 independent reviewers are required, and in special/emerging fields an article may exceptionally be published on just 1 report) |
+| **Type** | Transparent peer review: if the article is published, the reviewer reports are published with it under a CC BY licence, and reviewers are not named ([source](https://link.springer.com/journal/40359/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
 | **Reviewer recommendations** | *(pending)* |
 
-> Source: https://bmcpsychology.biomedcentral.com/submission-guidelines/peer-review-policy
+> Source: https://link.springer.com/journal/40359/submission-guidelines, read 2026-12-22
 
 ### AI Policy
 
@@ -83,13 +83,13 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | The Springer Nature group's uniform policy (no journal-specific variant seen for BMC Psychology): AI may not be listed as an author; authors who use generative AI (such as ChatGPT) to produce or edit text/image content must disclose it in the Methods or Acknowledgments section; reviewers are prohibited from uploading manuscripts to generative AI tools, and if any part of the review was AI-assisted, reviewers must state this transparently in the report; zero tolerance for "undisclosed misuse". BMC Psychology's own submission-guidelines page could not be read directly because of the link.springer.com authentication wall (303 redirect to idp.springer.com); this conclusion is extrapolated from the generative-AI update pages of other journals in the same group (Reproductive Biology and Endocrinology, Health & Justice) and may not apply word for word to this journal. |
+| **Summary** | The Springer Nature group's uniform policy (no journal-specific variant seen for BMC Psychology): AI may not be listed as an author; authors who use generative AI (such as ChatGPT) to produce or edit text/image content must disclose it in the Methods or Acknowledgments section; reviewers are prohibited from uploading manuscripts to generative AI tools, and if any part of the review was AI-assisted, reviewers must state this transparently in the report; zero tolerance for "undisclosed misuse". This text comes from the generative-AI update pages of other journals in the same group (Reproductive Biology and Endocrinology, Health & Justice). |
 | **Source URL** | https://link.springer.com/journal/12958/updates/27837588 ; https://link.springer.com/journal/40352/updates/27831738 |
 
 ### Preprint Policy
 
 > AI-research note (not broken down per-stage): Allows citing/submitting versions of articles previously posted on public preprint servers, following the Springer Nature/BMC group's general preprint policy; no additional BMC Psychology-specific restriction seen
-> Source: https://bmcpsychology.biomedcentral.com/submission-guidelines
+> Source: https://support.springernature.com/en/support/solutions/articles/6000258807-preprints (publisher-wide), read 2026-12-22
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Full OA |
-| **APC (if OA chosen)** | 1054 USD |
+| **Model** | Full OA ([source](https://link.springer.com/journal/40359/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 2,090 / GBP 1,390 / EUR 1,690 excl. tax ([source](https://link.springer.com/journal/40359/how-to-publish-with-us), read 2026-12-22); USD 2,290 / GBP 1,490 / EUR 1,840 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793606/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -207,7 +207,7 @@ SciRev (n=7) ratings: review report quality 4.5/5, overall satisfaction with edi
 ### AI-Research Notes (sources, blanks, and cross-language checks)
 
 **Sources cited across this entry:**
-- https://bmcpsychology.biomedcentral.com/submission-guidelines/peer-review-policy (官方審稿政策頁,含官方統計數字)
+- https://link.springer.com/journal/40359/submission-guidelines (read 2026-12-22; replaces https://bmcpsychology.biomedcentral.com/submission-guidelines/peer-review-policy, no longer online: 官方審稿政策頁,含官方統計數字)
 - https://link.springer.com/journal/12958/updates/27837588 ; https://link.springer.com/journal/40352/updates/27831738
 - https://research.com/journal/bmc-psychology (aims/scope 二手彙整;原始 link.springer.com/journal/40359/aims-and-scope 因認證牆無法直接讀取)
 - https://scirev.org/journal/bmc-psychology/ (SciRev, n=7 reviews)
@@ -265,3 +265,4 @@ SciRev (n=7) ratings: review report quality 4.5/5, overall satisfaction with edi
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 1,054 to USD 2,090; open access model sourced; peer review type now cites the live guidelines; a claim on the number of reviewers, which no live page supports, removed. | @Zaious (AI-assisted) |

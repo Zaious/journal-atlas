@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (PsyArXiv / SSRN / SocArXiv permitted) | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/PSR), read 2026-12-22) | |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 0 (no embargo — SAGE default) months |
 | Version of Record | Restricted unless SAGE Choice OA paid | |
@@ -97,8 +97,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Optional open access via the Sage Choice programme and open access agreements ([guidelines](https://sagepub.com/docs/default-source/msg/submission-guidelines_-personality-and-social-psychology-review_-sage-journals.pdf?sfvrsn=fb1df3a1_4), read 2026-12-18) |
-| **APC (if OA chosen)** | No fees to submit or publish; open access options are available (amount not stated in the guidelines) ([guidelines](https://sagepub.com/docs/default-source/msg/submission-guidelines_-personality-and-social-psychology-review_-sage-journals.pdf?sfvrsn=fb1df3a1_4), read 2026-12-18) |
+| **Model** | Hybrid: optional open access via the Sage Choice programme and open access agreements ([guidelines](https://sagepub.com/docs/default-source/msg/submission-guidelines_-personality-and-social-psychology-review_-sage-journals.pdf?sfvrsn=fb1df3a1_4), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,170 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); no fees to submit or publish otherwise ([guidelines](https://sagepub.com/docs/default-source/msg/submission-guidelines_-personality-and-social-psychology-review_-sage-journals.pdf?sfvrsn=fb1df3a1_4), read 2026-12-18) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/PSR), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -274,3 +275,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; open access model worded as "Hybrid"; preprint rule sourced; submission fee added. | @Zaious (AI-assisted) |

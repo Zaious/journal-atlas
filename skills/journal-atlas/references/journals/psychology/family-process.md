@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (authors must anonymize manuscript + submit separate title page) |
+| **Type** | Double-anonymized (authors must anonymize manuscript + submit separate title page) ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No Family Process-specific AI policy page found; journal follows Wiley's publisher-wide generative AI author policy (generic, not journal-tailored). Policy: AI tools may assist manuscript drafting but must be transparently disclosed (Methods/Acknowledgements); grammar/spell-check tools excluded from disclosure; AI cannot be an author; AI must not be used to generate/alter research data/results; author retains full responsibility for accuracy. This is Wiley-wide policy language, not confirmed as reproduced verbatim on Family Process's own author-guidelines page (that page returned HTTP 402 on fetch, so journal-specific wording could not be directly verified). |
-| **Source URL** | https://www.wiley.com/en-us/publish/book/resources/ai-guidelines/ |
+| **Summary** | Wiley's standard paragraph, printed on the journal's author page: AI tools cannot be listed as an author; if an author has used such a tool to develop any portion of the manuscript, its use must be described, transparently and in detail, in the Methods or Acknowledgements section ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley): spelling and grammar tools need no disclosure; AI must not generate or alter original research data or results (reading of 2026-07-13); AI-made or edited visuals are disclosed in the figure caption ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-18) |
+| **Source URL** | https://onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html |
 
 ### Preprint Policy
 
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3090 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,680 / GBP 2,450 / EUR 3,080 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/fundedaccess.html), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +116,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | About 150-250 words ([source](https://onlinelibrary.wiley.com/page/journal/15455300/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -264,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,090 to USD 3,680; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

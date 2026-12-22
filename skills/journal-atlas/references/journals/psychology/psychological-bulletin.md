@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Masked (single-blind) peer review — reviewer identities withheld from authors by default; author identities also withheld from reviewers, revealed to reviewers post-decision only upon author request/permission. Accepts both invited and unsolicited comprehensive review/meta-analysis submissions (no prior editorial invitation required to submit). |
+| **Type** | Double masked: author identities are withheld from the reviewers and shown after the final decision only on request and with the authors' permission. Takes both invited and unsolicited reviews and meta-analyses ([archived copy of 2025-11-28](https://web.archive.org/web/20251128134928/https://www.apa.org/pubs/journals/bul), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([archived copy of 2025-11-28](https://web.archive.org/web/20251128134928/https://www.apa.org/pubs/journals/bul), read 2026-12-22) | Also working papers, white papers and dissertations in public online archives |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,500 for the open access option (APA price for all its subscription journals) ([source](https://www.apa.org/pubs/journals/resources/open-access), read 2026-12-18) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +115,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 250 words, on a separate page ([archived copy of 2025-11-28](https://web.archive.org/web/20251128134928/https://www.apa.org/pubs/journals/bul), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,500; open access model filled; peer review type corrected; abstract limit filled; preprint rule filled. | @Zaious (AI-assisted) |

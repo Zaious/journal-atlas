@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | masked (double-blind) review for all submissions |
+| **Type** | Masked (double-blind) review for all submissions ([archived copy of 2025-09-23](https://web.archive.org/web/20250923003653/https://www.apa.org/pubs/journals/pap), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -263,3 +263,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC, rejection rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced. | @Zaious (AI-assisted) |

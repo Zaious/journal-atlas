@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.apa.org/pubs/journals/neu |
 | **Author Guidelines** | *(pending)* |
+| **Submission Languages** | English ([archived copy of 2025-08-04](https://web.archive.org/web/20250804071014/https://www.apa.org/pubs/journals/neu), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | US |
 | **OpenAlex ID** | https://openalex.org/S97426521 |
@@ -267,3 +268,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: submission language added. | @Zaious (AI-assisted) |

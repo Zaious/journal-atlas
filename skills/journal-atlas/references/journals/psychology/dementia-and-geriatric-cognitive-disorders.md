@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.karger.com/Journal/Home/224226 |
 | **Author Guidelines** | https://karger.com/dem/pages/guidelines |
+| **Submission Languages** | English ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | CH |
 | **OpenAlex ID** | https://openalex.org/S195598543 |
@@ -89,7 +90,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (*(verify per journal)*) | |
+| Pre-submission | Yes ([source](https://academic.oup.com/dem/pages/author-guidelines), read 2026-12-22) | The cover letter must disclose the preprint, with a copy |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 (varies) months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -110,7 +111,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | No hard limit stated: for guidance, a Research Article is typically 5,000 words with 4 to 8 tables and figures ([source](https://www.karger.com/Journal/Guidelines/224226), read 2026-12-18) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Not more than 250 words, in plain English ([archived copy of 2023-04-09](https://web.archive.org/web/20230409171551/https://www.karger.com/Journal/Guidelines/224226), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -276,3 +277,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: abstract limit filled; preprint rule sourced; submission language added. | @Zaious (AI-assisted) |

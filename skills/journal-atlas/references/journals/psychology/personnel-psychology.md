@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (Wiley permits preprints on subject-specific servers) | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-22) | A preprint may let reviewers find out who the authors are |
 | Under review | No updates (per Wiley default) | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: a subscription journal with an open access publication option ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,570 / GBP 2,380 / EUR 2,980 if open access is chosen (Wiley APC list updated 12 October 2026) ([Wiley APC list](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,750 / GBP 2,500 / EUR 3,130 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/17446570/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -270,3 +270,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,750; preprint rule sourced. | @Zaious (AI-assisted) |

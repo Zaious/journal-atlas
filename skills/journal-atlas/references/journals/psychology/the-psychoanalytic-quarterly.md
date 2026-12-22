@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/journals/upaq20 |
 | **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymized (double-blind) peer review, with editorial screening; invited articles and invited discussions are exempt from peer review |
+| **Type** | The journal's pages disagree: its instructions say triple blind ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22); its home page says double anonymized ([about page](https://www.tandfonline.com/journals/upaq20/about-this-journal)). Editorial screening first; invited articles and invited discussions are exempt from peer review |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
-| **Leniency (1-5)** | 3 |
-| **Summary** | No independently published AI policy page of its own was seen for this journal; the Taylor & Francis group generic policy applies: assistive uses of Generative AI are allowed (language polishing, literature classification and organisation, programming help, LLM-enhanced search etc.), but AI tools may not be listed as authors, and authors must disclose the full tool name, purpose and reason in Methods or Acknowledgments. The group policy explicitly notes "some journals may limit AI use to language polishing only; check the journal's Instructions for Authors before submission" — but The Psychoanalytic Quarterly official submission page (thepsychoanalyticquarterly.org/submission-information) and the T&F journal page were both checked and neither mentions an AI policy, so it cannot be confirmed whether this journal has stricter journal-level restrictions. leniency is marked at the group default (3), not a value confirmed for this journal. |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: a full bar, not a permission rule |
+| **Leniency (1-5)** | 1 |
+| **Summary** | Journal's own: forbids the use of AI in any part of the writing process (generative AI): papers that use it for drafting, editing, language refinement or translation are not accepted ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22). This is stricter than the policy of Taylor & Francis, under which AI cannot be an author |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20 |
 
 ### Preprint Policy
 
@@ -104,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid: open access optional, with an APC if chosen ([source](https://www.tandfonline.com/journals/upaq20/about-this-journal), read 2026-12-18) |
 | **APC (if OA chosen)** | $3,565 if open access is chosen — third-party (JournalFees, from the Taylor & Francis price list, checked 2026-10-14) ([publisher page](https://www.tandfonline.com/journals/upaq20/about-this-journal); [JournalFees](https://journalfees.com/prices/taylor-francis/), read 2026-12-18) |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -237,7 +239,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Any use of generative AI in the writing process: drafting, editing, language refinement or translation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22)
 
 ### Soft Tax
 
@@ -267,3 +269,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (abstract limit, open access model, APC (third-party), time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: submission fee added; submission language added; the journal's own AI rule added; peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |

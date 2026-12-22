@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind (double-anonymous); minimum two expert peer reviewers; authors must anonymize manuscript and submit a separate title page. Editors reserve the right to add new reviewers when existing reviewers are unavailable or disagree. |
+| **Type** | Double-blind (double-anonymous); authors must anonymize the manuscript and submit a separate title page. Editors may ask new reviewers when earlier ones are unavailable or disagree ([source](https://link.springer.com/journal/12144/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +83,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Springer Nature publisher-level AI policy applies (not journal-specific). LLMs cannot be listed as authors; use of an LLM/generative-AI tool must be documented in the Methods section (or suitable alternative); pure AI-assisted copy-editing for grammar/style needs no declaration; AI-generated images/video are not permitted for publication. Assistive text use is permitted if disclosed, hence relatively open (gate = conditional on disclosure). |
-| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 |
+| **Summary** | Journal's guidelines: LLMs such as ChatGPT do not meet the authorship criteria; LLM use should be documented in the Methods section (or a suitable other part); AI-assisted copy editing of human-written text need not be declared ([source](https://link.springer.com/journal/12144/submission-guidelines), read 2026-12-22). Publisher-wide (Springer Nature, reading of 2026-07-13): AI-generated images are not accepted |
+| **Source URL** | https://link.springer.com/journal/12144/submission-guidelines |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/12144/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,490 / GBP 2,590 / EUR 2,890 excl. tax if open access is chosen ([source](https://link.springer.com/journal/12144/how-to-publish-with-us), read 2026-12-22); USD 3,590 / GBP 2,690 / EUR 2,990 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Regular Articles: at most 10,000 words, not including references, tables and figures ([source](https://link.springer.com/journal/12144/submission-guidelines), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/12144/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -271,3 +271,4 @@ Consistent observations with concrete source support: (1) Slowness is the main c
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,490; open access model filled; abstract limit filled; peer review type checked and sourced; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

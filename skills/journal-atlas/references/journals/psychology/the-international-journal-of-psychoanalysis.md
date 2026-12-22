@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/ripa20/current |
 | **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20), read 2026-12-22; manuscripts in other languages are accepted with an English abstract of 1,000–1,500 words) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-blind peer review |
+| **Type** | Double anonymous ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is the Taylor & Francis publisher-level generic AI policy (no journal-specific AI clause seen). Generative AI is allowed for language polishing, idea generation and help with expression for non-native speakers; it is prohibited for generating unverified content (such as abstracts) and for generating/altering research data or images; disclosure is required: tool name, version, how and why it was used, to be written in Methods or Acknowledgements. Editors keep discretion over whether to accept what is disclosed, so it is listed as a conditional gate (not simply allowed, not a total ban; disclosure + editorial discretion needed). The journal's own submissions page (theijp.org/submissions) only mentions AI in the production of image descriptions in the publishing process, and sets no journal-specific rule on authors' use of AI in writing, so signal quality is on the low side (2 = publisher policy level, not journal-specific). |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20 |
 
 ### Preprint Policy
 
@@ -265,3 +266,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC (third-party), time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; submission language added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

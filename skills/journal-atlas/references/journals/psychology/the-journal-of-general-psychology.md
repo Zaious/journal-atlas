@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://www.tandfonline.com/toc/vgen20/current |
 | **Author / Submission Guidelines** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgen20 |
+| **Submission Languages** | English ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgen20), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -68,7 +69,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (double-blind) peer review, with initial editor appraisal/desk screen before external review |
+| **Type** | Single anonymous, by two independent reviewers, after an editor has checked that the paper is suitable ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgen20), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,8 +84,8 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal-specific AI policy page not found for JGP (tandfonline.com blocked fetch with 403); relying on Taylor & Francis's group-wide policy, which applies to all T&F/Routledge journals including this one. Under that policy: generative AI tools cannot be listed as authors; authors remain fully accountable for content originality/validity; use of generative AI must be disclosed (tool name, version, purpose) in the Methods or Acknowledgments section; permitted uses include idea generation, language/grammar polishing, literature search/classification, and coding assistance; prohibited uses include generating or manipulating research data, images, figures, or visuals. T&F notes some individual journals may restrict AI use to language-improvement only, but no such journal-specific restriction for JGP was locatable this session -- leniency is an inferred midpoint (3/5: disclosure-gated, not a ban, not fully open) rather than a confirmed journal-specific figure. |
-| **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgen20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgen20 |
 
 ### Preprint Policy
 
@@ -104,6 +105,7 @@
 |--------|--------|
 | **Model** | Hybrid: open access optional, with an APC if chosen ([source](https://www.tandfonline.com/journals/vgen20/about-this-journal), read 2026-12-18) |
 | **APC (if OA chosen)** | $4,320 if open access is chosen — third-party (JournalFees, from the Taylor & Francis price list, checked 2026-10-14) ([publisher page](https://www.tandfonline.com/journals/vgen20/about-this-journal); [JournalFees](https://journalfees.com/prices/taylor-francis/), read 2026-12-18) |
+| **Submission fee** | None ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgen20), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -115,7 +117,7 @@
 | **Article types accepted** | *(pending)* |
 | **Word limit** | *(pending)* |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | 250 words — third-party (Articlo) ([source](https://www.getarticlo.com/journals/the-journal-of-general-psychology), read 2026-12-18) |
+| **Abstract limit** | 250 words ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=vgen20), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -271,3 +273,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (abstract limit (third-party), open access model, APC (third-party), time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type corrected; abstract limit now cites the journal; submission fee added; submission language added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |

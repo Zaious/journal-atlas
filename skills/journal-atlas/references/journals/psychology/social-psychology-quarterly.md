@@ -98,7 +98,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: a subscription journal in which authors can pay to publish open access — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/social-psychology-quarterly-01902725.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,650 — third-party (OpenAlex figure via JournalCompass); separately, a USD 25 manuscript processing fee is required for submission to any American Sociological Association journal ([JournalCompass](https://journalcompass.com/en/journals/social-psychology-quarterly-01902725.html); [guidelines](https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-social-psychology-quarterly_-sage-journals.pdf), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,910 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22); the submission fee is separate (see Submission fee) |
+| **Submission fee** | USD 25 manuscript processing fee, required for submission to any American Sociological Association journal ([source](https://journals.sagepub.com/author-instructions/SPQ), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -273,3 +274,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 3,910; submission fee added. | @Zaious (AI-assisted) |

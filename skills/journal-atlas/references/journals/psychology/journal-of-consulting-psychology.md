@@ -25,8 +25,8 @@
 | **ISSN (Print)** | 0095-8891 |
 | **ISSN (Online)** | 1946-1887 |
 | **Founded** | *(pending)* |
-| **URL** | http://rave.ohiolink.edu/ejournals/issn/00958891 |
-| **Author / Submission Guidelines** | https://en.wikipedia.org/wiki/Journal_of_Consulting_and_Clinical_Psychology |
+| **URL** | None: a former title that takes no manuscripts; its successor is the [Journal of Consulting and Clinical Psychology](https://www.apa.org/pubs/journals/ccp) |
+| **Author / Submission Guidelines** | None: a former title that takes no manuscripts; its successor is the [Journal of Consulting and Clinical Psychology](https://www.apa.org/pubs/journals/ccp) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |
 
@@ -252,3 +252,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (renamed 1968) recorded from the APA title-history list. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: dead library link and Wikipedia link replaced by the successor. | @Zaious (AI-assisted) |

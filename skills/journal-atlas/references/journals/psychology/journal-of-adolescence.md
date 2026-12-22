@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-blind |
+| **Type** | Double anonymous ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,9 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3000 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/open-access), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,480 / GBP 2,670 / EUR 2,960 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/open-access), read 2026-12-22) |
+| **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +114,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Empirical articles: up to 5,000 words, excluding abstract, references, tables, figures and appendices (qualitative papers may need more: ask the editor); review articles up to 8,000 words; brief reports up to 3,000 words ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 200-250 words; structured for empirical articles, unstructured for reviews ([source](https://onlinelibrary.wiley.com/page/journal/10959254/homepage/author-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -264,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,000 to USD 3,480; open access model filled; abstract limit filled; peer review type checked and sourced; preprint rule filled; submission fee added; word limit filled. | @Zaious (AI-assisted) |

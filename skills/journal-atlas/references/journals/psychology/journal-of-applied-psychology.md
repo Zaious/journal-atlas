@@ -249,7 +249,6 @@
 
 ### Hard Blockers
 
-- Single-study designs without strong I/O theoretical justification — third-party (community evidence: manusights / community-source review 2026-05)
 - 88% rejection rate in 2023, excluding out-of-scope submissions (see Metrics > Acceptance Rate)
 - Failure to disclose AI use per APA publisher policy (see Policies > AI Policy)
 
@@ -284,3 +283,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years); older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: a hard blocker without support removed (single-study designs). | @Zaious (AI-assisted) |

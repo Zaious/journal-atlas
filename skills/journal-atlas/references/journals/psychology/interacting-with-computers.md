@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (per Oxford UP default) (Permitted on subject-specific preprint servers) | |
+| Pre-submission | Yes ([source](https://academic.oup.com/iwc/pages/General_Instructions), read 2026-12-22) | |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 (varies by journal — Oxford typical) months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -266,3 +266,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |

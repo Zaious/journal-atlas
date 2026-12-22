@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
-| **Explicit permission gate?** | *(pending)* |
-| **Leniency (1-5)** | *(pending)* |
-| **Summary** | Use of AI, LLMs, chatbots or similar technologies to assist with content creation, revision and formatting must be reported in the Acknowledgment section; authors are responsible for the accuracy of all content ([source](https://jamanetwork.com/journals/jama/fullarticle/2852772), read 2026-12-19) |
-| **Source URL** | https://jamanetwork.com/journals/jama/fullarticle/2852772 |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
+| **Leniency (1-5)** | 3 |
+| **Summary** | Journal's own: AI may not be used to draft opinion manuscripts (Viewpoints, Perspectives) ([source](https://jamanetwork.com/journals/jama/pages/instructions-for-authors), read 2026-12-22). For other articles, use of AI for content creation, revision or formatting must be reported in the Acknowledgment section, and authors are responsible for the accuracy of all content ([source](https://jamanetwork.com/journals/jama/fullarticle/2852772), read 2026-12-19) |
+| **Source URL** | https://jamanetwork.com/journals/jama/pages/instructions-for-authors |
 
 ### Preprint Policy
 
@@ -232,3 +232,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta; gaps filled by Claude's check of the journal's own pages. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal's own AI rule added. | @Zaious (AI-assisted) |

@@ -94,7 +94,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access, publishing open access since 2013 (DOAJ record) ([source](https://doaj.org/toc/2050-084X), read 2026-12-19) |
+| **Model** | Full OA, publishing open access since 2013 (DOAJ record) ([source](https://doaj.org/toc/2050-084X), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 3,750 for submissions from 1 July 2026, charged when eLife commits to peer review ([source](https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
@@ -227,3 +227,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 8) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA". | @Zaious (AI-assisted) |

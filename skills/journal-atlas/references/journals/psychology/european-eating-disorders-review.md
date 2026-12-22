@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind peer review (inferred; not confirmed directly on the journal pages; most Wiley psychology/psychiatry journals use single-blind, but both this journal's forauthors page and productinformation page returned HTTP 402 and could not be verified directly) |
+| **Type** | Double anonymous ([source](https://onlinelibrary.wiley.com/page/journal/10990968/homepage/forauthors.html), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -93,7 +93,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(see note above)* | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/10990968/homepage/forauthors.html), read 2026-12-22) | |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | |
 | Version of Record | *(pending)* | |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 4330 USD |
+| **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/10990968/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,550 / GBP 3,040 / EUR 3,790 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/10990968/homepage/fundedaccess.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Research articles: normally not more than 5,000 words, excluding abstract, references, tables and figures; brief reports 2,500 words; commentaries 2,000 words ([source](https://onlinelibrary.wiley.com/page/journal/10990968/homepage/forauthors.html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | Structured, 200 words ([source](https://onlinelibrary.wiley.com/page/journal/10990968/homepage/forauthors.html), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -265,3 +265,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 4,330 to USD 4,550; open access model filled; peer review type corrected; abstract limit filled; preprint rule filled; word limit filled. | @Zaious (AI-assisted) |

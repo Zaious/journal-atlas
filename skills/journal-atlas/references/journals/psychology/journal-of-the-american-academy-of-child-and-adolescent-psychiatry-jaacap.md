@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No JAACAP journal-specific AI policy page was found; JAACAP is published by Elsevier, and Elsevier's generic generative AI policy applies (corporate-wide statement level, not journal-level evidence). Policy points: AI tools may not be listed as author/co-author; use of generative AI to assist writing must be disclosed at submission in the methods or a declaration section (except grammar/language polishing, which needs no statement); generative AI for images is in principle prohibited, unless it is itself part of the research method and the tool name/version/vendor are described reproducibly in the methods section; reviewers' use of AI is governed by Elsevier's review process policy (see https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process ). Because only the Elsevier group statement was found, and the JAACAP guide-for-authors page itself was not seen to list an AI section (the ScienceDirect guide-for-authors page returned 403, so whether there is a journal-specific clause could not be verified directly), the leniency score is a reasonable estimate from the group policy (3=conditionally open, disclosure required, writing assistance allowed, AI authorship listing/image generation not allowed), and signal_quality is on the low side. |
+| **Summary** | No JAACAP journal-specific AI policy page was found; JAACAP is published by Elsevier, and Elsevier's generic generative AI policy applies (corporate-wide statement level, not journal-level evidence). Policy points: AI tools may not be listed as author/co-author; use of generative AI to assist writing must be disclosed at submission in the methods or a declaration section (except grammar/language polishing, which needs no statement); AI may support some explanatory images, but not create or alter primary research images, unless it is part of the research method and described in the methods section ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-22); reviewers' use of AI is governed by Elsevier's review process policy (see https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-the-review-process ). Because only the Elsevier group statement was found, and the JAACAP guide-for-authors page itself was not seen to list an AI section (the ScienceDirect guide-for-authors page returned 403, so whether there is a journal-specific clause could not be verified directly), the leniency score is a reasonable estimate from the group policy (3=conditionally open, disclosure required, writing assistance allowed, AI authorship and AI-made research images not allowed), and signal_quality is on the low side. |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
 
 ### Preprint Policy
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 3000 USD |
+| **Model** | Hybrid ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,910 / GBP 3,930 / EUR 4,480 excl. tax if open access is chosen ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,000 to USD 4,910; open access model filled; AI image rule corrected. | @Zaious (AI-assisted) |

@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending — varies by journal)* | |
+| Pre-submission | Yes, in university repositories ([source](https://www.press.uillinois.edu/journals/?id=ajp), read 2026-12-22) | Publisher-wide (University of Illinois Press): a publication statement must be posted with the preprint |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: *(pending)* months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -276,3 +276,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; Clarivate figures removed (subscription data); articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule filled. | @Zaious (AI-assisted) |

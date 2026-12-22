@@ -94,7 +94,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Fully open access (gold): all articles freely available to readers anywhere ([source](https://journals.aps.org/prresearch/about), read 2026-12-19) |
+| **Model** | Full OA (gold): all articles freely available to readers anywhere ([source](https://journals.aps.org/prresearch/about), read 2026-12-19) |
 | **APC (if OA chosen)** | USD 2,910 (2026 APC) ([source](https://journals.aps.org/authors/apcs), read 2026-12-19) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
@@ -226,3 +226,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access model worded as "Full OA". | @Zaious (AI-assisted) |

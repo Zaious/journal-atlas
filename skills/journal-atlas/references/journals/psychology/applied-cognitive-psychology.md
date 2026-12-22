@@ -23,6 +23,7 @@
 | **Founded** | *(pending)* |
 | **URL** | https://onlinelibrary.wiley.com/journal/10990720 |
 | **Author Guidelines** | https://onlinelibrary.wiley.com/page/journal/10990720/homepage/forauthors.html |
+| **Submission Languages** | English ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/forauthors.html), read 2026-12-22) |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | GB |
 | **OpenAlex ID** | https://openalex.org/S91386000 |
@@ -89,7 +90,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (Wiley permits preprints on subject-specific servers) | |
+| Pre-submission | Yes ([source](https://onlinelibrary.wiley.com/page/journal/10990720/homepage/forauthors.html), read 2026-12-22) | Under Wiley's preprint policy |
 | Under review | No updates (per Wiley default) | |
 | Post-acceptance (AAM) | Yes | Embargo: 12 months |
 | Version of Record | Restricted unless OA APC paid | |
@@ -266,3 +267,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced; submission language added. | @Zaious (AI-assisted) |

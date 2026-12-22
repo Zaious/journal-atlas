@@ -90,7 +90,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* | |
+| Pre-submission | Yes ([source](https://www.bmj.com/about-bmj/resources-authors/article-types), read 2026-12-22) | For research articles; the preprint must be disclosed on submission |
 | Under review | *(pending)* | |
 | Post-acceptance (AAM) | *(pending)* | Embargo: *(pending)* |
 | Version of Record | *(pending)* | |
@@ -190,6 +190,8 @@
 
 ### Practical Concerns
 
+**What can be submitted:** research is open; education articles are commissioned, and unsolicited ones are not accepted, though proposals are ([source](https://www.bmj.com/about-bmj/resources-authors/article-types), read 2026-12-22).
+
 *(pending — no evidentiary basis collected; IRB requirements, OPSEC compatibility, and independent-scholar friendliness were not part of this pipeline's research scope)*
 
 ---
@@ -233,3 +235,4 @@
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 9) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. Rows researched by Meta. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule filled; a line on what the journal takes now added. | @Zaious (AI-assisted) |

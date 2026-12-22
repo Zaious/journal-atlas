@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Anonymized: the reviewers' and authors' names are withheld from each other; the page's key-information box says "All identities visible" (conflict on the page) ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18) |
+| **Type** | Anonymized: the reviewers' and authors' names are withheld from each other; the page's key-information box says "All identities visible" (conflict on the page) ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-18). Authors may choose transparent review: reviews, responses and decision letters are published with the article ([source](https://journals.sagepub.com/author-instructions/ERP), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — SAGE has cascade for some title families)* |
 | **Reviewer reports published?** | No (per SAGE default) |
 | **Typical R+R rounds** | *(pending)* |
@@ -89,7 +89,7 @@
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | Yes (PsyArXiv / SSRN / SocArXiv permitted) | |
+| Pre-submission | Yes ([source](https://journals.sagepub.com/author-instructions/erp), read 2026-12-22) | |
 | Under review | No updates | |
 | Post-acceptance (AAM) | Yes | Embargo: 0 (no embargo — SAGE default) months |
 | Version of Record | Restricted unless SAGE Choice OA paid | |
@@ -98,7 +98,8 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: charged only for open access articles — third-party (JournalCompass) ([source](https://journalcompass.com/en/journals/european-journal-of-personality-08902070.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,900 — third-party (OpenAlex figure via JournalCompass) ([source](https://journalcompass.com/en/journals/european-journal-of-personality-08902070.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,170 if open access is chosen, on Sage's 2026 list ([source](https://www.sagepub.com/docs/default-source/rp-pages/info-for-authors/hybrid-oa-sage-choice/sage-choice-price-list-2026---external.xlsx), read 2026-12-22) |
+| **Submission fee** | None ([source](https://journals.sagepub.com/author-instructions/erp), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -271,3 +272,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 4,170; preprint rule sourced; submission fee added; optional transparent review added. | @Zaious (AI-assisted) |

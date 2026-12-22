@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Likely single-blind (Springer's stated journal-wide default per general Springer editorial-policy pages), not independently confirmed on a Psychological-Record-specific page — treat as inferred, not verified. |
+| **Type** | Double blind ([source](https://link.springer.com/journal/40732/submission-guidelines), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure only |
 | **Leniency (1-5)** | 3 |
-| **Summary** | This is the general Springer Nature publisher policy (link.springer.com pages for this specific journal returned login-walled redirects, so a journal-specific AI policy page could not be directly confirmed — treat as publisher default applied to this journal). Facts per Springer's public AI policy: (1) LLMs/generative AI tools cannot be listed as authors — authorship requires accountability an AI cannot bear. (2) Any use of an LLM in preparing the manuscript must be disclosed (documented in the Methods section, or a suitable alternative section if no Methods section exists, per general Springer text; a related Springer Nature journal update page phrases it as 'declared in the Introduction or Acknowledgements'). (3) AI-assisted copyediting for grammar/style/readability does NOT need to be declared. (4) AI-generated images cannot be included in publications. (5) Peer reviewers must transparently declare in their review report if they used an AI tool to help evaluate the manuscript. (6) Springer states a 'zero tolerance' stance on deliberate, non-transparent misuse of generative AI. Leniency scored 3 (moderate/conditional) because AI assistance is permitted with mandatory disclosure, not banned outright, but authorship and undisclosed use are hard-blocked -- hence gate = conditional (disclosure required, not a blanket ban or blanket allowance). |
-| **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 (publisher-level Springer Nature policy; no Psychological-Record-specific AI policy page was independently accessible) |
+| **Summary** | Journal's own: LLMs and other generative AI tools may not be listed as authors; their use in preparing the manuscript must be declared in the manuscript and in the cover letter, with the tool and the purpose; small language improvements need no disclosure; the central ideas, analyses and claims must come from the human authors ([source](https://link.springer.com/journal/40732/submission-guidelines), read 2026-12-22). Publisher-wide (Springer Nature, reading of 2026-07-13): AI-generated images are not accepted |
+| **Source URL** | https://link.springer.com/journal/40732/submission-guidelines |
 
 ### Preprint Policy
 
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | 2780 USD |
+| **Model** | Hybrid ([source](https://link.springer.com/journal/40732/how-to-publish-with-us), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,090 / GBP 2,190 / EUR 2,490 excl. tax if open access is chosen ([source](https://link.springer.com/journal/40732/how-to-publish-with-us), read 2026-12-22); USD 3,290 / GBP 2,290 / EUR 2,590 on the publisher's 2027 list ([source](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/53793608/data/v4), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,9 +113,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit read for full articles. Brief Communications: at most 2,500 words, counting abstract, text, tables and figures ([source](https://link.springer.com/journal/40732/submission-guidelines), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | 150 to 250 words ([source](https://link.springer.com/journal/40732/submission-guidelines), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -272,3 +272,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 2,780 to USD 3,090; open access model filled; peer review type corrected; abstract limit filled; word limit filled; the journal's own AI rule added. | @Zaious (AI-assisted) |

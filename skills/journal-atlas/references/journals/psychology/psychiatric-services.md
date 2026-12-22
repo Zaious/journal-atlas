@@ -80,11 +80,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
-| **Explicit permission gate?** | conditional |
+| **Has journal-specific AI policy?** | Yes |
+| **Explicit permission gate?** | No: disclosure, with some uses barred |
 | **Leniency (1-5)** | 2 |
-| **Summary** | APA Publishing (covers Psychiatric Services as an APA journal) requires full disclosure of any generative-AI use in the manuscript text/methods and in the cover letter. Generative-AI tools cannot be listed as authors; authors remain fully responsible for all AI-assisted content; AI-generated images are prohibited; AI output may not be cited as a primary source. This is a disclosure-and-restriction policy (not an outright ban, not fully open) — hence leniency 2 (permitted only under disclosure + real restrictions on images/citation). Could not directly load the live ps_ifora page (403 Forbidden to WebFetch) to confirm this exact page still states the same wording as of 2026-07-13, so treat leniency/gate as APA-Publishing-wide policy inferred to apply to this journal, not independently verified on the journal's own current page. |
-| **Source URL** | https://psychiatryonline.org/ps/ps_ifora (page fetch blocked 403; facts triangulated via WebSearch snippets of this same page, plus general APA Publishing generative-AI policy referenced across APA journals) |
+| **Summary** | Journal's own instructions: AI may not be used to draft opinion pieces or letters to the editor, or in peer review ([source](https://psychiatryonline.org/ps/ps_ifora), read 2026-12-22). Also, per the reading of 2026-07-13: full disclosure of generative AI use in the manuscript and the cover letter; AI cannot be an author; no AI-generated images; AI output may not be cited as a primary source |
+| **Source URL** | https://psychiatryonline.org/ps/ps_ifora |
 
 ### Preprint Policy
 
@@ -266,3 +266,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: the journal's own AI rule added. | @Zaious (AI-assisted) |

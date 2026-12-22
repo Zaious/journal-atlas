@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Reviewers see who the authors are for most papers (unmasked review); masked review on request ([archived copy of 2025-12-15](https://web.archive.org/web/20251215175154/https://www.apa.org/pubs/journals/xhp), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending — APA has cross-journal transfer for some titles)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending — typically 1-2 rounds)* |
@@ -108,9 +108,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | No limit read for full articles. Observations: at most 2,500 words in the main body of the text ([archived copy of 2025-12-15](https://web.archive.org/web/20251215175154/https://www.apa.org/pubs/journals/xhp), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
+| **Abstract limit** | At most 200 words, on a separate page ([archived copy of 2025-12-15](https://web.archive.org/web/20251215175154/https://www.apa.org/pubs/journals/xhp), read 2026-12-22) |
 | **Reference limit** | *(pending)* |
 | **Supplementary material** | *(pending)* |
 | **Figure/Table limits** | *(pending)* |
@@ -269,3 +269,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table labelled with its real period (all years). | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type filled; abstract limit filled; word limit filled. | @Zaious (AI-assisted) |

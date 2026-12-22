@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Editorial-board peer review model: editor-in-chief assigns a subject-matter editor, who assigns typically ≥2 editorial board members or ad hoc reviewers per round (2 rounds typical: original + revision). Default is single-anonymized (reviewers know author identity, authors do not know reviewers); double-anonymized review is available only if the author explicitly requests it at submission and removes identifying info themselves. |
+| **Type** | Editorial-board peer review model: editor-in-chief assigns a subject-matter editor, who assigns typically ≥2 editorial board members or ad hoc reviewers per round (2 rounds typical: original + revision). Default is single-anonymized (reviewers know author identity, authors do not know reviewers); double-anonymized review is available only if the author explicitly requests it at submission and removes identifying info themselves ([source](https://academy.pubs.asha.org/asha-journals-author-resource-center/what-to-expect-in-peer-review/), read 2026-12-22) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -102,8 +102,8 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **Model** | Hybrid ([source](https://academy.pubs.asha.org/asha-journals-author-resource-center/open-access/), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 2,000 for the open access option ([source](https://academy.pubs.asha.org/asha-journals-author-resource-center/open-access/), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Word limit** | Research articles: suggested maximum of 40 manuscript pages, including citations, tables and figures (limit stated in pages); the same length is suggested for reviews and clinical focus articles ([source](https://academy.pubs.asha.org/asha-journals-author-resource-center/manuscript-preparation/manuscript-types/), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | *(pending)* |
 | **Reference limit** | *(pending)* |
@@ -264,3 +264,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links, home page address. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee set to USD 2,000; open access model filled; peer review type checked and sourced; word limit filled. | @Zaious (AI-assisted) |
