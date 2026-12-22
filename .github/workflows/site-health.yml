@@ -4,6 +4,10 @@ name: Site health
 # gate uses (demo/frontend/scripts/smoke.mjs: pages, robots/sitemap/llms, a real
 # 404, response headers, API reachability). On failure it opens ONE issue and
 # does not open another while that one is open, so a long outage is one email.
+# The smoke test also fails when the language model behind the search does.
+#
+# A second job fails when a submission from the site has waited more than three
+# days for review. The API tells it a whole number of days and nothing else.
 #
 # It is off until the maintainer turns it on: set the repository variable
 # SITE_HEALTH_ENABLED to "true" (Settings > Secrets and variables > Actions >
@@ -66,4 +70,52 @@ jobs:
 
       - name: Fail the run if the smoke test failed
         if: steps.smoke.outcome == 'failure'
+        run: exit 1
+
+  contributions:
+    name: No contribution has waited more than three days
+    if: github.event_name == 'workflow_dispatch' || vars.SITE_HEALTH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ask the API how long the oldest one has waited
+        id: queue
+        continue-on-error: true
+        run: |
+          curl -sS --max-time 30 --retry 3 -A "Mozilla/5.0 (compatible; journal-atlas-smoke)" \
+            https://api.journal-atlas.chroniclecore.com/api/health > health.json
+          python3 - <<'EOF'
+          import json, sys
+          health = json.load(open("health.json", encoding="utf-8"))
+          if "contributions_oldest_days" not in health:
+              sys.exit("The API does not report contributions_oldest_days: deploy the current backend.")
+          days, waiting = health["contributions_oldest_days"], health.get("contributions_pending")
+          print(f"Waiting for review: {waiting}. Oldest: {days} days.")
+          if days is not None and days > 3:
+              sys.exit(f"A contribution has waited {days} days for review.")
+          EOF
+
+      - name: Open an issue if one waits and none is open
+        if: steps.queue.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create contributions-waiting --color FBCA04 --description "Submissions wait for review" 2>/dev/null || true
+          if [ -n "$(gh issue list --label contributions-waiting --state open --json number --jq '.[].number')" ]; then
+            echo "A contributions-waiting issue is already open; not opening another."
+            exit 0
+          fi
+          {
+            echo "Submissions sent through the site have waited more than three days for review, or the API could not be asked ($(date -u +%Y-%m-%d))."
+            echo
+            echo "Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            echo
+            echo "How to review them: the section 'Contributions queue' of demo/DEPLOY_OUTPOST.md."
+            echo "Close this issue when the queue is empty; the next delay opens a new one."
+          } > body.md
+          gh issue create --title "Contributions wait for review" --label contributions-waiting --body-file body.md
+
+      - name: Fail the run if one waits
+        if: steps.queue.outcome == 'failure'
         run: exit 1

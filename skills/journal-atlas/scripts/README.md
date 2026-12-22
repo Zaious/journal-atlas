@@ -2,19 +2,21 @@
 
 Automation tools for Journal Atlas. All scripts are Python 3.10+ and licensed under MIT (see [LICENSE-CODE](../../../LICENSE-CODE)).
 
-**Working directory**: run scripts from the skill root (`skills/journal-atlas/`). The default `references/journals/` path resolves relative to that directory.
+**Working directory**: any. The scripts find the entries from their own location. The commands below are written for the skill's folder (`skills/journal-atlas/`).
 
 | Script | Purpose | Status |
 |--------|---------|--------|
-| `query_journals.py` | **Structured boolean queries** over the knowledge base (publisher, OA model, h-index, quartile, AI policy, embargo, methodology). Outputs table/csv/json/markdown. | ✅ Implemented |
+| `query_journals.py` | **Structured boolean queries** over the knowledge base (publisher, OA model, h-index, quartile, AI policy, embargo, methodology). Outputs table/csv/json/markdown. Leaves out venues that take no submissions unless `--include-ceased` is given, and prints how many were left out only because a value is unknown. | ✅ Implemented |
 | `fit_score.py` | **Paper-vs-journal fit scoring** with weighted soft-fit dimensions and hard-constraint elimination. Use for full recommendation workflow. | ⚠️ v0.1 — needs validation against backtest data once seed grows |
-| `similar_journals.py` | **Find journals most similar to a target** across topics, methodology, publisher, OA model, h-index, word limit, AI policy, embargo. Useful for "what's like PCS?" lateral discovery. | ✅ Implemented |
-| `related_papers.py` | **Find papers within a target journal** most relevant to user keywords. Useful for cover-letter prep ("we engage with their recent X, Y, Z"). | ✅ Implemented |
+| `similar_journals.py` | **Find journals most similar to a target** across topics, methodology, publisher, OA model, h-index, word limit, AI policy, embargo. `--target` takes the entry's file name or a part of it. | ✅ Implemented |
+| `related_papers.py` | **Find papers within a target journal** most relevant to user keywords. Reads OpenAlex; works without a key. `--journal` takes a file name, an abbreviation or a title. | ✅ Implemented |
 | `import_openalex.py` | Auto-populate a new journal entry from OpenAlex (Identity / Metrics / Subject Density / OA). Uses pyalex (MIT). | ✅ Implemented |
 | `validate_structure.py` | Check journal `.md` files match TEMPLATE schema. Runs in CI on every PR via `.github/workflows/validate.yml`. | ✅ Implemented |
-| `bundle_for_upload.py` | Merge journal files into bundles for ChatGPT GPTs (20-file limit) or Claude Desktop projects. | ✅ Implemented |
-| `update_metrics.py` | Refresh OpenAlex-derived metrics in existing entries; propose diffs (dry-run by default; `--apply` to write). | ✅ Implemented |
-| `topic_trend_scan.py` | Scan a journal's recent publication topics; optionally check for specific keyword presence. Cached 30 days. | ✅ Implemented |
+| `bundle_for_upload.py` | Pack all entries, conferences included, into at most 20 files for a ChatGPT project, with an index and a text for the instructions field. For claude.ai use `package_for_claude_ai.py`. | ✅ Implemented |
+| `update_metrics.py` | Refresh OpenAlex-derived metrics in existing entries; propose diffs (dry-run by default; `--apply` to write). Writes the date to "Metrics refreshed", never to "Last verified". | ✅ Implemented |
+| `check_docs.py` | Check the documentation: links, headings, counts, matching English and Chinese versions. `--expired-calls` and `--monthly-report` only report. Runs in CI. | ✅ Implemented |
+| `build_topic_words.py` | Rebuild `references/topic_words.json`, with which `fit_score.py` reads ordinary topic words. Run after adding entries. Needs the network, or a saved list of topics as its argument. | ✅ Implemented |
+| `topic_trend_scan.py` | Scan a journal's recent publication topics; optionally check for specific keyword presence. Works without a key. Cached 30 days in `~/.cache/journal-atlas/`. | ✅ Implemented |
 
 ### `spine/` — coverage backbone (v2)
 
@@ -40,10 +42,14 @@ python spine/build_spine.py --sample-issns 0028-0836,1046-1310 --out sample_spin
 ## Setup
 
 ```bash
+# Only import_openalex.py, update_metrics.py and spine/ need this
 pip install -r scripts/requirements.txt
-# Optional: set OPENALEX_EMAIL for higher rate limits (polite pool)
-export OPENALEX_EMAIL=your-email@example.com
 ```
+
+If `OPENALEX_API_KEY` is set, the scripts that read OpenAlex use it. A key is free
+([openalex.org/settings/api](https://openalex.org/settings/api)) and gives a larger
+daily allowance. No script sends an email address, and `OPENALEX_EMAIL` is no
+longer read.
 
 ## Common Workflows
 
@@ -51,16 +57,20 @@ export OPENALEX_EMAIL=your-email@example.com
 
 ```bash
 # Dry-run first to preview the generated entry
-python scripts/import_openalex.py --issn 0959-3543 --field psychology --dry-run
+python scripts/import_openalex.py --issn 0144-929X --field hci --dry-run
 
 # When happy, write the file
-python scripts/import_openalex.py --issn 0959-3543 --field psychology
+python scripts/import_openalex.py --issn 0144-929X --field hci
 
 # Validate before committing
-python scripts/validate_structure.py references/journals/psychology/theory-and-psychology.md
+python scripts/validate_structure.py references/journals/hci/behaviour-and-information-technology.md
 
 # Then open the file and fill in the *(fill manually)* sections —
 # especially Soft Metadata and Strategic Notes (the core value)
+
+# At the end, rebuild the two lists that are made from the entries (topic words, method names)
+python scripts/build_topic_words.py
+python ../../demo/backend/build_method_vocabulary.py
 ```
 
 ### Validating the whole knowledge base
@@ -78,24 +88,28 @@ python scripts/validate_structure.py --json
 ```bash
 # Quick CLI form
 python scripts/fit_score.py \
-    --topics "embodied cognition,collaborative learning" \
-    --methodology theoretical \
-    --word-count 12000 \
+    --topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" \
+    --methodology "qualitative interviews" \
+    --word-count 7000 \
     --apc-budget 0 \
-    --fields psychology,hci
+    --ai-usage editing \
+    --fields hci,medical,conferences/hci
 
 # Or use a JSON paper description
 python scripts/fit_score.py --paper-json my-paper.json --top-n 10
 ```
 
-### Bundling for ChatGPT GPT / Claude Desktop upload
+### Bundling for ChatGPT, packaging for claude.ai
 
 ```bash
-# One bundle per field, output to dist/
+# At most 20 files, in dist/chatgpt/ under the current folder
 python scripts/bundle_for_upload.py
 
-# Single mega-file (for very small knowledge bases)
-python scripts/bundle_for_upload.py --single-file
+# For ChatGPT's Free plan
+python scripts/bundle_for_upload.py --max-files 5
+
+# The zip for claude.ai's Skills upload
+python scripts/package_for_claude_ai.py
 ```
 
 ### Refreshing metrics from OpenAlex
@@ -107,7 +121,7 @@ python scripts/update_metrics.py
 # Limit to one field
 python scripts/update_metrics.py --field psychology
 
-# Apply changes (rewrites files + bumps Last verified + adds Changelog row)
+# Apply changes (rewrites files, dates them in "Metrics refreshed", adds a Changelog row)
 python scripts/update_metrics.py --apply
 
 # Then review with git diff before committing
@@ -126,11 +140,14 @@ python scripts/query_journals.py --field hci --min-h-index 100 --sort-by h_index
 # Psychology journals without AI permission gate
 python scripts/query_journals.py --field psychology --no-ai-permission-gate
 
-# Q1 or Q2 journals (when Quartile is populated)
+# HCI conferences ("hci" alone means the journals)
+python scripts/query_journals.py --field conferences/hci
+
+# Q1 or Q2 journals (few entries state a quartile; the output says how many do not)
 python scripts/query_journals.py --quartile Q1,Q2
 
-# Journals that accept autoethnography at 3/5 or higher
-python scripts/query_journals.py --methodology autoethnography --min-methodology-score 3
+# Journals that accept interview studies at 3/5 or higher
+python scripts/query_journals.py --methodology "qualitative interviews" --min-methodology-score 3
 
 # Markdown output for embedding in docs
 python scripts/query_journals.py --field psychology --format markdown
@@ -142,34 +159,34 @@ python scripts/query_journals.py --field psychology --format json
 ### Finding journals similar to a target
 
 ```bash
-# What journals are most like PCS?
-python scripts/similar_journals.py --target phenomenology-and-the-cognitive-sciences
+# What journals are most like Behaviour & Information Technology?
+python scripts/similar_journals.py --target behaviour-and-information-technology
 
 # Limit search to one field, show top 10
-python scripts/similar_journals.py --target qualitative-inquiry --field qualitative-methods --top-n 10
+python scripts/similar_journals.py --target teaching-and-teacher-education --field education --top-n 10
 
 # JSON for tooling
-python scripts/similar_journals.py --target theory-and-psychology --format json
+python scripts/similar_journals.py --target computers-and-education --format json
 ```
 
 ### Finding related papers within a target journal
 
 ```bash
-# What has PCS published on embodied cognition recently?
+# What has JMIR published on nurses and scheduling recently?
 python scripts/related_papers.py \
-    --journal phenomenology-and-the-cognitive-sciences \
-    --keywords "embodied cognition,self-state,4E"
+    --journal JMIR \
+    --keywords "nurses,scheduling,shift work"
 
 # Limit to last 3 years, top 5
 python scripts/related_papers.py \
-    --journal review-of-general-psychology \
-    --keywords "autoethnography,integrative theory" \
+    --journal teaching-and-teacher-education \
+    --keywords "reading habits,teachers as readers" \
     --years 3 --top-n 5
 
 # Markdown for embedding in a cover-letter draft
 python scripts/related_papers.py \
-    --journal qualitative-inquiry \
-    --keywords "autoethnography,sensitive topics" \
+    --journal behaviour-and-information-technology \
+    --keywords "nurses,mobile app" \
     --format markdown
 ```
 
@@ -177,17 +194,17 @@ python scripts/related_papers.py \
 
 ```bash
 # Default: last 3 years, top 15 topics
-python scripts/topic_trend_scan.py --issn 0959-3543
+python scripts/topic_trend_scan.py --issn 0144-929X
 
 # Longer window
-python scripts/topic_trend_scan.py --issn 0959-3543 --years 5
+python scripts/topic_trend_scan.py --issn 0144-929X --years 5
 
 # Specifically check for topic keywords (useful for "is journal X still publishing on Y?")
-python scripts/topic_trend_scan.py --issn 0959-3543 \
-    --keywords "embodied cognition,autoethnography,collaborative learning"
+python scripts/topic_trend_scan.py --issn 0144-929X \
+    --keywords "nurses,scheduling,interviews"
 
 # Refresh cache
-python scripts/topic_trend_scan.py --issn 0959-3543 --refresh
+python scripts/topic_trend_scan.py --issn 0144-929X --refresh
 ```
 
 ## Design Principles

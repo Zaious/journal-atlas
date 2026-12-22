@@ -323,7 +323,7 @@ export function llmsTxt(): string {
 
 ${PAGES.filter((p) => p.lang === DEFAULT_LANG && p.id !== "notfound" && !p.noindex).map(pageLine).join("\n")}
 
-- [All journals and conferences](${absoluteUrl(JOURNALS_PATH)}): one page per knowledge-base entry, rendered from its Markdown file. Pages of entries estimated from similar venues (tier Estimated) are kept out of search results.
+- [All journals and conferences](${absoluteUrl(JOURNALS_PATH)}): one page per knowledge-base entry, rendered from its Markdown file. Pages of entries with few filled fields are kept out of search results.
 - [Editorial boards across journals](${absoluteUrl(BOARDS_PATH)}): who sits on the editorial board of more than one of the journals whose boards have been read so far, as each journal's own board page lists it, with the date it was read. Names, roles and institutions only; the same people are also listed on each journal's entry page. Anyone listed can have their entry corrected or removed through ${absoluteUrl("/contribute/")}.
 
 ## Paper

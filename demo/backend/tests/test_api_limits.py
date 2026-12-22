@@ -245,12 +245,16 @@ def test_provider_errors_read_as_english_not_an_sdk_dump(raw, expect, capsys):
     dump leaks internals. The quota case is the one that matters: the provider
     enforces its own daily ceiling independently of GLOBAL_DAILY_LIMIT and can
     run out first, so it has to read as "come back later" rather than a crash."""
-    msg = main.describe_provider_failure(Exception(raw), "reading your paper")
+    exc = Exception(raw)
+    exc.status = "SDK_ERROR"  # what marks an SDK's own error; others may hold pasted text
+    msg = main.describe_provider_failure(exc, "reading your paper")
     assert expect in msg
     assert "RESOURCE_EXHAUSTED" not in msg
     assert "Traceback" not in msg
     # The real error still has to reach the operator.
     assert raw[:20] in capsys.readouterr().err
+    main.describe_provider_failure(Exception(raw), "reading your paper")
+    assert raw[:20] not in capsys.readouterr().err
 
 
 def test_quota_message_points_at_the_uncapped_alternative():

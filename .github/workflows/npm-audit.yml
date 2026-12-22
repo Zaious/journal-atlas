@@ -1,8 +1,10 @@
 name: Dependency audit
 
-# Monthly check of the front end's runtime dependencies for high or critical
-# advisories (the release gate's `npm audit --omit=dev --audit-level=high`).
-# Opens ONE issue on failure and not another while it is open. Needs no secret.
+# Monthly check of the runtime dependencies for advisories: the front end's
+# (high or critical; the release gate's `npm audit --omit=dev --audit-level=high`)
+# and the backend's (any, with pip-audit on demo/backend/requirements.txt).
+# Each opens ONE issue on failure and not another while its own is open. Needs
+# no secret.
 # Decision 10 in docs/status/SITE_SPEC.md.
 
 on:
@@ -54,6 +56,49 @@ jobs:
             echo '```'
           } > body.md
           gh issue create --title "Front-end dependency advisories" --label dependencies --body-file body.md
+
+      - name: Fail the run if the audit failed
+        if: steps.audit.outcome == 'failure'
+        run: exit 1
+
+  pip-audit:
+    name: pip-audit (backend dependencies)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Audit
+        id: audit
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet pip-audit
+          python -m pip_audit -r demo/backend/requirements.txt 2>&1 | tee audit.log
+          exit "${PIPESTATUS[0]}"
+
+      - name: Open an issue if it failed and none is open
+        if: steps.audit.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create backend-dependencies --color 0366D6 --description "Backend dependency advisories" 2>/dev/null || true
+          if [ -n "$(gh issue list --label backend-dependencies --state open --json number --jq '.[].number')" ]; then
+            echo "A backend-dependencies issue is already open; not opening another."
+            exit 0
+          fi
+          {
+            echo "pip-audit reported advisories in the backend's dependencies on $(date -u +%Y-%m-%d)."
+            echo
+            echo "Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            echo
+            echo '```'
+            tail -n 60 audit.log
+            echo '```'
+          } > body.md
+          gh issue create --title "Backend dependency advisories" --label backend-dependencies --body-file body.md
 
       - name: Fail the run if the audit failed
         if: steps.audit.outcome == 'failure'

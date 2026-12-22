@@ -1,8 +1,10 @@
 ---
 name: Update Journal Info
 about: Report outdated or incorrect information in a journal entry
-labels: update-needed
+labels: documentation
 ---
+
+<!-- You can also send this without a GitHub account: https://journal-atlas.chroniclecore.com/contribute/ -->
 
 ## Journal
 

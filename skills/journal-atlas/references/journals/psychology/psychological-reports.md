@@ -21,7 +21,7 @@
 | **ISSN (Print)** | 0033-2941 |
 | **ISSN (Online)** | 1558-691X |
 | **Founded** | *(pending)* |
-| **URL** | http://www.amsciepub.com/loi/pr0 |
+| **URL** | https://journals.sagepub.com/home/prx |
 | **Author / Submission Guidelines** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | *(pending)* |

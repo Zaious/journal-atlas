@@ -1,7 +1,7 @@
 ---
 name: Dispute a Claim
 about: Challenge a subjective Soft Metadata claim (reviewer culture, political leanings, framing expectations) you believe is inaccurate
-labels: disputed-claim
+labels: question
 ---
 
 <!--

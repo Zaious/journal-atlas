@@ -8,6 +8,14 @@ main.py should not care which vendor is behind them:
   * `extract(prompt, schema)` — schema-conforming JSON in one shot
   * `stream(prompt)` — text chunks as they arrive
 
+plus `check_models()`, which asks the vendor whether the two configured models
+exist, without running either.
+
+A finished HTTP call is not a finished answer: a model can stop at the token
+limit, refuse, or return nothing, and none of that raises. Both providers look
+at why the model stopped and raise `ModelError`, so that an empty or cut-off
+answer can never be shown as a complete one (audit of 2026-12-22, BO-7).
+
 Both are verified against the installed SDKs rather than written from
 memory. That matters here specifically: an earlier version of this backend
 called Anthropic with an `output_config=` parameter that does not exist in
@@ -21,7 +29,86 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from typing import AsyncIterator, Protocol
+
+
+# What comes before this line in the extraction prompt is the same for every
+# visitor (the lists of topic and method names), so it can be cached.
+PAPER_FOLLOWS = "---\n\nThe paper description:\n\n"
+
+
+class ModelError(Exception):
+    """The model answered, and the answer cannot be used. `code` is one of the
+    API's error codes: "empty" or "cut_off"."""
+
+    def __init__(self, code: str, detail: str = "") -> None:
+        super().__init__(f"{code}: {detail}" if detail else code)
+        self.code = code
+
+
+# What a provider's error means for a visitor, from its HTTP status and from
+# the `error.type` / `error.status` word in its body. A failure in the middle of
+# a stream has only the word: the status was already 200.
+_BY_STATUS = {
+    401: "config", 403: "config", 404: "config",
+    402: "quota", 429: "quota",
+    408: "timeout", 504: "timeout",
+    503: "overloaded", 529: "overloaded",
+}
+_BY_TYPE = {
+    # Anthropic, https://platform.claude.com/docs/en/api/errors
+    "authentication_error": "config", "permission_error": "config", "not_found_error": "config",
+    "billing_error": "quota", "rate_limit_error": "quota",
+    "timeout_error": "timeout", "overloaded_error": "overloaded",
+    # Google
+    "unauthenticated": "config", "permission_denied": "config", "not_found": "config",
+    "resource_exhausted": "quota", "deadline_exceeded": "timeout", "unavailable": "overloaded",
+}
+
+
+def error_facts(exc: Exception) -> tuple[int | None, str | None]:
+    """(HTTP status, error type) of an SDK exception, each None if it has none."""
+    status = getattr(exc, "status_code", None) or getattr(exc, "code", None)
+    status = status if isinstance(status, int) else None
+    kind = getattr(exc, "status", None)  # google-genai: "RESOURCE_EXHAUSTED"
+    body = getattr(exc, "body", None)    # anthropic: {"error": {"type": ...}}
+    if isinstance(body, dict):
+        inner = body.get("error")
+        kind = (inner.get("type") if isinstance(inner, dict) else None) or body.get("type") or kind
+    return status, kind.lower() if isinstance(kind, str) else None
+
+
+def classify(exc: Exception) -> str:
+    """The API error code for a failed model call: quota, config, overloaded,
+    timeout, unavailable, empty, cut_off or internal."""
+    if isinstance(exc, ModelError):
+        return exc.code
+    status, kind = error_facts(exc)
+    code = _BY_TYPE.get(kind or "") or _BY_STATUS.get(status or 0)
+    if code:
+        return code
+    if isinstance(exc, TimeoutError) or "timeout" in type(exc).__name__.lower():
+        return "timeout"
+    if type(exc).__name__ in ("APIConnectionError", "ConnectError", "ConnectionError"):
+        return "unavailable"
+    text = str(exc).lower()
+    if status is not None:
+        # The number is known; the same digits in the text are a request id.
+        text = re.sub(r"\d{3,}", "", text)
+    # A 400 does not say which of these it is except in its message: an
+    # organisation's own spending limit and a low balance both arrive as one.
+    if any(k in text for k in ("429", "resource_exhausted", "quota", "rate limit", "too many requests",
+                               "credit balance", "usage limit", "spend limit", "spending limit")):
+        return "quota"
+    if any(k in text for k in ("401", "403", "api key", "permission denied", "unauthenticated",
+                               "invalid argument")):
+        return "config"
+    if any(k in text for k in ("timeout", "timed out", "deadline")):
+        return "timeout"
+    if "overloaded" in text:
+        return "overloaded"
+    return "internal"
 
 
 class Provider(Protocol):
@@ -31,6 +118,7 @@ class Provider(Protocol):
 
     async def extract(self, prompt: str, schema: dict) -> dict: ...
     def stream(self, prompt: str) -> AsyncIterator[str]: ...
+    async def check_models(self) -> None: ...
 
 
 # ---------- Anthropic ----------
@@ -56,6 +144,22 @@ def thinking_off(model: str) -> dict | None:
     return THINKING_OFF.get(model)
 
 
+# Reasons to stop that leave the answer unfinished. "end_turn", "stop_sequence"
+# and "tool_use" are ordinary endings.
+ANTHROPIC_CUT_OFF = {"max_tokens", "model_context_window_exceeded", "pause_turn"}
+ANTHROPIC_NO_ANSWER = {"refusal", "schema_enforcement_failed"}
+
+
+def check_anthropic_stop(reason: str | None, wrote_something: bool) -> None:
+    """Raise unless the model finished what it was writing."""
+    if reason in ANTHROPIC_CUT_OFF:
+        raise ModelError("cut_off", f"stop_reason {reason}")
+    if reason in ANTHROPIC_NO_ANSWER:
+        raise ModelError("cut_off" if wrote_something else "empty", f"stop_reason {reason}")
+    if not wrote_something:
+        raise ModelError("empty", f"no text, stop_reason {reason}")
+
+
 class AnthropicProvider:
     name = "anthropic"
 
@@ -73,6 +177,14 @@ class AnthropicProvider:
         # Forced single-tool call, not a JSON response-format parameter:
         # anthropic 0.69.0's Messages API has no such top-level option, and
         # passing one raises TypeError before the request is ever sent.
+        #
+        # The lists of names are marked for caching. A cached read costs a tenth
+        # and writing 1.25 times, so it pays once 22% of calls find the cache
+        # within its five minutes. A search that asks its clarifying question is
+        # two such calls. How often that happens is not measured.
+        constant, mark, paper = prompt.partition(PAPER_FOLLOWS)
+        content = [{"type": "text", "text": constant + mark, "cache_control": {"type": "ephemeral"}},
+                   {"type": "text", "text": paper}] if mark and paper.strip() else prompt
         response = await self._client.messages.create(
             model=self.extraction_model,
             max_tokens=1024,
@@ -82,9 +194,11 @@ class AnthropicProvider:
                 "input_schema": schema,
             }],
             tool_choice={"type": "tool", "name": "extract_paper_attributes"},
-            messages=[{"role": "user", "content": prompt}],
+            messages=[{"role": "user", "content": content}],
         )
-        return next(b for b in response.content if b.type == "tool_use").input
+        call = next((b for b in response.content if b.type == "tool_use"), None)
+        check_anthropic_stop(response.stop_reason, call is not None)
+        return call.input
 
     async def stream(self, prompt: str) -> AsyncIterator[str]:
         # The newer Claude models think by default, and thinking is paid for out of
@@ -102,8 +216,18 @@ class AnthropicProvider:
             messages=[{"role": "user", "content": prompt}],
             **extra,
         ) as stream:
+            wrote = False
             async for text in stream.text_stream:
+                wrote = wrote or bool(text.strip())
                 yield text
+            final = await stream.get_final_message()
+        check_anthropic_stop(final.stop_reason, wrote)
+
+    async def check_models(self) -> None:
+        """Ask for both models by id (GET /v1/models/{id}): no tokens, no cost.
+        Raises what the API raises, a 404 for a retired model included."""
+        for model in sorted({self.extraction_model, self.synthesis_model}):
+            await self._client.models.retrieve(model)
 
 
 # ---------- Gemini ----------
@@ -141,6 +265,24 @@ def to_gemini_schema(schema: dict) -> dict:
     return out
 
 
+def _finish_reason(response) -> str | None:
+    """The name of the first candidate's finish_reason, or None."""
+    candidates = getattr(response, "candidates", None) or []
+    reason = getattr(candidates[0], "finish_reason", None) if candidates else None
+    return getattr(reason, "name", None) or (str(reason) if reason else None)
+
+
+def check_gemini_finish(reason: str | None, wrote_something: bool) -> None:
+    """Raise unless the model finished what it was writing. No reason at all is
+    accepted when there is text."""
+    if reason == "MAX_TOKENS":
+        raise ModelError("cut_off", "finish_reason MAX_TOKENS")
+    if not wrote_something:
+        raise ModelError("empty", f"no text, finish_reason {reason}")
+    if reason not in (None, "STOP", "FINISH_REASON_UNSPECIFIED"):
+        raise ModelError("cut_off", f"finish_reason {reason}")
+
+
 class GeminiProvider:
     name = "gemini"
 
@@ -167,7 +309,9 @@ class GeminiProvider:
                 temperature=0,
             ),
         )
-        return json.loads(response.text)
+        text = response.text
+        check_gemini_finish(_finish_reason(response), bool(text and text.strip()))
+        return json.loads(text)
 
     async def stream(self, prompt: str) -> AsyncIterator[str]:
         stream = await self._client.aio.models.generate_content_stream(
@@ -175,9 +319,18 @@ class GeminiProvider:
             contents=prompt,
             config=self._types.GenerateContentConfig(max_output_tokens=2048),
         )
+        wrote, reason = False, None
         async for chunk in stream:
+            reason = _finish_reason(chunk) or reason
             if chunk.text:
+                wrote = wrote or bool(chunk.text.strip())
                 yield chunk.text
+        check_gemini_finish(reason, wrote)
+
+    async def check_models(self) -> None:
+        """Ask for both models by id (models.get): no tokens, no cost."""
+        for model in sorted({self.extraction_model, self.synthesis_model}):
+            await self._client.aio.models.get(model=model)
 
 
 # ---------- Selection ----------

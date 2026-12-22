@@ -4,12 +4,13 @@ import_openalex.py — Auto-populate journal entries from OpenAlex API.
 
 Fetches structural metadata for a journal (Identity, Metrics, Subject Density,
 Open Access) and generates a partial TEMPLATE.md entry. Soft Metadata and
-Strategic Notes are left blank — those require human community knowledge.
+Strategic Notes are left blank: OpenAlex has nothing about them.
 
-Usage:
-    python scripts/import_openalex.py --issn 1234-5678 --field psychology
-    python scripts/import_openalex.py --name "Theory & Psychology" --field psychology
-    python scripts/import_openalex.py --openalex-id S12345 --field hci
+Usage (from any folder; without --dry-run the file goes into this skill's
+references/journals/<field>/):
+    python import_openalex.py --issn 1234-5678 --field psychology --dry-run
+    python import_openalex.py --name "Theory & Psychology" --field psychology
+    python import_openalex.py --openalex-id S12345 --field hci
 
 Dependencies:
     pip install pyalex
@@ -41,12 +42,12 @@ except ImportError:
     sys.exit(1)
 
 
-# OpenAlex polite pool — sets a custom User-Agent. Set this env var
-# OPENALEX_EMAIL to your email for higher rate limits.
+# Optional: a free key gives a larger daily allowance
+# (https://openalex.org/settings/api). No email address is ever sent.
 import os
 
-if email := os.environ.get("OPENALEX_EMAIL"):
-    config.email = email
+if api_key := os.environ.get("OPENALEX_API_KEY"):
+    config.api_key = api_key
 
 
 # ---------- Data structures ----------
@@ -470,8 +471,8 @@ def main() -> int:
     parser.add_argument(
         "--out-dir",
         type=Path,
-        default=Path("references/journals"),
-        help="Base output directory (default: references/journals)",
+        default=Path(__file__).resolve().parents[1] / "references" / "journals",
+        help="Base output directory (default: this skill's references/journals)",
     )
     parser.add_argument(
         "--english-title",
@@ -527,7 +528,7 @@ def main() -> int:
     print("Next steps:")
     print(f"  1. Open {out_path} and fill in the *(fill manually)* fields")
     print("  2. Focus on Soft Metadata and Strategic Notes — those are the core value")
-    print("  3. Run scripts/validate-structure.py (when available) before committing")
+    print("  3. Run validate_structure.py on the file before committing")
     return 0
 
 

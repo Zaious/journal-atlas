@@ -1,13 +1,17 @@
 name: CI
 
+# Runs on every pull request, whatever it touches: the documents state counts
+# that come from the entries, and the site is built from both, so there is no
+# folder whose change can be left unchecked.
+#
+# The names of the jobs are what a branch protection rule refers to. Do not
+# rename "Schema validation + content lint + unit tests", "Demo backend API
+# call-shape smoke test" or "Demo frontend type-check" without changing the rule.
+#
+# Actions are pinned to a full commit; the comment gives the version.
+
 on:
   pull_request:
-    paths:
-      - 'skills/journal-atlas/**'
-      - 'research-inbox/**'
-      - 'data/editorial-boards/**'
-      - 'demo/**'
-      - '.github/workflows/validate.yml'
   # A pull request opened by a workflow with the built-in GITHUB_TOKEN does not
   # trigger pull_request workflows (GitHub's rule against recursive runs), so
   # the monthly metrics PR got no CI at all. workflow_dispatch is the one event
@@ -16,23 +20,28 @@ on:
   # PR like any other.
   workflow_dispatch:
   push:
-    branches: [main, v2-coverage-first]
-    paths:
-      - 'skills/journal-atlas/**'
-      - 'research-inbox/**'
-      - 'data/editorial-boards/**'
-      - 'demo/**'
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event_name }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   validate-and-lint:
     name: Schema validation + content lint + unit tests
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.11'
 
@@ -47,6 +56,9 @@ jobs:
       - name: Editorial boards (schema, no personal contact data, index current)
         run: python skills/journal-atlas/scripts/validate_boards.py
 
+      - name: Society registry (schema)
+        run: python skills/journal-atlas/scripts/validate_societies.py
+
       - name: Validation summary (JSON, for tooling)
         if: always()
         run: |
@@ -55,7 +67,7 @@ jobs:
 
       - name: Upload validation results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: validation-results
           path: validate-results.json
@@ -70,15 +82,79 @@ jobs:
       - name: Content-semantics lint (fails only on violations beyond the known baseline)
         run: python skills/journal-atlas/scripts/lint_content.py
 
+  docs:
+    name: Documents (links, anchors, counts, language pairs)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+
+      - name: Marked counts match the corpus
+        run: python skills/journal-atlas/scripts/sync_counts.py --check
+
+      - name: Links, anchors, counts and Traditional Chinese versions
+        if: always()
+        run: python skills/journal-atlas/scripts/check_docs.py
+
+      # Only reports: a call expires without anybody changing a file, so it must
+      # not turn an unrelated pull request red.
+      - name: Calls whose deadline has passed (report only)
+        if: always()
+        continue-on-error: true
+        run: python skills/journal-atlas/scripts/check_docs.py --expired-calls >> "$GITHUB_STEP_SUMMARY"
+
+  plugin:
+    name: Plugin manifests and commands
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      # Needs no account and no key. The version is fixed so that a new release
+      # of the tool cannot turn an unrelated pull request red.
+      - name: Install the Claude Code command line
+        run: npm install --global @anthropic-ai/claude-code@2.1.354
+
+      - name: Validate, and check that every skill and command is found
+        run: |
+          claude plugin validate . | tee plugin.log
+          for path in skills/*/SKILL.md commands/*.md; do
+            case "$path" in
+              skills/*) name=$(basename "$(dirname "$path")") ;;
+              *) name=$(basename "$path" .md) ;;
+            esac
+            grep -qE "(skills|commands): journal-atlas:${name}( |\$)" plugin.log \
+              || { echo "::error::Claude Code does not find ${path}"; exit 1; }
+          done
+
   demo-backend-smoke-test:
     name: Demo backend API call-shape smoke test
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.11'
 
@@ -93,14 +169,17 @@ jobs:
   demo-frontend-typecheck:
     name: Demo frontend type-check
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: Install dependencies
         working-directory: demo/frontend
@@ -109,3 +188,39 @@ jobs:
       - name: Type-check
         working-directory: demo/frontend
         run: npx tsc -b
+
+      - name: Lint
+        working-directory: demo/frontend
+        run: npm run lint
+
+  # The command the deploy uses, with its gate (scripts/check-site.mjs). A job
+  # of its own, because it takes longer than the others: it writes a page for
+  # every entry and then checks them one by one.
+  site-build:
+    name: Full site build and its checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0 # the build reads page dates from the history
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Install dependencies
+        working-directory: demo/frontend
+        run: npm ci
+
+      - name: Build
+        working-directory: demo/frontend
+        run: npm run build

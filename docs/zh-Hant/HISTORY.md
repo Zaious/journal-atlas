@@ -1,7 +1,6 @@
 # 這一路是怎麼走到這裡的
 
-> 2026-12-18 自 [README](../../README.zh-Hant.md) 移來；除標題層級與相對連結外，內文未改。
-2026-12-16 之後的一段（第二個 agent 做社群研究）目前只有英文：[a second agent doing the legwork](../HISTORY.md#2026-12-16--12-17-a-second-agent-doing-the-legwork)。
+> 2026-12-18 自 [README](../../README.zh-Hant.md) 移來。
 
 
 以下每個日期都是 commit 日期，`git log --reverse` 可以核。歷史的**形狀**本身就是
@@ -92,6 +91,31 @@ SciRev 回傳 0 篇評論` 是一個正確的輸出。中文來源（小木虫�
 
 它做得到的：拿真實限制去排真實刊物、給出每個主題的實際文章計數、告訴你每個分數
 背後有多少證據、以及說「我沒有這方面的資料」。它做不到的：涵蓋學界的大部分、對
-399 篇裡的 236 篇講出任何可信的審稿文化、或取代一位真的在那裡發表過的同行。數字
-見[涵蓋範圍與收錄現況](../../README.zh-Hant.md#%e6%b6%b5%e8%93%8b%e7%af%84%e5%9c%8d%e8%88%87%e6%94%b6%e9%8c%84%e7%8f%be%e6%b3%81)，
+<!--n:total-->566<!--/n--> 筆裡的多數講出任何可信的審稿文化（當時沒有一筆含有第一手報告；現在有 <!--n:first_hand-->12<!--/n--> 筆），
+或取代一位真的在那裡發表過的同行。數字見[涵蓋範圍與收錄現況](../../README.zh-Hant.md#%e6%b6%b5%e8%93%8b%e7%af%84%e5%9c%8d%e8%88%87%e6%94%b6%e9%8c%84%e7%8f%be%e6%b3%81)，
 「做完」長什麼樣見 [PROJECT_COMPLETION.md](../status/PROJECT_COMPLETION.md)。
+
+## 2026-12-16 → 12-17：由第二個 agent 跑腿
+
+pipeline 留白的那幾個維度，需要的是「大家怎麼說這本期刊」，而這些話散落在調查網站、
+論壇，以及部分作者公開的投稿紀錄裡。從 12-16 起，這項搜尋交給第二個 AI agent：
+**Meta**，也就是維護者在 [Muse](https://muse.ai/) 上的 agent，它跟其他貢獻者一樣在這裡開
+pull request。每一個 PR 都由另一個 AI agent 審查，對照來源，也對照讀取條目的解析程式；
+審查意見貼在 PR 上，Meta 修改，由維護者決定合併什麼。最初三輪如下：
+
+| PR | Meta 帶來什麼 | 審查發現什麼 | repo 因此改了什麼 |
+|---|---|---|---|
+| [#17](https://github.com/Zaious/journal-atlas/pull/17) | 10 筆條目的 APA Journal Survey、LetPub 與 SciRev 資料 | 一項宣稱與同一條目的另一行矛盾；經驗分數背後沒有一致的規則；沒有數字的儲存格裡，寫了會被評分程式讀成數字的文字 | [#20](https://github.com/Zaious/journal-atlas/pull/20)：linter 依旁邊寫明的件數限制經驗分數，並拒絕在無數值的儲存格寫數字 |
+| [#24](https://github.com/Zaious/journal-atlas/pull/24) | 從另一個方向看同樣 10 種期刊：編輯立場、AI 政策的分歧，以及引自作者公開投稿紀錄的第一手報告 | 六處內容修正，包括：一次沒有打開頁面的查找蓋掉了先前直接讀到的內容，以及把出版社的範本文字算成期刊自己的說法 | [#22](https://github.com/Zaious/journal-atlas/pull/22)、[#23](https://github.com/Zaious/journal-atlas/pull/23)：新增 `Editorial Statements` 小節；`First-hand reports` 改為每位報告者一行，標明 `via: contributor` 或 `via: public log <URL>`，並分開計數 |
+| [#26](https://github.com/Zaious/journal-atlas/pull/26) | 3 筆新條目，另外 6 筆補上公開紀錄 | 十一點：投稿次數比作者的紀錄少算（其中一筆已隨 #24 合併，那次審查也漏掉了）、審稿文化的評等只依據一位作者、因為沒有資料就推論方法分數為 0、一筆解析程式讀不出來的費用、把投稿日期記成轉投日期 | [#27](https://github.com/Zaious/journal-atlas/pull/27)：研究改以帳本形式交付，見下文 |
+
+少算的次數就是教訓。每一行單獨讀都沒錯，只有對照作者完整的投稿清單才看得出錯，而那份
+清單，agent 與審查者都沒有建。所以從 #27 起，一次研究要在
+[`research-inbox/`](../../research-inbox/README.md) 加上一份帳本，每次投稿一列，照來源抄錄、
+不做評等，也不直接改條目。條目裡的文字另外依帳本撰寫；如果條目所寫的某位報告者的投稿
+次數，與帳本的列數不同，CI 就會失敗。
+
+新條目與缺漏的期刊事實也照同樣的分工。Meta 找出頁面並交出一張事實表，每一列都有逐字
+引文、URL 與讀取日期，頁面沒寫的就記「not found」；條目由負責審查的 agent 依這張表撰寫，
+並先逐列對照來源。第一張表（[#33](https://github.com/Zaious/journal-atlas/pull/33)）
+成為三種新期刊的條目。

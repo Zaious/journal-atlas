@@ -55,7 +55,10 @@ const BUDGET = { jsGz: 140 * 1024, lazyChunkGz: 40 * 1024, jsTotalGz: 200 * 1024
 
 const failures = [];
 const fail = (where, msg) => failures.push(`${where}: ${msg}`);
-const read = (p) => readFile(p, "utf8");
+// Each file is read once: the link checks ask for the same pages thousands of
+// times, which took minutes on a busy machine.
+const files = new Map();
+const read = (p) => files.get(p) ?? files.set(p, readFile(p, "utf8")).get(p);
 
 async function walk(dir) {
   const out = [];
@@ -325,7 +328,7 @@ async function checkPages({ PAGES, SITE, absoluteUrl, LANG_TAG, LANGS, DEFAULT_L
 async function exists(p) {
   for (const f of [p, join(p, "index.html")]) {
     try {
-      await readFile(f);
+      await read(f);
       return true;
     } catch {
       // try the next form
@@ -359,6 +362,8 @@ async function checkEmailOff() {
  * text is the knowledge base's, so the email rule applies to the frame only,
  * and the verification rule inside the entry allows denials (see NEGATED).
  */
+const INDEX_FILTER = '<script src="/journals-filter.js" defer></script>';
+
 async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LANG }, generated) {
   const titles = new Map(PAGES.map((p) => [p.title, p.path]));
   if (!generated.some((p) => p.path === EN_ONLY_PREFIX)) fail(EN_ONLY_PREFIX, "the entry index was not generated");
@@ -377,7 +382,9 @@ async function checkGenerated({ PAGES, absoluteUrl, LANG_TAG, LANGS, DEFAULT_LAN
     need(html.includes(`<html lang="${LANG_TAG[lang]}"`), `missing <html lang="${LANG_TAG[lang]}">`);
     need((html.match(/<h1[\s>]/g) ?? []).length === 1, "needs exactly one <h1>");
     need(/<main id="main"/.test(html) && /class="skip" href="#main"/.test(html), "missing <main> or the skip link");
-    need(!/<script(?![^>]*type="application\/ld\+json")[^>]*>/.test(html), "ships a script; entry pages run nothing in the browser");
+    // The entry index may load its filter, and nothing else.
+    const scripts = (where === EN_ONLY_PREFIX ? html.replace(INDEX_FILTER, "") : html).match(/<script(?![^>]*type="application\/ld\+json")[^>]*>/);
+    need(!scripts, "ships a script; entry pages run nothing in the browser");
     need(!/<style[\s>]/.test(html) && !/\sstyle="/.test(html), "inline style (the CSP blocks it)");
     const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "");
     need(title === page.title && title.length > 0 && title.length <= 70, `title "${title}" (1-70, as listed)`);

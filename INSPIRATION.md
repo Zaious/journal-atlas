@@ -41,7 +41,7 @@ We owe Eaton's "pervious technology" concept particular intellectual debt — it
 | System | Year | Reference | What we learned |
 |--------|------|-----------|----------------|
 | **JANE** (Journal/Author Name Estimator) | 2007 | Schuemie & Kors, *Bioinformatics* (2008) | First widely-adopted PubMed-based recommender. Showed algorithmic matching is feasible. Biomedical-limited. |
-| **ETBLAST** | 2007 | Errami et al., *Bioinformatics* (2007) | Pioneered three-in-one recommendation (reviewer + journal + similar paper). Now offline. |
+| **ETBLAST** | 2007 | Errami et al., *Nucleic Acids Research* (2007) | Pioneered three-in-one recommendation (reviewer + journal + similar paper). Now offline. |
 | **Elsevier Journal Finder** | 2015 | Kang et al., *RecSys* (2015) | Established NLP + Okapi BM25 as baseline algorithm. Limited to one publisher. |
 | **Maglet** | 2018 | Mohtaj & Tavakkoli, *IST* (2018) | Proved regional/language-specific recommenders have value (Persian). |
 | **B!SON** | 2021– | Eppelin et al. (TIB + SLUB Dresden) | Current state of the art for OA recommendation. Transparent algorithms, multi-institutional governance. **Complementary to us**, not competitor. |
@@ -54,7 +54,7 @@ These works inform how contributors should think about and write Soft Metadata. 
 
 | Work | Author(s) | What it informs |
 |------|-----------|----------------|
-| *"What feedback do reviewers give when reviewing qualitative manuscripts?"* [(BMC Medical Research Methodology, 2020)](https://link.springer.com/article/10.1186/s12874-020-01005-y) | Trubble et al. (Birmingham meta-review) | Reviewer Pool Characteristics; the Quantitative Mindset Bias detection field |
+| *"What feedback do reviewers give when reviewing qualitative manuscripts? A focused mapping review and synthesis"* [(BMC Medical Research Methodology, 2020)](https://doi.org/10.1186/s12874-020-01005-y) | Herber et al. | Reviewer Pool Characteristics; the Quantitative Mindset Bias detection field |
 | [*Publishing in top-ranked journals*](https://patthomson.net/2023/12/04/publishing-in-top-ranked-journals/) (blog post, 2023) | Pat Thomson | Discourse Community framing in Soft Metadata |
 | [*How to avoid desk rejections*](https://achilleaskostoulas.com/2014/02/13/how-to-avoid-desk-rejections/) (blog post, 2014) | Achilleas Kostoulas | Hard Blockers / Desk Rejection Rate fields |
 | [*Submit to an appropriate journal*](https://terrytao.wordpress.com/advice-on-writing-papers/submit-to-an-appropriate-journal/) (blog post) | Terence Tao | Submission Ladder framing for Strategic Notes |
@@ -67,7 +67,7 @@ These works inform how contributors should think about and write Soft Metadata. 
 
 ### Rejection Fallback Chain — adapted from AutoResearchClaw
 
-The **Rejection Fallback Chain** section in our journal template and the **Rejection Recovery Mode** in our SKILL.md are conceptually adapted from the multi-stage gate/pivot mechanism in [AutoResearchClaw](https://github.com/) — an autonomous research pipeline that explicitly handles failure modes with `PROCEED / PIVOT / ITERATE` decisions at critical stages.
+The **Rejection Fallback Chain** section in our journal template and the **Rejection Recovery Mode** in our SKILL.md are conceptually adapted from the multi-stage gate/pivot mechanism in [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) — an autonomous research pipeline that explicitly handles failure modes with `PROCEED / PIVOT / ITERATE` decisions at critical stages.
 
 We don't use any AutoResearchClaw code or infrastructure. We borrowed one idea: **realistic submission workflows are tiered**. A recommender that only outputs "best match" misses the actual practitioner question, which is "and if this doesn't work?" Journal Atlas treats every journal entry as a node in a directed graph of fallback links, letting the AI traverse the graph as a rejection-recovery strategy.
 
@@ -153,7 +153,7 @@ ScienceClaw attribution is captured in each entry's Changelog where applicable.
 | Writing studies (1) | College Composition and Communication | New `qualitative-writing` family (NCTE/4Cs norms) |
 | Accessibility/affective conferences (2) | ACM ASSETS, ACII | New `accessibility-conference` family (participatory + affective-validity norms) |
 
-Each affected entry's Changelog references the specific family source. Estimated (formerly Tier 2, community estimate) banner is applied to all 152 family-adapted entries.
+Each affected entry's Changelog references the specific family source. The Estimated banner (formerly Tier 2, community estimate) was applied to all 152 family-adapted entries. By 2026-12-19 these family-level texts had been replaced by facts with a source, or removed; see [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md).
 
 **Conformance with our license model**: ScienceClaw's MIT license permits derivative content. Our adapted Markdown becomes part of the CC BY-SA 4.0 content layer; the underlying schema and tooling remain MIT-compatible. Original ScienceClaw `.md` files are not redistributed in this repo; users wanting their full text should clone the upstream repo directly.
 
@@ -175,14 +175,7 @@ We owe these systems gratitude too — for showing what to avoid.
 
 ## How to Reference Journal Atlas
 
-If you use Journal Atlas in your research workflow or build on it, please cite:
-
-```
-Journal Atlas: A community-maintained knowledge base of academic journal fit metadata.
-https://github.com/Zaious/journal-atlas (Year accessed: 2026).
-```
-
-We will issue a versioned release with a formal citation (CITATION.cff) once v1.0 stabilizes.
+If you use Journal Atlas in your research workflow or build on it, please cite the JCDL 2026 paper ([10.1145/3805696.3846515](https://doi.org/10.1145/3805696.3846515)). The archived releases have their own DOIs; see [CITATION.cff](CITATION.cff) and [AUTHORS.md](AUTHORS.md#how-to-cite).
 
 ---
 

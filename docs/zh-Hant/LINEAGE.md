@@ -1,6 +1,6 @@
 # 譜系 Lineage
 
-> 2026-12-18 自 [README](../../README.zh-Hant.md) 移來；除標題層級與相對連結外，內文未改。
+> 2026-12-18 自 [README](../../README.zh-Hant.md) 移來。
 
 
 Journal Atlas 立基於 20 年期刊推薦器的傳統。我們承認前人工作，將自己定位在這個譜系**之內**，而非之外。

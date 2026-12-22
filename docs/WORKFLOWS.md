@@ -1,142 +1,150 @@
 # Workflows
 
-> Moved here from the [README](../README.md) on 2026-12-18; the text is unchanged apart from heading levels and relative links.
+One conversation per task, to show what to type and what comes back.
 
+**The answers are shortened, and the journals called "Invented", "Imaginary" or
+"Made-Up" do not exist.** Square brackets stand for values that the skill takes
+from the entries. Do not use anything here as information about a journal.
 
-End-to-end examples. Each shows the conversation, what the skill does internally, and the typical output.
+The full name of each command is `/journal-atlas:` and the name, for example
+`/journal-atlas:ja-recommend`. Plain requests without a command work too.
 
 ## Workflow 1: Find a journal for your paper
 
-**Scenario**: You have a paper, you need a target journal.
+**Scenario**: You have a paper and need a journal for it.
 
 ```
-> /ja-recommend
-< What's your paper about? Share: topic, methodology, word count, APC budget,
-< AI usage, IRB status, sensitive content, OA requirement, timeline.
+> /journal-atlas:ja-recommend
+< What is the paper about, and which method does it use? How long is it, and in
+< which language? Is there money for fees? Must it be open access? What did AI
+< do to the text: nothing, editing or drafting? Is there an ethics approval?
 
-> 12,000-word theoretical paper on embodied cognition.
-> No IRB (theoretical only). $0 APC budget. AI-assisted writing (will disclose).
-> No immediate OA needed. Sensitive content: ritualized altered states.
+> 7,000-word interview study of how nurses use a scheduling app, in English.
+> Ethics approval given, no budget for fees, a paywall is fine. No AI used.
 
-< [AI reads psychology/, cognitive-science/, hci/ entries; filters by hard
-<  constraints; ranks remaining by 6-dimension soft fit; walks fallback chain]
+< [ranks all venues and checks how the topic words were read; reads the best
+<  candidates in full; checks their limits, hard blockers and warnings]
 
-< 🥇 Phenomenology and the Cognitive Sciences
-<   Why it fits: 205 articles on embodied/self-state cognition 2020-2025...
-<   Cost: $0 via subscription / $3,190 via OA
-<   If rejected, try next: Theory & Psychology → Review of General Psychology
-<                         → New Ideas in Psychology
-< 🥈 ...
+< Topic names used: [names]
+<
+< 1. Invented Journal of Work and Apps
+<    Why it fits: [count] articles on [topic name]; qualitative interviews [n]/5
+<    Watch out for: the entry gives a typical length, not a limit. Ask the editor.
+<    Cost: $0 by the subscription route, [fee] for open access
+<    Evidence: AI-Researched, coverage [n]%
+<    If rejected, try next: Imaginary Review of Practice
+< 2. ...
+<
+< Considered but eliminated:
+<    Made-Up Quarterly: word limit [n] is below 7,000
+<    [a venue]: no longer published; continued as [successor]
 ```
 
 ## Workflow 2: Compare specific journals
 
-**Scenario**: You're choosing between 2–3 journals.
+**Scenario**: You are choosing between two or three journals.
 
 ```
-> /ja-compare PCS vs RGP vs T&P for a 12K theoretical paper with AI use disclosed,
-> $0 APC, immediate OA required
+> /journal-atlas:ja-compare Invented Journal of Work and Apps and Imaginary
+> Review of Practice, 7,000 words, no fee budget, must be open access at once
 
-< [Per-dimension table generated; each cell quotes specific TEMPLATE data]
-< Verdict: RGP — sole survivor of all hard constraints (Sage zero embargo
-< grants immediate OA at $0; word limit 15K accommodates 12K; AI policy
-< disclosure-based; T&P blocked by AI permission gate + 10K word limit;
-< PCS blocked by 12-month Springer embargo destroying the immediate-OA need)
+< [a table by dimension; each cell quotes the entry]
+< Verdict: neither fits as it stands. The first charges [fee] for open access and
+< your budget is $0. The second takes at most [n] words. If a paywall is
+< acceptable after all, the first one costs nothing.
 ```
 
 ## Workflow 3: Rejection recovery
 
-**Scenario**: A reviewer rejected you. What's next?
+**Scenario**: You were rejected. What next?
 
 ```
-> /ja-fallback PCS rejected — reviewer 2 said not phenomenological enough
+> /journal-atlas:ja-fallback Invented Journal of Work and Apps rejected my survey
+> of teachers' reading habits; reviewer 2 found the sample too small. 9,000
+> words, $0.
 
-< [AI reads PCS's Rejection Fallback Chain section; filters by rejection reason]
-< Hard-blocked official fallbacks:
-<   Theory & Psychology: blocked by AI gate + 10K word limit
-<   New Ideas in Psychology: blocked by 7.5K word ceiling + 24-month embargo
-<
-< 🏆 Sole survivor: Review of General Psychology
-<   Why it works: Sage zero-embargo grants immediate OA at $0; 15K word room;
-<   doesn't require phenomenology. Pivot strategy: drop continental philosophy
-<   vocabulary, repackage altered-state autoethnography as "extreme theoretical
-<   case study illuminating self-state mechanisms in general psychology".
+< [reads the Rejection Fallback Chain and checks each venue in it]
+< From the chain:
+<   Imaginary Review of Practice: fits your limits. The entry says [quote].
+<   Made-Up Quarterly: not possible, its word limit is [n].
+<   [a third venue]: no longer published, so left out.
+< Before you send it to the first one: explain how the teachers were chosen and
+< what the sample can show, since the entry asks for [quote].
+< Similar journals outside the chain (computed, not checked by topic): ...
 ```
+
+If the entry has no chain, the skill says so and offers similar journals.
 
 ## Workflow 4: Structured query (filter by criteria)
 
 **Scenario**: You want a filtered list, not a recommendation.
 
 ```
-> /ja-query Show all Q1 psychology journals with zero embargo and no AI gate
+> /journal-atlas:ja-query psychology journals from Sage with a word limit of
+> 10,000 or more
 
-< [Runs scripts/query_journals.py with --field psychology --quartile Q1
-<  --zero-embargo --no-ai-permission-gate]
+< [runs query_journals.py --field psychology --publisher Sage --min-word-limit 10000]
 <
-< 6 of 163 entries match:
-< | Journal | h-index | OA model | Word limit |
-< |---------|---------|----------|------------|
-< | Review of General Psychology | 158 | hybrid | 15,000 |
-< | Culture & Psychology | 75 | hybrid | 12,000 |
-< | ...
+< Found [n] journals matching: psychology, Sage, word limit 10,000 or more
+< | name | h_index | word_limit | ...
+<
+< [n] more journals were left out only because their entries do not state a word
+< limit. They may fit.
 ```
 
 ## Workflow 5: Find similar journals (lateral discovery)
 
-**Scenario**: You're exploring; the curated fallback chain doesn't help.
+**Scenario**: The fallback chain does not help and you want to look further.
 
 ```
-> /ja-similar What's most like PCS?
+> /journal-atlas:ja-similar What is most like the Invented Journal of Work and
+> Apps?
 
-< Most similar (algorithmic, 8-dimension weighted):
-< 1. AI & Society (0.508) — Springer + cognitive science cross-disciplinary
-<    overlap; 90% h-index proximity. NOT in PCS's curated fallback chain,
-<    surfaces as a lateral candidate.
-< 2. Culture & Psychology (0.441) — methodology cosine 0.97...
-< ...
+< Computed from the entries, not a recommendation:
+< 1. [journal], similarity [0-1]: shared topics [names], same publisher
+< 2. ...
+< I have not checked your word count or budget against these. Shall I?
 ```
 
 ## Workflow 6: Cover-letter preparation
 
-**Scenario**: You've chosen a journal; you want to find papers to engage with.
+**Scenario**: You have chosen a journal and want papers from it to engage with.
 
 ```
-> /ja-related PCS embodied cognition self-state 4E, last 5 years
+> /journal-atlas:ja-related nurses, scheduling in the Journal of Medical
+> Internet Research, last 5 years
 
-< [Queries OpenAlex Works API filtered by PCS, scored by keyword + recency
-<  + citations]
-< Top 3:
-< 1. "The exceptionality of enactivism within 4E cognition" (2026)
-<    DOI: 10.1007/s11097-025-10131-1
-< 2. "What is 4E cognitive science?" (2025) - 6 citations
-< 3. ...
-
-# Paste markdown into your cover letter draft.
+< [reads the journal's papers from OpenAlex and ranks those with your keywords]
+< 1. [title] ([year]), [authors], [n] citations, DOI
+< 2. ...
 ```
+
+Read a paper before you cite it: the ranking looks only at keywords, year and
+citations.
 
 ## Workflow 7: Contribute your submission experience
 
-**Scenario**: You've published in (or been rejected by) a journal. Your experience is evidence.
+**Scenario**: You have submitted to a journal or reviewed for it. You do not need
+a GitHub account.
 
 ```
-> /ja-validate I submitted to PCS last year. Want to share what I learned.
+> /journal-atlas:ja-validate I submitted to the Invented Journal of Work and
+> Apps last year and want to share what I learned.
 
-< Reading the PCS entry... Our entry says "reviewer pool drawn primarily from
-< phenomenology and 4E-cognition communities; expect deep literacy in Husserl,
-< Merleau-Ponty, Gallagher, Zahavi". Does that match what you saw?
+< The entry says "[quote about the reviewers]", with the source [source]. Does that
+< match what you saw?
 
-> Reviewer 2 was clearly Husserl-focused; reviewer 1 was more from predictive
-> processing tradition. Reviewer 3 was a methodologist who wanted clearer
-> phenomenological-method justification.
+> Two reviewers worked in health care. The third asked for more on the method.
 
-< Capturing as: "Reviewer mix observed 2024: phenomenological-tradition focus
-< (Husserl + predictive processing + phenomenological method)". This is
-< first-hand experience evidence — upgrades the entry from community-estimate
-< to personal-experience. Move to next claim?
+< I'll add this to Reviewer Pool Characteristics, marked as personal experience
+< with the year. OK? ...
+<
+< Three facts for the record: which year, how did it end, and may we name you?
 
-[... continues through other Soft Metadata claims ...]
+[... more claims ...]
 
-< Patch written to dist/patch_phenomenology-and-the-cognitive-sciences_2026-05-16.md
-< Open this file, copy the content, and paste into a new PR at
-< https://github.com/Zaious/journal-atlas. Need help with the PR mechanics?
+< Saved to dist/patch_[slug]_[date].md. How do you want to send it?
+<   1. I send it from here, after you have seen exactly what is sent
+<   2. You paste it into https://journal-atlas.chroniclecore.com/contribute/
+<   3. You open a pull request on GitHub, and I guide you
 ```

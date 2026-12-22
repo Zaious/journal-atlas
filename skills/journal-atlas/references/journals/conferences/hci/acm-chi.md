@@ -96,7 +96,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(varies; ACM Open Access ~$700-2500 per paper)* |
+| **APC (if OA chosen)** | *(pending)* |
 | **Read & Publish agreements** | ACM TAP agreements with universities |
 
 ---
@@ -271,3 +271,4 @@
 |------|--------|----|
 | 2026-05-17 | Initial entry — v1.3 schema (Conference Specifics included). Identity / Metrics / Policies / Format scaffolded from public CFP + community knowledge. Soft Metadata adapted at family level from ScienceClaw cs_conference_style.md + reviewer_expectations.md + venue_writing_styles.md (MIT). | @Zaious |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the conference's own pages and the ACM Digital Library, third-party figures labelled; Conference Calendar filled; family-level estimates removed and left pending where no per-venue source exists. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | APC cell set to pending: "ACM Open Access ~$700-2500" removed (the figure had no source) | @Zaious (AI-assisted) |

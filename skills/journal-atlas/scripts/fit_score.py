@@ -18,9 +18,9 @@ Usage:
 
     # From CLI args (subset of attributes)
     python scripts/fit_score.py \\
-        --topics "embodied cognition,collaborative learning" \\
-        --methodology theoretical \\
-        --word-count 12000 \\
+        --topics "nursing,technology adoption" \\
+        --methodology qualitative \\
+        --word-count 7000 \\
         --apc-budget 0
 
     # JSON output
@@ -28,21 +28,28 @@ Usage:
 
 Paper JSON schema:
     {
-      "topics": ["embodied cognition", "collaborative learning"],
-      "methodology": "theoretical" | "autoethnography" | "mixed" | ...,
-      "word_count": 12000,
+      "topics": ["nursing", "technology adoption"],
+      "methodology": "qualitative" | "theoretical" | "mixed-methods" | ...,
+      "word_count": 7000,
       "apc_budget": 0,
-      "ai_usage": true,
+      "ai_usage": "none" | "editing" | "drafting",
       "ai_disclosed": true,
-      "sensitive_content": ["BDSM", "drug use"],
-      "irb": false,
+      "sensitive_content": ["mental health"],
+      "irb": true,
       "opsec_concerns": false,
-      "preprint_intent": true,
+      "preprint_intent": false,
       "timeline_priority": "fast" | "normal" | "flexible",
-      "fields": ["psychology", "hci"],
+      "fields": ["medical", "hci"],
       "manuscript_languages": ["English"],
       "multilingual_venues": "include" | "last" | "exclude"
     }
+
+    The example is an invented 7,000-word interview study of how nurses use a
+    scheduling app, with no budget for fees. "fields" limits the search to
+    those folders; leave it out to search all.
+
+    ai_usage: "editing" = AI only polished the author's own wording; "drafting"
+    = AI wrote some of the text. true means "drafting", false or absent "none".
 
     manuscript_languages: every language the author would submit in; English
     when absent. multilingual_venues: what to do with venues that take English
@@ -55,11 +62,13 @@ License: MIT
 from __future__ import annotations
 
 import argparse
-import glob
+import difflib
 import json
 import re
 import sys
+from collections import Counter
 from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
 from typing import Any, Optional
 
@@ -98,6 +107,11 @@ TOPIC_FULL_SHARE = 0.10    # this share of the venue's articles gives full marks
 TOPIC_FULL_COUNT = 500     # so does this many articles, whatever the share
 TOPIC_PRIOR_ARTICLES = 50  # with this many articles, evidence and neutral weigh equally
 
+# Below both of these a topic row is not a match; see is_trace().
+TRACE_COUNT = 30
+TRACE_SHARE = 0.015
+TRACE_MIN_ARTICLES = 1000
+
 # What a matched topic scores when nothing says how many articles it has: the
 # name came from a source that stores names only. Small tables are pulled
 # towards the same value.
@@ -105,6 +119,13 @@ NAME_ONLY_TOPIC_MATCH = 50.0
 
 
 # ---------- Data structures ----------
+
+
+# What AI did to the paper's text.
+AI_NONE = "none"
+AI_EDITING = "editing"
+AI_DRAFTING = "drafting"
+AI_USES = (AI_NONE, AI_EDITING, AI_DRAFTING)
 
 
 @dataclass
@@ -118,7 +139,7 @@ class Paper:
     character_count: Optional[int] = None
     apc_budget: Optional[int] = None
     oa_required: bool = False  # True = author needs immediate OA (no paywall acceptable)
-    ai_usage: bool = False
+    ai_usage: Any = AI_NONE  # AI_USES; True (the older form) means drafting
     ai_disclosed: bool = True
     sensitive_content: list[str] = field(default_factory=list)
     # True = has approval, False = explicitly none, None = not stated.
@@ -131,6 +152,10 @@ class Paper:
     fields: list[str] = field(default_factory=list)
     # Languages the author would submit the manuscript in.
     manuscript_languages: list[str] = field(default_factory=lambda: ["English"])
+    # OpenAlex topic names an ordinary word stands for ("embodied cognition" ->
+    # "Embodied and Extended Cognition"). Set by expand_topics() for the command
+    # line only; the website maps words to topic names before it calls.
+    topic_aliases: dict[str, list[str]] = field(default_factory=dict)
     # What to do with venues that take English and other languages. Only the
     # user's own statement may change it from "include".
     multilingual_venues: str = "include"  # include / last / exclude
@@ -145,6 +170,9 @@ class Paper:
         if multilingual not in MULTILINGUAL_CHOICES:
             raise ValueError(f"multilingual_venues must be one of {', '.join(MULTILINGUAL_CHOICES)}, "
                              f"not {multilingual!r}")
+        ai_usage = data.get("ai_usage") or AI_NONE
+        if ai_usage is not True and ai_usage not in AI_USES:
+            raise ValueError(f"ai_usage must be true, false or one of {', '.join(AI_USES)}, not {ai_usage!r}")
         return cls(
             topics=data.get("topics", []),
             methodology=data.get("methodology"),
@@ -152,7 +180,7 @@ class Paper:
             character_count=data.get("character_count"),
             apc_budget=data.get("apc_budget"),
             oa_required=data.get("oa_required", False),
-            ai_usage=data.get("ai_usage", False),
+            ai_usage=ai_usage,
             ai_disclosed=data.get("ai_disclosed", True),
             sensitive_content=data.get("sensitive_content", []),
             irb=data.get("irb"),
@@ -163,6 +191,12 @@ class Paper:
             manuscript_languages=languages or ["English"],
             multilingual_venues=multilingual,
         )
+
+    @property
+    def ai_use(self) -> str:
+        """ai_usage as one of AI_USES. A plain True does not say what the AI
+        did, so it counts as drafting."""
+        return AI_DRAFTING if self.ai_usage is True else self.ai_usage or AI_NONE
 
 
 @dataclass
@@ -179,10 +213,13 @@ class JournalScore:
     oa_model: Optional[str] = None
     apc_subscription_usd: Optional[int] = None
     apc_oa_usd: Optional[int] = None
+    apc_other: Optional[str] = None  # a price in another currency, "CHF 1,795"
     # Languages the venue accepts manuscripts in; None = not verified.
     submission_languages: Optional[list[str]] = None
     # Why it was left out for language ("language" / "preference"), else None.
     language_exclusion: Optional[str] = None
+    # "ceased" / "closed" / "paused" / "dormant" from the entry's Publication status banner, else None.
+    publication_status: Optional[str] = None
 
     @property
     def language_class(self) -> str:
@@ -192,25 +229,33 @@ class JournalScore:
         """Record the venue's languages, and a note when nobody checked them."""
         self.submission_languages = journal.get("submission_languages")
         excluded = language_exclusion(paper, journal)
-        self.language_exclusion = excluded[0] if excluded else None
+        # A venue nobody can submit to was not left out for its language.
+        self.language_exclusion = excluded[0] if excluded and self.publication_status not in NOT_A_TARGET else None
         if not self.submission_languages:
             self.warnings.append(LANGUAGE_UNVERIFIED_NOTE)
 
+    def set_publication_status(self, journal: dict[str, Any]) -> None:
+        """Record the venue's status, with a note when it is dormant or paused."""
+        self.publication_status = journal.get("publication_status")
+        if self.publication_status in (DORMANT, PAUSED):
+            self.warnings.append(journal.get("publication_status_note") or DORMANT_NOTE)
+
     def set_length(self, paper: Paper, journal: dict[str, Any]) -> None:
-        """Record a note when a length limit could not be compared."""
-        note = check_length(paper, journal)[1]
-        if note:
-            self.warnings.append(note)
+        """Record what could not be decided from the entry: length, cost,
+        ethics approval, AI text. The name is older than the last three, and
+        demo/backend/main.py calls it."""
+        self.apc_other = journal.get("apc_other")
+        self.warnings.extend(constraint_notes(paper, journal))
 
     def cost_note(self) -> str:
         """Short human-readable cost annotation."""
         if self.oa_model == "hybrid":
-            oa = f"${self.apc_oa_usd:,}" if self.apc_oa_usd else "?"
+            oa = f"${self.apc_oa_usd:,}" if self.apc_oa_usd else self.apc_other or "?"
             return f"$0 via subscription / {oa} via OA"
         if self.oa_model == "subscription":
             return "$0 (subscription only — paywalled)"
         if self.oa_model == "full_oa":
-            oa = f"${self.apc_oa_usd:,}" if self.apc_oa_usd is not None else "?"
+            oa = f"${self.apc_oa_usd:,}" if self.apc_oa_usd is not None else self.apc_other or "?"
             return f"{oa} (full OA)"
         return "unknown"
 
@@ -230,13 +275,56 @@ class JournalScore:
             "oa_model": self.oa_model,
             "apc_subscription_usd": self.apc_subscription_usd,
             "apc_oa_usd": self.apc_oa_usd,
+            "apc_other": self.apc_other,
             "cost_note": self.cost_note(),
             "language_class": self.language_class,
             "submission_languages": self.submission_languages,
+            "publication_status": self.publication_status,
         }
 
 
 # ---------- Markdown parsing helpers ----------
+
+
+CEASED = "ceased"
+CLOSED = "closed"  # still published, but takes no unsolicited manuscripts now
+PAUSED = "paused"  # closed for now: until a stated date, or for some manuscripts only
+DORMANT = "dormant"
+NOT_A_TARGET = {CEASED, CLOSED}
+DORMANT_NOTE = ("may be dormant: no recent issue was found, so confirm that it takes "
+                "submissions before preparing one")
+_PUBLICATION_STATUS = re.compile(r"^>\s*\*\*Publication status:\*\*\s*(.+)$", re.M)
+
+
+def publication_status(content: str, today: Optional[date] = None) -> tuple[Optional[str], Optional[str]]:
+    """(status, note) from the entry's Publication status banner.
+
+    "ceased" (the title can no longer take a manuscript; the note says what
+    became of it, usually its successor), "closed" (it takes no unsolicited
+    manuscripts at present; the note says why), "paused" (closed until a date
+    the banner states; from that date on the banner no longer counts; or, with no date, for the
+    manuscripts the note names), "dormant" (nobody could confirm
+    either way), or (None, None) for the venues with no banner. A banner in
+    any other wording counts as dormant: it was put there as a warning."""
+    m = _PUBLICATION_STATUS.search(content)
+    if not m:
+        return None, None
+    text = m.group(1)
+    closed = re.match(r"not open to submissions\s*[—:-]*\s*(.*)", text, re.I)
+    if closed:
+        return CLOSED, re.sub(r"\[([^\]]+)\]\([^)]+\)|\*", r"\1", closed.group(1)).strip() or None
+    paused = re.match(r"paused\b.*?\buntil (\d{4}-\d{2}-\d{2})", text, re.I)
+    if paused:
+        if (today or date.today()).isoformat() >= paused.group(1):
+            return None, None
+        return PAUSED, f"closed to new submissions until {paused.group(1)}"
+    paused = re.match(r"paused\s*[—:-]+\s*(.+)", text, re.I)
+    if paused:
+        return PAUSED, re.sub(r"\s*\(\[[^\]]+\]\([^)]+\)[^)]*\)|\*", "", paused.group(1)).strip()
+    if not re.match(r"appears to have ceased", text, re.I):
+        return DORMANT, DORMANT_NOTE
+    after = re.search(r"live submission target\*\*\.\s*(.*?)\s*(?:If this is an OpenAlex|$)", text)
+    return CEASED, (after.group(1).replace("*", "") if after else None) or None
 
 
 def parse_journal_file(path: Path) -> dict[str, Any]:
@@ -253,19 +341,23 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
 
     name = _extract_h1(content) or path.stem
 
-    listed_apc = _extract_listed_apc(content)
-    has_subscription_path = _detect_subscription_path(content)
-    oa_model = _detect_oa_model(content, has_subscription_path)
+    status, status_note = publication_status(content)
+    access = read_open_access(content)
 
     return {
         "name": name,
         "word_limit": _extract_word_limit(content),
         "character_limit": extract_character_limit(content),
-        "apc_usd_oa": listed_apc,  # Cost if OA path is chosen
-        "apc_usd_subscription": 0 if has_subscription_path else None,  # $0 if available
-        "oa_model": oa_model,  # "subscription" / "hybrid" / "full_oa" / "unknown"
-        "has_subscription_path": has_subscription_path,
+        "apc_usd_oa": access.apc_usd,  # Cost if OA path is chosen
+        "apc_other": access.apc_other,  # "CHF 1,795": known, but not in US dollars
+        "apc_usd_subscription": 0 if access.subscription_path else None,  # $0 if available
+        "oa_model": access.model,  # "subscription" / "hybrid" / "full_oa" / "unknown"
+        "no_oa_route": access.no_oa_route,
+        "fee_cover": access.fee_cover,  # full open access only
+        "has_subscription_path": access.subscription_path,
         "has_ai_permission_gate": _detect_ai_permission_gate(content),
+        "ai_text_rule": _extract_ai_text_rule(content),
+        "ai_editing_banned": _bans_ai_editing(content),
         "irb_strictness": _extract_irb_strictness(content),
         "topics": _extract_top_topics(content),
         "topic_shares": _extract_topic_shares(content),
@@ -279,6 +371,8 @@ def parse_journal_file(path: Path) -> dict[str, Any]:
         "not_recommended_for": _extract_strategic_text(content, "Not Recommended For"),
         "best_suited_for": _extract_strategic_text(content, "Best Suited For"),
         "submission_languages": submission_languages(content),
+        "publication_status": status,
+        "publication_status_note": status_note,
     }
 
 
@@ -308,8 +402,11 @@ def _extract_quant_bias(content: str) -> Optional[float]:
     The entries record this as free text with a severity word in front —
     "Very High", "Yes (strong)", "Mixed", "Low-Medium — qualitative methods
     are routine" — so the severity is read from the leading term and the
-    prose after it is left to the human reader. 163 of 399 entries state it
-    (2026-07-30); the rest return None rather than a guessed midpoint.
+    prose after it is left to the human reader. An entry that states nothing
+    returns None rather than a guessed midpoint, and a cell that opens with
+    "Blank" or "No source" states nothing: until 2026-12-22 the "No" of "No
+    source" was read as "no bias", which was the value of 70 of the 79 entries
+    that had one. Today no entry has a sourced value.
     """
     section = _extract_subsection(content, "Reviewer Pool Characteristics")
     if not section:
@@ -317,8 +414,8 @@ def _extract_quant_bias(content: str) -> Optional[float]:
     row = re.search(r"\|\s*\*\*Quantitative mindset bias[^*]*\*\*\s*\|([^|]*)\|", section)
     if not row:
         return None
-    cell = row.group(1).strip()
-    if not cell or re.match(r"\*?\(?(pending|fill manually|n/?a)", cell, re.IGNORECASE):
+    cell = _drop_source_notes(row.group(1))
+    if _TEMPLATE_CELL.fullmatch(cell) or _NO_VALUE_CELL.match(cell):
         return None
     for pattern, level in _QUANT_BIAS_LEVELS:
         if re.search(pattern, cell, re.IGNORECASE):
@@ -487,85 +584,268 @@ MIN_PLAUSIBLE_WORD_LIMIT = 1500
 USD_AMOUNT = r"(?:(?<![A-Za-z])|(?<=US))\$\s*([\d,]+)"
 
 
+# ---------- Open access and fees ----------
+#
+# The one reader of the Open Access section. fit_score.py, query_journals.py
+# and similar_journals.py each had their own until 2026-12-22 and disagreed:
+# query_journals.py never read a fee at all, because it looked for a row
+# labelled "APC" and the rows say "APC (if OA chosen)".
+
+OA_SUBSCRIPTION, OA_HYBRID, OA_FULL, OA_UNKNOWN = "subscription", "hybrid", "full_oa", "unknown"
+
+_TEMPLATE_CELL = re.compile(r"\s*\*\(.*\)\*\s*", re.DOTALL)  # "*(pending)*"
+_NO_VALUE_CELL = re.compile(
+    r"^[\W_]*(?:$|blank\b|pending\b|unknown\b|tbd\b|n/?a\b|fill manually\b|"
+    r"none (?:stated|found|recorded|given|described|through)\b|"
+    r"not (?!accepted|allowed|permitted|required|considered|welcome|applicable)\w+|"
+    r"no (?:source|figure|value|data|information|statement|rule|policy|apc is described)\b)", re.IGNORECASE)
+
+
+def table_cell(section: Optional[str], label: str) -> Optional[str]:
+    """The value cell of the first `| **label…** | value |` row that has a
+    value, without its source notes; None when no such row states one. `label`
+    is a regular expression for the start of the label."""
+    for m in re.finditer(rf"^\|\s*\**\s*(?:{label})[^|\n]*\|([^|\n]*)\|", section or "",
+                         re.IGNORECASE | re.MULTILINE):
+        if _TEMPLATE_CELL.fullmatch(m.group(1)):
+            continue
+        cell = _drop_source_notes(m.group(1))
+        if cell:
+            return cell
+    return None
+
+
+def _oa_model_from_cell(cell: str) -> str:
+    text = re.sub(r"\b(?:was|were|earlier|formerly)\W+(?:a\s+)?hybrid\b", "", cell, flags=re.IGNORECASE)
+    # Counts of OpenAlex records by status ("closed 104, hybrid 77") are not the model.
+    text = re.sub(r"\bOpenAlex (?:open-access status|source record)\b[^.]*", "", text)
+    text = re.sub(r"\bopen-access\b", "open access", text, flags=re.IGNORECASE)
+    if re.search(r"/\s*unknown|verify manually", text, re.IGNORECASE) or _NO_VALUE_CELL.match(text):
+        return OA_UNKNOWN
+    head = re.match(r"\W*(subscription|hybrid|delayed|optional|open access (?:is )?available for a fee|"
+                    r"two routes|choice between)", text, re.IGNORECASE)
+    if not head and re.match(
+            r"\W*(?:free open access\b|non-profit, open access|(?:full(?:y)?|wholly|entirely|immediate|platinum|diamond|online-only)\b.{0,20}\b(?:OA|open access|gold)|"
+            r"fully gold|gold\b|diamond\b|platinum\b|open access\b|subscribe to open|S2O\b|"
+            r"all (?:research )?(?:papers|articles) are published open access)", text, re.IGNORECASE):
+        return OA_FULL
+    if re.search(r"subscribe to open|\bS2O\b", text, re.IGNORECASE):
+        return OA_FULL
+    if re.match(r"\W*(?:primarily )?subscription", text, re.IGNORECASE):
+        if re.search(r"no (?:article-level )?(?:open access|OA|hybrid|gold)", text, re.IGNORECASE):
+            return OA_SUBSCRIPTION
+        if re.search(r"hybrid|optional (?:gold )?(?:open access|OA)|gold (?:open access|OA|option)|"
+                     r"(?:open access|OA) (?:(?:publishing |publication )?(?:option|agreement)|route|choice|on request)|"
+                     r"(?:may|can) (?:choose|opt|pay)", text, re.IGNORECASE):
+            return OA_HYBRID
+        return OA_SUBSCRIPTION
+    if head or re.search(r"\bhybrid\b", text, re.IGNORECASE):
+        return OA_HYBRID
+    return OA_UNKNOWN
+
+
+# An amount with its currency on either side: "$2,390", "US$ 2,390", "USD
+# 2,390", "2,390 USD", "GBP 2390, USD 3290". Not "NT$2,000" or "HK$500", which
+# are neither US dollars nor any currency read here.
+_CURRENCY = r"US\s?\$|\$|USD|US dollars|£|GBP|€|EUR|CHF"
+_FEE = re.compile(
+    rf"(?<![A-Za-z$])(?P<c1>{_CURRENCY})\s*(?P<n1>\d[\d,]*(?:\.\d+)?)"
+    rf"|(?<![\d,.])(?P<n2>\d[\d,]*(?:\.\d+)?)\s*(?P<c2>US\$|\$|USD|US dollars|£|GBP|€|EUR|CHF)(?![A-Za-z\d])",
+    re.IGNORECASE)
+_CURRENCY_CODE = {"$": "USD", "US$": "USD", "USD": "USD", "USDOLLARS": "USD",
+                  "£": "GBP", "GBP": "GBP", "€": "EUR", "EUR": "EUR", "CHF": "CHF"}
+# A segment about one of these does not state the price of open access.
+_NOT_THE_APC = re.compile(
+    r"submission fee|to submit|processing fee|processing charge of [^.;]{0,20} per submission|"
+    r"per (?:\w+ )?(?:page|figure)|page (?:charge|fee)|each (?:additional|extra|further) page|over-?length|overage|"
+    r"excess page|colou?r|proof|line change|discount|reduced|separate from the open access fee|"
+    r"per \d+ words|\bspine\b|openalex|scaffold|earlier|\bolder\b|superseded|replaced|\bstale\b|rate was|previously", re.IGNORECASE)
+_MEMBER_PRICE = re.compile(r"^(?!\s*if no )[^.;]{0,40}?(?<!non-)\bmembers?\b", re.IGNORECASE)
+_UNCHECKED_FEE = re.compile(
+    r"\bunverified\b|\bnot (?:re-?)?(?:verified|confirmed|checked)\b", re.IGNORECASE)
+_NO_FEE = re.compile(
+    r"^\W*(?:none\b(?! (?:described|stated|found|given|recorded|through))|no (?:APC|author|publication|article|fee|charge)s?\b"
+    r"(?! (?:fees? )?(?:is |are )?(?:described|stated|found|given|recorded|page|figure|amount|information))|"
+    r"(?:US)?\$\s?0\b|0 USD|USD 0\b|zero\b|free\b|waived\b|not applicable\b|n/a\W+(?:diamond|no (?:APC|fee)))", re.IGNORECASE)
+_NO_FEE_MODEL = re.compile(
+    r"\b(?:diamond|platinum)\b|subscribe to open|\bS2O\b|"
+    r"no (?:author |publication |article processing |submission or publication )?(?:fees?|charges?|APCs?)\b|"
+    r"without (?:author )?(?:fees|charges|APCs?)|free (?:of charge )?(?:for|to) authors", re.IGNORECASE)
+
+
+def parse_fee(cell: Optional[str]) -> tuple[Optional[int], Optional[str]]:
+    """(US dollars, other currency) an APC cell gives for open access.
+
+    ("CHF 1,795 -> (None, "CHF 1,795")"; nothing is converted.) Both None when
+    the cell states no fee that can be used. Submission, page, colour, member,
+    discounted and superseded figures are not the APC, and a cell that calls its
+    own figure unverified states none.
+    """
+    if not cell or _TEMPLATE_CELL.fullmatch(cell):
+        return None, None
+    text = _drop_source_notes(cell)
+    text = re.split(r"\bEarlier note, kept as older", text)[0]
+    if _UNCHECKED_FEE.search(text):
+        return None, None
+    if _NO_FEE.match(text):
+        return 0, None
+    opens_blank = bool(_NO_VALUE_CELL.match(text) or re.match(r"\W*[\w-]+ amount not\b", text, re.IGNORECASE))
+    other = None
+    for segment in re.split(r"[.;]\s", text):
+        if opens_blank and not re.search(r"third-party", segment, re.IGNORECASE):
+            continue
+        end, usable = 0, True
+        for m in _FEE.finditer(segment):
+            before, start = segment[end:m.start()], end
+            following = _FEE.search(segment, m.end())
+            after = segment[m.end():following.start() if following else len(segment)]
+            end = m.end()
+            # In "£2,390 / $3,290 / €2,690" all share what was said before the first.
+            if start and len(before) <= 9:
+                usable = usable and not _MEMBER_PRICE.match(after)
+            else:
+                about = before + " " + re.split(r"[,;(]|\band\b|\bplus\b", after)[0]
+                usable = not (_NOT_THE_APC.search(about) or _MEMBER_PRICE.match(after)
+                              or "separate from the open access fee" in after
+                              or re.search(r"(?<!non-)\bmembers?:?\s*$", before, re.IGNORECASE))
+            if not usable:
+                continue
+            code = _CURRENCY_CODE[re.sub(r"\s", "", m.group("c1") or m.group("c2")).upper()]
+            amount = int(float((m.group("n1") or m.group("n2")).replace(",", "")))
+            if code == "USD":
+                return amount, None
+            other = other or f"{code} {amount:,}"
+    return None, other
+
+
+@dataclass(frozen=True)
+class OpenAccess:
+    """What an entry's Open Access section says about routes and price."""
+    model: str = OA_UNKNOWN
+    apc_usd: Optional[int] = None    # price of open access in US dollars; 0 = none is charged
+    apc_other: Optional[str] = None  # the same in another currency, "CHF 1,795"; never converted
+    no_oa_route: bool = False        # the entry says that no article can be made open access
+    fee_cover: Optional[str] = None  # who may pay it instead: "your institution has an ACM Open agreement"
+
+    @property
+    def subscription_path(self) -> bool:
+        return self.model in (OA_SUBSCRIPTION, OA_HYBRID)
+
+
+_NO_OA_ROUTE = re.compile(
+    r"(?<!states )(?<!state )(?:does not (?:support|offer|provide)\W+(?:gold|(?:an? )?open access|(?:an? )?OA\b)|"
+    r"no (?:article-level )?(?:open[- ]access|OA|gold)(?: OA| open access)? (?:option|route)\b"
+    r"(?! (?:or [\w ]{1,15} )?(?:is |was )?(?:stated|found|described|recorded|given|mentioned)))", re.IGNORECASE)
+
+
+_AGREEMENT = re.compile(
+    r"\b(?:agreements?|partnerships?|institutions?)\b[^;|]{0,120}\bcover|covered by institutional|"
+    r"covered in (?:full|most cases)|institutional partnerships", re.IGNORECASE)
+_WAIVER = re.compile(r"\bwaive[rds]*\b", re.IGNORECASE)
+_NO_WAIVER = re.compile(r"\b(?:no|not|without)\b[^.;]{0,25}\bwaive\w*", re.IGNORECASE)
+
+
+def _read_fee_cover(content: str, section: str) -> Optional[str]:
+    """Who may pay the fee instead of the author, when the entry states an
+    agreement or a waiver. ACM Open is one agreement for all ACM journals, so
+    there the publisher is enough. "Publisher-level; check institutional
+    library" is the template's own text and states nothing."""
+    cells = [cell for cell in re.findall(r"^\|(?!\s*\**Model\b)[^|\n]*\|([^|\n]*)\|", section, re.MULTILINE)
+             if not _TEMPLATE_CELL.fullmatch(cell) and not _NO_VALUE_CELL.match(cell)]
+    routes = []
+    publisher = table_cell(content, r"Publisher\b") or ""
+    if re.match(r"\W*(?:Association for Computing Machinery|ACM\b)", publisher):
+        routes.append("your institution has an ACM Open agreement")
+    elif any(_AGREEMENT.search(cell) for cell in cells):
+        routes.append("your institution has an open access agreement with the publisher")
+    if any(_WAIVER.search(_NO_WAIVER.sub(" ", cell)) for cell in cells):
+        routes.append("a waiver applies to you")
+    return " or ".join(routes) or None
+
+
+def read_open_access(content: str) -> OpenAccess:
+    section = _extract_subsection(content, "Open Access")
+    if not section:
+        return OpenAccess()
+    model_cell = table_cell(section, r"Model\b") or ""
+    model = _oa_model_from_cell(model_cell) if model_cell else OA_UNKNOWN
+    if model == OA_UNKNOWN and re.match(r"\$?\s*0\b", table_cell(section, "Subscription submission cost") or ""):
+        model = OA_HYBRID
+    usd = other = None
+    for m in re.finditer(r"^\|\s*\**\s*(?:Standard )?APC\b[^|\n]*\|([^|\n]*)\|", section, re.IGNORECASE | re.MULTILINE):
+        usd, other = parse_fee(m.group(1))
+        if usd is not None or other:
+            break
+    if usd == 0 and model in (OA_HYBRID, OA_SUBSCRIPTION, OA_UNKNOWN):
+        # "None" on a subscription journal is the price of the subscription route.
+        usd = None
+    if model == OA_FULL and usd is None and not other and _NO_FEE_MODEL.search(model_cell):
+        usd = 0
+    return OpenAccess(model, usd, other,
+                      model == OA_SUBSCRIPTION and bool(_NO_OA_ROUTE.search(section)),
+                      _read_fee_cover(content, section) if model == OA_FULL else None)
+
+
 def _extract_listed_apc(content: str) -> Optional[int]:
-    """Find the listed OA APC (the price an author pays if they choose OA).
-
-    For hybrid journals this is the OA-path cost; for full-OA journals this
-    is the only price. Subscription-only journals have no listed APC.
-    """
-    oa_section = _extract_subsection(content, "Open Access")
-    text = oa_section or content
-    pattern = re.search(r"APC.*?" + USD_AMOUNT, text, re.IGNORECASE)
-    if not pattern:
-        return None
-    try:
-        return int(pattern.group(1).replace(",", ""))
-    except ValueError:
-        return None
-
-
-def _detect_subscription_path(content: str) -> bool:
-    """True if the journal offers a $0 subscription submission path.
-
-    Recognized phrasings:
-      "Subscription submission cost | $0"
-      "subscription publishing model, no APC charges apply"
-      "Model | Subscription" / "Model | Hybrid"
-    """
-    oa_section = _extract_subsection(content, "Open Access")
-    text = oa_section or content
-    return bool(
-        re.search(
-            r"(subscription[^|]*\|\s*\$?\s*0\b"
-            r"|subscription[^.]*no APC"
-            r"|\bModel\b[^|]*\|\s*Subscription\b"
-            r"|\bModel\b[^|]*\|\s*Hybrid\b)",
-            text,
-            re.IGNORECASE,
-        )
-    )
-
-
-def _detect_oa_model(content: str, has_subscription_path: bool) -> str:
-    """Classify the journal's OA model.
-
-    Returns: "subscription" / "hybrid" / "full_oa" / "unknown"
-    """
-    oa_section = _extract_subsection(content, "Open Access") or content
-    if re.search(r"\bModel\b[^|]*\|\s*Full OA", oa_section, re.IGNORECASE):
-        return "full_oa"
-    if re.search(r"\bModel\b[^|]*\|\s*Hybrid", oa_section, re.IGNORECASE):
-        return "hybrid"
-    if re.search(r"\bModel\b[^|]*\|\s*Subscription", oa_section, re.IGNORECASE):
-        return "subscription"
-    # Heuristic fallback when explicit Model row is missing
-    if has_subscription_path:
-        return "hybrid"
-    return "unknown"
+    """The price of open access in US dollars, or None."""
+    return read_open_access(content).apc_usd
 
 
 def effective_apc(journal: dict, oa_required: bool) -> Optional[int]:
-    """Compute the price the user would actually pay given their OA preference.
+    """What the author would pay in US dollars, or None when that is not known.
 
-    - subscription journals: $0 (regardless of oa_required, but flagged elsewhere)
-    - hybrid + oa_required=False: $0 via subscription path
-    - hybrid + oa_required=True: listed OA APC (must pay)
-    - full_oa: listed APC regardless
+    - subscription, and hybrid when open access is not required: $0
+    - hybrid when it is required, and full open access: the listed APC
+    - unknown model: the listed APC only when open access is required, because
+      nothing says that the fee is compulsory
     """
-    model = journal.get("oa_model", "unknown")
+    model = journal.get("oa_model", OA_UNKNOWN)
     listed = journal.get("apc_usd_oa")
-    sub = journal.get("apc_usd_subscription")
-
-    if model == "subscription":
+    if model == OA_SUBSCRIPTION:
         return 0
-    if model == "hybrid":
-        return 0 if not oa_required else listed
-    if model == "full_oa":
+    if model == OA_HYBRID:
+        return listed if oa_required else 0
+    if model == OA_FULL:
         return listed
-    # Unknown model: be conservative — if subscription path exists, use it
-    if sub is not None and not oa_required:
-        return sub
-    return listed
+    if journal.get("apc_usd_subscription") is not None and not oa_required:
+        return journal["apc_usd_subscription"]
+    return listed if oa_required else None
+
+
+def check_cost(paper: "Paper", journal: dict[str, Any]) -> tuple[Optional[str], Optional[str]]:
+    """(elimination reason, note) for the budget and the open-access wish, each
+    None when there is nothing to say. A price that is not known never
+    eliminates, and never passes in silence."""
+    model = journal.get("oa_model") or OA_UNKNOWN
+    other = journal.get("apc_other")
+    if paper.oa_required and model == OA_SUBSCRIPTION:
+        if journal.get("no_oa_route"):
+            return "no open access route; paper needs open access", None
+        return None, "subscription journal; no open access option is recorded, ask before you submit"
+    cost = effective_apc(journal, paper.oa_required)
+    if paper.apc_budget is not None and cost is not None and cost > paper.apc_budget:
+        if model == OA_FULL and journal.get("fee_cover"):
+            return None, (f"fee USD {cost:,} unless {journal['fee_cover']}; "
+                          f"your budget is ${paper.apc_budget:,}")
+        reason = f"APC ${cost:,} exceeds budget ${paper.apc_budget:,}"
+        if paper.oa_required and model == OA_HYBRID:
+            reason += " (hybrid OA path required — subscription path unavailable per user preference)"
+        return reason, None
+    if cost is not None:
+        return None, None
+    if model == OA_UNKNOWN and not paper.oa_required:
+        if paper.apc_budget is None:
+            return None, None
+        listed = journal.get("apc_usd_oa")
+        fee = f"${listed:,}" if listed else other
+        return None, (f"an open access fee of {fee} is listed, but not whether open access is optional; check it"
+                      if fee else "cost not known; the entry does not say whether authors pay")
+    if other:
+        return None, f"open access fee in {other.split()[0]} ({other}), not compared with a budget in US dollars"
+    if model == OA_FULL:
+        return None, "open access; fee not read, check it"
+    return None, "open access fee not known, check it" + (
+        "" if model == OA_HYBRID else "; the entry does not say whether open access is offered")
 
 
 def _detect_ai_permission_gate(content: str) -> Optional[bool]:
@@ -594,18 +874,117 @@ def _detect_ai_permission_gate(content: str) -> Optional[bool]:
     return None
 
 
-def _extract_irb_strictness(content: str) -> Optional[str]:
-    """Returns 'hard', 'soft', 'flexible', or None."""
-    section = _extract_subsection(content, "Practical Concerns")
+_NOT_ABOUT_THE_AUTHORS_TEXT = re.compile(
+    r"\b(?:reviewers?|editors?)\b[^.;]{0,25}\b(?:must|may|should|can|cannot|are|is|use)\b|to prepare reviews|review reports?|"
+    r"not in the live text|\b20\d\d (?:archive|wording)\b", re.IGNORECASE)
+# The venue does not take text that an AI tool wrote, whether disclosed or not.
+_AI_TEXT_BANNED = re.compile(
+    r"may not be used to (?:create, )?(?:draft|write|generate)[^.;]{0,30}\bany part|"
+    r"writing with (?:LLMs|large language models|generative AI)[^.;]{0,50}\bnot allowed|"
+    r"prohibited:[^.]{0,120}\b(?:producing written text|write main text)|"
+    r"(?<!not )AI must not generate text\b|"
+    r"(?:does not allow|prohibits) (?:the use of|using) AI to create article content|"
+    r"forbids the use of (?:AI|artificial intelligence) in any|"
+    r"with generative AI to generate new material is not permitted|"
+    r"cannot consider papers that are composed by|"
+    r"not used generative AI to contribute to the content|forbids AI drafting|"
+    r"\bflat prohibition\b|(?<!not an )(?<!not )(?<!no )\boutright ban\b(?!(?:ned)? (?:found|stated))(?=, not conditional)",
+    re.IGNORECASE)
+# It limits such text without banning it: only when disclosed or revised, not a
+# whole paper, or only to polish the author's own wording.
+_AI_TEXT_LIMITED = re.compile(
+    r"(?:papers|content|manuscripts)\W+(?:entirely |primarily |purely )?'?generated (?:by|using|with)'? (?:AI|an AI)[^.;]{0,60}not accepted|"
+    r"(?:purely|entirely|primarily) (?:AI-)?generated|does not accept manuscripts primarily generated|"
+    r"(?:without|not) (?:rigorous|proper) revision|without rigorous|unrevised AI|raw AI output|"
+    r"substitutive AI writing|write entire manuscripts|writing a first draft|"
+    r"generating (?:primary manuscript text|manuscript sections)|AI-generated text[^.;]{0,60}not allowed unless|"
+    r"text produced by AI[^.;]{0,120}unless|to write the literature review|"
+    r"writing (?:the )?results or (?:discussion|interpretations)|"
+    r"\b(?:only|solely) (?:to|for) (?:improv\w+|correct\w+|polish\w*) (?:the |their )?(?:language|readability|English)", re.IGNORECASE)
+
+
+def _extract_ai_text_rule(content: str) -> Optional[str]:
+    """"banned" when the AI Policy does not accept text written by AI at all,
+    "limited" when it accepts it on conditions, None when it states neither.
+
+    A Leniency of 1 is the entry's own word for a ban. Sentences about what
+    reviewers and editors may do, and bans on images or on AI as an author, are
+    not about the author's text. Until 2026-12-22 no tool read any of this, so
+    a paper written with AI was recommended to journals that refuse it.
+    """
+    section = _extract_subsection(content, "AI Policy")
     if not section:
         return None
-    if re.search(r"IRB.*hard", section, re.IGNORECASE):
+    if re.match(r"1\b", table_cell(section, r"Leniency\b") or ""):
+        return "banned"
+    text = " ".join(filter(None, (table_cell(section, label) for label in
+                                  (r"Summary\b", r"Explicit permission gate\b", r"Leniency\b"))))
+    clauses = [c for c in re.split(r"(?<=[.;])\s", text) if not _NOT_ABOUT_THE_AUTHORS_TEXT.search(c)]
+    # Joined again: "Prohibited: a; b; producing written text" is one statement.
+    text = " ".join(clauses)
+    if _AI_TEXT_BANNED.search(text):
+        return "banned"
+    return "limited" if _AI_TEXT_LIMITED.search(text) else None
+
+
+_AI_EDITING_BANNED = re.compile(
+    r"not used generative AI to contribute to the content, style|"
+    r"forbids the use of (?:AI|artificial intelligence) in any|"
+    r"tools\b[^;]{0,140}\bare not permitted in preparing submissions", re.IGNORECASE)
+
+
+def _bans_ai_editing(content: str) -> bool:
+    """Whether the AI Policy refuses even AI that only polishes the author's
+    wording. Most venues that refuse AI-written text allow that."""
+    summary = table_cell(_extract_subsection(content, "AI Policy"), r"Summary\b")
+    return bool(_AI_EDITING_BANNED.search(summary or ""))
+
+
+_APPROVAL = re.compile(r"\bapprov\w*|\bIRBs?\b|review board|ethics clearance|ethics committee|ethical oversight", re.IGNORECASE)
+_NO_APPROVAL_RULE = re.compile(
+    r"\bno\b[^.;]{0,60}\b(?:rule|requirement|statement|wording|section|threshold|procedure)\b|contains no\b|"
+    r"\bnot (?:found|required|present|asked|stated|read|located)\b|\boptional\b|has no separate|\bno such\b", re.IGNORECASE)
+
+
+def _extract_irb_strictness(content: str) -> Optional[str]:
+    """What the entry says about ethics approval for work with human subjects:
+    "hard" when the cell says that work without approval is not considered,
+    "strict" when approval or a statement of it is required, None otherwise."""
+    cell = table_cell(_extract_subsection(content, "Practical Concerns"), r"IRB\b")
+    if not cell or _NO_VALUE_CELL.match(cell):
+        return None
+    if re.search(r"(?:without|lacking|no) (?:\w+ ){0,3}approval[^.;]{0,60}"
+                 r"(?:not (?:be )?(?:considered|reviewed|accepted)|(?:will be|are|is) rejected)", cell, re.IGNORECASE):
         return "hard"
-    if re.search(r"IRB.*soft", section, re.IGNORECASE):
-        return "soft"
-    if re.search(r"IRB.*flexible", section, re.IGNORECASE):
-        return "flexible"
-    return None
+    for clause in re.split(r"[.;]\s", cell):
+        if _APPROVAL.search(clause) and not _NO_APPROVAL_RULE.search(clause) and re.search(
+                r"\b(?:must|required?|requires?|needs?|strict|firm)\b|have been obtained|authors state that|should be approved", clause, re.IGNORECASE):
+            return "strict"
+    return "strict" if re.match(r"\W*(?:strict|hard|firm|required)\b", cell, re.IGNORECASE) else None
+
+
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uac00-\ud7af]")
+
+
+def _words(text: str) -> list[str]:
+    """Lower-case words, plural -s removed: "Older Adults" -> [older, adult].
+    Every Chinese, Japanese or Korean character is a word of its own, because
+    those scripts put no space between words."""
+    return [w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith(("ss", "us", "is")) else w
+            for w in re.findall(rf"{CJK.pattern}|(?:(?!{CJK.pattern})[^\W_])+", text.lower())]
+
+
+def phrase_in(needle: list[str], haystack: list[str]) -> bool:
+    """Whether the words of `needle` stand in `haystack`, whole and in order.
+    Letters inside a word do not count: until 2026-12-22 "AI" matched "chain"
+    and "age" matched 185 venues."""
+    n = len(needle)
+    return n > 0 and any(haystack[i:i + n] == needle for i in range(len(haystack) - n + 1))
+
+
+def topics_overlap(a: str, b: str) -> bool:
+    first, second = _words(a), _words(b)
+    return phrase_in(first, second) or phrase_in(second, first)
 
 
 def _extract_top_topics(content: str) -> list[tuple[str, int]]:
@@ -720,6 +1099,34 @@ def _extract_sensitive_topics(content: str) -> dict[str, str]:
     return topics
 
 
+# What the labels in the entries' Sensitive Topics tables mean on the scale the
+# scorer had: high 100, medium 60, low 20, looked for and not seen 30. The
+# first pattern that matches the start of the label wins. How often each label
+# is used: docs/status/PARSERS_2026-12.md.
+_RECEPTIVENESS = [
+    (r"not (?:accepted|welcome|considered|published)|refused|excluded|unwelcome", 0.0),
+    (r"not counted|unclear|other\b", None),
+    (r"untested|not (?:seen|observed|found|present)|none (?:in|seen|found)|absent", 30.0),
+    (r"high|very high|(?:regularly|frequently|often|routinely) published|frequent\b|regular\b|"
+     r"present\W+(?:frequent|substantial)|common|core\b|central|welcomed?|has its own special|special (?:issue|track)|strong", 100.0),
+    (r"low|very low|rare|few\b|[^;]*\b(?:rarely published|absent)\b|present\b[^;]*\b(?:small(?:er)?|few(?:er)?|rare|low|once)\b|seldom|minor|marginal|"
+     r"medium[- ]low|low[- ]medium", 20.0),
+    (r"medium|moderate|mixed|occasional|present|sometimes|some\b|published|mentioned|invited|"
+     r"named in|in (?:the )?(?:stated )?scope|in aims|stated in", 60.0),
+]
+
+
+def receptiveness_score(label: str) -> Optional[float]:
+    """0-100 for a Sensitive Topics label, None when it records no answer."""
+    text = _drop_source_notes(label).strip(" *").lower()
+    if not text or _TEMPLATE_CELL.fullmatch(label):
+        return None
+    for pattern, score in _RECEPTIVENESS:
+        if re.match(rf"\W*(?:{pattern})", text):
+            return score
+    return None  # pending, blank, not checked, or a wording nobody has mapped
+
+
 def _extract_first_person_score(content: str) -> Optional[int]:
     """Extract first-person voice acceptance score (0-5)."""
     section = _extract_subsection(content, "Voice & Style")
@@ -749,29 +1156,107 @@ def _extract_review_time(content: str) -> Optional[float]:
     return review_time_from_cell(match.group(1))
 
 
+_DURATION = re.compile(r"(\d+(?:\.\d+)?)\+?\s*(months?|mo\b|weeks?|wks?\b|days?)", re.IGNORECASE)
+_WHOLE_REVIEW = re.compile(r"\btotal\b|accepted|\bmedian\b|\bto(?: the)? acceptance|submission[- ]to[- ]acceptance|acceptances", re.IGNORECASE)
+_NOT_WHOLE_REVIEW = re.compile(
+    r"first[- ](?:review|round|decision|editorial|response)|first \w+ (?:round|decision)|rounds? (?:of review )?~?$|desk|immediate|"
+    r"initial|response|reject|publication|after acceptance|from (?:final )?acceptance|acceptance to\b|"
+    r"to (?:first )?review\b|review phase|interquartile|\bIQR\b|\brange\b|withdraw|reviewer reports?$|r&r", re.IGNORECASE)
+
+
 def review_time_from_cell(cell: str) -> Optional[float]:
-    """Months from a "Time to acceptance" cell, or None. query_journals.py
-    reads the same cell through this function."""
-    text = cell.strip().lower()
-    if re.match(r"\W*(?:blank|none\b|no\b|n/a|not |unknown)", text):
+    """Months from submission to acceptance in a "Time to acceptance" cell, or
+    None. query_journals.py reads the same cell through this function.
+
+    Only a number that carries its own unit is a duration: the first bare
+    number was often a sample size ("n = 3"). When the cell gives several
+    durations, the one called total or tied to acceptance counts; a first
+    round, a desk decision or the wait for publication never does. Until
+    2026-12-22 the first duration was taken, so Mind had 6.3 months, its first
+    round, and not its 14.4 in total.
+    """
+    text = _drop_source_notes(cell)
+    if re.match(r"\W*(?:blank|pending|none\b|no\b|n/a|not |unknown)", text, re.IGNORECASE) or "no longer relied on" in text:
         return None
-    # Only a number that carries its own unit is a duration. The first bare
-    # number in the cell was often a sample size ("n = 3", "n=2,779"), which
-    # turned a 245-day median into "2 months" (2026-12-13: 48 entries read
-    # under one month).
-    num_match = re.search(r"(\d+(?:\.\d+)?)\s*(months?|mo\b|weeks?|wks?\b|days?)", text)
-    if not num_match:
+    text = re.sub(r"\((?![^)]*\d\s*(?:month|mo\b|week|wk|day))[^()]*\)", " ", text)
+    neutral, end, kind = None, 0, None
+    for m in _DURATION.finditer(text):
+        gap, start = text[end:m.start()], end
+        end = m.end()
+        months = float(m.group(1)) / {"w": 4.345, "d": 30.44}.get(m.group(2)[0].lower(), 1.0)
+        if not (start and len(gap.strip(" ~≈('\"")) == 0):  # "6.3 months (27 weeks)" is one figure
+            before = re.split(r"[;,]\s|\.\s|\s/\s|\band\b", gap)[-1]
+            after = re.split(r"[;,(]|\.\s|\.$|\s/\s|\band\b", re.sub(r"^\s*\([^)]*\)", "", text[m.end():]))[0]
+            following = _DURATION.search(after)
+            context = before + " " + (after[:following.start()] if following else after)
+            kind = ("part" if _NOT_WHOLE_REVIEW.search(context) else
+                    "whole" if _WHOLE_REVIEW.search(context) else "neutral")
+        if kind == "whole":
+            return months
+        if kind == "neutral" and neutral is None:
+            neutral = months
+    return neutral
+
+
+# ---------- Metrics and embargo ----------
+
+def methodology_scores(content: str) -> dict[str, int]:
+    """The 0-5 receptiveness of every row of Methodological Preferences."""
+    return _extract_methodology_scores(content)
+
+
+_CITEDNESS = r"2[- ]?y(?:ea)?r Mean Citedness"
+
+
+def _leading_number(cell: Optional[str]) -> Optional[float]:
+    """The number a cell opens with. A number further on belongs to a source or
+    a note ("not collected 2026-12-16", "ATLAS_V2_DESIGN.md §6.1")."""
+    if not cell or _NO_VALUE_CELL.match(cell):
         return None
-    try:
-        n = float(num_match.group(1))
-    except ValueError:
+    m = re.match(r"[\W_]*(\d[\d,]*(?:\.\d+)?)(?![-/]\d)", cell)
+    return float(m.group(1).replace(",", "")) if m else None
+
+
+def read_metrics(content: str) -> dict[str, Any]:
+    """impact_factor, h_index, two_yr_citedness and quartile, None when the
+    entry gives no value."""
+    section = extract_h2_block(content, "Metrics") or content
+    h = _leading_number(table_cell(section, r"h-index\b"))
+    quartile = table_cell(section, r"(?:\w+ )?Quartile\b")
+    if quartile and (_NO_VALUE_CELL.match(quartile) or re.search(r"unverified|not verified|SciRev", quartile, re.IGNORECASE)):
+        quartile = None
+    q = re.match(r"\W*(?:(?:Scopus|JCR|ESCI|SCImago|SJR|WoS|SSCI|SCIE|AHCI)[\s,:]*(?:\d{4}[\s,:]*)?)*Q([1-4])\b", quartile or "", re.IGNORECASE)
+    return {
+        "impact_factor": _leading_number(table_cell(section, r"(?:JCR |Journal )?Impact Factor\b")),
+        "h_index": None if h is None else int(h),
+        "two_yr_citedness": _leading_number(table_cell(section, _CITEDNESS)),
+        "quartile": f"Q{q.group(1)}" if q else None,
+    }
+
+
+_ZERO_EMBARGO = re.compile(
+    r"(?<!states )\bno embargo\b(?! (?:length|wording|figure)| (?:period )?(?:is |was |has been )?(?:stated|found|listed|given|appears|disclosed))|"
+    r"without (?:an |any )?(?:restriction or )?embargo|zero[- ]embargo|embargo:\s*(?:0\b|none\b(?! stated))|free of payment and embargo",
+    re.IGNORECASE)
+_HAS_EMBARGO = re.compile(
+    r"\b[1-9]\d?(?:\s*[-–]\s*\d+| to \d+)?[- ]month|after (?:an|the|\d+)\b[^.;]{0,20}\b(?:embargo|months)|yes, (?:with|after) (?:an )?embargo|"
+    r"embargo:\s*[1-9]|(?:embargo|delayed)[^.;]{0,60}\b[1-9]\d? months|(?:an )?embargo of \d", re.IGNORECASE)
+
+
+def zero_embargo(content: str) -> Optional[bool]:
+    """Whether the ACCEPTED version may be public at once: True, False, or None
+    when the entry does not say. "The submitted version has no embargo" is not
+    an answer; nearly every publisher allows that."""
+    section = _extract_subsection(content, "Preprint Policy") or ""
+    rows = re.findall(r"^\|([^|\n]*(?:Post-acceptance|AAM|Accepted)[^|\n]*\|[^\n]*)$", section, re.IGNORECASE | re.MULTILINE)
+    text = " ; ".join(_drop_source_notes(cell).strip(" *") for row in rows for cell in row.split("|")[1:])
+    text = re.sub(r"\bearlier\b[^.;]*", "", text, flags=re.IGNORECASE)
+    if not text or re.search(r"conflict, unresolved|varies by publisher|0-12 months", text, re.IGNORECASE):
         return None
-    unit = num_match.group(2)
-    if unit.startswith("w"):
-        n = n / 4.345  # weeks -> months
-    elif unit.startswith("d"):
-        n = n / 30.44  # days -> months
-    return n
+    # "On a personal website with no embargo, in repositories after 12 months".
+    if _HAS_EMBARGO.search(text):
+        return False
+    return True if _ZERO_EMBARGO.search(text) else None
 
 
 def _extract_subsection(content: str, name: str) -> Optional[str]:
@@ -1156,7 +1641,7 @@ def topic_basis(paper: "Paper", js: "JournalScore") -> Optional[str]:
     return TOPIC_MATCH if density > 0 else TOPIC_NONE
 
 
-def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, float]:
+def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, float, bool]:
     """Sort key for passing venues: score, with two exceptions.
 
     multilingual_venues "last" moves venues taking English and other languages
@@ -1164,11 +1649,14 @@ def ranking_key(paper: "Paper", js: "JournalScore") -> tuple[bool, bool, float]:
     paper's topics comes before every venue without a match: compute_score()
     lets the latter reach 50 on its other dimensions, and a weak match can end
     below that (docs/status/TOPIC_SHARE_2026-12.md). Venues with no topic table
-    stay among those without a match, by score. Scores are not changed.
+    stay among those without a match, by score. A venue about which nothing is
+    known has the neutral 50 and comes after the others that have it. Scores are
+    not changed.
     """
     return (paper.multilingual_venues == "last" and js.language_class == LANG_ENGLISH_AND_OTHER,
             topic_basis(paper, js) != TOPIC_MATCH,
-            -js.score)
+            -js.score,
+            not dimensions_with_data(js.dimension_scores))
 
 
 def language_left_out(results: list["JournalScore"]) -> dict[str, Any]:
@@ -1246,9 +1734,32 @@ def check_length(paper: Paper, journal: dict[str, Any]) -> tuple[Optional[str], 
     return None, None
 
 
+def constraint_notes(paper: Paper, journal: dict[str, Any]) -> list[str]:
+    """What the user must check because the entry could not decide it: length,
+    cost, ethics approval, AI text. None of these eliminates a venue."""
+    notes = [check_length(paper, journal)[1], check_cost(paper, journal)[1]]
+    if paper.irb is False and journal.get("irb_strictness") == "strict":
+        notes.append("asks for ethics approval for work with human participants; the paper has none, "
+                     "so check whether an exemption applies")
+    rule = journal.get("ai_text_rule")
+    if paper.ai_use == AI_EDITING and rule == "banned":
+        notes.append("AI policy does not accept text written with AI; check that it allows language editing")
+    elif paper.ai_use != AI_NONE and rule == "limited":
+        notes.append("AI policy limits text written with AI; read it before you submit")
+    if paper.ai_use == AI_EDITING and rule != "banned" and journal.get("has_ai_permission_gate"):
+        notes.append("AI policy asks for permission; check whether language editing needs it")
+    return [note for note in notes if note]
+
+
 def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[str]:
     """Return elimination reason if hard constraint fails, else None."""
-    # First, so that every venue in another language is counted as such by
+    status = journal.get("publication_status")
+    if status in NOT_A_TARGET:
+        note = journal.get("publication_status_note")
+        reason = "no longer published" if status == CEASED else "not open to submissions"
+        return reason + (f": {note}" if note else "")
+
+    # Next, so that every venue in another language is counted as such by
     # language_left_out(), whatever else it would have failed on.
     excluded = language_exclusion(paper, journal)
     if excluded:
@@ -1258,16 +1769,16 @@ def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[st
     if too_long:
         return too_long
 
-    if paper.apc_budget is not None:
-        eff_apc = effective_apc(journal, paper.oa_required)
-        if eff_apc is not None and eff_apc > paper.apc_budget:
-            reason = f"APC ${eff_apc:,} exceeds budget ${paper.apc_budget:,}"
-            if paper.oa_required and journal.get("oa_model") == "hybrid":
-                reason += " (hybrid OA path required — subscription path unavailable per user preference)"
-            return reason
+    too_dear = check_cost(paper, journal)[0]
+    if too_dear:
+        return too_dear
 
-    if paper.ai_usage and journal.get("has_ai_permission_gate"):
+    if paper.ai_use == AI_EDITING and journal.get("ai_editing_banned"):
+        return "AI policy does not accept AI use, not even for language editing"
+    if paper.ai_use == AI_DRAFTING and journal.get("has_ai_permission_gate"):
         return "AI policy requires explicit permission (user did not indicate willingness to email ahead)"
+    if paper.ai_use == AI_DRAFTING and journal.get("ai_text_rule") == "banned":
+        return "AI policy does not accept text written with AI; paper uses AI"
 
     # `is False`, not falsiness: None means "not stated", and treating that as
     # "no IRB" eliminated 33 journals — including TOCHI, IJHCS and Human-
@@ -1281,6 +1792,15 @@ def check_hard_constraints(paper: Paper, journal: dict[str, Any]) -> Optional[st
 
 
 # ---------- Scoring ----------
+
+
+def is_trace(count: int, total: int) -> bool:
+    """A topic on so few of a large venue's articles that it is no evidence of
+    what the venue publishes: OpenAlex put 28 articles of Phronesis, a journal
+    of ancient philosophy, under organic chemistry. All three limits must be met,
+    so that every row of a small journal counts, and so do 400 of 40,000.
+    What this changes: docs/status/PARSERS_2026-12.md."""
+    return total >= TRACE_MIN_ARTICLES and count < TRACE_COUNT and count < TRACE_SHARE * total
 
 
 def topic_match_score(count: float, total: float) -> float:
@@ -1328,55 +1848,65 @@ def score_topic_density(paper: Paper, journal: dict[str, Any]) -> Optional[float
     stated = {topic for topic, _, _ in shares}
     listed = sum(count for _, count in counted)
     rows = [(topic, topic_match_score(count, total)) for topic, count, total in shares]
-    rows += [(topic, topic_match_score(count, listed)) for topic, count in counted
-             if topic not in stated]
+    rows += [(topic, 0.0 if is_trace(count, listed) else topic_match_score(count, listed))
+             for topic, count in counted if topic not in stated]
     rows += [(topic, NAME_ONLY_TOPIC_MATCH) for topic in named if topic not in stated]
 
-    def overlaps(a: str, b: str) -> bool:
-        a, b = a.lower(), b.lower()
-        return a in b or b in a
+    listed_words = [(_words(topic), score) for topic, score in rows]
+
+    def best(paper_topic: str) -> float:
+        """The best row for the topic as written, or for a name it stands for."""
+        wanted = [_words(name) for name in (paper_topic, *paper.topic_aliases.get(paper_topic, ()))]
+        return max((score for topic, score in listed_words
+                    if any(phrase_in(w, topic) or phrase_in(topic, w) for w in wanted)), default=0.0)
 
     # A paper topic that matches none of the listed topics scores 0; that is
     # evidence the venue's main topics do not include it.
-    return sum(
-        max((score for topic, score in rows if overlaps(paper_topic, topic)), default=0.0)
-        for paper_topic in paper.topics
-    ) / len(paper.topics)
+    return sum(map(best, paper.topics)) / len(paper.topics)
 
 
 def score_methodology(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
     """0-100 methodology receptiveness (0-5 in TEMPLATE), or None if unknown."""
     if not paper.methodology or not journal.get("methodology_scores"):
         return None
-    for method_key, score in journal["methodology_scores"].items():
-        if paper.methodology.lower() in method_key:
-            return (score / 5.0) * 100
-    # The entry has a methodology table but no row for this method: that is a
-    # genuine absence of evidence about this method, not a middling rating.
+    # No row for this method is a genuine absence of evidence about it, not a
+    # middling rating.
+    score = methodology_level(journal["methodology_scores"], paper.methodology)
+    return None if score is None else (score / 5.0) * 100
+
+
+def methodology_level(scores: dict[str, int], method: str) -> Optional[int]:
+    """The 0-5 rating of the row for `method`: the row with exactly that name,
+    else one with it as a whole word, else one with a word that begins with it.
+    The first row merely containing the letters used to win, so an ethnography
+    was scored by the row for autoethnography."""
+    wanted = _words(method)
+    rows = [(_words(label), score) for label, score in scores.items()]
+    for fits in (lambda label: label == wanted,
+                 lambda label: phrase_in(wanted, label),
+                 lambda label: len(wanted) == 1 and any(w.startswith(wanted[0]) for w in label)):
+        for label, score in rows:
+            if wanted and fits(label):
+                return score
     return None
 
 
 def score_sensitive_topics(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
-    """0-100 sensitive-topic tolerance, or None when it cannot be judged."""
-    if not paper.sensitive_content:
-        return 100.0  # Nothing sensitive to accommodate: a real full pass.
-    if not journal.get("sensitive_topics"):
-        # Previously 30.0, which punished entries for having an unfilled
-        # table. Not knowing whether a journal tolerates a topic is not the
-        # same as knowing it does not.
-        return None
-    total = 0.0
+    """0-100 sensitive-topic tolerance: the mean over the paper's sensitive
+    topics for which the entry records an answer. None when it records none,
+    and None when the paper has nothing sensitive in it. The latter was a
+    constant 100 for every venue until 2026-12-22, which said nothing about any
+    of them and counted as evidence.
+    """
+    levels = journal.get("sensitive_topics") or {}
+    found = []
     for topic in paper.sensitive_content:
-        receptiveness = "untested"
-        for journal_topic, level in journal["sensitive_topics"].items():
-            if topic.lower() in journal_topic or journal_topic in topic.lower():
-                receptiveness = level
-                break
-        score_map = {
-            "high": 100, "medium": 60, "low": 20, "untested": 30, "": 30,
-        }
-        total += score_map.get(receptiveness, 30)
-    return total / len(paper.sensitive_content)
+        # The exact row first, then any row the words overlap with.
+        rows = sorted(levels, key=lambda label: _words(label) != _words(topic))
+        scores = (receptiveness_score(levels[label]) for label in rows if topics_overlap(topic, label))
+        found.append(next((score for score in scores if score is not None), None))
+    known = [score for score in found if score is not None]
+    return sum(known) / len(known) if known else None
 
 
 def score_voice(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
@@ -1389,27 +1919,32 @@ def score_voice(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
     return None if fp_score is None else (fp_score / 5.0) * 100
 
 
-CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uac00-\ud7af]")
 
 
 def _mentions_any(text: Optional[str], needles: list[str]) -> bool:
     if not text or not needles:
         return False
-    lowered = text.lower()
-    # Short needles match by accident in alphabetic text ("AI", "art"), but two
-    # Chinese, Japanese or Korean characters are already a whole word.
-    return any(n.lower() in lowered for n in needles
-               if len(n) > 3 or (len(n) > 1 and CJK.search(n)))
+    words = _words(text)
+    # Whole words, so that "theoretical" is not found in "atheoretical". Chinese,
+    # Japanese and Korean have no spaces between words, so there the letters are
+    # compared, from two characters on.
+    return any((n.lower() in text.lower() and len(n) > 1) if CJK.search(n)
+               else len(n) > 3 and phrase_in(_words(n), words) for n in needles)
+
+
+def _excludes_any(text: Optional[str], needles: list[str]) -> bool:
+    """Whether a Not Recommended For list names one of the needles as what is
+    not recommended. Each item says that first and explains it after a colon,
+    and what follows "without" is what the venue wants: "Case studies without a
+    theoretical contribution: ..." does not turn away theoretical work."""
+    subjects = [re.split(r":\s|\b(?:without|with (?:no|little)|lacking|that lacks?|unless|rather than|instead of|has no|have no)\b",
+                         line, maxsplit=1, flags=re.IGNORECASE)[0]
+                for line in (text or "").splitlines()]
+    return _mentions_any("\n".join(subjects), needles)
 
 
 def score_strategic(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
     """0-100 combining review speed with the hand-written Strategic Notes.
-
-    Previously this read only review time, and only when the author was in a
-    hurry, so it contributed nothing to most queries. Meanwhile the entries'
-    Hard Blockers and Not Recommended For sections — the most human, least
-    reproducible content in the knowledge base — went unused by every
-    dimension.
 
     Each component contributes only when it has something to say, and the
     result is the mean of whatever spoke. None when nothing did.
@@ -1422,18 +1957,18 @@ def score_strategic(paper: Paper, journal: dict[str, Any]) -> Optional[float]:
             # 3 months or less → 100; 12 months → 0
             parts.append(max(0.0, min(100.0, 100 - (review_time - 3) * (100.0 / 9.0))))
 
-    # A stated blocker or exclusion naming this paper's methodology or topic
-    # is a strong negative — these are the entry author saying, in their own
-    # words, who should not submit. The stronger of the two counts.
+    # An exclusion naming this paper's methodology or topic is a strong
+    # negative: the entry saying in so many words who should not submit.
     signals = ([paper.methodology] if paper.methodology else []) + list(paper.topics)
     signals = [s for s in signals if s]
     if signals:
         # A restriction that does not name this paper says nothing about it, so
-        # it adds nothing. Until 2026-12-22 it added 85 (blockers) or 80 (not
-        # recommended for), and a venue scored higher for stating one.
-        if _mentions_any(journal.get("hard_blockers"), signals):
-            parts.append(0.0)
-        elif _mentions_any(journal.get("not_recommended_for"), signals):
+        # it adds nothing.
+        #
+        # Hard Blockers are not searched for words: in all 14 that contain
+        # "theoretical" the sentence asks for theory. Their text is passed on
+        # for the reader instead (2026-12-22).
+        if _excludes_any(journal.get("not_recommended_for"), signals):
             parts.append(15.0)
         best = journal.get("best_suited_for")
         if best is not None:
@@ -1536,8 +2071,8 @@ def compute_score(
         "strategic_factors": score_strategic(paper, journal),
     }
     known = {k: v for k, v in dims.items() if v is not None}
-    if not known:
-        return 0.0, dims
+    if not known:  # nothing for it and nothing against it
+        return SHRINKAGE_PRIOR, dims
     total_weight = sum(weights[k] for k in known)
     if total_weight <= 0:
         return 0.0, dims
@@ -1612,28 +2147,153 @@ def score_coverage(dims: dict[str, Optional[float]], weights: dict[str, float]) 
     return sum(weights[k] for k, v in dims.items() if v is not None) / total
 
 
+def dimensions_with_data(dims: dict[str, Optional[float]]) -> int:
+    """How many of the six dimensions the entry had data for."""
+    return sum(v is not None for v in dims.values())
+
+
 # ---------- File discovery ----------
+
+
+JOURNALS_ROOT = Path(__file__).resolve().parents[1] / "references" / "journals"
+
+
+def field_of(path: Path, journals_root: Path) -> str:
+    """The folder an entry is in, below the root: "hci", "conferences/hci"."""
+    try:
+        return path.resolve().parent.relative_to(journals_root.resolve()).as_posix()
+    except ValueError:
+        return path.parent.name
+
+
+def in_field(entry_field: str, wanted: str) -> bool:
+    """"conferences" takes in "conferences/hci"; "hci" is the journals only."""
+    wanted = wanted.strip().strip("/").replace("\\", "/")
+    return entry_field == wanted or entry_field.startswith(wanted + "/")
+
+
+def entry_files(journals_root: Path, fields: Optional[list[str]] = None) -> list[Path]:
+    """The entries under the root, or those in the given folders. The one
+    collector of fit_score.py, query_journals.py and similar_journals.py."""
+    files = sorted(p for p in journals_root.rglob("*.md") if p.name != "README.md")
+    if fields:
+        files = [p for p in files if any(in_field(field_of(p, journals_root), f) for f in fields)]
+    return files
+
+
+def unknown_fields(journals_root: Path, fields: list[str]) -> Optional[str]:
+    """A message naming the fields that have no entries, or None."""
+    folders = sorted({field_of(p, journals_root) for p in entry_files(journals_root)})
+    missing = [f for f in fields if not any(in_field(folder, f) for folder in folders)]
+    if not missing:
+        return None
+    folders += sorted({f.split("/")[0] for f in folders if "/" in f} - set(folders))
+    return f"No entries in {', '.join(missing)}. Fields: {', '.join(sorted(folders))}"
 
 
 def collect_journals(paper: Paper, journals_root: Path) -> list[Path]:
     """Find candidate journals based on the paper's field preference."""
-    if not journals_root.exists():
-        return []
-    if paper.fields:
-        files: list[Path] = []
-        for f in paper.fields:
-            field_dir = journals_root / f
-            if field_dir.exists():
-                files.extend(field_dir.glob("*.md"))
-        return sorted(p for p in files if p.name not in {"README.md"})
-    # All fields
-    return sorted(
-        p for p in journals_root.rglob("*.md")
-        if p.name not in {"README.md", ".gitkeep"}
-    )
+    return entry_files(journals_root, paper.fields)
+
+
+# ---------- Ordinary topic words (command line only) ----------
+
+TOPIC_WORDS_PATH = Path(__file__).resolve().parents[1] / "references" / "topic_words.json"
+
+
+def load_topic_words() -> dict[str, Any]:
+    """{"synonyms": {phrase: [names]}, "topics": {topic name: "keyword; ..."}},
+    empty when the file is not there: matching by name still works then."""
+    try:
+        return json.loads(TOPIC_WORDS_PATH.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {"synonyms": {}, "topics": {}}
+
+
+def topic_rows(journal: dict[str, Any]) -> list[str]:
+    """The topic names of a venue that can count as a match."""
+    counted = journal.get("topics") or []
+    listed = sum(count for _, count in counted)
+    return ([topic for topic, count in counted if not is_trace(count, listed)]
+            + [topic for topic, _, _ in journal.get("topic_shares") or []]
+            + list(journal.get("topic_names") or []))
+
+
+def expand_topics(paper: Paper, journals: list[dict[str, Any]],
+                  words: Optional[dict[str, Any]] = None) -> dict[str, dict[str, list[str]]]:
+    """Find what the paper's own words are called in the entries.
+
+    Sets paper.topic_aliases and returns, for every topic of the paper,
+    {"read_as": topic names used as well, "nearest": suggestions}. A word that
+    stands in a topic name needs nothing. Otherwise the topics that have it as
+    an OpenAlex keyword are used: those with exactly that keyword, else those
+    with a longer one around it. "nearest" is filled only when no venue matches.
+    """
+    words = load_topic_words() if words is None else words
+    names = {name: _words(name) for journal in journals for name in topic_rows(journal)}
+    synonyms = {" ".join(_words(key)): value for key, value in words["synonyms"].items()}
+    keywords = {name: [_words(k) for k in words["topics"].get(name, "").split(";")] for name in names}
+
+    def named(phrase: str) -> list[str]:
+        wanted = _words(phrase)
+        return [name for name, listed in names.items() if phrase_in(wanted, listed) or phrase_in(listed, wanted)]
+
+    report = {}
+    for topic in paper.topics:
+        wanted = _words(topic)
+        direct = named(topic)
+        read_as = [name for phrase in synonyms.get(" ".join(wanted), []) for name in named(phrase)]
+        if not direct and not read_as:
+            read_as = [name for name in names if wanted in keywords[name]]
+        if not direct and not read_as and len(wanted) > 1:
+            read_as = [name for name in names if any(phrase_in(wanted, k) for k in keywords[name])]
+        read_as = sorted(set(read_as) - set(direct))
+        if read_as:
+            paper.topic_aliases[topic] = read_as
+        nearest: list[str] = []
+        if not direct and not read_as:
+            def closeness(name: str) -> tuple[int, float]:
+                about = set(names[name]).union(*map(set, keywords[name]))
+                return (len(set(wanted) & about),
+                        difflib.SequenceMatcher(None, topic.lower(), name.lower()).ratio())
+            nearest = sorted(names, key=closeness, reverse=True)[:3]
+        report[topic] = {"read_as": read_as, "nearest": nearest, "matches": bool(direct or read_as)}
+    return report
+
+
+def topic_messages(report: dict[str, dict[str, Any]]) -> list[str]:
+    """expand_topics()'s report in sentences."""
+    lines = [f'"{topic}" read as: {"; ".join(found["read_as"])}'
+             for topic, found in report.items() if found["read_as"]]
+    unmatched = [topic for topic, found in report.items() if not found["matches"]]
+    if unmatched:
+        lines.append(f"WARNING: no venue lists {len(unmatched)} of the {len(report)} topics, so every venue "
+                     "scores 0 for them. Use a topic name of the entries instead:")
+        lines += [f'  "{topic}": nearest names: {"; ".join(report[topic]["nearest"]) or "none"}'
+                  for topic in unmatched]
+        if len(unmatched) == len(report):
+            lines.append("WARNING: no topic matched, so this ranking says nothing about subject fit.")
+    return lines
 
 
 # ---------- CLI ----------
+
+
+SHOWN_ELIMINATED = 10
+
+
+def elimination_kind(reason: str) -> str:
+    """The reason without its figures and names, for counting."""
+    if reason.startswith("takes manuscripts in"):
+        return "language"
+    if reason.startswith("APC $"):
+        return "over the budget"
+    return re.sub(r"\s*(?:\(|:|;).*$", "", reason)
+
+
+def shorten(text: str, width: int) -> str:
+    text = re.sub(r"\s+", " ", text).strip()
+    return text if len(text) <= width else text[:width - 1].rstrip() + "…"
 
 
 def parse_args() -> argparse.Namespace:
@@ -1647,7 +2307,7 @@ def parse_args() -> argparse.Namespace:
     group.add_argument("--paper-json", type=Path, help="Path to JSON describing the paper")
     group.add_argument("--topics", type=str, help="Comma-separated topic keywords")
 
-    parser.add_argument("--methodology", type=str, help="e.g. theoretical, autoethnography")
+    parser.add_argument("--methodology", type=str, help="e.g. qualitative, theoretical")
     parser.add_argument("--word-count", type=int)
     parser.add_argument("--character-count", type=int,
                         help="Length of a Chinese manuscript in characters (字)")
@@ -1660,6 +2320,11 @@ def parse_args() -> argparse.Namespace:
             "hybrid journals are treated as $0-cost via their subscription path."
         ),
     )
+    parser.add_argument(
+        "--ai-usage", choices=AI_USES,
+        help=("What AI did to the text: none (default), editing (it only polished the author's own "
+              "wording) or drafting (it wrote some of the text)"),
+    )
     parser.add_argument("--fields", type=str, help="Comma-separated field directories to search")
     parser.add_argument(
         "--manuscript-languages", type=str,
@@ -1671,7 +2336,7 @@ def parse_args() -> argparse.Namespace:
               "or exclude them. Set only when the user asks for it."),
     )
     parser.add_argument(
-        "--journals-root", type=Path, default=Path("references/journals")
+        "--journals-root", type=Path, default=JOURNALS_ROOT
     )
     parser.add_argument("--json", action="store_true", help="Emit JSON output")
     parser.add_argument(
@@ -1688,6 +2353,8 @@ def build_paper(args: argparse.Namespace) -> Paper:
             data["manuscript_languages"] = args.manuscript_languages
         if args.multilingual_venues:
             data["multilingual_venues"] = args.multilingual_venues
+        if args.ai_usage:
+            data["ai_usage"] = args.ai_usage
         return Paper.from_dict(data)
     return Paper(
         manuscript_languages=[name.strip() for name in (args.manuscript_languages or "").split(",")
@@ -1699,6 +2366,7 @@ def build_paper(args: argparse.Namespace) -> Paper:
         character_count=args.character_count,
         apc_budget=args.apc_budget,
         oa_required=args.require_oa,
+        ai_usage=args.ai_usage or AI_NONE,
         fields=[f.strip() for f in (args.fields or "").split(",") if f.strip()],
     )
 
@@ -1708,26 +2376,27 @@ def main() -> int:
     paper = build_paper(args)
 
     candidate_paths = collect_journals(paper, args.journals_root)
+    problem = unknown_fields(args.journals_root, paper.fields) if paper.fields else None
+    if problem and candidate_paths:
+        print(f"WARNING: {problem}", file=sys.stderr)
     if not candidate_paths:
-        msg = (
-            f"No journal files found under {args.journals_root}. "
-            "Has the knowledge base been seeded yet?"
-        )
+        msg = problem or f"No journal files found under {args.journals_root}."
         if args.json:
             print(json.dumps({"error": msg, "results": []}))
         else:
             print(msg, file=sys.stderr)
         return 1
 
-    results: list[JournalScore] = []
-    limits: dict[Path, Optional[str]] = {}
+    parsed: dict[Path, dict[str, Any]] = {}
     for path in candidate_paths:
         try:
-            journal_data = parse_journal_file(path)
+            parsed[path] = parse_journal_file(path)
         except Exception as exc:
             print(f"Skipping {path}: parse error: {exc}", file=sys.stderr)
-            continue
+    topic_report = expand_topics(paper, list(parsed.values()))
 
+    results: list[JournalScore] = []
+    for path, journal_data in parsed.items():
         js = JournalScore(
             path=path,
             name=journal_data["name"],
@@ -1735,9 +2404,9 @@ def main() -> int:
             apc_subscription_usd=journal_data.get("apc_usd_subscription"),
             apc_oa_usd=journal_data.get("apc_usd_oa"),
         )
+        js.set_publication_status(journal_data)
         js.set_language(paper, journal_data)
         js.set_length(paper, journal_data)
-        limits[path] = describe_length_limit(journal_data)
 
         elim = check_hard_constraints(paper, journal_data)
         if elim:
@@ -1762,13 +2431,18 @@ def main() -> int:
         print(json.dumps({
             "paper": paper.__dict__,
             "weights": DEFAULT_WEIGHTS,
-            "passing": [{**r.as_dict(), "topic_basis": topic_basis(paper, r)}
+            "topic_reading": topic_report,
+            "passing": [{**r.as_dict(), "topic_basis": topic_basis(paper, r),
+                         "hard_blockers": parsed[r.path]["hard_blockers"]}
                         for r in passing[:args.top_n]],
-            "eliminated": [r.as_dict() for r in eliminated],
+            "eliminated": [{"name": r.name, "path": str(r.path), "eliminated": True,
+                            "elimination_reason": r.elimination_reason} for r in eliminated],
             "all_passing_count": len(passing),
             "left_out_for_language": left_out,
         }, indent=2))
     else:
+        for line in topic_messages(topic_report):
+            print(line)
         oa_note = " [OA REQUIRED]" if paper.oa_required else ""
         print(
             f"=== Top {min(args.top_n, len(passing))} of {len(passing)} "
@@ -1780,8 +2454,9 @@ def main() -> int:
                 print(f"     Topic match: {TOPIC_BASIS_NOTES[topic_basis(paper, r)]}")
             print(f"     Cost: {r.cost_note()}")
             print(f"     Submission languages: {describe_languages(r.submission_languages)}")
-            if limits[r.path]:
-                print(f"     Length limit: {limits[r.path]}")
+            limit = describe_length_limit(parsed[r.path])
+            if limit:
+                print(f"     Length limit: {limit}")
             for note in r.warnings:
                 if note != LANGUAGE_UNVERIFIED_NOTE:  # the language line says it
                     print(f"     Note: {note}")
@@ -1789,13 +2464,21 @@ def main() -> int:
                 shown = "no data" if score is None else f"{score:.1f}"
                 print(f"     {dim:30s} {shown:>8s}")
             coverage = score_coverage(r.dimension_scores, DEFAULT_WEIGHTS)
-            print(f"     {'evidence coverage':30s} {coverage * 100:7.0f}%")
+            print(f"     {'evidence coverage':30s} {coverage * 100:7.0f}%  "
+                  f"({dimensions_with_data(r.dimension_scores)} of {len(r.dimension_scores)} dimensions had data)")
+            blockers = parsed[r.path]["hard_blockers"]
+            if blockers:
+                print(f"     Hard blockers (not scored, read them): {shorten(blockers, 400)}")
         if left_out["count"]:
             print(f"\nLeft out for language: {left_out['note']}.")
         if eliminated:
             print(f"\n=== Eliminated ({len(eliminated)}) ===")
-            for r in eliminated:
-                print(f"  - {r.name}: {r.elimination_reason}")
+            kinds = Counter(elimination_kind(r.elimination_reason or "") for r in eliminated)
+            print("; ".join(f"{kind}: {n}" for kind, n in kinds.most_common()))
+            for r in eliminated[:SHOWN_ELIMINATED]:
+                print(f"  - {r.name}: {shorten(r.elimination_reason or '', 160)}")
+            if len(eliminated) > SHOWN_ELIMINATED:
+                print(f"  ... and {len(eliminated) - SHOWN_ELIMINATED} more; --json lists them all")
 
     return 0
 

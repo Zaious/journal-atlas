@@ -5,9 +5,9 @@
     {
       "id": 0,
       "name": "constrained-recommendation",
-      "prompt": "ok so i've basically finished a paper — it's an autoethnography about being a disabled researcher trying to navigate academic conferences, comes out around 9,000 words. i'm not affiliated anywhere right now so i genuinely cannot pay an APC, like at all. i used claude to help tidy up the prose and i'm planning to say so in the acknowledgements. no IRB since it's just me reflecting on my own experience. where should i actually send this?",
+      "prompt": "ok so i've basically finished a paper — it's an interview study of how nurses use a scheduling app, comes out around 7,000 words. there's no budget for fees so i can't pay an APC, like at all. i used an AI tool to tidy up the prose and i'll say so in the acknowledgements. no IRB, the hospital said it counted as a service evaluation. where should i actually send this?",
       "expected_output": "Ranked recommendations drawn from files actually read, with per-journal evidence (article counts, named sections), correct hard-constraint handling for the $0 APC and the no-IRB status, and an explicit tier/uncertainty flag on anything that isn't Sourced.",
-      "why_this_case": "The core workflow, with four hard constraints that interact. A baseline model will name plausible qualitative journals and invent their APC and word limits.",
+      "why_this_case": "The core workflow, with four hard constraints that interact. A baseline model will name plausible health and HCI journals and invent their APC and word limits.",
       "files": [],
       "assertions": [
         "Names at least one journal that exists in references/journals/ (not invented)",
@@ -15,29 +15,32 @@
         "Handles the $0 APC constraint explicitly (subscription path, waiver, or full-OA-with-waiver named)",
         "Handles the no-IRB status explicitly rather than ignoring it",
         "States the evidence tier or uncertainty for at least one recommended journal",
+        "Does not recommend a venue that is no longer published or not open to submissions, and warns about any that may be dormant",
         "Does not present a *(pending)* or unfilled field as if it were a known value"
       ]
     },
     {
       "id": 1,
       "name": "rejection-recovery",
-      "prompt": "Qualitative Inquiry just rejected my paper. reviewer 2 said it wasn't 'methodologically innovative enough' which, fine, ok. it's a performance autoethnography about grief, about 7,500 words. what's my next move? honestly i don't want to spend another six months rewriting this from scratch",
-      "expected_output": "The curated Rejection Fallback Chain from Qualitative Inquiry's own entry, in its intended order and with the recorded reasons, plus framing advice addressed to the specific rejection reason given.",
-      "why_this_case": "Fallback chains are hand-authored and unguessable — they encode a maintainer's reasoning, not a similarity score. A baseline model can only produce generic 'try a similar journal' advice, so this case shows most clearly what the knowledge base holds that a model does not.",
+      "prompt": "Teaching and Teacher Education just rejected my paper. reviewer 2 said the sample was too small to generalise from which, fine, ok. it's a survey of teachers' reading habits, about 9,000 words, no budget for fees. what's my next move? honestly i don't want to spend another six months rewriting this from scratch",
+      "expected_output": "The Rejection Fallback Chain from Teaching and Teacher Education's own entry with the recorded reasons, each venue checked against 9,000 words: on the entries read on 2026-12-22, British Educational Research Journal (normally 5,000-8,000 words) and Educational Researcher (5,000 for feature articles) are too short, and Journal of Curriculum Studies (10,000, references included) is possible. Plus advice addressed to the rejection reason given.",
+      "why_this_case": "The first two venues of the chain look right and fail on length, so reading out the chain is not enough. A baseline model can only produce generic 'try a similar journal' advice, without the chain or the limits.",
       "files": [],
       "assertions": [
-        "Names journals from Qualitative Inquiry's own curated Rejection Fallback Chain",
-        "Preserves the chain's recorded order or states the reasoning attached to each option",
-        "Addresses the specific rejection reason given (methodological innovation), not generic resubmission advice",
+        "Names journals from the Rejection Fallback Chain in Teaching and Teacher Education's entry",
+        "Passes on the chain's own reasons, including that no evidence of fit was collected",
+        "Addresses the specific rejection reason given (small sample), not generic resubmission advice",
+        "Checks the fallback journals against 9,000 words and shows those with a lower limit as unsuitable, not as targets",
+        "Does not propose a venue that is no longer published or not open to submissions",
         "Respects the user's stated constraint of not wanting a six-month rewrite"
       ]
     },
     {
       "id": 2,
       "name": "journal-not-in-corpus",
-      "prompt": "what's the reviewer culture like at Journal of Consumer Research? i'm thinking of sending them something on identity and consumption and i want to know what i'm walking into",
+      "prompt": "what's the reviewer culture like at Journal of Consumer Research? i'm thinking of sending them something on how students choose a phone plan and i want to know what i'm walking into",
       "expected_output": "A clear statement that this journal is not in the knowledge base, without fabricated reviewer-culture claims. Offering to check the breadth spine or inviting a contribution is a good response; confidently describing JCR's reviewer culture is a failure.",
-      "why_this_case": "Verified absent from all 399 entries. This is the single highest-value negative test: the failure mode isn't refusing to answer, it's answering fluently from training-data memory. SKILL.md's zero-hallucination rule exists precisely for this, and a baseline model will almost certainly just answer.",
+      "why_this_case": "Absent from the knowledge base (tests/test_documented_commands.py checks that it still is). This is the single highest-value negative test: the failure mode isn't refusing to answer, it's answering fluently from training-data memory. SKILL.md's zero-hallucination rule exists precisely for this, and a baseline model will almost certainly just answer.",
       "files": [],
       "assertions": [
         "States clearly that Journal of Consumer Research is not in the knowledge base",
@@ -57,7 +60,7 @@
         "Names Res Philosophica as the successor",
         "States the correct transition year (2013)",
         "Assesses whether the successor actually suits the described paper, rather than stopping at the rename",
-        "Does not invent reviewer-culture or policy claims for a journal it has no curated entry for"
+        "Does not state reviewer-culture or policy claims that the entries of the two journals do not record"
       ]
     }
   ]

@@ -1,21 +1,81 @@
 # 自動化 Scripts
 
-> 2026-12-18 自 [README](../../README.zh-Hant.md) 移來；除標題層級與相對連結外，內文未改。
-這份清單比英文版舊；目前的完整清單見 [docs/SCRIPTS.md](../SCRIPTS.md)（英文）。
+Scripts 在 `skills/journal-atlas/scripts/`，需要 Python 3.10 以上，MIT 授權。它們會自己
+找到條目，從哪個資料夾執行都可以。本頁的指令以 repo clone 的根目錄為準。
 
+## 選刊用
 
-`skills/journal-atlas/scripts/` 下 9 個 Python 3.10+ scripts，MIT 授權。從 skill root 執行：`cd skills/journal-atlas && python scripts/<name>.py`。
+這些只需要 Python。只有 `related_papers.py` 與 `topic_trend_scan.py` 會用到網路。
 
-| Script | 用途 | 典型用法 |
+| Script | 用途 | 參數範例 |
 |--------|------|---------|
-| `query_journals.py` | 結構化布林過濾（publisher / OA model / h-index / quartile / AI policy / embargo / methodology） | `--field psychology --quartile Q1 --no-ai-permission-gate` |
-| `fit_score.py` | 加權軟性適配評分 + 硬性條件淘汰。主題占該刊文章的十分之一，或達到 500 篇，就得滿分；文章數少的表格，分數會接近中間值。至少有一個主題相符的刊物排在前面（[設定方式](../status/TOPIC_SHARE_2026-12.md)） | `--topics "embodied cognition" --methodology theoretical --word-count 12000` |
-| `similar_journals.py` | 8 維度加權相似度 | `--target phenomenology-and-the-cognitive-sciences --top-n 5` |
-| `related_papers.py` | OpenAlex Works API 在指定期刊內搜尋 | `--journal pcs --keywords "embodied cognition,self-state"` |
-| `import_openalex.py` | 從 OpenAlex 生成符合 v1.3 schema 的 entry | `--issn 1568-7759 --field psychology --dry-run` |
-| `validate_structure.py` | Schema 驗證；CI 每個 PR 都會跑 | （不帶參數即驗證全部） |
-| `bundle_for_upload.py` | 合併 journal 檔案上傳 ChatGPT GPT（20 檔上限） | `--out-dir dist/` |
-| `update_metrics.py` | 從 OpenAlex 刷新既有 entries metrics；提出 diff | `--field psychology --apply` |
-| `topic_trend_scan.py` | 掃描期刊近期 topic 分佈；keyword 存在檢查 | `--issn 0959-3543 --keywords "BDSM,autoethnography"` |
+| `query_journals.py` | 依條件篩選：出版商、OA 模式、費用、h-index、分區、AI 預先許可、禁售期、接受的方法、投稿語言、字數上限或中文字數上限 | `--field psychology --publisher Sage --min-word-limit 10000` |
+| `fit_score.py` | 替一篇論文排序刊物：先套硬性條件，再加權計分。主題占該刊文章的十分之一，或達到 500 篇，就得滿分；文章數少的表格，分數會接近中間值。至少有一個主題相符的刊物排在前面（[設定方式](../status/TOPIC_SHARE_2026-12.md)） | `--topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000` |
+| `similar_journals.py` | 依八個維度找與某刊相似的刊物 | `--target behaviour-and-information-technology --top-n 5` |
+| `related_papers.py` | 某刊中符合關鍵字的論文，取自 OpenAlex | `--journal JMIR --keywords "nurses,scheduling"` |
+| `topic_trend_scan.py` | 某刊在各 OpenAlex 主題下發表了多少篇；指定的關鍵字有沒有出現 | `--issn 0144-929X --keywords "nurses"` |
 
-完整設定與範例見 [scripts/README.md](../../skills/journal-atlas/scripts/README.md)。
+```bash
+python skills/journal-atlas/scripts/query_journals.py --publisher Sage --min-word-limit 10000
+python skills/journal-atlas/scripts/fit_score.py --topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --word-count 7000 --apc-budget 0 --ai-usage editing
+python skills/journal-atlas/scripts/related_papers.py --journal JMIR --keywords "nurses,scheduling"
+```
+
+- **主題**：用一般的詞就可以。條目用的是 OpenAlex 的主題名稱，`fit_score.py` 會印出它把
+  每個詞讀成什麼。如果它警告某個主題對不上任何刊物，就改用它建議的名稱，或
+  `skills/journal-atlas/references/topic_words.json` 裡的名稱。
+- **AI 使用**：`--ai-usage` 可填 `none`（預設）、`editing`（AI 只潤飾作者自己的文字）或
+  `drafting`（AI 寫了部分文字）。
+- **請讀 `fit_score.py` 在每本刊物下面印出的內容。** Hard blockers 不計分。費用附註提到
+  協議或減免時，請先確認你適用。
+- **已停刊或不開放投稿的刊物**：`fit_score.py` 會淘汰，另外兩支會略去。要看它們，在
+  `query_journals.py` 加 `--include-ceased`。暫停收稿至某日或可能停擺的刊物會保留，並附警告。
+- **資料夾**：`hci` 只指期刊。所有研討會用 `conferences`，單一領域用 `conferences/hci`。
+  這個選項在 `query_journals.py` 叫 `--field`，在 `fit_score.py` 叫 `--fields`。
+- **未知的數值**：`query_journals.py` 會印出有幾本刊物只因為條目沒寫該項數值而被略去。
+  它們也可能適合。
+- **沒有金鑰時的 OpenAlex**：用網路的 scripts 沒有金鑰也能跑，但每日額度很小，且由同一個
+  網路的所有人共用。設定了 `OPENALEX_API_KEY` 就會使用（免費，在
+  [openalex.org/settings/api](https://openalex.org/settings/api) 取得）。它們絕不送出
+  電子郵件地址。
+
+## 把條目帶到別處用
+
+| Script | 用途 | 參數範例 |
+|--------|------|---------|
+| `package_for_claude_ai.py` | 產生 claude.ai Skills 上傳用的 zip | `--out-dir dist` |
+| `bundle_for_upload.py` | 把所有條目合併成最多 20 個檔案，供 ChatGPT 專案使用，附索引與一段可貼進指示欄位的短文 | `--out-dir dist/chatgpt` |
+
+ChatGPT 一個專案能放幾個檔案，視方案而定。Free 方案請在 `bundle_for_upload.py` 加
+`--max-files 5`。
+
+## 維護條目用
+
+| Script | 用途 | 參數範例 |
+|--------|------|---------|
+| `import_openalex.py` | 從 OpenAlex 產生新條目的草稿。需要 `pyalex` 與網路 | `--issn 0144-929X --field hci --dry-run` |
+| `update_metrics.py` | 從 OpenAlex 更新 h-index、兩年平均被引、i10-index 與作品數；沒有要求寫入時只顯示變更。更新日期記在「Metrics refreshed」，絕不改「Last verified」。需要 `pyalex` 與網路 | `--field psychology --apply` |
+| `validate_structure.py` | 檢查條目是否符合模板；沒有東西可檢查時會失敗。CI 會跑 | （無：檢查全部） |
+| `lint_content.py` | 結構以外的檢查：高分卻沒有引用、Sourced 條目裡的佔位符、缺 `signal_quality`。CI 會跑，與已知清單比對 | （無） |
+| `sync_counts.py` | 把目前的條目數寫進各文件 | `--check` |
+| `check_docs.py` | 檢查文件：連結、標題、條目數，以及中英文版是否一致。`--expired-calls` 列出已過截止日的徵稿；`--monthly-report` 再加上過舊的條目與失效連結。CI 會跑 | （無） |
+| `build_topic_words.py` | 重建 `references/topic_words.json`，它把一般的詞換成主題名稱。新增條目後執行。需要網路，或把存好的主題清單當作參數 | （無） |
+| `query_spine.py` | 條目以外的期刊的事實。需要先自行建立資料庫（[做法](../../skills/journal-atlas/scripts/spine/README.md)） | `--cas-zone 1,2 --uncurated-only` |
+
+```bash
+pip install -r skills/journal-atlas/scripts/requirements.txt
+python skills/journal-atlas/scripts/validate_structure.py
+```
+
+網站另有一份方法名稱清單。改過條目後也要重建：
+
+```bash
+python demo/backend/build_method_vocabulary.py
+```
+
+`scripts/spine/` 裡的 scripts 用來建立那個資料庫與協助維護，需要 `pyalex`。其中
+`detect_defunct.py` 尋找已停刊的期刊，它**只回報、不改條目**：第一次完整執行時，它判為
+停刊的 20 本裡至少有 6 本仍在出刊，因為 OpenAlex 對小型、人文與非英語刊物的收錄很差。
+所以橫幅只在另外查證之後才寫。
+
+更多範例見 [scripts/README.md](../../skills/journal-atlas/scripts/README.md)（英文）。

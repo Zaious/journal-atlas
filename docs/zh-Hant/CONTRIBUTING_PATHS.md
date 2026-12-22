@@ -1,13 +1,23 @@
 # 貢獻：兩個洞與兩條路徑的完整說明
 
-> 2026-12-18 自 [README](../../README.zh-Hant.md) 移來；除標題層級與相對連結外，內文未改。
+**不需要 GitHub 帳號。**
+[journal-atlas.chroniclecore.com/zh-hant/contribute](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)
+的表單收任何長度的內容，從一句話到一整篇條目都可以；貢獻 skill 也能替你把文字送出。
 其他貢獻方式，見 [README](../../README.zh-Hant.md#%e8%b2%a2%e7%8d%bb%e7%9c%9f%e6%ad%a3%e6%9c%89%e7%94%a8%e7%9a%84%e5%85%a9%e4%bb%b6%e4%ba%8b) 與 [CONTRIBUTING.md](../../CONTRIBUTING.md)。
 
-> **洞一 —— 學界的大部分不在裡面。** 九個領域目錄，其中 88% 集中在四個相鄰領域。
-> 圖資學、社會學、人類學、物理科學：零篇。
+> **洞一：學界的大部分領域收得很少，或根本沒有。** 期刊分在
+> <!--n:journal_fields-->20<!--/n--> 個領域資料夾，但全部條目有
+> <!--n:core_pct-->69<!--/n-->% 集中在心理學、哲學、人機互動與認知科學。
+> 人類學、語言學、政治學與遊戲研究各只有幾本。法律與行銷完全沒有，物理有
+> <!--n:entries_physics-->3<!--/n--> 篇。各領域目前的數字見
+> [README](../../README.zh-Hant.md) 的表格。
 >
-> **洞二 —— 399 篇裡有 236 篇背後沒有人。** 它們帶著有來源的政策與主題事實，
-> 但關於「實際投起來如何」什麼都沒有。
+> **洞二：幾乎沒有條目背後有真的投過或審過的人。**
+> <!--n:total-->566<!--/n--> 篇裡有 <!--n:first_hand-->12<!--/n--> 篇帶第一手回報，
+> 其中 <!--n:first_hand_public_log-->12<!--/n--> 篇引自作者自己公開的投稿紀錄。
+> <!--n:ai-->448<!--/n--> 篇 AI-Researched 條目有附來源的政策與主題事實，但很少
+> 談到實際投起來如何。<!--n:sourced-->114<!--/n--> 篇 Sourced 條目引用較多，但同樣
+> 沒有經過人工檢查。
 
 ## 路徑一 —— 把你整個領域帶進來，用我們用過的方法
 
@@ -40,7 +50,7 @@
 ## 路徑二 —— 回填只有你知道的那部分
 
 **如果你投過或審過某本期刊，你手上握有這個專案用任何其他方式都拿不到的資料。**
-再多 AI 研究都碰不到它。那正好就是 236 篇 AI-Researched entry 缺的那四個維度：
+再多 AI 研究都碰不到它。那正好就是 AI-Researched 條目缺的部分：
 
 - 那個審稿人群會不會拿量化標準審質性研究？
 - 標示的字數上限是真的，還是實務上可以談？
@@ -48,11 +58,17 @@
 - 哪些主題實際上比 scope 說明承認的更難過？
 - 在那裡被 desk reject 到底代表什麼，接下來該去哪？
 
-```bash
-/ja-validate <journal name>
+在 Claude Code 裡（已安裝 plugin）：
+
+```
+/journal-atlas:ja-validate <journal name>
 ```
 
-它會用對話訪談你，然後把 PR-ready 的 patch 寫進 `dist/`。花十分鐘講一本你真的
+它會訪談你，然後把結果寫進 `dist/`。之後可以在同一個 session 直接送出、貼到
+[表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)，或開 pull request。
+沒有 Claude Code 就直接用表單。
+
+花十分鐘講一本你真的
 熟的期刊，價值大於一百篇政策爬取的 entry —— 而且如果它跟現有 entry 的說法牴觸，
 請直接說：牴觸會走[爭議機制](../GOVERNANCE.md)，不會被默默丟掉。
 

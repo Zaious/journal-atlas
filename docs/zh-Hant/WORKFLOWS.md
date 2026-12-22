@@ -1,140 +1,138 @@
 # 工作流範例
 
-> 2026-12-18 自 [README](../../README.zh-Hant.md) 移來；除標題層級與相對連結外，內文未改。
+每個任務一段對話，說明該輸入什麼、會得到什麼。
 
+**回答是節錄，而名稱帶「Invented」「Imaginary」「Made-Up」的期刊並不存在。** 方括號代表
+skill 從條目取得的值。不要把這裡的任何內容當成某本期刊的資訊。
 
-端到端範例。每個範例展示對話、skill 內部行為、與典型輸出。
+每個命令的全名是 `/journal-atlas:` 加上名稱，例如 `/journal-atlas:ja-recommend`。不用
+命令、直接提問也可以。
 
 ## Workflow 1：找一家適合你論文的期刊
 
-**情境**：你有論文，需要一個投稿目標。
+**情境**：你有一篇論文，需要找期刊。
 
 ```
-> /ja-recommend
-< 你的論文是什麼主題？請分享：主題、方法、字數、APC 預算、
-< AI 使用、IRB 狀態、敏感內容、OA 需求、時程偏好。
+> /journal-atlas:ja-recommend
+< 論文談什麼、用什麼方法？多長、用什麼語言寫？有費用預算嗎？一定要開放取用嗎？
+< AI 對文字做了什麼：沒有、潤飾還是起草？有倫理審查嗎？
 
-> 12,000 字理論論文，主題是 embodied cognition。
-> 沒有 IRB（純理論）。APC 預算 $0。AI 輔助寫作（會揭露）。
-> 不要求 immediate OA。敏感內容：ritualized altered states。
+> 7,000 字的英文訪談研究，談護理師如何使用排班 app。已通過倫理審查，沒有費用預算，
+> 可以接受付費牆。沒有用 AI。
 
-< [AI 讀 psychology/、cognitive-science/、hci/ 條目；硬條件過濾；
-<  剩下的依 6 維度軟適配排序；走 fallback chain]
+< [排序所有刊物，並檢查主題詞被讀成什麼；整篇讀完最佳候選；檢查各項限制、
+<  hard blockers 與警告]
 
-< 🥇 Phenomenology and the Cognitive Sciences
-<   Why it fits: 2020-2025 有 205 篇 embodied/self-state 文獻……
-<   Cost: $0 訂閱路徑 / $3,190 OA 路徑
-<   If rejected, try next: Theory & Psychology → Review of General Psychology
-<                         → New Ideas in Psychology
-< 🥈 ……
+< 使用的主題名稱：[名稱]
+<
+< 1. Invented Journal of Work and Apps
+<    為什麼適合：[主題名稱] 有 [篇數] 篇；質性訪談 [n]/5
+<    要留意：條目寫的是常見長度，不是上限。請先問編輯。
+<    費用：訂閱路徑 $0，開放取用 [費用]
+<    證據：AI-Researched，覆蓋率 [n]%
+<    被拒的話，下一本：Imaginary Review of Practice
+< 2. ……
+<
+< 考慮過但淘汰：
+<    Made-Up Quarterly：字數上限 [n]，低於 7,000
+<    [某刊]：已停刊；由 [後繼刊物] 接續
 ```
 
 ## Workflow 2：比較指定期刊
 
-**情境**：在 2–3 家期刊間抉擇。
+**情境**：在兩三本期刊之間選擇。
 
 ```
-> /ja-compare PCS vs RGP vs T&P，12K 理論論文，AI 揭露，
-> $0 APC，要求 immediate OA
+> /journal-atlas:ja-compare Invented Journal of Work and Apps 和 Imaginary
+> Review of Practice，7,000 字，沒有費用預算，必須立即開放取用
 
-< [生成跨維度表格；每格 quote TEMPLATE 對應段資料]
-< 裁決：RGP —— 全硬性條件下唯一倖存者（Sage zero embargo 達成 $0
-< immediate OA；15K 字上限容下 12K；AI 揭露制即可；T&P 被 AI 預許可制
-< + 10K 字上限雙殺；PCS 被 Springer 12-month embargo 殺掉 immediate-OA）
+< [依維度的表格；每格引用條目]
+< 結論：照目前的條件兩本都不合。第一本的開放取用要 [費用]，而你的預算是 $0。第二本
+< 最多收 [n] 字。如果付費牆其實可以接受，第一本不用錢。
 ```
 
 ## Workflow 3：拒稿應對
 
-**情境**：reviewer 把你拒了，下一步該怎麼辦？
+**情境**：被拒了，下一步？
 
 ```
-> /ja-fallback PCS 拒稿 —— reviewer 2 說 framing 不夠 phenomenological
+> /journal-atlas:ja-fallback Invented Journal of Work and Apps 拒了我對教師閱讀
+> 習慣的問卷調查；審稿人 2 認為樣本太小。9,000 字，$0。
 
-< [AI 讀 PCS 的 Rejection Fallback Chain；依拒稿理由 filter]
-< 被硬條件殺掉的官方 fallback：
-<   Theory & Psychology：被 AI gate + 10K 字上限雙殺
-<   New Ideas in Psychology：被 7.5K 字上限 + 24-month embargo 雙殺
-<
-< 🏆 唯一倖存者：Review of General Psychology
-<   為什麼適合：Sage zero embargo 達成 $0 immediate OA；15K 字寬鬆；
-<   不要求 phenomenology。Pivot 戰略：拿掉歐陸哲學詞彙，把改變意識狀態
-<   的自我民族誌重新包裝為「揭示普通心理學中 self-state 機制的極端
-<   理論案例」。
+< [讀 Rejection Fallback Chain，逐一檢查其中的刊物]
+< 後備鏈裡的刊物：
+<   Imaginary Review of Practice：符合你的條件。條目寫 [引文]。
+<   Made-Up Quarterly：不可行，字數上限是 [n]。
+<   [第三本]：已停刊，略去。
+< 投第一本之前：說明教師是怎麼選的、這個樣本能說明什麼，因為條目要求 [引文]。
+< 後備鏈以外的相似期刊（計算所得，沒有依主題查過）：……
 ```
+
+條目沒有後備鏈時，skill 會直說，並改提相似期刊。
 
 ## Workflow 4：結構化查詢（條件過濾）
 
-**情境**：你要的是過濾清單，不是推薦。
+**情境**：你要的是篩選清單，不是推薦。
 
 ```
-> /ja-query 列出所有 Q1 心理學期刊，零禁售期，沒有 AI 預許可
+> /journal-atlas:ja-query Sage 的心理學期刊，字數上限 10,000 以上
 
-< [跑 scripts/query_journals.py，flags：--field psychology --quartile Q1
-<  --zero-embargo --no-ai-permission-gate]
+< [執行 query_journals.py --field psychology --publisher Sage --min-word-limit 10000]
 <
-< 163 個 entries 中有 6 個符合：
-< | Journal | h-index | OA model | Word limit |
-< |---------|---------|----------|------------|
-< | Review of General Psychology | 158 | hybrid | 15,000 |
-< | Culture & Psychology | 75 | hybrid | 12,000 |
-< | ……
+< 找到 [n] 本：心理學、Sage、字數上限 10,000 以上
+< | name | h_index | word_limit | ……
+<
+< 另有 [n] 本只因為條目沒寫字數上限而被略去，它們也可能適合。
 ```
 
 ## Workflow 5：找相似期刊（橫向探索）
 
-**情境**：你在探索，人工 fallback chain 不夠用。
+**情境**：後備鏈幫不上忙，想再往外找。
 
 ```
-> /ja-similar 跟 PCS 最像的有哪些？
+> /journal-atlas:ja-similar 哪些期刊最像 Invented Journal of Work and Apps？
 
-< 最相似（演算法 8 維度加權）：
-< 1. AI & Society（0.508）—— Springer 出版社 + 認知科學跨領域重疊；
-<    h-index 接近度 90%。**沒有**列在 PCS 人工 fallback chain，
-<    但演算法找到的橫向候選。
-< 2. Culture & Psychology（0.441）—— methodology cosine 0.97……
-< ……
+< 從條目計算所得，不是推薦：
+< 1. [期刊]，相似度 [0-1]：共同主題 [名稱]，同一出版商
+< 2. ……
+< 我還沒有用你的字數和預算檢查這些。要檢查嗎？
 ```
 
 ## Workflow 6：cover letter 準備
 
-**情境**：你選好期刊了，要找該期刊近期相關論文來引用。
+**情境**：已選好期刊，想找該刊的論文來對話。
 
 ```
-> /ja-related PCS embodied cognition self-state 4E，近 5 年
+> /journal-atlas:ja-related Journal of Medical Internet Research 近 5 年的
+> nurses、scheduling
 
-< [查 OpenAlex Works API，filter by PCS source，依 keyword + recency
-<  + citations 評分]
-< Top 3：
-< 1. 「The exceptionality of enactivism within 4E cognition」（2026）
-<    DOI: 10.1007/s11097-025-10131-1
-< 2. 「What is 4E cognitive science?」（2025）—— 6 citations
-< 3. ……
-
-# 直接把 markdown 貼進 cover letter 草稿。
+< [從 OpenAlex 讀該刊的論文，排序含有你關鍵字的]
+< 1. [標題]（[年份]），[作者]，被引 [n] 次，DOI
+< 2. ……
 ```
+
+引用之前請先讀過：排序只看關鍵字、年份與被引次數。
 
 ## Workflow 7：貢獻你的投稿經驗
 
-**情境**：你在某期刊發表過（或被拒）。你的經驗就是 evidence。
+**情境**：你投過或審過某本期刊。不需要 GitHub 帳號。
 
 ```
-> /ja-validate 我去年投過 PCS。想分享經驗。
+> /journal-atlas:ja-validate 我去年投過 Invented Journal of Work and Apps，
+> 想分享經驗。
 
-< 讀取 PCS entry…… 我們 entry 說「reviewer pool 主要來自 phenomenology
-< 與 4E-cognition 社群；期待對 Husserl, Merleau-Ponty, Gallagher, Zahavi
-< 有深度熟悉度」。你的觀察符合嗎？
+< 條目寫「[關於審稿人的引文]」，來源是 [來源]。和你看到的一致嗎？
 
-> Reviewer 2 明顯偏 Husserl；reviewer 1 偏 predictive processing 傳統；
-> reviewer 3 是 methodologist，要求更清楚的 phenomenological-method 證成。
+> 兩位審稿人是醫療背景。第三位要求多寫方法。
 
-< 記錄為：「2024 觀察到的 reviewer 組合：phenomenology 傳統焦點
-< （Husserl + predictive processing + phenomenological method）」。
-< 這是 first-hand 經驗證據 —— entry 升級從 community-estimate 到
-< personal-experience。要繼續下一個宣稱嗎？
+< 我會把這一點加進 Reviewer Pool Characteristics，標明是親身經驗與年份。可以嗎？……
+<
+< 留三項紀錄：哪一年、結果如何、可以怎麼稱呼你？
 
-[…… 繼續走過其他 Soft Metadata 宣稱 ……]
+[……其他說法……]
 
-< Patch 寫入 dist/patch_phenomenology-and-the-cognitive-sciences_2026-05-16.md
-< 打開這個檔案，複製內容，到 https://github.com/Zaious/journal-atlas 開
-< PR。需要我引導你過 PR 流程嗎？
+< 已存到 dist/patch_[slug]_[date].md。你想怎麼送出？
+<   1. 我從這裡送出，先讓你看過送出的完整內容
+<   2. 你貼到 https://journal-atlas.chroniclecore.com/zh-hant/contribute/
+<   3. 你在 GitHub 開 pull request，我帶你做
 ```

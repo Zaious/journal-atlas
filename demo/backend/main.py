@@ -2,15 +2,19 @@
 """
 Journal Atlas web demo backend — FastAPI, SSE streaming, no database.
 
-Three-stage pipeline per request, all stateless (nothing persisted between
-requests):
-  1. EXTRACT (Haiku, forced tool-use) — freeform paper description -> the
-     same `Paper` dataclass fit_score.py already scores against.
+Three-stage pipeline per request. Nothing of a request is kept; the only files
+written are anonymous counts (usage.py, ratelimit.py), the time of the last model
+success and failure (model_status.py), and contributions people send on purpose
+(contribute.py).
+  1. EXTRACT (small model, structured output) — freeform paper description ->
+     the same `Paper` dataclass fit_score.py already scores against
+     (paper_input.py reads every field of the answer).
   2. SCREEN (fit_score.py, no LLM) — deterministic pre-ranking across the
-     curated corpus, reused as-is, not reimplemented. Each candidate's
+     curated corpus (parsed once at startup, corpus.py), reused as-is, not
+     reimplemented. Each candidate's
      tier and top cited topic counts ride along in this stage's SSE event
      for the frontend's evidence cards.
-  3. SYNTHESIZE (Sonnet, streamed) — inlines CONSUMPTION_CONTRACT.md's
+  3. SYNTHESIZE (larger model, streamed) — inlines CONSUMPTION_CONTRACT.md's
      tier/evidence rules, then reads a trimmed Soft Metadata / Strategic
      Notes excerpt of the top candidates and writes the kind of reasoned
      recommendation SKILL.md's own workflow produces (not just a score
@@ -18,7 +22,8 @@ requests):
      tier/uncertainty flags, a rejection fallback suggestion.
 
 Every stage emits an SSE event so the frontend can show real progress
-instead of a blank spinner.
+instead of a blank spinner. Every stream ends with a `done` event that says how
+it ended; one without it was cut off on the way.
 
 Abuse and cost controls live in ratelimit.py and are wired into both
 LLM-calling endpoints: input size caps bound a single request, per-client
@@ -27,16 +32,19 @@ bill. See demo/README.md for what each one does and does not protect against.
 """
 from __future__ import annotations
 
+import asyncio
+import contextlib
 import json
 import os
-import re
 import sys
-from dataclasses import asdict
+import traceback
+from dataclasses import asdict, dataclass, replace
 from pathlib import Path
-from typing import AsyncIterator
+from typing import Annotated, AsyncIterator
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, StreamingResponse
 from pydantic import BaseModel, Field
@@ -53,12 +61,22 @@ SKILL_SCRIPTS = Path(__file__).resolve().parents[2] / "skills" / "journal-atlas"
 sys.path.insert(0, str(SKILL_SCRIPTS))
 import fit_score  # noqa: E402
 
-import providers  # noqa: E402 - local module, imported after sys.path is set
-import contribute  # noqa: E402 - local module, imported after sys.path is set
-import ratelimit  # noqa: E402 - local module, imported after sys.path is set
-import usage  # noqa: E402 - local module, imported after sys.path is set
+# Local modules, imported after sys.path is set.
+import bodylimit  # noqa: E402
+import contribute  # noqa: E402
+import corpus  # noqa: E402
+import explain  # noqa: E402
+import model_status  # noqa: E402
+import paper_input  # noqa: E402
+import providers  # noqa: E402
+import ratelimit  # noqa: E402
+import trim  # noqa: E402
+import usage  # noqa: E402
+from corpus import identity_fields  # noqa: E402,F401 - part of this module's interface
+from paper_input import (  # noqa: E402,F401
+    METHOD_VOCABULARY, PAPER_SCHEMA, Reading, normalise_venue_type, unquote)
 
-JOURNALS_ROOT = SKILL_SCRIPTS.parent / "references" / "journals"
+JOURNALS_ROOT = DEPLOYED_ROOT = SKILL_SCRIPTS.parent / "references" / "journals"
 TOP_N_SCREEN = 10  # matches SKILL.md's own ">50 entries: read only top 10-15"
 
 # fit_score.score_topic_density() matches Paper.topics against each journal's Top
@@ -106,7 +124,22 @@ MAX_RETRIES = 2
 # missing key or SDK surfaces in /api/health rather than on first request.
 PROVIDER, PROVIDER_ERROR = providers.build_provider(REQUEST_TIMEOUT_SECONDS, MAX_RETRIES)
 
-app = FastAPI(title="Journal Atlas demo backend")
+
+@contextlib.asynccontextmanager
+async def lifespan(_app: FastAPI):
+    """Parse the corpus off the event loop, so /healthz answers meanwhile, and
+    start the daily model probe."""
+    tasks = [asyncio.create_task(asyncio.to_thread(the_corpus))]
+    if PROVIDER is not None and model_status.probe_enabled():
+        tasks.append(asyncio.create_task(model_status.probe_forever(PROVIDER, MODEL_STATUS)))
+    yield
+    for task in tasks:
+        task.cancel()
+
+
+app = FastAPI(title="Journal Atlas demo backend", lifespan=lifespan)
+app.add_middleware(bodylimit.BodyLimit)
+# Added last, so it is outermost and a browser can read the refusals above too.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=os.environ.get("CORS_ORIGINS", "http://localhost:5173,http://localhost:5174,http://localhost:5175").split(","),
@@ -118,7 +151,7 @@ app.add_middleware(
 # client cannot spend its recommendation budget and then keep going on
 # follow-ups. /api/coverage and /api/health are not counted: they cost nothing
 # and blocking them would hide the very message explaining the block.
-LIMITER = ratelimit.RateLimiter()
+LIMITER = ratelimit.RateLimiter(path=ratelimit.default_path())
 # Anonymous daily totals, saved to the data directory on the server so a deploy
 # does not wipe them; see usage.py for exactly what is kept.
 USAGE = usage.UsageCounter(usage.default_path())
@@ -126,6 +159,30 @@ USAGE = usage.UsageCounter(usage.default_path())
 # limit, separate from the LLM budget above, and a daily and size cap on disk.
 CONTRIB_LIMITER = contribute.ClientLimiter()
 CONTRIB_STORE = contribute.Store()
+# When the models last worked and failed; see model_status.py.
+MODEL_STATUS = model_status.ModelStatus(model_status.default_path())
+if PROVIDER is None:
+    MODEL_STATUS.probe = "failing"
+
+
+def the_corpus() -> corpus.Corpus:
+    """The parsed entries. The deployed folder is read once per process; any
+    other (a test's) is read again when a file in it changes."""
+    return corpus.load(JOURNALS_ROOT, watch=JOURNALS_ROOT != DEPLOYED_ROOT)
+
+
+@app.exception_handler(RequestValidationError)
+async def invalid_request(_request: Request, exc: RequestValidationError) -> JSONResponse:
+    """FastAPI's own answer repeats the input it refused, whole."""
+    errors = exc.errors()
+    too_long = any(str(e.get("type", "")).endswith("too_long") for e in errors)
+    return JSONResponse(status_code=422, content={
+        "message": ("The text is too long for this demo. Send an abstract or a description, "
+                    "not the manuscript." if too_long else "The request is not in the expected form."),
+        "code": "too_long" if too_long else "invalid",
+        "detail": [{"loc": [str(part)[:60] for part in e.get("loc", ())][:4], "type": e.get("type")}
+                   for e in errors[:10]],
+    })
 
 
 # Input size caps. These bound the cost of a *single* request, which rate
@@ -135,6 +192,7 @@ CONTRIB_STORE = contribute.Store()
 MAX_DESCRIPTION_CHARS = 12_000
 MAX_ANSWER_CHARS = 2_000
 MAX_RECOMMENDATION_CHARS = 20_000
+MAX_NAME_CHARS = 300  # the longest entry title has 195
 
 
 class RecommendRequest(BaseModel):
@@ -159,7 +217,8 @@ class FollowupRequest(BaseModel):
     paper_description: str = Field(max_length=MAX_DESCRIPTION_CHARS)
     recommendation: str = Field(max_length=MAX_RECOMMENDATION_CHARS)
     question: str = Field(max_length=MAX_ANSWER_CHARS)
-    candidate_names: list[str] = Field(default=[], max_length=TOP_N_SCREEN)
+    candidate_names: list[Annotated[str, Field(max_length=MAX_NAME_CHARS)]] = Field(
+        default=[], max_length=TOP_N_SCREEN)
     # Client-supplied, so it caps an honest client and nothing else. A client
     # that always sends 0 gets unlimited follow-ups from this check alone —
     # what actually bounds that case is the rate limiter in ratelimit.py.
@@ -167,33 +226,10 @@ class FollowupRequest(BaseModel):
 
 
 # ---------- Stage 1: extraction ----------
-
-PAPER_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "topics": {"type": "array", "items": {"type": "string"}, "description": "3-6 topic strings; prefer exact matches from the provided vocabulary, verbatim"},
-        "methodology": {"type": ["string", "null"], "description": "e.g. quantitative experimental, autoethnography, theoretical"},
-        "word_count": {"type": ["integer", "null"], "description": "Length in words. For a Chinese manuscript whose length is given in characters (字), use character_count instead."},
-        "character_count": {"type": ["integer", "null"], "description": "Length in Chinese characters (字), ONLY when the text gives the length of a Chinese manuscript that way (\"2萬字\" is 20000). Never convert between words and characters. null otherwise."},
-        "apc_budget": {"type": ["integer", "null"], "description": "USD the author can pay in publication fees. Use null when the text does not say — null means 'not stated' and leaves the constraint unapplied, whereas 0 means 'explicitly cannot pay anything' and eliminates every journal with a fee."},
-        "oa_required": {"type": "boolean", "description": "true only if the author explicitly needs immediate open access"},
-        "ai_usage": {"type": "boolean", "description": "true if the text mentions AI-assisted writing"},
-        "sensitive_content": {"type": "array", "items": {"type": "string"}, "description": "any sensitive topics the paper covers, empty if none"},
-        "irb": {"type": ["boolean", "null"], "description": "true if ethics approval was obtained, false ONLY if the text explicitly says there is none, null when the text is silent or the question does not arise (e.g. a purely theoretical paper). false eliminates every journal with a hard IRB requirement, so do not infer it from silence."},
-        "preprint_intent": {"type": "boolean"},
-        "timeline_priority": {"type": "string", "enum": ["fast", "normal", "flexible"]},
-        "manuscript_languages": {"type": ["array", "null"], "items": {"type": "string"}, "description": "English names of the languages the author will submit the manuscript in, ONLY when the text says so (e.g. \"the paper is in Chinese\", \"I can write in English or French\"); list every one it names. null when the text does not state it. The language the description itself is written in is NOT a statement: do not infer it from that."},
-        "multilingual_venues": {"type": ["string", "null"], "description": "What the author wants done with journals that accept English AND other languages, ONLY when the text says so: \"exclude\" if it rules them out, \"last\" if it wants them after the rest, \"include\" if it says they are fine. null when the text is silent."},
-        "venue_type": {"type": ["string", "null"], "description": "Which venue types the author will submit to, but ONLY when the text says so: \"journals\" if it rules conferences out (e.g. \"journals only\"), \"conferences\" if it rules journals out, \"either\" if it says both are fine. null when the text is silent. null leaves the constraint unapplied and the interface asks once; do not infer a preference from the subject matter."},
-        "fields": {"type": "array", "items": {"type": "string"}, "description": "Which curated directories to search. Journals: psychology, hci, philosophy, education, ai-society (AI and technology studies, philosophy and sociology of technology), economics, management (organization studies and management), library-science (library and information science, digital libraries, scientometrics), communication (communication and media studies), sociology, anthropology, political-science, linguistics, game-studies (video-game and games research), cognitive-science, biology, medical, physics, multidisciplinary, qualitative-methods. Conferences (include these whenever conference proceedings are a plausible venue, which for HCI/ML/NLP work they usually are): conferences/hci, conferences/ml, conferences/nlp, conferences/data-mining. Prefer listing several over guessing one, and leave empty to search everything — a directory you omit is never seen by the user."},
-    },
-    "required": ["topics", "methodology", "sensitive_content", "fields", "timeline_priority", "oa_required", "ai_usage", "preprint_intent"],
-    "additionalProperties": False,
-}
-
-# How each provider is coaxed into schema-conforming JSON differs (forced
-# tool-use vs a response schema) and lives in providers.py; this module only
-# supplies the schema.
+#
+# The schema and the reading of every field are in paper_input.py. How each
+# provider is coaxed into schema-conforming JSON differs (forced tool-use vs a
+# response schema) and lives in providers.py.
 
 
 def _build_extraction_prompt(freeform_text: str) -> str:
@@ -208,69 +244,42 @@ def _build_extraction_prompt(freeform_text: str) -> str:
         f"match.\n\nKnown topic names:\n{vocab_block}\n\n"
         if TOPIC_VOCABULARY else ""
     )
+    methods_guidance = (
+        "For `methodology`: our journal database rates methods under the names "
+        "below, matched by substring. Copy the FIRST name on this list that fits "
+        "the paper's main method, exactly as written; the list starts with the "
+        "names most journals are rated on. Put the author's own wording in "
+        "`methodology_as_written`.\n\nKnown method names:\n"
+        + "\n".join(METHOD_VOCABULARY) + "\n\n"
+        if METHOD_VOCABULARY else ""
+    )
     return (
         "Extract structured attributes from this paper description for an "
         "academic-journal-matching tool. Do not invent facts not implied by "
         "the text — leave arrays empty / booleans at their conservative "
-        f"default rather than guessing.\n\n{topics_guidance}---\n\n{freeform_text}"
+        f"default rather than guessing.\n\n{topics_guidance}{methods_guidance}{providers.PAPER_FOLLOWS}{freeform_text}"
     )
 
 
-# Values the model may return for venue_type, and the synonyms it reaches for
-# anyway. Anything unrecognised becomes None -- an unreadable answer is an
-# unstated constraint, not a licence to guess which way the author meant it.
-VENUE_TYPE_SYNONYMS = {
-    "journals": "journals", "journal": "journals", "journals only": "journals",
-    "conferences": "conferences", "conference": "conferences",
-    "proceedings": "conferences", "conferences only": "conferences",
-    "either": "either", "both": "either", "any": "either", "no preference": "either",
-}
-
-
-def normalise_venue_type(raw) -> str | None:
-    if not isinstance(raw, str):
-        return None
-    return VENUE_TYPE_SYNONYMS.get(raw.strip().lower())
-
-
-def normalise_language_fields(data: dict) -> dict:
-    """The extracted attributes with unreadable language answers dropped. As
-    with venue_type, an unreadable answer is an unstated one: English
-    manuscripts, and venues taking other languages too are kept."""
-    languages = data.get("manuscript_languages")
-    if not isinstance(languages, (list, str)) or languages in ("null", "none", "None"):
-        languages = None
-    choice = data.get("multilingual_venues")
-    choice = choice.strip().lower() if isinstance(choice, str) else None
-    return {**data, "manuscript_languages": languages,
-            "multilingual_venues": choice if choice in fit_score.MULTILINGUAL_CHOICES else None}
-
-
-def unquote(value):
-    """The extracted value without quotation marks around its strings. The
-    field descriptions quote their choices, and the model often copies the
-    marks: it answered '"exclude"' where 'exclude' was meant, which every
-    comparison then rejected as unreadable (2026-12-22)."""
-    if isinstance(value, dict):
-        return {k: unquote(v) for k, v in value.items()}
-    if isinstance(value, list):
-        return [unquote(v) for v in value]
-    if isinstance(value, str):
-        return value.strip().strip("\"'\u201c\u201d").strip()
-    return value
+async def read_paper(provider, freeform_text: str) -> Reading:
+    return paper_input.read_answer(
+        await provider.extract(_build_extraction_prompt(freeform_text), PAPER_SCHEMA))
 
 
 async def extract_paper(provider, freeform_text: str) -> tuple[fit_score.Paper, str | None]:
-    """The Paper the scorer takes, plus the one stated constraint it has no
-    field for. venue_type decides which venues may be recommended at all, so
-    it eliminates like a hard constraint, but fit_score.Paper is the skill's
-    schema and the demo does not get to widen it."""
-    data = unquote(await provider.extract(_build_extraction_prompt(freeform_text), PAPER_SCHEMA))
-    return fit_score.Paper.from_dict(normalise_language_fields(data)), normalise_venue_type(data.get("venue_type"))
+    """read_paper() for callers that need only the Paper and the venue type."""
+    reading = await read_paper(provider, freeform_text)
+    return reading.paper, reading.venue_type
 
 
-def unstated_constraints(paper: fit_score.Paper, venue_type: str | None = None) -> list[str]:
-    """Hard constraints the description never mentioned, so none was applied.
+def _budget_text(budget: dict) -> str:
+    return f"{budget['amount']:,}" + (f" {budget['currency']}" if budget["currency"] else "")
+
+
+def unstated_items(paper: fit_score.Paper, venue_type: str | None = None,
+                   budget: dict | None = None) -> list[tuple[str, str]]:
+    """(key, sentence) for each hard constraint the description never settled,
+    so none was applied. The keys are those of paper_input.Reading.applied().
 
     A single-shot request cannot stop and ask, but it can say what it assumed.
     These are the constraints that ELIMINATE, and an eliminated venue never
@@ -279,23 +288,33 @@ def unstated_constraints(paper: fit_score.Paper, venue_type: str | None = None) 
     silently narrow the field.
     """
     unstated = []
-    if paper.apc_budget is None:
-        unstated.append("No publication-fee budget given, so no journal was ruled out on cost. "
-                        "If you cannot pay an APC, say so — it changes the list substantially.")
+    if budget and budget["usd"] is None:
+        unstated.append(("budget", f"You gave a publication-fee budget of {_budget_text(budget)}, but its currency "
+                                   "could not be read, so no journal was ruled out on cost. Say which currency it "
+                                   "is in, or give the amount in US dollars."))
+    elif paper.apc_budget is None:
+        unstated.append(("budget", "No publication-fee budget given, so no journal was ruled out on cost. "
+                                   "If you cannot pay an APC, say so — it changes the list substantially."))
     if paper.irb is None:
-        unstated.append("No ethics/IRB status given, so no journal was ruled out on it. "
-                        "Say if your study involves human participants without approval.")
+        unstated.append(("irb", "No ethics/IRB status given, so no journal was ruled out on it. "
+                                "Say if your study involves human participants without approval."))
     if paper.word_count is None and paper.character_count is None:
-        unstated.append("No word count given, so no journal was ruled out on length.")
+        unstated.append(("word_count", "No word count given, so no journal was ruled out on length."))
     if venue_type is None:
-        unstated.append("No venue type given, so both journals and conferences were "
-                        "searched. Say \"journals only\" if proceedings are no use to you.")
+        unstated.append(("venue_type", "No venue type given, so both journals and conferences were "
+                                       "searched. Say \"journals only\" if proceedings are no use to you."))
     return unstated
 
 
-def clarifying_question(paper: fit_score.Paper, venue_type: str | None = None) -> str | None:
-    """One question, asked once, covering whatever would actually change the
-    answer. None when nothing material is missing.
+def unstated_constraints(paper: fit_score.Paper, venue_type: str | None = None) -> list[str]:
+    return [text for _key, text in unstated_items(paper, venue_type)]
+
+
+def open_questions(paper: fit_score.Paper, venue_type: str | None = None,
+                   budget: dict | None = None) -> tuple[str, list[str]] | None:
+    """(the one question, the keys it asks about), or None when nothing
+    material is missing. Asked once, covering whatever would actually change
+    the answer.
 
     Deliberately deterministic rather than model-generated: it costs nothing,
     it is testable, and it can only ask about gaps the scorer genuinely acts
@@ -304,20 +323,21 @@ def clarifying_question(paper: fit_score.Paper, venue_type: str | None = None) -
     one that guesses.
     """
     asks = []
-    if paper.apc_budget is None:
-        asks.append("**Publication fees** \u2014 can you pay an APC, and roughly up to how much? "
-                    "(Many journals have a free subscription route, so \u201cno budget\u201d "
-                    "rarely means no options.)")
+    if budget and budget["usd"] is None:
+        asks.append(("budget", f"**Publication fees** \u2014 which currency is your budget of {_budget_text(budget)} in? "
+                               "I could not read it."))
+    elif paper.apc_budget is None:
+        asks.append(("budget", "**Publication fees** \u2014 can you pay an APC, and roughly up to how much? "
+                               "(Many journals have a free subscription route, so \u201cno budget\u201d "
+                               "rarely means no options.)"))
     if paper.word_count is None and paper.character_count is None:
-        asks.append("**Length** \u2014 roughly how many words?")
+        asks.append(("word_count", "**Length** \u2014 roughly how many words?"))
     # Only worth asking when the work could plausibly involve human subjects.
     # A theoretical paper has no IRB question, and asking anyway makes the
     # tool look like it did not read the description.
-    theoretical = (paper.methodology or "").lower() in {
-        "theoretical", "conceptual", "theoretical / conceptual", "philosophical"}
-    if paper.irb is None and not theoretical:
-        asks.append("**Ethics approval** \u2014 does the work involve human participants, and if "
-                    "so do you have IRB/ethics approval?")
+    if paper.irb is None and not explain.is_theoretical(paper.methodology):
+        asks.append(("irb", "**Ethics approval** \u2014 does the work involve human participants, and if "
+                            "so do you have IRB/ethics approval?"))
     # Asked only when the description did not say. It used to be asked every
     # time, on the grounds that extraction reliably omitted venue type -- but
     # extraction omitted it because nothing asked for it, and asking a user to
@@ -325,20 +345,24 @@ def clarifying_question(paper: fit_score.Paper, venue_type: str | None = None) -
     # constraint away. Section 5 promises a question only where the
     # description leaves a constraint unstated; this is what makes that true.
     if venue_type is None:
-        asks.append("**Venue type** \u2014 journals only, or should conference proceedings "
-                    "(CHI, CSCW, NeurIPS, ACL and similar) be considered too?")
+        asks.append(("venue_type", "**Venue type** \u2014 journals only, or should conference proceedings "
+                                   "(CHI, CSCW, NeurIPS, ACL and similar) be considered too?"))
 
-    if not asks:
-        return None
-    if len(asks) == 1 and venue_type is None and asks[0].startswith("**Venue type**"):
-        # Venue type alone is not worth a round trip: unlike a fee budget it
-        # cannot silently eliminate everything, and the answer is visible in
-        # the results either way.
+    keys = [key for key, _text in asks]
+    # Venue type alone is not worth a round trip: unlike a fee budget it
+    # cannot silently eliminate everything, and the answer is visible in
+    # the results either way.
+    if keys in ([], ["venue_type"]):
         return None
     return ("Before I search, a few things that would change the answer:\n\n"
-            + "\n".join("- " + a for a in asks)
+            + "\n".join("- " + text for _key, text in asks)
             + "\n\nAnswer what you can \u2014 anything you skip stays unconstrained, "
-              "and I will say so.")
+              "and I will say so."), keys
+
+
+def clarifying_question(paper: fit_score.Paper, venue_type: str | None = None) -> str | None:
+    asked = open_questions(paper, venue_type)
+    return asked[0] if asked else None
 
 
 def merge_clarifications(description: str, clarifications: str | None) -> str:
@@ -351,9 +375,6 @@ def merge_clarifications(description: str, clarifications: str | None) -> str:
 
 # ---------- Stage 2: screening (fit_score.py, unmodified) ----------
 
-MIN_CANDIDATES_BEFORE_WIDENING = 3
-
-
 # "Proceedings-Journal" is ACM's PACM titles: a journal that publishes a
 # conference's papers. An author who said "journals only" wants these, and an
 # author who said "conferences" is submitting to the conference, so both
@@ -361,34 +382,44 @@ MIN_CANDIDATES_BEFORE_WIDENING = 3
 VENUE_TYPE_EXCLUDES = {"journals": {"conference"}, "conferences": {"journal"}}
 
 
+def _entry_at(path: Path) -> corpus.Entry:
+    """The parsed entry for a path; one outside the corpus is read on the spot."""
+    return the_corpus().by_path.get(corpus.path_key(path)) or corpus.read_entry(path)
+
+
 def _venue_type_of(path: Path) -> str | None:
-    return (identity_fields(path.read_text(encoding="utf-8")).get("Venue type") or "").lower() or None
+    return _entry_at(path).venue_type
 
 
 def _score_all(paper: fit_score.Paper,
                venue_type: str | None = None) -> list[fit_score.JournalScore]:
     """Every entry scored, eliminated ones included (in no particular order)."""
     excluded = VENUE_TYPE_EXCLUDES.get(venue_type or "", set())
+    entries = the_corpus().entries
+    if paper.fields:
+        wanted = {corpus.path_key(p) for p in fit_score.collect_journals(paper, JOURNALS_ROOT)}
+        entries = [e for e in entries if corpus.path_key(e.path) in wanted]
     results = []
-    for path in fit_score.collect_journals(paper, JOURNALS_ROOT):
-        try:
-            journal_data = fit_score.parse_journal_file(path)
-        except Exception:
+    for entry in entries:
+        if not entry.parsed:
             continue
+        journal_data = entry.data
         js = fit_score.JournalScore(
-            path=path, name=journal_data["name"],
+            path=entry.path, name=journal_data["name"],
             oa_model=journal_data.get("oa_model"),
             apc_subscription_usd=journal_data.get("apc_usd_subscription"),
             apc_oa_usd=journal_data.get("apc_usd_oa"),
         )
+        js.set_publication_status(journal_data)
         js.set_language(paper, journal_data)
         js.set_length(paper, journal_data)
         elim = fit_score.check_hard_constraints(paper, journal_data)
-        if excluded and (_venue_type_of(path) or "") in excluded:
-            elim = elim or "venue type: you asked for %s" % venue_type
+        if excluded and (entry.venue_type or "") in excluded:
             # Not wanted in any language, so not one of the venues the reader
             # is told were left out for language.
-            js.language_exclusion = None
+            if js.language_exclusion:
+                js.language_exclusion = elim = None
+            elim = elim or "venue type: you asked for %s" % venue_type
         if elim:
             js.eliminated, js.elimination_reason = True, elim
         else:
@@ -413,49 +444,40 @@ def _passing(paper: fit_score.Paper,
 
 def screen_candidates(paper: fit_score.Paper,
                       venue_type: str | None = None) -> list[fit_score.JournalScore]:
-    return screen(paper, venue_type)[0]
+    return screen(paper, venue_type).candidates
 
 
-def screen(paper: fit_score.Paper,
-           venue_type: str | None = None) -> tuple[list[fit_score.JournalScore], dict]:
-    """The top candidates, and what was left out for language
-    (fit_score.language_left_out, with a language code beside each name).
+@dataclass
+class Screening:
+    candidates: list[fit_score.JournalScore]
+    # fit_score.language_left_out(), with a language code beside each name.
+    left_out_for_language: dict
+    left_out: list[dict]              # [{"reason", "count"}], explain.LEFT_OUT_REASONS
+    fallbacks: list[tuple]            # explain.fallback_venues()
 
-    Ranks the corpus, widening past the extracted field guess if that guess
-    starved the result set.
 
-    The extraction stage picks which field directories to search, and it
-    picks too narrowly on interdisciplinary papers. Measured on an
-    autoethnographic paper about conference accessibility: the guess
-    ("qualitative-methods") yielded 1 candidate, while searching everything
-    yielded 10 — and the top all-fields result outranked the narrowed
-    winner. The good matches lived in hci and design, which the guess never
-    looked at.
+def screen(paper: fit_score.Paper, venue_type: str | None = None) -> Screening:
+    """The top candidates, and what was left out and why.
 
-    A field the extractor omits is invisible: the user never sees the venue
-    and so cannot overrule the omission, which is the same reason
-    _extract_word_limit() refuses to guess. Full-corpus screening is local
-    file parsing that measures at well under a second for all 399 entries,
-    so widening costs nothing worth protecting.
+    The whole corpus is always scored. `fields` is kept as extracted metadata
+    and shown to the user, but it does not filter: extraction picks which
+    field directories to search, and it picks too narrowly on
+    interdisciplinary papers. Measured on an autoethnographic paper about
+    conference accessibility, the guess ("qualitative-methods") yielded 1
+    candidate while the full corpus yielded 10 with a better top pick, and it
+    kept the conference directories out of an HCI theory paper's search even
+    after the author asked for conferences. The scorer already ranks
+    irrelevant fields down; an omitted directory is invisible and cannot be
+    ranked, or overruled, at all.
     """
-    # Always score the whole corpus. `fields` is kept as extracted metadata
-    # and shown to the user, but it no longer filters.
-    #
-    # It was a cost optimisation that measured as negative: full-corpus
-    # screening is local file parsing at 0.41s for all 399 entries, while the
-    # narrowing repeatedly cost real candidates. It gave 1 result where the
-    # full corpus gave 10 with a better top pick, and it kept the conference
-    # directories out of an HCI theory paper's search even after the author
-    # explicitly asked for conferences — extraction simply never listed them.
-    # The scorer already ranks irrelevant fields down; an omitted directory is
-    # invisible and cannot be ranked at all.
-    from dataclasses import replace
-    paper = replace(paper, fields=[])
-    results = _score_all(paper, venue_type)
+    results = _score_all(replace(paper, fields=[]), venue_type)
     left_out = fit_score.language_left_out(results)
     for group in left_out["groups"]:
         group["languages"] = language_items(group["languages"])
-    return _passing(paper, results)[:TOP_N_SCREEN], left_out
+    passing = _passing(paper, results)
+    top = passing[:TOP_N_SCREEN]
+    return Screening(top, left_out, explain.count_left_out(results),
+                     explain.fallback_venues(the_corpus(), top, passing))
 
 
 def language_items(languages: list[str] | None) -> list[dict]:
@@ -464,129 +486,48 @@ def language_items(languages: list[str] | None) -> list[dict]:
     return [{"name": name, "code": fit_score.language_code(name)} for name in languages or []]
 
 
-# ---------- Stage 3: synthesis (Sonnet, streamed) ----------
-
-def _find_entry(name: str) -> Path | None:
-    """Locate a curated entry by its H1 title. Follow-ups arrive carrying
-    names rather than paths, because the browser holds the state and a name is
-    the only part of it a user could sensibly inspect."""
-    for path in JOURNALS_ROOT.rglob("*.md"):
-        if path.name == "TEMPLATE.md":
-            continue
-        if fit_score._extract_h1(path.read_text(encoding="utf-8")) == name:
-            return path
-    return None
-
-
-# The corpus records a missing value as an italicised parenthetical --
-# *(pending)*, *(N/A -- conference proceedings)*, *(varies by year)*. Those
-# are recorded blanks, not values, and a card that printed them would be
-# doing the one thing the corpus rule exists to prevent.
-_RECORDED_BLANK = re.compile(r"^\*+\(.*\)\*+$|^\(.*\)$|^(?:n/?a|-{1,2}|\u2014)$",
-                             re.I | re.S)
-_IDENTITY_ROW = re.compile(r"^\|\s*\*\*(.+?)\*\*\s*\|\s*(.*?)\s*\|\s*$", re.M)
-
-
-def identity_fields(content: str) -> dict:
-    """The Identity table, minus its recorded blanks.
-
-    Not in fit_score.parse_journal_file() because none of it scores: the
-    scorer reads only fields a dimension acts on. It is here because a reader
-    who is shown a venue name and a number cannot check either without a
-    publisher, an ISSN or a link.
-    """
-    block = re.search(r"^## Identity\s*$(.*?)^## ", content, re.S | re.M)
-    if not block:
-        return {}
-    out = {}
-    for key, value in _IDENTITY_ROW.findall(block.group(1)):
-        value = value.strip()
-        if value and not _RECORDED_BLANK.match(value):
-            out[key.strip()] = value
-    return out
-
-
 def build_evidence_card(path: Path) -> dict:
     """Tier + top-cited topic rows for the screening SSE event — real,
     checkable evidence behind a fit_score number, not just the number."""
-    content = path.read_text(encoding="utf-8")
-    try:
-        journal_data = fit_score.parse_journal_file(path)
-    except Exception:
-        journal_data = {}
+    entry = _entry_at(path)
+    journal_data, ident = entry.data, entry.identity
     # A row that says "15 of 47" states an article count too: the 15.
     rows = journal_data.get("topics") or [
         (name, n) for name, n, _ in journal_data.get("topic_shares") or []]
     top_topics = sorted(rows, key=lambda t: -t[1])[:3]
-    ident = identity_fields(content)
-    # Print ISSN first when both exist: it is the one a reader is most likely
-    # to have seen on a call for papers. Absent for conferences, correctly.
-    issn = ident.get("ISSN (Print)") or ident.get("ISSN (Online)")
     return {
-        "tier": fit_score.detect_tier(content),
-        "disputes": fit_score.detect_disputes(content),
+        "tier": entry.tier,
+        "disputes": entry.disputes,
+        "slug": entry.slug,
+        # "dormant" or "paused" for a candidate: the others with a status are
+        # eliminated before this.
+        "publication_status": journal_data.get("publication_status"),
         "top_topics": [{"name": name, "count": count} for name, count in top_topics],
         "venue_type": ident.get("Venue type"),
-        "publisher": ident.get("Publisher"),
-        "issn": issn,
-        "url": ident.get("URL"),
+        "publisher": corpus.clean_publisher(ident.get("Publisher")),
+        # Print ISSN first when both exist: it is the one a reader is most
+        # likely to have seen on a call for papers. Absent for conferences,
+        # correctly.
+        "issn": corpus.clean_issn(ident.get("ISSN (Print)")) or corpus.clean_issn(ident.get("ISSN (Online)")),
+        "url": corpus.clean_url(ident.get("URL")),
         "language_class": fit_score.language_class(journal_data.get("submission_languages")),
         "submission_languages": language_items(journal_data.get("submission_languages")),
-        "english_share": fit_score.english_share(content),
+        "english_share": fit_score.english_share(entry.content),
     }
 
 
-def _format_policy_digest(journal_data: dict) -> str:
-    """Condensed structured facts, in place of Identity/Metrics/Policies/Format's
-    full raw tables (mostly *(community estimate)* / *(see JCR)* placeholder
-    noise) — built from fields fit_score.parse_journal_file() already extracts
-    for scoring, not reparsed by hand."""
-    parts = []
-    if journal_data.get("submission_languages"):
-        parts.append("Submission languages: "
-                     + fit_score.describe_languages(journal_data["submission_languages"]))
-    oa_model = journal_data.get("oa_model")
-    if oa_model:
-        apc_bits = []
-        if journal_data.get("apc_usd_subscription") == 0:
-            apc_bits.append("$0 subscription path")
-        if journal_data.get("apc_usd_oa") is not None:
-            apc_bits.append(f"${journal_data['apc_usd_oa']} OA path")
-        parts.append(f"OA model: {oa_model}" + (f" ({', '.join(apc_bits)})" if apc_bits else ""))
-    if journal_data.get("character_limit"):
-        parts.append(f"Length limit: {fit_score.describe_length_limit(journal_data)} "
-                     "(characters are not words; do not convert or compare them)")
-    elif journal_data.get("word_limit"):
-        parts.append(f"Word limit: {journal_data['word_limit']}")
-    if journal_data.get("review_time_months") is not None:
-        parts.append(f"Review time: ~{journal_data['review_time_months']} months")
-    if journal_data.get("has_ai_permission_gate") is not None:
-        gate = journal_data["has_ai_permission_gate"]
-        parts.append(f"AI policy: {'explicit permission gate' if gate else 'disclosure-based, no gate'}")
-    if journal_data.get("irb_strictness"):
-        parts.append(f"IRB: {journal_data['irb_strictness']}")
-    return " | ".join(parts) if parts else "(no structured policy data parsed)"
+def candidate_card(paper: fit_score.Paper, js: fit_score.JournalScore, tied_with: int) -> dict:
+    return {
+        "name": js.name, "score": round(js.score, 1),
+        "coverage": fit_score.score_coverage(js.dimension_scores, fit_score.DEFAULT_WEIGHTS),
+        "tied_with": tied_with,
+        "topic_basis": fit_score.topic_basis(paper, js),
+        **build_evidence_card(js.path),
+        "warnings": explain.reader_warnings(paper, _entry_at(js.path), js),
+    }
 
 
-def build_candidate_excerpt(path: Path) -> str:
-    """Soft Metadata + Strategic Notes + a policy digest — not the full file.
-
-    Drops Identity/Metrics/Policies/Format's raw tables, Conference Specifics,
-    and Changelog: provenance and placeholder-heavy noise the synthesis model
-    doesn't need to write a grounded recommendation.
-    """
-    content = path.read_text(encoding="utf-8")
-    try:
-        journal_data = fit_score.parse_journal_file(path)
-    except Exception:
-        journal_data = {}
-    parts = [_format_policy_digest(journal_data)]
-    for section_name in ("Subject Density", "Soft Metadata", "Strategic Notes"):
-        text = fit_score.extract_h2_block(content, section_name)
-        if text:
-            parts.append(f"#### {section_name}\n{text}")
-    return "\n\n".join(parts)
-
+# ---------- Stage 3: synthesis (larger model, streamed) ----------
 
 def tie_sizes(candidates: list[fit_score.JournalScore]) -> dict[str, int]:
     """How many candidates share each candidate's exact evidence profile.
@@ -612,15 +553,37 @@ def tie_sizes(candidates: list[fit_score.JournalScore]) -> dict[str, int]:
     return {name: len(names) for names in groups.values() for name in names}
 
 
-def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidates: list[fit_score.JournalScore]) -> str:
-    sections = []
+def _warning_lines(warnings: list[dict]) -> str:
+    # The AI policy itself is in the digest right below, in full.
+    return "".join("\nWARNING (ai_disclosure): the author mentioned AI-assisted writing; say what this venue's "
+                   "AI policy asks for" if w["code"] == "ai_disclosure"
+                   else f"\nWARNING ({w['code']}): {w['text']}" for w in warnings)
+
+
+def _cost_line(js: fit_score.JournalScore) -> str:
+    cost = js.cost_note()
+    return "" if cost == "unknown" or "?" in cost else f"\nCost as the scorer read it: {cost}"
+
+
+def _shown_attributes(paper: fit_score.Paper, reading: Reading | None) -> str:
+    data = asdict(paper)
+    if reading is not None:
+        data["venue_type"] = reading.venue_type
+        if "ai_usage" not in reading.stated:
+            data["ai_usage"] = "not stated"
+        data["method_as_the_author_wrote_it"] = reading.method_as_written
+        if reading.budget:
+            data["publication_fee_budget"] = reading.budget
+            data["apc_budget_in_usd"] = data.pop("apc_budget")
+    return json.dumps(data, ensure_ascii=False)
+
+
+def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidates: list[fit_score.JournalScore],
+                           reading: Reading | None = None, fallbacks: list[tuple] = ()) -> str:
+    heads = []
     tied = tie_sizes(candidates)
     for c in candidates:
-        try:
-            content = c.path.read_text(encoding="utf-8")
-            excerpt = build_candidate_excerpt(c.path)
-        except OSError:
-            continue
+        entry = _entry_at(c.path)
         # State the tier outright instead of leaving it to be inferred from
         # the banner inside the excerpt. Observed with gemini-3.5-flash-lite:
         # asked to infer, it cited "Sourced evidence" for a journal in one
@@ -628,33 +591,46 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         # Estimated" in the next — self-contradicting on the single field the
         # tier system exists to communicate. Removing the inference step
         # removes that failure.
-        tier = fit_score.detect_tier(content)
-        disputes = fit_score.detect_disputes(content)
         cov = fit_score.score_coverage(c.dimension_scores, fit_score.DEFAULT_WEIGHTS)
         header = (f"=== {c.name} (fit_score {c.score:.1f}/100 from {cov:.0%} of the scoring "
-                  f"dimensions — the rest had no data | evidence tier: {tier}")
+                  f"dimensions — the rest had no data | evidence tier: {entry.tier}")
         if tied.get(c.name, 1) > 1:
             header += (f" | TIED with {tied[c.name] - 1} other candidate(s) on an "
                        f"identical evidence profile — their order here is arbitrary")
         basis = fit_score.topic_basis(paper, c)
         if basis:
             header += f" | topic match: {fit_score.TOPIC_BASIS_NOTES[basis]}"
-        if disputes:
-            header += f" | DISPUTED: {'; '.join(disputes)}"
-        sections.append(header + f") ===\n{excerpt}")
+        if entry.disputes:
+            header += f" | DISPUTED: {'; '.join(entry.disputes)}"
+        heads.append(header + ") ===" + _warning_lines(explain.reader_warnings(paper, entry, c)) + _cost_line(c))
+    fallback_block = ""
+    if fallbacks:
+        fallback_block = (
+            "\n\n---\n\nFALLBACK VENUES. The candidates' entries name these as next stops after a "
+            "rejection. They are not among the candidates above, but they were screened against the same "
+            "limits and passed. You see only their policies:\n\n"
+            + "\n\n".join(
+                f"=== {entry.name} (fallback named in the entry for {source} | fit_score {js.score:.1f}/100 | "
+                f"evidence tier: {entry.tier}) ==="
+                + (f"\nWhy that entry names it: {why}" if why else "")
+                + _warning_lines(explain.reader_warnings(paper, entry, js))
+                + _cost_line(js) + f"\n{explain.policy_digest(entry)}"
+                for entry, js, source, why in fallbacks))
     contract_block = f"{CONSUMPTION_CONTRACT}\n\n---\n\n" if CONSUMPTION_CONTRACT else ""
-    return (
+    before = (
         "You are the Journal Atlas skill. Follow the rules below when citing "
         f"anything from the candidate excerpts.\n\n{contract_block}"
         "A researcher described their paper; it has already been parsed and "
         "pre-ranked by a deterministic scorer against a curated knowledge base. "
         f"Here is their original description:\n\n{freeform_text}\n\n"
-        f"Parsed attributes: {json.dumps(asdict(paper))}\n\n"
+        f"Parsed attributes: {_shown_attributes(paper, reading)}\n\n"
         "Below are excerpts from the top pre-ranked candidates' curated entries "
         "(policy digest + Subject Density + Soft Metadata + Strategic Notes), in "
         "rank order. Read them and write a real recommendation — not a "
-        "restatement of the scores:\n\n"
-        + "\n\n".join(sections) + "\n\n---\n\n"
+        "restatement of the scores:\n\n")
+    after = (
+        fallback_block + "\n\n---\n\n" + explain.SHOWN_RULE +
+        "When you name a venue that has a WARNING line, tell the reader what it warns of.\n\n"
         "Write: (1) your top pick with specific reasoning drawn from that journal's "
         "actual reviewer-culture/framing/sensitive-topics content, (2) 1-2 runners-up "
         "and why they rank below the top pick — but where a candidate is marked TIED, "
@@ -662,8 +638,17 @@ def build_synthesis_prompt(freeform_text: str, paper: fit_score.Paper, candidate
         "them, and where its topic match is none or unknown, never call it a topical fit "
         "and say it is listed on other criteria, (3) tier/uncertainty flags per the "
         "rules above for any candidate that isn't Sourced, (4) one rejection-fallback "
-        "suggestion if the top pick doesn't work out. Keep it under 400 words."
+        "suggestion if the top pick doesn't work out, chosen only from the candidates"
+        + (" and the fallback venues above" if fallbacks else " above") +
+        "; name no other venue anywhere in your answer. Keep it under 400 words."
     )
+    # What the visitor wrote is not counted: a long description must not cost
+    # the entries their evidence.
+    used = len(before) + len(after) + sum(len(h) + 3 for h in heads) - len(freeform_text)
+    texts = explain.excerpts([_entry_at(c.path) for c in candidates],
+                             " ".join([*paper.topics, paper.methodology or "", *paper.sensitive_content, freeform_text]),
+                             trim.PROMPT_CHARS - used)
+    return before + "\n\n".join(f"{h}\n{t}" for h, t in zip(heads, texts)) + after
 
 
 def _field_of(path: Path) -> str:
@@ -675,85 +660,174 @@ def _field_of(path: Path) -> str:
     return field if field in FIELD_LABELS else "other"
 
 
+# ---------- The streams ----------
+
+def _event(name: str, data: dict) -> str:
+    return f"event: {name}\ndata: {json.dumps(data)}\n\n"
+
+
+def _log_failure(exc: Exception, where: str, code: str) -> None:
+    """To the server log, without anything a visitor pasted. Only a provider's
+    own error, or ours, is quoted: any other exception may hold the text it
+    failed on (Pydantic, KeyError and UnicodeError do), so it gives its type."""
+    status, kind = providers.error_facts(exc)
+    facts = "".join(f" {part}" for part in (status, kind) if part)
+    quotable = bool(facts) or isinstance(exc, providers.ModelError)
+    print(f"failure {where}: {code}{facts}: {type(exc).__name__}"
+          + (f": {str(exc)[:300]}" if quotable else ""), file=sys.stderr)
+
+
+FAILURE_MESSAGES = {
+    # The provider enforces its own ceiling, separately from and possibly
+    # below GLOBAL_DAILY_LIMIT, so exhausting it while this page still
+    # believes it has budget left is a normal Tuesday rather than an edge case.
+    "quota": ("The demo has used up its model quota for now. It runs on one person's "
+              "API key, and the provider caps that separately from the limits shown "
+              "on this page. Try again later, or install the skill to run the same "
+              "thing on your own key with no cap."),
+    "config": ("The demo's model access is misconfigured — that is the maintainer's "
+               "problem, not anything you did. The skill runs locally against the "
+               "same knowledge base in the meantime."),
+    "overloaded": "The model provider is overloaded right now. Try again in a few minutes.",
+    "timeout": "The model took too long while {stage}. This usually clears on a retry.",
+    "unavailable": "The model provider could not be reached while {stage}. Try again in a few minutes.",
+    "empty": "The model gave no usable answer while {stage}. Try again.",
+    "cut_off": "The model stopped before it had finished {stage}, so the answer is incomplete. Try again.",
+    # Never ask for what was pasted: the repository's issues are public.
+    "internal": ("Something failed while {stage}. If it keeps happening, open an issue on the "
+                 "repository with the time and this message; that is all we need. Please do not "
+                 "include your paper."),
+}
+
+
+def provider_failure(exc: Exception, stage: str) -> tuple[str, str]:
+    """(error code, what a visitor reads). The raw string is an SDK dump —
+    `429 RESOURCE_EXHAUSTED {'error': {...}}` — which tells a researcher
+    nothing and leaks internals to everyone else, so it goes to the server log
+    and only the short version leaves."""
+    code = providers.classify(exc)
+    _log_failure(exc, f"while {stage}", code)
+    return code, FAILURE_MESSAGES[code].format(stage=stage)
+
+
+def describe_provider_failure(exc: Exception, stage: str) -> str:
+    return provider_failure(exc, stage)[1]
+
+
+async def _closing(stream: AsyncIterator[str], state: dict, stage: str) -> AsyncIterator[str]:
+    """The stream, an error event if it broke in a way nobody foresaw, and
+    always a last `done` event, whose absence tells the page it was cut off."""
+    try:
+        async for chunk in stream:
+            yield chunk
+    except Exception as exc:
+        frame = traceback.extract_tb(exc.__traceback__)[-1]
+        print(f"failure at {Path(frame.filename).name}:{frame.lineno}: {type(exc).__name__}", file=sys.stderr)
+        state["outcome"] = "error"
+        yield _event("error", {"code": "internal", "message": FAILURE_MESSAGES["internal"].format(stage=stage)})
+    yield _event("done", {"outcome": state["outcome"], **state.get("done", {})})
+
+
 async def sse_recommend(req: RecommendRequest) -> AsyncIterator[str]:
     """Run the pipeline and record, anonymously, how it ended."""
     state = {"outcome": "abandoned", "top_field": None}
     try:
-        async for chunk in _sse_recommend(req, state):
+        async for chunk in _closing(_sse_recommend(req, state), state, "searching"):
             yield chunk
     finally:
         USAGE.record(state["outcome"], state["top_field"])
 
 
-async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[str]:
-    def event(name: str, data: dict) -> str:
-        return f"event: {name}\ndata: {json.dumps(data)}\n\n"
+async def _write_answer(prompt: str, state: dict, stage: str) -> AsyncIterator[str]:
+    """Stream the model's text; set the outcome, and end in an error event when
+    the text is missing or unfinished."""
+    wrote = False
+    try:
+        async for text in PROVIDER.stream(prompt):
+            wrote = wrote or bool(text.strip())
+            yield _event("text", {"delta": text})
+        if not wrote:
+            raise providers.ModelError("empty", "no text")
+    except Exception as exc:
+        code, message = provider_failure(exc, stage)
+        MODEL_STATUS.failed("write", code)
+        state["outcome"] = "error"
+        yield _event("error", {"code": code, "message": message})
+        return
+    MODEL_STATUS.succeeded("write")
+    state["outcome"] = "completed"
 
+
+async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[str]:
     if PROVIDER is None:
         state["outcome"] = "error"
-        yield event("error", {"message": PROVIDER_ERROR})
+        yield _event("error", {"code": "config", "message": PROVIDER_ERROR})
         return
 
     freeform_text = merge_clarifications(req.paper_description, req.clarifications)
 
-    # Both stages are awaited/streamed natively rather than blocking the event
-    # loop for their full duration.
+    # Both model stages are awaited/streamed natively, and screening runs in a
+    # thread, so one search does not hold up everybody else's requests.
 
-    yield event("stage", {"stage": "parsing", "status": "start"})
+    yield _event("stage", {"stage": "parsing", "status": "start"})
     try:
-        paper, venue_type = await extract_paper(PROVIDER, freeform_text)
+        reading = await read_paper(PROVIDER, freeform_text)
     except Exception as exc:
+        code, message = provider_failure(exc, "reading your paper")
+        MODEL_STATUS.failed("extract", code)
         state["outcome"] = "error"
-        yield event("error", {"message": describe_provider_failure(exc, "reading your paper")})
+        yield _event("error", {"code": code, "message": message})
         return
-    yield event("stage", {"stage": "parsing", "status": "done", "paper": asdict(paper),
-                          "unstated": unstated_constraints(paper, venue_type),
-                          "venue_type": venue_type})
+    MODEL_STATUS.succeeded("extract")
+    paper, venue_type = reading.paper, reading.venue_type
+    unstated = unstated_items(paper, venue_type, reading.budget)
+    yield _event("stage", {
+        "stage": "parsing", "status": "done",
+        # `methodology` in the author's words, for display; the name it was
+        # matched under in the journals' tables stands beside it.
+        "paper": {**asdict(paper), "methodology": reading.method_as_written,
+                  "methodology_matched": paper.methodology, "applied": reading.applied()},
+        "unstated": [text for _key, text in unstated],
+        "unstated_keys": [key for key, _text in unstated],
+        "venue_type": venue_type})
 
     # Ask once, before spending screening and synthesis on assumptions the
     # user could have corrected in one sentence. Skipped when they already
     # answered or explicitly chose to proceed.
     if req.clarifications is None and not req.skip_clarify:
-        question = clarifying_question(paper, venue_type)
-        if question:
+        asked = open_questions(paper, venue_type, reading.budget)
+        if asked:
             state["outcome"] = "clarified"
-            yield event("clarify", {"question": question})
+            yield _event("clarify", {"question": asked[0], "missing": asked[1]})
             return
 
-    yield event("stage", {"stage": "screening", "status": "start"})
-    try:
-        candidates, left_out = screen(paper, venue_type)
-    except Exception as exc:
-        state["outcome"] = "error"
-        yield event("error", {"message": f"screening failed: {exc}"})
-        return
-    state["top_field"] = _field_of(candidates[0].path) if candidates else None
-    _screen_ties = tie_sizes(candidates)
-    yield event("stage", {"stage": "screening", "status": "done", "candidates": [
-        {"name": c.name, "score": round(c.score, 1),
-         "coverage": fit_score.score_coverage(c.dimension_scores, fit_score.DEFAULT_WEIGHTS),
-         "tied_with": _screen_ties.get(c.name, 1) - 1,
-         "topic_basis": fit_score.topic_basis(paper, c),
-         **build_evidence_card(c.path)}
-        for c in candidates
-    ], "left_out_for_language": left_out})
+    yield _event("stage", {"stage": "screening", "status": "start"})
 
-    if not candidates:
+    def screen_and_describe() -> tuple[Screening, list[dict], str]:
+        found = screen(paper, venue_type)
+        ties = tie_sizes(found.candidates)
+        cards = [candidate_card(paper, c, ties.get(c.name, 1) - 1) for c in found.candidates]
+        prompt = (build_synthesis_prompt(freeform_text, paper, found.candidates, reading, found.fallbacks)
+                  if found.candidates else "")
+        return found, cards, prompt
+
+    found, cards, prompt = await asyncio.to_thread(screen_and_describe)
+    state["top_field"] = _field_of(found.candidates[0].path) if found.candidates else None
+    yield _event("stage", {"stage": "screening", "status": "done", "candidates": cards,
+                           "left_out_for_language": found.left_out_for_language,
+                           "left_out": found.left_out})
+
+    if not found.candidates:
         state["outcome"] = "no_candidates"
-        yield event("error", {"message": "No candidates passed hard constraints — try relaxing budget/word-count assumptions."})
+        yield _event("error", {"code": "no_candidates",
+                               "message": "No candidates passed hard constraints — try relaxing budget/word-count assumptions."})
         return
 
-    yield event("stage", {"stage": "synthesis", "status": "start"})
-    prompt = build_synthesis_prompt(freeform_text, paper, candidates)
-    try:
-        async for text in PROVIDER.stream(prompt):
-            yield event("text", {"delta": text})
-    except Exception as exc:
-        state["outcome"] = "error"
-        yield event("error", {"message": describe_provider_failure(exc, "writing the recommendation")})
-        return
-    state["outcome"] = "completed"
-    yield event("stage", {"stage": "synthesis", "status": "done"})
+    yield _event("stage", {"stage": "synthesis", "status": "start"})
+    async for chunk in _write_answer(prompt, state, "writing the recommendation"):
+        yield chunk
+    if state["outcome"] == "completed":
+        yield _event("stage", {"stage": "synthesis", "status": "done"})
 
 
 # Sent on every SSE response. Without these the demo streams correctly on
@@ -772,50 +846,13 @@ async def _sse_recommend(req: RecommendRequest, state: dict) -> AsyncIterator[st
 # The 100-second origin timeout (Cloudflare 524) is not a risk here for a
 # different reason: it measures silence, and the first `stage` event is emitted
 # before any model call, so bytes are always flowing within milliseconds.
-def describe_provider_failure(exc: Exception, stage: str) -> str:
-    """Turn a provider exception into something a visitor can act on.
-
-    The raw string is an SDK dump — `429 RESOURCE_EXHAUSTED {'error': {...}}` —
-    which tells a researcher nothing and leaks internals to everyone else. The
-    quota case matters most: the provider enforces its own per-day ceiling,
-    separately from and possibly *below* GLOBAL_DAILY_LIMIT, so exhausting it
-    while this page still believes it has budget left is a normal Tuesday
-    rather than an edge case. It should read as "come back later" and point at
-    the version with no cap, not as a crash.
-
-    The real exception still goes to the server log; only the visitor gets the
-    short version.
-    """
-    print(f"provider failure during {stage}: {exc!r}", file=sys.stderr)
-    text = str(exc)
-    lowered = text.lower()
-
-    if any(k in lowered for k in ("429", "resource_exhausted", "quota", "rate limit",
-                                  "too many requests")):
-        return ("The demo has used up its model quota for now. It runs on one person's "
-                "API key, and the provider caps that separately from the limits shown "
-                "on this page. Try again later, or install the skill to run the same "
-                "thing on your own key with no cap.")
-    if any(k in lowered for k in ("401", "403", "api key", "permission denied",
-                                  "unauthenticated", "invalid argument")):
-        return ("The demo's model access is misconfigured — that is the maintainer's "
-                "problem, not anything you did. The skill runs locally against the "
-                "same knowledge base in the meantime.")
-    if any(k in lowered for k in ("timeout", "timed out", "deadline")):
-        return (f"The model took too long during {stage}. This usually clears on a "
-                "retry.")
-    return (f"Something failed during {stage}. If it keeps happening, an issue on the "
-            "repository with what you pasted would help.")
-
-
 SSE_HEADERS = {
     "Cache-Control": "no-cache, no-transform",
     "X-Accel-Buffering": "no",
     "Connection": "keep-alive",
 }
 
-
-def _rate_limited(request: Request) -> JSONResponse | None:
+def _rate_limited(request: Request, followup: bool = False) -> JSONResponse | None:
     """429 with a plain explanation, or None to proceed.
 
     Returned as JSON rather than as an SSE `error` event because the refusal
@@ -825,8 +862,11 @@ def _rate_limited(request: Request) -> JSONResponse | None:
     refusal = LIMITER.check(ratelimit.client_key(request))
     if refusal is None:
         return None
-    USAGE.record("refused")
-    return JSONResponse(status_code=429, content={"message": refusal})
+    if followup:
+        USAGE.record_followup(refused=True)
+    else:
+        USAGE.record("refused")
+    return JSONResponse(status_code=429, content=refusal.as_json())
 
 
 @app.post("/api/recommend")
@@ -838,30 +878,25 @@ async def recommend(req: RecommendRequest, request: Request):
                              headers=SSE_HEADERS)
 
 
-async def sse_followup(req: FollowupRequest) -> AsyncIterator[str]:
-    def event(name: str, data: dict) -> str:
-        return "event: " + name + "\ndata: " + json.dumps(data) + "\n\n"
-
-    if PROVIDER is None:
-        yield event("error", {"message": PROVIDER_ERROR})
-        return
-    # Enforced here as well as in the UI: the client is not trusted to cap its
-    # own use of a key the server pays for.
-    if req.asked_so_far >= MAX_FOLLOWUPS:
-        yield event("error", {"message": "Follow-up limit reached (" + str(MAX_FOLLOWUPS)
-                                         + "). Start a new search to explore further."})
-        return
-
+def build_followup_prompt(req: FollowupRequest) -> str:
     contract = CONSUMPTION_CONTRACT + "\n\n---\n\n" if CONSUMPTION_CONTRACT else ""
-    entries = []
-    for name in req.candidate_names[:TOP_N_SCREEN]:
-        path = _find_entry(name)
-        if path:
-            tier = fit_score.detect_tier(path.read_text(encoding="utf-8"))
-            entries.append("=== " + name + " (evidence tier: " + tier + ") ===\n"
-                           + build_candidate_excerpt(path))
-
-    prompt = (
+    # Follow-ups arrive carrying names rather than paths, because the browser
+    # holds the state and a name is the only part of it a user could sensibly
+    # inspect.
+    known = the_corpus().by_name
+    names = [name for name in dict.fromkeys(req.candidate_names[:TOP_N_SCREEN]) if name in known]
+    heads = [f"=== {name} (evidence tier: {known[name].tier}) ==="
+             + _warning_lines([{"code": code, "text": text} for code, text in
+                               filter(None, [explain.status_note(known[name])])])
+             for name in names]
+    # A venue that the question or the recommendation names is shortened last.
+    order = sorted(range(len(names)), key=lambda i: (names[i].lower() not in req.question.lower(),
+                                                     names[i].lower() not in req.recommendation.lower(), i))
+    fixed = len(contract) + len(explain.SHOWN_RULE) + 1000 + sum(len(h) + 3 for h in heads)
+    texts = explain.excerpts([known[name] for name in names], req.question + " " + req.paper_description,
+                             trim.PROMPT_CHARS - fixed, order)
+    entries = [f"{h}\n{t}" for h, t in zip(heads, texts)]
+    return (
         "You are the Journal Atlas skill, answering a follow-up about a recommendation "
         "you already gave. Follow these rules when citing anything.\n\n" + contract
         + "The author's paper:\n\n" + req.paper_description + "\n\n"
@@ -869,22 +904,44 @@ async def sse_followup(req: FollowupRequest) -> AsyncIterator[str]:
         + (("Curated entries for the candidates, to answer from:\n\n"
             + "\n\n".join(entries) + "\n\n") if entries else "")
         + "---\n\nTheir follow-up question:\n\n" + req.question + "\n\n"
-        + "Answer it directly and briefly. Stay inside what the entries actually say \u2014 if "
+        + "Answer it directly and briefly. Stay inside what the excerpts actually say \u2014 if "
           "the answer is not in them, say so rather than filling the gap from general "
-          "knowledge, and name what would be needed to answer it properly."
+          "knowledge, and name what would be needed to answer it properly. " + explain.SHOWN_RULE
+        + "Suggest no venue that is neither a candidate nor named in the recommendation: nobody has "
+          "screened it against this author's limits. For other venues, tell them to start a new search."
     )
-    try:
-        async for text in PROVIDER.stream(prompt):
-            yield event("text", {"delta": text})
-    except Exception as exc:
-        yield event("error", {"message": describe_provider_failure(exc, "answering the follow-up")})
+
+
+async def sse_followup(req: FollowupRequest) -> AsyncIterator[str]:
+    state = {"outcome": "error"}
+    async for chunk in _closing(_sse_followup(req, state), state, "answering the follow-up"):
+        yield chunk
+
+
+async def _sse_followup(req: FollowupRequest, state: dict) -> AsyncIterator[str]:
+    asked = max(0, req.asked_so_far)
+    # A question that got no answer is not used up.
+    state["done"] = {"remaining": max(0, MAX_FOLLOWUPS - asked)}
+    if PROVIDER is None:
+        yield _event("error", {"code": "config", "message": PROVIDER_ERROR})
         return
-    yield event("done", {"remaining": MAX_FOLLOWUPS - req.asked_so_far - 1})
+    # Enforced here as well as in the UI: the client is not trusted to cap its
+    # own use of a key the server pays for.
+    if asked >= MAX_FOLLOWUPS:
+        yield _event("error", {"code": "quota",
+                               "message": f"Follow-up limit reached ({MAX_FOLLOWUPS}). "
+                                          "Start a new search to explore further."})
+        return
+    prompt = await asyncio.to_thread(build_followup_prompt, req)
+    async for chunk in _write_answer(prompt, state, "answering the follow-up"):
+        yield chunk
+    if state["outcome"] == "completed":
+        state["done"] = {"remaining": MAX_FOLLOWUPS - asked - 1}
 
 
 @app.post("/api/followup")
 async def followup(req: FollowupRequest, request: Request):
-    limited = _rate_limited(request)
+    limited = _rate_limited(request, followup=True)
     if limited is not None:
         return limited
     USAGE.record_followup()
@@ -925,26 +982,37 @@ FIELD_LABELS = {
     "conferences/data-mining": "Data-mining conferences",
 }
 
-_COVERAGE_CACHE: dict | None = None
+# Fields a visitor may well ask about and the corpus has nothing on. Not
+# derivable from the corpus — absence of a directory is not proof nobody looked
+# — so it is recorded by hand and dated. The home page prints each with "0
+# entries": three of the first four had been given a directory and entries and
+# were still listed (audit of 2026-12-22). A field listed here must have no
+# directory, and every name needs its Chinese wording in the front end
+# (ABSENT_ZH in locales/home.tsx); tests/test_coverage.py checks both.
+ABSENT = {
+    # the name shown: words that would be in the directory's name if it had one
+    "Chemistry, mathematics and the earth sciences": ("chemistry", "math", "earth", "geoscience", "geology"),
+    "Law": ("law", "legal"),
+    "Marketing and consumer research": ("marketing", "consumer"),
+    "Nursing science": ("nursing",),
+    "Engineering beyond three robotics venues": ("engineering",),
+}
+ABSENT_CHECKED = "2026-12-22"
 
 
 def compute_coverage() -> dict:
     """Per-field entry counts split by evidence tier, plus totals."""
-    global _COVERAGE_CACHE
-    if _COVERAGE_CACHE is not None:
-        return _COVERAGE_CACHE
+    read = the_corpus()
+    if read.coverage is not None:
+        return read.coverage
 
     fields: dict[str, dict[str, int]] = {}
     first_hand = first_hand_public_log = 0
-    for path in sorted(JOURNALS_ROOT.rglob("*.md")):
-        if "TEMPLATE" in path.name:
-            continue
-        key = "/".join(path.relative_to(JOURNALS_ROOT).parts[:-1])
-        text = path.read_text(encoding="utf-8")
-        tier = fit_score.detect_tier(text)
-        kinds = fit_score.first_hand_kinds(text)
-        first_hand += bool(kinds)
-        first_hand_public_log += "public_log" in kinds
+    for entry in sorted(read.entries, key=lambda e: e.path):
+        key = "/".join(entry.path.relative_to(JOURNALS_ROOT).parts[:-1])
+        tier = entry.tier
+        first_hand += bool(entry.first_hand)
+        first_hand_public_log += "public_log" in entry.first_hand
         bucket = fields.setdefault(key, {"tier1": 0, "tier2": 0, "ai": 0, "total": 0})
         if tier == fit_score.TIER_SOURCED:
             bucket["tier1"] += 1
@@ -958,7 +1026,7 @@ def compute_coverage() -> dict:
         {"field": key, "label": FIELD_LABELS.get(key, key), **counts}
         for key, counts in sorted(fields.items(), key=lambda kv: -kv[1]["total"])
     ]
-    _COVERAGE_CACHE = {
+    read.coverage = {
         "total": sum(r["total"] for r in rows),
         # Corpus-wide tier counts, so the front end states them from the
         # corpus instead of adding up the table (or typing the sum).
@@ -974,16 +1042,8 @@ def compute_coverage() -> dict:
         # Written out rather than joined from the labels above, which would
         # read "HCI (journals), HCI conferences" and count HCI twice.
         "core_label": "psychology, philosophy, HCI and cognitive science",
-        # Probed 2026-07-30. Not derivable from the corpus — absence of a
-        # directory is not proof nobody looked — so it is recorded by hand and
-        # dated.
-        "absent": [
-            "Library and information science (including digital libraries)",
-            "General sociology (the ai-society directory covers only science-and-technology studies and media)",
-            "Anthropology",
-            "Chemistry, mathematics, and the earth sciences",
-        ],
-        "absent_checked": "2026-07-30",
+        "absent": list(ABSENT),
+        "absent_checked": ABSENT_CHECKED,
         # How much of the corpus anyone who submitted to or reviewed for the
         # venue stands behind; a tier says how an entry was written, not that.
         # The first two counts are read off the entries (`### First-hand
@@ -1003,12 +1063,12 @@ def compute_coverage() -> dict:
         # read off a particular corpus, so say which one.
         "version": VERSION,
     }
-    return _COVERAGE_CACHE
+    return read.coverage
 
 
 @app.get("/api/coverage")
 async def coverage():
-    return compute_coverage()
+    return await asyncio.to_thread(compute_coverage)
 
 
 @app.get("/api/usage")
@@ -1047,5 +1107,9 @@ async def health():
         "limits": LIMITER.snapshot(),
         # How many contributions wait for review: a number, never content.
         "contributions_pending": contribute.pending_count(),
+        # And how long the oldest has waited, in whole days, flagged ones
+        # included: nobody should have to remember to look.
+        "contributions_oldest_days": contribute.oldest_pending_days(),
+        "model": MODEL_STATUS.snapshot(),
         "version": VERSION,
     }

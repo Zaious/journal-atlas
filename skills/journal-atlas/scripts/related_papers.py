@@ -12,28 +12,22 @@ Useful when:
 Output: ranked list of papers from the target journal, sorted by recency
 + citation count + topic relevance to the user's keywords.
 
-Usage:
-    # Recent embodied-cognition papers in PCS
-    python scripts/related_papers.py \\
-        --journal phenomenology-and-the-cognitive-sciences \\
-        --keywords "embodied cognition,self-state,4E"
+Usage (from any folder):
+    # Recent embodied-cognition papers in one venue. The venue can be a file
+    # name, an abbreviation from its entry, or its title.
+    python related_papers.py --journal PCS --keywords "embodied cognition,enactivism"
 
-    # Limit to last 3 years, top 5
-    python scripts/related_papers.py \\
-        --journal review-of-general-psychology \\
-        --keywords "autoethnography,integrative theory" \\
-        --years 3 --top-n 5
+    # Last 3 years, top 5
+    python related_papers.py --journal PCS --keywords "self" --years 3 --top-n 5
 
-    # By ISSN if you don't know the slug
-    python scripts/related_papers.py \\
-        --issn 1568-7759 \\
-        --keywords "phenomenology,embodiment"
+    # Markdown for a cover letter draft
+    python related_papers.py --journal PCS --keywords "self" --format markdown
 
-    # Markdown for embedding in a cover letter draft
-    python scripts/related_papers.py \\
-        --journal qualitative-inquiry \\
-        --keywords "autoethnography,sensitive topics" \\
-        --format markdown
+    # By ISSN, for a venue that has no entry
+    python related_papers.py --issn 1568-7759 --keywords "phenomenology,embodiment"
+
+No key is needed. If OPENALEX_API_KEY is set it is used, and gives a larger
+daily allowance (free: https://openalex.org/settings/api).
 
 Author: Cardinal (架構師), Journal Atlas project
 License: MIT
@@ -43,7 +37,7 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
+import math
 import re
 import sys
 from dataclasses import dataclass
@@ -51,11 +45,8 @@ from datetime import date, timedelta
 from pathlib import Path
 from typing import Optional
 
-try:
-    from pyalex import Sources, Works, config
-except ImportError:
-    print("ERROR: pyalex not installed. Run: pip install pyalex", file=sys.stderr)
-    sys.exit(1)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import atlas_common as common  # noqa: E402
 
 # UTF-8 stdout on Windows
 if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
@@ -65,8 +56,8 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         pass
 
 
-if email := os.environ.get("OPENALEX_EMAIL"):
-    config.email = email
+# The most works read per question; the newest are kept.
+MAX_WORKS = 5_000
 
 
 @dataclass
@@ -95,86 +86,7 @@ class PaperHit:
         }
 
 
-# ---------- ISSN / slug resolution ----------
-
-
-def resolve_issn_from_slug(journals_root: Path, slug: str) -> Optional[str]:
-    """Find the ISSN for a given journal slug or name substring."""
-    if not journals_root.exists():
-        return None
-    q = slug.lower().replace("_", "-")
-    candidates = []
-    for f in journals_root.rglob("*.md"):
-        if f.name in {"README.md", ".gitkeep"}:
-            continue
-        if q in f.stem.lower():
-            candidates.append(f)
-    if not candidates:
-        # Try name substring
-        for f in journals_root.rglob("*.md"):
-            if f.name in {"README.md", ".gitkeep"}:
-                continue
-            content = f.read_text(encoding="utf-8")
-            m = re.search(r"^# +(.+?)\s*$", content, re.MULTILINE)
-            if m and q in m.group(1).lower():
-                candidates.append(f)
-    if len(candidates) == 0:
-        return None
-    if len(candidates) > 1:
-        print(
-            f"Ambiguous --journal '{slug}'. Candidates: "
-            + ", ".join(c.stem for c in candidates),
-            file=sys.stderr,
-        )
-        return None
-
-    content = candidates[0].read_text(encoding="utf-8")
-    # Try ISSN (Print) then (Online)
-    for label in [r"ISSN \(Print\)", r"ISSN \(Online\)"]:
-        m = re.search(
-            rf"\|\s*\*\*{label}\*\*\s*\|\s*([0-9]{{4}}-[0-9Xx]{{4}})",
-            content,
-        )
-        if m:
-            return m.group(1)
-    return None
-
-
 # ---------- OpenAlex query ----------
-
-
-def resolve_source_id(issn: str) -> str:
-    sources = Sources().filter(issn=issn).get()
-    if not sources:
-        raise ValueError(f"No OpenAlex source for ISSN {issn}")
-    return sources[0]["id"]
-
-
-def fetch_papers_in_window(source_id: str, start_date: str, end_date: str) -> list[dict]:
-    """Page through Works for a source within a date window."""
-    works: list[dict] = []
-    query = (
-        Works()
-        .filter(
-            primary_location={"source": {"id": source_id}},
-            from_publication_date=start_date,
-            to_publication_date=end_date,
-        )
-        .select(
-            [
-                "id",
-                "title",
-                "doi",
-                "publication_year",
-                "cited_by_count",
-                "abstract_inverted_index",
-                "authorships",
-            ]
-        )
-    )
-    for page in query.paginate(per_page=200, n_max=5_000):
-        works.extend(page)
-    return works
 
 
 def reconstruct_abstract(inverted_index: Optional[dict]) -> Optional[str]:
@@ -233,7 +145,6 @@ def score_paper(
 
     # Citation (log scale)
     citations = work.get("cited_by_count") or 0
-    import math
     citation_score = min(0.15, math.log1p(citations) / 10.0 * 0.15)
 
     total = keyword_score + recency_score + citation_score
@@ -245,13 +156,29 @@ def score_paper(
 
 def find_related(
     issn: str, keywords: list[str], years: int, top_n: int
-) -> list[PaperHit]:
+) -> tuple[list[PaperHit], Optional[str]]:
+    """(papers, note). The note says so when not every paper was read."""
     today = date.today()
     start = (today - timedelta(days=365 * years)).isoformat()
-    end = today.isoformat()
 
-    source_id = resolve_source_id(issn)
-    works = fetch_papers_in_window(source_id, start, end)
+    source = common.openalex_source(issn=issn)
+    where = common.works_filter(source["id"], start, today.isoformat())
+    in_window = common.openalex_get("works", filter=where, select="id", **{"per-page": 1})["meta"]["count"]
+    if in_window > MAX_WORKS:
+        # A very large journal: let OpenAlex pick the papers that contain a
+        # keyword, instead of reading the window. "|" is its "or"; a comma or a
+        # quotation mark inside a keyword would end the filter early.
+        phrases = "|".join('"' + re.sub(r'[",|]', " ", kw) + '"' for kw in keywords)
+        where += f",title_and_abstract.search:{phrases}"
+    works, total = common.openalex_works(
+        where,
+        select="id,title,doi,publication_year,cited_by_count,abstract_inverted_index,authorships",
+        limit=MAX_WORKS,
+    )
+    note = None
+    if len(works) < total:
+        note = (f"Read the newest {len(works):,} of {total:,} papers in this window; "
+                "use fewer --years to cover a window completely.")
 
     hits: list[PaperHit] = []
     for w in works:
@@ -278,7 +205,7 @@ def find_related(
         )
 
     hits.sort(key=lambda h: -h.relevance_score)
-    return hits[:top_n]
+    return hits[:top_n], note
 
 
 # ---------- Output ----------
@@ -352,8 +279,9 @@ def main() -> int:
     )
 
     group = parser.add_mutually_exclusive_group(required=True)
-    group.add_argument("--journal", type=str, help="Slug or name substring of the journal entry")
-    group.add_argument("--issn", type=str, help="ISSN (skips slug resolution)")
+    group.add_argument("--journal", type=str,
+                       help="File name, abbreviation or title of the entry (a part is enough if it is unique)")
+    group.add_argument("--issn", type=str, help="ISSN, for a venue without an entry")
 
     parser.add_argument("--keywords", required=True, type=str, help="Comma-separated keywords")
     parser.add_argument("--years", type=int, default=5, help="Years to look back (default 5)")
@@ -361,7 +289,7 @@ def main() -> int:
     parser.add_argument(
         "--journals-root",
         type=Path,
-        default=Path("references/journals"),
+        default=common.JOURNALS_ROOT,
     )
     parser.add_argument("--format", choices=["text", "markdown", "json"], default="text")
 
@@ -375,21 +303,21 @@ def main() -> int:
         issn = args.issn
         label = f"ISSN {issn}"
     else:
-        issn = resolve_issn_from_slug(args.journals_root, args.journal)
-        if not issn:
-            print(
-                f"Could not resolve ISSN for journal '{args.journal}'. "
-                "Try --issn directly.",
-                file=sys.stderr,
-            )
+        try:
+            entry = common.find_entry(args.journal, args.journals_root)
+            issn = common.entry_issn(entry)
+        except common.LookupFailed as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
             return 2
-        label = args.journal
+        label = entry.stem
 
     try:
-        hits = find_related(issn, keywords, args.years, args.top_n)
-    except Exception as exc:
+        hits, note = find_related(issn, keywords, args.years, args.top_n)
+    except (RuntimeError, ValueError) as exc:
         print(f"Query failed: {exc}", file=sys.stderr)
         return 1
+    if note:
+        print(f"Note: {note}", file=sys.stderr)
 
     if args.format == "json":
         print(render_json(hits, label, keywords))

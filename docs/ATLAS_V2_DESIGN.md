@@ -254,10 +254,9 @@ Verdicts from 2026-07-13 verification workflows. 🟢 bake-in + license-compatib
    2-week acknowledgment (best-effort resolution), evidence judged regardless of
    who files, no reopening a resolved claim absent new evidence.
 2. **OPSEC** — *partly resolved 2026-07-27.* Internal codenames removed from
-   published source. The recurring worked example (12,000-word theoretical
-   embodied-cognition paper, $0 APC, targeting PCS) still identifies the founder's
-   own in-progress submission across README and SKILL.md; maintainer reviewed and
-   accepted this, as the exposure is theirs alone.
+   published source. The recurring worked example was replaced on 2026-12-22 by
+   an invented paper (a 7,000-word interview study of how nurses use a
+   scheduling app).
 3. ~~**License consistency.**~~ — **resolved 2026-07-27**, the CC BY-SA 4.0 commit
    is pushed.
 4. **Evidence thinness on Tier 2 high scores** — 312 rows score 4-5/"High" on a

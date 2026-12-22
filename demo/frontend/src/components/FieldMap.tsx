@@ -44,7 +44,7 @@ const TEXT = {
     counts: "Counts",
     share: "Share of field",
     row: (name: string, f: CoverageField) =>
-      `${name}: ${f.total} ${f.total === 1 ? "entry" : "entries"}; Sourced ${f.tier1}, AI-Researched ${f.ai}, Estimated ${f.tier2}`,
+      `${name}: ${f.total} ${f.total === 1 ? "entry" : "entries"}; Sourced ${f.tier1}, AI-Researched ${f.ai}${f.tier2 ? `, Estimated ${f.tier2}` : ""}`,
     rowLink: "Opens the field on the journals index.",
     tableCaption: "Entries by field and tier, from the API",
     cols: { field: "Field", total: "Entries" },
@@ -66,7 +66,7 @@ const TEXT = {
     counts: "數量",
     share: "領域內占比",
     row: (name: string, f: CoverageField) =>
-      `${name}：${f.total} 筆條目；Sourced ${f.tier1}、AI-Researched ${f.ai}、Estimated ${f.tier2}`,
+      `${name}：${f.total} 筆條目；Sourced ${f.tier1}、AI-Researched ${f.ai}${f.tier2 ? `、Estimated ${f.tier2}` : ""}`,
     rowLink: "開啟期刊索引中的該領域。",
     tableCaption: "各領域與 tier 的條目數，取自 API",
     cols: { field: "領域", total: "條目數" },

@@ -43,10 +43,11 @@ const FIELD_ZH: Record<string, string> = {
 };
 
 const ABSENT_ZH: Record<string, string> = {
-  "Library and information science (including digital libraries)": "圖書資訊學（含數位圖書館）",
-  Sociology: "社會學",
-  Anthropology: "人類學",
-  "Chemistry, mathematics, and the earth sciences": "化學、數學與地球科學",
+  "Chemistry, mathematics and the earth sciences": "化學、數學與地球科學",
+  Law: "法學",
+  "Marketing and consumer research": "行銷與消費者研究",
+  "Nursing science": "護理學",
+  "Engineering beyond three robotics venues": "三個機器人場地以外的工程領域",
 };
 
 const CORE_LABEL_ZH: Record<string, string> = {
@@ -72,7 +73,7 @@ function absentList(lang: Lang, absent: string[], sep: string): string {
 }
 
 export type StageName = "parsing" | "screening" | "synthesis";
-export type StageStatus = "pending" | "active" | "done";
+export type StageStatus = "pending" | "active" | "done" | "failed";
 
 interface SectionsContext {
   coverage: Coverage | null;
@@ -131,9 +132,6 @@ export interface HomeText {
   // ---- the tool ----
   stageLabels: (total: number | null) => Record<StageName, string>;
   stageState: Record<StageStatus, string>;
-  repoLink: string;
-  eyebrow: ReactNode;
-  tagline: string;
   paperLabel: string;
   paperPlaceholder: string;
   paperNote: (provider: string | null) => ReactNode;
@@ -195,8 +193,7 @@ export const HOME: Record<Lang, HomeText> = {
       <>
         A real screening run, not a mock-up: the top {f.shown} of the {f.returned} candidates the scoring script
         returned for this example, from corpus <code>{f.corpus}</code> on {f.date}. The paper&apos;s attributes were
-        entered by hand; the ranking, tiers, coverage and article counts are the script&apos;s output. Estimated is a
-        family-level estimate, not a checked fact.
+        entered by hand; the ranking, tiers, coverage and article counts are the script&apos;s output.
       </>
     ),
     coverageSummary: (c) => (
@@ -215,9 +212,8 @@ export const HOME: Record<Lang, HomeText> = {
     },
     coverageAbsent: (c) => (
       <>
-        <strong>Verifiably absent</strong> (probed {c.absent_checked}): {absentList("en", c.absent, " · ")}. Economics,
-        law and political science exist only as philosophy journals <em>about</em> those subjects. There is no
-        marketing, no nursing science, and no engineering beyond three robotics venues.
+        <strong>Not covered</strong> (checked {c.absent_checked}): {absentList("en", c.absent, " · ")}. Several other
+        fields in the table have only a handful of entries: read a recommendation there as a lead to check.
       </>
     ),
     coverageNotForYou:
@@ -355,10 +351,9 @@ export const HOME: Record<Lang, HomeText> = {
             <summary>Where does the data come from?</summary>
             <p>
               {coverage
-                ? `The knowledge base holds ${coverage.total} entries: ${coverage.tiers.tier1} Sourced, ${coverage.tiers.tier2} Estimated and ${coverage.tiers.ai} AI-researched. `
+                ? `The knowledge base holds ${coverage.total} entries: ${coverage.tiers.tier1} Sourced${coverage.tiers.tier2 ? `, ${coverage.tiers.tier2} Estimated` : ""} and ${coverage.tiers.ai} AI-researched. `
                 : ""}
-              Sourced entries cite a source for each claim, Estimated entries are family-level estimates, and AI-researched
-              entries were researched journal by journal from public sources. {humanEvidence}{" "}
+              Sourced entries cite a source for each claim; AI-researched entries were researched journal by journal from public sources. {humanEvidence}{" "}
               <a href="/ai/">How it&apos;s made</a>.
             </p>
           </details>
@@ -388,7 +383,7 @@ export const HOME: Record<Lang, HomeText> = {
                 published
               </a>
               , so you can point it at your field. Or, if you have submitted to or reviewed for a journal, add what no
-              amount of research reaches. No entry records that yet.
+              amount of research reaches.
             </p>
           </details>
           </div>
@@ -435,16 +430,7 @@ export const HOME: Record<Lang, HomeText> = {
       screening: total ? `Screening ${total} entries` : "Screening the knowledge base",
       synthesis: "Writing your recommendation",
     }),
-    stageState: { pending: "waiting", active: "in progress", done: "done" },
-    repoLink: "Source on GitHub",
-    eyebrow: (
-      <>
-        A live demo of an open-source <strong>agent skill</strong> — the thing answering you here installs into your
-        own AI session in one command, and runs there without this page or its limits.
-      </>
-    ),
-    tagline:
-      "Paste your abstract or describe your paper. No account, no install — this reads the same open knowledge base the real skill uses, and shows for every entry how it was written and how much of it is evidenced.",
+    stageState: { pending: "waiting", active: "in progress", done: "done", failed: "stopped" },
     paperLabel: "Your paper",
     paperPlaceholder:
       "e.g. A survey of how graduate students choose and use reference managers, with follow-up interviews. About 7,000 words, no budget for open-access fees, discloses AI-assisted copyediting…",
@@ -515,7 +501,7 @@ export const HOME: Record<Lang, HomeText> = {
     shotCaption: (f) => (
       <>
         這是一次真實的篩選，不是示意圖：評分腳本為這個範例回傳的 {f.returned} 個候選中的前 {f.shown} 名，語料版本 <code>{f.corpus}</code>，{f.date}
-        。論文屬性是手動輸入的；排名、tier、涵蓋率與文章篇數都是腳本的輸出。Estimated 是家族層級的估計，不是查證過的事實。
+        。論文屬性是手動輸入的；排名、tier、涵蓋率與文章篇數都是腳本的輸出。
       </>
     ),
     coverageSummary: (c) => (
@@ -534,7 +520,7 @@ export const HOME: Record<Lang, HomeText> = {
     },
     coverageAbsent: (c) => (
       <>
-        <strong>可確認缺少</strong>（{c.absent_checked} 查證）：{absentList("zh-Hant", c.absent, "、")}。經濟學、法學與政治學只以「談論這些主題的哲學期刊」的形式存在。沒有行銷學、沒有護理學，工程領域除了三個機器人場地之外也沒有。
+        <strong>沒有收錄</strong>（{c.absent_checked} 查證）：{absentList("zh-Hant", c.absent, "、")}。表中另有幾個領域只有少數幾筆條目，那些領域的推薦請當作待查證的線索。
       </>
     ),
     coverageNotForYou:
@@ -656,9 +642,9 @@ export const HOME: Record<Lang, HomeText> = {
             <summary>資料從哪裡來？</summary>
             <p>
               {coverage
-                ? `知識庫共有 ${coverage.total} 筆條目：有附來源 ${coverage.tiers.tier1} 筆、估計值 ${coverage.tiers.tier2} 筆、AI 研究 ${coverage.tiers.ai} 筆。`
+                ? `知識庫共有 ${coverage.total} 筆條目：有附來源 ${coverage.tiers.tier1} 筆、${coverage.tiers.tier2 ? `估計值 ${coverage.tiers.tier2} 筆、` : ""}AI 研究 ${coverage.tiers.ai} 筆。`
                 : ""}
-              「有附來源」條目為每項主張引用來源，「估計值」條目是家族層級的估計，AI 研究條目則依公開來源逐刊研究。{humanEvidence}
+              「有附來源」條目為每項主張引用來源，AI 研究條目則依公開來源逐刊研究。{humanEvidence}
               <a href="/zh-hant/ai/">如何製作</a>。
             </p>
           </details>
@@ -686,7 +672,7 @@ export const HOME: Record<Lang, HomeText> = {
               >
                 已經公開
               </a>
-              ，你可以把它指向你的領域。或者，如果你投稿過或審查過某本期刊，請補上再多研究也摸不到的部分。目前沒有任何條目記錄這些。
+              ，你可以把它指向你的領域。或者，如果你投稿過或審查過某本期刊，請補上再多研究也摸不到的部分。
             </p>
           </details>
           </div>
@@ -730,15 +716,7 @@ export const HOME: Record<Lang, HomeText> = {
       screening: total ? `篩選 ${total} 筆條目` : "篩選知識庫",
       synthesis: "撰寫你的推薦",
     }),
-    stageState: { pending: "等待中", active: "進行中", done: "完成" },
-    repoLink: "GitHub 原始碼",
-    eyebrow: (
-      <>
-        這是一個開源 <strong>agent skill</strong> 的即時示範——在這裡回答你的東西，一行指令就能裝進你自己的 AI 工作階段，離開本頁及其限制也能照常運作。
-      </>
-    ),
-    tagline:
-      "貼上摘要或描述你的論文。免註冊、免安裝——它讀的是真正的 skill 所用的同一份開放知識庫，並為每個條目標示它是怎麼寫成的、有多少內容有證據。",
+    stageState: { pending: "等待中", active: "進行中", done: "完成", failed: "已中止" },
     paperLabel: "你的論文",
     paperPlaceholder:
       "例如：一項關於研究生如何選擇與使用書目管理工具的問卷研究，並附追蹤訪談。約 7,000 字，沒有開放近用費用的預算，並揭露使用 AI 輔助文字編修…",

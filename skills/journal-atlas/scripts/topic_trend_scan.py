@@ -1,28 +1,29 @@
 #!/usr/bin/env python3
 """
-topic_trend_scan.py — Detect topic-distribution shifts in a journal.
+topic_trend_scan.py — What a journal has published recently, by OpenAlex topic.
 
-Queries OpenAlex for all works published by a journal in a given time window,
-aggregates topic counts, and (if a baseline cache exists) compares against
-the previous window to flag trending and declining topics.
+Counts the works of one journal in a time window per topic, and can check
+whether given keywords appear in their titles, keywords or topics.
 
-Usage:
-    # Scan a journal by ISSN, last 3 years (default)
-    python scripts/topic_trend_scan.py --issn 0959-3543
+Usage (from any folder):
+    # By file name, abbreviation or title of the entry; last 3 years (default)
+    python topic_trend_scan.py --journal PCS
 
-    # Custom time window (years from today)
-    python scripts/topic_trend_scan.py --issn 0959-3543 --years 5
+    # By ISSN, longer window
+    python topic_trend_scan.py --issn 0959-3543 --years 5
 
-    # Check for specific keywords (useful for "is this journal still publishing X?")
-    python scripts/topic_trend_scan.py --issn 0959-3543 \\
-        --keywords "BDSM,autoethnography,self-state"
+    # "Is this journal still publishing X?"
+    python topic_trend_scan.py --issn 0959-3543 --keywords "autoethnography,self-state"
 
     # JSON output for tooling
-    python scripts/topic_trend_scan.py --issn 0959-3543 --json
+    python topic_trend_scan.py --issn 0959-3543 --json
+
+No key is needed. If OPENALEX_API_KEY is set it is used, and gives a larger
+daily allowance (free: https://openalex.org/settings/api).
 
 Cache:
-    Results are cached to .cache/topic-scans/{issn}-{years}y.json with a
-    30-day TTL. Use --refresh to force a re-fetch.
+    Topic counts are kept in ~/.cache/journal-atlas/topic-scans for 30 days.
+    Use --refresh to fetch again. Keyword checks are never cached.
 
 Author: Cardinal (架構師), Journal Atlas project
 License: MIT
@@ -32,26 +33,23 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
 import sys
-from collections import Counter
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Optional
 
-try:
-    from pyalex import Sources, Works, config
-except ImportError:
-    print("ERROR: pyalex not installed. Run: pip install pyalex", file=sys.stderr)
-    sys.exit(1)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import atlas_common as common  # noqa: E402
+
+if (sys.stdout.encoding or "").lower() != "utf-8":  # titles are not always Latin-1
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, OSError):
+        pass
 
 
-if email := os.environ.get("OPENALEX_EMAIL"):
-    config.email = email
-
-
-CACHE_DIR = Path(".cache/topic-scans")
+CACHE_DIR = Path.home() / ".cache" / "journal-atlas" / "topic-scans"
 CACHE_TTL_DAYS = 30
 DEFAULT_YEARS = 3
 DEFAULT_TOP_N = 15
@@ -72,6 +70,8 @@ class TopicScanResult:
     topic_counts: dict[str, int] = field(default_factory=dict)
     keyword_hits: dict[str, int] = field(default_factory=dict)
     fetched_at: str = ""
+    # Works the keyword check read; fewer than total_works for a very large journal.
+    keyword_works_read: Optional[int] = None
 
     def as_dict(self) -> dict:
         return {
@@ -85,6 +85,7 @@ class TopicScanResult:
             "topic_counts": self.topic_counts,
             "keyword_hits": self.keyword_hits,
             "fetched_at": self.fetched_at,
+            "keyword_works_read": self.keyword_works_read,
         }
 
     @classmethod
@@ -109,7 +110,7 @@ def load_cache(path: Path) -> Optional[TopicScanResult]:
         if (datetime.now() - fetched).days > CACHE_TTL_DAYS:
             return None
         return TopicScanResult.from_dict(data)
-    except (OSError, json.JSONDecodeError, KeyError, ValueError):
+    except (OSError, json.JSONDecodeError, KeyError, TypeError, ValueError):
         return None
 
 
@@ -121,45 +122,13 @@ def save_cache(result: TopicScanResult, path: Path) -> None:
 # ---------- OpenAlex queries ----------
 
 
-def resolve_source(issn: Optional[str], openalex_id: Optional[str]) -> dict:
-    if openalex_id:
-        return Sources()[openalex_id]
-    if issn:
-        results = Sources().filter(issn=issn).get()
-        if not results:
-            raise ValueError(f"No source found for ISSN {issn}")
-        return results[0]
-    raise ValueError("Need --issn or --openalex-id")
-
-
-def fetch_works_in_window(
-    source_id: str, start_date: str, end_date: str
-) -> list[dict]:
-    """Page through Works for a source within a date window."""
-    works: list[dict] = []
-    query = (
-        Works()
-        .filter(
-            primary_location={"source": {"id": source_id}},
-            from_publication_date=start_date,
-            to_publication_date=end_date,
-        )
-        .select(["id", "title", "topics", "keywords", "publication_year"])
-    )
-    # Paginate
-    for page in query.paginate(per_page=200, n_max=10_000):
-        works.extend(page)
-    return works
-
-
-def aggregate_topics(works: list[dict]) -> dict[str, int]:
-    counter: Counter[str] = Counter()
-    for work in works:
-        for t in work.get("topics") or []:
-            name = t.get("display_name")
-            if name:
-                counter[name] += 1
-    return dict(counter.most_common())
+def count_topics(where: str) -> tuple[dict[str, int], int]:
+    """(works per topic, all works in the window). OpenAlex does the counting,
+    so one request is enough for a journal of any size; it returns the 200
+    most frequent topics."""
+    data = common.openalex_get("works", filter=where, group_by="topics.id")
+    counts = {g["key_display_name"]: g["count"] for g in data["group_by"] if g.get("key_display_name")}
+    return dict(sorted(counts.items(), key=lambda kv: -kv[1])), data["meta"]["count"]
 
 
 def check_keywords(works: list[dict], keywords: list[str]) -> dict[str, int]:
@@ -198,7 +167,7 @@ def scan(
         if cached:
             return cached
 
-    source = resolve_source(issn, openalex_id)
+    source = common.openalex_source(issn, openalex_id)
     source_id = source["id"]
     journal_name = source.get("display_name", "Unknown Journal")
     issn_list = source.get("issn") or []
@@ -207,8 +176,11 @@ def scan(
     start_date = (today - timedelta(days=365 * years)).isoformat()
     end_date = today.isoformat()
 
-    works = fetch_works_in_window(source_id, start_date, end_date)
-    topics = aggregate_topics(works)
+    where = common.works_filter(source_id, start_date, end_date)
+    topics, total = count_topics(where)
+    works: list[dict] = []
+    if keywords:
+        works, _ = common.openalex_works(where, select="id,title,topics,keywords")
     keyword_hits = check_keywords(works, keywords)
 
     result = TopicScanResult(
@@ -218,13 +190,15 @@ def scan(
         window_years=years,
         window_start=start_date,
         window_end=end_date,
-        total_works=len(works),
+        total_works=total,
         topic_counts=topics,
         keyword_hits=keyword_hits,
         fetched_at=datetime.now().isoformat(timespec="seconds"),
+        keyword_works_read=len(works) if keywords else None,
     )
 
-    save_cache(result, cpath)
+    if not keywords:
+        save_cache(result, cpath)
     return result
 
 
@@ -258,6 +232,9 @@ def render_human(result: TopicScanResult, top_n: int) -> str:
         for kw, count in result.keyword_hits.items():
             status = "found" if count > 0 else "NOT FOUND"
             lines.append(f"    {kw:<30s}  {count:>5}  ({status})")
+        if (result.keyword_works_read or 0) < result.total_works:
+            lines.append(f"    (checked the newest {result.keyword_works_read:,} works; "
+                         "use fewer --years to cover a window completely)")
 
     return "\n".join(lines)
 
@@ -273,15 +250,17 @@ def render_json(result: TopicScanResult, top_n: int) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Scan a journal's recent publication topics for trend shifts.",
+        description="Count a journal's recent works by OpenAlex topic; check for keywords.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=__doc__,
     )
 
     group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--journal", help="File name, abbreviation or title of the entry")
     group.add_argument("--issn", help="Journal ISSN (e.g. 0959-3543)")
     group.add_argument("--openalex-id", help="OpenAlex source ID (e.g. S12345678)")
 
+    parser.add_argument("--journals-root", type=Path, default=common.JOURNALS_ROOT)
     parser.add_argument("--years", type=int, default=DEFAULT_YEARS)
     parser.add_argument(
         "--top-n",
@@ -303,14 +282,17 @@ def main() -> int:
     keywords = [k.strip() for k in (args.keywords or "").split(",") if k.strip()]
 
     try:
+        issn = args.issn
+        if args.journal:
+            issn = common.entry_issn(common.find_entry(args.journal, args.journals_root))
         result = scan(
-            issn=args.issn,
+            issn=issn,
             openalex_id=args.openalex_id,
             years=args.years,
             keywords=keywords,
             refresh=args.refresh,
         )
-    except Exception as exc:
+    except (RuntimeError, ValueError) as exc:
         msg = f"Scan failed: {exc}"
         if args.json:
             print(json.dumps({"error": msg}))

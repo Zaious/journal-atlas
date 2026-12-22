@@ -88,7 +88,9 @@ export default function Privacy() {
               ? ` (${limits.per_client_hourly_limit} an hour and ${limits.per_client_daily_limit} a day each, ${limits.global_daily_limit} a day in total)`
               : ""}
             . The address is held in the process&apos;s memory only and disappears when
-            the process restarts. The status page shows totals, never addresses.
+            the process restarts. For the daily total alone, the minute of each request, with no
+            address, is kept in a file on the server for one day. The status page shows totals,
+            never addresses.
           </li>
           <li>
             It also keeps anonymous daily totals so the maintainer can tell whether

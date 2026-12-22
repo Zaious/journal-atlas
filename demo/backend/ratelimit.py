@@ -20,20 +20,24 @@ Three controls, deliberately layered, because each one fails differently:
    knowledge base is public and the skill runs locally, so a user who hits it
    has somewhere to go.
 
-Deliberately in-memory: the demo's design property is that it persists nothing
-between requests, and adding a datastore purely to count requests would trade
-that away. The cost is real and is documented in `demo/README.md` — counters
-reset when the process restarts, and each worker holds its own, so the true
-ceiling is `GLOBAL_DAILY_LIMIT x workers`. Run one worker, or move the counter
-to Redis, if that matters.
+The per-client counts are in memory only, because their keys are addresses and
+no address is ever written down; they reset when the process restarts. The
+global count is what bounds the bill, so it survives a restart: the minute of
+each counted request, and nothing else about it, is kept in a small file beside
+usage.json (`default_path`). Before 2026-12-22 it was in memory too, and a day
+with eleven deploys had eleven daily budgets. Each worker still holds its own
+count, so run one worker.
 """
 
 from __future__ import annotations
 
+import json
+import math
 import os
 import threading
 import time
 from collections import deque
+from pathlib import Path
 
 HOUR = 3600
 DAY = 86400
@@ -49,6 +53,31 @@ def _int_env(name: str, default: int) -> int:
         return default
 
 
+class Refusal(str):
+    """The sentence a refused visitor reads, with what a page needs to say the
+    same in its own words: `code` (rate_hour, rate_day, global_day) and the
+    minutes until the next request can pass."""
+
+    code: str
+    retry_after_minutes: int
+
+    def __new__(cls, text: str, code: str, wait_seconds: float) -> "Refusal":
+        self = super().__new__(cls, text)
+        self.code = code
+        self.retry_after_minutes = max(1, math.ceil(wait_seconds / 60))
+        return self
+
+    def as_json(self) -> dict:
+        return {"message": str(self), "code": self.code, "retry_after_minutes": self.retry_after_minutes}
+
+
+def default_path() -> Path | None:
+    """`global_requests.json` beside usage.json, or None for memory only."""
+    import usage
+    path = usage.default_path()
+    return path.with_name("global_requests.json") if path else None
+
+
 class RateLimiter:
     """Sliding-window request counting, per client and globally.
 
@@ -62,6 +91,7 @@ class RateLimiter:
         per_hour: int | None = None,
         per_day: int | None = None,
         global_per_day: int | None = None,
+        path: Path | str | None = None,
     ) -> None:
         self.per_hour = per_hour if per_hour is not None else _int_env("RATE_LIMIT_PER_HOUR", 10)
         self.per_day = per_day if per_day is not None else _int_env("RATE_LIMIT_PER_DAY", 30)
@@ -72,12 +102,40 @@ class RateLimiter:
         self._clients: dict[str, deque[float]] = {}
         self._global: deque[float] = deque()
         self._lock = threading.Lock()
+        self._path = Path(path) if path else None
+        self._load()
+
+    def _load(self) -> None:
+        if not self._path:
+            return
+        try:
+            minutes = json.loads(self._path.read_text(encoding="utf-8"))["minutes"]
+        except (OSError, ValueError, KeyError, TypeError):
+            # Missing or damaged: start from zero rather than not at all.
+            return
+        now = time.time()
+        if isinstance(minutes, list):
+            self._global.extend(sorted(m * 60.0 for m in minutes
+                                       if type(m) is int and now - DAY < m * 60 <= now))
+
+    def _save(self) -> None:
+        """Called with the lock held. Whole minutes only: enough for a daily
+        count, and no finer record of when anyone was here."""
+        if not self._path:
+            return
+        try:
+            self._path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = self._path.with_suffix(".tmp")
+            tmp.write_text(json.dumps({"minutes": [int(s // 60) for s in self._global]}), encoding="utf-8")
+            os.replace(tmp, self._path)
+        except OSError:
+            pass  # the count in memory still holds; the next request tries again
 
     def _prune(self, stamps: deque[float], now: float, window: int) -> None:
         while stamps and stamps[0] <= now - window:
             stamps.popleft()
 
-    def check(self, client_key: str, now: float | None = None) -> str | None:
+    def check(self, client_key: str, now: float | None = None) -> Refusal | None:
         """Record a request and return None, or a message explaining the refusal.
 
         Nothing is recorded when the request is refused: a client that keeps
@@ -88,34 +146,35 @@ class RateLimiter:
         with self._lock:
             self._prune(self._global, now, DAY)
             if self.global_per_day and len(self._global) >= self.global_per_day:
-                return (
+                return Refusal(
                     "This demo has used up its daily budget of "
                     f"{self.global_per_day} requests. It runs on one person's API key. "
                     "The knowledge base and the skill are open source and run locally "
-                    "with no such limit — see the repository README."
-                )
+                    "with no such limit — see the repository README.",
+                    "global_day", self._global[-self.global_per_day] + DAY - now)
 
             stamps = self._clients.setdefault(client_key, deque())
             self._prune(stamps, now, DAY)
 
             if self.per_day and len(stamps) >= self.per_day:
-                return (
+                return Refusal(
                     f"Daily limit reached ({self.per_day} requests). "
-                    "Install the skill to run this locally without limits."
-                )
+                    "Install the skill to run this locally without limits.",
+                    "rate_day", stamps[-self.per_day] + DAY - now)
 
             recent = sum(1 for s in stamps if s > now - HOUR)
             if self.per_hour and recent >= self.per_hour:
                 oldest_in_hour = next(s for s in stamps if s > now - HOUR)
                 wait_min = max(1, int((oldest_in_hour + HOUR - now) / 60) + 1)
-                return (
+                return Refusal(
                     f"Hourly limit reached ({self.per_hour} requests). "
                     f"Try again in about {wait_min} minutes, or install the skill "
-                    "to run this locally without limits."
-                )
+                    "to run this locally without limits.",
+                    "rate_hour", wait_min * 60)
 
             stamps.append(now)
             self._global.append(now)
+            self._save()
             # Bound memory: without this, one request per unique IP is a slow
             # leak for as long as the process lives.
             if len(self._clients) > 10_000:

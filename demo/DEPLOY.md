@@ -13,8 +13,8 @@ api.journal-atlas.chroniclecore.com  → FastAPI backend (your own host, proxied
 ```
 
 The split is forced rather than chosen: Cloudflare Pages and Workers cannot run
-this backend. It is FastAPI with long-lived SSE streams and the `google-genai`
-SDK, and it reads the 399-entry corpus off disk at request time. It needs a
+this backend. It is FastAPI with long-lived SSE streams and a provider SDK, and
+it parses the whole corpus once at start and keeps it in memory. It needs a
 normal Python process.
 
 Serving both from one hostname would mean a Worker or Pages Function proxying
@@ -25,18 +25,21 @@ instead of a wildcard.
 ## Backend
 
 Any host that runs a long-lived Python process works: your own VPS behind
-Caddy or nginx, Fly.io, Render, Railway. It needs roughly 512 MB and no
-persistent disk — the corpus ships in the repo and nothing is written at
-runtime.
+Caddy or nginx, Fly.io, Render, Railway. It needs roughly 512 MB. The corpus
+ships in the repo. A persistent directory is optional and worth having: set
+`USAGE_FILE` to a path in it, and the daily totals, the global request count and
+the model's last success and failure survive a restart; contributions are only
+accepted with it (see [DEPLOY_OUTPOST.md](DEPLOY_OUTPOST.md#contributions-queue-apicontribute)).
 
 ```sh
 python -m venv .venv && .venv/bin/pip install -r demo/backend/requirements.txt
 .venv/bin/python demo/backend/build_topic_vocabulary.py
+.venv/bin/python demo/backend/build_method_vocabulary.py
 .venv/bin/python -m uvicorn main:app --app-dir demo/backend --host 127.0.0.1 --port 8000 --workers 1
 ```
 
-**One worker, deliberately.** The rate-limit counters are in-memory and
-per-process, so N workers means the global daily cap is really N × the
+**One worker, deliberately.** The rate-limit counters are kept per
+process, so N workers means the global daily cap is really N × the
 configured number. One worker handles this load easily — the only slow part of a
 request is waiting on the model, which is `await`ed and does not block the loop.
 If you ever need more, move the counters to Redis first.

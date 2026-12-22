@@ -2,7 +2,7 @@
 
 > 🌐 **Languages**: English | [繁體中文](zh-Hant/README.md)
 
-Real(istic) walkthroughs of Journal Atlas in action — full session transcripts showing how an AI agent reasons over the journal knowledge base to produce submission strategy.
+Walkthroughs of Journal Atlas in action, from real sessions or with an invented paper (each case says which), showing how an AI agent reasons over the journal knowledge base to produce submission strategy.
 
 These aren't abstract feature lists. They are end-to-end demonstrations of what the skill actually does when an author describes their paper and asks for help.
 
@@ -22,7 +22,7 @@ For first-time contributors, these are also the clearest way to see what a "good
 
 | Case | Field | Methodology | Paper attributes | Highlights |
 |------|-------|-------------|------------------|------------|
-| [Self-state Dynamics in Altered-State Autoethnography](self-state-altered-states-autoethnography.md) | Psychology | Autoethnography (single-author, no IRB) | 12K words, $0 APC, AI-assisted (disclosed), sensitive topic | Hybrid OA reasoning, Sage zero-embargo loophole, rejection-recovery pivot (Trojan-horse framing), comparison verdict |
+| [An Interview Study of a Scheduling App](nurses-scheduling-app-interviews.md) | HCI | Qualitative interviews | 7,000 words, $0 APC, ethics approval | What a zero budget removes, immediate open access, a rejection without a recorded fallback chain, a field that is not covered |
 
 *(more cases as the community contributes)*
 
@@ -46,4 +46,4 @@ Single-question demos (e.g. "give me one journal recommendation") are less usefu
 
 `E2E_TEST_GUIDE.md` (kept in the maintainer's workspace, not committed, so this is deliberately not a link) defines the six scenarios that every release should pass. Each case study here is anchored to one or more of those scenarios so reviewers can verify the skill's behavior hasn't regressed.
 
-The first use case (Self-state Dynamics) covers all six scenarios end-to-end.
+The first use case covers five of the six; it does not show how the skill starts on its own.

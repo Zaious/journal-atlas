@@ -14,8 +14,8 @@ explicitly rather than leaving them to whoever writes the unit file:
     silently multiplied. One worker is also sufficient: the slow part of a
     request is waiting on the model, which is awaited and does not block the
     event loop.
-  * **No --reload.** Reload watches the filesystem, and this app reads 399
-    corpus files per request.
+  * **No --reload.** Reload watches the filesystem, and every restart parses
+    the whole corpus again.
 
 For local development use `uvicorn main:app --reload` directly instead.
 """

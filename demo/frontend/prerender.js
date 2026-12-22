@@ -184,10 +184,10 @@ if (staticTemplate.includes("<script")) {
   console.error("prerender: the entry-page template still has a <script> tag");
   process.exit(1);
 }
-const writePage = async (page, body) => {
+const writePage = async (page, body, script = "") => {
   const file = outFile(page);
   await mkdir(dirname(file), { recursive: true });
-  await writeFile(file, staticTemplate.replace(SEO_MARKER, headTags(page)).replace(EMPTY_ROOT, `<div id="root">${emailOff(body)}</div>`));
+  await writeFile(file, staticTemplate.replace("</head>", `${script}</head>`).replace(SEO_MARKER, headTags(page)).replace(EMPTY_ROOT, `<div id="root">${emailOff(body)}</div>`));
 };
 
 // ---------- editorial boards ----------
@@ -253,7 +253,8 @@ for (const lang of LANGS) {
 console.log(`prerender: ${withBoard} entry pages with an editorial board; the cross-board page lists ${boards.multi.length} people`);
 const newest = [...dates.values()].sort().at(-1) ?? null;
 const index = indexPage(newest);
-await writePage(index, renderIndexPage(index, entries));
+// The one static page with a script: a filter over the list it already holds.
+await writePage(index, renderIndexPage(index, entries), '<script src="/journals-filter.js" defer></script>');
 generated.unshift(index);
 await writeFile(
   join(ROOT, "dist-ssr", "generated-pages.json"),

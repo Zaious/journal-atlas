@@ -12,20 +12,21 @@ on:
     - cron: '0 3 1 * *'   # 03:00 UTC on the 1st of each month
   workflow_dispatch:       # and on demand
 
-permissions:
-  contents: write
-  pull-requests: write
-  actions: write   # to dispatch CI on the PR branch, see the last step
+permissions: {}
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write   # to dispatch CI on the PR branch, see the last step
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.11'
 
@@ -35,10 +36,9 @@ jobs:
       - name: Refresh metrics from OpenAlex
         working-directory: skills/journal-atlas
         env:
-          # Polite-pool access: higher rate limit, and OpenAlex asks for a
-          # contact address. Set this as a repo secret; the run still works
-          # without it, just slower and more rate-limit prone.
-          OPENALEX_EMAIL: ${{ secrets.OPENALEX_EMAIL }}
+          # Optional: a free OpenAlex key, stored as a repo secret, gives a
+          # larger daily allowance. The run also works without it.
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/update_metrics.py --apply --held-report "$RUNNER_TEMP/held.md"
 
       - name: Show the values held back
@@ -52,7 +52,7 @@ jobs:
 
       - name: Open a PR if anything changed
         id: cpr
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           branch: chore/monthly-metrics-refresh
           delete-branch: true
@@ -63,7 +63,9 @@ jobs:
 
             Refreshes h-index, 2-year mean citedness, i10-index and works
             count from OpenAlex. Schema validation and the content linter
-            both passed on the result.
+            both passed on the result. Each changed entry gets the date in its
+            `Metrics refreshed` line; `Last verified` stays as it was, because
+            nobody checked the rest of the entry.
 
             Worth a skim rather than a blind merge: a metric that moved a
             lot usually means either a genuine shift or an OpenAlex source

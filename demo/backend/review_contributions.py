@@ -18,8 +18,12 @@ Nothing here writes into the knowledge base. Accepting a submission only
 records the maintainer's decision; the entry is changed by an ordinary commit
 to the public repository, and that commit is the record.
 
-Retention (docs/status/SITE_SPEC.md, decision 14): rejected submissions are
-deleted within 90 days of the verdict (`purge`); accepted ones are kept until
+Retention (docs/status/SITE_SPEC.md, decision 14): the site promises that a
+rejected submission is deleted within 90 days of the verdict. `purge` deletes
+what is PURGE_AFTER_DAYS old, and has to run every day (demo/DEPLOY_OUTPOST.md):
+the difference is what a stopped cron job may cost before the promise is broken.
+Until 2026-12-22 the job was monthly and deleted only what was already past 90
+days, so a submission could stay for 120. Accepted ones are kept until
 written into the repository (`written`), then deleted. Deleting leaves a
 content-free line (id, verdict, dates) only while the original line still sits
 in today's pending file, which the server may be appending to; a run on a later
@@ -40,7 +44,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import contribute  # noqa: E402
 
-RETAIN_REJECTED_DAYS = 90
+PROMISED_DAYS = 90      # what the privacy page says
+PURGE_AFTER_DAYS = 75   # what a daily run deletes, with two weeks to spare
 
 
 def _stamp(now: float) -> str:
@@ -201,12 +206,12 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.cmd == "purge":
-        cutoff = _stamp(now - RETAIN_REJECTED_DAYS * 86400)
+        cutoff = _stamp(now - PURGE_AFTER_DAYS * 86400)
         old = {r["id"] for recs in _reviewed(root).values() for r in recs
-               if r.get("verdict") == "rejected" and "message" in r and str(r.get("reviewed") or "") < cutoff}
+               if r.get("verdict") == "rejected" and "message" in r and str(r.get("reviewed") or "") <= cutoff}
         n = _delete(root, old, now)
         compact(root, now)
-        print(f"purged {n} rejected submission(s) older than {RETAIN_REJECTED_DAYS} days")
+        print(f"purged {n} rejected submission(s) reviewed {PURGE_AFTER_DAYS} or more days ago")
         return 0
     return 2
 

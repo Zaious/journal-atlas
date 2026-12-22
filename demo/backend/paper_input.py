@@ -1,0 +1,364 @@
+"""What the extraction model is asked for, and what is made of its answer.
+
+One normaliser reads every field. A model answers "8,000", "false", "urgent" or
+["none"] where a number, a boolean, a fixed word or an empty list was meant;
+until 2026-12-22 some of those broke the search and others were quietly ignored
+or read as their opposite. Here an answer is either understood or dropped, and
+a dropped one is an unstated one: the reader is told that the constraint was not
+applied. The log names the field that was dropped, never its content, because
+the content is the visitor's text.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import fit_score
+import money
+import providers
+
+# fit_score.score_methodology() matches a paper's method against the row names
+# of a journal's method table. Built by build_method_vocabulary.py; re-run that
+# script whenever references/journals/**/*.md changes.
+METHOD_VOCABULARY_PATH = Path(__file__).resolve().parent / "method_vocabulary.json"
+try:
+    METHOD_VOCABULARY: list[str] = json.loads(METHOD_VOCABULARY_PATH.read_text(encoding="utf-8"))
+except FileNotFoundError:
+    METHOD_VOCABULARY = []
+    print(f"warning: {METHOD_VOCABULARY_PATH} missing — run build_method_vocabulary.py; "
+          "method names will be free text and often match no journal", file=sys.stderr)
+
+PAPER_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "topics": {"type": "array", "items": {"type": "string"}, "description": "3-6 topic strings; prefer exact matches from the provided vocabulary, verbatim"},
+        "methodology": {"type": ["string", "null"], "description": "The paper's main method, copied verbatim from the provided list of method names. Your own words only if nothing on the list fits; null if the text gives no method."},
+        "methodology_as_written": {"type": ["string", "null"], "description": "The method in the author's own words, a short phrase from the text. null if the text gives none."},
+        "word_count": {"type": ["integer", "null"], "description": "Length in words. For a Chinese manuscript whose length is given in characters (字), use character_count instead."},
+        "character_count": {"type": ["integer", "null"], "description": "Length in Chinese characters (字), ONLY when the text gives the length of a Chinese manuscript that way (\"2萬字\" is 20000). Never convert between words and characters. null otherwise."},
+        "budget_amount": {"type": ["number", "null"], "description": "The most the author can pay in publication fees, as the number in the text. Do NOT convert it to another currency. Use null when the text does not say — null means 'not stated' and leaves the constraint unapplied, whereas 0 means 'explicitly cannot pay anything' and eliminates every journal with a fee."},
+        "budget_currency": {"type": ["string", "null"], "description": "Three-letter ISO code of the currency budget_amount is in, e.g. USD, EUR, GBP, TWD (\"NT$\"). A bare \"$\" or \"dollars\" without a country is USD. null if the text gives an amount but the currency is unclear, or gives no amount."},
+        "oa_required": {"type": "boolean", "description": "true only if the author explicitly needs immediate open access"},
+        "ai_usage": {"type": "string", "enum": ["none", "editing", "drafting", "unstated"], "description": "How AI was used in writing the paper: \"editing\" if AI only polished the authors' own wording (grammar, style, translation of their text), \"drafting\" if it wrote text, \"none\" ONLY if the author says that no AI was used, \"unstated\" otherwise. A paper ABOUT AI says nothing about this."},
+        "sensitive_content": {"type": "array", "items": {"type": "string"}, "description": "any sensitive topics the paper covers, empty if none"},
+        "irb": {"type": ["boolean", "null"], "description": "true if ethics approval was obtained, false ONLY if the text explicitly says there is none, null when the text is silent or the question does not arise (e.g. a purely theoretical paper). false eliminates every journal with a hard IRB requirement, so do not infer it from silence."},
+        "preprint_intent": {"type": "boolean", "description": "true only if the text says that the paper is already posted as a preprint, or will be"},
+        "timeline_priority": {"type": "string", "enum": ["fast", "normal", "flexible"], "description": "\"fast\" if the text says the author needs a quick decision, \"flexible\" if it says time does not matter, otherwise \"normal\""},
+        "manuscript_languages": {"type": ["array", "null"], "items": {"type": "string"}, "description": "English names of the languages the author will submit the manuscript in, ONLY when the text says so (e.g. \"the paper is in Chinese\", \"I can write in English or French\"); list every one it names. null when the text does not state it. The language the description itself is written in is NOT a statement: do not infer it from that."},
+        "multilingual_venues": {"type": ["string", "null"], "description": "What the author wants done with journals that accept English AND other languages, ONLY when the text says so: \"exclude\" if it rules them out, \"last\" if it wants them after the rest, \"include\" if it says they are fine. null when the text is silent."},
+        "venue_type": {"type": ["string", "null"], "description": "Which venue types the author will submit to, but ONLY when the text says so: \"journals\" if it rules conferences out (e.g. \"journals only\"), \"conferences\" if it rules journals out, \"either\" if it says both are fine. null when the text is silent. null leaves the constraint unapplied and the interface asks once; do not infer a preference from the subject matter."},
+        "fields": {"type": "array", "items": {"type": "string"}, "description": "Which curated directories to search. Journals: psychology, hci, philosophy, education, ai-society (AI and technology studies, philosophy and sociology of technology), economics, management (organization studies and management), library-science (library and information science, digital libraries, scientometrics), communication (communication and media studies), sociology, anthropology, political-science, linguistics, game-studies (video-game and games research), cognitive-science, biology, medical, physics, multidisciplinary, qualitative-methods. Conferences (include these whenever conference proceedings are a plausible venue, which for HCI/ML/NLP work they usually are): conferences/hci, conferences/ml, conferences/nlp, conferences/data-mining. Prefer listing several over guessing one, and leave empty to search everything — a directory you omit is never seen by the user."},
+    },
+    "required": ["topics", "methodology", "sensitive_content", "fields", "timeline_priority", "oa_required", "ai_usage", "preprint_intent"],
+    "additionalProperties": False,
+}
+
+
+# ---------- One value at a time ----------
+#
+# Each reader returns the value, None for "nothing was said", or UNREADABLE for
+# an answer that says something this module cannot use.
+
+UNREADABLE = object()
+
+_NOTHING = {"", "null", "none", "n/a", "na", "nil", "unknown", "not stated", "not specified",
+            "unspecified", "not given", "not mentioned", "undefined", "-", "\u2014", "無", "沒有"}
+
+
+def unquote(value):
+    """The extracted value without quotation marks around its strings. The
+    field descriptions quote their choices, and the model often copies the
+    marks: it answered '"exclude"' where 'exclude' was meant, which every
+    comparison then rejected as unreadable (2026-12-22)."""
+    if isinstance(value, dict):
+        return {k: unquote(v) for k, v in value.items()}
+    if isinstance(value, list):
+        return [unquote(v) for v in value]
+    if isinstance(value, str):
+        return value.strip().strip("\"'\u201c\u201d").strip()
+    return value
+
+
+def _nothing(value) -> bool:
+    return value is None or (isinstance(value, str) and value.strip().lower() in _NOTHING) or value == []
+
+
+def read_number(value):
+    """8000, "8,000", "about 8,000 words", "8k", "2萬字". Two different figures
+    ("6,000 to 8,000") are not one answer, so they are unreadable."""
+    if _nothing(value):
+        return None
+    if isinstance(value, bool):
+        return UNREADABLE
+    if isinstance(value, (int, float)):
+        return value if 0 <= value < 1e12 else UNREADABLE  # NaN fails both
+    if not isinstance(value, str):
+        return UNREADABLE
+    found = re.findall(r"(-?)(\d[\d,]*(?:\.\d+)?)\s*(k\b|thousand\b|[萬万千])?", value, re.I)
+    if len(found) != 1 or found[0][0]:
+        return UNREADABLE
+    number = float(found[0][1].replace(",", ""))
+    unit = found[0][2].lower()
+    return number * (10_000 if unit in ("萬", "万") else 1_000 if unit else 1)
+
+
+def read_length(value):
+    """A length in whole words or characters. Zero is not a length."""
+    number = read_number(value)
+    if number is None or number is UNREADABLE:
+        return number
+    return round(number) or UNREADABLE
+
+
+def read_bool(value):
+    if _nothing(value):
+        return None
+    if isinstance(value, bool):
+        return value
+    if isinstance(value, (int, float)) and value in (0, 1):
+        return bool(value)
+    if isinstance(value, str):
+        word = value.strip().lower().rstrip(".")
+        if word in ("true", "yes", "y", "1"):
+            return True
+        if word in ("false", "no", "n", "0"):
+            return False
+    return UNREADABLE
+
+
+def read_text(value):
+    if isinstance(value, list) and len(value) == 1:
+        value = value[0]
+    if _nothing(value):
+        return None
+    return value.strip() if isinstance(value, str) else UNREADABLE
+
+
+def read_list(value):
+    """A list of strings, its placeholders ("none", null) left out."""
+    if _nothing(value):
+        return None
+    if isinstance(value, str):
+        value = [value]
+    if not isinstance(value, list) or not all(v is None or isinstance(v, str) for v in value):
+        return UNREADABLE
+    return [v.strip() for v in value if not _nothing(v)] or None
+
+
+def read_languages(value):
+    if isinstance(value, str):
+        value = re.split(r"\s*(?:,|/|;|&|\band\b|\bor\b)\s*", value)
+    return read_list(value)
+
+
+_TIMELINE = {
+    "fast": "fast", "urgent": "fast", "quick": "fast", "quickly": "fast", "asap": "fast", "rapid": "fast",
+    "soon": "fast", "high": "fast", "short": "fast", "as soon as possible": "fast", "tight": "fast",
+    "normal": "normal", "standard": "normal", "medium": "normal", "average": "normal", "typical": "normal",
+    "flexible": "flexible", "slow": "flexible", "low": "flexible", "relaxed": "flexible", "no rush": "flexible",
+    "not urgent": "flexible", "no hurry": "flexible", "any": "flexible",
+}
+
+
+def read_timeline(value):
+    text = read_text(value)
+    if text is None or text is UNREADABLE:
+        return text
+    return _TIMELINE.get(text.lower().rstrip("."), UNREADABLE)
+
+
+# The words a model uses for a venue type. An answer naming both kinds, or
+# saying what it is not ("no conferences"), is read only when it is one of the
+# whole phrases here; anything else is unreadable, not a licence to guess which
+# way the author meant it.
+_VENUE_PHRASES = {
+    "either": "either", "both": "either", "any": "either", "all": "either", "no preference": "either",
+    "both are fine": "either", "either is fine": "either",
+    "journals and conferences": "either", "journals or conferences": "either",
+    "journal or conference": "either", "journal and conference": "either", "conferences and journals": "either",
+    "conferences or journals": "either", "journals, conferences": "either",
+    "no conferences": "journals", "not conferences": "journals", "no journals": "conferences",
+}
+_JOURNALS = re.compile(r"(?:only )?(?:academic |scholarly |peer-reviewed )?journals?(?: articles?| papers?| publications?| venues?)?(?: only)?")
+_CONFERENCES = re.compile(r"(?:only )?(?:academic )?(?:conferences?(?: proceedings?| papers?| publications?| venues?)?|proceedings?(?: papers?)?)(?: only)?")
+
+
+def read_venue_type(value):
+    text = read_text(value)
+    if text is None or text is UNREADABLE:
+        return text
+    text = text.lower().rstrip(".")
+    if _JOURNALS.fullmatch(text):
+        return "journals"
+    if _CONFERENCES.fullmatch(text):
+        return "conferences"
+    return _VENUE_PHRASES.get(text, UNREADABLE)
+
+
+def normalise_venue_type(raw) -> str | None:
+    value = read_venue_type(raw)
+    return None if value is UNREADABLE else value
+
+
+def read_multilingual(value):
+    text = read_text(value)
+    if text is None or text is UNREADABLE:
+        return text
+    return text.lower() if text.lower() in fit_score.MULTILINGUAL_CHOICES else UNREADABLE
+
+
+def read_ai_use(value):
+    """One of fit_score.AI_USES. A plain "yes" counts as drafting, as in
+    fit_score: the stricter reading is the one that warns."""
+    if isinstance(value, str):
+        word = value.strip().lower()
+        if word in fit_score.AI_USES:
+            return word
+        if word == "unstated":
+            return None
+    used = read_bool(value)
+    if used is None or used is UNREADABLE:
+        return used
+    return fit_score.AI_DRAFTING if used else fit_score.AI_NONE
+
+
+_READERS = {
+    "topics": read_list,
+    "methodology": read_text,
+    "methodology_as_written": read_text,
+    "word_count": read_length,
+    "character_count": read_length,
+    "budget_amount": read_number,
+    "budget_currency": read_text,
+    "oa_required": read_bool,
+    "ai_usage": read_ai_use,
+    "sensitive_content": read_list,
+    "irb": read_bool,
+    "preprint_intent": read_bool,
+    "timeline_priority": read_timeline,
+    "manuscript_languages": read_languages,
+    "multilingual_venues": read_multilingual,
+    "venue_type": read_venue_type,
+    "fields": read_list,
+}
+assert set(_READERS) == set(PAPER_SCHEMA["properties"])
+
+
+def normalise(raw: dict) -> dict:
+    """Every field of the schema, read or None. Names the unreadable ones in
+    the log, by field name only."""
+    raw = unquote(raw)
+    out, dropped = {}, []
+    for name, reader in _READERS.items():
+        value = reader(raw.get(name))
+        if value is UNREADABLE:
+            dropped.append(name)
+            value = None
+        out[name] = value
+    if dropped:
+        print(f"extraction: dropped unreadable field(s): {', '.join(dropped)}", file=sys.stderr)
+    return out
+
+
+# ---------- Method names ----------
+
+def match_method(text: str | None) -> str | None:
+    """The method as the journals' tables name it, or the text unchanged when
+    none of their names is in it. Works on the model's own phrase when it did
+    not choose from the list: "qualitative semi-structured interviews" holds
+    the name "interviews"."""
+    if not text:
+        return None
+    wanted = re.sub(r"\s+", " ", text.strip().lower())
+    if wanted in METHOD_VOCABULARY:
+        return wanted
+    # The list is ordered by how many journals a name reaches.
+    inside = next((name for name in METHOD_VOCABULARY
+                   if re.search(rf"(?<!\w){re.escape(name)}(?!\w)", wanted)), None)
+    if inside or any(wanted in name for name in METHOD_VOCABULARY):
+        return inside or wanted
+    return text
+
+
+# ---------- The whole answer ----------
+
+@dataclass
+class Reading:
+    """What was understood from the text: the Paper the scorer takes, and what
+    it has no field for. venue_type decides which venues may be recommended at
+    all, so it eliminates like a hard constraint, but fit_score.Paper is the
+    skill's schema and the demo does not get to widen it."""
+    paper: fit_score.Paper
+    venue_type: str | None = None
+    budget: dict | None = None              # money.read_budget()
+    method_as_written: str | None = None
+    stated: set[str] = field(default_factory=set)  # fields the text gave a value for
+
+    def applied(self) -> list[dict]:
+        """Every attribute read from the text that affects the result. `fields`
+        is not among them: it is shown, but the whole corpus is searched."""
+        p, out = self.paper, []
+
+        def add(key, value):
+            out.append({"key": key, "value": value})
+
+        if self.venue_type:
+            add("venue_type", self.venue_type)
+        if p.word_count is not None:
+            add("word_count", p.word_count)
+        if p.character_count is not None:
+            add("character_count", p.character_count)
+        if self.budget:
+            add("budget", self.budget)
+        if p.oa_required:
+            add("oa_required", True)
+        if "ai_usage" in self.stated:
+            add("ai_usage", p.ai_use)
+        if p.irb is not None:
+            add("irb", p.irb)
+        if p.preprint_intent:
+            add("preprint", True)
+        if "timeline_priority" in self.stated and p.timeline_priority != "normal":
+            add("timeline", p.timeline_priority)
+        if "manuscript_languages" in self.stated:
+            add("languages", p.manuscript_languages)
+        if "multilingual_venues" in self.stated:
+            add("multilingual_venues", p.multilingual_venues)
+        return out
+
+
+def read_answer(raw) -> Reading:
+    """The model's answer to PAPER_SCHEMA as a Reading."""
+    if not isinstance(raw, dict):
+        raise providers.ModelError("empty", "extraction did not return an object")
+    data = normalise(raw)
+    if data["budget_amount"] is None and "apc_budget" in raw:
+        # The field's name before budgets had a currency; it was US dollars.
+        old = read_number(unquote(raw["apc_budget"]))
+        if old is not None and old is not UNREADABLE:
+            data["budget_amount"], data["budget_currency"] = old, "USD"
+    budget = money.read_budget(data["budget_amount"], data["budget_currency"])
+    method = match_method(data["methodology"] or data["methodology_as_written"])
+    paper = fit_score.Paper.from_dict({
+        "topics": data["topics"] or [],
+        "methodology": method,
+        "word_count": data["word_count"],
+        "character_count": data["character_count"],
+        "apc_budget": budget["usd"] if budget else None,
+        "oa_required": bool(data["oa_required"]),
+        "ai_usage": data["ai_usage"] or fit_score.AI_NONE,
+        "sensitive_content": data["sensitive_content"] or [],
+        "irb": data["irb"],
+        "preprint_intent": bool(data["preprint_intent"]),
+        "timeline_priority": data["timeline_priority"] or "normal",
+        "fields": data["fields"] or [],
+        "manuscript_languages": data["manuscript_languages"],
+        "multilingual_venues": data["multilingual_venues"],
+    })
+    return Reading(paper, data["venue_type"], budget,
+                   data["methodology_as_written"] or data["methodology"],
+                   {k for k, v in data.items() if v is not None})

@@ -10,7 +10,7 @@ That is all this module records, and it is deliberately narrow:
 * For searches that reached a ranking: the field directory of the best match
   (``psychology``, ``philosophy`` ...), which is one of about a dozen values the
   corpus itself defines, never free text.
-* How many follow-up questions were asked.
+* How many follow-up questions were asked, and how many were refused by a limit.
 
 It never sees an address, a header, a user agent, or any part of what was
 pasted. The totals are written to one small JSON file (``usage.json`` next to
@@ -30,6 +30,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import threading
 import time
 from collections import Counter
@@ -74,6 +75,16 @@ def _valid_day(key: object) -> bool:
             and time.strptime(key, "%Y-%m-%d") is not None)
 
 
+def _closed_name(name: object) -> bool:
+    """A corpus directory name such as "psychology" or "conferences/data-mining"."""
+    return (isinstance(name, str) and len(name) <= _FIELD_MAX_LEN
+            and re.fullmatch(r"[a-z0-9]+(?:[-_/][a-z0-9]+)*", name) is not None)
+
+
+def _table(value: object) -> dict:
+    return value if isinstance(value, dict) else {}
+
+
 def _count(value: object) -> int:
     return value if isinstance(value, int) and not isinstance(value, bool) and value >= 0 else 0
 
@@ -100,20 +111,28 @@ class UsageCounter:
         since = raw.get("since")
         if isinstance(since, (int, float)) and 0 < since <= time.time():
             self._since = float(since)
-        for key, b in (raw.get("days") or {}).items():
+        for key, b in _table(raw.get("days")).items():
             try:
                 if not _valid_day(key) or not isinstance(b, dict):
                     continue
             except ValueError:
                 continue
-            outcomes = Counter({o: _count(b.get("outcomes", {}).get(o)) for o in OUTCOMES})
+            outcomes = Counter({o: _count(_table(b.get("outcomes")).get(o)) for o in OUTCOMES})
             fields = Counter()
-            for name, n in (b.get("top_field") or {}).items():
-                if isinstance(name, str) and len(name) <= _FIELD_MAX_LEN and name.replace("-", "").replace("_", "").isalnum():
+            for name, n in _table(b.get("top_field")).items():
+                if _closed_name(name):
                     fields[name] = _count(n)
             self._days[key] = {"outcomes": +outcomes, "top_field": +fields,
-                               "followups": _count(b.get("followups"))}
-        for old in sorted(self._days)[:-KEEP_DAYS]:
+                               "followups": _count(b.get("followups")),
+                               "followups_refused": _count(b.get("followups_refused"))}
+        self._prune(time.time())
+
+    def _prune(self, now: float) -> None:
+        """Drop every day more than KEEP_DAYS calendar days old, today included
+        in the count. By date: counting rows kept a quiet month's days for
+        much longer than the privacy page says."""
+        oldest = _day(now - (KEEP_DAYS - 1) * 86400)
+        for old in [d for d in self._days if d < oldest]:
             del self._days[old]
 
     def _save(self) -> None:
@@ -123,7 +142,8 @@ class UsageCounter:
         data = {
             "since": self._since,
             "days": {k: {"outcomes": dict(b["outcomes"]), "top_field": dict(b["top_field"]),
-                         "followups": b["followups"]} for k, b in self._days.items()},
+                         "followups": b["followups"],
+                         "followups_refused": b["followups_refused"]} for k, b in self._days.items()},
         }
         try:
             self._path.parent.mkdir(parents=True, exist_ok=True)
@@ -138,10 +158,10 @@ class UsageCounter:
         day = _day(now)
         bucket = self._days.get(day)
         if bucket is None:
-            bucket = {"outcomes": Counter(), "top_field": Counter(), "followups": 0}
+            bucket = {"outcomes": Counter(), "top_field": Counter(), "followups": 0,
+                      "followups_refused": 0}
             self._days[day] = bucket
-            for old in sorted(self._days)[:-KEEP_DAYS]:
-                del self._days[old]
+            self._prune(now)
         return bucket
 
     def record(self, outcome: str, top_field: str | None = None, now: float | None = None) -> None:
@@ -155,14 +175,17 @@ class UsageCounter:
                 bucket["top_field"][top_field] += 1
             self._save()
 
-    def record_followup(self, now: float | None = None) -> None:
+    def record_followup(self, now: float | None = None, refused: bool = False) -> None:
+        """One follow-up asked, or one turned away by a limit. The second is
+        not a search and not a follow-up either."""
         now = time.time() if now is None else now
         with self._lock:
-            self._bucket(now)["followups"] += 1
+            self._bucket(now)["followups_refused" if refused else "followups"] += 1
             self._save()
 
-    def snapshot(self, days: int = 14) -> dict:
+    def snapshot(self, days: int = 14, now: float | None = None) -> dict:
         with self._lock:
+            self._prune(time.time() if now is None else now)
             keys = sorted(self._days)[-days:]
             rows = []
             for key in keys:
@@ -173,6 +196,7 @@ class UsageCounter:
                     "outcomes": {o: b["outcomes"].get(o, 0) for o in OUTCOMES},
                     "top_field": dict(b["top_field"].most_common()),
                     "followups": b["followups"],
+                    "followups_refused": b["followups_refused"],
                 })
             return {
                 "days": rows,

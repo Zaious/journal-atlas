@@ -1,7 +1,7 @@
 ---
 name: Request Template Change
 about: Suggest adding, removing, or modifying a field in the journal template
-labels: schema
+labels: enhancement
 ---
 
 ## Proposed change

@@ -1,148 +1,142 @@
 # Skills 與 Slash Commands
 
-> 2026-12-18 自 [README](../../README.zh-Hant.md) 移來；除標題層級與相對連結外，內文未改。
+Plugin 有兩個 skill，以及八個通往它們的命令。不用命令、直接用平常的話問也可以。
 
 ## Skills 總覽
 
-Plugin 包含**兩個 skill**，各自處理不同工作流：
+### `journal-atlas`：顧問（Advisor）
 
-### `journal-atlas` —— 顧問（Advisor）
+有論文、需要做決定時用：推薦、比較、拒稿後的下一步、條件篩選、找相似期刊。
 
-當你**有一篇論文、需要決策**時使用：推薦、比較、拒稿應對、結構化查詢、橫向探索。
+它會
+- 套用硬性條件：出版狀態、語言、字數上限、費用預算、OA 需求、AI 政策、倫理審查
+- 用 `scripts/fit_score.py` 依六個維度排序剩下的刊物，並說明每個分數有多少建立在資料上
+- 把最佳候選的條目整篇讀完並引用
+- 用同樣的條件檢查推薦刊物的後備選項
+- 說明每個說法的來源；條目沒寫的就留作未知
 
-**能力**：
-- 讀取期刊知識庫
-- 套用硬性條件（字數、APC 預算、AI 政策、IRB、OA 需求）
-- 依 6 個維度的軟性適配性排序候選
-- 走拒稿後備鏈條（Rejection Fallback Chain）
-- 推薦時附證據引用 + 分層可信度標記
+知識庫有 <!--n:total-->566<!--/n--> 篇條目，無法一次讀完，所以 skill 一定先排序或
+篩選。條目用 OpenAlex 的名稱記錄主題。你可以用一般的詞：skill 會把它們
+換成這些名稱，並告訴你用了哪些。
 
-**Entry-count-aware 設計**：從現在 <!--n:total-->566<!--/n--> entries 繼續擴張：
-- ≤20 entries：直接全讀
-- 21–50：`scripts/fit_score.py` 預排
-- 50+：強制預排，AI 只讀 top 10–15
-- 200+：先用 `scripts/query_journals.py` 領域篩選（399 已是預設路徑）
+**已停刊**或**不開放投稿**的刊物絕不推薦。有兩種會留在結果裡並附警告：
+**暫停收稿至某日**的刊物，以及**可能停擺**的刊物（找不到近期的期數，請先確認它收稿）。
 
-### `journal-atlas-contribute` —— 貢獻者（Contributor）
+### `journal-atlas-contribute`：貢獻者（Contributor）
 
-當你**有經驗想分享**時使用：驗證既有 entry、貢獻新期刊、生成可提交 PR 的 patch。
-
-**兩種模式**：
+有某本期刊的經驗想分享時用。不需要 GitHub 帳號。
 
 | 模式 | 何時用 | 流程 |
 |------|--------|-----|
-| **Mode B —— Validate & Augment**（預設）| 既有 entry 已存在 | AI 讀既有 entry，把宣稱逐條 quote 給你，捕捉你的確認 / 修正 / 補充，生成帶有 evidence-source 升級的 Markdown patch（例如 `(community estimate)` → `(personal experience 2024)`）。最有效率補上 Estimated entry 缺的第一手證據。 |
-| **Mode A —— Cold Contribute** | 沒有既有 entry | AI 用 OpenAlex 自動生成結構骨架，然後走 7 段結構化訪談填 Soft Metadata + Strategic Notes。 |
+| **Mode B：Validate & Augment**（建議） | 該刊已有條目 | AI 讀條目，逐條引述其中的說法，記下你確認、修正或補充的內容與年份，寫成 patch。 |
+| **Mode A：Cold Contribute** | 該刊沒有條目 | 你願意的話，AI 先從 OpenAlex 收集事實，再訪談你，寫成完整條目。 |
 
-**輸出強制持久化** —— patch 會寫到 `dist/contributed_<slug>.md` 或 `dist/patch_<slug>_<date>.md`，方便你後續開 PR。
+結果存成 `dist/patch_<slug>_<date>.md` 或 `dist/contributed_<slug>.md`。接著由你選擇
+怎麼送：直接從該 session 送出、用[表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)，
+或開 pull request。維護者決定之前，什麼都不會公開。
 
 ## Slash Commands
 
-所有命令都用 `ja-` 前綴避免 namespace 衝突。`$ARGUMENTS` passthrough 讓你能一行帶細節直接觸發。
+命令的全名以 plugin 名稱開頭，例如 `/journal-atlas:ja-recommend`。在選單裡輸入
+`/ja-` 就找得到。命令後面寫的內容會一併傳入。
+
+下面的範例只列提問，不列結果，因為結果會隨知識庫改變。
 
 ### Advisor commands（路由到 `journal-atlas` skill）
 
-#### `/ja-recommend`
+#### `/journal-atlas:ja-recommend`
 
-完整 6 步推薦工作流。若你沒提供論文屬性，AI 會主動問。
+完整的推薦流程。缺什麼會問：主題、方法、長度、語言、費用預算、OA 需求、AI 對文字做了什麼
+（沒有、潤飾或起草）、倫理審查、敏感內容。
 
-**範例**：
 ```
-/ja-recommend
-> 「12,000 字理論論文，主題是 embodied cognition。沒有 IRB。
->   APC 預算 $0。用 AI 輔助寫作（會揭露）。不要求 immediate OA。」
-```
-
-**你會拿到**：top 3 排序推薦，每家附「為什麼適合」evidence quotes、「要留意的風險」、「Key stats」、「Cost」（subscription / OA 兩條路徑）、「If rejected, try next」拒稿後備鏈，以及「考慮過但淘汰」的透明度表格。
-
-#### `/ja-compare`
-
-兩家以上指定期刊的 head-to-head 比較。
-
-**範例**：
-```
-/ja-compare
-> 「PCS vs RGP vs T&P —— 12K 理論論文，AI 揭露，要求 immediate OA，
->   $0 預算」
+/journal-atlas:ja-recommend 7,000 字的英文訪談研究，主題是護理師如何使用排班 app。
+已通過倫理審查。沒有費用預算，可以接受付費牆。AI 只改過文法。
 ```
 
-**你會拿到**：跨維度比較表（Topic / Methodology / AI 政策 / 字數 / APC / Embargo / Reviewer culture / Sensitive topics），每家有明確 verdict。
+**你會拿到**：排序清單，附引用的證據、風險、各路徑的費用、證據覆蓋率與後備刊物；
+以及考慮過但淘汰的刊物表，附理由。
 
-#### `/ja-fallback`
+#### `/journal-atlas:ja-compare`
 
-拒稿應對 —— 走特定期刊的 Rejection Fallback Chain。
+比較你指定的兩本以上期刊。
 
-**範例**：
 ```
-/ja-fallback
-> 「我被 PCS 拒稿了。reviewer 說 framing 不夠 phenomenological。
->   下一步該投哪？」
-```
-
-**你會拿到**：該期刊的官方 Fallback Chain，依你提供的拒稿理由 filter，再加一段針對下一個目標的「pivot strategy」（如何改寫論文）。
-
-#### `/ja-query`
-
-結構化布林過濾 —— 跑 `scripts/query_journals.py` 並呈現表格。
-
-**範例查詢**：
-```
-/ja-query → 「列出所有 Q1 心理學期刊，且沒有 AI 預許可制」
-/ja-query → 「列出 Sage 旗下零禁售期（zero embargo）的期刊」
-/ja-query → 「自我民族誌接受度 3/5 以上的期刊」
-/ja-query → 「依 h-index 排序，列前 10 名 HCI 期刊」
+/journal-atlas:ja-compare Behaviour & Information Technology 和 Interacting with Computers，
+同一篇論文，但必須立即開放取用
 ```
 
-**你會拿到**：符合條件的篩選表格，列出對應資料點。不走 AI 推理，純 deterministic filter，可擴展到上千 entries。
+**你會拿到**：依維度的表格（主題、方法、AI 政策、字數上限、費用、禁售期、審稿文化、
+敏感主題），每本期刊有一個結論。
 
-#### `/ja-similar`
+#### `/journal-atlas:ja-fallback`
 
-依演算法找跟目標最相似的期刊 —— 比人工策劃的 Rejection Fallback Chain 更廣。
+被拒之後投哪裡。
 
-**範例**：
 ```
-/ja-similar → 「跟 PCS 最像的期刊有哪些？」
-/ja-similar → 「列出跟 Qualitative Inquiry 最相近的 10 家」
-```
-
-**你會拿到**：依演算法排序的相似期刊，附**每維度貢獻分解**（topic Jaccard、methodology cosine、publisher match、OA model、h-index proximity、word-limit proximity、AI policy、embargo）。經常會浮現出人工 fallback chain 漏掉的橫向候選。
-
-#### `/ja-related`
-
-找出特定期刊近期跟你關鍵字最相關的論文 —— 適合寫 cover letter 時引用（「we engage with their recent X, Y, Z」）。
-
-**範例**：
-```
-/ja-related → 「PCS 近 5 年 embodied cognition 相關論文」
-/ja-related → 「QRP 近期 self-state autoethnography 論文，top 3」
+/journal-atlas:ja-fallback Teaching and Teacher Education 拒了我對教師閱讀習慣的問卷調查。
+審稿人認為樣本太小。9,000 字，沒有費用預算。
 ```
 
-**你會拿到**：排序好的論文清單（title、作者、年份、citation 數、DOI），依 keyword match + recency + citation 評分。Markdown 格式，可直接貼進 cover letter。
+**你會拿到**：該刊 Rejection Fallback Chain 裡的刊物，每一本都用你論文的條件檢查過，
+以及投下一本前該改什麼的建議。不是每篇條目都有後備鏈；沒有的話 skill 會直說，並改提
+相似期刊。
+
+#### `/journal-atlas:ja-query`
+
+由 `scripts/query_journals.py` 產生的篩選清單，AI 不加判斷。
+
+```
+/journal-atlas:ja-query 字數上限 10,000 以上的 Sage 期刊
+/journal-atlas:ja-query 訪談研究接受度 3/5 以上的期刊
+/journal-atlas:ja-query 收中文稿件的期刊
+/journal-atlas:ja-query HCI 期刊，依 h-index 排序
+```
+
+**你會拿到**：一張表。條目沒寫該項數值的刊物不會在表裡；回答會說有幾本只因為這個
+原因被略去。「HCI」指期刊；要研討會請直接說。多數條目沒有分區（quartile）、
+影響係數與接受率，所以「Q1 期刊」清單離完整很遠。
+
+#### `/journal-atlas:ja-similar`
+
+從條目計算出與某本期刊相似的期刊。
+
+```
+/journal-atlas:ja-similar 哪些期刊最像 Behaviour & Information Technology？列十本。
+```
+
+**你會拿到**：排序清單，附各維度的貢獻（主題、方法、出版商、OA 模式、h-index、字數上限、
+AI 政策、禁售期）。比較時不考慮你論文的條件。
+
+#### `/journal-atlas:ja-related`
+
+某本期刊裡符合你關鍵字的論文，用於 cover letter，或看該刊是否還在刊登你的主題。
+會透過網路讀 OpenAlex。不需要金鑰。
+
+```
+/journal-atlas:ja-related Journal of Medical Internet Research 近 5 年談護理師與
+排班（nurses、scheduling）的論文
+```
+
+**你會拿到**：排序的論文，附標題、作者、年份、引用數與 DOI；要貼上時可輸出 Markdown。
 
 ### Contributor commands（路由到 `journal-atlas-contribute` skill）
 
-#### `/ja-contribute`
+#### `/journal-atlas:ja-validate`
 
-Cold Contribute 模式 —— 從零提出一個新期刊條目。
+用你的經驗改進既有條目。**這是最有用的貢獻**：很少條目帶有第一手回報。
 
-**範例**：
 ```
-/ja-contribute
-> 「我想加入 Behavioral and Brain Sciences 的條目。我有在那發表過。」
+/journal-atlas:ja-validate 我去年投過 Teaching and Teacher Education。
 ```
 
-**流程**：AI 用 OpenAlex 自動生成骨架 → 走 7 個 Soft Metadata 子段的結構化訪談（Epistemological Leanings / Framing / Methodological Preferences / Voice & Style / Reviewer Pool / Sensitive Topics / Practical Concerns）+ Strategic Notes → 生成符合 TEMPLATE 規範的完整 entry → 寫入 `dist/contributed_<slug>.md` → 引導你開 PR。
+#### `/journal-atlas:ja-contribute`
 
-#### `/ja-validate`
+新增一本還沒有條目的期刊。
 
-Validate & Augment 模式 —— 用你的經驗升級既有 entry。
-
-**範例**：
 ```
-/ja-validate
-> 「我去年投過 PCS。我們 entry 對 Reviewer Pool 的描述準確嗎？」
+/journal-atlas:ja-contribute 我想替一本我發表過的期刊新增條目。
 ```
 
-**流程**：AI 讀 PCS entry → quote Reviewer Pool 的宣稱 → 請你確認 / 修正 / 補充 → 繼續走其他你有經驗的 Soft Metadata 段 → 生成 Markdown patch → 寫入 `dist/patch_pcs_2026-05-16.md` → 引導你開 PR。
-
-**這是推薦的貢獻路徑** —— 替 Estimated entry 補上第一手證據最有效率的方式。
+兩者都把結果存進 `dist/`，再提供三種送出方式。不想被訪談的話，直接用
+[表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)。

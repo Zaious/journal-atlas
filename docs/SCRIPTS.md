@@ -1,27 +1,94 @@
 # Automation Scripts
 
-> Moved here from the [README](../README.md) on 2026-12-18; the text is unchanged apart from heading levels and relative links.
+The scripts are in `skills/journal-atlas/scripts/`. They need Python 3.10 or
+newer and are MIT-licensed. They find the entries by themselves, so you can call
+them from any folder. The commands on this page are written for the root folder
+of a clone of the repository.
 
+## For choosing a venue
 
-13 scripts in `skills/journal-atlas/scripts/` plus 10 pipeline scripts in `scripts/spine/` — all Python 3.10+, MIT-licensed. Run from the skill root: `cd skills/journal-atlas && python scripts/<name>.py`.
+These need nothing but Python. Only `related_papers.py` and
+`topic_trend_scan.py` use the network.
 
-Everything in the main table is standard-library only. The `spine/` pipeline scripts need `pyalex` and network access, and are for corpus maintenance rather than day-to-day use.
-
-| Script | Purpose | Typical use |
+| Script | Purpose | Example arguments |
 |--------|---------|-------------|
-| `query_journals.py` | Structured boolean filter (publisher, OA model, h-index, quartile, AI policy, embargo, methodology, submission language, word limit or limit in Chinese characters) | `--field psychology --quartile Q1 --no-ai-permission-gate` |
-| `fit_score.py` | Weighted soft-fit scoring + hard constraint elimination. A topic gets full marks at a tenth of the venue's articles or at 500 articles; small tables stay near neutral. Venues matching at least one topic are listed first ([how it was set](status/TOPIC_SHARE_2026-12.md)) | `--topics "embodied cognition" --methodology theoretical --word-count 12000` |
-| `similar_journals.py` | 8-dimension weighted similarity to a target | `--target phenomenology-and-the-cognitive-sciences --top-n 5` |
-| `related_papers.py` | OpenAlex Works API search within a target journal | `--journal pcs --keywords "embodied cognition,self-state"` |
-| `import_openalex.py` | Generate a v1.3-conformant entry from OpenAlex | `--issn 1568-7759 --field psychology --dry-run` |
-| `validate_structure.py` | Schema validation; runs in CI on every PR | (run without arguments to validate everything) |
-| `bundle_for_upload.py` | Merge journal files for ChatGPT GPT (20-file limit) | `--out-dir dist/` |
-| `update_metrics.py` | Refresh OpenAlex metrics in existing entries; propose diffs | `--field psychology --apply` |
-| `topic_trend_scan.py` | Scan a journal's recent publication topics; keyword presence check | `--issn 0959-3543 --keywords "BDSM,autoethnography"` |
-| `query_spine.py` | Breadth query across all 166,821 spine journals, cross-referenced against the curated set | `--issn 0959-3543` / `--cas-zone 1,2 --uncurated-only` |
-| `lint_content.py` | Content-semantics checks beyond schema: uncited high scores, Sourced placeholders, missing `signal_quality`. Runs in CI against a frozen baseline | (run without arguments) |
-| `package_for_claude_ai.py` | Build the claude.ai chat-mode upload zip | `--out-dir dist/` |
+| `query_journals.py` | Filter by publisher, open-access model, fee, h-index, quartile, AI permission gate, embargo, accepted methods, submission language, word limit or limit in Chinese characters | `--field psychology --publisher Sage --min-word-limit 10000` |
+| `fit_score.py` | Rank venues for one paper: hard constraints first, then a weighted score. A topic gets full marks at a tenth of the venue's articles or at 500 articles; small tables stay near neutral. Venues that match at least one topic are listed first ([how it was set](status/TOPIC_SHARE_2026-12.md)) | `--topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --methodology "qualitative interviews" --word-count 7000` |
+| `similar_journals.py` | Venues similar to one venue, over eight dimensions | `--target behaviour-and-information-technology --top-n 5` |
+| `related_papers.py` | Papers in one venue that match your keywords, from OpenAlex | `--journal JMIR --keywords "nurses,scheduling"` |
+| `topic_trend_scan.py` | How many papers a venue published per OpenAlex topic; do given keywords occur? | `--issn 0144-929X --keywords "nurses"` |
 
-Corpus-maintenance pipelines under `scripts/spine/` (require `pyalex`): building the ISSN spine, enriching methodology evidence from OpenAlex counts, and `detect_defunct.py`, which screens for journals that have stopped publishing. That last one **reports rather than applies** — its first full run called 20 entries ceased and at least 6 turned out to be actively publishing, because OpenAlex indexes small, humanities and non-English venues poorly. Marking a live journal "ceased" is a false claim about a real organisation, so writing a banner requires a human-verified list.
+```bash
+python skills/journal-atlas/scripts/query_journals.py --publisher Sage --min-word-limit 10000
+python skills/journal-atlas/scripts/fit_score.py --topics "Mobile Health and mHealth Applications,Innovative Human-Technology Interaction" --word-count 7000 --apc-budget 0 --ai-usage editing
+python skills/journal-atlas/scripts/related_papers.py --journal JMIR --keywords "nurses,scheduling"
+```
 
-Full setup and example workflows in [scripts/README.md](../skills/journal-atlas/scripts/README.md).
+- **Topics**: ordinary words work. The entries use OpenAlex's topic names, and
+  `fit_score.py` prints how it read each word. If it warns that a topic matches no
+  venue, use one of the names it suggests or one from
+  `skills/journal-atlas/references/topic_words.json`.
+- **AI use**: `--ai-usage` takes `none` (the default), `editing` (AI only polished
+  the author's own wording) or `drafting` (AI wrote some of the text).
+- **Read what `fit_score.py` prints under each venue.** Hard blockers are not
+  scored. A fee note that names an agreement or a waiver means: check that you
+  are covered.
+- **Venues that are no longer published or not open to submissions** are
+  eliminated by `fit_score.py` and left out by the other two. To see them, add
+  `--include-ceased` to `query_journals.py`. A venue that is paused until a date,
+  or may be dormant, stays with a warning.
+- **Folders**: `hci` means journals only. Use `conferences` for all conferences
+  and `conferences/hci` for one area. The option is
+  `query_journals.py --field` and
+  `fit_score.py --fields`.
+- **Unknown values**: `query_journals.py` prints how many venues it left out only
+  because their entry does not state a value. They may fit.
+- **OpenAlex without a key**: the network scripts work without one, within a small
+  daily allowance that is shared by everyone on the same network. If
+  `OPENALEX_API_KEY` is set, they use it (free, from
+  [openalex.org/settings/api](https://openalex.org/settings/api)). They never
+  send an email address.
+
+## For taking the entries elsewhere
+
+| Script | Purpose | Example arguments |
+|--------|---------|-------------|
+| `package_for_claude_ai.py` | Build the zip for claude.ai's Skills upload | `--out-dir dist` |
+| `bundle_for_upload.py` | Pack all entries into at most 20 files for a ChatGPT project, with an index and a short text for the instructions field | `--out-dir dist/chatgpt` |
+
+The number of files ChatGPT accepts in a project depends on the plan. For the
+Free plan use `--max-files 5` with `bundle_for_upload.py`.
+
+## For maintaining the entries
+
+| Script | Purpose | Example arguments |
+|--------|---------|-------------|
+| `import_openalex.py` | Draft a new entry from OpenAlex. Needs `pyalex` and the network | `--issn 0144-929X --field hci --dry-run` |
+| `update_metrics.py` | Refresh h-index, 2-year citedness, i10-index and works count from OpenAlex; shows the changes unless told to write them. Dates the refresh in "Metrics refreshed" and never changes "Last verified". Needs `pyalex` and the network | `--field psychology --apply` |
+| `validate_structure.py` | Check that entries follow the template; fails when there is nothing to check. Runs in CI | (none: checks everything) |
+| `lint_content.py` | Checks beyond structure: high scores without a citation, placeholders in Sourced entries, missing `signal_quality`. Runs in CI against a known list | (none) |
+| `sync_counts.py` | Write the current numbers of entries into the documents | `--check` |
+| `check_docs.py` | Check the documentation: links, headings, counts, and that the English and Chinese versions match. `--expired-calls` lists calls for papers whose deadline has passed; `--monthly-report` adds old entries and dead links. Runs in CI | (none) |
+| `build_topic_words.py` | Rebuild `references/topic_words.json`, which turns ordinary words into topic names. Run it after adding entries. Needs the network, or a saved list of topics as its argument | (none) |
+| `query_spine.py` | Facts about journals beyond the entries. Needs a database that must be built first ([how](../skills/journal-atlas/scripts/spine/README.md)) | `--cas-zone 1,2 --uncurated-only` |
+
+```bash
+pip install -r skills/journal-atlas/scripts/requirements.txt
+python skills/journal-atlas/scripts/validate_structure.py
+```
+
+The website keeps its own list of method names. After changing entries, rebuild it
+as well:
+
+```bash
+python demo/backend/build_method_vocabulary.py
+```
+
+The scripts in `scripts/spine/` build that database and support maintenance; they
+need `pyalex`. One of them, `detect_defunct.py`, looks for journals that have
+stopped publishing. It **reports and does not change entries**: in its first full
+run at least 6 of the 20 titles it called ceased were still publishing, because
+OpenAlex covers small, humanities and non-English venues poorly. So a banner is
+written only after a separate check.
+
+More examples: [scripts/README.md](../skills/journal-atlas/scripts/README.md).

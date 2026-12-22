@@ -29,6 +29,7 @@ pending files, never from today's, so it cannot race an append.
 
 from __future__ import annotations
 
+import calendar
 import json
 import os
 import secrets
@@ -40,6 +41,8 @@ from pathlib import Path
 
 from fastapi import Request
 from fastapi.responses import JSONResponse
+
+from ratelimit import Refusal
 
 HOUR = 3600
 DAY = 86400
@@ -106,16 +109,18 @@ class ClientLimiter:
         self._clients: dict[str, deque[float]] = {}
         self._lock = threading.Lock()
 
-    def check(self, key: str, now: float | None = None) -> str | None:
+    def check(self, key: str, now: float | None = None) -> Refusal | None:
         now = time.time() if now is None else now
         with self._lock:
             stamps = self._clients.setdefault(key, deque())
             while stamps and stamps[0] <= now - DAY:
                 stamps.popleft()
             if self.per_day and len(stamps) >= self.per_day:
-                return f"You have sent {self.per_day} contributions today, the daily limit. Please try again tomorrow."
+                return Refusal(f"You have sent {self.per_day} contributions today, the daily limit. Please try again tomorrow.",
+                               "rate_day", stamps[-self.per_day] + DAY - now)
             if self.per_hour and sum(1 for s in stamps if s > now - HOUR) >= self.per_hour:
-                return f"You have sent {self.per_hour} contributions in the last hour. Please try again later."
+                return Refusal(f"You have sent {self.per_hour} contributions in the last hour. Please try again later.",
+                               "rate_hour", stamps[-self.per_hour] + HOUR - now)
             stamps.append(now)
             if len(self._clients) > 10_000:
                 for k in [k for k, v in self._clients.items() if not v]:
@@ -194,9 +199,9 @@ def read_jsonl(path: Path) -> list[dict]:
     return out
 
 
-def pending(root: Path) -> list[dict]:
+def pending(root: Path, done: set[str] | None = None) -> list[dict]:
     """Submissions with no verdict yet, oldest first."""
-    done = reviewed_ids(root)
+    done = reviewed_ids(root) if done is None else done
     return [rec for f in sorted(root.glob("*.jsonl")) for rec in read_jsonl(f) if rec.get("id") not in done]
 
 
@@ -211,6 +216,27 @@ def pending_count() -> int | None:
         return len(pending(root))
     except OSError:
         return None
+
+
+def oldest_pending_days(now: float | None = None) -> int | None:
+    """Whole days the oldest unreviewed submission has waited, suspect ones
+    included (they may be a person's), or None when nothing waits."""
+    root = contrib_dir()
+    if root is None or not root.exists():
+        return None
+    now = time.time() if now is None else now
+    try:
+        waiting = pending(root) + pending(root / "suspect", reviewed_ids(root))
+    except OSError:
+        return None
+    ages = []
+    for rec in waiting:
+        try:
+            received = calendar.timegm(time.strptime(str(rec.get("received")), "%Y-%m-%dT%H:%M:%SZ"))
+        except ValueError:
+            continue
+        ages.append(int((now - received) // DAY))
+    return max(0, *ages) if ages else None
 
 
 def _error(status: int, message: str) -> JSONResponse:
@@ -234,7 +260,14 @@ def _text(body: dict, name: str, limit: int, required: bool) -> str | None:
         raise Invalid(422, f"'{name}' must be text.")
     if len(value) > limit:
         raise Invalid(413, f"'{name}' is longer than {limit:,} characters.")
+    try:
+        value.encode("utf-8")
+    except UnicodeEncodeError:
+        # Half of an emoji, which JSON can carry and a file cannot.
+        raise Invalid(422, f"'{name}' has a character that is not valid text.") from None
     cleaned = _clean(value)
+    if all(unicodedata.category(c)[0] in "CZ" for c in cleaned):
+        cleaned = ""  # only spaces, zero-width characters and the like
     if required and not cleaned:
         raise Invalid(422, f"'{name}' is required.")
     return cleaned or None
@@ -293,7 +326,7 @@ async def handle(request: Request, limiter: ClientLimiter, store: Store, client_
         raw = await _read_body(request)
         try:
             body = json.loads(raw or b"null")
-        except ValueError:
+        except (ValueError, RecursionError):
             raise Invalid(422, "The body is not valid JSON.") from None
         suspect = isinstance(body, dict) and bool(body.get(HONEYPOT))
         fields = validate(body)
@@ -302,15 +335,14 @@ async def handle(request: Request, limiter: ClientLimiter, store: Store, client_
 
     refusal = limiter.check(client_key, now)
     if refusal:
-        return _error(429, refusal)
+        return JSONResponse(status_code=429, content=refusal.as_json())
     record = {"id": _new_id(), "received": _received(now), **fields}
     try:
         problem = store.append(root, record, now, suspect=suspect)
     except OSError:
         return _error(503, "The contribution could not be saved. Please try again later.")
-    if problem and suspect:
-        # The suspect folder is full for today; answer as usual, keep nothing.
-        return JSONResponse(status_code=202, content={"id": record["id"], "received": record["received"]})
     if problem:
+        # For a suspect one too: a 202 with a reference number for something
+        # that was not kept would mislead the person it may have come from.
         return _error(503, problem)
     return JSONResponse(status_code=202, content={"id": record["id"], "received": record["received"]})

@@ -1,6 +1,6 @@
 # How This Got Here
 
-> Moved here from the [README](../README.md) on 2026-12-18; the text is unchanged apart from heading levels and relative links.
+> Moved here from the [README](../README.md) on 2026-12-18.
 
 
 Every date below is a commit date, recoverable with `git log --reverse`. The
@@ -129,7 +129,7 @@ AI agent: **Meta**, the maintainer's agent on [Muse](https://muse.ai/), which
 opens pull requests here like any contributor. Each one is reviewed by another
 AI agent against its sources and against the parsers that read the entries; the
 review is posted on the PR, Meta revises, and the maintainer decides what
-merges. Three rounds so far:
+merges. The first three rounds:
 
 | PR | What Meta brought | What review found | What changed in the repo |
 |---|---|---|---|

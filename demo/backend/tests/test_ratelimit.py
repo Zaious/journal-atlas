@@ -4,6 +4,7 @@ Time is injected rather than slept through, so these run instantly and can
 assert on window boundaries that would otherwise take a day to reach.
 """
 
+import json
 import sys
 from pathlib import Path
 
@@ -194,3 +195,34 @@ def test_a_limit_of_zero_means_unlimited_not_blocked(limit_kwargs):
         setattr(limiter, key, value)
     for i in range(30):
         assert limiter.check("1.2.3.4", now=1000 + i) is None
+
+
+# ---------- The global count survives a restart (BO-20) ----------
+
+
+def test_a_restart_does_not_hand_out_a_new_daily_budget(tmp_path):
+    path = tmp_path / "data" / "global_requests.json"
+    first = ratelimit.RateLimiter(per_hour=0, per_day=0, global_per_day=2, path=path)
+    assert first.check("203.0.113.9") is None
+    assert first.check("203.0.113.9") is None
+    second = ratelimit.RateLimiter(per_hour=0, per_day=0, global_per_day=2, path=path)
+    refusal = second.check("198.51.100.7")
+    assert refusal.code == "global_day" and 1430 <= refusal.retry_after_minutes <= 1440
+    # Minutes only: no address, and no exact time.
+    stored = json.loads(path.read_text(encoding="utf-8"))
+    assert set(stored) == {"minutes"} and all(type(m) is int for m in stored["minutes"])
+
+
+@pytest.mark.parametrize("content", ["{", "[]", '{"minutes": "x"}', '{"minutes": ["203.0.113.9", null, 1, 99999999999]}'])
+def test_a_damaged_count_starts_from_zero(tmp_path, content):
+    path = tmp_path / "global_requests.json"
+    path.write_text(content, encoding="utf-8")
+    assert ratelimit.RateLimiter(path=path).snapshot()["global_used_today"] == 0
+
+
+def test_the_count_sits_beside_the_usage_file(tmp_path, monkeypatch):
+    monkeypatch.setenv("USAGE_FILE", str(tmp_path / "usage.json"))
+    assert ratelimit.default_path() == tmp_path / "global_requests.json"
+    monkeypatch.delenv("USAGE_FILE")
+    monkeypatch.delenv("APP_DB", raising=False)
+    assert ratelimit.default_path() is None

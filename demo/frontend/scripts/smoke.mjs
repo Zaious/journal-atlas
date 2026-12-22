@@ -174,6 +174,18 @@ try {
 check("API POST /api/contribute answers an invalid body with 422", contrib?.status === 422, contrib ? String(contrib.status) : "no response");
 check("API /api/health reports how many contributions wait (a number only)", typeof health?.contributions_pending === "number", health ? String(health.contributions_pending) : "no JSON");
 check("API /api/health names the provider and both models", Boolean(health?.provider && health?.extraction_model && health?.synthesis_model), health ? JSON.stringify({ provider: health.provider }) : "no JSON");
+// The language model. On 2026-12-22 nothing here noticed whether searches worked:
+// a used-up balance or a retired model left every other line green. The backend
+// checks once a day that both models exist (free, no search is sent) and records
+// when a visitor's request last worked and last failed.
+check("API has a key for its language model", health?.provider_ready === true, health ? `provider_ready ${health.provider_ready}` : "no JSON");
+const model = health?.model;
+const modelDetail = model ? JSON.stringify(model) : "no model block: this backend predates the check";
+if (model?.probe === "unknown") expected("the language models have been checked", "not checked yet: the backend has just started, or MODEL_PROBE is off");
+else check("the language models named in the settings exist and answer", model?.probe === "ok", modelDetail);
+const ago = (stamp) => (stamp ? (Date.now() - Date.parse(stamp)) / 3_600_000 : Infinity);
+const failing = ago(model?.last_failure) < 24 && ago(model?.last_failure) < ago(model?.last_success);
+check("no visitor's search failed at the language model in the last 24 hours without a later success", Boolean(model) && !failing, modelDetail);
 
 const failed = results.filter((x) => !x.ok);
 for (const x of results) {

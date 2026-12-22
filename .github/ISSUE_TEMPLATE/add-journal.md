@@ -1,8 +1,10 @@
 ---
 name: Add a Journal
 about: Request or propose adding a new journal to the knowledge base
-labels: new-journal
+labels: enhancement
 ---
+
+<!-- You can also send this without a GitHub account: https://journal-atlas.chroniclecore.com/contribute/ -->
 
 ## Journal Name
 
@@ -10,7 +12,12 @@ labels: new-journal
 
 ## Field
 
-<!-- Which directory should it go in? psychology / hci / qualitative-methods / cognitive-science / other -->
+<!-- Which directory should it go in?
+     ai-society / anthropology / biology / cognitive-science / communication /
+     economics / education / game-studies / hci / library-science / linguistics /
+     management / medical / multidisciplinary / philosophy / physics /
+     political-science / psychology / qualitative-methods / sociology /
+     conferences / none of these -->
 
 ## Why add it?
 

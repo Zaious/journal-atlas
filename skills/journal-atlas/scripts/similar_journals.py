@@ -3,9 +3,9 @@
 similar_journals.py — Find journals most similar to a given target.
 
 Useful when:
-  - "PCS rejected me — what's most like PCS?" (broader than the curated
+  - "Computers & Education rejected me — what's most like it?" (broader than the curated
     Rejection Fallback Chain)
-  - "I'm considering PCS but want to see comparable venues" (lateral discovery)
+  - "I'm considering it but want to see comparable venues" (lateral discovery)
   - "Show me journals topically and structurally close to Theory & Psychology"
 
 Similarity is computed across three signals:
@@ -14,12 +14,14 @@ Similarity is computed across three signals:
   3. Structural — same publisher, same OA model, h-index proximity, word-limit
                   proximity, AI policy alignment
 
+Venues that share at least one topic with the target always come first.
+
 The output is a ranked list with score breakdown so users can see WHY a
 journal is similar — not just that the model thinks so.
 
 Usage:
-    # Find journals like PCS
-    python scripts/similar_journals.py --target phenomenology-and-the-cognitive-sciences
+    # Find journals like Computers & Education
+    python scripts/similar_journals.py --target computers-and-education
 
     # Limit search to one field
     python scripts/similar_journals.py --target theory-and-psychology --field psychology
@@ -52,7 +54,7 @@ from pathlib import Path
 from typing import Any, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import fit_score  # noqa: E402 - the one reader of Submission Languages
+import fit_score  # noqa: E402 - the one reader of every entry field
 
 # UTF-8 stdout on Windows
 if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
@@ -60,9 +62,6 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except (AttributeError, OSError):
         pass
-
-
-PENDING_MARKERS = {"*(pending)*", "(pending)"}
 
 
 # ---------- Data structures ----------
@@ -83,6 +82,7 @@ class JournalProfile:
     topics: set[str] = field(default_factory=set)
     methodology_scores: dict[str, int] = field(default_factory=dict)
     submission_languages: Optional[list[str]] = None  # None = not verified
+    publication_status: Optional[str] = None  # "ceased" / "closed" / "paused" / "dormant" / None
 
 
 @dataclass
@@ -110,95 +110,32 @@ class SimilarityScore:
 # ---------- Parsing ----------
 
 
-def parse_profile(path: Path) -> JournalProfile:
+def parse_profile(path: Path, journals_root: Optional[Path] = None) -> JournalProfile:
+    """Read an entry with fit_score.py's readers. This file had its own copies
+    until 2026-12-22, and its heading search missed the topics of 253 entries."""
     content = path.read_text(encoding="utf-8")
-    profile = JournalProfile(path=path, slug=path.stem, name=_h1(content) or path.stem, field=path.parent.name)
-
-    profile.submission_languages = fit_score.submission_languages(content)
-    profile.publisher = _table_value(content, "Publisher")
-    profile.h_index = _to_int(_table_value(content, "h-index"))
-    profile.word_limit = fit_score._extract_word_limit(content)
-
-    # OA model
-    oa_section = _subsection(content, "Open Access") or content
-    if re.search(r"\bModel\b[^|]*\|\s*Full OA", oa_section, re.IGNORECASE):
-        profile.oa_model = "full_oa"
-    elif re.search(r"\bModel\b[^|]*\|\s*Hybrid", oa_section, re.IGNORECASE):
-        profile.oa_model = "hybrid"
-    elif re.search(r"\bModel\b[^|]*\|\s*Subscription\b", oa_section, re.IGNORECASE):
-        profile.oa_model = "subscription"
-    elif re.search(r"subscription[^|]*\|\s*\$?\s*0", oa_section, re.IGNORECASE):
-        profile.oa_model = "hybrid"
-    else:
-        profile.oa_model = "unknown"
-
-    # AI gate
-    ai_section = _subsection(content, "AI Policy")
-    if ai_section:
-        m = re.search(r"\|\s*\*\*Explicit permission gate\??\*\*\s*\|\s*([^|]+)", ai_section, re.IGNORECASE)
-        if m:
-            v = m.group(1).strip().lower()
-            if v.startswith("yes"):
-                profile.has_ai_permission_gate = True
-            elif v.startswith("no"):
-                profile.has_ai_permission_gate = False
-
-    # Zero embargo
-    pp = _subsection(content, "Preprint Policy") or content
-    profile.has_zero_embargo = bool(
-        re.search(r"zero[- ]embargo|no embargo|0\s*months?\s*embargo", pp, re.IGNORECASE)
+    access = fit_score.read_open_access(content)
+    counted = fit_score._extract_top_topics(content)
+    listed = sum(count for _, count in counted)
+    topics = ([name for name, count in counted if not fit_score.is_trace(count, listed)]
+              or [name for name, _, _ in fit_score._extract_topic_shares(content)]
+              or fit_score._extract_topic_names(content))
+    return JournalProfile(
+        path=path,
+        slug=path.stem,
+        name=fit_score._extract_h1(content) or path.stem,
+        field=fit_score.field_of(path, journals_root or fit_score.JOURNALS_ROOT),
+        publisher=fit_score.table_cell(content, r"Publisher\b"),
+        oa_model=None if access.model == fit_score.OA_UNKNOWN else access.model,
+        h_index=fit_score.read_metrics(content)["h_index"],
+        word_limit=fit_score._extract_word_limit(content),
+        has_ai_permission_gate=fit_score._detect_ai_permission_gate(content),
+        has_zero_embargo=fit_score.zero_embargo(content),
+        topics={name.lower() for name in topics},
+        methodology_scores=fit_score.methodology_scores(content),
+        submission_languages=fit_score.submission_languages(content),
+        publication_status=fit_score.publication_status(content)[0],
     )
-
-    # Topics
-    topics_section = _subsection(content, "Top Topics")
-    if topics_section:
-        for line in topics_section.splitlines():
-            m = re.match(r"\|\s*([^|]+?)\s*\|\s*[\d,]+", line)
-            if m:
-                topic = m.group(1).strip()
-                if topic and not topic.lower().startswith(("topic", "----")):
-                    profile.topics.add(topic.lower())
-
-    # Methodology
-    method_section = _subsection(content, "Methodological Preferences")
-    if method_section:
-        for line in method_section.splitlines():
-            m = re.match(r"\|\s*([^|]+?)\s*\|\s*([0-5])\s*\|", line)
-            if m:
-                method = m.group(1).strip().lower()
-                profile.methodology_scores[method] = int(m.group(2))
-
-    return profile
-
-
-def _h1(content: str) -> Optional[str]:
-    m = re.search(r"^# +(.+?)\s*$", content, re.MULTILINE)
-    return m.group(1).strip() if m else None
-
-
-def _table_value(content: str, label: str) -> Optional[str]:
-    pattern = re.compile(rf"\|\s*\*?\*?{label}\*?\*?\s*\|\s*([^|]+?)\s*\|", re.IGNORECASE)
-    m = pattern.search(content)
-    if not m:
-        return None
-    v = m.group(1).strip()
-    return None if v in PENDING_MARKERS or not v else v
-
-
-def _subsection(content: str, name: str) -> Optional[str]:
-    pattern = re.compile(
-        rf"^#{{2,3}} +{re.escape(name)}\s*$(.*?)(?=^#{{2,3}} +|\Z)",
-        re.MULTILINE | re.DOTALL,
-    )
-    m = pattern.search(content)
-    return m.group(1) if m else None
-
-
-def _to_int(s: Optional[str]) -> Optional[int]:
-    if not s:
-        return None
-    m = re.search(r"(\d[\d,]*)", s)
-    return int(m.group(1).replace(",", "")) if m else None
 
 
 # ---------- Similarity scoring ----------
@@ -250,12 +187,41 @@ def numeric_proximity(a: Optional[float], b: Optional[float], max_diff: float) -
     return 1.0 - (diff / max_diff)
 
 
+# Houses written in more than one way, and imprints of one house.
+_PUBLISHERS = [
+    ("springer nature", r"springer|nature portfolio|nature publishing|palgrave|biomed central|bmc\b"),
+    ("elsevier", r"elsevier|cell press|academic press"),
+    ("wiley", r"(?:john )?wiley|blackwell"),
+    ("taylor & francis", r"taylor (?:&|and) francis|routledge|informa\b"),
+    ("sage", r"sage\b"),
+    ("acm", r"association for computing machinery|acm\b"),
+    ("ieee", r"ieee\b|institute of electrical"),
+    ("mit press", r"(?:the )?mit press"),
+    ("frontiers", r"frontiers"),
+    ("mdpi", r"mdpi\b|multidisciplinary digital"),
+    ("apa", r"american psychological association|apa\b"),
+    ("bmj", r"bmj\b"),
+    ("emerald", r"emerald"),
+]
+
+
+def normalize_publisher(cell: Optional[str]) -> Optional[str]:
+    """The publishing house a Publisher cell opens with, without its notes:
+    "Wiley, on behalf of the ..." and "Wiley. Source: ..." are both "wiley"."""
+    text = re.sub(r"^crossref publisher string\W*|\"", "", (cell or "").strip(" *").lower()).strip()
+    if not text or text.startswith("(") or text.startswith("not "):
+        return None
+    for house, pattern in _PUBLISHERS:
+        if re.match(pattern, text):
+            return house
+    if re.match(r"department|college|institute|society\b|center|published", text):
+        return text  # the name goes on after the comma, and there is one of each
+    text = re.split(r"\s*[(.;:—,]|\s+(?:on behalf of|/|-)\s", text)[0]
+    return re.sub(r"(?<=press|shing|tions) for .*", "", text).strip() or None
+
+
 def publisher_match(a: Optional[str], b: Optional[str]) -> float:
-    if not a or not b:
-        return 0.0
-    # Normalize a bit — first token
-    norm = lambda s: s.split()[0].lower() if s else ""
-    return 1.0 if norm(a) == norm(b) else 0.0
+    return equal_or_zero(normalize_publisher(a), normalize_publisher(b))
 
 
 def equal_or_zero(a: Any, b: Any) -> float:
@@ -296,6 +262,14 @@ def compute_similarity(target: JournalProfile, candidate: JournalProfile) -> Sim
     return score
 
 
+def ranking_key(score: SimilarityScore) -> tuple[bool, float]:
+    """Venues that share a topic with the target come first, then by score.
+    Publisher, open access model and h-index alone reach 0.3, so Personality and
+    Individual Differences stood second for Computers & Education, with which it
+    shares no topic (2026-12-22)."""
+    return (not score.shared_topics, -score.total)
+
+
 def in_reach(target: JournalProfile, candidate: JournalProfile) -> bool:
     """False for a venue that takes no English and shares no language with the
     target: someone asking what resembles an English journal did not ask for
@@ -310,17 +284,10 @@ def in_reach(target: JournalProfile, candidate: JournalProfile) -> bool:
 
 
 def collect_profiles(journals_root: Path, field: Optional[str] = None) -> list[JournalProfile]:
-    if not journals_root.exists():
-        return []
-    if field:
-        target_dir = journals_root / field
-        files = sorted(target_dir.glob("*.md")) if target_dir.exists() else []
-    else:
-        files = sorted(p for p in journals_root.rglob("*.md") if p.name not in {"README.md", ".gitkeep"})
     profiles = []
-    for f in files:
+    for f in fit_score.entry_files(journals_root, [field] if field else None):
         try:
-            profiles.append(parse_profile(f))
+            profiles.append(parse_profile(f, journals_root))
         except Exception as exc:
             print(f"Skipping {f}: {exc}", file=sys.stderr)
     return profiles
@@ -361,7 +328,7 @@ def render_human(target: JournalProfile, scores: list[SimilarityScore], top_n: i
 
     for i, s in enumerate(top, 1):
         # Find the candidate name from path
-        cname = _h1(s.candidate_path.read_text(encoding="utf-8")) or s.candidate
+        cname = fit_score._extract_h1(s.candidate_path.read_text(encoding="utf-8")) or s.candidate
         lines.append(f"{i}. {cname}  ({s.candidate})")
         lines.append(f"   Total similarity: {s.total:.3f}")
         if fit_score.language_class(s.submission_languages) in (
@@ -376,6 +343,9 @@ def render_human(target: JournalProfile, scores: list[SimilarityScore], top_n: i
             shared_preview = ", ".join(s.shared_topics[:3])
             more = f" (+{len(s.shared_topics) - 3} more)" if len(s.shared_topics) > 3 else ""
             lines.append(f"     shared topics: {shared_preview}{more}")
+        else:
+            lines.append("     shared topics: none; similar in other respects only"
+                         if target.topics else "     shared topics: unknown, the target has no topic data")
         lines.append("")
     return "\n".join(lines)
 
@@ -404,13 +374,13 @@ def main() -> int:
     parser.add_argument(
         "--field",
         type=str,
-        help="Restrict comparison set to one field (psychology / hci / qualitative-methods)",
+        help='Compare only with entries of one folder: "hci" (journals only), "conferences", "conferences/hci"',
     )
     parser.add_argument("--top-n", type=int, default=5)
     parser.add_argument(
         "--journals-root",
         type=Path,
-        default=Path("references/journals"),
+        default=fit_score.JOURNALS_ROOT,
     )
     parser.add_argument("--format", choices=["text", "json"], default="text")
 
@@ -427,9 +397,15 @@ def main() -> int:
         print(str(exc), file=sys.stderr)
         return 2
 
-    candidates = [p for p in profiles if p.slug != target.slug]
+    # A ceased or closed title can be the target (what else is there?), never an answer.
+    candidates = [p for p in profiles
+                  if p.slug != target.slug and p.publication_status not in fit_score.NOT_A_TARGET]
     if args.field:
-        candidates = [p for p in candidates if p.field == args.field]
+        problem = fit_score.unknown_fields(args.journals_root, [args.field])
+        if problem:
+            print(problem, file=sys.stderr)
+            return 1
+        candidates = [p for p in candidates if fit_score.in_field(p.field, args.field)]
     left_out = [p for p in candidates if not in_reach(target, p)]
     if left_out:
         candidates = [p for p in candidates if in_reach(target, p)]
@@ -441,7 +417,7 @@ def main() -> int:
 
     scores = sorted(
         (compute_similarity(target, c) for c in candidates),
-        key=lambda s: -s.total,
+        key=ranking_key,
     )
 
     if args.format == "json":

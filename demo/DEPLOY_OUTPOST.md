@@ -38,7 +38,7 @@ for free.
 | Public URL | `https://api.journal-atlas.chroniclecore.com` |
 | Port | leave `PORT=` blank — the factory assigns from 8080–8999 |
 | Runtime | Python venv (FastAPI + uvicorn), **not** the stdlib skeleton |
-| Data | none — no SQLite, nothing written at runtime |
+| Data | no database, but `/srv/journal-atlas-api/data` holds files that exist nowhere else: `usage.json`, `global_requests.json`, `model_status.json`, `contributions/` |
 
 **Constitution check (§2.2): this is clean.** The service serves a public
 recommendation API over an open-source corpus that is already on GitHub. No
@@ -57,10 +57,10 @@ Outpost is for.
    relaweb, 8081 ats-cv, 8082 catalog-service, 8083 book-search-mcp. Leaving
    `PORT=` blank avoids guessing.
 3. **RAM.** Outpost has 8 GB with four services already resident. This one is a
-   single uvicorn worker holding FastAPI plus the `google-genai` SDK —
-   roughly 200–300 MB. It reads corpus files per request rather than holding
-   them in memory, so it does not grow with traffic. It will not squeeze
-   tinyproxy.
+   single uvicorn worker holding FastAPI, one provider SDK and, since
+   2026-12-22, the parsed corpus (read once at start, the same size however
+   much traffic there is). Measure it after a deploy with
+   `systemctl status journal-atlas-api` and keep `MemoryMax` above that.
 
 ## service.conf
 
@@ -125,6 +125,12 @@ redeploys, so the totals survive them; without the variable they live in
 memory and reset on every deploy, which is what happened until 2026-12-19.
 The `/api/usage` note says which mode is running.
 
+Two more small files are written beside `usage.json`. `global_requests.json`
+keeps the last day's count behind `GLOBAL_DAILY_LIMIT` (the minute of each
+request, no address), so that a restart does not hand out a new daily budget.
+`model_status.json` keeps when the language model last worked and last failed.
+Neither needs a setting.
+
 `TRUST_PROXY` is a **hop count**, and `1` is correct for the deployed
 topology (`client → Caddy`). It must become `2` if Cloudflare is ever put in
 front. Leave it unset and every visitor is bucketed as Caddy's own address, so
@@ -136,10 +142,13 @@ inert. Caddy also discards a client-supplied `X-Forwarded-For` by default, so
 today there are two independent reasons forgery fails; after the orange-cloud
 switch there is only one, and it is this one.
 
-The corpus is public, so `GEMINI_API_KEY` is the only real secret. It is also
-the only thing standing between this service and an unbounded bill, which is
-what `GLOBAL_DAILY_LIMIT` exists to bound. **Set a spending cap in Google AI
-Studio as well** — the app's limits are defence in depth, not a substitute.
+The corpus is public, so the provider's key is the only real secret
+(`GEMINI_API_KEY`, or `ANTHROPIC_API_KEY` with `LLM_PROVIDER=anthropic`).
+`GLOBAL_DAILY_LIMIT` bounds what this app spends with it; it does not bound the
+key. **Set a spending limit at the provider as well** (Google AI Studio, or the
+Claude Console's Limits page): the app's limits are defence in depth, not a
+substitute. When that limit or the balance is used up, searches answer with
+the code `quota` and the next site-health run fails.
 
 ## Deploy
 
@@ -152,15 +161,21 @@ The build step needs the venv to install `google-genai`, `anthropic`, `fastapi`
 and `uvicorn` — the first deploy is slower than a stdlib service. Re-running
 `deploy.sh` after a code change is idempotent.
 
-### Two generated files, and why `PREDEPLOY` runs them for you
+### Generated files, and why `PREDEPLOY` runs them for you
 
-Neither runs on the VPS: both write JSON that ships with the source, because the
-server gets a tarball rather than a git checkout. `service.conf` runs both in
-the repo before the tar, so there is nothing to remember:
+None runs on the VPS: they write JSON that ships with the source, because the
+server gets a tarball rather than a git checkout. `service.conf` should run all
+three in the repo before the tar, so there is nothing to remember:
 
 ```
-PREDEPLOY="python demo/backend/build_topic_vocabulary.py && python demo/backend/build_version.py"
+PREDEPLOY="python demo/backend/build_topic_vocabulary.py && python demo/backend/build_method_vocabulary.py && python demo/backend/build_version.py"
 ```
+
+`method_vocabulary.json` is the same kind of list as the topic one below, for
+the names of methods, and is committed too; a test fails while either is stale.
+`exchange_rates.json` is written by hand: the rates used to compare a budget in
+another currency with fees in US dollars, their date and their sources. Update
+all of them together, with the date, about twice a year.
 
 `topic_vocabulary.json` is the list of topic names the extractor may match, and
 is committed. Letting it go stale is silent and expensive: on 2026-09-03 the
@@ -189,11 +204,12 @@ curl -s https://api.journal-atlas.chroniclecore.com/healthz
 
 # 2. Key loaded, limiter live, corpus found
 curl -s https://api.journal-atlas.chroniclecore.com/api/health
-#    want: provider_ready true, journals_root_exists true, a limits block
+#    want: provider_ready true, journals_root_exists true, a limits block,
+#    and within a minute model.probe "ok" (both configured model ids exist)
 
 #    and contributions_pending: a number (null means CONTRIB_DIR is not set)
 
-# 3. Corpus actually readable — 399 across 13 fields
+# 3. Corpus actually readable: "total" equals the number of entries in the repo
 curl -s https://api.journal-atlas.chroniclecore.com/api/coverage
 ```
 
@@ -206,7 +222,7 @@ curl -N -sS https://api.journal-atlas.chroniclecore.com/api/recommend \
   -d '{"paper_description":"A qualitative autoethnographic study of embodied cognition, about 9000 words, no funding for publication fees."}'
 ```
 
-Events must arrive **progressively over several seconds**. If they all land at
+The last event is `done`. Events must arrive **progressively over several seconds**. If they all land at
 once at the end, something is buffering the stream. The app already sends
 `X-Accel-Buffering: no` and `Cache-Control: no-cache, no-transform`, so look at
 Caddy and Cloudflare:
@@ -226,12 +242,20 @@ in an hour, and the eleventh should be a readable 429 naming the limit.
 ## Rollback
 
 ```sh
-./remove.sh journal-atlas-api          # keep the env file
-./remove.sh journal-atlas-api --purge  # also delete /etc/outpost/journal-atlas-api.env
+# Copy the data out first: contributions nobody has reviewed yet are in there.
+scp -r outpost:/srv/journal-atlas-api/data ./journal-atlas-api-data
+
+./remove.sh journal-atlas-api          # stops the service; keeps /srv/journal-atlas-api and the env file
+./remove.sh journal-atlas-api --purge  # also deletes the env file AND /srv/journal-atlas-api
 ```
 
-Nothing is persisted, so removal loses nothing. To take the demo down without
-undeploying, set `GLOBAL_DAILY_LIMIT=1` and restart — callers then get the
+**`--purge` destroys data that exists nowhere else**: the usage totals and every
+contribution, reviewed or not. For a bad release, do not remove anything: check
+out the last good commit and run `deploy.sh` again, which leaves `data/` alone.
+The purge job in `/etc/cron.d` is not part of the factory; delete it by hand
+after a removal.
+
+To take the demo down without undeploying, set `GLOBAL_DAILY_LIMIT=1` and restart — callers then get the
 refusal message pointing them at the locally-run skill, which is a better
 experience than a dead hostname.
 
@@ -311,13 +335,24 @@ then `python demo/backend/review_contributions.py --dir ./contrib-copy list`);
 verdicts must be recorded on the box, since the server's pending count reads
 the box's files.
 
-**Retention, and run `purge` at least monthly:** rejected submissions are
-deleted within 90 days of the verdict (`purge`); accepted ones are kept until
+**Retention, and run `purge` every day:** rejected submissions are
+deleted within 90 days of the verdict. `purge` deletes them once 75 days have
+passed, so a daily run keeps the promise with two weeks to spare; accepted ones are kept until
 written into the repository, then deleted with `written` (the public commit is
 the record). The privacy page promises this. Suspect submissions follow the
-same rule once given a verdict. `purge` runs monthly from
-`/etc/cron.d/journal-atlas-contrib-purge` (03:17 on the 1st, as the service
-user, venv Python; output appended to `data/contrib-purge.log`).
+same rule once given a verdict. `purge` runs from
+`/etc/cron.d/journal-atlas-contrib-purge`, as the service user with the venv
+Python. The file must read (until 2026-12-22 it ran on the 1st of the month
+only, which with the 90-day cutoff of that time could keep a submission for 120
+days):
+
+```
+17 3 * * * journal-atlas-api /srv/journal-atlas-api/venv/bin/python /srv/journal-atlas-api/demo/backend/review_contributions.py --dir /srv/journal-atlas-api/data/contributions purge >> /srv/journal-atlas-api/data/contrib-purge.log 2>&1
+```
+
+The daily "Site health" workflow opens an issue when a submission has waited
+more than three days for a verdict (`contributions_oldest_days` in
+`/api/health`).
 
 ## Still pending
 
@@ -326,5 +361,5 @@ user, venv Python; output appended to `data/contrib-purge.log`).
       that origin, verified by preflight.
 - [ ] `gh repo edit --homepage https://journal-atlas.chroniclecore.com` once
       the apex serves.
-- [ ] Spending cap on the Gemini key in Google AI Studio. `GLOBAL_DAILY_LIMIT`
+- [ ] Spending limit on the key at the provider in use. `GLOBAL_DAILY_LIMIT`
       bounds this app; it does not bound the key.

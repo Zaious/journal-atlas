@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE-CODE)
 [![Schema](https://img.shields.io/badge/Schema-v1.3-green.svg)](skills/journal-atlas/TEMPLATE.md)
 [![Status](https://img.shields.io/badge/Status-Pre--release%20(seeding)-orange.svg)](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22272330.svg)](https://doi.org/10.5281/zenodo.22272330)
 
 ### ▶ [立刻試用 — journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com/zh-hant/)
 
@@ -18,22 +19,53 @@
 
 **一個開放的知識庫，收錄那些決定投稿能否撐過審查、卻沒有任何期刊索引會記錄的資訊——以及讀取這些資訊的 agent skill。**
 
-實際被嚴格執行的字數上限、作者付不起的費用、沒人提起的倫理審查要求、審稿人群怎麼看待你的方法：這些就是學術期刊的**軟性元資料（soft metadata）**。以主題比對為主的推薦工具看不到它，語言模型則會用流暢的猜測填補空缺。在這裡，AI 依一條規則完成第一輪蒐集——有來源 URL 的事實，或附上原因的空白——每個 entry 帶有一個 Tier，標示它的證據被查核到什麼程度；投過稿或審過稿的人，可以確認、修正或補上只有他們才知道的事（`/ja-validate`）。內容封裝為 agent skill，可在 Claude Code、Claude Desktop、ChatGPT 安裝。
+實際被嚴格執行的字數上限、作者付不起的費用、沒人提起的倫理審查要求、審稿人群怎麼看待你的方法：這些就是學術期刊的**軟性元資料（soft metadata）**。以主題比對為主的推薦工具看不到它，語言模型則會用流暢的猜測填補空缺。在這裡，AI 依一條規則完成第一輪蒐集——有來源 URL 的事實，或附上原因的空白——每個 entry 帶有一個 Tier，標示它的證據被查核到什麼程度；投過稿或審過稿的人，可以確認、修正或補上只有他們才知道的事（`/journal-atlas:ja-validate`）。它以三種形式提供：Claude Code 的 plugin、claude.ai 的 skill，以及給 ChatGPT 用的一組檔案。
 
 *生成式資訊應用（generative information access）的一個示範案例，且模型不碰排序：* AI 先把證據收進資料庫；硬性條件、評分與證據涵蓋率由程式碼計算；AI 再解釋留下來的候選，需要時也能比較。 [論文](https://doi.org/10.1145/3805696.3846515) · [線上示範](https://journal-atlas.chroniclecore.com/zh-hant/)
 
-> **分層名稱的限制（2026-11-22）：** 第一手人類報告：<!--n:total-->566<!--/n--> 筆中 <!--n:first_hand-->12<!--/n--> 筆含有（`### First-hand reports` 小節的紀錄，或 `personal experience 年份`、`contributed by @帳號`），其中 <!--n:first_hand_public_log-->12<!--/n--> 筆引自作者本人公開的投稿紀錄（`via: public log <網址>`），而非貢獻者親自寫入；兩種都沒有人核實過。三種分層都是維護者與 AI 協作寫成，尚無外部貢獻者。Sourced（有附來源）指「宣稱附有具體數字與來源」，不是「有人驗證過」；Estimated（估計值）指它改編自同類期刊的共通常識、並非逐刊查證，也不是有人審過這一筆。詳見 [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md)。
+> **狀態（2026-12）：Pre-release。** 共 <!--n:total-->566<!--/n--> 筆：<!--n:journals-->535<!--/n--> 種期刊，分屬 <!--n:journal_fields-->20<!--/n--> 個領域
+> 資料夾；另有 <!--n:conferences-->31<!--/n--> 個會議，跨 4 個子領域（HCI / ML / NLP / Data Mining）。
+> 品質分層：**<!--n:sourced-->114<!--/n--> Sourced**（AI 研究，每項宣稱附來源）·
+> **<!--n:ai-->448<!--/n--> AI-Researched**（逐刊 AI 研究，附 `signal_quality`，查不到就留白）·
+> **<!--n:estimated-->0<!--/n--> Estimated**（依同類期刊推估，並非逐刊查證）· **<!--n:skeleton-->4<!--/n--> Skeleton**（只有結構欄位）。任何一層都不代表
+> 有人驗證過該筆內容；**第一手報告：<!--n:total-->566<!--/n--> 筆中有 <!--n:first_hand-->12<!--/n--> 筆**（見[版本與品質分層](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)）。
+> JCDL 2026 論文描述的是 tag `jcdl2026` 當時的 399 筆。
 >
-> 2026-11-24 之前這兩層叫 Tier 1 與 Tier 2；JCDL 2026 論文（tag `jcdl2026`）沿用舊名。這些名稱不代表有人驗證過任何內容。
-
-> **狀態（2026-07）：Pre-release。** 399 個種子 entries：379 篇期刊跨 9 個領域
-> （新增 `philosophy/`）+ 20 個會議跨 4 個子領域（HCI / ML / NLP / Data Mining）。
-> 品質分層：**11 Sourced**（有附來源）· **152 Estimated**（估計值）·
-> **236 AI-Researched**（v2 覆蓋優先轉向、逐刊 AI 研究並附 signal_quality）· **0 Skeleton**。
+> 2026-11-24 之前，前兩種分層叫 Tier 1（Sourced）與 Tier 2（Estimated）；JCDL 2026 論文（tag `jcdl2026`）沿用舊名。這些名稱不代表有人驗證過任何內容。
 > Schema **v1.3** — 新增 `Venue type` 欄位 + `Conference Specifics` 區塊。
-> 另外 8 個 Society Registry entries（`references/societies/`，schema `society-v1`）
+> 另有 8 筆 Society Registry（`references/societies/`，schema `society-v1`），
 > 涵蓋 ACM SIGCHI / SIGACCESS / ACL / APS / APA / Cell Press / Nature Portfolio / PLOS。
-> 見 [版本與品質分層](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system) 與 [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md)。
+> 見[版本與品質分層](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)與 [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md)。
+
+---
+
+## 已發表的版本
+
+語料庫會持續增加，論文裡的數字不會。因此，論文所描述的狀態有 tag 與封存；線上示範也會
+標明目前使用的是哪一個 commit。讀者看到不同的數字時，就能分辨是「後來的版本」，還是
+「論文寫錯了」。
+
+**Meng-Han Lee. 2026. Journal Atlas: Venue Fit Scoring Under Incomplete
+Evidence, and the Corpus Method It Requires.** ACM/IEEE Joint Conference on
+Digital Libraries (JCDL 2026), Demonstrations track.
+
+| | |
+|---|---|
+| 論文描述的狀態 | tag [`jcdl2026`](https://github.com/Zaious/journal-atlas/releases/tag/jcdl2026) |
+| 封存的快照 | [10.5281/zenodo.22272331](https://doi.org/10.5281/zenodo.22272331) |
+| 引用整個專案 | [10.5281/zenodo.22272330](https://doi.org/10.5281/zenodo.22272330)：永遠指向最新的 release |
+
+論文量測的每個數字，都能從這個 tag 重現：
+
+```sh
+git checkout jcdl2026
+python skills/journal-atlas/scripts/coverage_by_tier.py   # 表 1
+cat docs/ENTAILMENT_AUDIT.md                              # 第 4 節的稽核
+```
+
+要指論文所報告的狀態，請用**版本** DOI；要指整個專案，請用**概念** DOI。兩者只差一個
+數字，用錯了也不會有任何提示：概念 DOI 會跟著最新的 release 走，引用它的文獻日後就會
+對不上原本要佐證的數字。
 
 ---
 
@@ -46,17 +78,17 @@
 # 重啟 Claude Code
 
 # 2. 自然提問
-/ja-recommend
-> 「我有一篇 12,000 字、研究 embodied cognition 的理論論文。
->   沒有 IRB，沒有 APC 預算。請推薦適合的期刊。」
+/journal-atlas:ja-recommend
+> 「我有一篇英文 7,000 字的訪談研究，談護理師如何使用排班 app。
+>   有 IRB，沒有費用預算。請推薦適合的期刊。」
 ```
 
-你會得到帶有資料庫證據引用的排序推薦、硬性條件淘汰結果、拒稿後備鏈條與戰略註記。
+你會得到帶有資料庫證據引用的排序推薦、硬性條件淘汰結果、拒稿後備鏈條與戰略註記。只要期刊登錄的主題有一項符合你的論文，就會排在前面；沒有符合主題、或沒有主題資料的期刊排在後面（[規則與測試方式](docs/status/TOPIC_SHARE_2026-12.md)，英文）。
 
-### 不用安裝就能試
+### 不用安裝就能試：**[journal-atlas.chroniclecore.com](https://journal-atlas.chroniclecore.com/zh-hant/)**，免註冊、免安裝
 
-[`demo/`](demo/) 是一個小型網頁 app，跑的是 skill 使用的同一條管線：自由描述 →
-`fit_score.py` 掃過全部 399 篇 → 串流輸出推薦。三個階段、無資料庫、請求之間不留存任何東西。
+[`demo/`](demo/) 是這個網站的程式，跑的是 skill 使用的同一條管線：自由描述 →
+`fit_score.py` 掃過每一筆 → 串流輸出推薦。三個階段、無資料庫，你貼上的內容不會在請求之間留存。
 
 它直接重用未經修改的 `fit_score.py`，而不是把評分邏輯重寫一遍；後端可跑 Gemini 或
 Claude（`.env` 裡的 `LLM_PROVIDER` 決定）。每個候選以可展開的卡片呈現，帶著它的證據
@@ -70,47 +102,58 @@ tier 與真實的引註文章數——這是「推薦來自可查核的紀錄、
 
 ### Option 1：Claude Code via plugin marketplace（推薦）
 
-在 Claude Code **主 session**（不是 worktree 子 session——那種環境不開放 `/plugin`）：
+在 Claude Code 的 session 裡：
 
 ```
 /plugin marketplace add Zaious/journal-atlas
 /plugin install journal-atlas@journal-atlas
 ```
 
-重啟 Claude Code。兩個 skill（`journal-atlas` + `journal-atlas-contribute`）與所有 8 個 slash command 隨即可用。
+如果該 session 沒有 `/plugin` 命令，在終端機執行同樣兩步：
+
+```bash
+claude plugin marketplace add Zaious/journal-atlas
+claude plugin install journal-atlas@journal-atlas
+```
+
+重啟 Claude Code。兩個 skill（`journal-atlas` + `journal-atlas-contribute`）與所有 8 個 slash command 隨即可用。命令前面要加 plugin 名稱：`/journal-atlas:ja-recommend`。
 
 ### Option 1b：Claude Code via 手動 `git clone`（fallback）
 
-如果你在 worktree session 或環境沒有 `/plugin`：
+請 clone 到 **skills** 資料夾；Claude Code 會從那裡載入整個 plugin，包括命令：
 
 ```bash
 # Windows PowerShell
-git clone https://github.com/Zaious/journal-atlas.git $HOME\.claude\plugins\journal-atlas
+git clone https://github.com/Zaious/journal-atlas.git $HOME\.claude\skills\journal-atlas
 
 # macOS / Linux
-git clone https://github.com/Zaious/journal-atlas.git ~/.claude/plugins/journal-atlas
+git clone https://github.com/Zaious/journal-atlas.git ~/.claude/skills/journal-atlas
 ```
 
-重啟 Claude Code。Plugin（skills + commands）就會可用。
+重啟 Claude Code。要更新時，在該資料夾執行 `git pull`。
 
-### Option 2：Claude Desktop
+### Option 2：claude.ai
 
 1. Clone 本 repo：`git clone https://github.com/Zaious/journal-atlas.git`
-2. 在 Claude Desktop 新建一個 Project
-3. 把 `skills/journal-atlas/references/journals/` 下的 `.md` 檔上傳作為 Project Knowledge
-4. 把 `skills/journal-atlas/SKILL.md` 內容貼進 Project Instructions
-5. （可選）同樣方式加入 `skills/journal-atlas-contribute/SKILL.md`，啟用貢獻工作流
+2. 在 repo 根目錄執行 `python skills/journal-atlas/scripts/package_for_claude_ai.py`（Python 3.10+，不需另裝套件）。它會產生 `dist/journal-atlas-claude-ai-skill.zip`，內含顧問 skill、全部條目與評分程式
+3. 在 claude.ai 的設定中開啟程式碼執行，再上傳 ZIP：**Plugins → Add → Upload plugin**；側邊欄若仍顯示 **Customize**，則是 **Customize → Skills → + → Create skill → Upload a skill**（[Anthropic 的說明](https://support.claude.com/en/articles/12512180-using-skills-in-claude)）
 
-### Option 3：ChatGPT（GPT Builder）
+這個 ZIP 只含顧問 skill。想分享你對某本期刊的了解，請用[網站上的表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)，或在 Claude Code 使用 plugin。
+
+### Option 3：ChatGPT
 
 1. Clone 本 repo
-2. 從 repo root 跑 `cd skills/journal-atlas && python scripts/bundle_for_upload.py` —— 把 journal 檔案合併成符合 ChatGPT 20 檔上限的 bundles
-3. 把 `dist/` 下的 bundles 上傳到 GPT 的 Knowledge 區
-4. 把 `skills/journal-atlas/SKILL.md` 內容貼進 GPT Instructions
+2. 在 repo 根目錄執行 `python skills/journal-atlas/scripts/bundle_for_upload.py`。它會把全部條目併成最多 20 個檔案，放在 `dist/chatgpt/`；若你的方案檔案上限較低，用 `--max-files 5` 併成較少、較大的檔案
+3. 在 ChatGPT 建立一個專案，把 `dist/chatgpt/INSTRUCTIONS.txt` 的內容貼進專案指示
+4. 把同一個資料夾裡的 `.md` 檔上傳到該專案，一次最多 10 個
+
+ChatGPT 會讀條目，但不會執行評分程式，所以它給的順序是模型的判斷，不是計算出來的分數。
 
 ### Option 4：純瀏覽知識庫
 
 在 GitHub 上瀏覽 [`skills/journal-atlas/references/journals/`](skills/journal-atlas/references/journals/)。每個期刊就是一份可讀的 Markdown 頁。不需要 AI。
+
+編輯委員會（試行，20 種期刊與會議）：依各刊自己的頁面列出誰在哪個編委會，並附跨刊索引，見 [`data/editorial-boards/`](data/editorial-boards/)。
 
 不熟 SSCI、JCR 分區、APC、鑽石開放取用這些名詞？請看[名詞解釋](skills/journal-atlas/references/glossary.zh-Hant.md)。
 
@@ -129,18 +172,18 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 
 ## Slash Commands
 
-所有命令都用 `ja-` 前綴避免 namespace 衝突。`$ARGUMENTS` passthrough 讓你能一行帶細節直接觸發。
+每個命令前面都要加 plugin 名稱 `/journal-atlas:`。在命令後面直接寫細節，可以省去開頭的提問。
 
 | 命令 | 做什麼 |
 |---|---|
-| `/ja-recommend` | 完整 6 步推薦工作流。若你沒提供論文屬性，AI 會主動問。 |
-| `/ja-compare` | 兩家以上指定期刊的 head-to-head 比較。 |
-| `/ja-fallback` | 拒稿應對 —— 走特定期刊的 Rejection Fallback Chain。 |
-| `/ja-query` | 結構化布林過濾 —— 跑 `scripts/query_journals.py` 並呈現表格。 |
-| `/ja-similar` | 依演算法找跟目標最相似的期刊 —— 比人工策劃的 Rejection Fallback Chain 更廣。 |
-| `/ja-related` | 找出特定期刊近期跟你關鍵字最相關的論文 —— 適合寫 cover letter 時引用。 |
-| `/ja-contribute` | Cold Contribute 模式 —— 從零提出一個新期刊條目。 |
-| `/ja-validate` | Validate & Augment 模式 —— 用你的經驗升級既有 entry。 |
+| `/journal-atlas:ja-recommend` | 完整 6 步推薦工作流。若你沒提供論文屬性，AI 會主動問。 |
+| `/journal-atlas:ja-compare` | 兩家以上指定期刊的 head-to-head 比較。 |
+| `/journal-atlas:ja-fallback` | 拒稿應對 —— 走特定期刊的 Rejection Fallback Chain。 |
+| `/journal-atlas:ja-query` | 結構化布林過濾 —— 跑 `scripts/query_journals.py` 並呈現表格。 |
+| `/journal-atlas:ja-similar` | 依演算法找跟目標最相似的期刊 —— 比人工策劃的 Rejection Fallback Chain 更廣。 |
+| `/journal-atlas:ja-related` | 找出特定期刊近期跟你關鍵字最相關的論文 —— 適合寫 cover letter 時引用。 |
+| `/journal-atlas:ja-contribute` | Cold Contribute 模式 —— 從零提出一個新期刊條目。 |
+| `/journal-atlas:ja-validate` | Validate & Augment 模式 —— 用你的經驗升級既有 entry。 |
 
 範例與每個命令會回傳什麼，見 [docs/zh-Hant/COMMANDS.md](docs/zh-Hant/COMMANDS.md#slash-commands)。
 
@@ -150,13 +193,13 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 
 端到端範例（對話與典型輸出）見 [docs/zh-Hant/WORKFLOWS.md](docs/zh-Hant/WORKFLOWS.md)：
 
-1. [找一家適合你論文的期刊](docs/zh-Hant/WORKFLOWS.md#workflow-1找一家適合你論文的期刊) —— `/ja-recommend`
-2. [比較指定期刊](docs/zh-Hant/WORKFLOWS.md#workflow-2比較指定期刊) —— `/ja-compare`
-3. [拒稿應對](docs/zh-Hant/WORKFLOWS.md#workflow-3拒稿應對) —— `/ja-fallback`
-4. [結構化查詢（條件過濾）](docs/zh-Hant/WORKFLOWS.md#workflow-4結構化查詢條件過濾) —— `/ja-query`
-5. [找相似期刊（橫向探索）](docs/zh-Hant/WORKFLOWS.md#workflow-5找相似期刊橫向探索) —— `/ja-similar`
-6. [cover letter 準備](docs/zh-Hant/WORKFLOWS.md#workflow-6cover-letter-準備) —— `/ja-related`
-7. [貢獻你的投稿經驗](docs/zh-Hant/WORKFLOWS.md#workflow-7貢獻你的投稿經驗) —— `/ja-validate`
+1. [找一家適合你論文的期刊](docs/zh-Hant/WORKFLOWS.md#workflow-1找一家適合你論文的期刊) —— `/journal-atlas:ja-recommend`
+2. [比較指定期刊](docs/zh-Hant/WORKFLOWS.md#workflow-2比較指定期刊) —— `/journal-atlas:ja-compare`
+3. [拒稿應對](docs/zh-Hant/WORKFLOWS.md#workflow-3拒稿應對) —— `/journal-atlas:ja-fallback`
+4. [結構化查詢（條件過濾）](docs/zh-Hant/WORKFLOWS.md#workflow-4結構化查詢條件過濾) —— `/journal-atlas:ja-query`
+5. [找相似期刊（橫向探索）](docs/zh-Hant/WORKFLOWS.md#workflow-5找相似期刊橫向探索) —— `/journal-atlas:ja-similar`
+6. [cover letter 準備](docs/zh-Hant/WORKFLOWS.md#workflow-6cover-letter-準備) —— `/journal-atlas:ja-related`
+7. [貢獻你的投稿經驗](docs/zh-Hant/WORKFLOWS.md#workflow-7貢獻你的投稿經驗) —— `/journal-atlas:ja-validate`
 
 ---
 
@@ -168,29 +211,46 @@ Plugin 包含**兩個 skill**，各自處理不同工作流：
 
 ### 語料庫裡實際有什麼
 
-399 篇 curated entries，截至 2026-07-30：
+共 <!--n:total-->566<!--/n--> 筆。下表每個數字都由 `sync_counts.py` 從語料庫計算並在 CI 檢查，因此是現況
+（JCDL 2026 論文描述的是 2026-07-30 的 399 筆，即 tag `jcdl2026` 的狀態）。某一列的筆數可能大於
+Sourced + Estimated + AI-Researched，差額是 Skeleton（共 <!--n:skeleton-->4<!--/n--> 筆）。這裡的「Sourced」指
+逐項附來源的研究，不是有人驗證過；見[分層名稱不代表什麼](#%E7%89%88%E6%9C%AC%E8%88%87%E5%93%81%E8%B3%AA%E5%88%86%E5%B1%A4-tier-system)。
 
-| 領域 | 篇數 | Sourced | Estimated | AI-Researched |
-|---|---:|---:|---:|---:|
-| 心理學 | 160 | 8 | 52 | 100 |
-| 哲學 | 106 | 0 | 0 | **106** |
-| HCI（期刊） | 60 | 0 | 30 | 30 |
-| 認知科學 | 17 | 0 | 17 | 0 |
-| 生物學 | 15 | 0 | 15 | 0 |
-| HCI（會議） | 10 | 0 | 10 | 0 |
-| 綜合型（*Nature*、*Science*、PNAS、PLOS ONE…） | 8 | 0 | 8 | 0 |
-| ML 會議（NeurIPS、ICML、ICLR、AAAI、CVPR） | 5 | 0 | 5 | 0 |
-| 醫學（*NEJM*、*Lancet*、*JAMA*、*BMJ*、*Annals*） | 5 | 0 | 5 | 0 |
-| 質性方法 | 5 | 3 | 2 | 0 |
-| NLP 會議（ACL、EMNLP、NAACL） | 3 | 0 | 3 | 0 |
-| 物理 | 3 | 0 | 3 | 0 |
-| 資料探勘會議（KDD、WWW） | 2 | 0 | 2 | 0 |
+| 領域 | 筆數 | Sourced | Estimated | AI-Researched | 第一手報告 |
+|---|---:|---:|---:|---:|---:|
+| 心理學 | <!--n:entries_psychology-->161<!--/n--> | <!--n:sourced_psychology-->8<!--/n--> | <!--n:estimated_psychology-->0<!--/n--> | <!--n:ai_psychology-->153<!--/n--> | <!--n:first_hand_psychology-->0<!--/n--> |
+| 哲學 | <!--n:entries_philosophy-->123<!--/n--> | <!--n:sourced_philosophy-->23<!--/n--> | <!--n:estimated_philosophy-->0<!--/n--> | **<!--n:ai_philosophy-->99<!--/n-->** | <!--n:first_hand_philosophy-->2<!--/n--> |
+| HCI（期刊） | <!--n:entries_hci-->65<!--/n--> | <!--n:sourced_hci-->5<!--/n--> | <!--n:estimated_hci-->0<!--/n--> | <!--n:ai_hci-->60<!--/n--> | <!--n:first_hand_hci-->1<!--/n--> |
+| 認知科學 | <!--n:entries_cognitive_science-->18<!--/n--> | <!--n:sourced_cognitive_science-->0<!--/n--> | <!--n:estimated_cognitive_science-->0<!--/n--> | <!--n:ai_cognitive_science-->18<!--/n--> | <!--n:first_hand_cognitive_science-->0<!--/n--> |
+| 生物學 | <!--n:entries_biology-->15<!--/n--> | <!--n:sourced_biology-->0<!--/n--> | <!--n:estimated_biology-->0<!--/n--> | <!--n:ai_biology-->15<!--/n--> | <!--n:first_hand_biology-->0<!--/n--> |
+| 教育*（2026-11 新增）* | <!--n:entries_education-->28<!--/n--> | <!--n:sourced_education-->23<!--/n--> | <!--n:estimated_education-->0<!--/n--> | <!--n:ai_education-->4<!--/n--> | <!--n:first_hand_education-->0<!--/n--> |
+| 經濟學*（2026-11 新增）* | <!--n:entries_economics-->6<!--/n--> | <!--n:sourced_economics-->6<!--/n--> | <!--n:estimated_economics-->0<!--/n--> | <!--n:ai_economics-->0<!--/n--> | <!--n:first_hand_economics-->0<!--/n--> |
+| 組織與管理*（2026-11 新增）* | <!--n:entries_management-->11<!--/n--> | <!--n:sourced_management-->6<!--/n--> | <!--n:estimated_management-->0<!--/n--> | <!--n:ai_management-->5<!--/n--> | <!--n:first_hand_management-->0<!--/n--> |
+| AI 與社會*（2026-11 新增）* | <!--n:entries_ai_society-->19<!--/n--> | <!--n:sourced_ai_society-->11<!--/n--> | <!--n:estimated_ai_society-->0<!--/n--> | <!--n:ai_ai_society-->7<!--/n--> | <!--n:first_hand_ai_society-->8<!--/n--> |
+| 圖書資訊學*（2026-11 新增）* | <!--n:entries_library_science-->30<!--/n--> | <!--n:sourced_library_science-->4<!--/n--> | <!--n:estimated_library_science-->0<!--/n--> | <!--n:ai_library_science-->25<!--/n--> | <!--n:first_hand_library_science-->0<!--/n--> |
+| 傳播學*（2026-11 新增）* | <!--n:entries_communication-->10<!--/n--> | <!--n:sourced_communication-->4<!--/n--> | <!--n:estimated_communication-->0<!--/n--> | <!--n:ai_communication-->6<!--/n--> | <!--n:first_hand_communication-->0<!--/n--> |
+| 社會學*（2026-11 新增）* | <!--n:entries_sociology-->5<!--/n--> | <!--n:sourced_sociology-->4<!--/n--> | <!--n:estimated_sociology-->0<!--/n--> | <!--n:ai_sociology-->1<!--/n--> | <!--n:first_hand_sociology-->0<!--/n--> |
+| 人類學*（2026-11 新增）* | <!--n:entries_anthropology-->4<!--/n--> | <!--n:sourced_anthropology-->4<!--/n--> | <!--n:estimated_anthropology-->0<!--/n--> | <!--n:ai_anthropology-->0<!--/n--> | <!--n:first_hand_anthropology-->0<!--/n--> |
+| 政治學*（2026-11 新增）* | <!--n:entries_political_science-->5<!--/n--> | <!--n:sourced_political_science-->5<!--/n--> | <!--n:estimated_political_science-->0<!--/n--> | <!--n:ai_political_science-->0<!--/n--> | <!--n:first_hand_political_science-->1<!--/n--> |
+| 語言學*（2026-11 新增）* | <!--n:entries_linguistics-->4<!--/n--> | <!--n:sourced_linguistics-->4<!--/n--> | <!--n:estimated_linguistics-->0<!--/n--> | <!--n:ai_linguistics-->0<!--/n--> | <!--n:first_hand_linguistics-->0<!--/n--> |
+| 遊戲研究*（2026-11 新增）* | <!--n:entries_game_studies-->6<!--/n--> | <!--n:sourced_game_studies-->3<!--/n--> | <!--n:estimated_game_studies-->0<!--/n--> | <!--n:ai_game_studies-->3<!--/n--> | <!--n:first_hand_game_studies-->0<!--/n--> |
+| HCI（會議） | <!--n:entries_conferences_hci-->21<!--/n--> | <!--n:sourced_conferences_hci-->0<!--/n--> | <!--n:estimated_conferences_hci-->0<!--/n--> | <!--n:ai_conferences_hci-->21<!--/n--> | <!--n:first_hand_conferences_hci-->0<!--/n--> |
+| 綜合型（*Nature*、*Science*、PNAS、PLOS ONE…） | <!--n:entries_multidisciplinary-->9<!--/n--> | <!--n:sourced_multidisciplinary-->0<!--/n--> | <!--n:estimated_multidisciplinary-->0<!--/n--> | <!--n:ai_multidisciplinary-->9<!--/n--> | <!--n:first_hand_multidisciplinary-->0<!--/n--> |
+| ML 會議（NeurIPS、ICML、ICLR、AAAI、CVPR） | <!--n:entries_conferences_ml-->5<!--/n--> | <!--n:sourced_conferences_ml-->0<!--/n--> | <!--n:estimated_conferences_ml-->0<!--/n--> | <!--n:ai_conferences_ml-->5<!--/n--> | <!--n:first_hand_conferences_ml-->0<!--/n--> |
+| 醫學（*NEJM*、*Lancet*、*JAMA*、*BMJ*、*Annals*） | <!--n:entries_medical-->7<!--/n--> | <!--n:sourced_medical-->0<!--/n--> | <!--n:estimated_medical-->0<!--/n--> | <!--n:ai_medical-->7<!--/n--> | <!--n:first_hand_medical-->0<!--/n--> |
+| 質性方法 | <!--n:entries_qualitative_methods-->6<!--/n--> | <!--n:sourced_qualitative_methods-->4<!--/n--> | <!--n:estimated_qualitative_methods-->0<!--/n--> | <!--n:ai_qualitative_methods-->2<!--/n--> | <!--n:first_hand_qualitative_methods-->0<!--/n--> |
+| NLP 會議（ACL、EMNLP、NAACL） | <!--n:entries_conferences_nlp-->3<!--/n--> | <!--n:sourced_conferences_nlp-->0<!--/n--> | <!--n:estimated_conferences_nlp-->0<!--/n--> | <!--n:ai_conferences_nlp-->3<!--/n--> | <!--n:first_hand_conferences_nlp-->0<!--/n--> |
+| 物理 | <!--n:entries_physics-->3<!--/n--> | <!--n:sourced_physics-->0<!--/n--> | <!--n:estimated_physics-->0<!--/n--> | <!--n:ai_physics-->3<!--/n--> | <!--n:first_hand_physics-->0<!--/n--> |
+| 資料探勘會議（KDD、WWW） | <!--n:entries_conferences_data_mining-->2<!--/n--> | <!--n:sourced_conferences_data_mining-->0<!--/n--> | <!--n:estimated_conferences_data_mining-->0<!--/n--> | <!--n:ai_conferences_data_mining-->2<!--/n--> | <!--n:first_hand_conferences_data_mining-->0<!--/n--> |
 
-四個彼此相鄰的領域 —— 心理學、哲學、HCI、認知科學 —— 佔了**語料庫的 88%
-（399 篇中的 353 篇）**。其餘全部是刻意挑選的稀疏樣本：五本綜合型頂刊、五本綜合
-醫學期刊、主要的 ML/NLP 會議。它們是地標，不是覆蓋。
+**第一手報告：<!--n:total-->566<!--/n--> 筆中有 <!--n:first_hand-->12<!--/n--> 筆**，其中 <!--n:first_hand_public_log-->12<!--/n--> 筆引自作者本人公開的投稿紀錄。最後一欄計算的是含有投稿或審稿第一手敘述的條目：`### First-hand reports` 底下的一行，由當事人在這裡寫下的標 `via: contributor`，引自作者公開紀錄的標 `via: public log <網址>`；或較早的標記 `personal experience 年份`、`contributed by @帳號`、`confirmed by personal experience`。這裡沒有人核實過任何一種；`python skills/journal-atlas/scripts/coverage_by_tier.py` 會依分層印出同一個計數。
 
-哪些領域查證為零、為什麼分佈長這樣、單篇 entry 有多完整，見 [docs/zh-Hant/COVERAGE.md](docs/zh-Hant/COVERAGE.md)。
+四個彼此相鄰的領域 —— 心理學、哲學、HCI、認知科學 —— 佔了**語料庫的 <!--n:core_pct-->69<!--/n-->%
+（<!--n:total-->566<!--/n--> 筆中的 <!--n:core-->388<!--/n--> 筆）**。其次是圖書資訊學（<!--n:entries_library_science-->30<!--/n-->）、教育（<!--n:entries_education-->28<!--/n-->）與 AI 與社會
+（<!--n:entries_ai_society-->19<!--/n-->）。其餘都是刻意挑選的稀疏樣本，是上述領域的作者可能會考慮的去處：綜合型科學與
+綜合醫學期刊、各社會科學的少數幾種期刊、主要的 ML/NLP 會議。它們是地標，不是覆蓋。
+
+哪些領域很少或沒有、為什麼分佈長這樣、單篇 entry 有多完整，見 [docs/zh-Hant/COVERAGE.md](docs/zh-Hant/COVERAGE.md)。
 
 ---
 
@@ -215,9 +275,16 @@ Skeleton ──[依同類期刊常識書寫 Soft Metadata]──► Estimated
                                         （無 banner）
 ```
 
-當前分佈：**11 Sourced · 152 Estimated · 236 AI-Researched · 0 Skeleton = 共 399**（379 期刊 + 20 會議）。
+當前分佈：**<!--n:sourced-->114<!--/n--> Sourced · <!--n:estimated-->0<!--/n--> Estimated · <!--n:ai-->448<!--/n--> AI-Researched · <!--n:skeleton-->4<!--/n--> Skeleton = 共 <!--n:total-->566<!--/n-->**（<!--n:journals-->535<!--/n--> 種期刊 + <!--n:conferences-->31<!--/n--> 個會議）。2026-11-23 與 2026-11-24，有 103 筆升為 Sourced：通過 `scripts/tier1_gate.py` 的門檻（7 個 Soft Metadata 小節至少 6 個各有兩行以上附來源），並經過獨立抽查宣稱與來源是否相符。抽查沒有發現與來源矛盾的配對，但有少數只獲得部分支持，已經修正。
 
-與 tier 無關的另一層標記：14 篇帶有**出版狀態橫幅**——12 篇經查證已停刊或更名（每篇都寫明後繼刊，讓被拒的稿子有地方去），2 篇標為休眠（十餘年查無出刊，但也查不到停刊公告）。推薦一個根本無法收稿的刊物，浪費的是作者要不回來的時間，所以這些寧可標記也不默默排進名次。AI-Researched 是 v2 覆蓋優先轉向引入的第三種證據基礎，見 [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md#a-third-evidence-basis-ai-researched-2026-07)。
+**分層名稱不代表什麼。** 沒有任何一層要求第一手的人類報告：**<!--n:total-->566<!--/n--> 筆中有 <!--n:first_hand-->12<!--/n--> 筆**含有投稿或審稿的第一手敘述（`### First-hand reports` 的一行，或 `personal experience 年份`、`contributed by @帳號`）；其中 <!--n:first_hand_public_log-->12<!--/n--> 筆引自作者本人公開的投稿紀錄，而不是貢獻者寫入的。每一筆都由維護者與 AI 模型協作寫成；目前還沒有外部貢獻者。
+
+- **Sourced** 是較深入的逐刊研究，由維護者指示、AI 執行：宣稱附有文章計數與來源 URL。沒有警告橫幅的條目就是這一層。升級不要求任何投過或審過該刊的人參與，也不表示有這樣的人。（舊名「Tier 1 (evidence-backed)」。）
+- **Estimated** 是依同類期刊推估：Soft Metadata 改寫自一群相似期刊的共通慣例，沒有逐刊來源。同樣沒有經人驗證。（舊名「Tier 2 (community estimate)」；「community」指的是這些常識的出處，不是有人審過該筆。）
+- **AI-Researched** 是依公開來源做的逐刊研究，查不到就誠實留白，同樣沒有經人驗證。
+- 評分不讀分層，只讀證據*覆蓋率*，因此 Estimated 條目的欄位會被當成已填寫。見 [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md#what-the-tier-names-do-and-do-not-mean)。
+
+與分層無關的另一種標記是**出版狀態橫幅**。推薦一個無法收稿的刊物，浪費的是作者要不回來的時間，所以自 2026-12-22 起，已停刊或不接受投稿的期刊不會出現在結果裡；系統會說明原因，有後繼刊的也會寫出刊名，讓被拒的稿子有地方去。休眠的期刊（查不到近期出刊，也查不到停刊公告）仍會列出，但附上警告。AI-Researched 是 v2 覆蓋優先轉向引入的第三種證據基礎，見 [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md#a-third-evidence-basis-ai-researched-2026-07)。
 
 完整方法論與升級路徑見 [SEED_DATA_QUALITY.md](SEED_DATA_QUALITY.md)。
 
@@ -227,7 +294,7 @@ Skeleton ──[依同類期刊常識書寫 Soft Metadata]──► Estimated
 
 問任何一個夠強的模型「我這篇該投哪裡」，你會拿到該領域最有名的幾本刊，而且不管模型是否真的知道這本刊，語氣一樣篤定；真正決定結果的費用預算、字數上限、倫理審查、審稿人群，沒有一份是機器讀得到的。
 Journal Atlas 2026-05-12 起步，是一個研究者拿自己的投稿問題做的 dogfood（22 → 163 篇）；2026-07-13 轉向廣度（ISSN spine 加上 AI 研究 pipeline，同一天從 163 篇到 399 篇）；接著花十天找出它哪裡錯了，2026-07-31 公開。
-2026-12-16 起，第二個 AI agent —— [Muse](https://muse.ai/) 上的 **Meta** —— 負責社群研究並開 pull request，每個 PR 都先對照來源審查，再由維護者決定合併什麼（[英文說明](docs/HISTORY.md#2026-12-16--12-17-a-second-agent-doing-the-legwork)）。
+2026-12-16 起，第二個 AI agent —— [Muse](https://muse.ai/) 上的 **Meta** —— 負責社群研究，以帳本與事實表的形式交付；每一列都先對照來源核對，才寫進條目，再由維護者決定合併什麼。
 
 完整歷史（依 commit 日期）見 [docs/zh-Hant/HISTORY.md](docs/zh-Hant/HISTORY.md)。
 
@@ -235,7 +302,7 @@ Journal Atlas 2026-05-12 起步，是一個研究者拿自己的投稿問題做�
 
 ## 自動化 Scripts
 
-`skills/journal-atlas/scripts/` 下的 Python 3.10+ scripts，MIT 授權。各自做什麼見 [docs/zh-Hant/SCRIPTS.md](docs/zh-Hant/SCRIPTS.md)（目前的完整清單見英文版 [docs/SCRIPTS.md](docs/SCRIPTS.md)）；設定見 [scripts/README.md](skills/journal-atlas/scripts/README.md)。
+`skills/journal-atlas/scripts/` 下的 scripts，以及 `scripts/spine/` 的語料管線，都是 Python 3.10+、MIT 授權。各自做什麼見 [docs/zh-Hant/SCRIPTS.md](docs/zh-Hant/SCRIPTS.md)；設定見 [scripts/README.md](skills/journal-atlas/scripts/README.md)。
 
 ---
 
@@ -255,14 +322,16 @@ Journal Atlas 2026-05-12 起步，是一個研究者拿自己的投稿問題做�
 
 ### 路徑二 —— 回填只有你知道的那部分
 
-**如果你投過或審過某本期刊，你手上握有這個專案用任何其他方式都拿不到的資料。** `/ja-validate <journal name>` 會用對話訪談你，然後把 PR-ready 的 patch 寫進 `dist/`。**一本期刊就是實質貢獻。**
+**如果你投過或審過某本期刊，你手上握有這個專案用任何其他方式都拿不到的資料。** `/journal-atlas:ja-validate <journal name>` 會用對話訪談你，然後把 PR-ready 的 patch 寫進 `dist/`。**一本期刊就是實質貢獻。**
+**不用 GitHub 或 Claude Code 也可以：** [網站上的表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)收的是同樣的資訊，不需要帳號。送出的內容不會自動公開。
 它會問哪些問題、你的說法跟現有 entry 牴觸時怎麼處理，見 [docs/zh-Hant/CONTRIBUTING_PATHS.md](docs/zh-Hant/CONTRIBUTING_PATHS.md#路徑二--回填只有你知道的那部分)。
 
 ### 其他路徑
 
-- **`/ja-contribute`** —— 從零冷啟一篇新 entry
+- **`/journal-atlas:ja-contribute`** —— 從零冷啟一篇新 entry
 - **[Submission Experience report](.github/ISSUE_TEMPLATE/submission-experience.md)** —— 結構化的投稿後回顧 issue
 - **傳統 PR** —— 複製 [`TEMPLATE.md`](skills/journal-atlas/TEMPLATE.md)，填你知道的，其餘留白
+- **不用帳號就能建議期刊或更正內容** —— [網站上的表單](https://journal-atlas.chroniclecore.com/zh-hant/contribute/)
 - **指出某篇寫錯了** —— 見[覺得關於某期刊的描述有誤？](#%e8%a6%ba%e5%be%97%e9%97%9c%e6%96%bc%e6%9f%90%e6%9c%9f%e5%88%8a%e7%9a%84%e6%8f%8f%e8%bf%b0%e6%9c%89%e8%aa%a4)
 
 品質標準、命名規範與審查指引見 [CONTRIBUTING.md](CONTRIBUTING.md)。唯一不可談判
@@ -284,9 +353,9 @@ Soft Metadata 會對真實、具名的期刊做主觀描述——審稿文化、
 
 ## 使用案例
 
-完整多輪對話 transcript，端到端展示 skill 能做什麼：
+一個實際走過的例子，從第一個問題到拒稿之後：
 
-- **[Self-State Dynamics in Altered-State Autoethnography](use-cases/self-state-altered-states-autoethnography.md)**（EN）/ **[自我狀態動力學 vs 改變意識狀態自我民族誌](use-cases/zh-Hant/self-state-altered-states-autoethnography.md)**（繁中）—— 8 輪對話涵蓋推薦、條件變更、拒稿應對、比較裁決、超出 coverage 誠實處理
+- **[An Interview Study of a Scheduling App](use-cases/nurses-scheduling-app-interviews.md)**（EN）/ **[一篇排班 app 的訪談研究](use-cases/zh-Hant/nurses-scheduling-app-interviews.md)**（繁中）—— 以一篇虛構的論文走過推薦、新增的開放取用要求、拒稿、比較，以及沒有涵蓋的領域
 
 [`use-cases/`](use-cases/) 內含貢獻 case study 的 template 與投稿指引。
 
@@ -297,7 +366,7 @@ Soft Metadata 會對真實、具名的期刊做主觀描述——審稿文化、
 - **不是期刊排名工具。** 我們提供 metadata，你決定優先序。
 - **不是 predatory journal 黑名單。** 用 [Cabells](https://www2.cabells.com/)。
 - **不是 Scimago / JCR 的替代品。** 我們把它們的量化指標當輔助；我們的價值是那些沒有的軟性元資料。
-- **不是論文發現工具。** 跨網路找跟你研究相關的論文，請用 [Connected Papers](https://www.connectedpapers.com/)、[Research Rabbit](https://www.researchrabbit.ai/)、[Litmaps](https://www.litmaps.com/) 或 [Semantic Scholar](https://www.semanticscholar.org/)。我們的 `/ja-related` 只在**指定期刊內**找相關論文 —— 適合 cover letter 準備。
+- **不是論文發現工具。** 跨網路找跟你研究相關的論文，請用 [Connected Papers](https://www.connectedpapers.com/)、[Research Rabbit](https://www.researchrabbit.ai/)、[Litmaps](https://www.litmaps.com/) 或 [Semantic Scholar](https://www.semanticscholar.org/)。我們的 `/journal-atlas:ja-related` 只在**指定期刊內**找相關論文 —— 適合 cover letter 準備。
 
 ---
 
@@ -320,7 +389,7 @@ Journal Atlas 跟以下工具搭配良好 —— 每個工具回答不同問題�
 1. 用 B!SON 發現候選期刊
 2. 讀 Journal Atlas 條目，了解該期刊軟性條件
 3. 用 Cabells 交叉確認非 predatory
-4. 用 `/ja-related` 在選定期刊內找要引用的論文
+4. 用 `/journal-atlas:ja-related` 在選定期刊內找要引用的論文
 
 ---
 
@@ -335,11 +404,11 @@ Journal Atlas 立基於 20 年期刊推薦器的傳統，從 JANE（2007）到 B
 
 ## 致謝
 
-**創始作者**：Meng-Han Lee（[Zaious](https://zaious.dev/)），獨立 HCI 研究者、AI Agent Architect。[Agentic Social Affordance Framework (ASAF)](https://doi.org/10.5281/zenodo.19652278) 的提出者。
+**創始作者**：Meng-Han Lee（[Zaious](https://zaious.dev/)），獨立 HCI 研究者、AI Agent Architect。[Agentic Social Affordance Framework (ASAF)](https://doi.org/10.3389/fcomp.2026.1860996) 的提出者。
 
 **AI Agent Team**：ChronicleCore —— 在 Zaious 主導下協作的多 agent 系統。架構師：Cardinal（樞機師 / Yui）。其他成員會隨貢獻陸續列名。完整團隊與貢獻者名冊見 [AUTHORS.md](AUTHORS.md)。
 
-由研究者打造、為研究者打造、由社群維護。
+由研究者打造、為研究者打造。歡迎貢獻。
 
 影響本專案設計的工具、論文、概念完整列表見 [INSPIRATION.md](INSPIRATION.md) —— 包括 ScienceClaw venue-templates 語料庫，為若干 entries 貢獻了 Format 與家族層 Soft Metadata 內容。
 

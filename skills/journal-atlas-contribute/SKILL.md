@@ -18,8 +18,18 @@ evidence-backed journal metadata — specifically the Soft Metadata that
 algorithms cannot extract (reviewer culture, framing requirements, sensitive
 topic tolerance, methodological preferences, submission practicalities).
 
-The journal data lives at `../journal-atlas/references/journals/`. The schema
-is defined by `../journal-atlas/TEMPLATE.md` (currently v1.3).
+This skill's folder is `${CLAUDE_SKILL_DIR}`. Paths that begin with
+`../journal-atlas/` are relative to that folder, not to the user's working
+folder; `dist/` is in the user's working folder. If the line above shows a
+variable name instead of a real path, use the folder that holds this SKILL.md.
+
+The entries are in `../journal-atlas/references/journals/`. Their structure is
+defined by `../journal-atlas/TEMPLATE.md` (the first line gives its version).
+
+A GitHub account is not needed. Say so early: at the end the user can choose
+between a pull request, sending the text from this session, and the form at
+https://journal-atlas.chroniclecore.com/contribute/. If the user has only one
+thing to say, or no time for an interview, point to the form right away.
 
 ## When This Skill Activates
 
@@ -51,7 +61,7 @@ When an entry **already exists** for the journal the user mentions.
    > experience?"
 
 4. **For each claim the user confirms**: note it as `(confirmed by personal
-   experience YYYY)` — this upgrades evidence quality.
+   experience YYYY)`, with the year of the submission or review.
 
 5. **For each claim the user corrects or expands**: capture the correction
    with the user's phrasing, then ask for the evidence basis:
@@ -62,11 +72,12 @@ When an entry **already exists** for the journal the user mentions.
    correct TEMPLATE subsection and mark as `(personal experience YYYY,
    contributed by @handle)`.
 
-7. **Check for an Estimated banner**: if the entry has an Estimated (family-level estimate)
-   banner, tell the user: "This entry is currently Estimated — your direct
-   experience is exactly the kind of evidence that upgrades it. If we can
-   confirm or replace enough community-estimate fields with experience-backed
-   data, we can propose removing the banner."
+7. **Record the report itself**: ask for the few facts of the "First-hand
+   reports" line (see [INTERVIEW_PROTOCOL.md](INTERVIEW_PROTOCOL.md), section 10)
+   and add one line per reporter to the entry's `### First-hand reports`
+   section. This line is what makes an entry count as having a first-hand
+   report. Then look at the Identity row "Submission Languages": if it is
+   missing or pending, ask the language question (section 9).
 
 8. **Generate a patch**: output a Markdown diff showing only the changed
    lines + a new Changelog row:
@@ -74,9 +85,8 @@ When an entry **already exists** for the journal the user mentions.
    | YYYY-MM-DD | Soft Metadata validated/augmented via contributor interview | @handle |
    ```
 
-9. **Guide the user to submit**: "Copy this patch into a new PR on
-   [github.com/Zaious/journal-atlas](https://github.com/Zaious/journal-atlas).
-   If you're not familiar with GitHub PRs, I can walk you through it."
+9. **Save and send**: write the patch to a file and offer the three ways to send
+   it. See [Output Persistence](#output-persistence-mandatory).
 
 ### Mode A — Cold Contribute (new entry from scratch)
 
@@ -88,11 +98,17 @@ When **no entry exists** for the journal the user mentions.
    `../journal-atlas/references/journals/` to verify it's not already covered
    under a different slug.
 
-2. **Offer to scaffold with OpenAlex**: "I can auto-fill Identity, Metrics,
-   Subject Density, and OA data from OpenAlex. Want me to run
-   `scripts/import_openalex.py`?"
-   If yes: run it and present the auto-generated structural fields.
-   If no: start from the blank TEMPLATE.
+2. **Offer to scaffold with OpenAlex**: "I can fill in Identity, Metrics,
+   Subject Density, and OA data from OpenAlex. Shall I?"
+   If yes, run this with the journal's ISSN and field. `--dry-run` prints the
+   draft instead of writing it into the skill's own folder; it needs the Python
+   package `pyalex` and the network:
+
+   ```bash
+   python "${CLAUDE_SKILL_DIR}/../journal-atlas/scripts/import_openalex.py" --issn 1568-7759 --field psychology --dry-run
+   ```
+
+   If no, or if it does not run: start from the blank TEMPLATE.
 
 3. **Interview for Soft Metadata**: walk through the seven Soft Metadata
    subsections one at a time. Don't dump all questions at once — ask 1-2
@@ -101,17 +117,25 @@ When **no entry exists** for the journal the user mentions.
 
 4. **Interview for Strategic Notes**: after Soft Metadata, ask about:
    - Hard Blockers they know of
-   - Submission experience (how long did review take? how many R&R rounds?)
+   - Languages in which the journal takes full manuscripts
+   - Submission experience for the "First-hand reports" line (year, outcome, how
+     long review took, how many R&R rounds)
    - What kind of paper thrives here vs. what doesn't
    - Rejection Fallback Chain: "If this journal rejected you, where would
      you try next?"
 
 5. **Generate full entry**: output a complete `.md` file conforming to
-   TEMPLATE v1.3. Mark all auto-filled fields with their source ("OpenAlex",
+   the TEMPLATE. Mark all auto-filled fields with their source ("OpenAlex",
    "publisher guidelines") and all interview-derived fields with
    `(personal experience YYYY, contributed by @handle)`.
 
-6. **Guide the user to submit**: same PR guidance as Mode B.
+6. **Check it**, once it is saved (see below):
+
+   ```bash
+   python "${CLAUDE_SKILL_DIR}/../journal-atlas/scripts/validate_structure.py" dist/contributed_<slug>.md
+   ```
+
+7. **Save and send**: as in Mode B.
 
 ## Conversational Rules
 
@@ -129,8 +153,8 @@ When **no entry exists** for the journal the user mentions.
 
 4. **Cite what you're filling.** After each extracted data point, say
    which TEMPLATE field it goes into and what the current value is
-   (if Mode B): "I'll update Framing Requirements from 'community
-   estimate' to your description. OK?"
+   (if Mode B): "Framing Requirements says 'pending' now. I'll put your
+   description there. OK?"
 
 5. **Explain the impact.** When the user adds something, tell them
    concretely what it enables: "This lets the recommendation skill avoid
@@ -156,18 +180,23 @@ When the patch is ready (either Mode A full entry or Mode B diff):
 
 3. After writing, tell the user:
    - The exact file path
-   - A copy-paste instruction: "Open this file, copy the content, and paste into a new PR on https://github.com/Zaious/journal-atlas — fork the repo, edit `skills/journal-atlas/references/journals/<field>/<slug>.md`, replace/add the section, and open the PR."
-   - Offer to walk them through the GitHub PR mechanics if they're not familiar
-   - A second route for people without a GitHub account: "I can also send this
-     file to the Journal Atlas maintainers for you, no GitHub needed." See
-     [Sending without GitHub](#sending-without-github) below.
+   - The three ways to send it, and let them choose:
+     1. **From this session, no account needed**: "I can send this file to the
+        maintainers for you." See
+        [Sending without GitHub](#sending-without-github) below.
+     2. **The web form, no account needed**: paste the file's content at
+        https://journal-atlas.chroniclecore.com/contribute/
+     3. **A pull request**: on https://github.com/Zaious/journal-atlas, fork the
+        repository, edit
+        `skills/journal-atlas/references/journals/<field>/<slug>.md`, replace or
+        add the section, and open the pull request. Offer to walk them through it.
 
 4. Do NOT mark the session done until step 2 is verified complete.
 
 ### Sending without GitHub
 
-Offer this as the alternative to a PR. Never send without the user's explicit
-"yes" in this session; an earlier general agreement does not count.
+Never send without the user's explicit "yes" in this session; an earlier general
+agreement does not count.
 
 1. **Explain consent in one sentence first**: "If you send it, the maintainers
    may publish your text in the knowledge base under CC BY-SA 4.0 after review;
@@ -181,7 +210,7 @@ Offer this as the alternative to a PR. Never send without the user's explicit
    escapes it correctly, for example:
 
    ```sh
-   python3 -c 'import json,sys; print(json.dumps({"kind":"patch","source":"skill","venue":sys.argv[1],"message":open(sys.argv[2],encoding="utf-8").read(),"consent":True}))' \
+   python -c 'import json,sys; print(json.dumps({"kind":"patch","source":"skill","venue":sys.argv[1],"message":open(sys.argv[2],encoding="utf-8").read(),"consent":True}))' \
      "<venue slug or name>" "dist/patch_<slug>_<YYYY-MM-DD>.md" \
    | curl -sS -X POST https://api.journal-atlas.chroniclecore.com/api/contribute \
        -H 'Content-Type: application/json' --data-binary @-
@@ -192,9 +221,9 @@ Offer this as the alternative to a PR. Never send without the user's explicit
    up to 20,000 characters for a patch; `venue` up to 200.
 5. **Report the result**. A `202` answer looks like
    `{"id": "c-…", "received": "…"}`: tell the user the id (they can quote it to
-   ask about or withdraw the submission) and that a person-directed review
-   follows (Claude checks it against sources, the maintainer decides), that it
-   can take time, and that nothing goes live automatically.
+   ask about or withdraw the submission), that it is reviewed first (an AI
+   checks it against sources, the maintainer decides), that this can take time,
+   and that nothing goes live automatically.
 6. **If it fails** (no network, `429` rate limit, `503` unavailable, `413`
    too long, `422` with a reason): say so plainly, keep the `dist/` file, and
    offer the other routes: the web form at
@@ -202,34 +231,33 @@ Offer this as the alternative to a PR. Never send without the user's explicit
    content), or the PR route above. Fix a `422` only if the reason is clear
    (for example a missing venue); do not retry a `429` or `503` in a loop.
 
-The PR route stays exactly as it is; this is an extra door, not a replacement.
-
 ### Why this matters
 
-Without persisted output, a 30-minute interview becomes throwaway work the moment the chat closes. The `dist/` file is the contributor's portable artifact — they can revisit it, share it with collaborators, or actually open the PR a week later.
-
-`dist/` is `.gitignore`-friendly (we don't commit contributed drafts to the journal-atlas repo; only the PR-submitted final version reaches `references/journals/`).
+Without persisted output, a 30-minute interview becomes throwaway work the moment the chat closes. The `dist/` file is the contributor's portable artifact — they can come back to it, share it with collaborators, or send it a week later.
 
 ## What This Skill Does NOT Do
 
-- Does not recommend journals (that's `/ja-recommend`)
-- Does not compare journals (that's `/ja-compare`)
-- Does not search for papers (that's `/ja-related`)
+- Does not recommend journals (that's `/journal-atlas:ja-recommend`)
+- Does not compare journals (that's `/journal-atlas:ja-compare`)
+- Does not search for papers (that's `/journal-atlas:ja-related`)
 - Does not modify journal files directly — it generates patches for human
   review via PR or the review queue; nothing it sends is published
   automatically
 
-## Coverage of Mode B
+## Where Mode B helps most
 
-Mode B works on any entry in `../journal-atlas/references/journals/`.
-As of 2026-12: 493 entries across 20 field directories plus conferences.
-Estimated entries (149, marked by a warning banner) are the
-highest-leverage targets for Mode B: their soft metadata is a family-level estimate.
+Mode B works on any entry in `../journal-atlas/references/journals/`. The
+knowledge base has <!--n:total-->566<!--/n--> entries; <!--n:first_hand-->12<!--/n-->
+of them carry a first-hand report. The <!--n:ai-->448<!--/n--> AI-Researched
+entries gain most: their policies and topics come from cited pages, and most
+say little or nothing about reviewers, framing and how a submission goes. In
+every entry, look for `*(pending)*`, blanks with a reason, and "no source": the
+user may know the answer.
 
 ## Output Quality
 
 Every generated patch must:
-- Conform to TEMPLATE v1.3 structure (validate with `scripts/validate_structure.py`)
+- Follow the TEMPLATE's structure (a full entry must pass `validate_structure.py`, see Mode A)
 - Include evidence source for every Soft Metadata claim
 - Include a Changelog row
 - Not contain personally identifiable information about third parties

@@ -51,9 +51,15 @@ If you've contributed and want to be listed here explicitly, open a PR adding yo
 
 See [CITATION.cff](CITATION.cff) for the machine-readable citation format. GitHub will automatically render a "Cite this repository" button using this file.
 
-For human-readable citation:
+For human-readable citation, the paper:
 
-> Lee, M.-H. (2026). *Journal Atlas: A Community-Maintained Knowledge Base of Academic Journal Fit Metadata*. ChronicleCore AI Agent Team. https://github.com/Zaious/journal-atlas
+> Lee, M.-H. (2026). Journal Atlas: Venue Fit Scoring Under Incomplete Evidence, and the Corpus Method It Requires. In *Proceedings of the 26th ACM/IEEE Joint Conference on Digital Libraries* (JCDL '26), 1–5. ACM. https://doi.org/10.1145/3805696.3846515
+
+The project itself:
+
+> Lee, M.-H. (2026). *Journal Atlas: A Community-Maintained Knowledge Base of Academic Journal Fit Metadata*. ChronicleCore AI Agent Team. https://doi.org/10.5281/zenodo.22272330
+
+That DOI follows the newest release. Which DOI to use for the state the paper reports: [README, Published version](README.md#published-version).
 
 ## Partnerships & Integrations
 
