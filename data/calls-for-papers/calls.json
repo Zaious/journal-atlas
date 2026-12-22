@@ -18,6 +18,10 @@
         "Philosophy of Mind"
       ],
       "official_url": "https://qstr2027.qstr.workers.dev/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -49,6 +53,28 @@
         "Continental Philosophy"
       ],
       "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2398-9777",
+        "name": "Deleuze and Guattari Studies",
+        "publisher": "Edinburgh University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -79,6 +105,10 @@
         "Philosophy of Social Science"
       ],
       "official_url": "https://drive.google.com/file/d/1Des71HFxu0jezY8ULeo9YC62josIlzWG/view",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -117,6 +147,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.mlhmi.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -155,6 +189,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.icaie.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -187,6 +225,10 @@
         "computer science"
       ],
       "official_url": "https://www.airccse.org/journal/iju/index.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -216,6 +258,32 @@
         "General"
       ],
       "official_url": "https://ips-bas.org/BJP/call-for-papers/",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "1313-888X",
+        "name": "Balkan Journal of Philosophy",
+        "publisher": "Philosophy Documentation Center",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -245,6 +313,19 @@
         "General"
       ],
       "official_url": "https://socialsciencesresearch.com/SL",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "3078-3933",
+        "name": "Social lens.",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -274,6 +355,19 @@
         "General"
       ],
       "official_url": "https://digitalsocialsciences.com/DSS",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "3078-4972",
+        "name": "Digital social sciences.",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -309,6 +403,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -344,6 +442,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -381,6 +483,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -416,6 +522,10 @@
         "mode": "in-person"
       },
       "official_url": "https://hmathens.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -444,6 +554,10 @@
         "General"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -473,6 +587,10 @@
         "Philosophical Traditions"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -501,6 +619,10 @@
         "Philosophy of Social Science"
       ],
       "official_url": "https://link.springer.com/collections/bhfdbaehbi",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -530,6 +652,35 @@
         "20th Century Philosophy"
       ],
       "official_url": "https://www.mdpi.com/journal/philosophies/special_issues/HQADB63NN1",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2409-9287",
+        "name": "Philosophies",
+        "publisher": "Multidisciplinary Digital Publishing Institute",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -564,6 +715,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -601,6 +756,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.shanyafeng.com/obj27",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -636,6 +795,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -673,6 +836,10 @@
         "mode": "in-person"
       },
       "official_url": "https://inquirynetwork.weebly.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -702,6 +869,35 @@
         "Philosophy of Religion"
       ],
       "official_url": "https://www.degruyterbrill.com/publishing/for-authors/journal-authors/opth_cfp_philosophy-of-brazilian-religions",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2300-6579",
+        "name": "Open Theology",
+        "publisher": "De Gruyter Open",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -732,6 +928,10 @@
         "Aesthetics"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -760,6 +960,10 @@
         "General"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -790,6 +994,10 @@
         "Meta-Ethics"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -827,6 +1035,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.cilecenter.org/public-outreach/announcements/call-papers-research-seminar-economic-cosmologies-and-ethics-islamic",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -854,6 +1066,10 @@
       "status": "open",
       "topics": [],
       "official_url": "https://publicera.kb.se/aejpr/cfp1",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -880,6 +1096,10 @@
       "status": "open",
       "topics": [],
       "official_url": "https://sites.google.com/view/few2027/home",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -915,6 +1135,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -950,6 +1174,10 @@
         "mode": "in-person"
       },
       "official_url": "https://shaunak-phadnis.github.io/nictacg-2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -985,6 +1213,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.ru.nl/en/about-us/events/vital-frontiers-political-myth-and-apocalyptic-imaginaries-in-silicon-valley",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1015,6 +1247,10 @@
         "Applied Ethics"
       ],
       "official_url": "https://academic.oup.com/intersections/pages/about",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1044,6 +1280,20 @@
         "Social and Political Philosophy"
       ],
       "official_url": "https://www.pdcnet.org/socphiltoday",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "1543-4044",
+        "name": "Social Philosophy Today",
+        "publisher": "Philosophy Documentation Center",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1080,6 +1330,10 @@
         "mode": "in-person"
       },
       "official_url": "https://bshp.org.uk/events/bshp-annual-conference/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1117,6 +1371,10 @@
         "mode": "online"
       },
       "official_url": "https://www.inmindsupport.com/memory-forgetting-creating",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1164,6 +1422,10 @@
         "mode": "in-person"
       },
       "official_url": "https://selac.ipb.pt/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -1196,6 +1458,23 @@
         "anthropology"
       ],
       "official_url": "https://www.facebook.com/events/2994522464229521",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2450-2561",
+        "name": "The Polish Journal of the Arts and Culture",
+        "publisher": "Wydawnictwo Uniwersytetu Jagiellońskiego",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -1234,6 +1513,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.aischolar.com/u/miqaqu",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -1264,6 +1547,10 @@
         "Value Theory"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1297,6 +1584,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1330,6 +1621,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1365,6 +1660,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1399,6 +1698,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1434,6 +1737,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1468,6 +1775,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1503,6 +1814,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.politicalconcepts.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1534,6 +1849,9 @@
         "Social and Political Philosophy"
       ],
       "official_url": null,
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1569,6 +1887,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1604,6 +1926,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.acpcpa.ca/cpages/current",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1641,6 +1967,16 @@
         "mode": "in-person"
       },
       "official_url": "http://www.pheno.ulg.ac.be/sem/?num_id=19&page=1&lang=fr",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "pheno.ulg.ac.be"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1675,6 +2011,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.ohiophilosophy.org/home",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1704,6 +2044,10 @@
         "General"
       ],
       "official_url": "http://styrjournal.com/submissions",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1751,6 +2095,10 @@
         "mode": "in-person"
       },
       "official_url": "https://inpact-psychologyconference.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -1788,6 +2136,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1825,6 +2177,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1861,6 +2217,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -1899,6 +2259,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.icnlp.net/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -1937,6 +2301,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.icibe.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -1974,6 +2342,10 @@
         "mode": "hybrid"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2010,6 +2382,10 @@
         "mode": "in-person"
       },
       "official_url": "http://eptc-tcep.net/call-for-papers/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2043,6 +2419,10 @@
         "mode": "online"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2071,6 +2451,10 @@
         "Philosophical Traditions"
       ],
       "official_url": "https://journal.lib.uoguelph.ca/index.php/nnhp/announcement/view/288",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2104,6 +2488,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.epsse.org/epsse-2027",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2139,6 +2527,10 @@
         "mode": "in-person"
       },
       "official_url": "https://sites.google.com/site/legalphilosophyworkshop/cfa-for-2027-lpw?authuser=0",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2172,6 +2564,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2209,6 +2605,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2246,6 +2646,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2279,6 +2683,10 @@
         "mode": "in-person"
       },
       "official_url": "https://sites.google.com/usc.edu/usc-ucla-conference",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2316,6 +2724,10 @@
         "mode": "in-person"
       },
       "official_url": "https://forms.cloud.microsoft/e/aECTVA03dF",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2349,6 +2761,10 @@
         "mode": "in-person"
       },
       "official_url": "https://northamericankantsociety.org/page-1830703",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2384,6 +2800,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2418,6 +2838,10 @@
         "mode": "online"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2449,6 +2873,9 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": null,
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2485,6 +2912,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2522,6 +2953,16 @@
         "mode": "in-person"
       },
       "official_url": "https://cola.unh.edu/responsible-governance-sustainable-citizenship-project/rgscp-events/carlyle-conference",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "cola.unh.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2551,6 +2992,10 @@
         "General"
       ],
       "official_url": "http://www.upenn.edu/foundations",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2586,6 +3031,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2623,6 +3072,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.prindleinstitute.org/mes/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2659,6 +3112,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2696,6 +3153,16 @@
         "mode": "in-person"
       },
       "official_url": "https://www.gonzaga.edu/informatics-and-applied-technology/events-and-stories/value-and-responsibility-in-ai",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "gonzaga.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2725,6 +3192,10 @@
         "General"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2762,6 +3233,10 @@
         "mode": "in-person"
       },
       "official_url": "https://filosofie.unibuc.ro/colocviul-national-al-doctoranzilor-cu-participare-internationala-editia-a-ii-a-vivere-despre-viu-si-sensurile-vietii-organizat-de-scoala-doctorala-de-filosofie-a-universitatii/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2799,6 +3274,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2834,6 +3313,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2866,6 +3349,16 @@
         "mode": "in-person"
       },
       "official_url": "https://www.wm.edu/as/philosophy/diversephilosophiesclub/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "wm.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2899,6 +3392,10 @@
         "mode": "in-person"
       },
       "official_url": "https://ansgarhoyskole.no/forskning/arrangementer/whats-in-a-good-life-3rd-cross-sectional-conference",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2934,6 +3431,10 @@
         "mode": "online"
       },
       "official_url": "https://inquirynetwork.weebly.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -2972,6 +3473,10 @@
         "mode": "in-person"
       },
       "official_url": "https://iciai.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -3009,6 +3514,10 @@
         "mode": "in-person"
       },
       "official_url": "https://sites.google.com/view/dre-4-bristol/home",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3046,6 +3555,10 @@
         "mode": "hybrid"
       },
       "official_url": "https://hiw.kuleuven.be/cmprpc/events/longtermdevelopmentsleuven2027/home",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3083,6 +3596,10 @@
         "mode": "in-person"
       },
       "official_url": "https://eptc-tcep.net/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3120,6 +3637,10 @@
         "mode": "in-person"
       },
       "official_url": "https://inem2027.sciencesconf.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3157,6 +3678,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3192,6 +3717,10 @@
         "mode": "in-person"
       },
       "official_url": "https://cshps.ca/annual-conference/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3238,6 +3767,10 @@
         "mode": "in-person"
       },
       "official_url": "https://aiandphilosophy.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3266,6 +3799,10 @@
         "Applied Ethics"
       ],
       "official_url": "https://link.springer.com/collections/hjddfhehgi",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3296,6 +3833,10 @@
         "Philosophy of Mind"
       ],
       "official_url": "https://www.the-pamba.com/events",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3324,6 +3865,10 @@
         "Value Theory"
       ],
       "official_url": "https://davidfaraci.com/tomato2",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3354,6 +3899,9 @@
         "General Philosophy of Science"
       ],
       "official_url": "https://link.springer.com/collections/dgjhfehdbd",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3381,6 +3929,9 @@
       "status": "open",
       "topics": [],
       "official_url": "https://link.springer.com/collections/icbbbdcbig",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3418,6 +3969,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3451,6 +4006,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.apaonline.org/page/TeachingHub2027CFP",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3487,6 +4046,10 @@
         "mode": "in-person"
       },
       "official_url": "https://heidegger-circle.org/wp-content/themes/hcstheme/pdf/CFP_2026.pdf",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3524,6 +4087,16 @@
         "mode": "in-person"
       },
       "official_url": "https://www.umsl.edu/~slacrr/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "umsl.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3559,6 +4132,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3588,6 +4165,10 @@
         "General"
       ],
       "official_url": "https://www.negativepress.ie/negative-journal",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3623,6 +4204,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.southcarolinaphilosophy.org/2027-meeting",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3660,6 +4245,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.iacap.org/2026/10/17/iacap-2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3694,6 +4283,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3731,6 +4324,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3768,6 +4365,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3803,6 +4404,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3840,6 +4445,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3877,6 +4486,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.SPT2027.cn",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3913,6 +4526,10 @@
         "mode": "in-person"
       },
       "official_url": "https://sites.google.com/view/sehi-efficientcause/home",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3948,6 +4565,10 @@
         "mode": "in-person"
       },
       "official_url": "https://relcfp.com/cfp/2026/11/12/cfp-mundane-religion-2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -3985,6 +4606,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4020,6 +4645,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4057,6 +4686,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.medialab-uniovi.es/VcongresoIF.php",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4094,6 +4727,16 @@
         "mode": "hybrid"
       },
       "official_url": "https://ceppa.wp.st-andrews.ac.uk/workshop-self-effacement-moral-reasons-and-practical-deliberation/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "ceppa.wp.st-andrews.ac.uk"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4129,6 +4772,16 @@
         "mode": "in-person"
       },
       "official_url": "http://publish.illinois.edu/gradphilosophyconference",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "publish.illinois.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4166,6 +4819,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4201,6 +4858,16 @@
         "mode": "in-person"
       },
       "official_url": "https://shprs.asu.edu/gradphiconference",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "shprs.asu.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4231,6 +4898,10 @@
         "Asian Philosophy"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4264,6 +4935,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4299,6 +4974,10 @@
         "mode": "in-person"
       },
       "official_url": "https://sites.google.com/view/mkf-ffst/english",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4336,6 +5015,10 @@
         "mode": "hybrid"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4371,6 +5054,10 @@
         "mode": "in-person"
       },
       "official_url": "https://politicaltheorynorth.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4400,6 +5087,16 @@
         "Philosophical Traditions"
       ],
       "official_url": "https://sites.duke.edu/sharelab/open-call/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "sites.duke.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4437,6 +5134,10 @@
         "mode": "in-person"
       },
       "official_url": "https://indico.global/event/19988/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4473,6 +5174,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.mhh.de/en/institute-centers-research-institutes/institute-of-history-ethics-and-philosophy-of-medicine/events/workshop-attitudes-in-professional-ethics-education",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4510,6 +5215,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.wpia.uni.lodz.pl/en/5/news/details/republicanism-in-central-and-eastern-europe-methodology-and-history",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4545,6 +5254,10 @@
         "mode": "in-person"
       },
       "official_url": "https://uclouvain.be/en/uclouvain_content/21777",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4583,6 +5296,10 @@
         "mode": "in-person"
       },
       "official_url": "https://iis-international.org/its2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -4621,6 +5338,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.aischolar.com/u/AFvAZb",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -4652,6 +5373,10 @@
         "Value Theory, Miscellaneous"
       ],
       "official_url": "https://www.disciplinefilosofiche.it/en/discipline-filosofiche-xxxvii-1-2027-le-analisi-fenomenologiche-delle-emozioni-nelle-loro-implicazioni-ontologiche-e-metafisiche-a-cura-di-giuliana-mancuso/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4696,6 +5421,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4733,6 +5462,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.Ntxpa.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4768,6 +5501,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.oist.jp/conference/biosemiotics2027",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4803,6 +5540,10 @@
         "mode": "in-person"
       },
       "official_url": "http://oxgradconference.wixsite.com",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4840,6 +5581,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4875,6 +5620,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4908,6 +5657,10 @@
         "mode": "online"
       },
       "official_url": "https://byungchulhanstudies.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4945,6 +5698,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.fregesociety.org/events/ifs-2027-bi-annual-meeting",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -4981,6 +5738,16 @@
         "mode": "in-person"
       },
       "official_url": "https://liberalarts.tulane.edu/philosophy/news-events/tulane-german-philosophy-workshop",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "liberalarts.tulane.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5016,6 +5783,16 @@
         "mode": "in-person"
       },
       "official_url": "https://www.upf.edu/web/traduccio/w/international-symposium-re-thinking-the-margins-of-translation",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "upf.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5049,6 +5826,10 @@
         "mode": "in-person"
       },
       "official_url": "https://forms.gle/McNGq1VnH3kSfonn6",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5084,6 +5865,10 @@
         "mode": "in-person"
       },
       "official_url": "https://mcct.site/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5121,6 +5906,10 @@
         "mode": "hybrid"
       },
       "official_url": "https://classifyingthemind.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5156,6 +5945,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.jonathanschaffer.org/mayhem2027-apply.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5192,6 +5985,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.bmoralproject.com/cfp-workshop-april-2027",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5229,6 +6026,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5265,6 +6066,16 @@
         "mode": "in-person"
       },
       "official_url": "https://blogs.uoregon.edu/ier2027/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "blogs.uoregon.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5300,6 +6111,10 @@
         "mode": "in-person"
       },
       "official_url": "https://melissajacquart.com/public-philosophy-in-theory-and-practice-2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5338,6 +6153,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.icaies.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -5374,6 +6193,10 @@
         "mode": "in-person"
       },
       "official_url": "https://isosonline.org/Upcoming-conference",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5411,6 +6234,10 @@
         "mode": "hybrid"
       },
       "official_url": "https://sure-workshop.weebly.com/current-workshop.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5445,6 +6272,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5480,6 +6311,16 @@
         "mode": "in-person"
       },
       "official_url": "https://www.bentley.edu/centers/center-for-business-ethics/workshop",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "bentley.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5513,6 +6354,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5550,6 +6395,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.socphilpsych.org/meetings.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5581,6 +6430,10 @@
         "Value Theory"
       ],
       "official_url": "https://www.wlu.edu/mudd-center/mudd-undergraduate-journal-of-ethics",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5616,6 +6469,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5647,6 +6504,10 @@
         "Aesthetics"
       ],
       "official_url": "https://nesirdergisi.com/index.php/nesir/announcement/view/13",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5685,6 +6546,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.iaria.org/conferences2027/ACHI27.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -5722,6 +6587,10 @@
         "mode": "in-person"
       },
       "official_url": "https://s2027.siggraph.org/program/technical-papers/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -5759,6 +6628,10 @@
         "mode": "hybrid"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5796,6 +6669,10 @@
         "mode": "hybrid"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5830,6 +6707,10 @@
         "mode": "in-person"
       },
       "official_url": "https://cscp-scpc.ca/?page_id=6",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5865,6 +6746,10 @@
         "mode": "in-person"
       },
       "official_url": "https://forseeproject.eu/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5895,6 +6780,16 @@
         "Value Theory"
       ],
       "official_url": "https://pjaesthetics.uj.edu.pl/en_GB/news/-/journal_content/56_INSTANCE_oOnQUgaMNW2v/138618288/159137122",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "pjaesthetics.uj.edu.pl"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5922,6 +6817,10 @@
       "status": "open",
       "topics": [],
       "official_url": "https://www.ifiasa.com/ifijisr",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5953,6 +6852,10 @@
         "Social and Political Philosophy"
       ],
       "official_url": "https://puncta.journals.villanova.edu/index.php/puncta/announcement/view/15",
+      "verification": {
+        "status": "unverified",
+        "reason": "a one-word name is not matched without an address or an ISSN"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -5982,6 +6885,10 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": "https://icsacinstitute.org/journal",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6012,6 +6919,10 @@
         "Philosophy of Cognitive Science"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6047,6 +6958,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6082,6 +6997,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6112,6 +7031,10 @@
         "Value Theory"
       ],
       "official_url": "https://www.cle.unicamp.br/cle/pt-br/node/2296?language_content_entity=pt-br",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6144,6 +7067,10 @@
         "mode": "hybrid"
       },
       "official_url": "https://billdavis0.wixsite.com/ghc-2027",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6181,6 +7108,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.withthegreats.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6216,6 +7147,16 @@
         "mode": "in-person"
       },
       "official_url": "https://www.ntu.edu.sg/soh/news-events/conferences/foundations-of-physics-conference-2027",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "ntu.edu.sg"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6251,6 +7192,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.frankfurt-school.de/en/events/frankmeta-conference",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6286,6 +7231,10 @@
         "mode": "online"
       },
       "official_url": "https://conference2027.rcell.co.in",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6319,6 +7268,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6348,6 +7301,10 @@
         "General"
       ],
       "official_url": "https://drive.google.com/file/d/17n_vdNC9iTWS-1acZrQjipyUn2x-aGDT/view?usp=sharing",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6384,6 +7341,16 @@
         "mode": "in-person"
       },
       "official_url": "https://philosophy.jhu.edu/event/the-social-metaphysics-workshop-2027/",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "philosophy.jhu.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6419,6 +7386,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6453,6 +7424,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6488,6 +7463,10 @@
         "mode": "in-person"
       },
       "official_url": "https://dgs2027.eventsairsite.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6519,6 +7498,10 @@
         "Aesthetics"
       ],
       "official_url": "https://technophany.philosophyandtechnology.network/announcement/view/365",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6552,6 +7535,10 @@
         "mode": "in-person"
       },
       "official_url": "https://generic.unipv.it/en/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6580,6 +7567,10 @@
         "General"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6617,6 +7608,16 @@
         "mode": "in-person"
       },
       "official_url": "https://ethicsofblamingpraisinggroupagents.univie.ac.at",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "ethicsofblamingpraisinggroupagents.univie.ac.at"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6646,6 +7647,10 @@
         "Value Theory"
       ],
       "official_url": "https://revistas.fcsh.unl.pt/cinema/announcement",
+      "verification": {
+        "status": "unverified",
+        "reason": "a one-word name is not matched without an address or an ISSN"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6675,6 +7680,10 @@
         "General"
       ],
       "official_url": "https://prometheus.students.jh.edu/?page_id=192",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6710,6 +7719,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6739,6 +7752,10 @@
         "General"
       ],
       "official_url": "https://ueberschrift-zeitschrift.de/call-for-exposes-winter-2026-27/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6772,6 +7789,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6807,6 +7828,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6834,6 +7859,10 @@
       "status": "open",
       "topics": [],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6870,6 +7899,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6897,6 +7930,32 @@
       "status": "open",
       "topics": [],
       "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2155-0085",
+        "name": "Ethics Policy & Environment",
+        "publisher": "Taylor & Francis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6928,6 +7987,10 @@
         "Value Theory"
       ],
       "official_url": "https://www.losguardo.net/en/cfp-idee-della-collera/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6955,6 +8018,10 @@
       "status": "open",
       "topics": [],
       "official_url": "https://www.filosoficas.unam.mx/sitio/critica-the-vindication-of-epistemic-norms#.",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -6984,6 +8051,35 @@
         "General"
       ],
       "official_url": "https://www.zurnalai.vu.lt/problemos/en/",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "1392-1126",
+        "name": "Problemos",
+        "publisher": "Vilnius University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7014,6 +8110,10 @@
         "Philosophical Traditions"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7042,6 +8142,10 @@
         "General"
       ],
       "official_url": "https://www.thebsp.org.uk/expression-of-interest-in-hosting-the-international-symposium/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7077,6 +8181,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7112,6 +8220,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7149,6 +8261,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7184,6 +8300,10 @@
         "mode": "online"
       },
       "official_url": "http://digitalworldsworkshop.com",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7219,6 +8339,10 @@
         "mode": "in-person"
       },
       "official_url": "https://northcarolinaphilosophicalsociety.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7256,6 +8380,10 @@
         "mode": "hybrid"
       },
       "official_url": "https://plpoxford.org/graduate-forum/seminars",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7293,6 +8421,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7322,6 +8454,32 @@
         "Value Theory"
       ],
       "official_url": "https://www.degruyterbrill.com/journal/key/mopp/html#specialIssues",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2194-5616",
+        "name": "Moral Philosophy and Politics",
+        "publisher": "De Gruyter",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7358,6 +8516,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7393,6 +8555,10 @@
         "mode": "in-person"
       },
       "official_url": "https://tempo-conference.net/index.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7429,6 +8595,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7458,6 +8628,10 @@
         "General"
       ],
       "official_url": "https://www.simpliciterbrandeis.com/submissions",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7495,6 +8669,10 @@
         "mode": "in-person"
       },
       "official_url": "https://phom.sciencesconf.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7532,6 +8710,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.rpephilworkshop.com/home",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7567,6 +8749,10 @@
         "mode": "in-person"
       },
       "official_url": "http://Icdcusa.com",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7604,6 +8790,10 @@
         "mode": "hybrid"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7639,6 +8829,10 @@
         "mode": "in-person"
       },
       "official_url": "https://forms.gle/GSLtCyK3W5NJPJU29",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7675,6 +8869,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7710,6 +8908,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7746,6 +8948,16 @@
         "mode": "in-person"
       },
       "official_url": "https://hpsc.indiana.edu/news-events/graduate-conference/index.html",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "hpsc.indiana.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7780,6 +8992,10 @@
         "mode": "in-person"
       },
       "official_url": "https://kentuckyphilosophy.blogspot.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7815,6 +9031,10 @@
         "mode": "in-person"
       },
       "official_url": "https://ewep2027.github.io/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7850,6 +9070,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7885,6 +9109,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.collegioborromeo.it",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7922,6 +9150,10 @@
         "mode": "in-person"
       },
       "official_url": "https://conferences.graphicsinterface.org/2027/submissions/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -7958,6 +9190,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -7993,6 +9229,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8027,6 +9267,10 @@
         "mode": "in-person"
       },
       "official_url": "https://sites.google.com/berkeley.edu/bsd2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8060,6 +9304,10 @@
         "mode": "in-person"
       },
       "official_url": "https://philosophyandai.wordpress.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8095,6 +9343,10 @@
         "mode": "in-person"
       },
       "official_url": "https://ospaic.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8130,6 +9382,10 @@
         "mode": "hybrid"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8163,6 +9419,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.shanyafeng.com/hkust-aw",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8194,6 +9454,28 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": null,
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0269-8897",
+        "name": "Science in Context",
+        "publisher": "Cambridge University Press",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "2"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "2"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8225,6 +9507,9 @@
         "Value Theory, Miscellaneous"
       ],
       "official_url": "https://link.springer.com/collections/aejfgighba",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8260,6 +9545,10 @@
         "mode": "in-person"
       },
       "official_url": "https://krismclain.com/taim-transforming-antiquities-in-the-midwest/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8295,6 +9584,10 @@
         "mode": "in-person"
       },
       "official_url": "https://spcw.org/annual-conference",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8331,6 +9624,10 @@
         "mode": "in-person"
       },
       "official_url": "https://thestructureofnormativity.net/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8366,6 +9663,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8396,6 +9697,10 @@
         "Philosophical Traditions"
       ],
       "official_url": "https://journals.openedition.org/methodos/12618",
+      "verification": {
+        "status": "unverified",
+        "reason": "a one-word name is not matched without an address or an ISSN"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8429,6 +9734,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8465,6 +9774,10 @@
         "mode": "in-person"
       },
       "official_url": "https://forms.gle/dQGPjNAKenEmDfr28",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8500,6 +9813,10 @@
         "mode": "in-person"
       },
       "official_url": "https://wfap.philo.at/whos-afraid-of-moral-language-graduate-conference/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8535,6 +9852,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8570,6 +9891,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8605,6 +9930,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8642,6 +9971,10 @@
         "mode": "hybrid"
       },
       "official_url": "https://poplex.squarespace.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8677,6 +10010,10 @@
         "end": "2027-09-23"
       },
       "official_url": "https://mobilehci.acm.org/2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -8710,6 +10047,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.helsinki.fi/en/networks/international-institute-applied-aesthetics",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8746,6 +10087,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8781,6 +10126,16 @@
         "mode": "in-person"
       },
       "official_url": "https://www.pacificu.edu/about/signature-events/camps-conferences-workshops/undergraduate-philosophy-conference",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "pacificu.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8816,6 +10171,10 @@
         "end": "2027-04-27"
       },
       "official_url": "https://catedrainditexalgoritmosverdes.com/en/green-artificial-intelligence-symposium-ii/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -8852,6 +10211,10 @@
         "mode": "in-person"
       },
       "official_url": "https://principia.ufsc.br/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8887,6 +10250,10 @@
         "mode": "in-person"
       },
       "official_url": "https://eacap.github.io/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8922,6 +10289,10 @@
         "mode": "in-person"
       },
       "official_url": "https://balkanedu27.conf.uoi.gr/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8959,6 +10330,10 @@
         "mode": "in-person"
       },
       "official_url": "https://17bragameetings.weebly.com",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -8997,6 +10372,10 @@
         "mode": "in-person"
       },
       "official_url": "https://haxd-conference.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -9035,6 +10414,10 @@
         "mode": "in-person"
       },
       "official_url": "https://intelligent-systems.net/hcai/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -9071,6 +10454,16 @@
         "mode": "in-person"
       },
       "official_url": "https://meta.phil.ufl.edu/host/sep/meeting.html?page=registration",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "meta.phil.ufl.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9099,6 +10492,10 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": "https://drive.google.com/file/d/1sSn46lDQNhIsMhtQPhI0TuXFeKgLsN6h/view?usp=drive_link",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9136,6 +10533,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9163,6 +10564,10 @@
       "status": "open",
       "topics": [],
       "official_url": "https://jcrt.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9193,6 +10598,10 @@
         "Social and Political Philosophy"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9222,6 +10631,10 @@
         "Philosophy of Mind"
       ],
       "official_url": "https://humestudies.humesociety.org/index.php/hs/en",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9257,6 +10670,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9292,6 +10709,10 @@
         "mode": "in-person"
       },
       "official_url": "https://epsa2027.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9328,6 +10749,10 @@
         "mode": "in-person"
       },
       "official_url": "https://ff.uhk.cz/criticalthinking/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9355,6 +10780,10 @@
       "status": "open",
       "topics": [],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9389,6 +10818,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9423,6 +10856,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9454,6 +10891,10 @@
         "Philosophy of Mind"
       ],
       "official_url": "https://brill.com/view/journals/jccp/jccp-overview.xml?language=en&contents=editorialContent-135986#cfp-mind",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9484,6 +10925,10 @@
         "Philosophy of Religion"
       ],
       "official_url": "https://publicera.kb.se/aejpr/cpf3",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9514,6 +10959,9 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": "https://link.springer.com/collections/jecfceeaba",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9543,6 +10991,10 @@
         "General"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "several journals in the spine bear this name"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9580,6 +11032,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.internationalsocietyformilitaryethics.org/2027-conference",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9610,6 +11066,10 @@
         "Metaphysics and Epistemology"
       ],
       "official_url": "https://studiasemiotyczne.pts.edu.pl/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9641,6 +11101,9 @@
         "Social and Political Philosophy"
       ],
       "official_url": "https://onlinelibrary.wiley.com/page/journal/14678519/call-for-papers/bioethics-and-time",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9677,6 +11140,10 @@
         "mode": "in-person"
       },
       "official_url": "https://caelo.seplo.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9712,6 +11179,10 @@
         "mode": "in-person"
       },
       "official_url": "https://enposs.eu/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9742,6 +11213,10 @@
         "Social and Political Philosophy"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9779,6 +11254,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9808,6 +11287,10 @@
         "General"
       ],
       "official_url": "https://www.jis3.org/callforpapers2027",
+      "verification": {
+        "status": "unverified",
+        "reason": "several journals in the spine bear this name"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9836,6 +11319,10 @@
         "Meta-Ethics"
       ],
       "official_url": "https://marcsandersfoundation.org/metaethics/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9869,6 +11356,28 @@
         "sociology"
       ],
       "official_url": "https://psychiatria-danubina.com/articles",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "0353-5053",
+        "name": "Psychiatria Danubina",
+        "publisher": "Medicinska naklada, Zagreb",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "0"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9913,6 +11422,16 @@
         "mode": "in-person"
       },
       "official_url": "https://academics.hamilton.edu/philosophysummerschool/home",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "academics.hamilton.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9950,6 +11469,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -9987,6 +11510,10 @@
         "mode": "hybrid"
       },
       "official_url": "https://trustaimedicine.weebly.com/7icph.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10019,6 +11546,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10057,6 +11588,10 @@
         "mode": "in-person"
       },
       "official_url": "http://icist.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -10093,6 +11628,10 @@
         "mode": "in-person"
       },
       "official_url": "https://the-gadfly-symposium.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10128,6 +11667,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10162,6 +11705,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10200,6 +11747,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.icacte.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -10236,6 +11787,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.facebook.com/LIPS.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10273,6 +11828,10 @@
         "mode": "in-person"
       },
       "official_url": "https://tinyurl.com/wow2027",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10309,6 +11868,10 @@
         "mode": "in-person"
       },
       "official_url": "https://sites.google.com/site/dshoemakr/nowar?authuser=0",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10345,6 +11908,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10382,6 +11949,10 @@
         "mode": "in-person"
       },
       "official_url": "https://events.illc.uva.nl/Tbilisi/Tbilisi2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10420,6 +11991,10 @@
         "mode": "in-person"
       },
       "official_url": "https://dmhw.net",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -10458,6 +12033,24 @@
         "Philosophy of Gender, Race, and Sexuality"
       ],
       "official_url": "https://brill.com/view/journals/jhwp/jhwp-overview.xml?language=en&contents=editorialContent-141519",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2666-3171",
+        "name": "Journal of the History of Women Philosophers and Scientists",
+        "publisher": "Brill",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10489,6 +12082,9 @@
         "Social and Political Philosophy"
       ],
       "official_url": "https://link.springer.com/journal/43681/updates/53825180",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10526,6 +12122,10 @@
         "mode": "in-person"
       },
       "official_url": "https://aiaj.ifzg.hr/index.php/conferences/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10555,6 +12155,10 @@
         "General"
       ],
       "official_url": "https://hrcak.srce.hr/filozofski-savjetnik",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10588,6 +12192,10 @@
         "psychology"
       ],
       "official_url": "http://savjetnik.hufp.hr",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10634,6 +12242,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.ppelintheglobalsouth.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10661,6 +12273,10 @@
       "status": "open",
       "topics": [],
       "official_url": "https://publicera.kb.se/aejpr/cfp2",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10696,6 +12312,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.alws.at/symposium/48th-international-wittgenstein-symposium-2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10725,6 +12345,10 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10755,6 +12379,9 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": "https://link.springer.com/collections/ebjdhfadcd",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10790,6 +12417,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10822,6 +12453,10 @@
         "mode": "hybrid"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10860,6 +12495,10 @@
         "mode": "in-person"
       },
       "official_url": "https://ht.acm.org/ht2027/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -10895,6 +12534,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10924,6 +12567,10 @@
         "General"
       ],
       "official_url": "https://ucupr.wordpress.com/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10961,6 +12608,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.mcmp.philosophie.uni-muenchen.de/contact/index.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -10998,6 +12649,16 @@
         "mode": "in-person"
       },
       "official_url": "https://deweycenter.siu.edu/center-events/conference.php",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "deweycenter.siu.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11029,6 +12690,9 @@
         "Value Theory, Miscellaneous"
       ],
       "official_url": "https://hypatiaphilosophy.org/uncategorized/call-for-papers-special-issue-gender-and-nation/",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11064,6 +12728,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11096,6 +12764,10 @@
         "mode": "online"
       },
       "official_url": "https://www.jis3.org/symposium2027",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11131,6 +12803,10 @@
         "end": "2027-07-30"
       },
       "official_url": "https://www.graphicslink.co.uk/ivconference/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -11168,6 +12844,10 @@
         "mode": "in-person"
       },
       "official_url": "https://philosophica.umcs.pl/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11206,6 +12886,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.nlpai.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -11244,6 +12928,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.icoai.org",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -11272,6 +12960,10 @@
         "Value Theory"
       ],
       "official_url": "https://projects.unifr.ch/leu/essay-competition-what-does-equality-require-in-the-long-run-and-at-what-cost-to-well-being/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11303,6 +12995,28 @@
         "Philosophical Traditions"
       ],
       "official_url": "https://brill.com/view/journals/hpla/hpla-overview.xml?language=en&contents=editorialContent-135986",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2666-4275",
+        "name": "History of philosophy & logical analysis",
+        "publisher": "Mentis",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "4"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11332,6 +13046,10 @@
         "Philosophy of Computing and Information"
       ],
       "official_url": "https://forms.gle/33BYjmAcfFEoV8qXA",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11359,6 +13077,9 @@
       "status": "open",
       "topics": [],
       "official_url": null,
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11390,6 +13111,9 @@
         "Aesthetics"
       ],
       "official_url": "https://peerflow2.edizionicafoscari.it/callforpapers/it/6acf4eb56210f911210f97ee",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11419,6 +13143,10 @@
         "Philosophy of Religion"
       ],
       "official_url": "https://drive.google.com/file/d/1_ZpNgk0TnTVVSnunHzA1B-DQeu0iJ6zC/view",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11447,6 +13175,10 @@
         "Philosophy of Physical Science"
       ],
       "official_url": "https://link.springer.com/collections/affaggfjbb",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11478,6 +13210,10 @@
         "Philosophical Traditions"
       ],
       "official_url": "https://revistas.ugm.cl/index.php/rakad/about/submissions",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11509,6 +13245,10 @@
         "Aesthetics"
       ],
       "official_url": "https://rifl.unical.it/index.php/rifl/announcement/view/37",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11538,6 +13278,10 @@
         "history of ideas"
       ],
       "official_url": "https://www.giornalecritico.it/hans-blumenberg-forme-del-senso",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -11572,6 +13316,10 @@
         "country": "Slovakia"
       },
       "official_url": "http://www.impossible.sk",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11609,6 +13357,16 @@
         "mode": "in-person"
       },
       "official_url": "https://www.colorado.edu/center/benson/call-papers-ppe",
+      "verification": {
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "colorado.edu"
+          }
+        ]
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11646,6 +13404,10 @@
         "mode": "in-person"
       },
       "official_url": "https://universityofsouthcarolina-yrckc.formstack.com/forms/junior_faculty_workshop_on_unalienable_rights",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11683,6 +13445,10 @@
         "mode": "in-person"
       },
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11720,6 +13486,10 @@
         "mode": "hybrid"
       },
       "official_url": "https://calenda.org/1448381",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11752,6 +13522,10 @@
         "General"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11792,6 +13566,35 @@
         "Philosophy of Science, Miscellaneous"
       ],
       "official_url": "https://www.mdpi.com/journal/philosophies/special_issues/5R12RYL6C6",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name-and-address",
+        "issn_l": "2409-9287",
+        "name": "Philosophies",
+        "publisher": "Multidisciplinary Digital Publishing Institute",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "0"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11823,6 +13626,35 @@
         "Philosophy of Mind"
       ],
       "official_url": "https://www.degruyterbrill.com/journal/key/opphil/html",
+      "verification": {
+        "status": "evidence",
+        "matched_by": "name",
+        "issn_l": "2543-8875",
+        "name": "Open Philosophy",
+        "publisher": "De Gruyter",
+        "signals": [
+          {
+            "source": "openalex",
+            "type": "journal"
+          },
+          {
+            "source": "doaj"
+          },
+          {
+            "source": "jufo",
+            "level": "1"
+          },
+          {
+            "source": "norwegian-register",
+            "level": "1"
+          },
+          {
+            "source": "cas",
+            "zone": "3"
+          }
+        ],
+        "as_of": "2026-07-13"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11852,6 +13684,10 @@
         "General"
       ],
       "official_url": "https://savjetnik.hufp.hr/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11889,6 +13725,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.cola.flf.vu.lt/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11927,6 +13767,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.iaria.org/conferences2027/CENTRIC27.html",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "wikicfp",
@@ -11962,6 +13806,10 @@
         "mode": "in-person"
       },
       "official_url": "https://peircesociety.org/2027-general-meeting/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -11997,6 +13845,10 @@
         "mode": "in-person"
       },
       "official_url": "https://eacap.github.io/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12027,6 +13879,10 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12058,6 +13914,10 @@
         "Social and Political Philosophy"
       ],
       "official_url": "https://www.azimuthjournal.com/wp-content/uploads/2026/06/CfP_2.2027.pdf",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12089,6 +13949,10 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": "http://www.arkete.it",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12125,6 +13989,10 @@
         "country": "United States"
       },
       "official_url": "https://www.naape.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12156,6 +14024,10 @@
         "Science, Logic, and Mathematics"
       ],
       "official_url": "https://pfk.qom.ac.ir/?lang=en",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12189,6 +14061,10 @@
         "mode": "hybrid"
       },
       "official_url": "https://simposioconsciencia.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12220,6 +14096,9 @@
         "Social and Political Philosophy"
       ],
       "official_url": "https://link.springer.com/collections/aigddfdadc",
+      "verification": {
+        "status": "entry"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12253,6 +14132,10 @@
         "mode": "in-person"
       },
       "official_url": "https://www.ontologia.info",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12281,6 +14164,10 @@
         "Aesthetics"
       ],
       "official_url": null,
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12322,6 +14209,10 @@
         "mode": "in-person"
       },
       "official_url": "https://algorithmacy.org/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12367,6 +14258,10 @@
         "mode": "in-person"
       },
       "official_url": "https://ff.uhk.cz/navigating/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12394,6 +14289,10 @@
       "status": "open",
       "topics": [],
       "official_url": "https://mimesisjournals.com/ojs/index.php/aisthesis/call-for-papers-8",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12429,6 +14328,10 @@
         "mode": "in-person"
       },
       "official_url": "http://www.analogycongress.com",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12460,6 +14363,10 @@
         "Aesthetics"
       ],
       "official_url": "https://mimesisjournals.com/ojs/index.php/aisthesis/call-for-papers-9",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12489,6 +14396,10 @@
         "General"
       ],
       "official_url": "https://feajch.com",
+      "verification": {
+        "status": "unverified",
+        "reason": "no journal of this name in the spine"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12518,6 +14429,10 @@
         "General"
       ],
       "official_url": "https://ecokritike.hcommons.org/about/",
+      "verification": {
+        "status": "unverified",
+        "reason": "a one-word name is not matched without an address or an ISSN"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12559,6 +14474,10 @@
         "Philosophy of Cognitive Science"
       ],
       "official_url": "https://rowman.com/Action/SERIES/_/LEXPRE",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12587,6 +14506,10 @@
         "General"
       ],
       "official_url": "https://rowman.com/Action/Series/_/LEXPCF",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12615,6 +14538,10 @@
         "General"
       ],
       "official_url": "https://brill.com/display/serial/RPCTS?contents=about",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",
@@ -12643,6 +14570,10 @@
         "General"
       ],
       "official_url": "https://www.bloomsbury.com/uk/series/off-the-fence-morality-politics-and-society/",
+      "verification": {
+        "status": "unverified",
+        "reason": "no series in the spine and no address on an academic or a society domain"
+      },
       "sources": [
         {
           "site": "philevents",

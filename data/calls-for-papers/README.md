@@ -30,9 +30,9 @@ this folder). When the venue behind a standalone call gets an entry later,
 | File | What it holds |
 |---|---|
 | `calls.json` | The calls, one record each. Written by `skills/journal-atlas/scripts/collect_calls.py`; never edited by hand. `as_of` is the date of the run that wrote it. |
-| `venue-candidates.json` | Journals and conference series that calls name and that have no entry, each with the calls and addresses it was read from. A list for the editors of the entries; nothing creates an entry from it. |
+| `venue-candidates.json` | Journals and conference series that calls name and that have no entry, each with the calls and addresses it was read from, and for a journal what the ISSN spine holds under that name (`verification`). A list for the editors of the entries; nothing creates an entry from it. |
 | `sources.json` | One row per site: when it was last read, whether it let itself be read, how many calls its lists said they had and how many were read. |
-| `overrides.json` | Corrections by a reviewer, each with its reason (`why`): a link to an entry that the rules missed or got wrong (`venue`), a journal's name (`venue_name`), a kind, a call taken out on request (`remove`), two addresses that are one call (`same_call`). The only file here that is edited by hand. |
+| `overrides.json` | Corrections by a reviewer, each with its reason (`why`): a link to an entry that the rules missed or got wrong (`venue`), a journal's name (`venue_name`), a kind, a call taken out on request (`remove`), two addresses that are one call (`same_call`), the ISSN of a journal whose name alone does not single it out (`venues`). The only file here that is edited by hand. |
 
 ## What a record holds
 
@@ -53,6 +53,7 @@ this folder). When the venue behind a standalone call gets an entry later,
   "status": "open",
   "topics": ["Epistemology"],
   "official_url": "https://example.org/calls/slow-reasons",
+  "verification": {"status": "entry"},
   "sources": [
     {"site": "philevents", "role": "aggregator", "url": "https://philevents.org/event/show/000000",
      "listing": "publication", "deadline": "2027-01-19", "first_seen": "2026-12-22", "read": "2027-01-02"}
@@ -74,6 +75,7 @@ this folder). When the venue behind a standalone call gets an entry later,
 | `topics` | Topic areas in the site's own words. |
 | `event` | For events: `start`, `end`, `city`, `country`, `mode` (`in-person`, `online`, `hybrid`). Present only where the site gives them. |
 | `official_url` | The call's own page: the organizer's or publisher's page when it was read, else the address an aggregator gives for it (not read by this project). |
+| `verification` | What could be checked about the venue behind the call: `status` is `entry`, `evidence` or `unverified`, with what was found (`signals`) or why nothing was (`reason`). See "What could be checked about the venue". |
 | `sources` | Every address the call was read from: the site, its `role` (`organizer`, `publisher`, `aggregator`), the deadline that page showed, the first and the latest date it was read. |
 | `note` | Optional. One line, at most 160 characters, in our own words. |
 
@@ -96,6 +98,109 @@ an aggregator carries whatever is posted to it, and nothing here judges the
 event or the journal behind a call. The one thing a parser sets aside is a row
 that contradicts itself (on WikiCFP, an event dated before its own deadline);
 `sources.json` counts those as `set_aside`.
+
+## What could be checked about the venue
+
+Anybody can post a call, so every record says what could be checked about the
+venue behind it. This is not a blacklist and it passes no verdict: no record is
+labelled doubtful, and none is left out. `verification.status` takes one of
+three values.
+
+| `status` | Meaning | What the record carries |
+|---|---|---|
+| `entry` | The call belongs to a venue that has an entry (`class: "entry-call"`) | Nothing more. The entry holds the facts |
+| `evidence` | No entry, and a check below found something | `signals`: what was found, as the source gives it |
+| `unverified` | Nothing was found, or nothing could be checked | `reason`: which of the two, in one line |
+
+`unverified` means only that these checks found nothing. Many sound venues are
+unverified: a new journal, a journal OpenAlex does not index under that name, a
+workshop announced on a page that is not on a university's domain.
+
+**A call that names a journal** (`special-issue`, `journal-call`) is looked up
+in the ISSN spine, the local table that joins OpenAlex with DOAJ, JUFO, the
+Norwegian Register and the CAS partition
+([`scripts/spine/`](../../skills/journal-atlas/scripts/spine/README.md)). The
+signals say which of them hold the journal and what level each gives it:
+
+| `source` | What the signal says | Values |
+|---|---|---|
+| `openalex` | OpenAlex has a source record under this ISSN-L | `type`, as OpenAlex gives it: `journal` for every match by name |
+| `doaj` | The journal is listed in DOAJ | (none) |
+| `jufo` | The level in the Finnish Publication Forum | `level`: `0`, `1`, `2`, `3` |
+| `norwegian-register` | The level in the Norwegian Register for Scientific Journals, Series and Publishers | `level`: `0`, `1`, `2`, `X` |
+| `cas` | The zone of the journal's broad category in the CAS journal partition, 2025 edition (not updated since) | `zone`: `1` to `4` |
+
+A level is copied as it stands, the lowest included, and nothing is added to
+it. What a level means is for its source to say. A source that is missing from
+the list does not hold the journal under that ISSN; that is all its absence
+says.
+
+```json
+"verification": {
+  "status": "evidence", "matched_by": "name", "issn_l": "1234-5678",
+  "name": "Example Review", "publisher": "Example Press",
+  "signals": [{"source": "openalex", "type": "journal"}, {"source": "doaj"},
+              {"source": "jufo", "level": "1"}, {"source": "norwegian-register", "level": "1"}],
+  "as_of": "2026-07-13"
+}
+```
+
+`name` and `publisher` are OpenAlex's, and `as_of` is the date the spine was
+built. `matched_by` says how the journal was found, because a call carries no
+ISSN:
+
+- `issn`: a reviewer gave the ISSN in `overrides.json` (`venues`, with where it
+  was read).
+- `name-and-address`: the full name matches, and the call's own address is on
+  the same site as the homepage OpenAlex records for the journal.
+- `name`: the full name matches, has two words or more, and one journal only in
+  the spine bears it. This says that a journal of that name is in those
+  sources. It does not say that the page which posted the call belongs to that
+  journal: a call can borrow a journal's name.
+
+A one-word name, or a name several journals share, is not matched on the name
+alone; the record stays `unverified` with that reason until the address or a
+reviewer's ISSN settles it. Names are compared whole, after the same
+normalization as everywhere else in this dataset. Nothing is matched on a part
+of a name. For a call that names a journal the address only confirms a match;
+it is not a signal of its own.
+
+**A call that names no journal** (a conference, a workshop, a summer school, a
+prize) has no ISSN. What can be checked is its series and its address, and
+nothing else is:
+
+| `source` | What the signal says |
+|---|---|
+| `openalex`, `type: "conference"` | The call's `series` is a source of the type "conference" in the spine, under exactly that name. The record then carries the `publisher` OpenAlex gives for it |
+| `address`, `kind: "academic-domain"` | The call's own address (`official_url`) is on a domain ending in `.edu`, `.edu.xx` or `.ac.xx`. It says where the page is hosted, not who runs the event; a university outside those endings is not recognized |
+| `address`, `kind: "society-domain"` | The address is on the site of a society in [`references/societies/`](../../skills/journal-atlas/references/societies/), named in `society` |
+
+Not used as signals: the spine's retraction counts (they are joined to journals
+by name and say nothing for or against a venue), and anything the title or the
+aggregator says about the event.
+
+On 2026-12-22, with the spine built on 2026-07-13, the 372 records were: 13
+`entry`, 40 `evidence`, 319 `unverified`. Of the 40, 17 name a journal found in
+the spine (13 by name, 4 by name and address) and 23 are events whose address
+is on an academic domain; no series was a conference source in the spine and no
+address was on a society's site. Of the 319, 44 name a journal (38 names the
+spine does not hold, 4 one-word names, 2 names shared by two journals) and 275
+name none, 107 of which have no address of their own on the site that listed
+them.
+
+**How this is meant to be shown.** A page that lists calls shows the `entry`
+and `evidence` records by default and keeps the `unverified` ones folded away
+behind one control, on the same page, with their reason. They are not removed
+and not marked as anything but unverified. The website does not show calls yet;
+this is the rule for when it does.
+
+**The spine is not in the repository.** It is built locally (about 250 MB). A
+run of `collect_calls.py` on a machine that has it (`--spine`, by default
+`skills/journal-atlas/scripts/spine/journal_spine.db`) looks every journal up
+again. A run without it keeps the signals already in `calls.json`, gives a new
+journal call the reason "the spine was not available", and still checks the
+addresses. The validator checks the shape of the field and that `status` is
+`entry` exactly for the calls linked to an entry; it does not need the spine.
 
 ## One call, one record
 
@@ -208,9 +313,12 @@ more than 35 days old, because both happen without anybody changing a file.
 ```bash
 python skills/journal-atlas/scripts/collect_calls.py            # read every site, rewrite the files
 python skills/journal-atlas/scripts/collect_calls.py --dry-run  # read and print the summary only
-python skills/journal-atlas/scripts/collect_calls.py --no-read  # no network: statuses, links, candidates
+python skills/journal-atlas/scripts/collect_calls.py --no-read  # no network: statuses, links, candidates, verification
 python skills/journal-atlas/scripts/validate_calls.py
 ```
+
+The summary a run prints has a line that counts the three verification
+statuses and a line that says which spine was read, or that none was found.
 
 ## Adding a site
 
@@ -269,3 +377,10 @@ Records with a `wikicfp` source draw on [WikiCFP](http://www.wikicfp.com),
 which is licensed CC BY-SA 3.0; each keeps the address of its WikiCFP page in
 `sources`. What is taken is the facts listed above, restated in this dataset's
 fields, never the text of a call.
+
+The `verification` signals restate facts from the sources of the ISSN spine:
+[OpenAlex](https://openalex.org/) (CC0), [DOAJ](https://doaj.org/) (CC BY-SA
+4.0), the Finnish Publication Forum, JUFO (CC BY 4.0), the Norwegian Register
+for Scientific Journals, Series and Publishers (CC BY 4.0 / NLOD), and the CAS
+journal partition, 2025 edition (zones recorded as facts). The spine's own
+README lists where each is fetched from.
