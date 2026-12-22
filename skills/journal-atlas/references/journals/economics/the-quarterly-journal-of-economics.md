@@ -226,4 +226,4 @@
 
 | Date | Change | By |
 |------|--------|----|
-| 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts are pending; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
