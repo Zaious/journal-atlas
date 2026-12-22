@@ -80,7 +80,7 @@
 | **Has journal-specific AI policy?** | No journal-specific paragraph in the instructions snapshot of 2023-06-27 (the page predates T&F's current policy, so later changes are unseen). Publisher policy: https://taylorandfrancis.com/our-policies/ai-policy/ (read via Wayback snapshot 2026-11-20: https://web.archive.org/web/20261120051400/https://taylorandfrancis.com/our-policies/ai-policy/ ). It notes that some journals may restrict AI use beyond language improvement and tells authors to check the journal's instructions. |
 | **Explicit permission gate?** | No editor pre-approval gate for articles; disclosure-based. Authors must include a statement naming the tool and version, how it was used and why; the policy bars generative AI in creating or manipulating research outputs and bars text or code generation "without rigorous revision" (Wayback 2026-11-20 URL above). |
 | **Leniency (1-5)** | 4 (my judgment from the rule above: use is allowed with disclosure and human oversight) |
-| **Summary** | AI tools cannot be listed as authors; editors and peer reviewers must not upload unpublished manuscripts to generative AI tools and reviewers should not use it to analyse or summarise submissions (Wayback 2026-11-20 URL above). The journal is also advertising a call for papers on "Interrogating Artificial Intelligence in Qualitative Research" (about page, Wayback 2025-01-04). |
+| **Summary** | AI tools cannot be listed as authors; editors and peer reviewers must not upload unpublished manuscripts to generative AI tools and reviewers should not use it to analyse or summarise submissions (Wayback 2026-11-20 URL above). The journal is also advertising a call for papers on "Interrogating Artificial Intelligence in Qualitative Research" (about page, Wayback 2025-01-04). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ (read via the Wayback URL above) |
 
 ### Preprint Policy
@@ -293,6 +293,7 @@ Each line names the recorded fact it rests on.
 - An AI tool listed as an author, or generative AI used in creating or manipulating research outputs: barred by T&F's policy (Policies > AI Policy).
 - Generative-AI use without the required disclosure statement naming tool, version, how and why (Policies > AI Policy).
 - A manuscript outside qualitative work in psychology: the stated scope is a forum for qualitative researchers in all areas of psychology (Framing Requirements). That a quantitative-only paper would be refused is my inference from that scope sentence.
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -346,3 +347,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

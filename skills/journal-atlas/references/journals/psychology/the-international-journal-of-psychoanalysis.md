@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Summary** | Journal's instructions: include a statement that says whether and how generative AI was used in the research and in preparing the manuscript ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20), read 2026-12-22). Publisher-wide (Taylor & Francis): AI cannot be an author; name the tool with its version, how it was used and why; idea generation, language improvement, literature classification and coding help are allowed; text or code without rigorous revision, synthetic data in place of missing data without a robust method, and AI-made or altered research or clinical results are not ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ripa20 |
 
 ### Preprint Policy
@@ -236,7 +236,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: peer review type checked and sourced; submission language added; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | Yes |
 | **Explicit permission gate?** | No: a full bar, not a permission rule |
 | **Leniency (1-5)** | 1 |
-| **Summary** | Journal's own: forbids the use of AI in any part of the writing process (generative AI): papers that use it for drafting, editing, language refinement or translation are not accepted ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22). This is stricter than the policy of Taylor & Francis, under which AI cannot be an author |
+| **Summary** | Journal's own: forbids the use of AI in any part of the writing process (generative AI): papers that use it for drafting, editing, language refinement or translation are not accepted ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22). This is stricter than the policy of Taylor & Francis, under which AI cannot be an author. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20 |
 
 ### Preprint Policy
@@ -240,6 +240,7 @@
 ### Hard Blockers
 
 - Any use of generative AI in the writing process: drafting, editing, language refinement or translation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=upaq20), read 2026-12-22)
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -270,3 +271,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: submission fee added; submission language added; the journal's own AI rule added; peer review type: two pages of the journal disagree, both now given. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

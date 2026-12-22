@@ -87,7 +87,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | AAP/journal-specific submission guidance (fetched from aap.org.au/submissions, 2026-07-13): authors must acknowledge and document any significant use of generative AI tools beyond grammar correction or prose refinement. Implication: minor language-polishing use is unrestricted/undisclosed; substantive use (drafting content, argument generation) requires disclosure. This is journal/AAP-specific, distinct from but consistent with publisher Taylor & Francis's general AI policy. T&F's own policy page (taylorandfrancis.com/our-policies/ai-policy/) returned HTTP 403 on direct fetch, so publisher-level detail is relayed only via third-party WebSearch snippets, not verbatim-read: generative AI tools may not be listed as authors, and any use must be disclosed per T&F's general author guidance. |
+| **Summary** | AAP/journal-specific submission guidance (fetched from aap.org.au/submissions, 2026-07-13): authors must acknowledge and document any significant use of generative AI tools beyond grammar correction or prose refinement. Implication: minor language-polishing use is unrestricted/undisclosed; substantive use (drafting content, argument generation) requires disclosure. This is journal/AAP-specific, distinct from but consistent with publisher Taylor & Francis's general AI policy. T&F's own policy page (taylorandfrancis.com/our-policies/ai-policy/) returned HTTP 403 on direct fetch, so publisher-level detail is relayed only via third-party WebSearch snippets, not verbatim-read: generative AI tools may not be listed as authors, and any use must be disclosed per T&F's general author guidance. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://aap.org.au/submissions |
 
 ### Preprint Policy
@@ -227,7 +227,7 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -257,3 +257,4 @@ Daily Nous 2024 crowd-sourced thread (English-language, first-hand author report
 | 2026-12-22 | Data audit: field name of the CAS row put into English; an editor's characterisation by name removed, the reported fact kept; online ISSN corrected (the old number fails its check digit); topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Publication status added: closed to submissions until 2027-02-08. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

@@ -80,7 +80,7 @@
 | **Has journal-specific AI policy?** | Follows Taylor & Francis publisher AI policy |
 | **Explicit permission gate?** | No pre-use approval required — conditional/disclosure-based: AI permitted for idea generation, language polishing, literature search/coding support if disclosed (tool name, version, purpose); prohibited for generating/manipulating research data, images, or figures; AI cannot be listed as author |
 | **Leniency (1-5)** | 4 (broad disclosure-based allowance for non-data/non-authorship uses, offset by firm categorical prohibitions — not a strict case-by-case permission gate, but not unconditional either) |
-| **Summary** | Publisher-wide (Taylor & Francis): generative AI tools must not be listed as an author; authors must clearly acknowledge within the article any use of generative AI tools ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18) |
+| **Summary** | Publisher-wide (Taylor & Francis): generative AI tools must not be listed as an author; authors must clearly acknowledge within the article any use of generative AI tools ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -242,6 +242,7 @@
 ### Hard Blockers
 
 - Failure to disclose AI use per T&F publisher policy (see Policies > AI Policy)
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -273,3 +274,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

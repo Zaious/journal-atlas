@@ -79,7 +79,7 @@
 | **Has journal-specific AI policy?** | Follows Taylor & Francis publisher AI policy |
 | **Explicit permission gate?** | No — not a pre-approval gate; conditional on mandatory disclosure (tool name, purpose, rationale in Methods/Acknowledgments) |
 | **Leniency (1-5)** | 4 (disclosure-based; AI cannot be listed as author) |
-| **Summary** | Publisher-wide (Taylor & Francis): AI tools must not be listed as a co-author; any use of generative AI tools must be clearly acknowledged within the article ([source](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/), read 2026-12-18) |
+| **Summary** | Publisher-wide (Taylor & Francis): AI tools must not be listed as a co-author; any use of generative AI tools must be clearly acknowledged within the article ([source](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/ |
 
 ### Preprint Policy
@@ -239,6 +239,7 @@
 ### Hard Blockers
 
 - Failure to disclose AI use per T&F publisher policy (see Policies > AI Policy)
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -270,3 +271,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index, works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

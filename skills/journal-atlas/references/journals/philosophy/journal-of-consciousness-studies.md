@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | Publisher-wide policy for Imprint Academic books and journals, which the JCS authors' guide links and enforces: every submission must come with a declaration that the policy was complied with |
 | **Explicit permission gate?** | conditional: AI is allowed only for readability and language, with disclosure |
 | **Leniency (1-5)** | 2 |
-| **Summary** | Policy PDF (read 2026-11-23): generative AI may be used only to improve readability and language, not to create content, produce insights, draw scientific or philosophical conclusions or generate content from an author's initial ideas; use must be disclosed in the manuscript and a statement appears in the published work. Editors may use AI-detector software at the preview stage and may investigate submissions. AI cannot be listed or cited as an author. Reviewers must not generate review reports with AI and may only polish them; editors must not use AI to summarise papers or reviews. The policy covers the writing process, not AI use for data analysis. The JCS guide asks for a 150-word summary and for confirmation of compliance placed within the paper |
+| **Summary** | Policy PDF (read 2026-11-23): generative AI may be used only to improve readability and language, not to create content, produce insights, draw scientific or philosophical conclusions or generate content from an author's initial ideas; use must be disclosed in the manuscript and a statement appears in the published work. Editors may use AI-detector software at the preview stage and may investigate submissions. AI cannot be listed or cited as an author. Reviewers must not generate review reports with AI and may only polish them; editors must not use AI to summarise papers or reviews. The policy covers the writing process, not AI use for data analysis. The JCS guide asks for a 150-word summary and for confirmation of compliance placed within the paper. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.imprint.co.uk/wp-content/uploads/2014/12/AI-Policy-1.pdf |
 
 ### Preprint Policy
@@ -289,6 +289,7 @@ Counts of articles mentioning each topic in titles/abstracts, 310 articles with 
 - Several JCS submissions at once: only one paper under consideration per author (Framing Requirements).
 - AI use beyond readability and language, or a missing compliance declaration (AI Policy table).
 - Work that cannot be read by a non-specialist: the guide requires an accessible, multidisciplinary text (Framing Requirements).
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -332,3 +333,4 @@ Counts of articles mentioning each topic in titles/abstracts, 310 articles with 
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

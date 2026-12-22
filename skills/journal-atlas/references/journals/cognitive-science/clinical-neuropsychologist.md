@@ -78,7 +78,7 @@
 | **Has journal-specific AI policy?** | No dedicated "AI Policy" section, but TCN's own Instructions for Authors (footer-dated "Updated 22nd June 2026") includes a journal-level submission-checklist item: "Declaration of generative AI use... a statement disclosing whether and how generative AI has been used." Substance follows the Taylor & Francis group-wide AI policy; this is a required journal-level touchpoint, not a separate expanded overlay (verified 2026-07-20 via direct primary-source fetch, bypassing the earlier 403 block). |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 2 (conditional/disclosure-gated — Generative AI use is permitted but T&F's group policy requires disclosure for *any* use, full tool name + version + reason, with no exemption for minor edits e.g. copyediting; AI cannot be listed as author) |
-| **Summary** | Publisher-wide (Taylor & Francis): a Declaration of generative AI use statement is required, disclosing whether and how generative AI was used in the research and manuscript preparation ([source](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/), read 2026-12-18) |
+| **Summary** | Publisher-wide (Taylor & Francis): a Declaration of generative AI use statement is required, disclosing whether and how generative AI was used in the research and manuscript preparation ([source](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/ |
 
 ### Preprint Policy
@@ -231,7 +231,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -263,3 +263,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

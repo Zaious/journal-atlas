@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | Partly. The live publisher instructions have a 'Declaration of generative AI use' checklist item: a statement disclosing whether and how generative AI was used, and, if not used, saying so (suggested wording given) (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=heds20, read in a real browser on 2026-11-24). The association page does not mention AI. The permitted-use rules themselves are the Taylor & Francis publisher-wide policy |
 | **Explicit permission gate?** | No gate found. Use is allowed with a mandatory disclosure statement |
 | **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
-| **Summary** | Publisher policy as read on 2026-11-23: AI cannot be listed as an author; authors must acknowledge AI use in the article, naming the tool and version, how it was used and why; AI must not replace core research or writing work, and unrevised AI text or code, synthetic data used to fill gaps without sound methods, and inaccurate AI-generated abstracts or supplementary material may be investigated; AI may be used for data visualisations and conceptual illustrations but not to create or alter research results; reviewers and editors may not upload unpublished manuscripts into AI tools |
+| **Summary** | Publisher policy as read on 2026-11-23: AI cannot be listed as an author; authors must acknowledge AI use in the article, naming the tool and version, how it was used and why; AI must not replace core research or writing work, and unrevised AI text or code, synthetic data used to fill gaps without sound methods, and inaccurate AI-generated abstracts or supplementary material may be investigated; AI may be used for data visualisations and conceptual illustrations but not to create or alter research results; reviewers and editors may not upload unpublished manuscripts into AI tools. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=heds20 (journal declaration item); https://taylorandfrancis.com/our-policies/ai-policy/ (publisher policy) |
 
 ### Preprint Policy
@@ -294,6 +294,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Single submission and format**: the manuscript must not be under consideration elsewhere, and files must be .doc or .docx (Format, association page).
 - **AI use**: undisclosed or unrevised AI-generated content is outside the publisher policy (AI Policy).
 - No other hard blocker is supported by a fact I could read. The length figures are called "suggested" (Format).
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -337,3 +338,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-25 | Added the OpenAlex Top Topics table (dimension was missing) | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

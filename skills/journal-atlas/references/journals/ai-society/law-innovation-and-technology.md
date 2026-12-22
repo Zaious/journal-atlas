@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | Yes: a statement is required from every author ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rlit20&page=instructions), read 2026-12-22) |
 | **Explicit permission gate?** | No permission needed; a statement is required whether or not AI was used ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rlit20&page=instructions), read 2026-12-22) |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | Journal's instructions: include a statement disclosing whether and how generative AI was used in the research and in preparing the manuscript, and say so if it was not used ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rlit20&page=instructions), read 2026-12-22). Publisher-wide (Taylor & Francis): AI tools are permitted for data visualisations and conceptual illustrations, not for creating or altering research results or images ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22) |
+| **Summary** | Journal's instructions: include a statement disclosing whether and how generative AI was used in the research and in preparing the manuscript, and say so if it was not used ([source](https://www.tandfonline.com/action/authorSubmission?journalCode=rlit20&page=instructions), read 2026-12-22). Publisher-wide (Taylor & Francis): AI tools are permitted for data visualisations and conceptual illustrations, not for creating or altering research results or images ([source](https://taylorandfrancis.com/our-policies/ai-policy/), read 2026-12-22). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?journalCode=rlit20&page=instructions |
 
 ### Preprint Policy
@@ -199,7 +199,7 @@
 
 ### Hard Blockers
 
-*(pending)*
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -224,3 +224,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P2: communication, AI and society, qualitative methods): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts pending because the OpenAlex daily request budget was used up on 2026-12-22; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

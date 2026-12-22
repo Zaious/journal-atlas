@@ -11,7 +11,7 @@
 - **組織與管理：<!--n:entries_management-->11<!--/n-->。** 只有組織研究與資訊系統；沒有行銷、財務或會計。
 - **傳播學：<!--n:entries_communication-->23<!--/n-->。** 首選答案不錯，但被拒之後可換的選項很少。
 - **經濟學：<!--n:entries_economics-->6<!--/n-->。** 沒有財務金融期刊。
-- **遊戲研究：<!--n:entries_game_studies-->6<!--/n-->；社會學：<!--n:entries_sociology-->18<!--/n-->；政治學：<!--n:entries_political_science-->19<!--/n-->；語言學：<!--n:entries_linguistics-->4<!--/n-->；
+- **遊戲研究：<!--n:entries_game_studies-->6<!--/n-->；社會學：<!--n:entries_sociology-->18<!--/n-->；政治學：<!--n:entries_political_science-->19<!--/n-->；語言學：<!--n:entries_linguistics-->29<!--/n-->；
   人類學：<!--n:entries_anthropology-->5<!--/n-->**，人類學的都是綜合性期刊，沒有區域、醫療或影視人類學的期刊。
 
 較早就有的小領域只是地標：生物學（<!--n:entries_biology-->15<!--/n-->）限於細胞與分子生物學、生物資訊；醫學（<!--n:entries_medical-->7<!--/n-->）
@@ -41,7 +41,7 @@
 2026-12-22 以 `python skills/journal-atlas/scripts/coverage_by_tier.py` 量測（各條目的中位數，括號內為範圍）：
 
 - **<!--n:sourced-->114<!--/n--> 筆 Sourced：60%（40–75）。** 宣稱附有來源；找不到來源的欄位就留白。
-- **<!--n:ai-->544<!--/n--> 筆 AI-Researched：25%（0–60）。** 多數缺的是同樣四項 —— 方法論契合度、
+- **<!--n:ai-->569<!--/n--> 筆 AI-Researched：25%（0–60）。** 多數缺的是同樣四項 —— 方法論契合度、
   審稿人結構、書寫聲音相容性、策略註記 —— 因為 AI-research pipeline 從設計上就
   不允許在沒有來源的情況下推測這些。它們需要真實的投稿或審稿經驗才填得起來。
   見 [SEED_DATA_QUALITY.md](../../SEED_DATA_QUALITY.md)。

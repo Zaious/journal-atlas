@@ -88,7 +88,7 @@
 | **Has journal-specific AI policy?** | Partly. The live instructions page (read in a real browser 2026-11-24) asks every submission to include a "Declaration of generative AI use": a statement disclosing whether and how generative AI was used in the research and manuscript preparation (https://www.tandfonline.com/action/authorSubmission?journalCode=rpex20&page=instructions). The 2022-06-23 copy predates this. The publisher-wide Taylor & Francis policy applies |
 | **Explicit permission gate?** | No gate found. Use is allowed with a mandatory disclosure statement |
 | **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
-| **Summary** | Publisher policy, retrieved 2026-11-23: AI tools cannot be credited as authors; any AI use must be acknowledged, naming the tool and version, how it was used and why; AI may not be used to create or alter research images or results; unrevised AI output may trigger an editorial investigation. Editors and reviewers must not upload unpublished manuscripts into AI tools, and reviewers must not use AI to write review reports |
+| **Summary** | Publisher policy, retrieved 2026-11-23: AI tools cannot be credited as authors; any AI use must be acknowledged, naming the tool and version, how it was used and why; AI may not be used to create or alter research images or results; unrevised AI output may trigger an editorial investigation. Editors and reviewers must not upload unpublished manuscripts into AI tools, and reviewers must not use AI to write review reports. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -306,6 +306,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **AI use**: undisclosed generative-AI use or AI-altered research images breach the publisher policy (AI Policy, https://taylorandfrancis.com/our-policies/ai-policy/).
 - **Anonymity**: review is double blind and a preprint removes any anonymity guarantee (Peer Review; Practical Concerns).
 - No other hard blocker is supported by a fact I could read; ethics-approval rules are not stated in the passages of the live instructions read (Practical Concerns).
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -352,3 +353,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

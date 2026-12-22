@@ -113,7 +113,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Article types accepted** | Research Articles; Review Articles; Methods Articles; Discussions (usually invited); Book Notices; Book Discussions ([source 1](https://www.degruyterbrill.com/publication/journal_key/PHON/downloadAsset/PHON_Phonetica_Instructions_for_Authors.pdf); [source 2](https://www.degruyterbrill.com/journal/key/phon/html), read 2026-12-22) |
-| **Word limit** | Research and Review Articles 50 double-spaced pages, references excluded; Methods Articles 3,000-4,000 words; Discussions and Book Notices 1,000-1,500; Book Discussions 2,500-3,000 ([source 1](https://www.degruyterbrill.com/publication/journal_key/PHON/downloadAsset/PHON_Phonetica_Instructions_for_Authors.pdf); [source 2](https://www.degruyterbrill.com/journal/key/phon/html), read 2026-12-22) |
+| **Word limit** | Research and Review Articles: limit given in pages, 50 double-spaced, references excluded; Methods Articles 3,000-4,000 words; Discussions and Book Notices 1,000-1,500; Book Discussions 2,500-3,000 ([source 1](https://www.degruyterbrill.com/publication/journal_key/PHON/downloadAsset/PHON_Phonetica_Instructions_for_Authors.pdf); [source 2](https://www.degruyterbrill.com/journal/key/phon/html), read 2026-12-22) |
 | **Word limit negotiability** | *(pending)* |
 | **Abstract limit** | At most 200 words ([source](https://www.degruyterbrill.com/publication/journal_key/PHON/downloadAsset/PHON_Phonetica_Instructions_for_Authors.pdf), read 2026-12-22) |
 | **Reference limit** | *(pending)* |

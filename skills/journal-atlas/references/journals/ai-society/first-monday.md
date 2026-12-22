@@ -99,7 +99,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Free to read, with no author fees and copyright kept by the authors — third-party (message on the same list) ([source](https://lists.aoir.org/archives/list/air-l@lists.aoir.org/thread/HWPXAO74YLD2QUEIV4GZNOD2S2ZFYBHH/), read 2026-12-22) |
+| **Model** | Full OA: free to read, with no author fees and copyright kept by the authors — third-party (message on the same list) ([source](https://lists.aoir.org/archives/list/air-l@lists.aoir.org/thread/HWPXAO74YLD2QUEIV4GZNOD2S2ZFYBHH/), read 2026-12-22) |
 | **APC (if OA chosen)** | None — third-party (message on the same list) ([source](https://lists.aoir.org/archives/list/air-l@lists.aoir.org/thread/HWPXAO74YLD2QUEIV4GZNOD2S2ZFYBHH/), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 

@@ -537,6 +537,10 @@ def _extract_word_limit(content: str) -> Optional[int]:
             r"not (?:stated|specified|given|found)|unknown|counted in pages)", cell, re.IGNORECASE):
         return None
 
+    # "At least 5,000 words; no maximum found": the figure is the lower end.
+    if re.search(r"\bno (?:maximum|upper limit)\b", cell, re.IGNORECASE):
+        return None
+
     # Discouraged is not refused, so it must not eliminate.
     if re.search(r"\bwords?\b[^.;]{0,20}\bdiscouraged\b", cell, re.IGNORECASE):
         return None
@@ -885,6 +889,7 @@ _NOT_ABOUT_THE_AUTHORS_TEXT = re.compile(
 _AI_TEXT_BANNED = re.compile(
     r"may not be used to (?:create, )?(?:draft|write|generate)[^.;]{0,30}\bany part|"
     r"writing with (?:LLMs|large language models|generative AI)[^.;]{0,50}\bnot allowed|"
+    r"using (?:generative )?AI to (?:author|write) (?:articles|original text) is not permitted|"
     r"prohibited:[^.]{0,120}\b(?:producing written text|write main text)|"
     r"(?<!not )AI must not generate text\b|"
     r"(?:does not allow|prohibits) (?:the use of|using) AI to create article content|"

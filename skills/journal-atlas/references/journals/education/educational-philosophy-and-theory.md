@@ -87,7 +87,7 @@
 | **Has journal-specific AI policy?** | Partly. The journal's instructions page (https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rept20, read in a real browser on 2026-11-24) has a 'Declaration of generative AI use' item in its checklist: a statement is required saying whether and how generative AI was used, and, if not used, saying so (suggested wording given); it refers to the publisher's AI guidance for permitted scenarios. The permitted-use rules themselves are the Taylor & Francis publisher-wide policy |
 | **Explicit permission gate?** | No gate found. Use is allowed with a mandatory disclosure statement |
 | **Leniency (1-5)** | 3 (allowed with mandatory disclosure; same rubric as the Mind entry) |
-| **Summary** | Publisher policy: AI tools cannot be listed as authors. Authors must acknowledge any generative AI use, naming the tool and version, how it was used and why, in a dedicated disclosure statement. AI-generated text or code without rigorous revision, and AI creation or manipulation of research images, are prohibited. AI may assist translation and copyediting with a declaration. Reviewers and editors may not upload unpublished manuscripts into AI tools. Retrieved 2026-11-23 |
+| **Summary** | Publisher policy: AI tools cannot be listed as authors. Authors must acknowledge any generative AI use, naming the tool and version, how it was used and why, in a dedicated disclosure statement. AI-generated text or code without rigorous revision, and AI creation or manipulation of research images, are prohibited. AI may assist translation and copyediting with a declaration. Reviewers and editors may not upload unpublished manuscripts into AI tools. Retrieved 2026-11-23. Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rept20 (journal declaration item); https://taylorandfrancis.com/our-policies/ai-policy/ and https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/ (publisher policy) |
 
 ### Preprint Policy
@@ -313,6 +313,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 - **Length**: a typical paper should not exceed 6000 words, references and notes included (Format; archived instructions, 2022-10-23). A longer manuscript departs from the stated norm; whether exceptions are granted is not stated.
 - **AI use**: undisclosed generative AI use, unrevised AI-generated text, or AI-manipulated research images breach the publisher policy (AI Policy, https://taylorandfrancis.com/our-policies/ai-policy/).
 - No other hard blocker is supported by a fact I could read; ethics-approval and data-sharing rules are unknown (Practical Concerns blanks), and the archived instructions are from 2022.
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -359,3 +360,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; passed deadlines marked. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: dead or moved links. | @Zaious (AI-assisted) |
 | 2026-12-22 | Dead link replaced by plain text. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |

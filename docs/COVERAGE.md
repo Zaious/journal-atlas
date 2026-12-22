@@ -14,7 +14,7 @@ that matter when you read a recommendation:
   only; no marketing, finance or accounting.
 - **Communication: <!--n:entries_communication-->23<!--/n-->.** Good first answers, few alternatives after a rejection.
 - **Economics: <!--n:entries_economics-->6<!--/n-->.** No finance journal.
-- **Game studies: <!--n:entries_game_studies-->6<!--/n-->. Sociology: <!--n:entries_sociology-->18<!--/n-->. Political science: <!--n:entries_political_science-->19<!--/n-->. Linguistics: <!--n:entries_linguistics-->4<!--/n-->.
+- **Game studies: <!--n:entries_game_studies-->6<!--/n-->. Sociology: <!--n:entries_sociology-->18<!--/n-->. Political science: <!--n:entries_political_science-->19<!--/n-->. Linguistics: <!--n:entries_linguistics-->29<!--/n-->.
   Anthropology: <!--n:entries_anthropology-->5<!--/n-->**, all of these general, with no regional, medical or visual
   anthropology journal.
 
@@ -55,7 +55,7 @@ Measured 2026-12-22 with `python skills/journal-atlas/scripts/coverage_by_tier.p
 
 - **<!--n:sourced-->114<!--/n--> Sourced entries: 60% (40–75).** Their claims cite sources; where no source was found
   the field stays blank.
-- **<!--n:ai-->544<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
+- **<!--n:ai-->569<!--/n--> AI-Researched entries: 25% (0–60).** Most are missing the same four
   things — methodology fit, reviewer-pool character, voice compatibility, and
   strategic notes — because the AI-research pipeline was built never to estimate
   them without a source. They need lived submission or review experience. See

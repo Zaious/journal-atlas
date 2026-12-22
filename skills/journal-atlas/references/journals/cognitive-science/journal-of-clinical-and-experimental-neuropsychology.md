@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | No (follows Taylor & Francis publisher default) |
 | **Explicit permission gate?** | No — disclosure-based |
 | **Leniency (1-5)** | 4 |
-| **Summary** | Journal-level: authors must state whether and how generative AI was used in the research and manuscript preparation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20), read 2026-12-18) |
+| **Summary** | Journal-level: authors must state whether and how generative AI was used in the research and manuscript preparation ([source](https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20), read 2026-12-18). Publisher's author services page (Taylor & Francis): generative AI may not be used to draft any part of the manuscript, not even a first draft ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22) |
 | **Source URL** | https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ncen20 |
 ### Preprint Policy
 
@@ -238,6 +238,7 @@
 ### Hard Blockers
 
 - AI use without a disclosure statement per the journal's instructions (see Policies > AI Policy)
+- Manuscripts drafted with generative AI, in whole or in part: publisher-wide rule (Taylor & Francis) ([source](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/), read 2026-12-22)
 
 ### Soft Tax
 
@@ -272,3 +273,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: submission fee added; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
