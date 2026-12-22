@@ -135,7 +135,7 @@
 | Health, Medicine and Society | 665 |
 | Linguistics and Discourse Analysis | 650 |
 | Social Representations and Identity | 645 |
-| French Urban and Social Studies | 549 |
+| French Territorial Governance | 549 |
 | French Language Learning Methods | 475 |
 | Academic and Historical Perspectives in Psychology | 433 |
 | Social Policies and Family | 359 |
@@ -259,3 +259,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

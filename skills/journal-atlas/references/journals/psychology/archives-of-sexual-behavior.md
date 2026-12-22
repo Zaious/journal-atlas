@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [278/2039] (社会学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [278/2039] (Sociology); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(n=6篇自報案例): 第一輪平均7.3個月,總處理時間平均12.7個月,平均審稿輪數1.8輪。樣本數極小(僅6筆),不足以視為穩定基準值。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 12.7 months in total (SciRev, n=6). Detail: SciRev (n=6 self-reported cases): first round averages 7.3 months, total handling time averages 12.7 months, average number of review rounds 1.8. The sample is very small (only 6 reports) and not enough to be treated as a stable baseline. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 未見期刊專屬 AI 使用細則頁;政策沿用 Springer Nature 通用規定——LLM 不得列為作者、若用於稿件撰寫須在 Methods 揭露、僅用於文字潤飾不需揭露。2025年編輯願景文章(候任主編 Michael Seto,2027上任)明確點名關切生成式AI濫用(著作權/掛名/捏造數據風險),稱審稿政策將對齊 Springer 規定並強化,但截至查詢時(2026-07-13)尚未見期刊獨有的具體AI稿件政策文本或表單欄位。 |
+| **Summary** | No journal-specific page of AI usage rules was seen; the policy follows Springer Nature's general rules: LLMs may not be listed as authors, use in manuscript writing must be disclosed in Methods, and use only for text polishing needs no disclosure. A 2025 editorial vision article (incoming Editor-in-Chief Michael Seto, taking office in 2027) explicitly names concern about misuse of generative AI (risks around copyright/authorship/fabricated data) and says the review policy will align with Springer's rules and be strengthened, but as of the query date (2026-07-13) no journal-unique, concrete AI manuscript policy text or form field was seen. |
 | **Source URL** | https://link.springer.com/article/10.1007/s10508-025-03257-5 |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。未見期刊獨有的preprint限制頁面;適用 Springer Nature 通用政策——preprint張貼不視為重複發表、不影響審稿,作者投稿時應揭露preprint之DOI與授權條款。
+> AI-research note (not broken down per-stage): Allowed. No journal-unique page restricting preprints was seen; Springer Nature's general policy applies: preprint posting is not considered duplicate publication and does not affect review, and authors should disclose the preprint's DOI and licence terms at submission.
 > Source: https://www.springernature.com/gp/researchers/the-researchers-source/open-science-blogpost/four-things-to-know-about-springer-natures-new-preprint-policy/16747974
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 依2026年7月線上首發文章觀察,期刊目前實際刊登:量化實證研究(如避孕/PrEP偏好調查)、機器學習/計算方法研究(如全球恐同傾向的ML預測因子分析)、概念/理論辯論文章(paraphilia natural kind假說)、性傾向與家庭結構歷史回顧、人格特質(黑暗三合一)與性行為關聯研究。
+**Current positioning (what the journal accepts now):** Based on observation of online-first articles in July 2026, the journal currently actually publishes: quantitative empirical research (such as contraception/PrEP preference surveys), machine learning/computational research (such as ML analysis of predictors of global homophobic attitudes), conceptual/theoretical debate articles (the paraphilia natural kind hypothesis), historical reviews of sexual orientation and family structure, and studies of the association between personality traits (the Dark Triad) and sexual behaviour.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 量化實證研究 (quantitative empirical), 質化研究 (qualitative), 計算/機器學習方法 (computational/ML), 混合方法 (mixed-methods), 理論性回顧 (theoretical reviews), 臨床病例報告 (clinical case reports), Letters to the Editor, (已截止的CFP額外歡迎: Indigenous methods, AI×性學跨領域合作)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative empirical, qualitative, computational/machine learning methods (computational/ML), mixed methods (mixed-methods), theoretical reviews, clinical case reports, Letters to the Editor, (additionally welcomed by a CFP that has now closed: Indigenous methods, interdisciplinary AI x sexology collaboration)
 
 ---
 
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-僅有單一則SciRev最新評論提及主編與副編互動良好、平易近人("accessible and pleasant"/"approachable");屬單一自陳案例,非跨管道印證,不足以作為期刊整體審稿文化定論。
+Only a single recent SciRev review mentions that the interaction with the editor-in-chief and associate editor was good and easy ("accessible and pleasant"/"approachable"); it is a single self-reported case, not corroborated across channels, and not enough to conclude anything about the journal's overall review culture.
 
 ### Sensitive Topics
 
@@ -260,3 +260,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

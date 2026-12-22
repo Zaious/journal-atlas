@@ -87,7 +87,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此 ISSN(0955-6036)所屬的期刊「Psychiatric Bulletin」已於 2014/2015 更名為 BJPsych Bulletin(現行 ISSN 2056-4694/2056-4708),不再以此刊名接受投稿,故無「期刊專屬」AI 政策可查。僅能引用其出版社 Cambridge University Press 的通用政策(2023年公告):允許使用生成式 AI 輔助寫作但須揭露,AI 不得列為作者。此為出版社層級規則,非本刊(甚至非現行 BJPsych Bulletin)專屬政策,故 signal_quality 刻意壓低。 |
+| **Summary** | The journal belonging to this ISSN (0955-6036), "Psychiatric Bulletin", was renamed BJPsych Bulletin in 2014/2015 (current ISSN 2056-4694/2056-4708) and no longer accepts submissions under this title, so there is no journal-specific AI policy to look up. Only the generic policy of its publisher Cambridge University Press (announced 2023) can be cited: use of generative AI to assist writing is allowed but must be disclosed, and AI may not be listed as an author. This is a publisher-level rule, not a policy specific to this journal (or even to the current BJPsych Bulletin), so signal_quality is deliberately held low. |
 | **Source URL** | https://www.cambridge.org/news-and-insights/cambridge-launches-ai-research-ethics-policy |
 
 ### Preprint Policy
@@ -153,7 +153,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 不適用 — 此刊名(Psychiatric Bulletin, ISSN 0955-6036)自2014/2015年後已不存在,現行後繼刊為 BJPsych Bulletin(ISSN 2056-4694)。查無 2024-2026 年以此 ISSN/刊名發表的文章,故無法依 AI-research 方法論(近期文章標題/主題)推斷現況接受範圍。
+**Current positioning (what the journal accepts now):** Not applicable — this title (Psychiatric Bulletin, ISSN 0955-6036) has not existed since 2014/2015; the current successor is BJPsych Bulletin (ISSN 2056-4694). No articles published under this ISSN/title in 2024-2026 were found, so the current scope of acceptance cannot be inferred by the AI-research method (recent article titles/topics).
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** *(pending)*
 
@@ -247,3 +247,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (renamed BJPsych Bulletin, 2015) recorded from a Cambridge Core editorial. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published by the journal. APA Journal Survey Project (self-reported submissions, 2009-2023, https://apasurvey.philx.org/journals/1221): 32 initial verdicts, of which 7 acceptances, 22 rejections, 2 revise-and-resubmit, 1 conditional acceptance; the page also shows an "overall acceptance rate" of 28.13%. Self-selected sample, mostly pre-2016 | 2026-11-23 |
 | **Desk Rejection Rate** | Not published by the journal. The SciRev page lists no figure (https://scirev.org/journal/philosophy-and-social-criticism/, 0 reviews, retrieved 2026-11-23) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [166/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [166/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -325,3 +325,4 @@ Counts of articles mentioning each topic in titles/abstracts, 498 records with a
 | 2026-11-23 | Verifier corrections: aims wording "critical-historical point of view" reworded as the forum's perspective, not an author requirement; memorial-section claim re-cited to Crossref (DOI 10.1177/01914537251409786 and items dated 2025-12-24 and 2026-01-04) instead of the 403 current-issue page | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 6 supported, 1 partial and 1 unreadable of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |

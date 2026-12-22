@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Rejection rate 76.9% (journal page) ([source](https://www.apa.org/pubs/journals/fam/about), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [139/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [139/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 APA 全期刊通用政策（非 JFP 專屬頁面），非「禁止」也非「完全開放」：AI 不得列為作者；作者可用生成式 AI 協助撰寫/編輯，但須在 Introduction 或 Method 段落揭露使用方式；作者對 AI 產出內容（含引用）的正確性負全責；不得將機密手稿內容或受試者可識別資料輸入公開 AI 工具；建議保留 prompt 紀錄以備審查索取。JFP 頁面本身未另訂更嚴格規則，故視為採用 APA 通用政策（signal_quality 打 3 因為是機構政策頁而非期刊專屬頁，且未見 JFP 編輯部對此另發聲明）。 |
+| **Summary** | This is APA's general policy for all journals (not a JFP-specific page), neither "prohibited" nor "fully open": AI may not be listed as an author; authors may use generative AI to help write/edit, but must disclose how it was used in the Introduction or Method section; authors are fully responsible for the correctness of AI output (including citations); confidential manuscript content or identifiable participant data may not be entered into public AI tools; keeping prompt records for review requests is recommended. The JFP page itself sets no stricter rules, so it is taken to adopt APA's general policy (signal_quality is scored 3 because this is an institutional policy page rather than a journal-specific page, and no separate statement from the JFP editorial office on this was seen). |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（APA 通用政策）：作者可將已接受之最終手稿（accepted version）貼於個人網站、機構典藏庫、PsyArXiv 等預印本平台；投稿前已貼於 PsyArXiv 者建議在 author note 附上連結。此為 APA 全站政策頁面所述，JFP 未見專屬例外聲明。
+> AI-research note (not broken down per-stage): Allowed (APA general policy): authors may post the accepted final manuscript (accepted version) on personal websites, institutional repositories, PsyArXiv and other preprint platforms; those who posted on PsyArXiv before submission are advised to include the link in the author note. This is as stated on APA's site-wide policy page; no JFP-specific exception statement was seen.
 > Source: https://www.apa.org/pubs/journals/resources/publishing-policies
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期（2023-2026）發表主題聚焦：親職壓力與兒童社會情緒能力、父親婚姻衝突與兒童技能之調節中介模型、親密伴侶暴力、關係滿意度、童年受虐經驗、移民家庭動態、收養韌性、軍人家庭滿意度、離婚風險等。期刊自我定位為「首要的家庭研究期刊」，強調系統觀、發展觀、文化觀交織的研究。
+**Current positioning (what the journal accepts now):** Recently (2023-2026) published topics focus on: parenting stress and children's socioemotional competence, moderated mediation models of fathers' marital conflict and child skills, intimate partner violence, relationship satisfaction, childhood abuse experiences, immigrant family dynamics, adoption resilience, military family satisfaction, divorce risk, etc. The journal positions itself as the "首要的家庭研究期刊" (premier journal of family research), emphasising research that interweaves systems, developmental and cultural perspectives.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative/structural equation modeling with mediators-moderators, actor-partner interdependence modeling, bootstrapping, longitudinal designs (近半數高被引論文採用), mixed methods, qualitative inquiry, randomized prevention/intervention trials
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative/structural equation modeling with mediators-moderators, actor-partner interdependence modeling, bootstrapping, longitudinal designs (used by nearly half of highly cited papers), mixed methods, qualitative inquiry, randomized prevention/intervention trials
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 須提供 impact statement 與 CReditT 貢獻聲明；遵循 TOP Guidelines（透明與開放實踐）；鼓勵複製研究（replication studies）；建議投稿前先聯繫編輯確認主題適配性。
+- **Framing requirement noted by AI research:** An impact statement and a CReditT contribution statement must be provided; follow the TOP Guidelines (transparency and openness practices); replication studies are encouraged (replication studies); contacting the editor before submission to confirm topic fit is recommended.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -263,3 +263,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, time to first decision, rejection rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

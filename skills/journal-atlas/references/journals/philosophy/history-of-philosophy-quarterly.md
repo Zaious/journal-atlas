@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | Not stated; the journal says arranging readers, evaluation, revision, reconsideration and final revision can take six or more months ([source](http://www.press.uillinois.edu/journals/hpq.html), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 六個月以上（期刊自述 'six or more months' 的多步驟審查流程） | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Six months or more (a multi-step review process the journal itself describes as 'six or more months') | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -88,7 +88,7 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 不允許先行公開發表（含 open-access 論壇如 Academia.edu 的廣泛散布），僅允許私下與少數個人分享稿件徵求意見；期刊明文『不會出版已在他處出現過的材料』
+> AI-research note (not broken down per-stage): Prior public posting is not allowed (including wide circulation on open-access forums such as Academia.edu); only private sharing of the manuscript with a few individuals for comments is permitted; the journal states that it will not publish material that has already appeared elsewhere
 > Source: https://press-hpq.scholasticahq.com/for-authors
 
 | Stage | Allowed? | Notes |
@@ -136,7 +136,7 @@
 | Seventeenth-Century Political and Philosophical Thought | 42 |
 | Philosophy and Theoretical Science | 37 |
 | Medieval and Classical Philosophy | 35 |
-| Philosophy, Science, and History | 27 |
+| Logic and Philosophy of Science | 27 |
 | Medieval Philosophy and Theology | 23 |
 | Political Philosophy and Ethics | 22 |
 | Epistemology, Ethics, and Metaphysics | 21 |
@@ -151,7 +151,7 @@
 
 **Current positioning (what the journal accepts now):** *(pending)*
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 歷史哲學文本詮釋 (historical-textual), 跨時代哲學問題的比較與延續性分析
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** interpretation of texts in the history of philosophy (historical-textual), comparison and continuity analysis of philosophical questions across eras
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿需聚焦於歷史哲學文本，且強調『當代與歷史關切的互動』——即不僅是歷史考證，也要能連結到持續性的哲學議題（該刊自我定位為拒絕把哲學與其歷史視為不可跨越的界線）。
+- **Framing requirement noted by AI research:** Submissions need to focus on texts in the history of philosophy and stress the interaction between contemporary and historical concerns; that is, not only historical scholarship but also a connection to enduring philosophical issues (the journal positions itself as refusing to treat philosophy and its history as separated by an uncrossable boundary).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -247,3 +247,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, review duration, acceptance rate, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

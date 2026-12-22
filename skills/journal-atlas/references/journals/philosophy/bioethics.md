@@ -40,9 +40,9 @@
 | **h-index** | 105 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.31 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | fabiao.com.cn (a Chinese SCI-submission consulting/marketing site) describes the journal as maintaining "strict selection standards" (发文量约103篇/年) and advises non-native English speakers to be cautious about language quality, but this is marketing-toned aggregator content, not a verified first-hand author account, so treated as low-confidence. | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | fabiao.com.cn (a Chinese SCI-submission consulting/marketing site) describes the journal as maintaining "strict selection standards" (publication volume about 103 articles/year) and advises non-native English speakers to be cautious about language quality, but this is marketing-toned aggregator content, not a verified first-hand author account, so treated as low-confidence. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [231/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [231/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -248,3 +248,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

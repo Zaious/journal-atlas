@@ -43,7 +43,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | AERA publishes it: 7.2% in 2025 (773 manuscripts received, 56 accepted) and 5.4% in 2024 (808 received, 44 accepted). AERA says it counts over the calendar year, so accepted and rejected items were not necessarily received that year and the rate is "somewhat imprecise". https://www.aera.net/tabid/22227/mid/55753/default.aspx (2025) and https://www.aera.net/tabid/22226/mid/55752/default.aspx (2024), retrieved 2026-11-23 | 2024, 2025 |
 | **Desk Rejection Rate** | no desk-rejection figure is published; the AERA tables give only a total "rejected" count (717 in 2025; 764 in 2024) with no split between desk and post-review rejections (same pages). | 2025 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [2/840] (教育学); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [2/840] (Education); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -136,7 +136,7 @@
 | Teacher Education and Leadership Studies | 452 |
 | School Choice and Performance | 325 |
 | Early Childhood Education and Development | 274 |
-| Education Systems and Policy | 250 |
+| Apprenticeships and Vocational Education Systems | 250 |
 | Education and Critical Thinking Development | 235 |
 | Parental Involvement in Education | 213 |
 | Innovative Teaching and Learning Methods | 192 |
@@ -329,3 +329,4 @@
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

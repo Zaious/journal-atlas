@@ -43,7 +43,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal page reports a median of 45 days from submission to first decision (archive 2026-05-21: https://web.archive.org/web/20260521202358/https://link.springer.com/journal/11023) | archive 2026-05-21 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [90/758] (计算机科学); JUFO (Finland): level 1; Norwegian Register: level 1; Retraction Watch via spine: 1 retraction record (reasons listed as "Date of Article and/or Notice Unknown" and "Duplication of/in Article"); not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [90/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1; Retraction Watch via spine: 1 retraction record (reasons listed as "Date of Article and/or Notice Unknown" and "Duplication of/in Article"); not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -137,7 +137,7 @@
 | Philosophy and Theoretical Science | 218 |
 | Embodied and Extended Cognition | 186 |
 | Ethics and Social Impacts of AI | 160 |
-| Philosophy and History of Science | 159 |
+| Philosophy of Biology and Scientific Explanation | 159 |
 | Logic, Reasoning, and Knowledge | 119 |
 | Epistemology, Ethics, and Metaphysics | 74 |
 | Language and cultural evolution | 65 |
@@ -244,15 +244,7 @@
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 2/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 2/4 (one dated statement)
 
 | Date | Who (role) | Type | What it says (restated) | Source (URL, read date) | Status |
 |------|-----------|------|-------------------------|-------------------------|--------|
@@ -263,14 +255,6 @@ raise the experiential score.
 | Undated | Editors (submission guidelines) | Guidelines | Explicit scope exclusion: the journal generally does not publish critiques of articles that have appeared in other journals; it looks with interest at critical replies to articles appearing in Minds and Machines itself and encourages threads of constructive critical discussion | https://link.springer.com/journal/11023/submission-guidelines (read 2026-12-16) | Current |
 
 ### First-hand reports
-
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
 
 - year: 2026 | role: author | outcome: desk rejection | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/11_verification_structural_property_ai_knowledge_systems.html | public: yes | submissions: 1 | verified: no
 
@@ -369,3 +353,4 @@ raise the experiential score.
 | 2026-12-16 | Pilot batch 1 bake-in: APA Journal Survey aggregates (n=3) accessed 2026-12-16; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 1/5 → 2/5 (re-scored 2026-12-16 against the repo signal_quality table; LetPub crowdsourced labels and the APA 0.00% rate dropped in revision 2 — 0 visible reports back the labels, n=3 too small for a rate; 小木虫 wording fixed to distinguish journal-page ratings from forum posts) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Added Editorial Statements (2/4), AI policy split journal/publisher, first-hand report via public log | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: Has-policy label set to No (journal page carries only the publisher's template text); split the combined 2017 editor-letters row into two rows with individual DOIs — "Data Philanthropy and Individual Rights" 10.1007/s11023-017-9429-2 and "Cyber Conflicts and Political Power in Information Societies" 10.1007/s11023-017-9436-3; the DOI previously cited on that row, 10.1007/s11023-017-9450-5, is the "Trusting Digital Technologies Correctly" letter and is now cited on that row | Muse (Meta), AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

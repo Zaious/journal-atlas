@@ -42,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [296/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [296/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 查無 Philosophy East and West 或其出版社 University of Hawai'i Press 公開的 AI 使用政策頁面；journal 頁面(uhpress.hawaii.edu/title/pew/)僅列 Chicago Manual of Style 16th ed. 格式要求，未提及生成式 AI/LLM 使用規範或授權門檻。 |
+| **Summary** | No public AI use policy page of Philosophy East and West or its publisher University of Hawai'i Press was found; the journal page (uhpress.hawaii.edu/title/pew/) lists only Chicago Manual of Style 16th ed. format requirements and does not mention rules on generative AI/LLM use or a permission threshold. |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -150,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025年1月號(Vol.75 No.1)設有特輯「The Prospects, Problems, and Urgency of Global Intercultural Philosophy Now」，另收錄佛教/印度哲學(Abhidharma、Advaita、Buddhist libertarianism/determinism)、中國哲學(法藏華嚴宗、莊子、中國美學中的崇高)等比較哲學論文，顯示該刊持續聚焦東西比較哲學與跨文化哲學方法論議題。
+**Current positioning (what the journal accepts now):** The January 2025 issue (Vol.75 No.1) has a special feature, "The Prospects, Problems, and Urgency of Global Intercultural Philosophy Now", and also includes comparative philosophy papers on Buddhist/Indian philosophy (Abhidharma, Advaita, Buddhist libertarianism/determinism) and Chinese philosophy (Fazang's Huayan school, Zhuangzi, the sublime in Chinese aesthetics), showing that the journal keeps its focus on East-West comparative philosophy and questions of intercultural philosophical methodology.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 比較哲學 (comparative philosophy), 跨文化/全球哲學方法論 (intercultural/global philosophy, post-comparative philosophy), 佛教哲學文本詮釋 (Abhidharma, Advaita Vedanta, Buddhist metaphysics), 中國哲學文本詮釋 (莊子, 華嚴宗/法藏, 中國美學), 現象學式跨傳統詮釋 (phenomenological interpretation applied to non-Western texts), 書評 (book reviews, 另投至 Book Review Editor)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** comparative philosophy, intercultural/global philosophy methodology (intercultural/global philosophy, post-comparative philosophy), interpretation of Buddhist philosophical texts (Abhidharma, Advaita Vedanta, Buddhist metaphysics), interpretation of Chinese philosophical texts (Zhuangzi, Huayan school/Fazang, Chinese aesthetics), phenomenological interpretation applied to non-Western texts, book reviews (submitted separately to the Book Review Editor)
 
 ---
 
@@ -168,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須以'blind PDF'匿名提交；非英語母語作者須先經母語人士潤飾（官方要求）；格式須依 Chicago Manual of Style 16th ed.，6000-9000字，腳註轉尾註。
+- **Framing requirement noted by AI research:** Submissions must be anonymised as a 'blind PDF'; authors who are not native English speakers must first have the text polished by a native speaker (official requirement); format must follow Chicago Manual of Style 16th ed., 6000-9000 words, with footnotes converted to endnotes.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -247,3 +247,4 @@
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit (preferred length), open access model), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

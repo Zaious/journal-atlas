@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Only 1 SciRev data point exists and it was a rejection after 5 rounds, citing a methodological dispute (dichotomizing a continuous variable vs. cluster analysis) between authors and associate editor. No corroborating cross-language forum discussion found. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [179/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [179/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 找不到 Journal of Counseling & Development 自訂的 AI 政策頁面（ForAuthors 頁面需訂閱/付費牆，402 錯誤，無法直接讀取）。此為 Wiley 出版社層級的通用政策：禁止將生成式 AI 列為作者；允許用於語言潤色、結構調整、想法發展、文獻分類、程式撰寫等輔助用途；若 AI 被用於「實質性」編輯/發展/翻譯手稿內容，需在 Methods 或 Acknowledgements 揭露工具名稱、版本與使用方式；僅用於拼字/文法/一般潤色則免揭露；禁止用 AI 生成或竄改原始研究數據與結果。這是出版社層級規範，未查到 JCD 期刊特化的加嚴或放寬版本，故 signal_quality 偏低。 |
+| **Summary** | No AI policy page set by Journal of Counseling & Development itself was found (the ForAuthors page needs a subscription/is paywalled, 402 error, and could not be read directly). This is Wiley's general publisher-level policy: listing generative AI as an author is prohibited; assistive uses such as language polishing, structural adjustment, idea development, literature sorting and code writing are allowed; if AI is used to "substantively" edit/develop/translate manuscript content, the tool name, version and manner of use must be disclosed in Methods or Acknowledgements; use only for spelling/grammar/general polishing needs no disclosure; using AI to generate or alter original research data and results is prohibited. This is a publisher-level rule, and no JCD journal-specific tightened or relaxed version was found, so signal_quality is on the low side. |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
@@ -266,3 +266,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

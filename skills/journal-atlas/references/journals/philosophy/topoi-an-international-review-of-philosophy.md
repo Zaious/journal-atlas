@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Not published by the journal. Survey respondents (APA Journal Survey, accessed 2026-12-16): overall acceptance 60.00%, survey-defined, n=5 — too small to support a standalone acceptance-rate claim. Source: https://apasurvey.philx.org/journals/1101 | Survey respondents, n=5 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [149/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [149/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -132,7 +132,7 @@
 |-------|--------------|
 | Philosophy and Theoretical Science | 306 |
 | Epistemology, Ethics, and Metaphysics | 292 |
-| Philosophy and History of Science | 191 |
+| Philosophy of Biology and Scientific Explanation | 191 |
 | Philosophical Ethics and Theory | 153 |
 | Embodied and Extended Cognition | 145 |
 | Psychology of Moral and Emotional Judgment | 134 |
@@ -192,15 +192,7 @@
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 3/4 (several statements, or one long interview)
 
 Evidence for this score: one substantial editorial read in full (Paglieri, "Reflections on Plagiarism", 2015), the aims-and-scope statement with its single-topic-issue model, and 10 open special issues (including three AI-themed).
 
@@ -284,3 +276,4 @@ Evidence for this score: one substantial editorial read in full (Paglieri, "Refl
 | 2026-12-16 | Pilot batch 1 bake-in: first community signal — APA Journal Survey aggregates (n=5) accessed 2026-12-16, with date-anomaly flags; SciRev re-checked, 0 reviews verifiable; LetPub direct check 2026-12-16, 0 reviews; experiential signal_quality 0/5 → 2/5. Revision 2: 13-month publication figure dropped from the parsed Time to acceptance cell and reported as a single observation only (PR #17 review; Codex review) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 12 rows — the 2015 plagiarism editorial read in full, the single-topic-issue aims statement, and 10 open special issues); updated ### AI Policy (journal page silent, publisher policy only; unresolved publisher-level copy-editing inconsistency recorded, no journal-level conflict claimed) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Review fix on PR #24: the submission-guidelines page carries the Springer template (copy editing need not be declared), so the AI policy is no longer recorded as silent; Has-policy label aligned with the other Springer entries and the journal-vs-publisher copy-editing conflict marked unresolved | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

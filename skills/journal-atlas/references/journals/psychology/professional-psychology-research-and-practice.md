@@ -39,9 +39,9 @@
 | **h-index** | 169 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.33 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 僅有1筆評論(整體流程評分1.0/5.0「bad process」),該作者最終獲接受但抱怨審查週期過長(首輪耗時11個月)、溝通延遲造成挫折感;審查報告品質被評為4.0/5.0,審查意見難度2.0/5.0(偏易)。樣本量極小(n=1),不可視為代表性數據。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | SciRev has only 1 review (overall process rating 1.0/5.0, "bad process"); that author was eventually accepted but complained that the review cycle was too long (the first round took 11 months) and that delays in communication caused frustration; review report quality was rated 4.0/5.0, difficulty of review comments 2.0/5.0 (on the easy side). The sample is very small (n=1) and must not be treated as representative data. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [362/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [362/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 首輪審查平均約10.9個月;若獲接受,總處理時間平均16.8個月(僅1筆 SciRev 樣本,審查輪數平均2.0輪,每輪平均3.0份審查報告) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 16.8 months in total (one SciRev report). Detail: First review round about 10.9 months on average; if accepted, total handling time 16.8 months on average (only 1 SciRev sample; average 2.0 review rounds, average 3.0 review reports per round) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | APA(出版方)通則:AI 不可列名作者;於方法/引言段落強制揭露 AI 用於草擬、編修、分析、生成程式碼或圖表之情形;作者對 AI 產出內容之正確性負全責;禁止將機密受試者資料輸入開放式 AI 工具。屬「允許但須揭露」模式,非全禁亦非全開放。此為 APA 出版社層級通則,未見本刊(Professional Psychology: Research and Practice)專屬加嚴或放寬條款,故信賴度打折。 |
+| **Summary** | APA (publisher) general rule: AI may not be listed as an author; mandatory disclosure in the methods/introduction section of cases where AI is used for drafting, editing, analysis, or generating code or figures; authors bear full responsibility for the correctness of AI output; entering confidential participant data into open AI tools is prohibited. It is an "allowed but must be disclosed" model, neither a total ban nor fully open. This is an APA publisher-level general rule; no stricter or looser clause specific to this journal (Professional Psychology: Research and Practice) was seen, so confidence is discounted. |
 | **Source URL** | https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許(APA 出版社通則):可於投稿前張貼 preprint,但需於投稿信中揭露並附連結,部分情況需加入 APA 指定聲明文字。未見本刊頁面就 preprint 之專屬條款,引用的是 APA/心理學界通則來源。
+> AI-research note (not broken down per-stage): Allowed (APA publisher general rule): a preprint may be posted before submission, but it must be disclosed in the cover letter with a link, and in some cases APA-specified statement wording must be added. No journal-specific preprint clause was seen on this journal's page; the source cited is an APA/psychology-wide general rule.
 > Source: https://journals.sagepub.com/doi/10.1177/25152459211019948
 
 | Stage | Allowed? | Notes |
@@ -151,7 +151,7 @@
 
 **Current positioning (what the journal accepts now):** *(pending)*
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 應用型實證研究(需附新數據), 調查研究(但低於50%回覆率且樣本有偏誤者罕獲刊登), 文獻回顧(需附帶預防/介入意涵), 臨床實務/評估/治療/督導/諮詢相關研究, 法律、倫理、公共政策對心理執業之影響研究
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** applied empirical research (must come with new data), survey research (but those with a response rate below 50% and a biased sample are rarely published), literature reviews (must include implications for prevention/intervention), research related to clinical practice/assessment/treatment/supervision/consultation, research on the effects of law, ethics and public policy on psychological practice
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 摘要須以「讀者導向句」開場,直接連結執業心理師的日常經驗;引言須在1-4頁內建立與臨床/執業實務的關聯性;討論段落須聚焦「實務意涵與應用」而非單純與其他研究比較;結尾須提供具體可操作的建議與指引。實證文章不採傳統 method/results/discussion 格式,改用貼合主題的客製化小標題(如官方範例 'The EAP Survey')。
+- **Framing requirement noted by AI research:** The abstract must open with a "reader-oriented sentence" that connects directly to practising psychologists' daily experience; the introduction must establish relevance to clinical/professional practice within 1-4 pages; the discussion section must focus on "practice implications and applications" rather than simply comparing with other studies; the conclusion must give concrete, actionable recommendations and guidance. Empirical articles do not use the traditional method/results/discussion format but customised subheadings fitted to the topic (e.g. the official example 'The EAP Survey').
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +261,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

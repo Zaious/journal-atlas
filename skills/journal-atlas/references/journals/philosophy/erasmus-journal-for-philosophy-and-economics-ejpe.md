@@ -137,7 +137,7 @@
 | Economic Theory and Policy | 39 |
 | Philosophical Ethics and Theory | 33 |
 | Economic theories and models | 28 |
-| Philosophy and History of Science | 25 |
+| Philosophy of Biology and Scientific Explanation | 25 |
 | Decision-Making and Behavioral Economics | 21 |
 | Psychology of Moral and Emotional Judgment | 15 |
 | Climate Change and Geoengineering | 15 |
@@ -248,3 +248,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

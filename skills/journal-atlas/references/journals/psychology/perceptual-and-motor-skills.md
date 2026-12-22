@@ -39,9 +39,9 @@
 | **h-index** | 166 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.10 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev頁面對「去年接受率」與「立即拒稿率」皆標示為n/a(無資料)。SAGE作者須知僅說明「不符範疇或不合適的稿件可能未經同行評審即遭桌拒」,無具體百分比。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The SciRev page marks both "last year's acceptance rate" and "immediate rejection rate" as n/a (no data). The SAGE author guidelines only state that "manuscripts that are out of scope or unsuitable may be desk rejected without peer review", with no specific percentage. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [427/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [427/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev最新單筆評論記載第一輪審稿11.4週(約2.3個月);平台自身另標註首輪平均2.3個月,但僅基於2筆評論——樣本量極小,不宜視為穩定估計。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: The latest single SciRev review records a first review round of 11.4 weeks (about 2.3 months); the platform itself also gives a first-round average of 2.3 months, but based on only 2 reviews — the sample is very small and it should not be treated as a stable estimate. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | publisher-level(SAGE)政策,非期刊專屬頁面。輔助性AI(文法/校對/結構建議)免揭露;生成式AI(文獻回顧、翻譯、程式碼生成、資料視覺化、圖像生成、引用彙整等)須於methods或acknowledgements揭露並由作者驗證輸出正確性。禁止:未揭露使用生成式AI、AI生成造假內容/資料、以GenAI替代質性研究受訪者、AI生成圖像充當原創研究成果、GenAI生成的編輯決定信或審稿意見。AI不得列為作者。審稿人不當使用GenAI將不再受邀審稿。此為SAGE全站政策,未找到Perceptual and Motor Skills期刊專屬的AI政策頁面或加嚴條款。 |
+| **Summary** | publisher-level (SAGE) policy, not a journal-specific page. Assistive AI (grammar/proofreading/structure suggestions) need not be disclosed; generative AI (literature review, translation, code generation, data visualisation, image generation, citation compilation etc.) must be disclosed in methods or acknowledgements, with authors verifying the correctness of the output. Prohibited: undisclosed use of generative AI, AI-generated fabricated content/data, using GenAI to replace qualitative research respondents, AI-generated images passed off as original research results, GenAI-generated editorial decision letters or review comments. AI may not be listed as an author. Reviewers who misuse GenAI will no longer be invited to review. This is SAGE's site-wide policy; no journal-specific AI policy page or stricter clause for Perceptual and Motor Skills was found. |
 | **Source URL** | https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy |
 
 ### Preprint Policy
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 基礎與應用研究,主題涵蓋知覺(perception)、認知(cognition)與動作技能(motor skills);亦接受高品質scoping review、systematic review與meta-analysis。2025年起新任主編Dr. Oliver R. Runswick致力於「重新聚焦核心主題並推動開放科學新時代」,顯示期刊正朝open science方向調整投稿期待。
+**Current positioning (what the journal accepts now):** Basic and applied research on topics covering perception, cognition and motor skills; high-quality scoping reviews, systematic reviews and meta-analyses are also accepted. The new editor-in-chief from 2025, Dr. Oliver R. Runswick, is committed to "重新聚焦核心主題並推動開放科學新時代" (refocusing on core topics and driving a new era of open science), showing that the journal is adjusting submission expectations towards open science.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 實證研究(empirical), 理論性研究(theoretical), scoping review, systematic review, meta-analysis
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** empirical research, theoretical research, scoping review, systematic review, meta-analysis
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 現有特刊徵稿要求投稿需明確扣合「AI與機器人應用於知覺動作技能學習」主題(Applications of AI and Robotics in Learning Perceptual and Motor Skills),截稿2026-08-20。一般投稿仍需符合傳統perception/cognition/motor skills範疇,並非任何AI相關研究都適配。
+- **Framing requirement noted by AI research:** The current special issue call requires submissions to tie clearly to the theme "AI and robotics applied to learning perceptual and motor skills" (Applications of AI and Robotics in Learning Perceptual and Motor Skills), deadline 2026-08-20. General submissions must still fit the traditional perception/cognition/motor skills scope; not just any AI-related research is a fit.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-SciRev僅有的1筆審稿結果紀錄為拒稿,審稿意見摘要為「審稿人難以掌握/認同該研究理論基礎的核心概念」;審稿報告品質自評2.0/5.0,稿件處理整體評分3.0/5.0(中等),審稿意見嚴苛度3.0/5.0(中等)。樣本僅1-2筆,不足以概括審稿人文化,僅作為單一案例參考。
+The only 1 review outcome recorded on SciRev is a rejection, with the review comments summarised as "審稿人難以掌握/認同該研究理論基礎的核心概念" (the reviewers had difficulty grasping/agreeing with the core concepts of the study's theoretical basis); review report quality self-rated 2.0/5.0, overall manuscript handling 3.0/5.0 (medium), harshness of review comments 3.0/5.0 (medium). The sample is only 1-2 reviews, not enough to generalise about reviewer culture; for reference as a single case only.
 
 ### Sensitive Topics
 
@@ -260,3 +260,4 @@ SciRev僅有的1筆審稿結果紀錄為拒稿,審稿意見摘要為「審稿人
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

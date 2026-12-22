@@ -39,9 +39,9 @@
 | **h-index** | 114 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.79 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | The Brains Blog(2009,英文哲學部落格)描述 Analysis 的編輯模式為「業界典範」：編輯親自快速篩選,絕大多數稿件不經外審即拒(desk-reject),只將編輯認為有機會通過的少數稿件送外部審稿人;此模式後來被其他哲學期刊(如 Mind & Language、Synthese)仿效。同一討論串有一則匿名留言(自稱 anecdotal、未經證實)質疑編輯可能對不熟悉機構(如美國小型文理學院)的來稿有偏見 — 此為未經證實的個人觀察,非確鑿事實,僅供參考。SciRev 平台上該刊僅有極少數/近乎無評論資料(large majority 欄位皆為 n/a,僅顯示一筆「立即拒稿,5天」的個案)。 | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | PJIP：31% 的投稿被 desk-reject(編輯逕行拒稿,不送外審)。 | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [66/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Acceptance Rate** | The Brains Blog (2009, an English-language philosophy blog) describes Analysis's editorial model as a a model for the field: the editor personally screens quickly, the great majority of manuscripts are rejected without external review (desk-reject), and only the few the editor thinks have a chance are sent to external reviewers; this model was later imitated by other philosophy journals (such as Mind & Language, Synthese). The same thread has an anonymous comment (self-described as anecdotal, unconfirmed) questioning whether the editor may be biased against submissions from unfamiliar institutions (such as small US liberal arts colleges); this is an unconfirmed personal observation, not established fact, for reference only. The journal has very little / almost no review data on the SciRev platform (a large majority of fields are n/a, showing only one case of "immediate rejection, 5 days"). | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | PJIP: 31% of submissions are desk-rejected (rejected directly by the editor, not sent for external review). | AI research |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [66/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | PJIP(Philosophy Journal Insight Project,期刊自報統計)：初次裁決平均 48 天(約 1.6 個月)；59% 的投稿在 30 天內獲得初次裁決,85% 在 60 天內獲得初次裁決。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: PJIP (Philosophy Journal Insight Project, journal self-reported statistics): initial decision averages 48 days (about 1.6 months); 59% of submissions receive an initial decision within 30 days, 85% within 60 days. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 找不到 Analysis 期刊專屬 AI 政策頁面(General Instructions 頁面未提及 AI/生成式 AI);適用的是 Oxford University Press 全出版社通用政策:生成式 AI(如 ChatGPT)不得列為作者,OUP 會篩查作者名單；若使用 AI 產生內容/圖片/程式碼/翻譯,須在給編輯的 cover letter 及正文 Methods 或 Acknowledgements 中揭露；純文法/拼字校對工具豁免揭露義務。因為是出版社層級(非期刊層級)政策,且未在 Analysis 自己的作者指南頁確認,標記為中信號。 |
+| **Summary** | No Analysis journal-specific AI policy page was found (the General Instructions page does not mention AI/generative AI); what applies is Oxford University Press's publisher-wide generic policy: generative AI (such as ChatGPT) may not be listed as an author, and OUP screens author lists; if AI is used to produce content/images/code/translation, this must be disclosed in the cover letter to the editor and in the Methods or Acknowledgements of the main text; pure grammar/spelling check tools are exempt from disclosure. Because this is a publisher-level (not journal-level) policy and was not confirmed on Analysis's own author guidelines page, it is marked as a medium signal. |
 | **Source URL** | https://academic.oup.com/pages/for-authors/books/author-use-of-artificial-intelligence |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 未在期刊頁面明確聲明 preprint/self-archiving 細則;General Instructions 僅說明論文以線上典藏庫形式發表的碩博士論文不算「重複發表」。About 頁提到有獨立的 Self-Archiving Policy 連結頁面,但抓取時未取得該頁實際條文內容,故細節未知。
+> AI-research note (not broken down per-stage): The journal page does not clearly state preprint/self-archiving rules; General Instructions only says that theses and dissertations published in online repositories do not count as duplicate publication. The About page mentions a separate linked Self-Archiving Policy page, but the actual provisions on that page were not obtained when fetching, so the details are unknown.
 > Source: https://academic.oup.com/analysis/pages/General_Instructions
 
 | Stage | Allowed? | Notes |
@@ -132,11 +132,11 @@
 |-------|--------------|
 | Philosophy and Theoretical Science | 2431 |
 | Epistemology, Ethics, and Metaphysics | 1640 |
-| Philosophy and History of Science | 976 |
+| Philosophy of Biology and Scientific Explanation | 976 |
 | Philosophical Ethics and Theory | 566 |
 | Wittgensteinian philosophy and applications | 490 |
 | Free Will and Agency | 404 |
-| Philosophy, Science, and History | 341 |
+| Logic and Philosophy of Science | 341 |
 | Logic, Reasoning, and Knowledge | 318 |
 | Classical Philosophy and Thought | 314 |
 | Political Philosophy and Ethics | 311 |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 純分析哲學(analytic philosophy)短論文(4000字以內,含註腳,不含書目),聚焦論證嚴謹度而非主題廣度。2024-2026 advance articles 涵蓋:形上學與邏輯(模態、grounding、determinateness、possibilism、形式邏輯)、知識論(社會知識證成、專業知識、信念形成)、倫理與政治哲學(道德進步、關係平等主義、信任、福祉、投票義務)、心靈哲學(知覺、意識)、美學(範疇依賴的美學判斷)、宗教哲學(神的自存性、神義論)、語言與語意學(共述、指稱不確定性)。
+**Current positioning (what the journal accepts now):** Short papers in pure analytic philosophy (within 4000 words, including footnotes, excluding bibliography), focused on rigour of argument rather than breadth of topic. 2024-2026 advance articles cover: metaphysics and logic (modality, grounding, determinateness, possibilism, formal logic), epistemology (social knowledge justification, expertise, belief formation), ethics and political philosophy (moral progress, relational egalitarianism, trust, well-being, the duty to vote), philosophy of mind (perception, consciousness), aesthetics (category-dependent aesthetic judgments), philosophy of religion (divine aseity, theodicy), philosophy of language and semantics (co-reference, referential indeterminacy).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 概念分析/論證式短論文, 形式邏輯論證, 反例建構, 思想實驗
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** conceptual analysis/argumentative short papers, formal logical argument, counterexample construction, thought experiments
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須是原創的簡短、聚焦論證(brevity 傳統),不接受對其他期刊已刊登論文的回應文章(responses to papers in other journals),被拒稿件除非受邀不得重新投遞。
+- **Framing requirement noted by AI research:** Submissions must be original, short, focused arguments (brevity tradition); responses to papers in other journals are not accepted, and rejected manuscripts may not be resubmitted unless invited.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -247,3 +247,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

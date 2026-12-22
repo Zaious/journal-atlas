@@ -129,29 +129,29 @@
 
 ## Subject Density
 
-> There is no OpenAlex scaffold for this entry. The table below counts keyword themes in Crossref title-plus-abstract text (regexes G11 to G22 in AI-Research Notes), not OpenAlex topics; one record can carry several themes.
+> There is no OpenAlex scaffold for this entry. The table below counts keyword themes in Crossref title-plus-abstract text (search patterns in AI-Research Notes), not OpenAlex topics; one record can carry several themes.
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count |
 |-------|--------------|
-| Players or player experience (G19) | 24 |
-| Design, designers or mechanics (G20) | 21 |
-| History, archives, preservation, nostalgia (G22) | 13 |
-| Politics, ideology, labour (G14) | 12 |
-| Gender, women, sexuality (G11) | 11 |
-| Esports and streaming (G16) | 5 |
-| Learning, education, gamification (G17) | 5 |
+| Players or player experience | 24 |
+| Design, designers or mechanics | 21 |
+| History, archives, preservation, nostalgia | 13 |
+| Politics, ideology, labour | 12 |
+| Gender, women, sexuality | 11 |
+| Esports and streaming | 5 |
+| Learning, education, gamification | 5 |
 
 ### Orientation
 
-> Counts below are word-boundary regex matches (case-insensitive) over title plus abstract of Crossref journal-article records dated 2021-11-23 to 2026-11-23: 68 records, 68 with an abstract (100%). Denominator for shares: 68, a small sample. Regexes are G1 to G22 in AI-Research Notes. Retrieved 2026-11-23.
+> Counts below are word-boundary regex matches (case-insensitive) over title plus abstract of Crossref journal-article records dated 2021-11-23 to 2026-11-23: 68 records, 68 with an abstract (100%). Denominator for shares: 68, a small sample. The search patterns are in AI-Research Notes. Retrieved 2026-11-23.
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | Both appear: theoretical, conceptual or philosophical wording 9 of 68 (13.2%, G6); interview or qualitative wording 7 (10.3%, G3); quantitative or survey wording 4 (5.9%, G1). The About page invites "both theoretical and empirical studies" (https://septentrio.uit.no/index.php/eludamos/about, read live 2026-11-23) |
-| **Quantitative vs. Qualitative** | Qualitative is more frequent than quantitative: G3 7 (10.3%) and ethnography wording G4 5 (7.4%) against G1 4 (5.9%) and experiment wording G2 0; mixed methods G7 0 |
-| **Cross-disciplinary openness** | The journal asks for contributions "across disciplines" on games, players, politics, culture and society (About page); the journal says it does not publish "instrumental approaches" such as improving marketing or the effectiveness of gamified applications (same page); learning or gamification wording is G17 5 of 68 (7.4%) |
+| **Empirical vs. Theoretical** | Both appear: theoretical, conceptual or philosophical wording 9 of 68 (13.2%); interview or qualitative wording 7 (10.3%); quantitative or survey wording 4 (5.9%). The About page invites "both theoretical and empirical studies" (https://septentrio.uit.no/index.php/eludamos/about, read live 2026-11-23) |
+| **Quantitative vs. Qualitative** | Qualitative is more frequent than quantitative: interview or qualitative wording 7 (10.3%) and ethnography wording 5 (7.4%) against quantitative or survey wording 4 (5.9%) and experiment wording 0; mixed methods 0 |
+| **Cross-disciplinary openness** | The journal asks for contributions "across disciplines" on games, players, politics, culture and society (About page); the journal says it does not publish "instrumental approaches" such as improving marketing or the effectiveness of gamified applications (same page); learning or gamification wording is 5 of 68 (7.4%) |
 
 ---
 
@@ -165,32 +165,32 @@
 |-----------|------------|
 | **Cross-cultural friendliness** | Author countries were not counted: Crossref records carry no country field and OpenAlex was not used. The journal asks for contributions from "game scholars across disciplines" (https://septentrio.uit.no/index.php/eludamos/about); board geography below |
 | **Editorial-board geography** | Advisory board of 21 read live 2026-11-23 (https://septentrio.uit.no/index.php/eludamos/Advisoryboard): USA 6, Germany 4, UK 2, Canada 2, and one each in Sweden, the Netherlands, Norway, Denmark, India, the Czech Republic and Spain (6+4+2+2+7 = 21). The masthead (https://septentrio.uit.no/index.php/eludamos/about/editorialMasthead) lists 11 journal-editor entries: 10 people, of whom 6 have Norwegian affiliations (UiT or the University of Bergen), 2 German, 1 Polish and 1 with no affiliation printed, plus an administrator account (6+2+1+1+1 = 11) |
-| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 2 of 68 abstract-records (2.9%, G12). The About page says the editors want to facilitate "inclusive and progressive politics" in investigating games (https://septentrio.uit.no/index.php/eludamos/about) |
-| **Diversity topic receptiveness** | Gender, women, feminist or queer wording 11 of 68 (16.2%, G11) and 3 record titles; race or ethnicity wording 2 (2.9%, G12). Editorial statement: the journal sees investigating games "with an eye on facilitating inclusive and progressive politics" as part of its mission (About page); the statement is general, not specific to gender or race |
+| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 2 of 68 abstract-records (2.9%). The About page says the editors want to facilitate "inclusive and progressive politics" in investigating games (https://septentrio.uit.no/index.php/eludamos/about) |
+| **Diversity topic receptiveness** | Gender, women, feminist or queer wording 11 of 68 (16.2%) and 3 record titles; race or ethnicity wording 2 (2.9%). Editorial statement: the journal sees investigating games "with an eye on facilitating inclusive and progressive politics" as part of its mission (About page); the statement is general, not specific to gender or race |
 | **Dominant theoretical tradition** | Critical and cultural games studies, by the journal's own scope list: critical perspectives on games, representation and play; game cultures and player experiences; genres, rules, narratives and worlds; cultural, political, societal and economic implications; critical game design; game industry and political economy (https://septentrio.uit.no/index.php/eludamos/about). Most-cited window records in Crossref have low counts (as of 2026-11-23): A Game of Twisted Shouting (12; https://doi.org/10.7557/23.6506), Materiality, Nonlinearity, and Interpretive Openness in Contemporary Archaeogames (8; https://doi.org/10.7557/23.6618), Young video game players' self-identified toxic gaming behaviour (7; https://doi.org/10.7557/23.7270) |
 
 ### Framing Requirements
 
 - **Mandatory framing?** Scope rule: the journal publishes "the critical academic study of games and play across media" (https://septentrio.uit.no/index.php/eludamos/about, read live 2026-11-23) and does not publish articles "on new technical advances in game design" or instrumental approaches (same page).
-- **What kind of engagement?** Critical, cultural and political analysis of games and play; 12 of 68 abstract-records (17.6%) carry politics, ideology or labour wording (G14) and 11 (16.2%) gender wording (G11).
+- **What kind of engagement?** Critical, cultural and political analysis of games and play; 12 of 68 abstract-records (17.6%) carry politics, ideology or labour wording and 11 (16.2%) gender wording.
 - **Article type and length**: original research articles up to 8,000 words excluding references, notes and tables; reviews and commentaries up to 3,000 words and solicited (see Format).
 - **Special-issue framing seen**: the second annual issue is a guest-edited special issue or section; no current call was read (About page).
 - **Consequences of ignoring it**: manuscripts that do not meet the submission requirements "will be returned to the author(s)", and one submission per author is accepted at a time (https://septentrio.uit.no/index.php/eludamos/about/submissions).
 
 ### Methodological Preferences
 
-> Counts: regex matches over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23; 68 of 68 records have an abstract; shares use 68 as the denominator. With so few records one article moves a share by 1.5 points. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in abstracts, not how a reviewer would judge it. Regexes are G1 to G9 in AI-Research Notes.
+> Counts: regex matches over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23; 68 of 68 records have an abstract; shares use 68 as the denominator. With so few records one article moves a share by 1.5 points. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in abstracts, not how a reviewer would judge it. The search patterns are in AI-Research Notes.
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 3 | Quantitative, survey or statistical wording 4 of 68 (5.9%, G1); experiment or user-study wording 0 (G2, which alone would score 0) |
-| Qualitative interviews | 3 | Interview, focus-group, thematic, grounded-theory or "qualitative" wording 7 of 68 (10.3%, G3) |
-| Autoethnography | 2 | 1 of 68 (1.5%, G5) |
-| Theoretical / Conceptual | 3 | Theoretical, conceptual, philosophical or ontological wording 9 of 68 (13.2%, G6); the About page invites theoretical and empirical studies |
-| Mixed methods | 0 | 0 of 68 (G7) |
-| Meta-analysis | 2 | Review, scoping or meta-analysis wording 2 of 68 (2.9%, G8) |
-| Ethnography (added row) | 3 | Ethnography, participant observation or fieldwork wording 5 of 68 (7.4%, G4) |
-| Textual, discourse and content analysis (added row) | 3 | Close reading, textual, discourse, content or rhetorical analysis wording 5 of 68 (7.4%, G9) |
+| Quantitative experimental | 3 | Quantitative, survey or statistical wording 4 of 68 (5.9%); experiment or user-study wording 0 (which alone would score 0) |
+| Qualitative interviews | 3 | Interview, focus-group, thematic, grounded-theory or "qualitative" wording 7 of 68 (10.3%) |
+| Autoethnography | 2 | 1 of 68 (1.5%) |
+| Theoretical / Conceptual | 3 | Theoretical, conceptual, philosophical or ontological wording 9 of 68 (13.2%); the About page invites theoretical and empirical studies |
+| Mixed methods | 0 | 0 of 68 |
+| Meta-analysis | 2 | Review, scoping or meta-analysis wording 2 of 68 (2.9%) |
+| Ethnography (added row) | 3 | Ethnography, participant observation or fieldwork wording 5 of 68 (7.4%) |
+| Textual, discourse and content analysis (added row) | 3 | Close reading, textual, discourse, content or rhetorical analysis wording 5 of 68 (7.4%) |
 
 ### Voice & Style
 
@@ -212,7 +212,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Reviewer list size** | Blank. No public reviewer list was found on the pages read | https://septentrio.uit.no/index.php/eludamos/Review |
 | **Review model** | Double-blind, at least two independent experts (review page, read live 2026-11-23) | https://septentrio.uit.no/index.php/eludamos/Review |
 | **Reviewer competence variance** | Blank. No SciRev page exists (HTTP 404, 2026-11-23) | https://scirev.org/journal/eludamos/ |
-| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 7 of 68 abstract-records (G3) and quantitative wording in 4 (G1), which is a publication fact, not a reviewer fact | Crossref counts, see Methodological Preferences |
+| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 7 of 68 abstract-records and quantitative wording in 4, which is a publication fact, not a reviewer fact | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | The page reads as a Nordic and German critical-games-studies community: 6 of 10 named journal editors are at Norwegian institutions and 4 of 21 advisory-board members are in Germany | https://septentrio.uit.no/index.php/eludamos/about/editorialMasthead ; https://septentrio.uit.no/index.php/eludamos/Advisoryboard |
 
 ### Sensitive Topics
@@ -221,12 +221,12 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Politics, ideology and political economy | High | G14 12 of 68 (17.6%); the About page lists the "cultural, political, societal and economic implications" of games and the political economy of games among invited topics (https://septentrio.uit.no/index.php/eludamos/about) |
-| Gender, women, sexuality | Present (frequent) | G11 11 (16.2%); 3 record titles. The About page states a mission of "inclusive and progressive politics", which is not specific to gender, so no position on gender is recorded; a High rating would be a judgement and is not given |
-| Violence, toxicity, harassment | Present | G13 4 (5.9%); a study of toxic gaming behaviour is among the most cited (https://doi.org/10.7557/23.7270) |
-| Race, ethnicity, colonialism | Rare | G12 2 (2.9%) |
-| Esports and streaming | Present | G16 5 (7.4%) |
-| Gambling and monetisation | Rare | G15 1 (1.5%) |
+| Politics, ideology and political economy | High | 12 of 68 (17.6%); the About page lists the "cultural, political, societal and economic implications" of games and the political economy of games among invited topics (https://septentrio.uit.no/index.php/eludamos/about) |
+| Gender, women, sexuality | Present (frequent) | 11 (16.2%); 3 record titles. The About page states a mission of "inclusive and progressive politics", which is not specific to gender, so no position on gender is recorded; a High rating would be a judgement and is not given |
+| Violence, toxicity, harassment | Present | 4 (5.9%); a study of toxic gaming behaviour is among the most cited (https://doi.org/10.7557/23.7270) |
+| Race, ethnicity, colonialism | Rare | 2 (2.9%) |
+| Esports and streaming | Present | 5 (7.4%) |
+| Gambling and monetisation | Rare | 1 (1.5%) |
 
 ### Practical Concerns
 
@@ -331,3 +331,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (style guide read and Format rows filled; AI statement conditional; CC BY from 2022; gender rating lowered) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 not supported of 6 sampled pairs (a style guide wrongly recorded as not found, then read and used); wording slips corrected afterwards; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |

@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 26% (Taylor & Francis journal page) ([source](https://www.tandfonline.com/journals/tpsr20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [72/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [72/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 無法直接抓取 tandfonline.com 上該刊專屬的 Instructions for Authors 頁面(反覆 403),故本欄僅能依 Taylor & Francis 出版社層級的公開 AI 政策(非期刊專屬,未見期刊另立更嚴格條款的公開證據)。政策要點:允許使用生成式 AI 做語言潤色、文獻分類式搜尋、輔助程式撰寫;禁止用 AI 產生或竄改圖片/圖表/原始研究數據;AI 不得列名作者;作者須在 Methods 或 Acknowledgments 揭露工具全名、用途與理由。判定為條件式放行(gate=conditional,需揭露),寬容度中等(3/5:非全面禁止,但核心寫作與分析仍要求人類把關與揭露)。 |
+| **Summary** | The journal-specific Instructions for Authors page on tandfonline.com could not be fetched directly (repeated 403), so this field can only rely on the public Taylor & Francis publisher-level AI policy (not journal-specific; no public evidence seen of stricter clauses set by the journal). Policy points: use of generative AI is allowed for language polishing, categorised literature search and help with programming; using AI to generate or alter images/figures/original research data is prohibited; AI may not be listed as an author; authors must disclose the full tool name, purpose and reason in Methods or Acknowledgments. Judged as conditional clearance (gate=conditional, disclosure required), medium leniency (3/5: not a total ban, but core writing and analysis still require human control and disclosure). |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -264,3 +264,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (length limit and abstract limit (third-party), open access model, APC, time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

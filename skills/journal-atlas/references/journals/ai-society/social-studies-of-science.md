@@ -43,7 +43,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published. The guidelines say manuscripts "may be desk rejected" without peer review if out of scope or unsuitable (archive 2025-07-01). | archive 2025-07-01 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [154/2039] (社会学); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [154/2039] (Sociology); JUFO (Finland): level 3; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -133,7 +133,7 @@
 
 | Topic | Article Count |
 |-------|--------------|
-| Philosophy and History of Science | 235 |
+| Philosophy of Biology and Scientific Explanation | 235 |
 | Climate Change Communication and Perception | 132 |
 | Information Systems Theories and Implementation | 131 |
 | scientometrics and bibliometrics research | 126 |
@@ -339,3 +339,4 @@ Regexes used for every keyword count (case-insensitive, run on 2026-11-23 over t
 | 2026-11-23 | Second verifier corrections: keyword counts recomputed with word-boundary regexes now stated in AI-Research Notes (conceptual or argument wording 74 to 88, first-person share 152 to 165 of 230, laboratory 21 to 20, publishing 14 to 12, discourse or document 19 to 21, medicine 59 to 58, several sensitive-topic counts; ethnography 41 and interviews 35 confirmed unchanged); bias or discrimination moved from Medium (3) to Low (2 of 230, 0.9%) because the earlier count matched "unbiased"; other 0-3 scores unchanged | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 11 of 11 sampled pairs supported over two independent rounds; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

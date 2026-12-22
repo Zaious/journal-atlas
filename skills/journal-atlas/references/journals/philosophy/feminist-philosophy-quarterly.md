@@ -39,8 +39,8 @@
 | **h-index** | 31 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.71 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 期刊官方 Information for Readers 頁自行揭露統計數字（非投稿人自述）：2024 年迄今(至8/6)一審決定平均 32 天，全年平均一審決定 40 天；桌拒率 2024YTD 36%、2023 年 45%、歷年平均 37%；送外審後 2024YTD 接受率 34%、拒絕率 30%（2023 年為 29%/26%）；審稿邀請每篇 5–20 人次，2024 拒審率 75%（2023 為 70%）；最快審稿回覆 3 天；送審至接受平均 308 天，送審至拒絕平均 152 天。 | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | 36% (2024 YTD) / 45% (2023) / 37% (all-time), 依期刊官方自報統計 | AI research |
+| **Acceptance Rate** | Statistics disclosed by the journal on its official Information for Readers page (not self-reports by submitters): in 2024 to date (to 8/6) the first-round decision averaged 32 days, with a full-year average first-round decision of 40 days; desk rejection rate 36% in 2024YTD, 45% in 2023, 37% as the all-year average; after external review, 2024YTD acceptance rate 34% and rejection rate 30% (29%/26% in 2023); 5–20 review invitations per paper, with a 75% refusal-to-review rate in 2024 (70% in 2023); fastest referee response 3 days; average 308 days from sending to review to acceptance and 152 days from sending to review to rejection. | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | 36% (2024 YTD) / 45% (2023) / 37% (all-time), per the journal's own official statistics | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | Norwegian Register: level 0 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 一審決定約 1–1.3 個月（32–40 天）；若送外審，接受平均約 10 個月(308天)、拒絕平均約 5 個月(152天) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 10 months to acceptance (308 days) when sent to external review. Detail: First-round decision in about 1–1.3 months (32–40 days); if sent for external review, acceptance averages about 10 months (308 days) and rejection about 5 months (152 days) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Triple-anonymous review (一般投稿); 特刊為 double-anonymous review with 2 referees per paper, guest editor 可自行桌拒初稿 |
+| **Type** | Triple-anonymous review (regular submissions); special issues use double-anonymous review with 2 referees per paper, and the guest editor may desk reject first drafts on their own |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 無法在期刊官方 Submissions/About/Information for Authors 頁面找到任何 AI/生成式 AI 使用政策的敘述；Publisher 為 Western Libraries (University of Western Ontario) 自營 OJS 平台，未套用 Elsevier/Springer 等大型出版社的統一 AI 政策模板，站內也無獨立 AI 政策頁。因未查得任何一手政策文字，leniency 與 gate 誠實留空，不臆測。 |
+| **Summary** | No statement of any AI/generative AI use policy could be found on the journal's official Submissions/About/Information for Authors pages; the Publisher is Western Libraries (University of Western Ontario) on its self-run OJS platform, which does not apply the standard AI policy template of large publishers such as Elsevier/Springer, and the site has no separate AI policy page. Since no first-hand policy text was found, leniency and gate are honestly left blank, with no speculation. |
 | **Source URL** | https://ojs.lib.uwo.ca/index.php/fpq/about/submissions |
 
 ### Preprint Policy
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2024-2026 近期刊出文章涵蓋：反跨性別立法與代罪羊化 (Edell)、微歧視認識論 (Kelly)、關係脆弱性視角下的煤氣燈操縱 (Mok)、異性戀規範的情感執行 (Hedges)、早期現代女性主義者論求愛中的性別化知識傷害 (Forbes)、性別肯認醫療的父權式限制 (Cosker-Rowland)、Katharine Jenkins《Ontology and Oppression》書評研討會 (Bettcher/Khalidi/Russell)、集體希望的生成力量 (Fife)、子宮內膜異位症的認識不正義 (Hallström)、觀點與探究的知識論 (Yumuşak)、Beauvoir 與 Wollstonecraft 論美德性別化 (Joseph)、收養主義的知識傷害 (Merritt)、政治性與反政治性憤怒 (Vargas González)。另有 2026 年特刊徵稿：'Foucault and Feminist Philosophy: Other Perspectives and Approaches'（紀念 Foucault 百年誕辰，摘要上限750字，全文上限9000字，客座主編 Shelley Lynn Tremain）。
+**Current positioning (what the journal accepts now):** Articles published recently in 2024-2026 cover: anti-trans legislation and scapegoating (Edell), the epistemology of microaggressions (Kelly), gaslighting from the perspective of relational vulnerability (Mok), the emotional enforcement of heteronormativity (Hedges), early modern feminists on gendered epistemic harm in courtship (Forbes), patriarchal restrictions on gender-affirming care (Cosker-Rowland), a book symposium on Katharine Jenkins's Ontology and Oppression (Bettcher/Khalidi/Russell), the generative power of collective hope (Fife), epistemic injustice in endometriosis (Hallström), the epistemology of perspectives and inquiry (Yumuşak), Beauvoir and Wollstonecraft on the gendering of virtue (Joseph), the epistemic harm of adoptionism (Merritt), and political and anti-political anger (Vargas González). There is also a 2026 special issue call for papers: 'Foucault and Feminist Philosophy: Other Perspectives and Approaches' (marking the centenary of Foucault's birth; abstracts up to 750 words, full papers up to 9000 words, guest editor Shelley Lynn Tremain).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 分析女性主義哲學 (analytic feminist philosophy), 大陸哲學/後結構取徑 (continental, incl. Foucauldian), 跨性別哲學與酷兒理論, 知識論/認識不正義研究 (epistemic injustice), 身體/健康與失能研究交織之女性主義分析, 歷史文本重讀 (如 Beauvoir, Wollstonecraft), 書評/書籍研討會 (book symposium) 形式
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic feminist philosophy, continental/poststructuralist approaches (continental, incl. Foucauldian), trans philosophy and queer theory, epistemology / research on epistemic injustice, feminist analysis intersecting with research on the body, health and disability, rereadings of historical texts (e.g. Beauvoir, Wollstonecraft), book review / book symposium formats
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿須明確落在女性主義哲學傳統/議題框架內；特刊投稿須符合客座主編訂定之主題框架（如本輪 Foucault 與女性主義哲學）。一般投稿全文上限 9,000 字（含註釋，不含參考文獻），需以 Word/RTF、Times New Roman 12pt 雙倍行距、匿名格式（無題名頁/摘要/頁碼供審稿用）提交；接受後採 Chicago Author-Date 格式。
+- **Framing requirement noted by AI research:** Submissions must clearly fall within the framework of the feminist philosophy tradition and its issues; special issue submissions must fit the thematic framework set by the guest editor (e.g. Foucault and feminist philosophy in the current round). Regular submissions have a limit of 9,000 words for the full text (including notes, excluding references), must be submitted in Word/RTF, Times New Roman 12pt, double-spaced, in anonymised format (no title page/abstract/page numbers for review); Chicago Author-Date format is used after acceptance.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -245,3 +245,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

@@ -39,9 +39,9 @@
 | **h-index** | 199 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.28 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 頁面接受率/拒稿率標示為 n/a(編輯未提供);LetPub 有 5 條投稿經驗但內文未能擷取,僅得期刊指標。無第一手接受率數字。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The SciRev page marks acceptance/rejection rates as n/a (not provided by the editors); LetPub has 5 submission experiences but their text could not be captured, only journal metrics were obtained. No first-hand acceptance rate figure. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [90/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [90/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 6.8(第一輪審稿平均);至接受總處理時間 11.6 個月 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 6.8 (first-round review average); total handling time to acceptance 11.6 months | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 作者對審稿人匿名(至少雙審稿人);投稿指南載明『作者於同儕評閱全程對審稿人維持匿名』且作者須自行去識別化稿件,屬 author-anonymized(雙盲/單盲偏雙盲)。每篇原始研究至少 2 位審稿人。 |
+| **Type** | Authors are anonymous to reviewers (at least two reviewers); the author guidelines state that authors remain anonymous to reviewers throughout peer review and that authors must de-identify the manuscript themselves; this is author-anonymized (double-blind/single-blind leaning to double-blind). At least 2 reviewers per original research article. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 4 |
-| **Summary** | 適用 Springer Nature 全社標準 AI 政策(非本刊專屬條文):LLM 不得列為作者;若在研究中使用 LLM 需於 Methods(或適當替代段落)載明;純屬『AI 輔助文字潤稿』(改善可讀性/文法/拼字)免申報;AI 生成圖像不得刊用;審稿人不得將稿件上傳至生成式 AI 工具;對蓄意且不透明濫用採零容忍。使用被允許但以『揭露/文件化』為條件,故 gate=conditional、leniency=4。 |
+| **Summary** | Springer Nature's company-wide standard AI policy applies (not a clause specific to this journal): LLMs may not be listed as authors; LLM use in research must be recorded in Methods (or a suitable alternative section); pure "AI-assisted copy editing" (improving readability/grammar/spelling) need not be declared; AI-generated images may not be published; reviewers may not upload manuscripts to generative AI tools; zero tolerance for deliberate and non-transparent misuse. Use is allowed but on condition of "disclosure/documentation", so gate=conditional, leniency=4. |
 | **Source URL** | https://www.springernature.com/gp/editorial-policies/ai |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許(寬鬆)。Springer Nature 政策:預印本可於同儕評閱過程任何時點張貼,不視為先前發表、不影響送審;投稿時須揭露 DOI 與授權條款。可存放於 arXiv、bioRxiv、RePEc 等公認伺服器。
+> AI-research note (not broken down per-stage): Allowed (lenient). Springer Nature policy: preprints may be posted at any point during peer review, are not treated as prior publication and do not affect being sent for review; the DOI and licence terms must be disclosed at submission. They may be deposited on recognised servers such as arXiv, bioRxiv, RePEc.
 > Source: https://www.springernature.com/gp/open-science/policies/journal-policies
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 福祉(well-being)全領域理論與應用研究,涵蓋 hedonic(享樂)與 eudaimonic(實現)雙觀點;幸福/福祉各面向之概念化、操作化與測量;以及與之交互的個人、社經、文化因素(作為決定因素或結果)。跨學科:心理學、經濟學(幸福經濟學/勞動經濟學)、社會學、跨文化研究。近期文章主題含:抗議性投票與主觀幸福感、單親與幸福、世代間社會連結差異、亞洲福祉、全球南方福祉。
+**Current positioning (what the journal accepts now):** Theoretical and applied research across the whole field of well-being, covering both the hedonic (pleasure) and eudaimonic (fulfilment) perspectives; the conceptualisation, operationalisation and measurement of all aspects of happiness/well-being; and the personal, socioeconomic and cultural factors that interact with them (as determinants or outcomes). Interdisciplinary: psychology, economics (happiness economics/labour economics), sociology, cross-cultural research. Topics of recent articles include: protest voting and subjective well-being, single parenthood and happiness, intergenerational differences in social connection, well-being in Asia, well-being in the Global South.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 量化實證(含對既有資料之二次分析), 心理計量/測量與量表研究, 跨文化與跨國比較, 計量經濟/幸福經濟學取向, 理論與概念性論文
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Quantitative empirical work (including secondary analysis of existing data), psychometrics/measurement and scale research, cross-cultural and cross-national comparison, econometric/happiness-economics approaches, theoretical and conceptual papers
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 英文寫作要求嚴格;偏好清楚的測量/操作化與概念嚴謹度;原始研究或對原始研究之二次分析皆收。
+- **Framing requirement noted by AI research:** Strict requirements for English writing; a preference for clear measurement/operationalisation and conceptual rigour; both original research and secondary analysis of original research are accepted.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-審稿難度評分 3.8/5.0(偏難)、審稿報告品質 3.1/5.0、整體處理評分 3.4/5.0(SciRev,9 則評論)。中文論壇一致反映:送審前等待期偏長、進入審查後反而快;對英文寫作/文法/技術細節要求嚴格。小木虫實例:2/24 投稿→4/22 分派審稿人→6/26 開審→6/28 審畢→7/3 編輯→7/6 拒(作者評:『審稿前面周期太長了,給了審稿人之後反而很快』)。另一經濟學稿件:約 15 個月內 4 輪修改(2020/02–2021/05),對寫作與文法把關嚴。
+Review difficulty rated 3.8/5.0 (on the hard side), review report quality 3.1/5.0, overall handling 3.4/5.0 (SciRev, 9 reviews). Chinese forums consistently report: the wait before being sent for review is on the long side, but things are fast once in review; strict requirements on English writing/grammar/technical details. A 小木虫 example: 2/24 submitted→4/22 reviewers assigned→6/26 review started→6/28 review completed→7/3 editor→7/6 rejected (author's comment: 『審稿前面周期太長了,給了審稿人之後反而很快』 (the early part of the review cycle was too long; once it went to reviewers it was actually fast)). Another, economics, manuscript: 4 rounds of revision in about 15 months (2020/02–2021/05), with strict checks on writing and grammar.
 
 ### Sensitive Topics
 
@@ -264,3 +264,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 4/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

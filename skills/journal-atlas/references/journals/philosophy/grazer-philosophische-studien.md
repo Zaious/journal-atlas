@@ -41,9 +41,9 @@
 | **h-index** | 52 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.24 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 僅有 1 筆評論：最近一次投稿的結果為「拒絕(rejected)」，審稿意見「品質良好但語氣尖銳(critical but friendly)」，投稿人對耗時 6 個月才收到僅 1 份審稿報告表達不滿；manuscript handling 總體評分 2.0/5，review report quality 3.0/5。樣本數極小(n=1)，不可視為期刊普遍經驗。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | SciRev has only 1 review: the outcome of the most recent submission was rejected, the referee comments were of good quality but sharp in tone (critical but friendly), and the submitter was unhappy at waiting 6 months to receive only 1 referee report; overall manuscript handling score 2.0/5, review report quality 3.0/5. The sample is tiny (n=1) and cannot be taken as the general experience with the journal. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [373/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [373/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -51,7 +51,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev：首輪審稿約 24.0 週(≈5.5 個月)，基於單一則評論。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: SciRev: first review round about 24.0 weeks (≈5.5 months), based on a single review. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -70,7 +70,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | triple-blind (作者不知審稿人、審稿人與編輯皆不知作者身分；作者需另附僅供 managing editor 使用的title page) |
+| **Type** | triple-blind (authors do not know the referees, and neither referees nor editors know the author's identity; authors must separately attach a title page used only by the managing editor) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -85,12 +85,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | publisher-wide (Brill/De Gruyter Brill) 政策，非期刊專屬：允許 AI 輔助校對/潤稿(免揭露)，AI 參與研究設計或方法需揭露；明文拒收「主要由 AI 生成」的論文，因 AI 無法承擔責任；禁止用生成式 AI 產生或竄改圖像/圖表/研究數據；禁止在同儕審查階段將稿件輸入 AI 系統；作者對全文負完全責任。未找到 GPS 期刊自訂的 AI 政策頁，判定為出版社統一政策沿用。 |
+| **Summary** | publisher-wide (Brill/De Gruyter Brill) policy, not journal-specific: AI-assisted proofreading/copy polishing is allowed (no disclosure needed), AI involvement in research design or methods must be disclosed; papers generated mainly by AI are expressly rejected, because AI cannot take responsibility; using generative AI to create or tamper with images/figures/research data is forbidden; entering manuscripts into AI systems at the peer review stage is forbidden; authors are fully responsible for the whole text. No AI policy page of GPS's own was found, so it is judged to follow the publisher's unified policy. |
 | **Source URL** | https://brill.com/page/509467 |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許自我典藏(green OA)：投稿前版本(未經同儕審查)可隨時自存；經同儕審查/接受版本需等 24 個月禁運期後才可自存。此為 Brill/De Gruyter Brill 出版社通用政策，未見 GPS 專屬preprint頁面。
+> AI-research note (not broken down per-stage): Self-archiving (green OA) is allowed: the pre-submission version (not peer reviewed) may be self-archived at any time; the peer-reviewed/accepted version may be self-archived only after a 24-month embargo. This is the general policy of the publisher Brill/De Gruyter Brill; no GPS-specific preprint page was seen.
 > Source: https://www.degruyterbrill.com/publishing/for-authors/author-policies/repository-policy-journals
 
 | Stage | Allowed? | Notes |
@@ -133,14 +133,14 @@
 | Topic | Article Count |
 |-------|--------------|
 | Philosophy and Theoretical Science | 451 |
-| Philosophy, Science, and History | 312 |
+| Logic and Philosophy of Science | 312 |
 | Epistemology, Ethics, and Metaphysics | 288 |
 | Nietzsche, Schopenhauer, and Hegel | 263 |
 | German Literature and Culture Studies | 254 |
 | Wittgensteinian philosophy and applications | 225 |
 | Philosophy and Historical Thought | 164 |
 | Classical Philosophy and Thought | 157 |
-| Philosophy and History of Science | 152 |
+| Philosophy of Biology and Scientific Explanation | 152 |
 | Philosophical Ethics and Theory | 138 |
 
 ### Orientation
@@ -153,7 +153,7 @@
 
 **Current positioning (what the journal accepts now):** *(pending)*
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic philosophy 論證式/概念分析類論文
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic philosophy papers based on argument / conceptual analysis
 
 ---
 
@@ -169,7 +169,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 以英文或德文撰寫，聚焦分析哲學(analytic philosophy)傳統下之哲學問題；書評僅接受邀稿。
+- **Framing requirement noted by AI research:** Written in English or German, focusing on philosophical questions within the tradition of analytic philosophy; book reviews are by invitation only.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -246,3 +246,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages and the share of articles in English from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

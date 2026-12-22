@@ -42,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | APA Journal Survey Project: overall acceptance rate 7.80%; initial-verdict breakdown 1.61% accept / 89.25% reject / 9.14% revise-and-resubmit; of R&Rs, 74.19% eventually accepted. Average reviewers per paper 1.5; 31.72% of submissions received substantive comments. Journal's own stated backlog (per submissions page text) is 'over a year.' | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | Not stated as an explicit percentage anywhere. APA Journal Survey Project data shows many rejection responses clustering at 0.1-0.7 months, consistent with a substantial desk-reject share, but the source itself does not report a computed desk-reject percentage — treat as an inference, not a confirmed figure. | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [19/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [19/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -133,7 +133,7 @@
 |-------|--------------|
 | Intellectual Property Law | 52 |
 | Epistemology, Ethics, and Metaphysics | 28 |
-| Philosophy and History of Science | 18 |
+| Philosophy of Biology and Scientific Explanation | 18 |
 | Political Philosophy and Ethics | 17 |
 | Philosophy and Theoretical Science | 16 |
 | Psychology of Moral and Emotional Judgment | 16 |
@@ -248,3 +248,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

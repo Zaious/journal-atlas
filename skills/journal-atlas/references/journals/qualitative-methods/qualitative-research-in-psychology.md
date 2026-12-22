@@ -235,7 +235,7 @@ Counts are title-only keyword matches over 192 Crossref journal-article records,
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 適用出版社 Taylor & Francis 全社 AI 政策(非期刊專屬)。作者可於研究流程中使用生成式 AI/AI 輔助工具,但須有人為監督(human oversight)並透明揭露/聲明使用情形;AI 不得列為作者;同儕審查者不得用生成式 AI 分析或摘要投稿稿件,亦不得將未發表稿件上傳至 AI 工具。因此屬「有條件開放、需揭露」而非全禁或全開。
 
@@ -343,3 +343,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |

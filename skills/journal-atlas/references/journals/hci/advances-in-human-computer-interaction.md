@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [451/758] (计算机科学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [451/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | single-anonymized peer review (作者不知審稿人身分，審稿人知作者身分), Wiley Forward Series 標榜「精簡加速」流程 |
+| **Type** | single-anonymized peer review (authors do not know reviewer identity, reviewers know author identity), Wiley Forward Series advertises a "streamlined and accelerated" process |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | no (disclosure required, not prior-approval-gated) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Wiley 出版社層級的通用政策，非本刊專屬頁面（AHCI 作者指南頁 onlinelibrary.wiley.com/page/journal/3637/homepage/author-guidelines 因 WebFetch 402 無法直接確認是否有特刊細則）。Wiley 明確歡迎「負責任地使用」生成式 AI：僅用於拼寫/文法/一般編輯者免揭露；若 AI 實質影響論述或結論，須在 Methods 或 Acknowledgements 揭露工具名稱、用途、以及作者如何審核驗證內容。AI 不得列為作者，作者對全部內容負完全責任；作者須自行確認所用 AI 工具的條款不會與出版合約產生 IP 衝突。屬於「揭露即可、非事前許可」模式，故 leniency 定為中等 3。 |
+| **Summary** | This is Wiley's generic publisher-level policy, not a page specific to this journal (the AHCI author guidelines page onlinelibrary.wiley.com/page/journal/3637/homepage/author-guidelines could not be checked directly for special-issue rules because of a WebFetch 402). Wiley explicitly welcomes responsible use of generative AI: use only for spelling/grammar/general editing needs no disclosure; if AI substantially affects the argument or conclusions, the tool name, purpose, and how the authors reviewed and verified the content must be disclosed in Methods or Acknowledgements. AI may not be listed as an author, and authors bear full responsibility for all content; authors must themselves confirm that the terms of the AI tool used do not create IP conflicts with the publishing agreement. It is a disclosure is enough, no prior permission model, so leniency is set at medium 3. |
 | **Source URL** | https://authors.wiley.com/ethics-guidelines/index.html |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（Wiley 通用政策鼓勵預印本，但不保證送審；作者應保留著作權並僅授予 no-re-use 授權給預印本平台，正式接受後預印本須連結至期刊正式版）
+> AI-research note (not broken down per-stage): Allowed (Wiley's generic policy encourages preprints but does not guarantee the paper will be sent to review; authors should retain copyright and grant the preprint platform only a no-re-use licence, and after formal acceptance the preprint must link to the journal's published version)
 > Source: https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 跨學科 HCI 廣泛收稿：介面設計/可用性、認知模型、VR/AR、無障礙近用、使用者經驗、行動/穿戴式運算、電腦中介通訊(CMC)、agent-based 介面、多模態(語音/觸覺/手勢)互動、系統與使用者評估研究；官方學門清單亦含「適應性與智慧系統」，隱含歡迎 AI/LLM 相關 HCI 研究，但未能直接抓取 2025-2026 卷實際文章標題清單以逐一佐證（Wiley TOC 頁面對 WebFetch 回傳 402，DOAJ TOC 回傳 403）。
+**Current positioning (what the journal accepts now):** Broad interdisciplinary HCI intake: interface design/usability, cognitive models, VR/AR, accessibility, user experience, mobile/wearable computing, computer-mediated communication (CMC), agent-based interfaces, multimodal (voice/haptic/gesture) interaction, system and user evaluation research; the official subject list also includes "adaptive and intelligent systems", implying AI/LLM-related HCI research is welcome, but the actual article title lists of the 2025-2026 volumes could not be fetched directly to support this item by item (the Wiley TOC page returned 402 to WebFetch, the DOAJ TOC returned 403).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 使用者研究/可用性測試, VR/AR 原型與評估, 自然語言/聊天機器人系統, 行動與穿戴式運算, 手勢/眼動/多模態互動, 電腦中介通訊系統, agent-based 介面設計, 系統與使用者評估研究
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** user research/usability testing, VR/AR prototyping and evaluation, natural language/chatbot systems, mobile and wearable computing, gesture/eye-tracking/multimodal interaction, computer-mediated communication systems, agent-based interface design, system and user evaluation research
 
 ---
 
@@ -266,3 +266,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

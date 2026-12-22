@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | LetPub (Chinese author-experience aggregator) rates it '投稿难度: 很难' (acceptance difficulty: very high) and '周期不定' (review cycle: undefined/unpredictable), but gives no numeric time-to-decision or acceptance-rate figures -- this is an aggregator's qualitative label, not a first-hand reviewed data point; low confidence. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [27/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [27/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -136,7 +136,7 @@
 | Language and cultural evolution | 1207 |
 | Evolutionary Psychology and Human Behavior | 1073 |
 | Action Observation and Synchronization | 1022 |
-| Philosophy and History of Science | 940 |
+| Philosophy of Biology and Scientific Explanation | 940 |
 | Memory and Neural Mechanisms | 886 |
 | Psychology of Moral and Emotional Judgment | 849 |
 | Visual perception and processing mechanisms | 833 |
@@ -263,3 +263,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

@@ -52,7 +52,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 3–4 months (typical Frontiers cycle) | 交叉佐證：Frontiers 官方頁面與 LetPub（journalid=32287）均自陳審稿相關週期約 13 週（~3 個月），與本列區間吻合；惟原始數值未明確標示對應「首次決定」或「總接受時程」（即時查證亦未能從純文字頁面內容中確認，數字可能為前端動態元件），故僅作為佐證附註，「Time to first decision」與「Time to first review」兩列維持 pending 狀態，待更明確來源後精確歸位 |
+| **Time to acceptance (total)** | 3–4 months (typical Frontiers cycle) | Cross-corroboration: the official Frontiers page and LetPub (journalid=32287) both state a review-related cycle of about 13 weeks (~3 months), which matches the range in this row; however, the original value does not clearly say whether it corresponds to "first decision" or "total acceptance timeline" (live checking also could not confirm this from the plain-text page content; the number may be a dynamic front-end component), so it is attached only as a supporting note, and the "Time to first decision" and "Time to first review" rows stay pending until a clearer source allows them to be placed precisely |
 | **Time to publication (after acceptance)** | Rapid (typically within weeks) | OA continuous publication |
 
 ### Publication Frequency
@@ -284,3 +284,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

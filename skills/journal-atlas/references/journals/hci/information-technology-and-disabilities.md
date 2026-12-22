@@ -141,7 +141,7 @@
 | Assistive Technology in Communication and Mobility | 12 |
 | Subtitles and Audiovisual Media | 8 |
 | Education and Technology Integration | 8 |
-| Education Systems and Policy | 7 |
+| Apprenticeships and Vocational Education Systems | 7 |
 | Diverse Educational Innovations Studies | 6 |
 | ICT Impact and Policies | 5 |
 | Internet Traffic Analysis and Secure E-voting | 5 |
@@ -254,3 +254,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Status (no issue after March 2014) recorded from the journal's own site. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [99/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [99/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | double-anonymized (雙盲); 兩階段流程—編輯初審可逕行 desk reject,通過者送兩位以上學者外審,目標60天內通知作者；亦提供 Registered Reports 雙階段審查選項 |
+| **Type** | double-anonymized (double-blind); two-stage process: the editor's initial screening may directly desk reject, and those that pass are sent to two or more scholars for external review, with a target of notifying authors within 60 days; a Registered Reports two-stage review option is also offered |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 期刊層級明文政策(非僅出版社通用頁):AI 不得列名作者,不符合當責要求。若使用生成式 AI 產生文字/圖像,或用於分析/萃取資料洞見,須揭露(工具名稱、版本、使用日期、存取方式、使用方式說明)。「最小且非生成性」用途(如基本拼字/語言檢查、單詞或短語置入、次要格式調整)不需揭露。作者對全文負完全責任,含 AI 使用後果。屬 Cambridge University Press 全站 AI Ethics Policy 的期刊層級落地(2023年3月首發,2024年起亦禁止審稿人以 AIGC 工具生成或協助撰寫審稿意見)。 |
+| **Summary** | An explicit journal-level policy (not merely a publisher general page): AI may not be listed as an author, as it does not meet accountability requirements. If generative AI is used to produce text/images, or to analyse/extract data insights, it must be disclosed (tool name, version, date of use, means of access, description of how it was used). "Minimal and non-generative" uses (such as basic spelling/language checks, inserting single words or phrases, minor formatting adjustments) need no disclosure. Authors are fully responsible for the full text, including the consequences of AI use. This is the journal-level implementation of Cambridge University Press's site-wide AI Ethics Policy (first issued March 2023; from 2024 it also prohibits reviewers from using AIGC tools to generate or help write review comments). |
 | **Source URL** | https://www.cambridge.org/core/journals/development-and-psychopathology/information/author-instructions/preparing-your-materials |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。在作者個人網站、機構典藏庫或 preprint archive 存放前導版本,不視為重複發表；版本管理需遵循 Cambridge 集團層級 Preprint Policy
+> AI-research note (not broken down per-stage): Allowed. Depositing an earlier version on the author's personal website, in an institutional repository or a preprint archive is not considered duplicate publication; version management must follow the Cambridge group-level Preprint Policy
 > Source: https://www.cambridge.org/core/journals/development-and-psychopathology/information/author-instructions/preparing-your-materials
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 依 2024-2026 FirstView 實際刊登主題:家庭動力與親職(親子衝突、差別對待、產後憂鬱)、兒童心理健康(受虐後發展軌跡、青少年精神病樣經驗、孤獨感與憂鬱)、生物/神經標記(腸道菌相與執行功能、EEG非週期斜率、P300振幅)、特定脆弱族群(學齡前創傷後壓力、機構化早期照護的心臟代謝效應、韌性對神經影響的緩衝)、跨世代傳遞與縱貫發展歷程研究。
+**Current positioning (what the journal accepts now):** Based on topics actually published in FirstView 2024-2026: family dynamics and parenting (parent-child conflict, differential treatment, postpartum depression), child mental health (developmental trajectories after maltreatment, adolescent psychotic-like experiences, loneliness and depression), biological/neural markers (gut microbiota and executive function, EEG aperiodic slope, P300 amplitude), specific vulnerable groups (preschool post-traumatic stress, cardiometabolic effects of early institutional care, resilience buffering of neural effects), and research on intergenerational transmission and longitudinal developmental processes.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 縱貫研究設計 (longitudinal designs), 多方法評估 (multi-method assessment), 隨機對照實驗 (RCTs), 生物/神經標記測量(如EEG、腸道菌相、心血管指標), Registered Reports(含前註冊研究方案兩階段審查), 跨層次整合分析(生物、心理、社會多層次)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** longitudinal research designs (longitudinal designs), multi-method assessment, randomised controlled trials (RCTs), biological/neural marker measurement (such as EEG, gut microbiota, cardiovascular indicators), Registered Reports (including two-stage review of preregistered study protocols), cross-level integrative analysis (biological, psychological and social levels)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 官方 aims & scope 明示優先收錄:強調發展歷程(非單一年齡切片)、多重路徑與因果模型、跨學科取向、多元族群、含實驗法(RCT)、跨分析層次整合(如生物×心理×社會)。單純橫斷面或未扣連「發展性」框架的病理學研究較不符合期刊定位。
+- **Framing requirement noted by AI research:** The official aims & scope states priority for work that: emphasises developmental processes (not a single age slice), multiple pathways and causal models, an interdisciplinary approach, diverse populations, includes experimental methods (RCT), and integrates across levels of analysis (such as biological x psychological x social). Purely cross-sectional work, or psychopathology research not tied to a "developmental" framework, fits the journal's positioning less well.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -259,3 +259,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (abstract limit, open access model, APC), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

@@ -39,9 +39,9 @@
 | **h-index** | 115 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.70 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev樣本(n=7)未提供可靠接受率(標示n/a)。中文投稿經驗網站描述2023年中國學者貢獻該刊約15.6%(196/1256篇)發文量,並有來源稱其「國人友好」,但此為主觀評價,非官方接受率數字。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The SciRev sample (n=7) gives no reliable acceptance rate (marked n/a). Chinese submission-experience websites describe Chinese scholars contributing about 15.6% (196/1256 articles) of the journal's output in 2023, and one source calls it "国人友好" (friendly to Chinese authors), but this is a subjective assessment, not an official acceptance rate figure. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [163/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [163/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 官方頁面統計:投稿到首次決定中位數約22-48天(不同來源不一),投稿到接受中位數約160-163天(約5.3個月)。SciRev(僅7筆評論,樣本極小):首輪審稿回報約6.3個月,錄用稿總處理時間約8.2個月,立即拒稿約87天。中文論壇彙整提及個別案例拖至4-5輪、耗時達7個月的極端情況。數字間落差明顯,應視為區間參考而非精確值。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 160-163 days from submission to acceptance (median, journal page). Detail: Official page statistics: median from submission to first decision about 22-48 days (sources differ), median from submission to acceptance about 160-163 days (about 5.3 months). SciRev (only 7 reviews, very small sample): first-round review report in about 6.3 months, total handling time for accepted manuscripts about 8.2 months, immediate rejection about 87 days. A Chinese forum compilation mentions extreme individual cases that dragged to 4-5 rounds and took 7 months. The gaps between the figures are clear; treat them as a range reference rather than exact values. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Transparent peer review(若文章刊出,審稿報告隨文公開,但審稿人不具名;至少需2位獨立審稿人,特殊/新興領域例外可僅憑1份報告刊出) |
+| **Type** | Transparent peer review (if the article is published, the review reports are published with it, but reviewers are not named; at least 2 independent reviewers are required, and in special/emerging fields an article may exceptionally be published on just 1 report) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Springer Nature 集團統一政策(BMC Psychology 未見期刊專屬變體):AI 不得列為作者;作者若使用生成式 AI(如 ChatGPT)產生或編修文字/圖像內容,須在方法或致謝段落揭露;審稿人禁止將稿件上傳至生成式 AI 工具,若審稿過程有任何部分借助 AI 輔助,審稿人須在報告中透明聲明;對「未揭露的濫用」採零容忍。BMC Psychology 期刊自身 submission-guidelines 頁面因 link.springer.com 認證牆(303 redirect 到 idp.springer.com)無法直接讀取,此結論是外推自同集團其他期刊(Reproductive Biology and Endocrinology、Health & Justice)的 generative-AI update 頁,可能非逐字適用於本刊。 |
+| **Summary** | The Springer Nature group's uniform policy (no journal-specific variant seen for BMC Psychology): AI may not be listed as an author; authors who use generative AI (such as ChatGPT) to produce or edit text/image content must disclose it in the Methods or Acknowledgments section; reviewers are prohibited from uploading manuscripts to generative AI tools, and if any part of the review was AI-assisted, reviewers must state this transparently in the report; zero tolerance for "undisclosed misuse". BMC Psychology's own submission-guidelines page could not be read directly because of the link.springer.com authentication wall (303 redirect to idp.springer.com); this conclusion is extrapolated from the generative-AI update pages of other journals in the same group (Reproductive Biology and Endocrinology, Health & Justice) and may not apply word for word to this journal. |
 | **Source URL** | https://link.springer.com/journal/12958/updates/27837588 ; https://link.springer.com/journal/40352/updates/27831738 |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許引用/提交曾發佈於公開預印本伺服器的文章版本,遵循Springer Nature/BMC集團通用預印本政策,未見BMC Psychology專屬額外限制
+> AI-research note (not broken down per-stage): Allows citing/submitting versions of articles previously posted on public preprint servers, following the Springer Nature/BMC group's general preprint policy; no additional BMC Psychology-specific restriction seen
 > Source: https://bmcpsychology.biomedcentral.com/submission-guidelines
 
 | Stage | Allowed? | Notes |
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 臨床/發展/認知/實驗/健康/社會心理學等廣泛主題皆收;中文投稿經驗頁彙整提及近期熱點包含青少年心理健康、正念介入、EFL/ESL教師心理韌性與自我效能、線上心理健康社群等,但未逐篇查證2024-2026原始文章標題清單。
+**Current positioning (what the journal accepts now):** Accepts a broad range of topics in clinical/developmental/cognitive/experimental/health/social psychology and more; a compilation on Chinese submission-experience pages mentions that recent hot topics include adolescent mental health, mindfulness interventions, EFL/ESL teachers' psychological resilience and self-efficacy, online mental health communities, etc., but the list of original 2024-2026 article titles was not checked article by article.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative, qualitative, translational/basic research, animal studies
 
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-SciRev(n=7)評分:審稿報告品質4.5/5,整體編輯處理滿意度僅2.7/5,審稿意見難度4.0/5(偏難);其中一筆近期拒稿評分為0/5「非常差」。知乎有作者描述經歷四輪審稿、6位審稿人、遇到「極不負責的審稿人」的個案。Reddit r/AskAcademia搜尋(site:reddit.com BMC Psychology)無相關討論結果。小木虫muchong.com未搜到BMC Psychology專屬討論串,搜尋僅回傳其他中文期刊資料庫聚合頁。整體樣本量過小(SciRev僅7筆),不足以下穩定結論。
+SciRev (n=7) ratings: review report quality 4.5/5, overall satisfaction with editorial handling only 2.7/5, difficulty of review comments 4.0/5 (on the hard side); one recent rejection scored it 0/5 "非常差" (very bad). On 知乎 an author describes a case with four rounds of review, 6 reviewers and encountering an "极不负责的审稿人" (extremely irresponsible reviewer). A Reddit r/AskAcademia search (site:reddit.com BMC Psychology) found no relevant discussion. No BMC Psychology-specific thread was found on 小木虫 muchong.com; the search returned only aggregate pages of other Chinese journal databases. The overall sample is too small (only 7 on SciRev) to draw a stable conclusion.
 
 ### Sensitive Topics
 
@@ -264,3 +264,4 @@ SciRev(n=7)評分:審稿報告品質4.5/5,整體編輯處理滿意度僅2.7/5,�
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

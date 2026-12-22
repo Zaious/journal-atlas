@@ -42,7 +42,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published; SciRev lists n/a (https://scirev.org/journal/journal-of-applied-philosophy/, retrieved 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Not published; SciRev lists n/a for immediate rejections (same URL, 0 reviews) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [265/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [265/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -330,3 +330,4 @@ Counts of records mentioning each topic in titles/abstracts among the 354 with a
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |

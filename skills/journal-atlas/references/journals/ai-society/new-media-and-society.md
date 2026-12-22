@@ -43,7 +43,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | not published on the pages read; the guidelines say an article outside scope or of insufficient quality "will not be reviewed" (guidelines, archive 2025-06-12) | |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [26/1193] (文学), flagged as a top journal; JUFO (Finland): level 3; Norwegian Register: level 2; not in DOAJ; Retraction Watch lists 1 retraction-related record in the spine | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [26/1193] (Literature), flagged as a top journal; JUFO (Finland): level 3; Norwegian Register: level 2; not in DOAJ; Retraction Watch lists 1 retraction-related record in the spine | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -134,7 +134,7 @@
 | Topic | Topic-assignment count |
 |-------|------------------------|
 | Social Media and Politics | 1,517 |
-| Media Studies and Communication | 571 |
+| News Media Framing and Political Communication | 571 |
 | Impact of Technology on Adolescents | 557 |
 | Gender, Feminism, and Media | 478 |
 | Digital Games and Media | 467 |
@@ -255,14 +255,6 @@
 
 ### First-hand reports
 
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
-
 - year: 2026 | role: author | outcome: under consideration | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/15_systemic_risk_breakdown_evaluation.html | public: yes | submissions: 1 | verified: no | notes: submitted 2026-05-25 (NMS-26-1869); still under consideration at last check 2026-12-16
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -347,3 +339,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
 | 2026-12-16 | Added first-hand report via public log (Frank C. Gahl, 1 submission, under consideration since 2026-05-25) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-17 | Corrected the evidence banner, which still said there were no first-hand reports | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; template instructions removed; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

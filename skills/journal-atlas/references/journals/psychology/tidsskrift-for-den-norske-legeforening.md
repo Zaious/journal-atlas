@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [5190/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [5190/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind(作者不知審查者身分,審查者知作者身分;審查者可自願具名)。稿件先經編輯部初審,若進入同儕審查通常由2位審查者評閱,有時更多,部分稿件另由統計/方法顧問審閱。審查意見不對外公開。 |
+| **Type** | Single-blind (authors do not know the reviewers' identities, reviewers know the authors' identities; reviewers may voluntarily sign). Manuscripts first get initial review by the editorial office; if they go to peer review they are usually assessed by 2 reviewers, sometimes more, and some are also reviewed by a statistical/methods adviser. Review comments are not made public. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 期刊在 2024-10 社論明確要求作者揭露稿件準備過程中使用的任何語言模型(遵循 COPE/ICMJE 準則),並要求說明所採取的行動與品質控管方式;若要求 AI 生成文字,須清楚交代品質控管過程。社論語氣審慎(強調 AI 生成內容可能難以溯源、無法作為一手文獻引用),但並未明文全面禁止,屬「揭露即可、審慎使用」的中等寬鬆度。同儕審查者若想使用任何形式 AI 須先聯繫編輯部同意(未發表稿件與審查意見禁止上傳至開放系統)——此為審查者的permission gate,作者端則是mandatory disclosure而非需要事前批准。截至社論發表時(2024-10)編輯部表示尚無作者實際申報使用過AI。 |
+| **Summary** | In a 2024-10 editorial the journal explicitly requires authors to disclose any language model used in preparing the manuscript (following COPE/ICMJE guidelines) and to state the actions taken and the quality control method; if AI was asked to generate text, the quality control process must be clearly explained. The editorial's tone is cautious (stressing that AI-generated content may be hard to trace and cannot be cited as a primary source), but it does not expressly ban it outright; medium leniency of the "disclosure suffices, use with care" kind. Peer reviewers who want to use any form of AI must first contact the editorial office for consent (uploading unpublished manuscripts and review comments to open systems is prohibited) — this is a permission gate for reviewers, while for authors it is mandatory disclosure rather than requiring prior approval. As of the editorial's publication (2024-10), the editorial office said no author had yet actually declared using AI. |
 | **Source URL** | https://tidsskriftet.no/en/2024/10/editorial/artificial-intelligence-medical-publishing |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許,逐案評估(individually assessed),遵循 ICMJE(Vancouver group)建議。作者投稿時須告知編輯部稿件已以 preprint 形式公開,且須選擇明確標示「未經同儕審查」的 preprint 平台;若內容已透過媒體廣泛公開流傳、或期刊認為正式發表增益有限,期刊保留拒絕權。
+> AI-research note (not broken down per-stage): Allowed, individually assessed, following ICMJE (Vancouver group) recommendations. Authors must tell the editorial office at submission that the manuscript has been made public as a preprint, and must choose a preprint platform that clearly marks it as "not peer reviewed"; if the content has already circulated widely in the media, or the journal considers the added value of formal publication limited, the journal keeps the right to refuse.
 > Source: https://tidsskriftet.no/annet/dobbeltpublisering
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 綜合性國家醫學會期刊(Norwegian Medical Association 官方期刊),涵蓋臨床各科。主要文類:Originalartikkel(原創研究,含量性與質性研究)、Oversiktsartikkel(文獻回顧/系統性回顧/統合分析)、Kasuistikk/Kort kasuistikk(病例報告,長/短版)、Kronikk(時事評論/政策專欄,面向較廣讀者、通俗化程度較高)。以挪威文為主要語言,多數科學內容並列英文版。
+**Current positioning (what the journal accepts now):** A general national medical association journal (official journal of the Norwegian Medical Association), covering all clinical specialties. Main article types: Originalartikkel (original research, including quantitative and qualitative research), Oversiktsartikkel (literature review/systematic review/meta-analysis), Kasuistikk/Kort kasuistikk (case report, long/short versions), Kronikk (current affairs commentary/policy column, aimed at a broader readership, more popular in style). Norwegian is the main language, and most scientific content has a parallel English version.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 原創量性研究, 原創質性研究, 系統性回顧/統合分析, 敘事性文獻回顧, 病例報告(標準版與精簡版), 醫療政策/時事評論(Kronikk), 學生論文改寫之原創文章或短報告(需未公開發表)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** original quantitative research, original qualitative research, systematic reviews/meta-analyses, narrative literature reviews, case reports (standard and short versions), medical policy/current affairs commentary (Kronikk), original articles or short reports rewritten from student theses (must be previously unpublished)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿以挪威文撰寫為主(國家會員期刊定位),科學性內容通常另有英文譯本;內容須具挪威/北歐臨床或衛生政策關聯性或可讀性框架,而非純國際泛用型研究報導。
+- **Framing requirement noted by AI research:** Submissions are mainly written in Norwegian (positioning as a national member journal), and scientific content usually also has an English translation; content must have Norwegian/Nordic clinical or health policy relevance or a readability framing, rather than being a purely international general-purpose research report.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +262,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

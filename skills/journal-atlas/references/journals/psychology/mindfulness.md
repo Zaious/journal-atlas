@@ -39,9 +39,9 @@
 | **h-index** | 161 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.02 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 唯一可見紀錄:兩位審稿人態度「基本上鼓勵」,一位審稿人評語被作者形容為「無禮/使用貶損語言」;編輯被評為「非常有幫助且反應迅速」,且會獨立判斷而非機械式遵循審稿人建議。稿件處理整體評分 4.5/5.0,審稿報告品質 3.5/5.0,審稿意見難度 4.0/5.0(偏難)。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The only visible SciRev record: two reviewers' attitude was "basically encouraging", and one reviewer's comments were described by the author as "rude/using derogatory language"; the editor was rated "very helpful and quick to respond" and exercised independent judgement rather than mechanically following reviewer advice. Overall manuscript handling rated 4.5/5.0, review report quality 3.5/5.0, difficulty of review comments 4.0/5.0 (on the hard side). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [142/657] (心理学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [142/657] (Psychology); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 首輪審稿約 2.0 個月;總處理時間(至最終決定)平均約 3.0 個月,平均需 2.5 輪審稿(僅基於 SciRev 上追蹤到的少量樣本,非大樣本統計)。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 3.0 months in total (SciRev). Detail: First review round about 2.0 months; total handling time (to final decision) about 3.0 months on average, needing 2.5 review rounds on average (based only on the small sample tracked on SciRev, not large-sample statistics). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Springer Nature 出版社統一政策(非期刊專屬頁面,因 link.springer.com/journal/12671/submission-guidelines 需登入無法直接抓取,但該頁引導作者遵循此政策)。LLM/生成式AI不可列為作者(無問責能力);使用需在 Introduction/Preface/Acknowledgements 揭露;僅用於潤飾文法/可讀性/格式的AI輔助可免揭露;禁止用AI捏造或抄襲內容;AI生成圖像原則禁止,僅在特定例外(合法來源、主題本身關於AI、基於可驗證科學資料、明確標示)下允許。無需事先向編輯申請許可(非硬性gate),但揭露義務視為條件性關卡,故標記 conditional。 |
+| **Summary** | This is Springer Nature's unified publisher policy (not a journal-specific page, since link.springer.com/journal/12671/submission-guidelines requires login and could not be fetched directly, but that page directs authors to follow this policy). LLMs/generative AI may not be listed as authors (no accountability); use must be disclosed in the Introduction/Preface/Acknowledgements; AI assistance used only to polish grammar/readability/formatting need not be disclosed; using AI to fabricate or plagiarise content is prohibited; AI-generated images are in principle prohibited, allowed only under specific exceptions (lawful source, the topic itself is about AI, based on verifiable scientific data, clearly labelled). There is no need to ask the editor's permission in advance (not a hard gate), but the disclosure duty is treated as a conditional checkpoint, so it is marked conditional. |
 | **Source URL** | https://group.springernature.com/gp/group/ai/ai-guidance-for-our-researchers-and-communities |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。Springer Nature 統一政策:張貼於任何合法 preprint 平台(含 PsyArXiv)不視為重複發表,投稿前/審稿中皆可張貼;錄用後另有 accepted manuscript 自存政策(需等待 embargo 期,可存於個人網站/機構典藏庫)。未找到 Mindfulness 期刊專屬例外規定。
+> AI-research note (not broken down per-stage): Allowed. Springer Nature unified policy: posting on any legitimate preprint platform (including PsyArXiv) is not treated as duplicate publication, and posting is permitted both before submission and during review; after acceptance there is a separate accepted manuscript self-archiving policy (must wait for the embargo period; may be deposited on a personal website/institutional repository). No journal-specific exception for Mindfulness was found.
 > Source: https://www.springernature.com/gp/researchers/the-researchers-source/open-science-blogpost/four-things-to-know-about-springer-natures-new-preprint-policy/16747974
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2024-2026)刊出內容涵蓋:正念介入的公共衛生取向特輯(A Public Health Approach to Mindfulness, Issue 3, March 2025)、兒童與家庭正念介入之多元共融特輯(Issue 11, Nov 2024)、佛教心理學/禪修/正念專題集(持續性 collection)、以及 2025 徵稿的「Mindfulness Mechanisms, Methods & Measurement」特輯(截稿 2025-06-01,已截止,論文採滾動上線)。Aims & scope 頁面因登入牆無法直接抓取全文,以下為搜尋摘要整合。
+**Current positioning (what the journal accepts now):** Recent (2024-2026) content includes: a special issue on a public health approach to mindfulness interventions (A Public Health Approach to Mindfulness, Issue 3, March 2025), a special issue on diversity and inclusion in child and family mindfulness interventions (Issue 11, Nov 2024), a topical collection on Buddhist psychology/meditation/mindfulness (ongoing collection), and a "Mindfulness Mechanisms, Methods & Measurement" special issue with a call in 2025 (deadline 2025-06-01, now closed; papers go online on a rolling basis). The full text of the Aims & scope page could not be fetched directly because of the login wall; the following is compiled from search summaries.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 臨床/介入研究 (RCT、mindfulness-based interventions), 測量工具信效度研究 (assessment/measurement of mindfulness), 機制研究 (mechanisms of action), 神經生物學/心理神經內分泌學取向, 跨文化正念研究, 系統性回顧/統合分析 (常見於已發表文獻), 哲學/靈性/智慧傳統取向的理論性論文, 訓練方案研究(臨床工作者、教師、家長、企業人員的正念訓練)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** clinical/intervention research (RCT, mindfulness-based interventions), reliability and validity research on measurement tools (assessment/measurement of mindfulness), mechanism research (mechanisms of action), neurobiological/psychoneuroendocrinological approaches, cross-cultural mindfulness research, systematic reviews/meta-analyses (common in the published literature), theoretical papers from philosophical/spiritual/wisdom-tradition approaches, training programme research (mindfulness training for clinicians, teachers, parents, business personnel)
 
 ---
 
@@ -262,3 +262,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

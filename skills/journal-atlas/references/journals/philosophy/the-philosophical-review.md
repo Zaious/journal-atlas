@@ -39,9 +39,9 @@
 | **h-index** | 210 | 2026-12-16 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.29 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | PR 官方 PDF 自陳：『幾乎不會有稿件是一次就被接受的』；多數獲刊論文都經過至少一輪修改，不少經歷三、四輪修改再刊出。2016 年當年刊出 12 篇論文中女性作者佔比 25%(含二作計 23%)，當年投稿女性作者佔比 15%。 | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | 期刊官方未直接給出「desk reject 百分比」單一數字，但自陳年收稿 600+ 篇、僅刊出約 12 篇(約 2% 整體錄取率)，且『多數遭拒稿件是未附意見直接拒絕』，顯示大量稿件在初審階段即被拒。2016 年官方公佈之細分數據(不含直接被編輯助理 desk-reject 或撤稿之案例)：當年編輯共過目571件新投稿。 | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [1/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Acceptance Rate** | PR's official PDF states that manuscripts are almost never accepted on the first round; most published papers go through at least one round of revision, and quite a few through three or four rounds before publication. Of the 12 papers published in 2016, women authors made up 25% (23% counting second authors), and women made up 15% of submitting authors that year. | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | The journal does not directly give a single desk reject percentage, but states that it receives 600+ manuscripts a year and publishes only about 12 (an overall acceptance rate of about 2%), and that most rejected manuscripts are rejected outright without comments, which shows that a large number are rejected at initial review. Officially published 2016 breakdown data (excluding cases desk-rejected directly by the editorial assistant or withdrawn): the editors looked at 571 new submissions that year. | AI research |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [1/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 編輯初審目標 2 週內完成(官方自陳「目前大致達成，但無法保證」)；SciRev 唯一一筆自陳評審經驗記錄第一輪耗時 21.7 週(約5個月)並以拒稿收場。兩數字落差大，反映初審(desk-level)與送外審後完整流程時間差異巨大。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: Target for initial editorial review is within 2 weeks (the journal's own statement: currently largely met, but not guaranteed); the only self-reported review experience on SciRev records a first round of 21.7 weeks (about 5 months) ending in rejection. The large gap between the two figures reflects the huge difference in time between initial review (desk-level) and the full process after external review. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Triple-anonymous (triple-blind)：作者身份對審稿人保密，審稿人身份對作者保密，作者身份對編輯也保密直到最終接受/拒絕決定做出後才揭露。 |
+| **Type** | Triple-anonymous (triple-blind): author identity is withheld from referees, referee identity is withheld from authors, and author identity is also withheld from editors until the final accept/reject decision has been made. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 查到的是 Duke University Press 全社通用政策，非 Philosophical Review 期刊專屬頁面：不接受「實質上由生成式 AI/LLM 撰寫」的稿件；若使用 AI 工具須在文首以未編號附註揭露，且逐一引註如同引用外部來源。個別期刊可另訂更嚴格規定，但未查到 Philosophical Review 自己發布的加嚴版本(該刊 Submission Guidelines 頁 read.dukeupress.edu/the-philosophical-review/pages/Submission_Guidelines 回傳 403，PR 官方 PDF《Editorial Policies for Authors》內容完整讀取但完全未提及 AI/LLM)。故 leniency 給 2(偏嚴格但非全禁，且屬社方通用政策外推)，signal_quality 僅 2(政策頁層級，非期刊專屬確認)。 |
+| **Summary** | What was found is Duke University Press's press-wide general policy, not a page specific to Philosophical Review: manuscripts substantially written by generative AI/LLMs are not accepted; use of AI tools must be disclosed in an unnumbered note at the start of the text, and each use cited as one would cite an external source. Individual journals may set stricter rules, but no stricter version issued by Philosophical Review itself was found (the journal's Submission Guidelines page, read.dukeupress.edu/the-philosophical-review/pages/Submission_Guidelines, returned 403; PR's official PDF, Editorial Policies for Authors, was read in full and does not mention AI/LLM at all). So leniency is given 2 (on the strict side but not a total ban, and extrapolated from the press's general policy), and signal_quality is only 2 (policy page level, not confirmed as journal-specific). |
 | **Source URL** | https://dukeupress.edu/journals/journal-authors-editors/ethics-statement-for-journals |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 未查到 Philosophical Review 期刊專屬的預印本政策頁(該刊自己的 Submission Guidelines 頁面回傳 403 無法讀取)。僅查到 Duke University Press 社級通用政策：作者可在個人網站、機構典藏庫、非營利/政府 OA 平台上非營利分享『已接受稿』(accepted manuscript)版本，無禁運期，須附版權標示並連結至正式出版版本；若受資助機構要求可加註 CC BY 4.0。此為社級推論，非期刊逐字確認。
+> AI-research note (not broken down per-stage): No preprint policy page specific to Philosophical Review was found (the journal's own Submission Guidelines page returned 403 and could not be read). Only Duke University Press's press-level general policy was found: authors may share the accepted manuscript version non-commercially on a personal website, in an institutional repository or on non-profit/government OA platforms, with no embargo, with a copyright notice and a link to the formally published version; CC BY 4.0 may be added if a funder requires it. This is a press-level inference, not confirmed verbatim by the journal.
 > Source: https://dukeupress.edu/journals/journal-authors-editors/ethics-statement-for-journals
 
 | Stage | Allowed? | Notes |
@@ -134,8 +134,8 @@
 | Philosophy and Theoretical Science | 813 |
 | Philosophical Ethics and Theory | 813 |
 | Epistemology, Ethics, and Metaphysics | 639 |
-| Philosophy, Science, and History | 453 |
-| Philosophy and History of Science | 372 |
+| Logic and Philosophy of Science | 453 |
+| Philosophy of Biology and Scientific Explanation | 372 |
 | Political Philosophy and Ethics | 340 |
 | Wittgensteinian philosophy and applications | 328 |
 | Education and Critical Thinking Development | 324 |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 純分析哲學(analytic philosophy)各領域的原創學術論文，特別重視「對學界普遍有興趣」的題材；不歡迎過度歷史/文獻詮釋而哲學內容不足的稿件。2025 年已刊出篇目涵蓋 formal epistemology(不完備性論證)、metaethics/coherentism、political philosophy(種族議題)、Marx 倫理學、社會規約與義務理論等主流分析哲學子領域。
+**Current positioning (what the journal accepts now):** Original academic papers in all areas of analytic philosophy, with particular value placed on topics of general interest to the field; manuscripts that are excessively historical/textual interpretation with insufficient philosophical content are not welcome. Pieces published in 2025 cover mainstream analytic philosophy subfields such as formal epistemology (incompleteness arguments), metaethics/coherentism, political philosophy (questions of race), Marx's ethics, social convention and theories of obligation.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 分析哲學式論證(analytic argumentation), formal/logical epistemology, metaethics 與規範理論, political & social philosophy, history of philosophy(僅作為輔助，非純考據)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic argumentation, formal/logical epistemology, metaethics and normative theory, political & social philosophy, history of philosophy (only as support, not pure textual scholarship)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** PR 官方 PDF 明確列出拒稿常見原因：(a) 原創性不足、(b) 未充分紮根於相關文獻、(c) 過於專門、對一般哲學讀者缺乏吸引力、(d) 過度偏重歷史或文本詮釋而哲學論證份量不足——換言之，投稿須框定為對analytic philosophy廣泛讀者具一般性哲學論證價值的作品，而非窄領域史學考據。
+- **Framing requirement noted by AI research:** PR's official PDF clearly lists common reasons for rejection: (a) insufficient originality, (b) not adequately grounded in the relevant literature, (c) too specialised, lacking appeal to a general philosophy readership, (d) too much weight on historical or textual interpretation and too little philosophical argument — in other words, submissions must be framed as work with general philosophical argumentative value for a broad readership of analytic philosophy, not narrow historical scholarship.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -180,7 +180,7 @@
 
 ### Reviewer Pool Characteristics
 
-樣本極小(僅 1 筆 SciRev 記錄)，該作者將審稿意見形容為『語氣極不友善、態度無禮、充滿缺乏理據的挑剔』(terrible, unsympathetic in the extreme, rude in tone)，並將整體流程評為最低分(1/5，'Bad process')。因樣本量僅 1，不足以代表整體審稿人文化，僅供參考不可視為定論。
+The sample is tiny (only 1 SciRev record); that author describes the referee comments as terrible, unsympathetic in the extreme, rude in tone, full of nitpicking without justification, and gives the overall process the lowest score (1/5, 'Bad process'). With a sample of only 1, this cannot represent the overall referee culture; for reference only and not to be taken as settled.
 
 ### Sensitive Topics
 
@@ -245,3 +245,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-16 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

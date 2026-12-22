@@ -42,7 +42,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Publisher-stated: 17% of papers receiving a final decision in the previous calendar year (https://www.tandfonline.com/journals/sinq20/about-this-journal, Wayback snapshot 2026-10-17). APA Journal Survey Project (self-reported, https://apasurvey.philx.org/journals/420): 83 initial verdicts, 6 acceptances, 54 rejections, 22 revise-and-resubmit, 1 withdrawn; the page also shows an "overall acceptance rate" of 27.71% | 2026-11-23 |
 | **Desk Rejection Rate** | Not published as a rate. The publisher's 9-day figure for first decision includes desk rejections (see Review Cycle Time); SciRev has no figure (https://scirev.org/journal/inquiry/, 0 reviews, retrieved 2026-11-23) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [76/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [76/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -135,13 +135,13 @@ Source for this section: the journal's Instructions for authors, read through th
 | Philosophy and Theoretical Science | 764 |
 | Epistemology, Ethics, and Metaphysics | 726 |
 | Philosophical Ethics and Theory | 468 |
-| Philosophy and History of Science | 382 |
+| Philosophy of Biology and Scientific Explanation | 382 |
 | Political Philosophy and Ethics | 242 |
 | Psychology of Moral and Emotional Judgment | 215 |
 | Free Will and Agency | 198 |
 | Classical Philosophy and Thought | 153 |
 | Philosophy, Ethics, and Existentialism | 139 |
-| Philosophy, Science, and History | 137 |
+| Logic and Philosophy of Science | 137 |
 
 ### Orientation
 
@@ -314,3 +314,4 @@ Counts of articles mentioning each topic in titles only (886 titles, 2021-2026, 
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

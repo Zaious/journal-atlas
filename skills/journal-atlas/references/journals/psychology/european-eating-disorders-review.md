@@ -39,9 +39,9 @@
 | **h-index** | 128 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.48 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 僅有的 1 筆 SciRev 紀錄結果為 Rejected（2023年案例），無法代表整體接受率；LetPub 中文作者經驗分享區為 0 筆，無中文社群一手資料 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The only 1 SciRev record has the outcome Rejected (a 2023 case) and cannot represent the overall acceptance rate; LetPub's Chinese-author experience-sharing section has 0 entries, so there is no first-hand Chinese community data | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [137/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [137/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 約1.3個月（SciRev單一樣本：首輪審稿5.7週，總處理時間5.7週/約1.3個月，n=1，2023年案例，Rejected結果） | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: About 1.3 months (SciRev single sample: first-round review 5.7 weeks, total handling time 5.7 weeks/about 1.3 months, n=1, a 2023 case, Rejected outcome) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Single-blind peer review (推定；未在期刊頁面上直接確認，Wiley 心理/精神醫學類期刊多數採單盲，但本刊 forauthors 頁與 productinformation 頁皆回傳 HTTP 402 無法直接驗證) |
+| **Type** | Single-blind peer review (inferred; not confirmed directly on the journal pages; most Wiley psychology/psychiatry journals use single-blind, but both this journal's forauthors page and productinformation page returned HTTP 402 and could not be verified directly) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 4 |
-| **Summary** | 未查得 European Eating Disorders Review 專屬 AI 政策頁（Wiley 該刊 forauthors.html 回傳 402，PDF 原文也 402/403 無法直接讀取全文，僅能靠二手搜尋摘要重建)。查到的是 Wiley 出版社層級（非期刊專屬）2023 年 Generative AI Policy 的二手摘要：允許作者使用生成式 AI 輔助寫作，但須揭露（Methods/致謝等處），僅拼寫文法類編輯工具豁免揭露；不得列 AI 為作者；禁止用 AI 生成或竄改原始研究數據/圖表。因為未能確認 EEDR 是否有加碼或例外規定，且未取得原文全文，故信心值偏低，判為 conditional（需揭露）而非全開放。 |
+| **Summary** | No AI policy page specific to European Eating Disorders Review was found (Wiley's forauthors.html for the journal returned 402, the original PDF also 402/403 and the full text could not be read directly, so it can only be reconstructed from secondhand search summaries). What was found is a secondhand summary of the Wiley publisher-level (not journal-specific) 2023 Generative AI Policy: authors may use generative AI to assist writing but must disclose it (in Methods/acknowledgments etc.), with only spelling and grammar editing tools exempt from disclosure; AI may not be listed as an author; using AI to generate or alter original research data/figures is prohibited. Because it could not be confirmed whether EEDR has added or exception rules, and the full original text was not obtained, confidence is on the low side and it is judged conditional (disclosure required) rather than fully open. |
 | **Source URL** | https://onlinelibrary.wiley.com/pb-assets/assets/15405885/Generative%20AI%20Policy_September%202023-1695231878293.pdf |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 依 Wiley 出版社通用政策，允許投稿前及審稿期間於非營利 preprint 伺服器（如 PsyArXiv/medRxiv）張貼，作者毋須於投稿前撤下 preprint；具體是否 EEDR 有特例未能單獨確認（期刊專屬頁面 402 無法讀取）
+> AI-research note (not broken down per-stage): Under Wiley's general publisher policy, posting on non-profit preprint servers (such as PsyArXiv/medRxiv) before submission and during review is allowed, and authors need not take the preprint down before submission; whether EEDR specifically has an exception could not be separately confirmed (the journal-specific page returned 402 and could not be read)
 > Source: https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 以臨床/介入/現象學質性研究、心理計量量表驗證、家庭治療與照顧者經驗、飲食障礙盛行率與趨勢評論等為主；2025年可見文章例：餐廳菜單卡路里標示對限制型飲食障礙患者之現象學研究、飲食障礙介入措施之英國專家共識聲明、自閉症青少年家庭治療經驗、住院病患運動承諾量表心理計量特性
+**Current positioning (what the journal accepts now):** Mainly clinical/intervention/phenomenological qualitative research, psychometric scale validation, family therapy and caregiver experience, and reviews of eating disorder prevalence and trends; examples of articles visible in 2025: a phenomenological study of calorie labelling on restaurant menus for people with restrictive eating disorders, a UK expert consensus statement on eating disorder interventions, family therapy experiences of autistic adolescents, psychometric properties of an exercise commitment scale in inpatients
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 質性現象學研究, 量表心理計量驗證, 臨床介入/治療結果研究, 專家共識/德爾菲法聲明, 病例系列與臨床創新報告, 流行病學/盛行率回顧與評論
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** qualitative phenomenological research, psychometric validation of scales, clinical intervention/treatment outcome research, expert consensus/Delphi statements, case series and clinical innovation reports, epidemiological/prevalence reviews and commentaries
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 需具臨床照護/治療意涵（implications for treatment and care），偏好連結診斷與臨床實務、政策意涵的角度包裝，非純理論或純動物實驗
+- **Framing requirement noted by AI research:** Must have implications for clinical care/treatment (implications for treatment and care), with a preference for framing that links diagnosis to clinical practice and policy implications, not purely theoretical or pure animal experiments
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -263,3 +263,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

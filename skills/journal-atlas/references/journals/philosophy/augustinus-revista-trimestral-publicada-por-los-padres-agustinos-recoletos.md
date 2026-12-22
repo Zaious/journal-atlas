@@ -139,7 +139,7 @@
 | Medieval Philosophy and Theology | 223 |
 | Theology and Canon Law Studies | 213 |
 | Classical Philosophy and Thought | 163 |
-| Archaeological and Historical Studies | 131 |
+| Archaeology of Roman Hispania and Gaul | 131 |
 | Cultural and Mythological Studies | 91 |
 
 ### Orientation
@@ -250,3 +250,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

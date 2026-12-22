@@ -249,14 +249,6 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### First-hand reports
 
-> *Optional — leave the section out when there is nothing.* One line per
-> person who submitted to or reviewed for this venue and reported it,
-> with the year. One reporter is one line: several submissions go in
-> `submissions: N`. `via` is `contributor` when the reporter writes it
-> here, or `public log <URL>` when it is quoted from a submission log the
-> author keeps in public. More detail goes in further `| key: value`
-> fields on the same line.
-
 - year: 2026 | role: author | outcome: rejected with comments | reporter: Frank C. Gahl | via: public log https://frankgahl.com/research_portfolio/09_verification_attribution_credibility.html | public: yes | submissions: 2 | verified: no | notes: same paper both times; submitted 2026-03-19 (RIS-2026-0183), rejected with comments 2026-03-23; submitted again 2026-03-25 (ID 269855889), rejected with comments, decision date not given
 
 ### AI-Research Notes (sources, blanks, and cross-language checks)
@@ -363,3 +355,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-17 | Added first-hand report via public log (Frank C. Gahl, 2 submissions of one paper, both rejected with comments); banner and signal note updated | AI-assisted (maintainer-directed) |
+| 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |

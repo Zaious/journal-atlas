@@ -234,7 +234,7 @@ Counts are title-or-abstract keyword matches over the 311 journal articles with 
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 無 CSC 期刊專屬 AI 政策頁,套用 Sage 出版社通用 AI 政策(2024 版,搜尋當下未見 CSC 專頁覆寫)。Sage 三分法:(1) assistive 用途(文法/語言/結構潤飾)免揭露;(2) generative 用途(產出實質內容如文獻回顧輔助、翻譯、程式碼、資料視覺化、示意圖)須於投稿時揭露,作者須自行查核輸出正確性,引用須溯源原始文獻而非 GenAI 工具本身;(3) prohibitive 用途明文禁止,包括:產出錯誤內容、捏造資料或參考文獻、以 AI 取代真實研究參與者、將 AI 生成圖像呈現為原始研究、編輯/審稿人使用 AI 處理稿件。AI 不得列名作者(套用一般著作權規範,政策未針對此點明文特別規定)。因為找不到 CSC 期刊自己的獨立 AI 政策頁(journals.sagepub.com/author-instructions/csc 的 WebFetch 抓取失敗,僅能確認引用 ChatGPT/GenAI 政策存在但未取得逐條原文),此為 Sage 集團層級政策外推,非 CSC 期刊獨有驗證,故 leniency 標記為中等(3)並非高信度。
 
@@ -340,3 +340,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-05-13 | Schema upgraded v1.0 → v1.2 (Metrics + Policies + Format + Strategic Notes new H3s). | @Zaious |
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |

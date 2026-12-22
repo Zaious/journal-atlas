@@ -39,9 +39,9 @@
 | **h-index** | 226 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.52 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | LetPub 平台（62 筆中國作者評價匯總）標示接受難度「較易 (relatively easy)」，Speed 評分 8.3/10，Reputation 評分 7.6/10，Impact 評分 5.7/10，總分 6.7/10。SciRev 目前無任何審稿人提交評論（0 reviews, n/a）。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The LetPub platform (compilation of 62 ratings by Chinese authors) marks acceptance difficulty as "较易 (relatively easy)", with a Speed score of 8.3/10, Reputation score 7.6/10, Impact score 5.7/10 and overall 6.7/10. SciRev currently has no reviews submitted by any reviewers (0 reviews, n/a). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [357/1437] (工程技术); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [357/1437] (Engineering & Technology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 約 1-2 個月（4-8 週，中國作者社群回報「偏慢」但實際數字屬中等速度） | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 1-2 months (4-8 weeks; the Chinese author community reports "偏慢" (on the slow side), but the actual figure is a medium speed) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 外部同行評審：先經編輯初篩（initial editor screening），再送匿名審稿人（anonymous refereeing by independent expert referees）進行評審。未能確認是 single-blind 或 double-anonymous（T&F 期刊常見兩者皆有，Ergonomics 頁面未明確標示，出版社官方頁 403 無法直接驗證）。 |
+| **Type** | External peer review: first an initial editor screening, then assessment by anonymous reviewers (anonymous refereeing by independent expert referees). It could not be confirmed whether it is single-blind or double-anonymous (T&F journals commonly have both; the Ergonomics page does not state it clearly, and the publisher's official page returned 403 and could not be verified directly). |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Taylor & Francis 出版社統一政策，非 Ergonomics 期刊專屬頁面（未能直接抓取該期刊獨立 AI 政策頁，403）。政策要點：generative AI 不可列為作者；作者若使用 generative AI 工具（ChatGPT、Copilot、Gemini、Claude 等）協助寫作，須在投稿的 Methods 或 Acknowledgments 段落揭露工具全名（含版本）、用途與理由。編輯不得將未發表稿件上傳至 generative AI 工具；審稿人不得使用 generative AI 分析或摘要投稿內容（保密原則）。未找到 Ergonomics 期刊層級的加嚴或放寬條款，故信號品質偏低，且 leniency 為推估（允許但需揭露 = 中等寬容度），非期刊明文評分。 |
+| **Summary** | This is Taylor & Francis's uniform publisher policy, not a page specific to the journal Ergonomics (the journal's own AI policy page could not be fetched directly, 403). Policy points: generative AI may not be listed as an author; authors who use generative AI tools (ChatGPT, Copilot, Gemini, Claude, etc.) to assist writing must disclose the tool's full name (including version), purpose and reason in the Methods or Acknowledgments section of the submission. Editors may not upload unpublished manuscripts to generative AI tools; reviewers may not use generative AI to analyse or summarise submission content (confidentiality principle). No Ergonomics journal-level clause tightening or relaxing this was found, so signal quality is on the low side, and leniency is an estimate (allowed but disclosure required = medium leniency), not a score stated by the journal. |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（採 Taylor & Francis 通用政策）：作者可將投稿前版本（Author's Original Manuscript, AOM）張貼於 arXiv、bioRxiv、SocArXiv 等非商業性 preprint 伺服器、個人網站、學術社群網站或社群媒體，張貼 preprint 不視為重複發表，不影響本刊審稿資格。此為出版社通用政策頁，非 Ergonomics 期刊專屬頁面。
+> AI-research note (not broken down per-stage): Allowed (adopting Taylor & Francis's general policy): authors may post the pre-submission version (Author's Original Manuscript, AOM) on non-commercial preprint servers such as arXiv, bioRxiv and SocArXiv, personal websites, scholarly social networks or social media; posting a preprint is not considered duplicate publication and does not affect eligibility for review at this journal. This is a general publisher policy page, not a page specific to the journal Ergonomics.
 > Source: https://authorservices.taylorandfrancis.com/publishing-your-research/making-your-submission/posting-to-preprint-server/
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期（2025-2026）刊出文章涵蓋：心智疲勞與工作表現（mental fatigue induction and work performance, 2026 Vol69 No6）、軍事/職業場域熱應力與服裝（moisture-wicking clothing, thermal strain, Dutch military personnel）、自動駕駛車輛人因議題、控制室多工任務（autonomous vehicles, multitasking in control rooms）、人因評估系統。整體仍以傳統人因工程三大分支為主：physical / cognitive / organisational ergonomics，實證研究（實驗室或現場量測）為主流。
+**Current positioning (what the journal accepts now):** Recently (2025-2026) published articles cover: mental fatigue and work performance (mental fatigue induction and work performance, 2026 Vol69 No6), heat stress and clothing in military/occupational settings (moisture-wicking clothing, thermal strain, Dutch military personnel), human factors of autonomous vehicles, multitasking in control rooms (autonomous vehicles, multitasking in control rooms), and ergonomics assessment systems. Overall it is still dominated by the three traditional branches of ergonomics: physical / cognitive / organisational ergonomics, with empirical research (laboratory or field measurement) as the mainstream.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 生理/心理工作負荷量測 (physiological & subjective workload assessment), 現場與實驗室實證研究 (field and lab-based empirical studies), 人機互動與自動化系統評估 (human-automation/autonomous vehicle interaction), 熱壓力/防護裝備人因研究 (thermal strain, protective clothing), 認知/組織人因研究 (cognitive and organisational ergonomics)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** physiological/psychological workload measurement (physiological & subjective workload assessment), field and laboratory empirical studies (field and lab-based empirical studies), evaluation of human-computer interaction and automated systems (human-automation/autonomous vehicle interaction), human factors research on heat stress/protective equipment (thermal strain, protective clothing), cognitive/organisational human factors research (cognitive and organisational ergonomics)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 官方 aims & scope 明確歡迎跨物理、認知、組織、環境人因工程之理論與應用研究（original theoretical and applied submissions）。另有進行中特刊「Evolution of Human Factors and Ergonomics in AI-Driven New Scenarios」（think.taylorandfrancis.com/special_issues/62460，頁面無法直接抓取內容確認徵稿細節與截稿日，僅由搜尋結果標題確認存在）。
+- **Framing requirement noted by AI research:** The official aims & scope explicitly welcomes theoretical and applied research across physical, cognitive, organisational and environmental ergonomics (original theoretical and applied submissions). There is also an ongoing special issue "Evolution of Human Factors and Ergonomics in AI-Driven New Scenarios" (think.taylorandfrancis.com/special_issues/62460; the page content could not be fetched directly to confirm the call details and deadline, and its existence is confirmed only from the search result title).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +262,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

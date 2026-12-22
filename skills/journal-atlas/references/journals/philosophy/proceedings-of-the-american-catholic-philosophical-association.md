@@ -137,7 +137,7 @@
 | Phenomenology and Existential Philosophy | 161 |
 | Wittgensteinian philosophy and applications | 159 |
 | American Constitutional Law and Politics | 116 |
-| Philosophy and History of Science | 102 |
+| Philosophy of Biology and Scientific Explanation | 102 |
 | Medieval and Classical Philosophy | 86 |
 | Political Philosophy and Ethics | 83 |
 
@@ -245,3 +245,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, length limit, abstract limit (call for papers), open access model, decision date), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

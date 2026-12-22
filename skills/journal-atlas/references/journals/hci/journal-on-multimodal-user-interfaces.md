@@ -39,9 +39,9 @@
 | **h-index** | 53 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.63 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | LetPub（中國學術社群匯總的投稿經驗評分）將本刊錄取難度評為「容易」，但頁面未附具體個案或評論原文，屬聚合評分而非可追溯的第一手經驗貼文。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | LetPub (ratings of submission experience aggregated from the Chinese academic community) rates the difficulty of acceptance at this journal as "容易" (easy), but the page attaches no specific case or original comment text; it is an aggregated rating, not a traceable first-hand experience post. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [281/758] (计算机科学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [281/758] (Computer Science); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 約 2.5-3 個月 (SciRev 平台本刊 0 筆評論，無實測數據；LetPub 中國作者投稿經驗頁指出：平均審稿速度 '>12週或約稿'，另有更細分數據稱首次決定約6-9天、審稿時間約44-64天、投稿到錄用約54-82天，兩組數字略有出入，皆來自同一 LetPub 頁面的不同統計口徑，未經交叉驗證) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 54-82 days from submission to acceptance (LetPub). Detail: About 2.5-3 months (0 reviews of this journal on the SciRev platform, no measured data; the LetPub submission experience page from Chinese authors states: average review speed '>12週或约稿' (>12 weeks, or commissioned), and other more detailed data give about 6-9 days to first decision, about 44-64 days of review time, and about 54-82 days from submission to acceptance; the two sets of figures differ somewhat, both come from different statistical bases on the same LetPub page, and were not cross-validated) | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 沒有找到期刊專屬的 AI 政策頁；套用的是 Springer 出版社統一政策（Springer Nature journal-wide AI policy，非本刊獨有）。核心事實：LLM（如 ChatGPT）不符合作者資格認定標準，不得列為作者；若使用 LLM／生成式 AI 輔助寫作內容產生，須在 Methods（或適當替代章節）揭露；純粹的 AI 輔助文字潤色（文法/拼寫/語氣校對）不需揭露；AI 產生的虛構/幻覺引用文獻被視為不當學術行為。屬有條件許可（disclosure gate），非全面禁止也非完全開放，故評 3/5。 |
+| **Summary** | No journal-specific AI policy page was found; what applies is Springer's uniform publisher policy (Springer Nature journal-wide AI policy, not unique to this journal). Core facts: LLMs (e.g. ChatGPT) do not meet authorship criteria and may not be listed as authors; if LLMs / generative AI are used to help produce writing content, this must be disclosed in Methods (or a suitable alternative section); purely AI-assisted text polishing (grammar/spelling/tone checking) needs no disclosure; fabricated/hallucinated references produced by AI are regarded as academic misconduct. It is conditional permission (disclosure gate), neither a total ban nor fully open, hence rated 3/5. |
 | **Source URL** | https://link.springer.com/brands/springer/journal-policies |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（適用 Springer Nature 出版社統一政策）：可在 arXiv 等 preprint server、作者或機構網站上發布 preprint，不視為重複發表，不影響本刊審稿資格。未找到本刊獨有的 preprint 頁面（嘗試 fetch link.springer.com/journal/12193/submission-guidelines 時被導向需登入的 idp.springer.com cookie 授權頁，無法直接讀取期刊專屬 submission guidelines 全文）。
+> AI-research note (not broken down per-stage): Allowed (Springer Nature's uniform publisher policy applies): preprints may be posted on preprint servers such as arXiv or on author or institutional websites; this is not treated as duplicate publication and does not affect eligibility for review at this journal. No preprint page unique to this journal was found (an attempt to fetch link.springer.com/journal/12193/submission-guidelines was redirected to the idp.springer.com cookie authorisation page requiring login, so the full journal-specific submission guidelines could not be read directly).
 > Source: https://www.springer.com/gp/editorial-policies/preprint-sharing
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2025-2026)實際刊出主題集中在：多模態互動介面的設計/實作/評估，含觸覺回饋(haptic)、擴增實境(AR)/混合實境(MR)標籤與社會臨場感、手勢互動、社交機器人與 IVA(Intelligent Virtual Agents)、輔助科技(視障/聽障/身心障礙者)、群體協作與遊戲中的溝通模態效果、以及 2026 年 Vol.20 Issue 1 整期為 Special Issue「Socially Interactive Agents: Reinforcing or combating discrimination? (SIA-DIS-2025)」— 聚焦 SIA/機器人中的性別、種族、群體偏見與歧視議題（含理論批判與實證研究）。整體仍以實證/系統實作/使用者研究(user study)為主，非純理論思辨。
+**Current positioning (what the journal accepts now):** Recently (2025-2026) actually published topics centre on: design/implementation/evaluation of multimodal interactive interfaces, including haptic feedback (haptic), augmented reality (AR)/mixed reality (MR) labels and social presence, gesture interaction, social robots and IVA (Intelligent Virtual Agents), assistive technology (people with visual/hearing impairments/disabilities), effects of communication modalities in group collaboration and games, and the whole of the 2026 Vol.20 Issue 1 being the Special Issue "Socially Interactive Agents: Reinforcing or combating discrimination? (SIA-DIS-2025)", which focuses on issues of gender, race, group bias and discrimination in SIAs/robots (including theoretical critique and empirical research). Overall still mainly empirical work/system implementation/user study, not pure theoretical speculation.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 使用者研究 / user study 與可用性評估, 系統實作與原型展示 (working prototype/system paper), 感測與訊號處理 (haptic, gesture, eye-tracking, gaze, 語音), AR/VR/MR 實驗研究, 社交機器人與虛擬代理人 (socially interactive agents) 研究，含偏見/歧視批判分析, 跨領域理論評述 (如人類學角度的機器人歧視討論)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** user study and usability evaluation, system implementation and prototype demonstration (working prototype/system paper), sensing and signal processing (haptic, gesture, eye-tracking, gaze, speech), AR/VR/MR experimental research, research on social robots and virtual agents (socially interactive agents), including critical analysis of bias/discrimination, cross-disciplinary theoretical commentary (such as anthropological discussion of robot discrimination)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 2026年第一期為 SIA-DIS 專刊，若投稿於該窗口，需框定在「SIA/機器人如何強化或對抗歧視」的脈絡；一般投稿仍需強調『可驗證的實作成果』而非純理論思辨（期刊官方 scope 敘述：偏好 verifiable realisations over purely theoretical musings）。
+- **Framing requirement noted by AI research:** The first issue of 2026 is the SIA-DIS special issue; a submission in that window needs to be framed in the context of how SIAs/robots reinforce or combat discrimination; general submissions still need to emphasise verifiable implementation results rather than pure theoretical speculation (the journal's official scope statement: it prefers verifiable realisations over purely theoretical musings).
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +262,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

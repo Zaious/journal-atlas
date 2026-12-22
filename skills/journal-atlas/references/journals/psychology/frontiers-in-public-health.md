@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | SciRev rejection-rate field marked 'n/a' by respondents (not reported). No first-hand forum thread found quantifying desk-reject or acceptance rate. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [1677/5603] (医学); JUFO (Finland): level 0; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [1677/5603] (Medicine); JUFO (Finland): level 0; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-A zhihu article ("Frontiers in Public Health：'灌水神刊'，审稿超快的公共卫生SCI", zhuanlan.zhihu.com/p/1944419450876069010) explicitly frames the journal with the pejorative Chinese label '灌水神刊' (roughly 'mass dump-publishing journal') and touts fast review as a selling point for volume publication — this is a reputational/marketing claim from a paper-mill-adjacent SEO-style site, not a first-hand reviewer account (the article itself returned HTTP 403 on direct fetch, so this is search-snippet text only — low confidence). No first-hand Reddit r/AskAcademia thread was found discussing this journal's reviewer culture despite targeted search.
+A zhihu article ("Frontiers in Public Health：'灌水神刊'，审稿超快的公共卫生SCI" (Frontiers in Public Health: a 'mass-publishing journal', a public health SCI with super-fast review), zhuanlan.zhihu.com/p/1944419450876069010) explicitly frames the journal with the pejorative Chinese label '灌水神刊' (roughly 'mass dump-publishing journal') and touts fast review as a selling point for volume publication — this is a reputational/marketing claim from a paper-mill-adjacent SEO-style site, not a first-hand reviewer account (the article itself returned HTTP 403 on direct fetch, so this is search-snippet text only — low confidence). No first-hand Reddit r/AskAcademia thread was found discussing this journal's reviewer culture despite targeted search.
 
 ### Sensitive Topics
 
@@ -263,3 +263,4 @@ A zhihu article ("Frontiers in Public Health：'灌水神刊'，审稿超快的�
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

@@ -135,8 +135,8 @@
 | Philosophy and Theoretical Science | 442 |
 | Epistemology, Ethics, and Metaphysics | 357 |
 | Political Philosophy and Ethics | 192 |
-| Philosophy, Science, and History | 176 |
-| Philosophy and History of Science | 147 |
+| Logic and Philosophy of Science | 176 |
+| Philosophy of Biology and Scientific Explanation | 147 |
 | Historical Philosophy and Science | 105 |
 | Free Will and Agency | 95 |
 | Wittgensteinian philosophy and applications | 66 |
@@ -247,3 +247,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | Acceptance rate 12.5% (2/16) per APA Journal Surveys aggregate; sample size is small (16 total verdicts) so treat as indicative, not definitive | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | Not separately quantified as a rate; overall rejection rate 87.5% (14/16); at least one submitter self-labeled a 4-month rejection as a de facto desk reject | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [368/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [368/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -139,7 +139,7 @@
 | Theology and Philosophy of Evil | 154 |
 | Philosophy, Ethics, and Existentialism | 138 |
 | Seventeenth-Century Political and Philosophical Thought | 109 |
-| Philosophy, Science, and History | 106 |
+| Logic and Philosophy of Science | 106 |
 
 ### Orientation
 
@@ -246,3 +246,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

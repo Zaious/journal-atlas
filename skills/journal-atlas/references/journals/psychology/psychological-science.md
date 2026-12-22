@@ -39,9 +39,9 @@
 | **h-index** | 474 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 5.56 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 官方未向 SciRev 提供正式接受率，各聚合站亦無第一手數字（留空）。高度選擇性頂刊；初審雙讀者若均認為不具競爭力即 desk reject。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | No formal acceptance rate has been officially provided to SciRev, and no aggregator site has a first-hand figure (left blank). A highly selective top journal; desk reject if both readers at initial review judge it not competitive. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [29/657] (心理学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [29/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 首輪審查約 2.2 個月；總處理時間（total handling）約 6.4 個月；desk reject 約 11 天（SciRev n=12）。官方指引：初審決定通常 2 週內、延伸審查後約 60 天/2 個月內出首決。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | About 6.4 months in total (SciRev, n=12). Detail: First review round about 2.2 months; total handling about 6.4 months; desk reject about 11 days (SciRev n=12). Official guidance: initial review decision usually within 2 weeks, and first decision after extended review within about 60 days/2 months. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | 初審為匿名編輯分流（至少兩位編輯團隊成員閱讀已去識別化之稿件：一位為該領域專家 Associate Editor、一位為通才 Senior Editor/主編）；若任一初審者認為有錄取可能，則送兩位以上外部審稿人做延伸審查（extended review），由 Associate Editor 主責並撰寫決議信。條件式接受後另有 STAR（Statistics, Transparency, and Rigor）編輯查核透明度與可重製性。作者身分於初審階段去識別化。 |
+| **Type** | Initial review is anonymised editorial triage (at least two editorial team members read the de-identified manuscript: one an Associate Editor expert in the field, one a generalist Senior Editor/editor-in-chief); if either initial reader thinks acceptance is possible, it is sent to two or more external reviewers for extended review, with the Associate Editor in charge and writing the decision letter. After conditional acceptance there is also a STAR (Statistics, Transparency, and Rigor) editor check of transparency and reproducibility. Author identities are removed at the initial review stage. |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 4 |
-| **Summary** | AI 工具（如 ChatGPT/大型語言模型）未被禁止，但須在 Research Transparency Statement 中揭露研究或稿件產製過程中是否使用 AI；由編輯與審稿人判斷使用是否恰當。AI 不得列為作者。使用線上資料蒐集者須在方法段說明如何防範／偵測 AI 生成之受試回應。未揭露而使用者，期刊將採取更正行動。屬「允許但須揭露且受編輯裁量」故 leniency=4、gate=conditional。 |
+| **Summary** | AI tools (e.g. ChatGPT/large language models) are not banned, but whether AI was used in the research or manuscript production process must be disclosed in the Research Transparency Statement; editors and reviewers judge whether the use is appropriate. AI may not be listed as an author. Those using online data collection must explain in the methods section how they prevent/detect AI-generated participant responses. For use without disclosure, the journal will take corrective action. It is "allowed but must be disclosed and is subject to editorial discretion", hence leniency=4, gate=conditional. |
 | **Source URL** | https://www.psychologicalscience.org/publications/psychological_science/ps-submissions |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。投稿前已將稿件張貼於 preprint archive 者，應在投稿信（cover letter）中附上 preprint 連結。Registered Reports 於 Stage 1 原則接受後，期刊會代作者將核可之研究計畫登錄於 OSF，預設公開（作者可要求私密禁製期至 Stage 2 投稿）。
+> AI-research note (not broken down per-stage): Allowed. Those who have posted the manuscript on a preprint archive before submission should include the preprint link in the cover letter. For Registered Reports, after Stage 1 in-principle acceptance, the journal registers the approved study plan on OSF on the authors' behalf, public by default (authors may request a private embargo until Stage 2 submission).
 > Source: https://www.psychologicalscience.org/publications/psychological_science/ps-submissions
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** APS 旗艦刊，收錄橫跨心理學全譜之實證研究，偏好簡短實證報告（short empirical reports，正文約 2,000 字量級）。重視跨子領域的廣泛理論與實證重要性、方法嚴謹度與透明度（開放資料/材料原則上要求、預註冊納入評估）。收錄新研究、直接複製與延伸研究、可推廣性檢驗、以及觀察/縱貫/描述/質性與混合方法研究，涵蓋生物心理、神經科學、發展、跨文化、健康心理等。近例：Ghisletta 等〈Verbal fluency selectively predicts survival in old and very old age〉（認知老化/縱貫存活模型，Berlin Aging Study，n=516）。接受 Registered Reports。
+**Current positioning (what the journal accepts now):** APS flagship journal, publishing empirical research across the whole spectrum of psychology, favouring short empirical reports (main text on the order of about 2,000 words). Values broad theoretical and empirical importance across subfields, methodological rigour and transparency (open data/materials required in principle, preregistration taken into the evaluation). Publishes new research, direct replications and extensions, generalisability tests, and observational/longitudinal/descriptive/qualitative and mixed methods research, covering biological psychology, neuroscience, developmental, cross-cultural, health psychology etc. Recent example: Ghisletta et al., "Verbal fluency selectively predicts survival in old and very old age" (cognitive ageing/longitudinal survival model, Berlin Aging Study, n=516). Accepts Registered Reports.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 實驗法 experiments, 縱貫研究 longitudinal, 觀察/描述研究 observational, 質性與混合方法 qualitative/mixed, 跨文化 cross-cultural, 神經科學/生物心理 neuroscience, 直接複製與延伸 replication/extension, Registered Reports
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** experiments, longitudinal, observational/descriptive research, qualitative/mixed, cross-cultural, neuroscience/biological psychology, direct replication/extension, Registered Reports
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 須明確論述貢獻為何對整個心理學界具廣泛意義（broad relevance across subfields），並確認研究適合短篇格式；多研究整合包（multi-study packages）應改投 JPSP，臨床導向改投 Clinical Psychological Science。曾被其他 APS 刊以品質理由（方法/資料/概念瑕疵）退稿者不予受理。
+- **Framing requirement noted by AI research:** Must clearly argue why the contribution has broad relevance across subfields to the whole of psychology, and confirm that the study suits the short format; multi-study packages should go to JPSP instead, and clinically oriented work to Clinical Psychological Science. Manuscripts previously rejected by another APS journal on quality grounds (methodological/data/conceptual flaws) are not considered.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-僅有 SciRev 聚合評分可佐（非敘事）：審稿報告品質 4.0/5、整體處理 3.4/5、審稿意見難度 3.3/5（中等）、平均 2.0 輪、2.2 份報告；最新一筆註記『Good process』。無跨語系論壇第一手敘事可支撐更細的審稿文化描述。
+Only SciRev aggregate ratings are available as support (not narrative): review report quality 4.0/5, overall handling 3.4/5, difficulty of review comments 3.3/5 (medium), average 2.0 rounds, 2.2 reports; the latest note reads "Good process". There is no first-hand narrative from forums in any language to support a finer description of review culture.
 
 ### Sensitive Topics
 
@@ -261,3 +261,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 4/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

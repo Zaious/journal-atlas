@@ -136,7 +136,7 @@
 | Embodied and Extended Cognition | 14 |
 | Phenomenology and Existential Philosophy | 12 |
 | Aesthetic Perception and Analysis | 11 |
-| Philosophy, Science, and History | 10 |
+| Logic and Philosophy of Science | 10 |
 | Philosophical Ethics and Theory | 8 |
 | Geographies of human-animal interactions | 7 |
 | Philosophy, Ethics, and Existentialism | 7 |
@@ -244,3 +244,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review (publisher-wide), word limit, abstract limit, open access model, APC (publisher-wide), review time (third-party), AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

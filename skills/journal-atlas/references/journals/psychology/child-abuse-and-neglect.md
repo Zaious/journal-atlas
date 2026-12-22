@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | No numeric acceptance rate is published or reported on SciRev (listed as n/a). No forum-sourced acceptance/rejection percentage found. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [74/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [74/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev aggregate (n=14 reviews): first review round averages ~2.8 months (12 weeks); total handling time to decision averages ~3.5 months; average 1.9 review rounds with 2.4 reviewer reports per round. Most recent single SciRev entry reported a faster 6-week first round. A Zhihu article surfaced in search (title '影響因子(數字不轉錄)，多学科，对国人友好，低预警', zhuanlan.zhihu.com/p/678173092 -- page itself returned HTTP 403 on direct fetch, so this is relayed only via the search-engine snippet, not independently verified) similarly characterized the review cycle as roughly 3-6 months. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | SciRev aggregate (n=14 reviews): first review round averages ~2.8 months (12 weeks); total handling time to decision averages ~3.5 months; average 1.9 review rounds with 2.4 reviewer reports per round. Most recent single SciRev entry reported a faster 6-week first round. A Zhihu article surfaced in search (title '影響因子(figure not copied)，多学科，对国人友好，低预警' (impact factor, multidisciplinary, friendly to Chinese authors, low warning-list risk), zhuanlan.zhihu.com/p/678173092 -- page itself returned HTTP 403 on direct fetch, so this is relayed only via the search-engine snippet, not independently verified) similarly characterized the review cycle as roughly 3-6 months. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -259,3 +259,4 @@ One SciRev reviewer comment (accepted manuscript, most recent entry) characteriz
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

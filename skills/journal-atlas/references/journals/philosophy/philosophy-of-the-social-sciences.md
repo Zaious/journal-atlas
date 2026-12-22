@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the guidelines page. SciRev has 0 reviews (https://scirev.org/journal/philosophy-of-the-social-sciences/, retrieved 2026-11-23) and the APA Journal Survey (https://apasurvey.philx.org/journals, 108 journals listed on 4 pages, checked 2026-11-23) has no entry for this journal | 2026-11-23 |
 | **Desk Rejection Rate** | Not published; no source reports it (same checks) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [171/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [171/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -131,7 +131,7 @@ Source for this section: https://sage.cnpereading.com/storage/ext/submission-gui
 
 | Topic | Article Count |
 |-------|--------------|
-| Philosophy and History of Science | 384 |
+| Philosophy of Biology and Scientific Explanation | 384 |
 | Contemporary Sociological Theory and Practice | 247 |
 | Economic Theory and Institutions | 226 |
 | Critical Realism in Sociology | 178 |
@@ -140,7 +140,7 @@ Source for this section: https://sage.cnpereading.com/storage/ext/submission-gui
 | Political Economy and Marxism | 133 |
 | Political Philosophy and Ethics | 123 |
 | Pragmatism in Philosophy and Education | 95 |
-| Philosophy, Science, and History | 89 |
+| Logic and Philosophy of Science | 89 |
 
 ### Orientation
 
@@ -322,3 +322,4 @@ Counts of articles mentioning each topic in titles/abstracts, 138 articles with 
 | 2026-11-23 | Verifier corrections: Schedule sentence corrected from a per-volume Crossref recount (volume 51 issues 2-6 in the 2021 window, volume 52 issue "1-2" combined, volumes 53-56 issues 1-6) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

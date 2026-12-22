@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [396/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [396/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Wiley 出版社層級（非 JMFT 期刊專屬）政策：允許使用生成式 AI 輔助寫作，但要求在 Methods 或 Acknowledgements 段落中「透明且詳細」揭露所用工具、用途及人工核實過程；AI 不得列為作者；作者需確保 AI 工具供應商不取得對投稿內容的權利（含不得用於訓練該 AI）。未在投稿時揭露者，審稿或出版後可能被要求補充說明。未查得 JMFT 編輯部自訂的期刊專屬 AI 政策頁面（Wiley 論文作者頁多次回傳 402 無法直接存取確認）。 |
+| **Summary** | This is a Wiley publisher-level policy (not specific to the journal JMFT): generative AI is allowed to assist writing, but the tools used, the purpose and the human verification process must be disclosed "transparently and in detail" in the Methods or Acknowledgements section; AI may not be listed as an author; authors must ensure the AI tool provider does not acquire rights over the submitted content (including not using it to train that AI). Where this is not disclosed at submission, further explanation may be requested during review or after publication. No journal-specific AI policy page set by the JMFT editorial office was found (Wiley paper author pages repeatedly returned 402, so this could not be confirmed by direct access). |
 | **Source URL** | https://authors.wiley.com/ethics-guidelines/index.html |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（Wiley 出版社通用政策）：作者可在非商業性 preprint 伺服器（如 PsyArXiv、SocArXiv、arXiv 等）張貼手稿並仍可投稿，投稿前不需撤下 preprint；但 Wiley 註明個別期刊/學會可能有不同規定，未查得 JMFT（或其主管學會 AAMFT）是否有例外規定的第一手來源。
+> AI-research note (not broken down per-stage): Allowed (Wiley publisher-wide policy): authors may post the manuscript on non-commercial preprint servers (e.g. PsyArXiv, SocArXiv, arXiv) and still submit, with no need to withdraw the preprint before submission; but Wiley notes that individual journals/societies may have different rules, and no first-hand source was found on whether JMFT (or its governing society AAMFT) has an exception.
 > Source: https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html
 
 | Stage | Allowed? | Notes |
@@ -149,7 +149,7 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** JMFT（AAMFT 旗艦期刊，季刊）近期（2025-2026）刊出文章涵蓋：質性研究（如社會正義實踐之質性探索，doi 10.1111/jmft.70006）、量表驗證研究（Couple Relationship Scale 驗證，doi jmft.70100）、伴侶介入成效之量化研究（relationship confidence 中介角色，doi jmft.70104）、跨文化/跨語言伴侶治療研究（華人伴侶之情緒取向治療調適，doi jmft.70093），以及 AI 與伴侶家族治療交會的概念性文章（AI Competencies 介紹，doi jmft.70121）。2025-2026 有正在徵稿之特刊「Systemic Family Therapy with People of Color」（客座編輯 DeAnna Harris-McKoy、Michael Curtis），另有 2025 特輯探討高衝突監護權家庭之治療能力。新主編 Lenore M. McWey（Florida State University）上任並更新顧問委員會。
+**Current positioning (what the journal accepts now):** Articles recently (2025-2026) published in JMFT (AAMFT flagship journal, quarterly) cover: qualitative research (e.g. a qualitative exploration of social justice practice, doi 10.1111/jmft.70006), scale validation research (validation of the Couple Relationship Scale, doi jmft.70100), quantitative research on couple intervention outcomes (the mediating role of relationship confidence, doi jmft.70104), cross-cultural/cross-language couple therapy research (adaptation of emotionally focused therapy for Chinese couples, doi jmft.70093), and conceptual articles where AI meets couple and family therapy (an introduction to AI Competencies, doi jmft.70121). In 2025-2026 there is a special issue with an open call for papers, "Systemic Family Therapy with People of Color" (guest editors DeAnna Harris-McKoy, Michael Curtis), and there is also a 2025 special section on therapeutic capacity with high-conflict custody families. The new editor-in-chief Lenore M. McWey (Florida State University) has taken office and updated the advisory board.
 
 **Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** qualitative, scale validation / psychometric, quantitative intervention outcome studies, dyadic/systemic analysis, cross-cultural/cross-language studies, conceptual/theoretical papers (incl. AI-in-practice)
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 須明確扣連臨床實務／系統性家族治療理論的應用意涵（非純基礎心理學或神經科學取向），量化研究常見以伴侶/家庭為分析單位（dyadic/systemic framing）而非個體層次。
+- **Framing requirement noted by AI research:** Must be clearly tied to implications for clinical practice/application of systemic family therapy theory (not a pure basic psychology or neuroscience approach); quantitative research commonly takes the couple/family as the unit of analysis (dyadic/systemic framing) rather than the individual level.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -268,3 +268,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

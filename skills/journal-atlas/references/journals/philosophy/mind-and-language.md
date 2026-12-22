@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Wiley's journal homepage shows 15% (publisher-stated, method not given; Wayback snapshot 2025-06-19, https://onlinelibrary.wiley.com/journal/14680017). APA Journal Survey (PhilX), self-reported by submitters, all years: 15.28% overall; 72 initial verdicts (2 acceptances, 1 conditional acceptance, 15 revise-and-resubmit, 53 rejections = 73.6%), https://apasurvey.philx.org/journals/683, retrieved 2026-11-23. Self-selected sample, not a journal statistic | 2025-06-19 and 2026-11-23 |
 | **Desk Rejection Rate** | Not published by the journal. The APA survey's 53 rejections are first verdicts of any kind and cannot be split into desk vs post-review; SciRev lists n/a for immediate rejection (https://scirev.org/journal/mind-and-language/, retrieved 2026-11-23) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [169/657] (心理学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [169/657] (Psychology); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -137,7 +137,7 @@ Source for this section: guidelines page via Wayback snapshot 2022-02-20 (https:
 | Child and Animal Learning Development | 211 |
 | Language, Metaphor, and Cognition | 196 |
 | Psychology of Moral and Emotional Judgment | 186 |
-| Philosophy and History of Science | 151 |
+| Philosophy of Biology and Scientific Explanation | 151 |
 | Embodied and Extended Cognition | 133 |
 | Language and cultural evolution | 109 |
 | Language, Discourse, Communication Strategies | 87 |
@@ -320,3 +320,4 @@ Counts of articles mentioning each topic in titles/abstracts, 274 articles with 
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled all seven Soft Metadata subsections and Strategic Notes from Wayback copies of the Wiley pages, Crossref records, SciRev and the APA Journal Survey; Format, Peer Review, Preprint, Open Access, Review Cycle Time and Publication Frequency filled. Corrections: AI-policy source replaced by the Wiley AI guidelines page; the previous "Early View" positioning claims (search-snippet based, including a March 2026 LLM-representation piece) replaced by Crossref-verified titles; previous statement that no SciRev page existed corrected (page exists, n=1). | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

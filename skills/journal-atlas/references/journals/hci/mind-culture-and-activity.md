@@ -39,9 +39,9 @@
 | **h-index** | 98 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.62 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 官方公布接受率 17%(近一年數據,涵蓋所有決定類型)。SciRev 上該刊無任何使用者評論(0 reviews),故無第一手作者評述可佐證審稿品質或體驗。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Officially published acceptance rate 17% (data for the past year, covering all decision types). The journal has no user reviews on SciRev (0 reviews), so there is no first-hand author account to corroborate review quality or experience. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [80/840] (教育学); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [80/840] (Education); JUFO (Finland): level 2; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 官方公布(non-experiential 但為出版社一手數據): 平均 95 天(≈3.1 個月)投稿至第一決定(含桌拒);平均 230 天(≈7.6 個月)投稿至送審後第一決定;平均 33 天接受至線上發表。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: Officially published (non-experiential but first-hand publisher data): average 95 days (≈3.1 months) from submission to first decision (including desk rejection); average 230 days (≈7.6 months) from submission to first post-review decision; average 33 days from acceptance to online publication. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | no (disclosure-based, not permission-gated, for journal articles; book authors must seek editor approval) |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 本刊未見期刊專屬 AI 政策頁,適用 Taylor & Francis 出版社通用政策(此刊由 T&F/Routledge 出版,hmca20)。政策允許 Generative AI 用於語言潤飾、文獻分類初篩、輔助程式撰寫、LLM 強化搜尋;禁止:AI 不得列為作者、不得用於未經驗證的內容生成(如摘要、補充材料)、不得用於生成合成數據(除非有嚴謹方法論)。要求作者在 Methods 或 Acknowledgments 章節揭露工具全名、版本、用途與理由。文章投稿為「揭露制」而非「事前核准制」;書籍作者則須在提案階段或寫作階段先取得編輯同意(gate=conditional for books)。未找到 MCA 期刊層級的專屬加嚴或放寬條款。 |
+| **Summary** | No journal-specific AI policy page was seen for this journal; Taylor & Francis's generic publisher policy applies (this journal is published by T&F/Routledge, hmca20). The policy allows Generative AI for language polishing, preliminary literature screening and classification, programming assistance, and LLM-enhanced search; prohibited: AI may not be listed as an author, may not be used for unverified content generation (such as abstracts or supplementary material), and may not be used to generate synthetic data (unless there is rigorous methodology). Authors are required to disclose the tool's full name, version, purpose and reason in the Methods or Acknowledgments section. Article submission is "disclosure-based" rather than "prior-approval-based"; book authors must first obtain editor consent at the proposal or writing stage (gate=conditional for books). No stricter or looser journal-specific clause at MCA level was found. |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 文化-歷史活動理論(CHAT)/Vygotskian 心理學為核心陣地,近期(2024-2026)實際刊出文章涵蓋:Change Laboratory/expansive learning 介入研究(教師培訓、教育變革)、gesture 與具身認知的數學學習、早期幼兒照護中的共同活動、社區行動中的戲劇/角色扮演與 Perezhivanie 概念、家庭遷移敘事的資料呈現、家務勞動的歷史唯物主義分析、批判種族/性別/身心障礙視角的教育研究、Maturana 語言情緒理論在教育中的應用。理論性論文(concept papers)與純質性實證研究並重,質化方法(民族誌、個案研究、話語分析)為主流,亦接受量化與混合方法。
+**Current positioning (what the journal accepts now):** Cultural-historical activity theory (CHAT)/Vygotskian psychology is the core territory; recently (2024-2026) actually published articles cover: Change Laboratory/expansive learning intervention studies (teacher training, educational change), mathematics learning through gesture and embodied cognition, joint activity in early childhood care, drama/role play in community action and the concept of Perezhivanie, data presentation of family migration narratives, historical materialist analysis of domestic labour, education research from critical race/gender/disability perspectives, and applications of Maturana's theory of languaging and emotion in education. Theoretical papers (concept papers) and purely qualitative empirical studies carry equal weight, qualitative methods (ethnography, case study, discourse analysis) are mainstream, and quantitative and mixed methods are also accepted.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Change Laboratory 介入方法論 (formative intervention), 民族誌/田野觀察, 個案研究, 話語分析與互動微觀分析(含手勢/具身分析), 歷史唯物主義理論分析, 理論綜述/概念性論文, 混合方法, 量化方法(較少見但期刊聲明歡迎), 創作型作品(creative works), 受邀書評
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Change Laboratory intervention methodology (formative intervention), ethnography/field observation, case studies, discourse analysis and interaction microanalysis (including gesture/embodiment analysis), historical materialist theoretical analysis, theoretical reviews/conceptual papers, mixed methods, quantitative methods (less common but stated by the journal as welcome), creative works, invited book reviews
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 強調批判立場(critical stance)、對壓迫的挑戰、解放認識論(liberatory epistemologies)、種族/階級/性別/身心障礙軸線的交織分析,以及與行動主義議程(activist agendas)、社會運動的連結;純描述性或去政治化的實證報告較不吻合其定位。
+- **Framing requirement noted by AI research:** Emphasises a critical stance, challenges to oppression, liberatory epistemologies, intersectional analysis of the axes of race/class/gender/disability, and connection to activist agendas and social movements; purely descriptive or depoliticised empirical reports fit its positioning less well.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -261,3 +261,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

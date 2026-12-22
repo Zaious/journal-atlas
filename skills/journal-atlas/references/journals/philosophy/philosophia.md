@@ -247,15 +247,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 ### Editorial Statements
 
-> *Optional — leave the section out when there is nothing.* What the editors
-> have said in public: editorials, interviews, the journal's own guidelines,
-> special-issue calls. It records what was **said**, never what the journal
-> is inferred to **do**; restate, do not quote at length.
-
-**signal_quality (0-4)**: 3/4 — 0 no public statement; 1 scope page only;
-2 one dated statement; 3 several, or one long interview; 4 the editor's
-statements plus other corroboration. This score is its own; it does not
-raise the experiential score.
+**signal_quality (0-4)**: 3/4 (several statements, or one long interview)
 
 Evidence for this score: the 2023 inaugural editorial, the 2022 outgoing-editor retrospective, the 2022 new-team announcement, the aims-and-scope statement, and the special-issue guidelines (objectives and process).
 
@@ -361,3 +353,4 @@ Evidence for this score: the 2023 inaugural editorial, the 2022 outgoing-editor 
 | 2026-12-16 | Editorial-stance bake-in: added ### Editorial Statements (signal_quality 3/4, 8 rows — 2023 inaugural editorial, 2022 outgoing-editor retrospective, 2022 new-team announcement, aims-and-scope statement, special-issue guidelines, one open special-issue CFP and the Book Symposium collection); updated ### AI Policy (no journal-level AI note found; guidelines page not opened in this pass, publisher-policy-only; name-collision warning for the Philippines Philosophia) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-16 | Revision per Claude review on PR #24: restored the journal guidelines page's AI template wording (read 2026-12-16) beside current publisher guidance, marked conflict, unresolved; corrected the "Philosophy and Contemporary Art" CFP row — guest editors Elisa Caldarola and Elsa Saliba, invited contributors Costello, Kulvicki, Irvin, Terrone (philevents 154269); Has-policy label set to No (journal page carries only the publisher's template text) | Muse (Meta), AI-assisted (maintainer-directed) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: template instructions removed. | @Zaious (AI-assisted) |

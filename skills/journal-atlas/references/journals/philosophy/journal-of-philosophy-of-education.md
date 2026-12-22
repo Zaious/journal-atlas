@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published on the journal's instruction or about pages (checked 2026-11-23) | 2026-11-23 |
 | **Desk Rejection Rate** | Not published on the journal's pages; SciRev lists n/a for immediate rejections (https://scirev.org/journal/journal-of-philosophy-of-education/, retrieved 2026-11-23) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [319/840] (教育学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [319/840] (Education); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -312,3 +312,4 @@ Counts of articles mentioning each topic in titles/abstracts, 515 articles 2021-
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled all seven Soft Metadata subsections and Strategic Notes from journal pages, Crossref and OpenAlex records; corrected AI-policy source (OUP books page replaced by OUP journals page, leniency 2 to 3); Format, Peer Review, Open Access, Preprint filled from the instruction page. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |

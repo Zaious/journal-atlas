@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published by the journal. APA Journal Survey Project (self-reported, https://apasurvey.philx.org/journals/248): 18 initial verdicts, 2 acceptances, 14 rejections, 2 revise-and-resubmit; the page also shows an "overall acceptance rate" of 22.22%. Self-selected; 16 of the 18 entries are dated 2016 or earlier | 2026-11-23 |
 | **Desk Rejection Rate** | Not published by the journal; SciRev has no figure (https://scirev.org/journal/continental-philosophy-review/, 0 reviews, retrieved 2026-11-23) | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [101/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [101/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -138,7 +138,7 @@ Source for this section: https://link.springer.com/journal/11007/submission-guid
 | Critical Theory and Philosophy | 135 |
 | Philosophy and Historical Thought | 105 |
 | Nietzsche, Schopenhauer, and Hegel | 97 |
-| Philosophy, Science, and History | 86 |
+| Logic and Philosophy of Science | 86 |
 | Hermeneutics and Narrative Identity | 79 |
 | Hannah Arendt's Political Philosophy | 73 |
 | Simone de Beauvoir and Sartre | 63 |
@@ -325,3 +325,4 @@ Counts of articles mentioning each topic in titles/abstracts, 88 records with ab
 | 2026-11-23 | Verifier corrections: Springer redirect description corrected (cookie handshake, not a login; a cookie-aware client reads the live page; guideline facts re-read live) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

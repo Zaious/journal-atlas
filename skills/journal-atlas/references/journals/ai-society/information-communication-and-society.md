@@ -43,7 +43,7 @@
 | **CiteScore** | 10.4 (2025), a Scopus figure printed on the publisher's journal-metrics block (https://www.tandfonline.com/journals/rics20/about-this-journal, read in a real browser on 2026-11-24); SNIP 2.401 and SJR 1.793 (2025) are printed there too. The impact factor and quartiles printed on that page are not recorded here by policy. Annual usage printed: 1.5M downloads/views | 2025 (per page) |
 | **Acceptance Rate** | 10%: the live journal page gives '10% acceptance rate' (https://www.tandfonline.com/journals/rics20/about-this-journal, read in a real browser on 2026-11-24), the same figure as the archive copy of 2026-05-28 (https://web.archive.org/web/20260528120225/https://www.tandfonline.com/journals/rics20/about-this-journal). The page says usage and acceptance-rate data are for the last full calendar year; the year is not printed beside the figure | 2026-11-24 |
 | **Desk Rejection Rate** | no percentage published; the journal's average of 5 days from submission to first decision includes manuscripts not sent for review (the archive copy of 2026-05-28 said so; the live page, read in a real browser on 2026-11-24, prints the same 5 days without that explanation) | 2026-11-24 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [31/1193] (文学), flagged top journal in the spine; JUFO (Finland): level 2; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [31/1193] (Literature), flagged top journal in the spine; JUFO (Finland): level 2; Norwegian Register: level 2; not listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -134,7 +134,7 @@
 | Topic | Article Count |
 |-------|--------------|
 | Social Media and Politics | 1185 |
-| Media Studies and Communication | 372 |
+| News Media Framing and Political Communication | 372 |
 | Impact of Technology on Adolescents | 325 |
 | Gender, Feminism, and Media | 284 |
 | Digital Games and Media | 214 |
@@ -325,3 +325,4 @@
 | 2026-11-24 | Browser pass: live Taylor & Francis about and instructions pages read in a real browser (the instructions were previously known only from a 2022 archive copy). Filled: CiteScore 10.4, SNIP, SJR as printed, T&F standard APA reference style, journal-level generative-AI declaration, ethics-statement rule, survey disclosure standards, 44-entry board recounted. Corrected: 114 days to first post-review decision (was 104 from the 2026-05-28 archive), 14 days to online publication (was 15), data policy (now data availability statement required, share upon reasonable request; the 2022 'encouraged, not mandated' wording superseded), the board's Australian member recount (no country printed for one member). Not re-confirmed: 16 issues per year; APC amount unreadable | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 of 5 sampled pairs supported in a real browser, board count recounted and matching; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

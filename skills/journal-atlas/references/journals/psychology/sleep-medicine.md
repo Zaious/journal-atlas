@@ -39,9 +39,9 @@
 | **h-index** | 212 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.11 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 未提供明確接受率數字（列為 n/a）。LetPub 頁面提及貢獻者自報約 50% 接受率，但屬單一非驗證來源，且與「1.6 個月超快錄用」等說法一樣屬自報性質，未交叉驗證，信度低，僅供參考不採信為定論。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | SciRev gives no clear acceptance rate figure (listed as n/a). The LetPub page mentions a contributor self-reported acceptance rate of about 50%, but it is a single unverified source and, like claims such as "1.6 個月超快錄用" (super-fast acceptance in 1.6 months), is self-reported, not cross-checked, of low reliability, for reference only and not taken as settled. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [825/5603] (医学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [825/5603] (Medicine); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev（3 筆評論，樣本極小）：第一輪平均 2.3 個月，總處理時間平均 3.4 個月，平均 2.0 輪；另一筆個案 16.3 週。中文投稿經驗站 LetPub/科研匯（貢獻者自報，非審計數據）稱平均審稿週期約 1.6 個月，但同時有「投稿 1 小時錄用」等極端個案流傳，可信度存疑，區間跨度大（1.6~3.4 個月不等），需並陳呈現。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 3.4 months in total (SciRev, n=3). Detail: SciRev (3 reviews, very small sample): first round average 2.3 months, total handling time average 3.4 months, average 2.0 rounds; another individual case 16.3 weeks. Chinese submission experience sites LetPub/科研匯 (contributor self-reports, not audited data) state an average review cycle of about 1.6 months, but extreme individual cases such as "投稿 1 小時錄用" (accepted 1 hour after submission) also circulate, so credibility is doubtful; the range is wide (from 1.6 to 3.4 months) and both need to be presented side by side. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此期刊未見獨立於 Elsevier 集團政策之外的專屬 AI 政策頁；適用 Elsevier 通用生成式 AI 政策（2026-06 更新版）：作者可用生成式 AI 輔助語言潤飾/文獻整理，但須於投稿時另立揭露聲明並對內容負全責；圖像/圖形摘要禁止用通用生成式 AI 工具產生或修改；審稿人使用 AI 輔助審稿另有專頁規範（機密性限制）。未找到 Sleep Medicine 期刊層級的加嚴或放寬條款，故判定為集團預設政策、非期刊專屬證據，信號強度中低。 |
+| **Summary** | No dedicated AI policy page independent of the Elsevier group policy was seen for this journal; Elsevier's generic generative AI policy applies (2026-06 updated version): authors may use generative AI to assist language polishing/literature organisation, but must include a separate disclosure statement at submission and take full responsibility for the content; images/graphical abstracts may not be generated or modified with general-purpose generative AI tools; reviewers' use of AI to assist review is covered on a separate page (confidentiality restrictions). No stricter or looser journal-level clause for Sleep Medicine was found, so it is judged a group default policy, not journal-specific evidence, with medium-low signal strength. |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（Elsevier 集團通用政策）：投稿前於 preprint server（如 SSRN，Elsevier 自家平台）張貼不視為重複發表；未見 Sleep Medicine 期刊專屬加嚴條款。
+> AI-research note (not broken down per-stage): Allowed (Elsevier group generic policy): posting on a preprint server (e.g. SSRN, Elsevier's own platform) before submission is not treated as duplicate publication; no stricter Sleep Medicine journal-specific clause seen.
 > Source: https://www.elsevier.support/ssrn/news/welcome-to-ssrn-elseviers-preprint-server
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 臨床睡眠醫學多科整合期刊（World Sleep Society 與 International Pediatric Sleep Association 官方期刊），涵蓋神經科、臨床神經生理、內科（肺科/心臟科）、心理/精神科、睡眠技術、兒科、神經外科、耳鼻喉科、牙科等領域之睡眠障礙研究。2025 年 6 月出現由 Damien Leger 與 Christian Guilleminault 主編之「Artificial Intelligence and Sleep」專題（special issue），顯示期刊近期主動徵集 AI/機器學習於睡眠醫學應用之稿件。
+**Current positioning (what the journal accepts now):** A multidisciplinary clinical sleep medicine journal (official journal of the World Sleep Society and the International Pediatric Sleep Association), covering research on sleep disorders in neurology, clinical neurophysiology, internal medicine (pulmonology/cardiology), psychology/psychiatry, sleep technology, paediatrics, neurosurgery, otorhinolaryngology, dentistry and other fields. In June 2025 an "Artificial Intelligence and Sleep" special issue edited by Damien Leger and Christian Guilleminault appeared, showing that the journal has recently been actively soliciting manuscripts on applications of AI/machine learning in sleep medicine.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Original Research Articles, Reviews (橋接基礎睡眠研究與臨床相關性), Full-length articles, Brief communications, Controversies, Case reports, Letters to the Editor
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Original Research Articles, Reviews (bridging basic sleep research and clinical relevance), Full-length articles, Brief communications, Controversies, Case reports, Letters to the Editor
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿宜扣連臨床應用/多科整合視角（診斷、治療、健康影響），而非純技術演算法論文；若投 AI 專題，宜對齊「AI 應用於睡眠醫學」框架。
+- **Framing requirement noted by AI research:** Submissions should tie to a clinical application/multidisciplinary integration perspective (diagnosis, treatment, health effects) rather than being purely technical algorithm papers; if submitting to the AI special issue, they should align with the "AI applied to sleep medicine" framework.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-SciRev 最新一筆評論（2/5 整體評分）具體指出「審稿意見品質偏低，且難以從編輯處取得回覆」（reviewer comments quality 2.3/5，回覆延遲被列為困難點 3.7/5）。中文投稿經驗分享（科研匯 klxksci、知乎）稱「編輯態度友善、不刁難」、「對中國作者友好」，但此類敘述屬單方轉述、無法交叉核實，且與 SciRev 的負面評論方向相反，故僅列為未經證實的說法，不作為結論性描述。
+The latest SciRev review (overall rating 2/5) specifically points out "審稿意見品質偏低，且難以從編輯處取得回覆" (the quality of review comments was low, and it was hard to get a reply from the editor) (reviewer comments quality 2.3/5, reply delay listed as a difficulty 3.7/5). Chinese submission experience shares (科研匯 klxksci, 知乎) say "編輯態度友善、不刁難" (the editors are friendly and not obstructive) and "對中國作者友好" (friendly to Chinese authors), but such statements are one-sided relays that cannot be cross-checked, and run opposite to SciRev's negative review, so they are listed only as unconfirmed claims and not as a conclusive description.
 
 ### Sensitive Topics
 
@@ -266,3 +266,4 @@ SciRev 最新一筆評論（2/5 整體評分）具體指出「審稿意見品質
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

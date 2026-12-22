@@ -41,7 +41,7 @@
 | **CiteScore** | *(not stated)* | |
 | **Acceptance Rate** | Not published by the journal. APA Journal Survey (self-reported by submitters, n=24 initial verdicts): overall acceptance 54.17%; first verdicts 2 accept (8.3%), 5 conditional accept (20.8%), 9 revise-and-resubmit (37.5%), 8 reject (33.3%); of 12 revised/conditional cases, 11 ended in acceptance (91.7%) and 1 in rejection (https://apasurvey.philx.org/journals/503, retrieved 2026-11-23). Self-selected small sample; not a journal-wide rate | 2026-11-23 |
 | **Desk Rejection Rate** | Not published. The publisher's peer-review policy says all submissions get an initial desk assessment by an editor (https://www.imprint.co.uk/peer-review-policy/, page dated 2026-09-29, retrieved 2026-11-23); no rate is given | 2026-11-23 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [363/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 4 [363/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -134,7 +134,7 @@ Source for this section: https://www.imprint.co.uk/jcs-authors-guide/ (retrieved
 | Philosophy and Theoretical Science | 139 |
 | Embodied and Extended Cognition | 115 |
 | Paranormal Experiences and Beliefs | 100 |
-| Philosophy and History of Science | 70 |
+| Philosophy of Biology and Scientific Explanation | 70 |
 | Quantum Mechanics and Applications | 58 |
 | Action Observation and Synchronization | 57 |
 | Mental Health and Psychiatry | 52 |
@@ -329,3 +329,4 @@ Counts of articles mentioning each topic in titles/abstracts, 310 articles with 
 | 2026-11-23 | AI deep research pass; no first-hand human reports. Filled all seven Soft Metadata subsections and Strategic Notes from the publisher's live pages, Crossref records, SciRev and the APA Journal Survey; Format, Peer Review, Preprint, Open Access, Review Cycle Time and Publication Frequency filled. Corrections: publisher changed from Routledge (spine) to Imprint Academic; peer review model now stated as double-blind (publisher policy page); the earlier "implying eventual acceptance in the ballpark of 50%+" inference replaced by the survey's own figures. | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

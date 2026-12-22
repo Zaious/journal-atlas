@@ -39,9 +39,9 @@
 | **h-index** | 86 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.80 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | APA Journal Survey Project 統計整體接受率 17.83%（230 筆樣本）。期刊官方規定：任何作者 12 個月內僅能投稿一次；且該刊是少數已知『即使 desk reject 也不會將任何審稿意見回饋給作者』的期刊之一（引發部分投稿人不滿，見 Daily Nous 讀者投書）。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The APA Journal Survey Project puts the overall acceptance rate at 17.83% (sample of 230). Official journal rule: any author may submit only once within 12 months; and the journal is one of the few known to give authors no referee comments back even on a desk reject (which has upset some submitters; see the reader letter on Daily Nous). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [88/795] (哲学); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [88/795] (Philosophy); JUFO (Finland): level 3; Norwegian Register: level 2 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | APA Journal Survey Project（第一手投稿人問卷聚合，230 筆樣本）：平均首次回覆 3.3 個月，平均自投稿到正式出版 6 個月，平均審稿人數 1.5 人。另有期刊自述（Author Guidelines 頁，經中文學術資料庫 xueshu.com 等轉載確認）：因大量案件在初審階段即被 desk reject（無審稿意見），平均整體週轉時間約 12 週。兩來源時間尺度不完全一致（3.3 個月首次回覆 vs 12 週整體週轉），並陳供參考。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: APA Journal Survey Project (aggregated first-hand survey of submitting authors, sample of 230): average first response 3.3 months, average 6 months from submission to formal publication, average number of referees 1.5. There is also the journal's own statement (Author Guidelines page, confirmed via reposts on sites such as the Chinese academic database xueshu.com): because a large number of submissions are desk rejected at initial review (without referee comments), average overall turnaround is about 12 weeks. The time scales of the two sources do not fully agree (3.3 months to first response vs 12 weeks overall turnaround); both are given for reference. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Triple-blind（作者、審稿人、編輯團隊三方對彼此身份互相不知情；作者需自行移除稿件、標題、摘要、running head、回覆信中的識別資訊） |
+| **Type** | Triple-blind (authors, referees and the editorial team do not know each other's identities; authors must themselves remove identifying information from the manuscript, title, abstract, running head and response letter) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 找不到 European Journal of Philosophy 專屬的 AI 使用政策頁面（該刊 Author Guidelines 頁 onlinelibrary.wiley.com/page/journal/14680378/homepage/forauthors.html 因付費牆無法直接讀取內文確認）。此為 Wiley 出版社 2025 年 10 月發布的通用 AI 指引外推：AI 不可列為作者、作者需對內容完全負責；允許 AI 協助語言潤飾、結構調整、構思探索、文獻分類搜尋、程式撰寫等，但要求揭露（在方法或致謝欄位），且明文禁止用 AI 生成/竄改研究資料與圖表；審稿人被禁止把未發表稿件上傳到 AI 工具。因為是出版社層級政策外推到本刊、非本刊獨有頁面確認，signal_quality 定為 2。 |
+| **Summary** | No AI use policy page specific to the European Journal of Philosophy was found (the text of the journal's Author Guidelines page, onlinelibrary.wiley.com/page/journal/14680378/homepage/forauthors.html, could not be read directly to confirm because of a paywall). This is extrapolated from the general AI guidelines that the publisher Wiley issued in October 2025: AI may not be listed as an author and authors are fully responsible for the content; AI may assist with language polishing, restructuring, exploring ideas, literature classification and search, coding and so on, but disclosure is required (in the methods or acknowledgements section), and using AI to generate or tamper with research data and figures is expressly forbidden; referees are prohibited from uploading unpublished manuscripts to AI tools. Because this is publisher-level policy extrapolated to this journal, not confirmed on a page of the journal's own, signal_quality is set to 2. |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。屬 Wiley 人文社科標準 Green OA 政策：作者可隨時張貼投稿版（submitted version，需完整引註期刊文章）；已接受版（accepted version）可在正式上線後 24 個月禁運期滿後自存；出版社版型 PDF（Version of Record）僅限私人研究群組分享，除非文章為 Open Access。另提供 Gold OA 選項，APC 約 3,400 美元。
+> AI-research note (not broken down per-stage): Allowed. It follows Wiley's standard Green OA policy for humanities and social sciences: authors may post the submitted version at any time (full citation of the journal article required); the accepted version may be self-archived after a 24-month embargo from formal online publication; the publisher's typeset PDF (Version of Record) may be shared only within private research groups, unless the article is Open Access. A Gold OA option is also offered, with an APC of about US$3,400.
 > Source: https://authorservices.wiley.com/author-resources/Journal-Authors/licensing-open-access/open-access/self-archiving.html
 
 | Stage | Allowed? | Notes |
@@ -137,7 +137,7 @@
 | Free Will and Agency | 181 |
 | Philosophy, Ethics, and Existentialism | 157 |
 | Phenomenology and Existential Philosophy | 139 |
-| Philosophy, Science, and History | 118 |
+| Logic and Philosophy of Science | 118 |
 | Seventeenth-Century Political and Philosophical Thought | 114 |
 | War, Ethics, and Justification | 109 |
 
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 持續發表橫跨分析與歐陸哲學傳統的原創論文與書評，2024-2026 近期主題實例包含：Kant/Heidegger 詮釋與現象學（如 2025 年 Neumann 對 Lambeth《Heidegger's Interpretation of Kant》之書評, ejop.13044）、道德責任與能動性議題（如 Anneli Jefferson〈Blaming the Dead〉, ejop.12947）。設有 Kant 主題 Virtual Issue，顯示對康德研究的持續編輯興趣。未查得 2024-2026 現行特刊 CFP（搜尋 Wiley 刊物頁與一般搜尋皆無命中）。
+**Current positioning (what the journal accepts now):** Continues to publish original articles and book reviews across the analytic and continental philosophy traditions; examples of recent topics in 2024-2026 include: Kant/Heidegger interpretation and phenomenology (e.g. Neumann's 2025 review of Lambeth's Heidegger's Interpretation of Kant, ejop.13044), and questions of moral responsibility and agency (e.g. Anneli Jefferson, Blaming the Dead, ejop.12947). It has a Virtual Issue on Kant, showing continuing editorial interest in Kant studies. No current special issue CFP for 2024-2026 was found (searches of the Wiley journal page and general searches returned no hits).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 分析哲學論證式論文, 歐陸哲學／現象學詮釋文本（Kant、Heidegger 等）, 跨傳統（分析-歐陸）比較與橋接研究, 書評（book reviews）
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** Argument-based papers in analytic philosophy, interpretive texts in continental philosophy / phenomenology (Kant, Heidegger etc.), comparative and bridging research across traditions (analytic-continental), book reviews
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 未查得本刊獨有的強制框架要求（如「須明示橋接分析/歐陸傳統」的正式規定），僅能從其創刊宗旨（由 Mark Sacks 於 1993 年創立，宗旨為溝通分析與歐陸哲學）與近期文章推論編輯偏好接受能與兩傳統對話的稿件；此為推論而非明文規定，故未列為確定 framing_required。
+- **Framing requirement noted by AI research:** No mandatory framing requirement specific to this journal was found (such as a formal rule that a bridge between the analytic and continental traditions must be shown explicitly); it can only be inferred, from its founding aim (founded by Mark Sacks in 1993 to connect analytic and European philosophy) and recent articles, that editors prefer to accept manuscripts that can speak to both traditions; this is an inference rather than an explicit rule, so it is not listed as a confirmed framing_required.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -180,7 +180,7 @@
 
 ### Reviewer Pool Characteristics
 
-唯一具體、可歸因的第一手描述來自 Daily Nous（2024）讀者投書：一名投稿人稱曾連續三次收到『內容完全相同』的 desk reject 信件，因而懷疑編輯未實際閱讀稿件；同一篇文中該投稿人將此與另一期刊（European Journal of Political Theory）的正面經驗對比，後者『編輯認真看待稿件』。此僅為單一投書意見，非大量樣本，不宜推廣為期刊整體審稿人文化的定論。
+The only specific, attributable first-hand account comes from a reader letter on Daily Nous (2024): a submitter said they had received desk reject letters with exactly the same content three times in a row, and therefore suspected the editors had not actually read the manuscripts; in the same piece the submitter contrasts this with a positive experience at another journal (European Journal of Political Theory), where the editors took the manuscript seriously. This is only one letter's opinion, not a large sample, and should not be generalised into a conclusion about the journal's overall referee culture.
 
 ### Sensitive Topics
 
@@ -250,3 +250,4 @@
 |------|--------|----|
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

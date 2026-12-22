@@ -39,9 +39,9 @@
 | **h-index** | 225 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.61 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 官網聲稱 2024 年接受率約 26%（非一手 SciRev 或論壇資料，來自搜尋引擎摘要引述期刊官網數字，未能直接核實原始頁面，因 Wiley 頁面回傳 402/403）。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The official website claims an acceptance rate of about 26% in 2024 (not first-hand SciRev or forum data; taken from a search engine summary quoting the figure on the journal website, and the original page could not be verified directly because the Wiley page returned 402/403). | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [40/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [40/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -68,7 +68,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | Double-anonymous (blind) peer review — JABA 要求作者匿名化稿件並另附作者資訊頁；搜尋摘要提及部分討論指出多數投稿仍以雙盲為預設，但未能直接讀取官方頁面原文確認細節（頁面回傳 402）。 |
+| **Type** | Double-anonymous (blind) peer review — JABA requires authors to anonymise the manuscript and attach a separate author information page; search summaries mention some discussion indicating that most submissions still default to double-blind, but the official page text could not be read directly to confirm the details (the page returned 402). |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 無法直接抓取 JABA 專屬作者頁面（回傳 402 Payment Required）與 Wiley AI guidelines 頁面（403 Forbidden），以下為透過搜尋摘要交叉確認、但未經一手頁面核實的 Wiley 出版社通用政策，JABA 頁面搜尋摘要顯示採用相同框架：AI 不得列為作者、不對研究負責；若使用 GenAI 工具產生手稿內容須在 Methods 或 Acknowledgements 揭露；純文法/拼字編輯類 AI 工具免揭露；禁止用 GenAI 生成或竄改原始研究數據/圖表；審稿人僅能用 GenAI 潤飾報告用詞且須向編輯揭露、不得上傳未發表手稿全文至公開 AI 工具。此為 Wiley 出版社層級政策，未找到 JABA 期刊自訂的加嚴或放寬版本，故標記為 conditional（揭露即可用，非全面禁止，也非完全放任）。leniency 2 分是因為明確禁止用 AI 生成研究數據/結果，且要求揭露，屬中低度寬容。 |
+| **Summary** | JABA's specific author page (returned 402 Payment Required) and Wiley's AI guidelines page (403 Forbidden) could not be fetched directly; what follows is Wiley's general publisher policy, cross-checked through search summaries but not verified on a first-hand page, and the search summary of the JABA page shows it adopts the same framework: AI may not be listed as an author and is not responsible for the research; if GenAI tools are used to produce manuscript content, it must be disclosed in Methods or Acknowledgements; AI tools for pure grammar/spelling editing need no disclosure; using GenAI to generate or alter original research data/figures is prohibited; reviewers may only use GenAI to polish report wording and must disclose this to the editor, and may not upload the full unpublished manuscript to public AI tools. This is a Wiley publisher-level policy; no tightened or relaxed version set by JABA itself was found, so it is marked conditional (usable with disclosure, neither a total ban nor completely unrestricted). The leniency score of 2 is because generating research data/results with AI is explicitly prohibited and disclosure is required, which is medium-low leniency. |
 | **Source URL** | https://www.wiley.com/en-us/publish/article/ai-guidelines/ (403 on direct fetch, corroborated via WebSearch summaries) and https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html (JABA author guidelines page, 402 on direct fetch) |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（依 Wiley 出版社通用政策）：作者可在提交前將稿件放在非營利性 preprint 伺服器，投稿不需先移除；已提交版本（preprint）可隨時自我典藏，接受版本（accepted, peer-reviewed）需等待禁運期（STM 期刊標準為 12 個月）。此為 Wiley 出版社層級政策，未確認 JABA 是否有期刊專屬例外。
+> AI-research note (not broken down per-stage): Allowed (under Wiley's general publisher policy): authors may place the manuscript on a non-profit preprint server before submission and need not remove it to submit; the submitted version (preprint) may be self-archived at any time, while the accepted version (accepted, peer-reviewed) must wait for an embargo period (12 months as standard for STM journals). This is a Wiley publisher-level policy; whether JABA has a journal-specific exception was not confirmed.
 > Source: https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html ; https://authors.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** JABA 是應用行為分析(ABA)領域旗艦期刊，發表以實驗分析為基礎、展現介入與行為改變之間功能關係(experimental control)的原創實證研究。近年常見主題涵蓋：行為障礙的功能分析(functional analysis)、教室教學介入、自閉症幼兒早期密集行為介入(EIBI)、物質使用之後效管理(contingency management)、兒童餵食治療(pediatric feeding therapy)。官網公布之 2024 年整體接受率約 26%。
+**Current positioning (what the journal accepts now):** JABA is the flagship journal of applied behaviour analysis (ABA), publishing original empirical research that is based on experimental analysis and demonstrates a functional relation (experimental control) between intervention and behaviour change. Common topics in recent years include: functional analysis of behaviour disorders (functional analysis), classroom teaching interventions, early intensive behavioural intervention (EIBI) for young autistic children, contingency management for substance use (contingency management), and pediatric feeding therapy. The overall acceptance rate for 2024 published on the official website is about 26%.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** single-case experimental design / 單一受試實驗設計, functional analysis / 功能分析, original experiments and replications / 原創實驗與重複驗證研究, discussion and review articles relevant to therapeutic behavior change / 與治療性行為改變相關之討論與回顧文章
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** single-case experimental design, functional analysis, original experiments and replications, discussion and review articles relevant to therapeutic behavior change
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 強調『analytic dimension』——手稿須展示介入與行為變化之間清楚的功能性關係與實驗控制，非純敘述性或相關性研究。
+- **Framing requirement noted by AI research:** Emphasises the 'analytic dimension': manuscripts must show a clear functional relation and experimental control between intervention and behaviour change, not purely narrative or correlational research.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -262,3 +262,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

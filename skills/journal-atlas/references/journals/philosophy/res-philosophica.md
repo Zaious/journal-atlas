@@ -39,9 +39,9 @@
 | **h-index** | 34 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.80 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 官方 2022 年度統計（resphilosophica.org/statistics）：全年收稿 117 篇（未邀稿 105 篇＋邀稿 12 篇）；未邀稿錄取率 11%（105 篇中 12 篇獲刊）；年度總錄取 24 篇。性別細項：女性投稿 10/105（10%），女性錄取率 10%；男性投稿 98/105（93%），男性錄取率 11%。 | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | 主刊未單獨列出 desk-reject 百分比，僅知『含 desk reject 在內，所有未邀稿論文從投稿到初步決定的平均時間為 44 天』；姊妹欄目 Res Phil Shorts 另有數據：34 件投稿中 23 件遭 desk reject（約 68%），11 件送外審（此數字屬 Shorts 欄目，非主刊論文，不可混用） | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [336/795] (哲学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Acceptance Rate** | Official 2022 annual statistics (resphilosophica.org/statistics): 117 manuscripts received in the year (105 unsolicited + 12 invited); unsolicited acceptance rate 11% (12 of 105 published); total acceptances for the year 24. Gender breakdown: submissions from women 10/105 (10%), acceptance rate for women 10%; submissions from men 98/105 (93%), acceptance rate for men 11%. | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | The main journal does not list a separate desk-reject percentage; it is only known that the average time from submission to initial decision for all unsolicited papers, desk rejects included, is 44 days; the sister section Res Phil Shorts has other data: of 34 submissions, 23 were desk rejected (about 68%) and 11 sent for external review (these figures belong to the Shorts section, not main journal papers, and must not be mixed) | AI research |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [336/795] (Philosophy); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | The journal aims to make an initial decision on all unsolicited submissions within eight weeks ([source](https://www.slu.edu/arts-and-sciences/philosophy/research/res-philosophica.php), read 2026-12-18) | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 官方公告目標：初步決定 8 週內完成；desk reject 決定 3 週內；外審報告 4 週內；修改稿覆審 2 週內；2022 年實際平均（含 desk reject）為 44 天（約 6.3 週），與官方目標相符 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: Officially announced targets: initial decision within 8 weeks; desk reject decision within 3 weeks; external referee reports within 4 weeks; re-review of revised manuscripts within 2 weeks; the actual 2022 average (including desk rejects) was 44 days (about 6.3 weeks), consistent with the official targets | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | 查無 Res Philosophica 官網（resphilosophica.org / pdcnet.org）或母機構 Philosophy Documentation Center 公開的 AI 使用政策頁面；投稿須知（instructions、what-to-expect、styled 三頁均已查）皆未提及生成式 AI 條款。 |
+| **Summary** | No public AI use policy page was found on the Res Philosophica official site (resphilosophica.org / pdcnet.org) or from the parent body Philosophy Documentation Center; the submission notes (the instructions, what-to-expect and styled pages were all checked) do not mention any generative AI clause. |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 主刊未明文規範 preprint 政策（instructions 頁未提及）；但姊妹欄目 Res Phil Shorts 明文規定 PhilPapers 或任何管道的 preprint 一律不受理（已公開發表過的一律不合格）
+> AI-research note (not broken down per-stage): The main journal has no explicit preprint policy (not mentioned on the instructions page); but the sister section Res Phil Shorts explicitly states that preprints on PhilPapers or through any channel are not accepted (anything already publicly released is ineligible)
 > Source: https://resphilosophica.org/submissions/styled/
 
 | Stage | Allowed? | Notes |
@@ -134,7 +134,7 @@
 | Philosophy and Theoretical Science | 94 |
 | Philosophical Ethics and Theory | 69 |
 | Theology and Philosophy of Evil | 63 |
-| Philosophy and History of Science | 43 |
+| Philosophy of Biology and Scientific Explanation | 43 |
 | Political Philosophy and Ethics | 40 |
 | Psychology of Moral and Emotional Judgment | 39 |
 | Free Will and Agency | 28 |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 國際性季刊，收稿範圍為「所有哲學領域，歷史與當代議題皆可」，走多元方法論路線（pluralistic, wide range of perspectives），無特定學派限定
+**Current positioning (what the journal accepts now):** An international quarterly whose scope is all areas of philosophy, historical and contemporary topics alike, taking a pluralistic methodological line (pluralistic, wide range of perspectives), not restricted to any particular school
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 歷史哲學研究 (historical), 當代主題哲學研究 (topical), 跨學派/多元方法論分析哲學與歐陸哲學均見容
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** historical research in philosophy, topical philosophical research, both analytic philosophy across schools/with diverse methods and continental philosophy are accepted
 
 ---
 
@@ -245,3 +245,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, open access model, APC, time to first decision), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |

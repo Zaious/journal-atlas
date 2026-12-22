@@ -129,29 +129,29 @@
 
 ## Subject Density
 
-> There is no OpenAlex scaffold for this entry. The table below counts keyword themes in Crossref title-plus-abstract text (regexes G11 to G22 in AI-Research Notes), not OpenAlex topics; one record can carry several themes.
+> There is no OpenAlex scaffold for this entry. The table below counts keyword themes in Crossref title-plus-abstract text (search patterns in AI-Research Notes), not OpenAlex topics; one record can carry several themes.
 
 ### Top Topics (last 5 years)
 
 | Topic | Article Count |
 |-------|--------------|
-| Players or player experience (G19) | 133 |
-| Design, designers or mechanics (G20) | 95 |
-| Politics, ideology, labour (G14) | 56 |
-| History, archives, preservation, nostalgia (G22) | 56 |
-| Gender, women, sexuality (G11) | 41 |
-| Learning, education, gamification (G17) | 38 |
-| Violence, toxicity, harassment, extremism (G13) | 29 |
-| Esports and streaming (G16) | 21 |
+| Players or player experience | 133 |
+| Design, designers or mechanics | 95 |
+| Politics, ideology, labour | 56 |
+| History, archives, preservation, nostalgia | 56 |
+| Gender, women, sexuality | 41 |
+| Learning, education, gamification | 38 |
+| Violence, toxicity, harassment, extremism | 29 |
+| Esports and streaming | 21 |
 
 ### Orientation
 
-> Counts below are word-boundary regex matches (case-insensitive) over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23: 323 journal-article records, 319 with an abstract (98.8%). Denominator for shares: 319. Regexes are G1 to G22 in AI-Research Notes. Retrieved 2026-11-23.
+> Counts below are word-boundary regex matches (case-insensitive) over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23: 323 journal-article records, 319 with an abstract (98.8%). Denominator for shares: 319. The search patterns are in AI-Research Notes. Retrieved 2026-11-23.
 
 | Dimension | Assessment |
 |-----------|------------|
-| **Empirical vs. Theoretical** | Both appear: quantitative, survey or statistical wording 26 of 319 (8.2%, G1); interview or qualitative wording 63 (19.7%, G3); theoretical, conceptual or philosophical wording 63 (19.7%, G6). The scope text names "socio-cultural, political, and economic dimensions of gaming" and "theoretical and empirical research" (home page copy 2026-10-16, https://web.archive.org/web/20261016153334id_/https://journals.sagepub.com/home/gac ) |
-| **Quantitative vs. Qualitative** | Qualitative wording is more frequent than quantitative: G3 63 (19.7%) against G1 26 (8.2%) and experiment or user-study wording G2 9 (2.8%); mixed methods G7 3 (0.9%) |
+| **Empirical vs. Theoretical** | Both appear: quantitative, survey or statistical wording 26 of 319 (8.2%); interview or qualitative wording 63 (19.7%); theoretical, conceptual or philosophical wording 63 (19.7%). The scope text names "socio-cultural, political, and economic dimensions of gaming" and "theoretical and empirical research" (home page copy 2026-10-16, https://web.archive.org/web/20261016153334id_/https://journals.sagepub.com/home/gac ) |
+| **Quantitative vs. Qualitative** | Qualitative wording is more frequent than quantitative: interview or qualitative wording 63 (19.7%) against quantitative or survey wording 26 (8.2%) and experiment or user-study wording 9 (2.8%); mixed methods 3 (0.9%) |
 | **Cross-disciplinary openness** | The instructions name Communication, Anthropology, Computer Science, English, Sociology, Media Studies, Cinema/Television Studies, Education, Art History and Visual Arts (instructions copy). SciRev lists the journal under Anthropology, Communication, Cultural studies and Humanities (https://scirev.org/journal/games-and-culture/) |
 
 ---
@@ -166,32 +166,32 @@
 |-----------|------------|
 | **Cross-cultural friendliness** | Author countries were not counted: Crossref records carry no country field and OpenAlex was not used. The scope text calls the journal "an international journal" (home page copy 2026-10-16, https://web.archive.org/web/20261016153334id_/https://journals.sagepub.com/home/gac ); board geography below |
 | **Editorial-board geography** | Live board read in a real browser 2026-11-23 (https://journals.sagepub.com/editorial-board/GAC ): 83 distinct people; USA 48, UK 12, Denmark 4, Australia 3, China 3, Canada 2, Netherlands 2, Finland 1, Germany 1, Hong Kong 1, Italy 1, Malaysia 1, New Zealand 1, South Korea 1, one National Taiwan University entry with no country printed, one entry with no affiliation (sum 83). The older Wayback copy of 2023-01-14 had 78 entries with USA 46 and UK 11 |
-| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 14 of 319 abstract-records (4.4%, G12); no editorial statement on the topic was found on the pages read (https://web.archive.org/web/20250802191833id_/https://journals.sagepub.com/author-instructions/GAC ) |
-| **Diversity topic receptiveness** | Gender, women, feminist or queer wording 41 of 319 (12.9%, G11) and 22 record titles; race or ethnicity wording 14 (4.4%, G12); SAGE's diversity and inclusion pledge is linked from the instructions copy |
+| **Non-Western epistemology openness** | Indigenous, colonial or decolonial wording in 14 of 319 abstract-records (4.4%); no editorial statement on the topic was found on the pages read (https://web.archive.org/web/20250802191833id_/https://journals.sagepub.com/author-instructions/GAC ) |
+| **Diversity topic receptiveness** | Gender, women, feminist or queer wording 41 of 319 (12.9%) and 22 record titles; race or ethnicity wording 14 (4.4%); SAGE's diversity and inclusion pledge is linked from the instructions copy |
 | **Dominant theoretical tradition** | No single school. Most-cited records of the window in Crossref (citation counts as of 2026-11-23): Gamification in Education: Why, Where, When, and How? A Systematic Review (182; https://doi.org/10.1177/15554120231158625), Gamification is not Working: Why? (62; https://doi.org/10.1177/15554120241228125), a study of psychological mechanisms of toxic behaviour (52; https://doi.org/10.1177/15554120221115397), Families Playing Animal Crossing Together (50; https://doi.org/10.1177/15554120211056125), The Proteus Effect: Overview, Reflection, and Recommendations (40; https://doi.org/10.1177/15554120231202175), Right-Wing Extremism in Mainstream Games: A Review of the Literature (40; https://doi.org/10.1177/15554120231167214). The journal states no political position on the pages read |
 
 ### Framing Requirements
 
 - **Mandatory framing?** Scope rule: the journal "promotes innovative theoretical and empirical research about games and culture within interactive media" and invites "ground-breaking work in the field of game studies" (home page copy 2026-10-16, https://web.archive.org/web/20261016153334id_/https://journals.sagepub.com/home/gac ). The instructions say a manuscript outside scope "will not be reviewed" (instructions copy 2025-08-02, https://web.archive.org/web/20250802191833id_/https://journals.sagepub.com/author-instructions/GAC).
-- **What kind of engagement?** Interdisciplinary: the instructions list 10 named fields and invite "designers and developers" alongside academics (instructions copy); 133 of 319 abstract-records (41.7%) mention players or player experience (G19).
+- **What kind of engagement?** Interdisciplinary: the instructions list 10 named fields and invite "designers and developers" alongside academics (instructions copy); 133 of 319 abstract-records (41.7%) mention players or player experience.
 - **Article type and length**: articles up to 8000 words including references, abstract of at most 150 words (see Format).
 - **Special-issue framing seen**: special-issue proposals are invited; no current special-issue call was read (home page copy 2026-10-16).
 - **Consequences of ignoring it**: papers not conforming to the formatting guidelines "will be returned"; out-of-scope papers are not reviewed (instructions copy). SciRev n = 3 has no rejection entry (https://scirev.org/reviews/games-and-culture/).
 
 ### Methodological Preferences
 
-> Counts: regex matches over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23; 319 of 323 records have an abstract; shares use 319 as the denominator. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in abstracts, not how a reviewer would judge it. The schema's rows fit a humanities-social-science games journal only partly; added rows say so. Regexes are G1 to G10 in AI-Research Notes.
+> Counts: regex matches over title plus abstract of Crossref records dated 2021-11-23 to 2026-11-23; 319 of 323 records have an abstract; shares use 319 as the denominator. Scoring convention of this research pass (its own, not an external standard): share 0 = 0; under 1% = 1; 1-5% = 2; over 5% = 3; 4-5 only with a cited editorial statement or a clearly dominant count. Scores measure how often a method appears in abstracts, not how a reviewer would judge it. The schema's rows fit a humanities-social-science games journal only partly; added rows say so. The search patterns are in AI-Research Notes.
 
 | Method | Receptiveness (0-5) | Evidence |
 |--------|---------------------|----------|
-| Quantitative experimental | 3 | Quantitative, survey or statistical wording 26 of 319 (8.2%, G1); experiment, intervention or user-study wording 9 (2.8%, G2, which alone would score 2) |
-| Qualitative interviews | 3 | Interview, focus-group, thematic, grounded-theory or "qualitative" wording 63 (19.7%, G3) |
-| Autoethnography | 1 | 2 of 319 (0.6%, G5); no editorial statement |
-| Theoretical / Conceptual | 3 | Theoretical, conceptual, philosophical or ontological wording 63 (19.7%, G6); the home page copy names "theoretical and empirical research" |
-| Mixed methods | 1 | 3 of 319 (0.9%, G7) |
-| Meta-analysis | 3 | Review, scoping or meta-analysis wording 18 (5.6%, G8); 13 record titles contain one of the terms |
-| Ethnography (added row) | 2 | Ethnography, participant observation or fieldwork wording 12 (3.8%, G4) |
-| Textual, discourse and content analysis (added row) | 3 | Close reading, textual, discourse, content or rhetorical analysis wording 31 (9.7%, G9) |
+| Quantitative experimental | 3 | Quantitative, survey or statistical wording 26 of 319 (8.2%); experiment, intervention or user-study wording 9 (2.8%, which alone would score 2) |
+| Qualitative interviews | 3 | Interview, focus-group, thematic, grounded-theory or "qualitative" wording 63 (19.7%) |
+| Autoethnography | 1 | 2 of 319 (0.6%); no editorial statement |
+| Theoretical / Conceptual | 3 | Theoretical, conceptual, philosophical or ontological wording 63 (19.7%); the home page copy names "theoretical and empirical research" |
+| Mixed methods | 1 | 3 of 319 (0.9%) |
+| Meta-analysis | 3 | Review, scoping or meta-analysis wording 18 (5.6%); 13 record titles contain one of the terms |
+| Ethnography (added row) | 2 | Ethnography, participant observation or fieldwork wording 12 (3.8%) |
+| Textual, discourse and content analysis (added row) | 3 | Close reading, textual, discourse, content or rhetorical analysis wording 31 (9.7%) |
 
 ### Voice & Style
 
@@ -213,7 +213,7 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | **Reviewer list size** | Blank. No public reviewer list was found on the pages read | https://web.archive.org/web/20250802191833id_/https://journals.sagepub.com/author-instructions/GAC |
 | **Review model** | Double-anonymised; two independent reviews required for Revise or Accept (instructions copy 2025-08-02) | https://web.archive.org/web/20250802191833id_/https://journals.sagepub.com/author-instructions/GAC |
 | **Reviewer competence variance** | Blank as a judgement. Self-reported SciRev, n = 3: quality of review reports 3.7 of 5, difficulty of reviewer comments 3.7 of 5, 2.0 reports per manuscript, overall rating 4.3 of 5 | https://scirev.org/journal/games-and-culture/ |
-| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 63 of 319 abstract-records (G3), so qualitative work is common here, which cannot show how reviewers treat it | Crossref counts, see Methodological Preferences |
+| **Quantitative mindset bias on qualitative work?** | Blank. No source on reviewer attitudes; qualitative wording appears in 63 of 319 abstract-records, so qualitative work is common here, which cannot show how reviewers treat it | Crossref counts, see Methodological Preferences |
 | **Discourse community signals (editorial board)** | Live board, 83 distinct people by last printed country: USA 48, UK 12 (one Berkeley entry is printed as "UK"), Denmark 4, Australia 3, China 3, Canada 2, Netherlands 2, Finland 1, Germany 1, Hong Kong 1, Italy 1, Malaysia 1, New Zealand 1, South Korea 1, one National Taiwan University entry with no country printed, one entry with no affiliation printed (48+12+4+3+3+2+2+1+1+1+1+1+1+1+1+1 = 83) | https://journals.sagepub.com/editorial-board/GAC |
 
 ### Sensitive Topics
@@ -222,13 +222,13 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 
 | Topic Category | Receptiveness | Evidence |
 |----------------|---------------|----------|
-| Gender, sexuality and harassment | Regularly published | G11 41 of 319 (12.9%); 22 record titles; window records include a toxic-behaviour study (52 citations, https://doi.org/10.1177/15554120221115397) and a study of gender and competence in gaming (31 citations, https://doi.org/10.1177/15554120221077730) |
-| Race, ethnicity and colonialism | Present | G12 14 (4.4%) |
-| Violence, toxicity and extremism | Regularly published | G13 29 (9.1%); 15 titles; https://doi.org/10.1177/15554120231167214 (review on right-wing extremism in games, 40 citations) |
-| Politics, ideology and labour | Regularly published | G14 56 (17.6%) |
-| Gambling, loot boxes and monetisation | Rare | G15 4 (1.3%) |
-| Addiction, well-being and mental health | Present | G18 13 (4.1%) |
-| Esports and streaming | Present | G16 21 (6.6%); 17 titles |
+| Gender, sexuality and harassment | Regularly published | 41 of 319 (12.9%); 22 record titles; window records include a toxic-behaviour study (52 citations, https://doi.org/10.1177/15554120221115397) and a study of gender and competence in gaming (31 citations, https://doi.org/10.1177/15554120221077730) |
+| Race, ethnicity and colonialism | Present | 14 (4.4%) |
+| Violence, toxicity and extremism | Regularly published | 29 (9.1%); 15 titles; https://doi.org/10.1177/15554120231167214 (review on right-wing extremism in games, 40 citations) |
+| Politics, ideology and labour | Regularly published | 56 (17.6%) |
+| Gambling, loot boxes and monetisation | Rare | 4 (1.3%) |
+| Addiction, well-being and mental health | Present | 13 (4.1%) |
+| Esports and streaming | Present | 21 (6.6%); 17 titles |
 
 ### Practical Concerns
 
@@ -338,3 +338,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-11-24 | Corrections after independent verification (third SciRev review and review-round average added; Book Review Editor and board-count provenance; under-review preprint wording) | @Zaious |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 5 supported and 1 partial of 6 sampled pairs; the board and SciRev rows corrected afterwards, board figures read in a real browser; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: internal codes of the search patterns removed. | @Zaious (AI-assisted) |

@@ -41,7 +41,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | 57% (Taylor & Francis journal page) ([source](https://www.tandfonline.com/journals/ripa20/about-this-journal), read 2026-12-18) | 2026-12-18 |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [162/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [162/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 此為 Taylor & Francis 出版社層級的通用 AI 政策（未見期刊專屬 AI 條款）。允許使用生成式 AI 於語言潤色、構思發想、非母語表達協助；禁止用於生成未經查核的內容（如摘要）、生成/竄改研究數據或圖像；要求揭露(disclosure)：工具名稱、版本、使用方式與原因，需寫在 Methods 或 Acknowledgements。編輯保留是否接受揭露內容的裁量權，故列為 conditional gate（非單純允許、非全面禁止，需揭露＋編輯裁量）。期刊自身 submissions 頁（theijp.org/submissions）僅提到 AI 用於出版流程中的圖像描述(image description)產製，並未針對作者用 AI 寫作訂立期刊專屬規則，故信號品質偏低（2 = 出版社政策層級，非期刊專屬）。 |
+| **Summary** | This is the Taylor & Francis publisher-level generic AI policy (no journal-specific AI clause seen). Generative AI is allowed for language polishing, idea generation and help with expression for non-native speakers; it is prohibited for generating unverified content (such as abstracts) and for generating/altering research data or images; disclosure is required: tool name, version, how and why it was used, to be written in Methods or Acknowledgements. Editors keep discretion over whether to accept what is disclosed, so it is listed as a conditional gate (not simply allowed, not a total ban; disclosure + editorial discretion needed). The journal's own submissions page (theijp.org/submissions) only mentions AI in the production of image descriptions in the publishing process, and sets no journal-specific rule on authors' use of AI in writing, so signal quality is on the low side (2 = publisher policy level, not journal-specific). |
 | **Source URL** | https://taylorandfrancis.com/our-policies/ai-policy/ |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許但有警語：期刊明確指出投稿前若已放上 preprint server，審稿過程中「匿名性無法保證(anonymity cannot be guaranteed)」，因為採雙盲審稿。詳細規則另見 Taylor & Francis Author Services 的 preprints 政策頁。
+> AI-research note (not broken down per-stage): Allowed but with a caveat: the journal states clearly that if the manuscript was already on a preprint server before submission, "anonymity cannot be guaranteed" during review, because review is double-blind. See the preprints policy page of Taylor & Francis Author Services for detailed rules.
 > Source: https://www.theijp.org/submissions/
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2025年, Vol.106)已發表文章包含：跨性別身份與精神分析菁英主義／拒絕科學的批判性論文（Vol.106 No.1）、Thomas H. Ogden 談「與每位病人重新發明精神分析」的理論/臨床技術文章（Vol.106 No.3）。顯示期刊持續刊登臨床技術反思、當代社會議題（如性別）與精神分析理論交叉的稿件，符合其自述範疇。
+**Current positioning (what the journal accepts now):** Recently (2025, Vol.106) published articles include: a critical paper on transgender identity and psychoanalytic elitism/science denial (Vol.106 No.1), and Thomas H. Ogden's theoretical/clinical technique article on "reinventing psychoanalysis with each patient" (Vol.106 No.3). This shows the journal continues to publish manuscripts on reflections on clinical technique and on the intersection of contemporary social issues (such as gender) with psychoanalytic theory, consistent with its self-described scope.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 精神分析理論與技術論文 (psychoanalytic theory and technique), 精神分析史 (history), 臨床溝通/案例材料 (clinical communications, case material), 實證研究 (research), 教育議題 (educational issues), 心理治療 (psychotherapy), 跨學科研究 (interdisciplinary studies), 兒童與成人精神分析 (child and adult psychoanalysis), 社群應用 (community applications), 文獻回顧 (literature reviews)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** psychoanalytic theory and technique, psychoanalytic history, clinical communications, case material, research, educational issues, psychotherapy, interdisciplinary studies, child and adult psychoanalysis, community applications, literature reviews
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 期刊自我定位為『唯一真正國際性的精神分析期刊』，強調跨語言(英/西/義/德/法/葡)投稿與審稿，接受稿件需以精神分析理論或臨床架構為核心論述，而非泛心理學或神經科學角度。字數要求 6000–10000 字。
+- **Framing requirement noted by AI research:** The journal positions itself as "the only truly international psychoanalytic journal", stresses multilingual (English/Spanish/Italian/German/French/Portuguese) submission and review, and accepted manuscripts must centre their argument on psychoanalytic theory or a clinical framework, not a general psychology or neuroscience angle. Length requirement 6000–10000 words.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -263,3 +263,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (word limit, abstract limit, open access model, APC (third-party), time to first decision, acceptance rate), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

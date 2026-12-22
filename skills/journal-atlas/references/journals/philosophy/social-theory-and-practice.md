@@ -39,8 +39,8 @@
 | **h-index** | 68 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 0.64 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 頁面顯示：過去一年共收到 140 篇投稿，刊出 40 篇，接受率 16%，立即拒稿（desk reject）率 5%；但尚無任何使用者在 SciRev 提交評論或審稿時長數據（頁面明載 'No reviews have yet been submitted for this journal'）。 | AI research (see Reviewer Pool Characteristics sources) |
-| **Desk Rejection Rate** | 5%（SciRev 統計，去年度立即拒稿率；無評論佐證細節） | AI research |
+| **Acceptance Rate** | The SciRev page shows: 140 submissions received in the past year, 40 published, acceptance rate 16%, immediate rejection (desk reject) rate 5%; but no user has yet submitted a review or review duration data on SciRev (the page states 'No reviews have yet been submitted for this journal'). | AI research (see Reviewer Pool Characteristics sources) |
+| **Desk Rejection Rate** | 5% (SciRev statistic, last year's immediate rejection rate; no reviews to support details) | AI research |
 | **Quality-tier facts (not JCR/SJR quartile)** | JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
@@ -88,7 +88,7 @@
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): SHERPA/RoMEO 標記為 green（作者可自我典藏 preprint/postprint），依 Wikipedia 條目所引用之分類；未能直接擷取 Sherpa/RoMEO 官方頁面本身（v2.sherpa.ac.uk 對自動化請求回傳 403）以核對確切版本與嵌入期限等細節。
+> AI-research note (not broken down per-stage): SHERPA/RoMEO marks it green (authors may self-archive preprint/postprint), per the classification cited in the Wikipedia entry; the official Sherpa/RoMEO page itself could not be retrieved directly (v2.sherpa.ac.uk returns 403 to automated requests) to check details such as the exact versions and embargo periods.
 > Source: https://en.wikipedia.org/wiki/Social_Theory_and_Practice
 
 | Stage | Allowed? | Notes |
@@ -151,7 +151,7 @@
 
 **Current positioning (what the journal accepts now):** *(pending)*
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 分析式哲學論證 (analytic philosophical argumentation), 對古典與當代社會哲學家的批判性研究 (critical/historical studies of social & political philosophers), 跨學科應用哲學：社會、政治、法律、經濟、教育、道德哲學議題
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** analytic philosophical argumentation, critical/historical studies of social & political philosophers past and present, cross-disciplinary applied philosophy: issues in social, political, legal, economic, educational and moral philosophy
 
 ---
 
@@ -245,3 +245,4 @@
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 1/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, word limit, abstract limit, open access model, review duration, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

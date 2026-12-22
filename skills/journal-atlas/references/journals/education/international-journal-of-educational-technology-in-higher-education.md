@@ -43,7 +43,7 @@
 | **CiteScore** | not stated (Scopus not read) | |
 | **Acceptance Rate** | The journal publishes no acceptance rate on the pages read. | 2026-11-23 |
 | **Desk Rejection Rate** | no percentage published; the journal reports a median of 5 days from submission to first decision (homepage, archive 2026-10-22: https://web.archive.org/web/20261022120532/https://link.springer.com/journal/41239) | archive 2026-10-22 |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [8/840] (教育学); JUFO (Finland): level 2; Norwegian Register: level 2; listed in DOAJ | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 1 [8/840] (Education); JUFO (Finland): level 2; Norwegian Register: level 2; listed in DOAJ | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -328,3 +328,4 @@
 | 2026-11-23 | Verifier corrections: Springer cookie redirect reworded (a cookie-aware client reads the live hub page; Format facts remain archive-based); Society/Association row split by source page (homepage lists only the UOC co-publisher and consortium; About page archive 2025-11-14 lists the five associated institutions) | AI-assisted (maintainer-directed) |
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 7 supported and 1 partial of 8 sampled pairs; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, works_count) | @bot |
+| 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |

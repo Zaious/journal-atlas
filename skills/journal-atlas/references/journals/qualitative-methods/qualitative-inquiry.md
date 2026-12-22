@@ -234,7 +234,7 @@ Counts are title-or-abstract keyword matches over the 633 journal articles with 
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** 此為 Sage 出版社通用 AI 政策（非 Qualitative Inquiry 專屬頁面，未找到該刊獨立 AI 政策頁）。不需事前許可；區分 assistive AI（潤飾語言/文法，免揭露）與 generative AI（產生內容影響方法論、分析、結果或結論，須在投稿時揭露供編輯評估，並在正文引用+列入參考文獻）。允許的 generative 用途包括文獻回顧輔助、材料翻譯、程式碼生成、資料視覺化、示意圖、程式除錯、參考文獻整理，但作者須核實準確性、以原始來源為主要引用對象、AI 不得列名作者。未揭露的不當使用可能依 COPE 指引觸發調查甚至撤稿。
 
@@ -338,3 +338,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none was re
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (works_count) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |

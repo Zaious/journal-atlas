@@ -260,7 +260,7 @@ Counts of Crossref titles mentioning each topic among 2,097 records, 2021-2026 (
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **3/5**.
 
 **AI-research finding (policy):** 此為 Elsevier 出版社通用政策，非 CHB 期刊專屬頁面（guide-for-authors 頁被 403 擋下，無法確認是否有加碼條款）。核心事實：AI/AI輔助工具可用於文獻整理、內容組織、語言潤飾，但「實質性」使用須揭露（純文法/拼字檢查免揭露）；禁止將AI列為作者；AI不得用於生成或修改圖片（研究方法本身涉及AI者除外）；作者對內容正確性負全責。因為是允許＋揭露義務的中間態，非全禁也非完全開放，故 leniency 定為 3。(2026-11-23: the guide for authors was read via an archive snapshot and does contain a journal-page AI section, limiting writing-process use to readability and language.)
 
@@ -376,3 +376,4 @@ Plain supplementary block; the Estimated warning above is unchanged. Overall `si
 | 2026-11-23 | Promoted to Tier 1 under the written rule: tier1_gate passes; independent spot-check 8 of 8 sampled pairs supported; banner removed; no first-hand human reports | AI-assisted (maintainer-authorised, not human-verified) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
 | 2026-12-16 | Refreshed metrics from OpenAlex (i10_index) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |

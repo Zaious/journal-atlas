@@ -39,9 +39,9 @@
 | **h-index** | 143 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 3.18 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | 中文彙整站(學術之家/佩普學術等,非一手貼文)提及接受率約14%，但無法追溯至一手可查證來源，可信度低，僅供參考不採為定論。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | Chinese compilation sites (学术之家/佩普学术 etc., not first-hand posts) mention an acceptance rate of about 14%, but it cannot be traced to a first-hand verifiable source, has low credibility, and is for reference only, not adopted as conclusive. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [243/1437] (工程技术); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [243/1437] (Engineering & Technology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(n=2, 一手作者回報): 首輪決定平均5.1個月，總處理時間平均6.1個月，平均審稿輪次1.5輪。中文彙整站 LetPub/學術之家(非一手論壇貼文，為站方彙整 Elsevier 官方統計): 平均約3.0個月(≈26.5週)；另一彙整數字為投稿至初審決定約4.5週、至第一次決定約8週。兩組數字（SciRev一手 vs 中文彙整站二手）落差大，均予保留並列出來源類型。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 6.1 months in total (SciRev, n=2). Detail: SciRev (n=2, first-hand author reports): first-round decision averages 5.1 months, total handling time averages 6.1 months, average 1.5 review rounds. Chinese compilation sites LetPub/学术之家 (not first-hand forum posts; the sites' compilation of Elsevier official statistics): average about 3.0 months (≈26.5 weeks); another compiled figure is about 4.5 weeks from submission to initial review decision and about 8 weeks to first decision. The two sets of figures (SciRev first-hand vs Chinese compilation sites second-hand) differ widely; both are kept, with source types listed. | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 2 |
-| **Summary** | 此為 Elsevier 出版社通用政策（非本刊獨有頁面）：文字寫作階段可用生成式 AI／AI輔助工具，但僅限於改善語言與可讀性，投稿時須在單獨聲明中揭露使用情況，AI不可取代作者的批判性思考與最終責任。圖片/圖表/圖形摘要一律禁止使用生成式AI（ScienceDirect 該刊 Guide for Authors 頁面提及此點，但 WebFetch 因403無法直接讀取原頁，此點轉引自 WebSearch 摘要）。審稿人不得使用生成式AI協助審稿（Elsevier審稿政策頁）。未找到本刊特有的、比出版社通則更嚴或更寬的加註政策。 |
+| **Summary** | This is Elsevier's generic publisher policy (not a page unique to this journal): at the writing stage generative AI / AI-assisted tools may be used, but only to improve language and readability; use must be disclosed in a separate statement at submission, and AI cannot replace the authors' critical thinking and final responsibility. Generative AI is prohibited altogether for images/figures/graphical abstracts (the journal's Guide for Authors page on ScienceDirect mentions this point, but WebFetch could not read the original page directly because of a 403; this point is relayed from a WebSearch summary). Reviewers may not use generative AI to assist review (Elsevier review policy page). No additional policy specific to this journal that is stricter or looser than the publisher's general rules was found. |
 | **Source URL** | https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許（Elsevier通用政策）：作者可隨時將手稿放上 preprint server（如 SSRN — Elsevier自家平台、或 arXiv/RePEc），不算重複發表；Accepted Manuscript 可立即存入機構典藏庫供內部使用。未查到本刊為 double-anonymized 審稿或有特殊例外政策的證據，故推定適用通則，但未見本刊頁面逐字確認。
+> AI-research note (not broken down per-stage): Allowed (Elsevier generic policy): authors may at any time put the manuscript on a preprint server (e.g. SSRN, Elsevier's own platform, or arXiv/RePEc), which does not count as duplicate publication; the Accepted Manuscript may be deposited immediately in an institutional repository for internal use. No evidence was found that this journal uses double-anonymized review or has a special exception policy, so the general rules are presumed to apply, but no verbatim confirmation on the journal page was seen.
 > Source: https://www.elsevier.com/about/policies-and-standards/sharing
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 近期(2024-2026)可見一個進行中的 Special Issue：「Enhancing Human-Computer Collaboration through Artificial Intelligence: Addressing Frontier Challenges with Interdisciplinary Solutions」，顯示編輯部目前積極徵求 AI×人因工程交叉主題稿件。另有 IEA Gender and Work TC 計畫在 IEA Congress 後於本刊出版「ergonomics, gender and social sustainability」主題特刊（來源為 IEA 官網,非本刊官方公告，需視為間接信號）。
+**Current positioning (what the journal accepts now):** Recently (2024-2026) there is visibly an ongoing Special Issue, "Enhancing Human-Computer Collaboration through Artificial Intelligence: Addressing Frontier Challenges with Interdisciplinary Solutions", showing that the editorial office is currently actively soliciting manuscripts where AI×ergonomics intersect. In addition, the IEA Gender and Work TC plans to publish a special issue on "ergonomics, gender and social sustainability" in this journal after the IEA Congress (source is the IEA official site, not an official announcement by this journal; should be treated as an indirect signal).
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 實證研究(empirical studies), 案例研究(case studies), 新方法論/程序(new methodologies and procedures), 理論進展(basic theoretical advances), 應用型研究(applications), 系統性文獻回顧(部分特刊/近期主題如AI×人因傾向歡迎)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** empirical studies, case studies, new methodologies and procedures, basic theoretical advances, applications, systematic literature reviews (tend to be welcomed in some special issues/recent topics such as AI×ergonomics)
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** AI/機器學習相關投稿宜明確扣連人因工程(human factors)脈絡與人本評估，而非純演算法/工程論文；符合期刊long-standing scope：human performance measurement, system/tool/equipment design, human productivity, human-technology interaction, safety.
+- **Framing requirement noted by AI research:** AI/machine-learning submissions should explicitly connect to a human factors context and human-centred evaluation, rather than being pure algorithm/engineering papers; this fits the journal's long-standing scope: human performance measurement, system/tool/equipment design, human productivity, human-technology interaction, safety.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-SciRev一手評論(僅1則具體文字回饋，n=2偏低)：作者抱怨審稿耗時過久，且認為審稿意見「narrow-minded」，對以pilot study/發展性研究為主、統計上未臻完美的稿件不夠寬容。此為單一負評，不足以推論整體審稿人文化，僅列為一手信號存證。
+First-hand SciRev review (only 1 piece of concrete written feedback, n=2 on the low side): the author complained that review took too long, found the review comments "narrow-minded", and felt they were not tolerant enough of manuscripts mainly based on pilot study/developmental research that are statistically imperfect. This is a single negative review, not enough to infer the overall reviewer culture; it is recorded only as a first-hand signal.
 
 ### Sensitive Topics
 
@@ -265,3 +265,4 @@ SciRev一手評論(僅1則具體文字回饋，n=2偏低)：作者抱怨審稿�
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

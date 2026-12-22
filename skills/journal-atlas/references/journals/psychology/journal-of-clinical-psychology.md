@@ -39,9 +39,9 @@
 | **h-index** | 233 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 2.13 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 唯一一則評論描述稿件在第三輪從 minor revision 被翻案為 rejection,原因是中途加入一位新審稿人且其意見與另兩位審稿人不合卻被編輯採用,作者對此流程一致性表達不滿,整體出版延宕約一年半。樣本數僅 1,不可外推為普遍現象。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The only SciRev review describes a manuscript overturned from minor revision to rejection in the third round, because a new reviewer was added midway whose opinion conflicted with the other two reviewers' yet was adopted by the editor; the author expressed dissatisfaction with the consistency of the process, and publication was delayed by about a year and a half overall. The sample size is only 1 and cannot be extrapolated as a general phenomenon. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [168/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [168/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | SciRev(僅 1 筆評論,2024稿件): 第一輪初審平均 2.9 個月(該筆最新一次約 12.7 週);全案到接受總處理時間 11.3 個月,平均歷經 3 輪審稿。LetPub/科研通(中文平台)頁面均未提供該刊具體審稿週期數據(僅為行銷性質頁面,無社群填報內容)。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | 11.3 months in total (one SciRev report). Detail: SciRev (only 1 review, a 2024 manuscript): first-round initial review averages 2.9 months (the most recent one about 12.7 weeks); total handling time for the whole case to acceptance 11.3 months, with 3 rounds of review on average. Neither the LetPub nor the 科研通 (Chinese platforms) page provides specific review cycle data for this journal (they are only marketing-type pages with no community-submitted content). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 無 JCLP 專屬 AI 政策頁面(投稿指南頁全文檢索 'generative'/'artificial intelligence' 均未命中期刊專屬條款,僅頁尾版權聲明提及 TDM/AI 訓練保留權利)。適用的是 Wiley 集團通用政策(Best Practice Guidelines on Research Integrity and Publishing Ethics,AIGC 章節):允許作者使用生成式 AI 輔助寫作,但(1)不得列為作者,(2)投稿時必須揭露使用情形(用途、是否影響論點、如何人工核實),(3)作者對內容正確性全責。屬於「有條件允許」而非全開放或禁止,故 leniency 標 3。因非期刊專屬確認頁,signal_quality 僅 2。 |
+| **Summary** | No JCLP-specific AI policy page (a full-text search of the author guidelines page for 'generative'/'artificial intelligence' hit no journal-specific clause; only the footer copyright statement mentions reserved rights for TDM/AI training). What applies is the Wiley group's general policy (Best Practice Guidelines on Research Integrity and Publishing Ethics, AIGC section): authors are allowed to use generative AI to assist writing, but (1) it may not be listed as an author, (2) use must be disclosed at submission (purpose, whether it affected the arguments, how it was manually verified), and (3) authors are fully responsible for the correctness of the content. This is "conditionally allowed" rather than fully open or prohibited, so leniency is marked 3. Because it is not confirmed on a journal-specific page, signal_quality is only 2. |
 | **Source URL** | https://authors.wiley.com/ethics-guidelines/index.html |
 
 ### Preprint Policy
@@ -261,3 +261,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

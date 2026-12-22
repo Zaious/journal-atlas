@@ -39,9 +39,9 @@
 | **h-index** | 170 | 2026-12-15 (OpenAlex) |
 | **2-Year Mean Citedness** | 1.73 | 2026-07-13 (OpenAlex, via spine) |
 | **CiteScore** | *(pending)* | |
-| **Acceptance Rate** | SciRev 頁面 accepts_last_year / immediate rejection 欄位皆顯示 n/a(樣本不足,無法計算)。 4筆 SciRev 評論中2筆最終拒稿、2筆中途撤稿(未獲決定),0筆已知接受案例出現在 SciRev 樣本中,但 AJustPeer 有1則描述最終成功發表(耗時1.5年)。樣本太小,不足以推論真實接受率。 | AI research (see Reviewer Pool Characteristics sources) |
+| **Acceptance Rate** | The accepts_last_year / immediate rejection fields on the SciRev page both show n/a (insufficient sample, cannot be calculated). Of 4 SciRev reviews, 2 ended in rejection and 2 were withdrawn midway (no decision received); 0 known acceptance cases appear in the SciRev sample, but 1 on AJustPeer describes eventual successful publication (took 1.5 years). The sample is too small to infer the true acceptance rate. | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [314/657] (心理学); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 3 [314/657] (Psychology); JUFO (Finland): level 1; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -49,7 +49,7 @@
 |-------|-------------|-------|
 | **Time to first decision** | *(pending)* | |
 | **Time to first review** | *(pending)* | |
-| **Time to acceptance (total)** | 跨來源差異極大,無法給單一可信數字。SciRev 4筆評論(2021-2026):第一輪 36.6週(~8.5個月,2023, N=1實際完成有決定); 另兩筆為投稿人中途撤稿(未獲決定)分別為119天(~4個月)與462天(~15個月); 2021年一筆完整流程62.4週(~14個月)後拒稿。SciRev 頁面另列'total handling time for accepted manuscripts'約11.4個月,但該數字樣本量極小、真實性存疑。AJustPeer 一則評論稱投稿到 early access 費時約1.5年。小木虫/知乎搜尋未見獨立中文審稿時間案例(僅期刊介紹頁,無具體個人審稿週期分享)。 | AI research (see sources below); may be a range/qualitative note, not a precise figure |
+| **Time to acceptance (total)** | Not reported as a total. Detail: Differences across sources are very large, and no single reliable figure can be given. SciRev 4 reviews (2021-2026): first round 36.6 weeks (~8.5 months, 2023, N=1 actually completed with a decision); two others were withdrawn midway by the submitter (no decision received) after 119 days (~4 months) and 462 days (~15 months) respectively; one complete process in 2021 ended in rejection after 62.4 weeks (~14 months). The SciRev page also lists 'total handling time for accepted manuscripts' of about 11.4 months, but the sample behind that figure is very small and its truth doubtful. One AJustPeer review says submission to early access took about 1.5 years. Searches of 小木虫/知乎 found no independent Chinese review-time cases (only journal introduction pages, no specific individual accounts of review cycles). | AI research (see sources below); may be a range/qualitative note, not a precise figure |
 | **Time to publication (after acceptance)** | *(pending)* | |
 
 ### Publication Frequency
@@ -83,12 +83,12 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | 未查到 JCFS 期刊專屬 AI 政策頁面；適用 Springer Nature 出版社統一政策(publisher-wide,非期刊專屬):LLM/生成式AI 不得列為作者(無法承擔究責),若用於內容生成須在 Methods(或替代章節)揭露;僅用於「AI輔助文字潤飾/校對」(讀順、文法、拼字)則免揭露。屬「有條件允許」,非全面禁止亦非完全開放。因僅為出版社通用政策、未見 JCFS 專屬聲明,signal_quality 偏低。 |
+| **Summary** | No AI policy page specific to JCFS was found; Springer Nature's uniform publisher policy applies (publisher-wide, not journal-specific): LLMs/generative AI may not be listed as authors (cannot bear accountability), and use for content generation must be disclosed in Methods (or an alternative section); use only for "AI-assisted copy editing/proofreading" (readability, grammar, spelling) needs no disclosure. This is "conditionally allowed", neither a total ban nor fully open. Because it is only the general publisher policy and no JCFS-specific statement was seen, signal_quality is on the low side. |
 | **Source URL** | https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500 |
 
 ### Preprint Policy
 
-> AI-research note (not broken down per-stage): 允許。依 Springer Nature 通用 preprint 政策:投稿前後皆可將稿件貼於 preprint 平台,不視為重複發表;需於投稿時揭露 preprint DOI 與授權條款;preprint 可自選 CC 授權;可在稿件參考文獻中引用 preprint。未見 JCFS 專屬額外限制。
+> AI-research note (not broken down per-stage): Allowed. Under Springer Nature's general preprint policy: the manuscript may be posted on a preprint platform before or after submission and is not considered duplicate publication; the preprint DOI and licence terms must be disclosed at submission; authors may choose a CC licence for the preprint; the preprint may be cited in the manuscript's reference list. No additional JCFS-specific restriction was seen.
 > Source: https://www.springernature.com/gp/researchers/the-researchers-source/open-science-blogpost/four-things-to-know-about-springer-natures-new-preprint-policy/16747974
 
 | Stage | Allowed? | Notes |
@@ -149,9 +149,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 聚焦兒童、青少年與家庭之行為健康與福祉,採跨學科生態取向(個人/家庭/社區多層次)。近期(2026年6月號)刊出主題涵蓋:親職教養與跨文化學習、青少年心理、父嬰依附與育兒衝突、家庭情緒調節等,多為量化實證研究(原始論文/研究論文形式),含部分Open Access文章。
+**Current positioning (what the journal accepts now):** Focuses on the behavioural health and well-being of children, adolescents and families, taking an interdisciplinary ecological approach (individual/family/community levels). Recently (June 2026 issue) published topics include: parenting and cross-cultural learning, adolescent psychology, father-infant attachment and childrearing conflict, family emotion regulation, etc., mostly quantitative empirical research (in original article/research article form), including some Open Access articles.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 量化實證研究(主流), 混合方法, 方案評估(program evaluation), 系統性回顧/scoping review, 實證簡報(brief reports), 評論(commentaries), 跨地域/跨文化樣本
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** quantitative empirical research (mainstream), mixed methods, program evaluation, systematic reviews/scoping review, brief reports, commentaries, cross-regional/cross-cultural samples
 
 ---
 
@@ -167,7 +167,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 投稿宜強調應用/轉譯研究、方案評估、服務輸送或政策意涵(translational research bridging research-to-practice);質性研究稀少('qualitative ones are rare'語出社群評論),量化/混合方法較受青睞,質性研究者宜特別強化方法論嚴謹度與臨床/政策應用框架。
+- **Framing requirement noted by AI research:** Submissions should emphasise applied/translational research, program evaluation, service delivery or policy implications (translational research bridging research-to-practice); qualitative research is rare (the phrase 'qualitative ones are rare' comes from a community comment), quantitative/mixed methods are favoured, and qualitative researchers should especially strengthen methodological rigour and a clinical/policy application framing.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -187,7 +187,7 @@
 
 ### Reviewer Pool Characteristics
 
-評價兩極。正面(AJustPeer,1則):審稿意見'detailed, insightful, comprehensive',編輯回覆迅速,排版協助佳。負面(SciRev,3則):審稿人難尋、僅4位審稿人中1位交件仍據以拒稿、編輯決策延宕數月且投稿人自稱多次追蹤未果,1則使用'editorial misconduct'字眼形容延遲,編輯方面曾以'editorial transition'及'投稿量增加20%'為由解釋延誤。無法排除選擇性回報偏差(SciRev/AJustPeer 用戶多為有負面經驗者主動發文)。
+Assessments are polarised. Positive (AJustPeer, 1 report): review comments 'detailed, insightful, comprehensive', the editor replies quickly, good typesetting assistance. Negative (SciRev, 3 reports): reviewers hard to find, only 1 of 4 reviewers submitted a report and rejection was still based on it, editorial decisions delayed for months with the submitter saying repeated follow-ups got nowhere, 1 report uses the words 'editorial misconduct' to describe the delay, and the editorial side has explained delays by 'editorial transition' and 'a 20% increase in submissions'. Selective reporting bias cannot be ruled out (SciRev/AJustPeer users are mostly people with negative experiences who post on their own initiative).
 
 ### Sensitive Topics
 
@@ -262,3 +262,4 @@
 | 2026-07-21 | Methodology/Sensitive-Topics evidence pass: filled 8 field(s) with OpenAlex keyword-count evidence (Autoethnography, Qualitative interviews, Meta-analysis, BDSM / Kink, Drug use, Sex work, Suicide / Self-harm, Political extremism). Automated, evidence-capped (never assigns 4-5/High from count alone) — see docs/ATLAS_V2_DESIGN.md. | @Zaious (AI-assisted) |
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 2/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

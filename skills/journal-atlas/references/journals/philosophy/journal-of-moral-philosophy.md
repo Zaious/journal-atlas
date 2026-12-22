@@ -42,7 +42,7 @@
 | **CiteScore** | *(pending)* | |
 | **Acceptance Rate** | *(pending)* | AI research (see Reviewer Pool Characteristics sources) |
 | **Desk Rejection Rate** | *(pending)* | AI research |
-| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [60/795] (哲学); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
+| **Quality-tier facts (not JCR/SJR quartile)** | CAS 中科院分区: 2 [60/795] (Philosophy); JUFO (Finland): level 2; Norwegian Register: level 1 | 2026-07-13 (spine) |
 
 ### Review Cycle Time
 
@@ -150,9 +150,9 @@
 | **Quantitative vs. Qualitative** | *(pending)* |
 | **Cross-disciplinary openness** | *(pending)* |
 
-**Current positioning (what the journal accepts now):** 2025 年共發表約 65–181 篇文章(不同索引來源計數不一致,181 可能含 review pieces/book reviews),主題涵蓋:應用倫理學(醫學倫理、專業責任)、新興科技倫理(AI/科技倫理、太空探索倫理)、德性倫理(playfulness、accountability)、政治與社會哲學(民主價值、民粹主義、社會階層與正義、結構性不正義、認可與尊重)、情感與道德(perpetrator disgust、hope 的情感面向、道德處境中的情緒反應)、道德地位(moral standing)與社會角色倫理。
+**Current positioning (what the journal accepts now):** About 65–181 articles were published in 2025 (different indexing sources give different counts; 181 may include review pieces/book reviews), with topics covering: applied ethics (medical ethics, professional responsibility), ethics of emerging technology (AI/technology ethics, ethics of space exploration), virtue ethics (playfulness, accountability), political and social philosophy (democratic values, populism, social hierarchy and justice, structural injustice, recognition and respect), emotion and morality (perpetrator disgust, the affective side of hope, emotional responses in moral situations), and moral standing and social role ethics.
 
-**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** 純理論規範倫理學 (pure normative ethics), 應用倫理學 (applied ethics, 含醫學/科技/太空探索倫理), 道德理論 (moral theory), 法哲學/法理論 (legal theory), 政治哲學/政治理論 (political theory, 含民主、民粹主義、正義), 德性倫理學 (virtue ethics), 道德心理學/情感面向探討 (moral emotions, 描述性但服務規範論證), 非西方倫理傳統之比較/詮釋研究 (non-Western ethical traditions), 討論文章、書評、review essays(期刊固定收錄之欄目)
+**Methods noted as welcome (qualitative — not a scored 0-5 table, see Methodological Preferences below):** pure normative ethics, applied ethics (including medical/technology/space exploration ethics), moral theory, legal theory, political theory (including democracy, populism, justice), virtue ethics, moral psychology/affective aspects (moral emotions, descriptive but in service of normative argument), comparative/interpretive research on non-Western ethical traditions, discussion articles, book reviews, review essays (regular columns of the journal)
 
 ---
 
@@ -168,7 +168,7 @@
 ### Framing Requirements
 
 - **Mandatory framing?** *(pending — see "Current positioning" and "Framing requirement" note below)*
-- **Framing requirement noted by AI research:** 官方 aims & scope 明言歡迎『避免不必要行話但不犧牲學術嚴謹』的寫法,並特別鼓勵非西方傳統(non-Western traditions)論文投稿,也鼓勵哲學社群新進學者(newer members)投稿——顯示對過度技術化行話或純西方中心論框架的稿件可能需調整包裝角度。
+- **Framing requirement noted by AI research:** The official aims & scope expressly welcomes writing that avoids unnecessary jargon without sacrificing academic rigour, particularly encourages submissions on non-Western traditions, and also encourages submissions from newer members of the philosophy community; this shows that manuscripts with overly technical jargon or a purely Western-centred framework may need to adjust their packaging.
 - **Consequences of ignoring it**: *(pending)*
 
 ### Methodological Preferences
@@ -249,3 +249,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, APC, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission languages from the journal's or publisher's own pages. | @Zaious (AI-assisted) |
+| 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |

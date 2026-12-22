@@ -225,7 +225,7 @@ Counts are keyword matches over the 219 Crossref records (182 abstracts), 2021 t
 
 ### AI-Research Notes (supplementary AI research, 2026-07-13)
 
-> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the Tier assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
+> Added as a **supplementary, independent research pass** — it does NOT overwrite or supersede the assessment above. Treat conflicts as a signal to re-verify, not as an automatic correction. Overall `signal_quality` for this pass: **2/5**.
 
 **AI-research finding (policy):** This is publisher-wide (Taylor & Francis) policy, not journal-specific — no separate AI clause found on the Self and Identity journal page itself. Generative AI tools cannot be listed as author/co-author (no accountability/copyright capacity). Permitted uses: idea generation/exploration, language/grammar improvement, LLM-enhanced literature search, literature classification, coding/script assistance. Prohibited: generating or manipulating research data, images, or figures. Mandatory disclosure of tool name, version, purpose and how it was used, placed in Methods or Acknowledgments. Author remains fully accountable for accuracy/originality of AI-assisted content. Leniency scored 3 (moderate/conditional) rather than full ban or fully open — allowed for defined support tasks with disclosure, banned for data/figures and for authorship credit.
 
@@ -327,3 +327,4 @@ Fallbacks are chosen from what the corpus entries themselves record; none of the
 | 2026-05-13 | Soft Metadata + Strategic Notes filled. | @Zaious |
 | 2026-11-23 | Verifier corrections: dated pointer added to the 2026-07-13 AI-Research Notes line saying the 2026-11-23 Publication Frequency row supersedes its "~52 articles/year, 6 issues" figure | AI-assisted (maintainer-directed) |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, i10_index, works_count) | @bot |
+| 2026-12-22 | Data audit: old tier wording removed. | @Zaious (AI-assisted) |
