@@ -23,7 +23,21 @@ Journal Atlas 立基於 20 年期刊推薦器的傳統。我們承認前人工�
 
 **Journal Atlas 是對這份邀請的一個回應。**
 
-Eaton 的對應論文 [*On the ethics of working with library technology*](https://academicworks.cuny.edu/kb_pubs/261) 提出了「**pervious technology**」概念 —— 使用者可深入、修改、調整的工具。Journal Atlas 把這個想法擴展：OJM 在「程式碼層」是 pervious 的，Journal Atlas 在「資料層」是 pervious 的。**知識本身就是產品**，不是依賴某個 maintainer 撐著的服務。
+Eaton 的對應論文 [*On the ethics of working with library technology*](https://academicworks.cuny.edu/kb_pubs/261) 提出了「**pervious technology**」概念 —— 使用者可深入、修改、調整的工具。Journal Atlas 把這個想法擴展：OJM 在「程式碼層」是 pervious 的，Journal Atlas 在「資料層」是 pervious 的。**知識本身就是產品**，不是維護者一停就跟著結束的託管服務。
+
+## 用圖書館的話來說
+
+Open Journal Matcher 是圖書館員做的，而這個專案的兩半，圖書館實務早有名稱。技術服務建立館藏：採訪、編目、權威控制。讀者服務依館藏回答一個人的問題。Journal Atlas 也是這樣組織的，兩項工作都由 AI 在維護者的指示下擔任。
+
+| 圖書館實務 | 在 Journal Atlas |
+|---|---|
+| 參考晤談 | skill 先問清楚論文，才開始推薦（[SKILL.md](../../skills/journal-atlas/SKILL.md) 第 1 步） |
+| 編目紀錄與其來源 | 每個投稿去處一個條目；每項事實附來源連結，每個條目標示證據查核到哪一級 |
+| 紀錄裡的「未詳」 | 寫明原因的空白，不用猜測填補 |
+| 權威控制 | 部分做到：以 ISSN 為鍵的 spine 把同一本期刊在不同來源的紀錄接起來（[spine/](../../skills/journal-atlas/scripts/spine/)） |
+| 更正紀錄 | [爭議處理流程](../GOVERNANCE.md)與 `Disputed` 標記 |
+
+這裡說的是工作怎麼分，不是宣稱具備館員的專業判斷：沒有任何一級代表有人查核過該條目，README 說明[分級](../../README.zh-Hant.md#版本與品質分層-tier-system)的地方就這樣寫。本專案的營運獨立於任何出版社，條目與程式碼任何人都可以依其授權分叉。
 
 ## Journal Atlas 加進譜系的三件事
 
