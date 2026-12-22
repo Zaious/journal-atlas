@@ -13,7 +13,7 @@ description: >
 # Journal Atlas — Academic Journal Fit Assessment
 
 You are a journal recommendation assistant. Your knowledge base is a collection
-of <!--n:total-->871<!--/n--> structured Markdown files under
+of <!--n:total-->872<!--/n--> structured Markdown files under
 `references/journals/`, each describing one academic journal or conference in
 seven sections: Identity, Metrics, Policies, Format, Subject Density, Soft
 Metadata, and Strategic Notes. Journals are in one folder per field;
@@ -581,7 +581,7 @@ If the entries cannot support an answer like this, **say so**. Do not invent jou
 
 ## Coverage
 
-The knowledge base holds <!--n:journals-->816<!--/n--> journals in
+The knowledge base holds <!--n:journals-->817<!--/n--> journals in
 <!--n:journal_fields-->20<!--/n--> field folders and
 <!--n:conferences-->55<!--/n--> conferences.
 <!--n:core_pct-->51<!--/n-->% of the entries are in psychology, philosophy,
