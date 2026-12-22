@@ -75,7 +75,7 @@ this folder). When the venue behind a standalone call gets an entry later,
 | `topics` | Topic areas in the site's own words. |
 | `event` | For events: `start`, `end`, `city`, `country`, `mode` (`in-person`, `online`, `hybrid`). Present only where the site gives them. |
 | `official_url` | The call's own page: the organizer's or publisher's page when it was read, else the address an aggregator gives for it (not read by this project). |
-| `verification` | What could be checked about the venue behind the call: `status` is `entry`, `evidence` or `unverified`, with what was found (`signals`) or why nothing was (`reason`). See "What could be checked about the venue". |
+| `verification` | What could be checked about the venue behind the call: `status` is `entry`, `evidence` or `unverified`, with what was found (`signals`) or why nothing was (`reason`; `spine` where a journal was not found there and the address still showed something). See "What could be checked about the venue". |
 | `sources` | Every address the call was read from: the site, its `role` (`organizer`, `publisher`, `aggregator`), the deadline that page showed, the first and the latest date it was read. |
 | `note` | Optional. One line, at most 160 characters, in our own words. |
 
@@ -114,7 +114,12 @@ three values.
 
 `unverified` means only that these checks found nothing. Many sound venues are
 unverified: a new journal, a journal OpenAlex does not index under that name, a
-workshop announced on a page that is not on a university's domain.
+society's meeting announced on the society's own site, a workshop with a page
+on a site of its own.
+
+Four things are checked, each against a list that is public: the journal a call
+names, the series of an event, the address of the call's own page, and the host
+that the listing names.
 
 **A call that names a journal** (`special-issue`, `journal-call`) is looked up
 in the ISSN spine, the local table that joins OpenAlex with DOAJ, JUFO, the
@@ -162,45 +167,138 @@ A one-word name, or a name several journals share, is not matched on the name
 alone; the record stays `unverified` with that reason until the address or a
 reviewer's ISSN settles it. Names are compared whole, after the same
 normalization as everywhere else in this dataset. Nothing is matched on a part
-of a name. For a call that names a journal the address only confirms a match;
-it is not a signal of its own.
+of a name.
 
 **A call that names no journal** (a conference, a workshop, a summer school, a
-prize) has no ISSN. What can be checked is its series and its address, and
-nothing else is:
+prize) has no ISSN. Its `series` is looked up in the spine:
 
 | `source` | What the signal says |
 |---|---|
 | `openalex`, `type: "conference"` | The call's `series` is a source of the type "conference" in the spine, under exactly that name. The record then carries the `publisher` OpenAlex gives for it |
-| `address`, `kind: "academic-domain"` | The call's own address (`official_url`) is on a domain ending in `.edu`, `.edu.xx` or `.ac.xx`. It says where the page is hosted, not who runs the event; a university outside those endings is not recognized |
+
+**The address of the call's own page** (`official_url`) is checked for every
+call, whether it names a journal or not:
+
+| `source` | What the signal says |
+|---|---|
+| `address`, `kind: "academic-domain"` | The address is on a domain ending in `.edu`, `.edu.xx` or `.ac.xx` |
+| `ror`, `basis: "address"` | The address is on a host that one institution of the institution list gives as its own (`domain`), or on a host below it. The signal names the institution (`id`, `name`) |
 | `address`, `kind: "society-domain"` | The address is on the site of a society in [`references/societies/`](../../skills/journal-atlas/references/societies/), named in `society` |
 
-Not used as signals: the spine's retraction counts (they are joined to journals
-by name and say nothing for or against a venue), and anything the title or the
-aggregator says about the event.
+An address signal says where the page is hosted. It does not say who runs the
+event or the journal: a department, a student society and a member of staff can
+all publish on a university's host.
 
-On 2026-12-22, with the spine built on 2026-07-13, the 372 records were: 13
-`entry`, 40 `evidence`, 319 `unverified`. Of the 40, 17 name a journal found in
-the spine (13 by name, 4 by name and address) and 23 are events whose address
-is on an academic domain; no series was a conference source in the spine and no
-address was on a society's site. Of the 319, 44 name a journal (38 names the
-spine does not hold, 4 one-word names, 2 names shared by two journals) and 275
-name none, 107 of which have no address of their own on the site that listed
-them.
+**The host that the listing names** (`organizer`) is checked where a site has
+such a field:
+
+| `source` | What the signal says |
+|---|---|
+| `ror`, `basis: "listed-host"` | A part of the host's name as the listing gives it (`listed_as`) is the full name of one institution of the institution list |
+
+This is the weakest of the checks, and the signal says which it is. It repeats
+what the listing says. Whoever posts a call types the host in, and no page of
+the institution was read to confirm it.
+
+```json
+"verification": {
+  "status": "evidence",
+  "signals": [
+    {"source": "address", "kind": "academic-domain", "host": "philosophy.example.edu"},
+    {"source": "ror", "basis": "address", "id": "0abcdef12", "name": "Example University",
+     "domain": "example.edu", "as_of": "2026-12-14"},
+    {"source": "ror", "basis": "listed-host", "id": "0abcdef12", "name": "Example University",
+     "listed_as": "Example University", "as_of": "2026-12-14"}
+  ]
+}
+```
+
+**The institution list** is cut from the data dump of the
+[Research Organization Registry](https://ror.org) (ROR): the active records
+whose types include "education", each with its ROR id, its names and the hosts
+it gives as its own. `as_of` in a `ror` signal is the date of the dump. The
+rules are narrow on purpose:
+
+- Only "education". The registry also holds companies, publishers, funders and
+  nonprofits, and being registered there says nothing about a conference that
+  such an organization runs; those types are not used. A research institute or
+  an academy of sciences that the registry files under another type is
+  therefore not recognized, and neither is a learned society (societies are
+  matched against `references/societies/` only).
+- A host is an institution's own when the registry gives it in `domains`, or as
+  a website with no path. An institution whose website is a page on a hosting
+  service (`sites.example.com/a-school`) gives no host, so the other pages of
+  that service match nothing.
+- The address is matched on its host, then on each host above it, and the first
+  one the list holds decides. A host that several institutions give (campuses
+  of one university) is not matched.
+- A listed host is cut at commas, brackets, "and", "at" and dashes; a part
+  counts when it is, whole, a name of exactly one institution, in two words or
+  more. Acronyms are not names, and a name several institutions bear is passed
+  over ("Department of Philosophy, Western University" matches nothing: four
+  institutions are called Western University).
+
+A call that names a journal the spine does not hold, and whose address shows
+something, is `evidence` on the address alone. It then says why the spine gave
+nothing (`spine`, one of the reasons above), so the two are never confused:
+
+```json
+"verification": {
+  "status": "evidence", "spine": "no journal of this name in the spine",
+  "signals": [{"source": "ror", "basis": "address", "id": "0abcdef12", "name": "Example University",
+               "domain": "example.edu", "as_of": "2026-12-14"}]
+}
+```
+
+Not used as signals: the spine's retraction counts (they are joined to journals
+by name and say nothing for or against a venue), the registry's records of
+other types, and anything the title says about the event.
+
+On 2026-12-22, with the spine built on 2026-07-13 and the ROR dump of
+2026-12-14, the 372 records were: 13 `entry`, 222 `evidence`, 137 `unverified`.
+
+- Of the 222, 17 name a journal found in the spine (13 by name, 4 by name and
+  address). 52 rest on the address of the call's own page: 48 on an
+  institution's host, 4 on the ending of the domain alone; 10 of the 52 name a
+  journal the spine does not hold or does not single out. 153 rest on the
+  listed host and nothing else.
+- Of the 137, 34 name a journal (30 names the spine does not hold, 2 one-word
+  names, 2 names shared by two journals) and 103 name none. Of those 103, 80
+  have an address that showed nothing (a site of the event's own, a society, a
+  hosting service) and 23 have none; 63 have no listed host, and 14 have
+  neither an address nor a listed host.
+- No series was a conference source in the spine, and no address was on the
+  site of a society in the registry of societies.
 
 **How this is meant to be shown.** A page that lists calls shows the `entry`
 and `evidence` records by default and keeps the `unverified` ones folded away
 behind one control, on the same page, with their reason. They are not removed
-and not marked as anything but unverified. The website does not show calls yet;
-this is the rule for when it does.
+and not marked as anything but unverified. Two kinds of `evidence` carry a
+label of their own, because what they rest on was not read on the venue's own
+page:
 
-**The spine is not in the repository.** It is built locally (about 250 MB). A
-run of `collect_calls.py` on a machine that has it (`--spine`, by default
-`skills/journal-atlas/scripts/spine/journal_spine.db`) looks every journal up
-again. A run without it keeps the signals already in `calls.json`, gives a new
-journal call the reason "the spine was not available", and still checks the
-addresses. The validator checks the shape of the field and that `status` is
-`entry` exactly for the calls linked to an entry; it does not need the spine.
+- a journal found by its name alone (`matched_by: "name"`) is labelled as a
+  match on the name only, apart from the journals found by ISSN or by name and
+  address;
+- a record whose only signals are `ror` signals on the basis `listed-host` is
+  labelled as "host as named on the listing".
+
+The website does not show calls yet; this is the rule for when it does.
+
+**The spine and the institution list are not in the repository.** Both are
+built locally: the spine is about 250 MB
+([how](../../skills/journal-atlas/scripts/spine/README.md)), and the institution
+list is about 5 MB, written by `build_institutions.py` in the same folder from
+a ROR dump that was downloaded by hand. A run of `collect_calls.py` on a machine
+that has them (`--spine`, `--institutions`; by default both are looked for in
+`skills/journal-atlas/scripts/spine/`) checks every record again. A run without
+one of them keeps what that list gave on an earlier run, for as long as the
+record still names the same journal, address and host, and claims nothing new:
+a new journal call gets the reason "the spine was not available", and a new
+event that shows nothing gets "not checked in full". The domain endings and the
+societies need neither list and are always checked. The validator checks the
+shape of the field and that `status` is `entry` exactly for the calls linked to
+an entry; it needs neither list.
 
 ## One call, one record
 
@@ -318,7 +416,17 @@ python skills/journal-atlas/scripts/validate_calls.py
 ```
 
 The summary a run prints has a line that counts the three verification
-statuses and a line that says which spine was read, or that none was found.
+statuses and what the evidence rests on, and two lines that say which spine and
+which institution list were read, or that none was found.
+
+The institution list is rebuilt when a newer ROR dump is wanted (the registry
+publishes its dumps at
+[zenodo.org/communities/ror-data](https://zenodo.org/communities/ror-data)):
+
+```bash
+python skills/journal-atlas/scripts/spine/build_institutions.py path/to/vX.Y-YYYY-MM-DD-ror-data.zip
+python skills/journal-atlas/scripts/collect_calls.py --no-read
+```
 
 ## Adding a site
 
@@ -383,4 +491,6 @@ The `verification` signals restate facts from the sources of the ISSN spine:
 4.0), the Finnish Publication Forum, JUFO (CC BY 4.0), the Norwegian Register
 for Scientific Journals, Series and Publishers (CC BY 4.0 / NLOD), and the CAS
 journal partition, 2025 edition (zones recorded as facts). The spine's own
-README lists where each is fetched from.
+README lists where each is fetched from. A `ror` signal restates the id and the
+name of a record of the [Research Organization Registry](https://ror.org)
+(CC0).

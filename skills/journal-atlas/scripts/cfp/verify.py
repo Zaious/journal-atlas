@@ -19,10 +19,14 @@ The checks, and nothing beyond them:
     it stands, the lowest included, with no comment.
   * A call that names no journal (a conference, a workshop, a prize) has no
     ISSN. What can be checked is whether its series is a source of the type
-    "conference" in the spine (with the publisher OpenAlex gives for it), and
-    whether the call's own address is on a domain of an academic kind
-    (.edu, .edu.xx, .ac.xx) or on the domain of a society in
-    references/societies/.
+    "conference" in the spine (with the publisher OpenAlex gives for it).
+  * For every call, whether its own address is on a domain of an academic kind
+    (.edu, .edu.xx, .ac.xx), on a host that one institution of the list cut
+    from the Research Organization Registry gives as its own, or on the domain
+    of a society in references/societies/.
+  * For a call whose listing names a host, whether that name holds the full
+    name of one institution of that list. This is what the listing says and
+    not what the venue's own page shows; the signal says so (`listed-host`).
 
 A journal is found in the spine by an ISSN a reviewer gave in overrides.json,
 by its full name when the call's own address is on the same site as the
@@ -35,13 +39,15 @@ Not used: the spine's retraction counts (joined to journals by name, and not
 evidence for a venue), and its columns that are empty in the build read here
 (Danish level, SJR, SNIP, Sherpa).
 
-The spine is not in the repository (it is built locally, see
-scripts/spine/README.md). Without it, the signals already in calls.json are
-kept as they are and a record that has none is unverified for the stated
-reason "the spine was not available".
+The spine and the institution list are not in the repository (they are built
+locally, see scripts/spine/README.md). Without one of them, the signals it gave
+on an earlier run are kept for as long as the record still names the same
+journal, address and host, and a record that has none says which of the two
+was not available.
 """
 from __future__ import annotations
 
+import json
 import re
 import sqlite3
 from pathlib import Path
@@ -53,12 +59,14 @@ STATUSES = ("entry", "evidence", "unverified")
 MATCHED_BY = ("issn", "name-and-address", "name")
 SPINE_SOURCES = ("openalex", "doaj", "jufo", "norwegian-register", "cas")
 ADDRESS_KINDS = ("academic-domain", "society-domain")
+INSTITUTION_BASES = ("address", "listed-host")
 
 NOT_IN_SPINE = "no journal of this name in the spine"
 SHARED_NAME = "several journals in the spine bear this name"
 ONE_WORD = "a one-word name is not matched without an address or an ISSN"
 NO_SPINE = "the spine was not available"
-NOTHING_FOUND = "no series in the spine and no address on an academic or a society domain"
+NOTHING_FOUND = "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
+NOT_ALL_CHECKED = "not checked in full: the spine or the institution list was not available"
 ISSN_NOT_FOUND = "the ISSN a reviewer gave is not in the spine"
 JOURNAL_REASONS = (NOT_IN_SPINE, SHARED_NAME, ONE_WORD, ISSN_NOT_FOUND)
 
@@ -203,57 +211,204 @@ def address_signals(address: str | None, societies: dict[str, str]) -> list[dict
     return out
 
 
-def find_event(spine: Spine | None, record: dict, societies: dict[str, str]) -> dict:
-    """The verification of a call that names no journal."""
-    signals: list[dict] = []
-    out: dict = {}
+_WORD = r"(?:and|at|&|[-\u2013\u2014])"
+# punctuation, a joining word between spaces, or the first followed by the second ("), at ")
+_SEPARATOR = re.compile(rf"(\s*[,;()/|](?:\s*[,;()/|])*(?:\s+{_WORD}(?=\s))?\s*|\s+{_WORD}\s+)", re.I)
+
+
+def spans(text: str | None) -> list[str]:
+    """The parts of a listed host that may be the name of an institution: the
+    whole text, then every run of its parts (cut at commas, brackets, "and",
+    "at", dashes), the longest first and, among runs of one length, the last first."""
+    tokens = _SEPARATOR.split((text or "").strip())
+    pieces = len(tokens) // 2 + 1
+    out = []
+    for length in range(pieces, 0, -1):
+        for start in range(pieces - length, -1, -1):
+            span = "".join(tokens[2 * start:2 * (start + length) - 1]).strip(" ,;()/|")
+            if span and span not in out:
+                out.append(span)
+    return out
+
+
+class Institutions:
+    """The institutions cut from the ROR dump by scripts/spine/build_institutions.py."""
+
+    def __init__(self, data: dict, path: Path | None = None):
+        self.path = path
+        self.released = data.get("released")
+        self._hosts: dict[str, list[dict]] = {}
+        self._names: dict[str, dict[str, dict]] = {}
+        for org in data.get("organizations") or []:
+            for host in org.get("hosts") or []:
+                self._hosts.setdefault(host, []).append(org)
+            for name in [org["name"], *(org.get("names") or [])]:
+                key = model.name_key(name)
+                if len(key.split()) >= 2:
+                    self._names.setdefault(key, {})[org["id"]] = org
+
+    @classmethod
+    def open(cls, path: Path | None) -> "Institutions | None":
+        """None when there is no list at `path`."""
+        if path is None or not Path(path).is_file():
+            return None
+        return cls(json.loads(Path(path).read_text(encoding="utf-8")), Path(path))
+
+    def by_address(self, address: str | None) -> tuple[dict, str] | None:
+        """(the institution, its host) when the address is on a host one institution gives as its own.
+
+        The host of the address is tried first, then each host above it; the
+        first that the list holds decides. A host several institutions give is
+        not matched, and neither is a site that only hosts an institution's page."""
+        labels = (host_of(address) or "").split(".")
+        for start in range(len(labels) - 1):
+            domain = ".".join(labels[start:])
+            orgs = self._hosts.get(domain)
+            if orgs:
+                return (orgs[0], domain) if len(orgs) == 1 else None
+        return None
+
+    def by_listing(self, text: str | None) -> tuple[dict, str] | None:
+        """(the institution, the part of the text that is its name) for a host as a listing names it.
+
+        A part counts when it is the full name of one institution, in two words
+        or more. A name several institutions bear is passed over."""
+        for span in spans(text):
+            key = model.name_key(span)
+            orgs = self._names.get(key) if len(key.split()) >= 2 else None
+            if orgs and len(orgs) == 1:
+                return next(iter(orgs.values())), span
+        return None
+
+
+def institution_signals(record: dict, institutions: Institutions | None, before: dict | None = None) -> list[dict]:
+    """What the institution list holds for the call's address and for the host its listing names.
+
+    Without the list, the signals of an earlier run are kept where the address
+    is still on the same host and the listing still names the same host."""
+    address, listed = record.get("official_url"), record.get("organizer")
+    if institutions is None:
+        host = host_of(address) or ""
+        named = {model.name_key(span) for span in spans(listed)} if listed else set()
+        kept = []
+        for signal in (before or {}).get("signals") or []:
+            if signal.get("source") != "ror":
+                continue
+            domain = signal.get("domain")
+            if signal.get("basis") == "address" and domain and (host == domain or host.endswith("." + domain)):
+                kept.append(signal)
+            elif signal.get("basis") == "listed-host" and model.name_key(signal.get("listed_as")) in named:
+                kept.append(signal)
+        return kept
+    out = []
+    for basis, found, field in (("address", institutions.by_address(address), "domain"),
+                                ("listed-host", institutions.by_listing(listed), "listed_as")):
+        if found:
+            signal = {"source": "ror", "basis": basis, "id": found[0]["id"], "name": found[0]["name"], field: found[1]}
+            if institutions.released:
+                signal["as_of"] = institutions.released
+            out.append(signal)
+    return out
+
+
+def find_series(spine: Spine, record: dict) -> dict:
+    """What the spine holds for the series of a call that names no journal; {} when nothing."""
     series = record.get("series")
-    if spine is not None and series and len(model.name_key(series).split()) >= 2:
-        rows = [r for r in spine.by_name(series) if r["type"] == "conference"]
-        if len(rows) == 1:
-            signals.append({"source": "openalex", "type": "conference"})
-            out.update(matched_by="name", issn_l=_hyphen(rows[0]["issn_l"]), name=rows[0]["display_name"])
-            if rows[0]["publisher"]:
-                out["publisher"] = rows[0]["publisher"]
-            if rows[0]["built_on"]:
-                out["as_of"] = rows[0]["built_on"]
-    signals += address_signals(record.get("official_url"), societies)
-    if not signals:
-        return {"status": "unverified", "reason": NOTHING_FOUND}
-    return {"status": "evidence", **out, "signals": signals}
+    if not series or len(model.name_key(series).split()) < 2:
+        return {}
+    rows = [r for r in spine.by_name(series) if r["type"] == "conference"]
+    if len(rows) != 1:
+        return {}
+    out = {"matched_by": "name", "issn_l": _hyphen(rows[0]["issn_l"]), "name": rows[0]["display_name"]}
+    if rows[0]["publisher"]:
+        out["publisher"] = rows[0]["publisher"]
+    if rows[0]["built_on"]:
+        out["as_of"] = rows[0]["built_on"]
+    out["signals"] = [{"source": "openalex", "type": "conference"}]
+    return out
+
+
+def spine_part(verification: dict | None) -> dict | None:
+    """What a verification says of the venue itself, without what it says of one call's address or listing."""
+    found = verification or {}
+    if found.get("status") == "evidence" and found.get("issn_l"):
+        return {**{k: v for k, v in found.items() if k != "spine"},
+                "signals": [s for s in found.get("signals", []) if s.get("source") in SPINE_SOURCES]}
+    reason = found.get("reason") if found.get("status") == "unverified" else found.get("spine")
+    return {"status": "unverified", "reason": reason} if reason else None
+
+
+def rests_on(verification: dict) -> str | None:
+    """What an 'evidence' status rests on: "spine", "address" (the call's own
+    page) or "listing" (only what the listing says of the host)."""
+    if verification.get("status") != "evidence":
+        return None
+    if verification.get("issn_l"):
+        return "spine"
+    own_page = any(s.get("source") == "address" or s.get("basis") == "address" for s in verification.get("signals", []))
+    return "address" if own_page else "listing"
 
 
 def names_a_journal(record: dict) -> bool:
     return bool(record.get("venue_name")) and record.get("kind") in ("special-issue", "journal-call")
 
 
-def verify(records: list[dict], spine: Spine | None, societies: dict[str, str], issns: dict[str, str] | None = None) -> None:
+def _journal(record: dict, before: dict, spine: Spine | None, issns: dict[str, str]) -> dict:
+    """What the spine holds for the journal a call names."""
+    key = model.name_key(record["venue_name"])
+    if spine is not None:
+        return find_journal(spine, record["venue_name"], record.get("official_url"), issns.get(key))
+    # keep what an earlier run with the spine wrote for this journal, and claim nothing new
+    kept = spine_part(before)
+    if kept and kept["status"] == "evidence":
+        same_journal = key in issns if before.get("matched_by") == "issn" else model.name_key(before.get("name") or "") == key
+        if same_journal:
+            return kept
+    elif kept and kept["reason"] in JOURNAL_REASONS:
+        return kept
+    return {"status": "unverified", "reason": NO_SPINE}
+
+
+def _series(record: dict, before: dict, spine: Spine | None) -> dict:
+    """What the spine holds for the series of an event; {} when nothing."""
+    if spine is not None:
+        return find_series(spine, record)
+    kept = spine_part(before)
+    # the series was found in the spine on an earlier run: keep that
+    return {k: v for k, v in kept.items() if k != "status"} if kept and kept["status"] == "evidence" else {}
+
+
+def verify(records: list[dict], spine: Spine | None, societies: dict[str, str], issns: dict[str, str] | None = None,
+           institutions: Institutions | None = None) -> None:
     """Set `verification` on every record. `issns` maps the key of a journal's
     name (model.name_key) to the ISSN a reviewer gave for it."""
     issns = issns or {}
+    all_checked = spine is not None and institutions is not None
     for record in records:
         before = record.get("verification") or {}
         if record.get("class") == "entry-call":
             record["verification"] = {"status": "entry"}
-        elif names_a_journal(record):
-            if spine is None:
-                # keep what an earlier run with the spine wrote for this journal, and claim nothing new
-                key = model.name_key(record["venue_name"])
-                same_journal = (key in issns if before.get("matched_by") == "issn"
-                                else model.name_key(before.get("name") or "") == key)
-                kept = (before.get("status") == "evidence" and before.get("issn_l") and same_journal
-                        ) or (before.get("status") == "unverified" and before.get("reason") in JOURNAL_REASONS)
-                record["verification"] = before if kept else {"status": "unverified", "reason": NO_SPINE}
-            else:
-                record["verification"] = find_journal(spine, record["venue_name"], record.get("official_url"),
-                                                      issns.get(model.name_key(record["venue_name"])))
+            continue
+        # what the call's own address and its listing show, whatever the call is for
+        extra = address_signals(record.get("official_url"), societies) + institution_signals(record, institutions, before)
+        if names_a_journal(record):
+            found = _journal(record, before, spine, issns)
+            if found["status"] == "evidence":
+                found["signals"] = found["signals"] + extra
+            elif extra:
+                # not found in the spine, and why, beside what the address shows
+                found = {"status": "evidence", "spine": found["reason"], "signals": extra}
         else:
-            found = find_event(spine, record, societies)
-            if spine is None and before.get("status") == "evidence" and before.get("issn_l"):
-                # the series was found in the spine on an earlier run: keep that, and refresh the address signals
-                kept = [s for s in before.get("signals", []) if s.get("source") != "address"]
-                found = {**before, "signals": kept + [s for s in found.get("signals", []) if s.get("source") == "address"]}
-            record["verification"] = found
+            series = _series(record, before, spine)
+            signals = series.pop("signals", []) + extra
+            if signals:
+                found = {"status": "evidence", **series, "signals": signals}
+            elif all_checked or before == {"status": "unverified", "reason": NOTHING_FOUND}:
+                # an earlier run that had both found nothing: that still stands
+                found = {"status": "unverified", "reason": NOTHING_FOUND}
+            else:
+                found = {"status": "unverified", "reason": NOT_ALL_CHECKED}
+        record["verification"] = found
 
 
 def counts(records: list[dict]) -> dict[str, int]:

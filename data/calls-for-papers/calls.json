@@ -20,7 +20,7 @@
       "official_url": "https://qstr2027.qstr.workers.dev/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -107,7 +107,7 @@
       "official_url": "https://drive.google.com/file/d/1Des71HFxu0jezY8ULeo9YC62josIlzWG/view",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -149,7 +149,7 @@
       "official_url": "https://www.mlhmi.org",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -191,7 +191,7 @@
       "official_url": "http://www.icaie.org",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -404,8 +404,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "036jqmy94",
+            "name": "University of Iowa",
+            "listed_as": "University of Iowa",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -443,8 +452,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01pxwe438",
+            "name": "McGill University",
+            "listed_as": "McGill University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -484,8 +502,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04tsk2644",
+            "name": "Ruhr University Bochum",
+            "listed_as": "Ruhr-Universität Bochum",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -523,8 +550,17 @@
       },
       "official_url": "https://hmathens.org/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "056ddyv20",
+            "name": "Panteion University",
+            "listed_as": "Panteion University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -556,7 +592,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -589,7 +625,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -621,7 +657,7 @@
       "official_url": "https://link.springer.com/collections/bhfdbaehbi",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -716,8 +752,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03k1gpj17",
+            "name": "Colorado State University",
+            "listed_as": "Colorado State University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -758,7 +803,7 @@
       "official_url": "https://www.shanyafeng.com/obj27",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -796,8 +841,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "057q6n778",
+            "name": "Dongguk University",
+            "listed_as": "Dongguk University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -838,7 +892,7 @@
       "official_url": "https://inquirynetwork.weebly.com/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -930,7 +984,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -962,7 +1016,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -996,7 +1050,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -1036,8 +1090,17 @@
       },
       "official_url": "https://www.cilecenter.org/public-outreach/announcements/call-papers-research-seminar-economic-cosmologies-and-ethics-islamic",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03eyq4y97",
+            "name": "Hamad bin Khalifa University",
+            "listed_as": "Hamad Bin Khalifa University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1098,7 +1161,7 @@
       "official_url": "https://sites.google.com/view/few2027/home",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -1136,8 +1199,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "048tbm396",
+            "name": "University of Turin",
+            "listed_as": "University of Turin",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1175,8 +1247,17 @@
       },
       "official_url": "https://shaunak-phadnis.github.io/nictacg-2027/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0072zz521",
+            "name": "University of Massachusetts Amherst",
+            "listed_as": "University of Massachusetts, Amherst",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1214,8 +1295,25 @@
       },
       "official_url": "https://www.ru.nl/en/about-us/events/vital-frontiers-political-myth-and-apocalyptic-imaginaries-in-silicon-valley",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "016xsfp80",
+            "name": "Radboud University Nijmegen",
+            "domain": "ru.nl",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "016xsfp80",
+            "name": "Radboud University Nijmegen",
+            "listed_as": "Radboud University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1249,7 +1347,7 @@
       "official_url": "https://academic.oup.com/intersections/pages/about",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -1331,8 +1429,17 @@
       },
       "official_url": "https://bshp.org.uk/events/bshp-annual-conference/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01a77tt86",
+            "name": "University of Warwick",
+            "listed_as": "University of Warwick",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1373,7 +1480,7 @@
       "official_url": "https://www.inmindsupport.com/memory-forgetting-creating",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -1424,7 +1531,7 @@
       "official_url": "https://selac.ipb.pt/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -1515,7 +1622,7 @@
       "official_url": "https://www.aischolar.com/u/miqaqu",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -1549,7 +1656,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -1585,8 +1692,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02vh8a032",
+            "name": "Bilkent University",
+            "listed_as": "Bilkent University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1622,8 +1738,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05g3dte14",
+            "name": "Florida State University",
+            "listed_as": "Florida State University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1661,8 +1786,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "005781934",
+            "name": "Baylor University",
+            "listed_as": "Baylor University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1699,8 +1833,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03vek6s52",
+            "name": "Harvard University",
+            "listed_as": "Harvard University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1739,7 +1882,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -1776,8 +1919,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04gyf1771",
+            "name": "University of California, Irvine",
+            "listed_as": "University of California, Irvine",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1815,8 +1967,17 @@
       },
       "official_url": "https://www.politicalconcepts.org/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02tvcev59",
+            "name": "The New School",
+            "listed_as": "The New School for Social Research",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1888,8 +2049,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02ttsq026",
+            "name": "University of Colorado Boulder",
+            "listed_as": "University of Colorado, Boulder",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -1928,7 +2098,7 @@
       "official_url": "https://www.acpcpa.ca/cpages/current",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -1974,6 +2144,14 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "pheno.ulg.ac.be"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00afp2z80",
+            "name": "University of Liège",
+            "listed_as": "University of Liège",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -2012,8 +2190,17 @@
       },
       "official_url": "https://www.ohiophilosophy.org/home",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05c5js686",
+            "name": "Ashland University",
+            "listed_as": "Ashland University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2097,7 +2284,7 @@
       "official_url": "https://inpact-psychologyconference.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -2137,8 +2324,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "032db5x82",
+            "name": "University of South Florida",
+            "listed_as": "University of South Florida",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2178,8 +2374,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05qwgg493",
+            "name": "Boston University",
+            "listed_as": "Boston University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2218,8 +2423,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02tvcev59",
+            "name": "The New School",
+            "listed_as": "The New School for Social Research",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2261,7 +2475,7 @@
       "official_url": "http://www.icnlp.net/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -2303,7 +2517,7 @@
       "official_url": "https://www.icibe.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -2343,8 +2557,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03a1kwz48",
+            "name": "University of Tübingen",
+            "listed_as": "University of Tübingen",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2384,7 +2607,7 @@
       "official_url": "http://eptc-tcep.net/call-for-papers/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -2420,8 +2643,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05g13zd79",
+            "name": "Toronto Metropolitan University",
+            "listed_as": "Toronto Metropolitan University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2452,8 +2684,17 @@
       ],
       "official_url": "https://journal.lib.uoguelph.ca/index.php/nnhp/announcement/view/288",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01r7awg59",
+            "name": "University of Guelph",
+            "domain": "uoguelph.ca",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2490,7 +2731,7 @@
       "official_url": "https://www.epsse.org/epsse-2027",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -2529,7 +2770,7 @@
       "official_url": "https://sites.google.com/site/legalphilosophyworkshop/cfa-for-2027-lpw?authuser=0",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -2565,8 +2806,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "043mer456",
+            "name": "University of Nebraska–Lincoln",
+            "listed_as": "University of Nebraska, Lincoln",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2606,8 +2856,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05hs6h993",
+            "name": "Michigan State University",
+            "listed_as": "Michigan State University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2647,8 +2906,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05x2bcf33",
+            "name": "Carnegie Mellon University",
+            "listed_as": "Carnegie Mellon University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2684,8 +2952,17 @@
       },
       "official_url": "https://sites.google.com/usc.edu/usc-ucla-conference",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03taz7m60",
+            "name": "University of Southern California",
+            "listed_as": "University of Southern California",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2725,8 +3002,17 @@
       },
       "official_url": "https://forms.cloud.microsoft/e/aECTVA03dF",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04m01e293",
+            "name": "University of York",
+            "listed_as": "University of York",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2762,8 +3048,17 @@
       },
       "official_url": "https://northamericankantsociety.org/page-1830703",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04gyf1771",
+            "name": "University of California, Irvine",
+            "listed_as": "University of California, Irvine",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2801,8 +3096,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04j198w64",
+            "name": "Western Michigan University",
+            "listed_as": "Western Michigan University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2839,8 +3143,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05rfqv493",
+            "name": "East Tennessee State University",
+            "listed_as": "East Tennessee State University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2913,8 +3226,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01tm6cn81",
+            "name": "University of Gothenburg",
+            "listed_as": "University of Gothenburg",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -2960,6 +3282,14 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "cola.unh.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01rmh9n78",
+            "name": "University of New Hampshire",
+            "domain": "unh.edu",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -2993,8 +3323,23 @@
       ],
       "official_url": "http://www.upenn.edu/foundations",
       "verification": {
-        "status": "unverified",
-        "reason": "no journal of this name in the spine"
+        "status": "evidence",
+        "spine": "no journal of this name in the spine",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "upenn.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00b30xv10",
+            "name": "University of Pennsylvania",
+            "domain": "upenn.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3032,8 +3377,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "025r5qe02",
+            "name": "Syracuse University",
+            "listed_as": "Syracuse University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3073,8 +3427,17 @@
       },
       "official_url": "https://www.prindleinstitute.org/mes/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02mks6v46",
+            "name": "DePauw University",
+            "listed_as": "DePauw University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3113,8 +3476,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "012zs8222",
+            "name": "University at Albany, State University of New York",
+            "listed_as": "University at Albany, State University of New York",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3160,6 +3532,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "gonzaga.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03ze70h02",
+            "name": "Gonzaga University",
+            "domain": "gonzaga.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03ze70h02",
+            "name": "Gonzaga University",
+            "listed_as": "Gonzaga University",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -3234,8 +3622,25 @@
       },
       "official_url": "https://filosofie.unibuc.ro/colocviul-national-al-doctoranzilor-cu-participare-internationala-editia-a-ii-a-vivere-despre-viu-si-sensurile-vietii-organizat-de-scoala-doctorala-de-filosofie-a-universitatii/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02x2v6p15",
+            "name": "University of Bucharest",
+            "domain": "unibuc.ro",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02x2v6p15",
+            "name": "University of Bucharest",
+            "listed_as": "University of Bucharest",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3275,8 +3680,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "046ak2485",
+            "name": "Freie Universität Berlin",
+            "listed_as": "Freie Universität Berlin",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3314,8 +3728,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02336z538",
+            "name": "Duquesne University",
+            "listed_as": "Duquesne University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3356,6 +3779,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "wm.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03hsf0573",
+            "name": "William & Mary",
+            "domain": "wm.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03hsf0573",
+            "name": "William & Mary",
+            "listed_as": "William & Mary",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -3393,8 +3832,25 @@
       },
       "official_url": "https://ansgarhoyskole.no/forskning/arrangementer/whats-in-a-good-life-3rd-cross-sectional-conference",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05y8hw592",
+            "name": "Ansgar University College",
+            "domain": "ansgarhoyskole.no",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05y8hw592",
+            "name": "Ansgar University College",
+            "listed_as": "Ansgar University College",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3433,7 +3889,7 @@
       "official_url": "https://inquirynetwork.weebly.com/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -3475,7 +3931,7 @@
       "official_url": "https://iciai.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -3515,8 +3971,17 @@
       },
       "official_url": "https://sites.google.com/view/dre-4-bristol/home",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0524sp257",
+            "name": "University of Bristol",
+            "listed_as": "University of Bristol",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3556,8 +4021,25 @@
       },
       "official_url": "https://hiw.kuleuven.be/cmprpc/events/longtermdevelopmentsleuven2027/home",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05f950310",
+            "name": "KU Leuven",
+            "domain": "kuleuven.be",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05f950310",
+            "name": "KU Leuven",
+            "listed_as": "KU Leuven",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3597,8 +4079,17 @@
       },
       "official_url": "https://eptc-tcep.net/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "056am2717",
+            "name": "Brock University",
+            "listed_as": "Brock University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3638,8 +4129,17 @@
       },
       "official_url": "https://inem2027.sciencesconf.org/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "040af2s02",
+            "name": "University of Helsinki",
+            "listed_as": "University of Helsinki",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3679,8 +4179,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01nrxwf90",
+            "name": "University of Edinburgh",
+            "listed_as": "University of Edinburgh",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3718,8 +4227,17 @@
       },
       "official_url": "https://cshps.ca/annual-conference/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0213rcc28",
+            "name": "Simon Fraser University",
+            "listed_as": "Simon Fraser University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3768,8 +4286,17 @@
       },
       "official_url": "https://aiandphilosophy.org/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "034mtvk83",
+            "name": "LSU New Orleans",
+            "listed_as": "LSU New Orleans",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -3801,7 +4328,7 @@
       "official_url": "https://link.springer.com/collections/hjddfhehgi",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -3835,7 +4362,7 @@
       "official_url": "https://www.the-pamba.com/events",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -3867,7 +4394,7 @@
       "official_url": "https://davidfaraci.com/tomato2",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -3970,8 +4497,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00mkhxb43",
+            "name": "University of Notre Dame",
+            "listed_as": "University of Notre Dame",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4008,7 +4544,7 @@
       "official_url": "https://www.apaonline.org/page/TeachingHub2027CFP",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -4048,7 +4584,7 @@
       "official_url": "https://heidegger-circle.org/wp-content/themes/hcstheme/pdf/CFP_2026.pdf",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -4094,6 +4630,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "umsl.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "037cnag11",
+            "name": "University of Missouri–St. Louis",
+            "domain": "umsl.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "037cnag11",
+            "name": "University of Missouri–St. Louis",
+            "listed_as": "University of Missouri St. Louis",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -4133,8 +4685,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01k97gp34",
+            "name": "TU Dortmund University",
+            "listed_as": "TU Dortmund University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4206,7 +4767,7 @@
       "official_url": "https://www.southcarolinaphilosophy.org/2027-meeting",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -4246,8 +4807,17 @@
       },
       "official_url": "https://www.iacap.org/2026/10/17/iacap-2027/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05ctdxz19",
+            "name": "University of Messina",
+            "listed_as": "University of Messina",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4284,8 +4854,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "012p63287",
+            "name": "University of Groningen",
+            "listed_as": "University of Groningen",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4325,8 +4904,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03qt6ba18",
+            "name": "Georgia State University",
+            "listed_as": "Georgia State University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4366,8 +4954,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01ryk1543",
+            "name": "University of Southampton",
+            "listed_as": "University of Southampton",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4406,7 +5003,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -4446,8 +5043,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "014bh1q35",
+            "name": "Istanbul 29 Mayis University",
+            "listed_as": "Istanbul 29 Mayis University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4488,7 +5094,7 @@
       "official_url": "http://www.SPT2027.cn",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -4527,8 +5133,17 @@
       },
       "official_url": "https://sites.google.com/view/sehi-efficientcause/home",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03fkbz285",
+            "name": "Saint Louis University",
+            "listed_as": "Saint Louis University, Madrid Campus",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4566,8 +5181,17 @@
       },
       "official_url": "https://relcfp.com/cfp/2026/11/12/cfp-mundane-religion-2027/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "025r5qe02",
+            "name": "Syracuse University",
+            "listed_as": "Syracuse University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4607,8 +5231,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "048a87296",
+            "name": "Uppsala University",
+            "listed_as": "Uppsala Universitet",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4646,8 +5279,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01s7b5y08",
+            "name": "University of South Alabama",
+            "listed_as": "University of South Alabama",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4687,8 +5329,17 @@
       },
       "official_url": "https://www.medialab-uniovi.es/VcongresoIF.php",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "006gksa02",
+            "name": "Universidad de Oviedo",
+            "listed_as": "University of Oviedo",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4734,6 +5385,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "ceppa.wp.st-andrews.ac.uk"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02wn5qz54",
+            "name": "University of St Andrews",
+            "domain": "st-andrews.ac.uk",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02wn5qz54",
+            "name": "University of St Andrews",
+            "listed_as": "University of St. Andrews",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -4779,6 +5446,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "publish.illinois.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "047426m28",
+            "name": "University of Illinois Urbana-Champaign",
+            "domain": "illinois.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "047426m28",
+            "name": "University of Illinois Urbana-Champaign",
+            "listed_as": "University of Illinois, Urbana-Champaign",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -4820,8 +5503,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03p3aeb86",
+            "name": "Universidad de Murcia",
+            "listed_as": "Universidad de Murcia",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4865,6 +5557,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "shprs.asu.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03efmqc40",
+            "name": "Arizona State University",
+            "domain": "asu.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03efmqc40",
+            "name": "Arizona State University",
+            "listed_as": "Arizona State University",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -4900,7 +5608,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -4936,8 +5644,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "019tgvf94",
+            "name": "Université Côte d'Azur",
+            "listed_as": "Université Côte d’Azur",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -4975,8 +5692,17 @@
       },
       "official_url": "https://sites.google.com/view/mkf-ffst/english",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00m31ft63",
+            "name": "University of Split",
+            "listed_as": "University of Split",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5017,7 +5743,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -5056,7 +5782,7 @@
       "official_url": "https://politicaltheorynorth.com/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -5094,6 +5820,14 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "sites.duke.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00py81415",
+            "name": "Duke University",
+            "domain": "duke.edu",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -5135,8 +5869,17 @@
       },
       "official_url": "https://indico.global/event/19988/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01e6qks80",
+            "name": "Dalhousie University",
+            "listed_as": "Dalhousie University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5175,8 +5918,25 @@
       },
       "official_url": "https://www.mhh.de/en/institute-centers-research-institutes/institute-of-history-ethics-and-philosophy-of-medicine/events/workshop-attitudes-in-professional-ethics-education",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00f2yqf98",
+            "name": "Medizinische Hochschule Hannover",
+            "domain": "mhh.de",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00f2yqf98",
+            "name": "Medizinische Hochschule Hannover",
+            "listed_as": "Hannover Medical School",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5216,8 +5976,25 @@
       },
       "official_url": "https://www.wpia.uni.lodz.pl/en/5/news/details/republicanism-in-central-and-eastern-europe-methodology-and-history",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05cq64r17",
+            "name": "University of Łódź",
+            "domain": "uni.lodz.pl",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05cq64r17",
+            "name": "University of Łódź",
+            "listed_as": "University of Łódź",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5255,8 +6032,25 @@
       },
       "official_url": "https://uclouvain.be/en/uclouvain_content/21777",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02495e989",
+            "name": "UCLouvain",
+            "domain": "uclouvain.be",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02495e989",
+            "name": "UCLouvain",
+            "listed_as": "Catholic University of Louvain",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5298,7 +6092,7 @@
       "official_url": "https://iis-international.org/its2027/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -5340,7 +6134,7 @@
       "official_url": "https://www.aischolar.com/u/AFvAZb",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -5422,8 +6216,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02n651896",
+            "name": "California State University, San Bernardino",
+            "listed_as": "California State University, San Bernardino",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5463,8 +6266,17 @@
       },
       "official_url": "http://www.Ntxpa.org",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "049emcs32",
+            "name": "The University of Texas at Dallas",
+            "listed_as": "University of Texas at Dallas",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5502,8 +6314,25 @@
       },
       "official_url": "https://www.oist.jp/conference/biosemiotics2027",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02qg15b79",
+            "name": "Okinawa Institute of Science and Technology Graduate University",
+            "domain": "oist.jp",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02qg15b79",
+            "name": "Okinawa Institute of Science and Technology Graduate University",
+            "listed_as": "Okinawa Institute of Science and Technology",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5541,8 +6370,17 @@
       },
       "official_url": "http://oxgradconference.wixsite.com",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "052gg0110",
+            "name": "University of Oxford",
+            "listed_as": "University of Oxford",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5582,8 +6420,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01gmqr298",
+            "name": "Vita-Salute San Raffaele University",
+            "listed_as": "Vita-Salute San Raffaele University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5621,8 +6468,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02y3ad647",
+            "name": "University of Florida",
+            "listed_as": "University of Florida",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5658,8 +6514,17 @@
       },
       "official_url": "https://byungchulhanstudies.org",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04xp48827",
+            "name": "European University Cyprus",
+            "listed_as": "European University Cyprus",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5699,8 +6564,17 @@
       },
       "official_url": "https://www.fregesociety.org/events/ifs-2027-bi-annual-meeting",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "listed_as": "University of Vienna",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5745,6 +6619,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "liberalarts.tulane.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "04vmvtb21",
+            "name": "Tulane University",
+            "domain": "tulane.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04vmvtb21",
+            "name": "Tulane University",
+            "listed_as": "Tulane University",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -5790,6 +6680,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "upf.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "04n0g0b29",
+            "name": "Universitat Pompeu Fabra",
+            "domain": "upf.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04n0g0b29",
+            "name": "Universitat Pompeu Fabra",
+            "listed_as": "Universitat Pompeu Fabra",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -5827,8 +6733,17 @@
       },
       "official_url": "https://forms.gle/McNGq1VnH3kSfonn6",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "012p63287",
+            "name": "University of Groningen",
+            "listed_as": "University of Groningen",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5866,8 +6781,17 @@
       },
       "official_url": "https://mcct.site/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00t67pt25",
+            "name": "Birmingham City University",
+            "listed_as": "Birmingham City University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5907,8 +6831,17 @@
       },
       "official_url": "https://classifyingthemind.com/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02x2v6p15",
+            "name": "University of Bucharest",
+            "listed_as": "University of Bucharest",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5946,8 +6879,17 @@
       },
       "official_url": "https://www.jonathanschaffer.org/mayhem2027-apply.html",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05vt9qd57",
+            "name": "Rutgers, The State University of New Jersey",
+            "listed_as": "Rutgers University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -5986,8 +6928,17 @@
       },
       "official_url": "https://www.bmoralproject.com/cfp-workshop-april-2027",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05m7pjf47",
+            "name": "University College Dublin",
+            "listed_as": "University College Dublin",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6027,8 +6978,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00b30xv10",
+            "name": "University of Pennsylvania",
+            "listed_as": "University of Pennsylvania",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6073,6 +7033,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "blogs.uoregon.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "0293rh119",
+            "name": "University of Oregon",
+            "domain": "uoregon.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0293rh119",
+            "name": "University of Oregon",
+            "listed_as": "University of Oregon",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -6112,8 +7088,17 @@
       },
       "official_url": "https://melissajacquart.com/public-philosophy-in-theory-and-practice-2027/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01e3m7079",
+            "name": "University of Cincinnati",
+            "listed_as": "University of Cincinnati",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6155,7 +7140,7 @@
       "official_url": "https://www.icaies.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -6194,8 +7179,17 @@
       },
       "official_url": "https://isosonline.org/Upcoming-conference",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00rs6vg23",
+            "name": "The Ohio State University",
+            "listed_as": "The Ohio State University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6235,8 +7229,17 @@
       },
       "official_url": "https://sure-workshop.weebly.com/current-workshop.html",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "025r5qe02",
+            "name": "Syracuse University",
+            "listed_as": "Syracuse University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6273,8 +7276,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0190ak572",
+            "name": "New York University",
+            "listed_as": "New York University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6318,6 +7330,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "bentley.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01px48m89",
+            "name": "Bentley University",
+            "domain": "bentley.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01px48m89",
+            "name": "Bentley University",
+            "listed_as": "Bentley University",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -6356,7 +7384,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -6396,8 +7424,17 @@
       },
       "official_url": "https://www.socphilpsych.org/meetings.html",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00jmfr291",
+            "name": "University of Michigan",
+            "listed_as": "University of Michigan, Ann Arbor",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6431,8 +7468,23 @@
       ],
       "official_url": "https://www.wlu.edu/mudd-center/mudd-undergraduate-journal-of-ethics",
       "verification": {
-        "status": "unverified",
-        "reason": "no journal of this name in the spine"
+        "status": "evidence",
+        "spine": "no journal of this name in the spine",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "wlu.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05r9xgf14",
+            "name": "Washington and Lee University",
+            "domain": "wlu.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6470,8 +7522,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "020f3ap87",
+            "name": "University of Tennessee at Knoxville",
+            "listed_as": "University of Tennessee",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6548,7 +7609,7 @@
       "official_url": "https://www.iaria.org/conferences2027/ACHI27.html",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -6589,7 +7650,7 @@
       "official_url": "https://s2027.siggraph.org/program/technical-papers/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -6630,7 +7691,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -6670,8 +7731,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05m7pjf47",
+            "name": "University College Dublin",
+            "listed_as": "University College Dublin",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6709,7 +7779,7 @@
       "official_url": "https://cscp-scpc.ca/?page_id=6",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -6747,8 +7817,17 @@
       },
       "official_url": "https://forseeproject.eu/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04dngzj56",
+            "name": "American University of Armenia",
+            "listed_as": "American University of Armenia",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6787,6 +7866,14 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "pjaesthetics.uj.edu.pl"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03bqmcz70",
+            "name": "Jagiellonian University",
+            "domain": "uj.edu.pl",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -6853,8 +7940,23 @@
       ],
       "official_url": "https://puncta.journals.villanova.edu/index.php/puncta/announcement/view/15",
       "verification": {
-        "status": "unverified",
-        "reason": "a one-word name is not matched without an address or an ISSN"
+        "status": "evidence",
+        "spine": "a one-word name is not matched without an address or an ISSN",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "puncta.journals.villanova.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02g7kd627",
+            "name": "Villanova University",
+            "domain": "villanova.edu",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6887,7 +7989,7 @@
       "official_url": "https://icsacinstitute.org/journal",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -6921,7 +8023,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -6959,8 +8061,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01a77tt86",
+            "name": "University of Warwick",
+            "listed_as": "University of Warwick",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -6998,8 +8109,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00a2xv884",
+            "name": "Zhejiang University",
+            "listed_as": "Zhejiang University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7032,8 +8152,17 @@
       ],
       "official_url": "https://www.cle.unicamp.br/cle/pt-br/node/2296?language_content_entity=pt-br",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "04wffgt70",
+            "name": "Universidade Estadual de Campinas (UNICAMP)",
+            "domain": "unicamp.br",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7068,8 +8197,17 @@
       },
       "official_url": "https://billdavis0.wixsite.com/ghc-2027",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03xg8pv73",
+            "name": "Covenant College",
+            "listed_as": "Covenant College",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7110,7 +8248,7 @@
       "official_url": "https://www.withthegreats.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -7154,6 +8292,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "ntu.edu.sg"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02e7b5302",
+            "name": "Nanyang Technological University",
+            "domain": "ntu.edu.sg",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02e7b5302",
+            "name": "Nanyang Technological University",
+            "listed_as": "Nanyang Technological University",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -7193,8 +8347,17 @@
       },
       "official_url": "https://www.frankfurt-school.de/en/events/frankmeta-conference",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05gxyna29",
+            "name": "Frankfurt School of Finance & Management",
+            "listed_as": "Frankfurt School of Finance & Management",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7233,7 +8396,7 @@
       "official_url": "https://conference2027.rcell.co.in",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -7269,8 +8432,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02wn5qz54",
+            "name": "University of St Andrews",
+            "listed_as": "University of St Andrews",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7348,6 +8520,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "philosophy.jhu.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00za53h95",
+            "name": "Johns Hopkins University",
+            "domain": "jhu.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00za53h95",
+            "name": "Johns Hopkins University",
+            "listed_as": "Johns Hopkins University",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -7387,8 +8575,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "listed_as": "University of Vienna",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7425,8 +8622,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "032db5x82",
+            "name": "University of South Florida",
+            "listed_as": "University of South Florida",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7464,8 +8670,17 @@
       },
       "official_url": "https://dgs2027.eventsairsite.com/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "listed_as": "University of Vienna",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7536,8 +8751,25 @@
       },
       "official_url": "https://generic.unipv.it/en/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "00s6t1f81",
+            "name": "University of Pavia",
+            "domain": "unipv.it",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00s6t1f81",
+            "name": "University of Pavia",
+            "listed_as": "University of Pavia",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7569,7 +8801,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -7615,6 +8847,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "ethicsofblamingpraisinggroupagents.univie.ac.at"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "domain": "univie.ac.at",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "listed_as": "University of Vienna",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -7648,8 +8896,18 @@
       ],
       "official_url": "https://revistas.fcsh.unl.pt/cinema/announcement",
       "verification": {
-        "status": "unverified",
-        "reason": "a one-word name is not matched without an address or an ISSN"
+        "status": "evidence",
+        "spine": "a one-word name is not matched without an address or an ISSN",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02xankh89",
+            "name": "Universidade Nova de Lisboa",
+            "domain": "unl.pt",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7681,8 +8939,15 @@
       ],
       "official_url": "https://prometheus.students.jh.edu/?page_id=192",
       "verification": {
-        "status": "unverified",
-        "reason": "no journal of this name in the spine"
+        "status": "evidence",
+        "spine": "no journal of this name in the spine",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "prometheus.students.jh.edu"
+          }
+        ]
       },
       "sources": [
         {
@@ -7720,8 +8985,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04vnq7t77",
+            "name": "University of Stuttgart",
+            "listed_as": "University of Stuttgart",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7790,8 +9064,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02crff812",
+            "name": "University of Zurich",
+            "listed_as": "University of Zürich",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7829,8 +9112,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04gnjpq42",
+            "name": "National and Kapodistrian University of Athens",
+            "listed_as": "National and Kapodistrian University of Athens",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -7900,8 +9192,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01k97gp34",
+            "name": "TU Dortmund University",
+            "listed_as": "TU Dortmund University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8019,8 +9320,18 @@
       "topics": [],
       "official_url": "https://www.filosoficas.unam.mx/sitio/critica-the-vindication-of-epistemic-norms#.",
       "verification": {
-        "status": "unverified",
-        "reason": "no journal of this name in the spine"
+        "status": "evidence",
+        "spine": "no journal of this name in the spine",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01tmp8f25",
+            "name": "Universidad Nacional Autónoma de México",
+            "domain": "unam.mx",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8076,6 +9387,14 @@
           {
             "source": "cas",
             "zone": "4"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03nadee84",
+            "name": "Vilnius University",
+            "domain": "vu.lt",
+            "as_of": "2026-12-14"
           }
         ],
         "as_of": "2026-07-13"
@@ -8112,7 +9431,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -8144,7 +9463,7 @@
       "official_url": "https://www.thebsp.org.uk/expression-of-interest-in-hosting-the-international-symposium/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -8182,8 +9501,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0405mnx93",
+            "name": "Texas Tech University",
+            "listed_as": "Texas Tech University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8221,8 +9549,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03yjb2x39",
+            "name": "University of Calgary",
+            "listed_as": "University of Calgary",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8262,8 +9599,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04hfkdb50",
+            "name": "Knox College",
+            "listed_as": "Knox College",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8301,8 +9647,17 @@
       },
       "official_url": "http://digitalworldsworkshop.com",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04a5szx83",
+            "name": "University of North Dakota",
+            "listed_as": "University of North Dakota",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8340,8 +9695,17 @@
       },
       "official_url": "https://northcarolinaphilosophicalsociety.org/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01vx35703",
+            "name": "East Carolina University",
+            "listed_as": "East Carolina University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8381,8 +9745,17 @@
       },
       "official_url": "https://plpoxford.org/graduate-forum/seminars",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "052gg0110",
+            "name": "University of Oxford",
+            "listed_as": "University of Oxford",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8423,7 +9796,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -8517,8 +9890,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "047rhhm47",
+            "name": "Brigham Young University",
+            "listed_as": "Brigham Young University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8556,8 +9938,17 @@
       },
       "official_url": "https://tempo-conference.net/index.html",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05vt9qd57",
+            "name": "Rutgers, The State University of New Jersey",
+            "listed_as": "Rutgers University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8596,8 +9987,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05nkf0n29",
+            "name": "University of New Brunswick",
+            "listed_as": "University of New Brunswick",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8670,8 +10070,17 @@
       },
       "official_url": "https://phom.sciencesconf.org/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "052xwpe12",
+            "name": "EM Normandie Business School",
+            "listed_as": "EM Normandie",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8711,8 +10120,17 @@
       },
       "official_url": "https://www.rpephilworkshop.com/home",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00jmfr291",
+            "name": "University of Michigan",
+            "listed_as": "University of Michigan",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8751,7 +10169,7 @@
       "official_url": "http://Icdcusa.com",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -8791,8 +10209,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "038t36y30",
+            "name": "Heidelberg University",
+            "listed_as": "Ruprecht-Karls- Universität Heidelberg",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8830,8 +10257,17 @@
       },
       "official_url": "https://forms.gle/GSLtCyK3W5NJPJU29",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01an7q238",
+            "name": "University of California, Berkeley",
+            "listed_as": "University of California, Berkeley",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8870,8 +10306,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03mnxwj46",
+            "name": "Metropolitan State University of Denver",
+            "listed_as": "Metropolitan State University of Denver",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8909,8 +10354,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "024mw5h28",
+            "name": "University of Chicago",
+            "listed_as": "University of Chicago",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -8955,6 +10409,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "hpsc.indiana.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02k40bc56",
+            "name": "Indiana University Bloomington",
+            "domain": "indiana.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02k40bc56",
+            "name": "Indiana University Bloomington",
+            "listed_as": "Indiana University, Bloomington",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -8993,8 +10463,17 @@
       },
       "official_url": "https://kentuckyphilosophy.blogspot.com/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02k3smh20",
+            "name": "University of Kentucky",
+            "listed_as": "University of Kentucky",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9032,8 +10511,17 @@
       },
       "official_url": "https://ewep2027.github.io/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03yrrjy16",
+            "name": "University of Southern Denmark",
+            "listed_as": "University of Southern Denmark",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9071,8 +10559,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04wx3x242",
+            "name": "Marist University",
+            "listed_as": "Marist University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9111,7 +10608,7 @@
       "official_url": "http://www.collegioborromeo.it",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -9152,7 +10649,7 @@
       "official_url": "https://conferences.graphicsinterface.org/2027/submissions/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -9191,8 +10688,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "043nxc105",
+            "name": "Universitat de València",
+            "listed_as": "University of Valencia",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9230,8 +10736,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "020bcb226",
+            "name": "Oakton Community College",
+            "listed_as": "Oakton Community College",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9268,8 +10783,17 @@
       },
       "official_url": "https://sites.google.com/berkeley.edu/bsd2027/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01an7q238",
+            "name": "University of California, Berkeley",
+            "listed_as": "University of California, Berkeley",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9306,7 +10830,7 @@
       "official_url": "https://philosophyandai.wordpress.com/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -9344,8 +10868,17 @@
       },
       "official_url": "https://ospaic.org",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00za53h95",
+            "name": "Johns Hopkins University",
+            "listed_as": "Johns Hopkins University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9383,8 +10916,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01aff2v68",
+            "name": "University of Waterloo",
+            "listed_as": "University of Waterloo",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9421,7 +10963,7 @@
       "official_url": "https://www.shanyafeng.com/hkust-aw",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -9546,8 +11088,17 @@
       },
       "official_url": "https://krismclain.com/taim-transforming-antiquities-in-the-midwest/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04gr4te78",
+            "name": "Marquette University",
+            "listed_as": "Marquette University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9586,7 +11137,7 @@
       "official_url": "https://spcw.org/annual-conference",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -9626,7 +11177,7 @@
       "official_url": "https://thestructureofnormativity.net/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -9665,7 +11216,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -9735,8 +11286,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "023b0x485",
+            "name": "Johannes Gutenberg University Mainz",
+            "listed_as": "Johannes Gutenberg University Mainz",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9775,8 +11335,17 @@
       },
       "official_url": "https://forms.gle/dQGPjNAKenEmDfr28",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "047rhhm47",
+            "name": "Brigham Young University",
+            "listed_as": "Brigham Young University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9814,8 +11383,17 @@
       },
       "official_url": "https://wfap.philo.at/whos-afraid-of-moral-language-graduate-conference/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03prydq77",
+            "name": "University of Vienna",
+            "listed_as": "University of Vienna",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9853,8 +11431,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03c4atk17",
+            "name": "Università della Svizzera italiana",
+            "listed_as": "Universitá della Svizzera Italiana",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9892,8 +11479,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00mkhxb43",
+            "name": "University of Notre Dame",
+            "listed_as": "University of Notre Dame",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9931,8 +11527,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05xg72x27",
+            "name": "Norwegian University of Science and Technology",
+            "listed_as": "Norwegian University of Science and Technology",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -9972,8 +11577,17 @@
       },
       "official_url": "https://poplex.squarespace.com/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "052gg0110",
+            "name": "University of Oxford",
+            "listed_as": "Oxford University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10012,7 +11626,7 @@
       "official_url": "https://mobilehci.acm.org/2027/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -10048,8 +11662,25 @@
       },
       "official_url": "http://www.helsinki.fi/en/networks/international-institute-applied-aesthetics",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "040af2s02",
+            "name": "University of Helsinki",
+            "domain": "helsinki.fi",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "040af2s02",
+            "name": "University of Helsinki",
+            "listed_as": "University of Helsinki",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10088,8 +11719,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0053n5071",
+            "name": "West Chester University",
+            "listed_as": "West Chester University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10173,7 +11813,7 @@
       "official_url": "https://catedrainditexalgoritmosverdes.com/en/green-artificial-intelligence-symposium-ii/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -10212,8 +11852,17 @@
       },
       "official_url": "https://principia.ufsc.br/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "041akq887",
+            "name": "Universidade Federal de Santa Catarina",
+            "listed_as": "Universidade Federal de Santa Catarina",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10251,8 +11900,17 @@
       },
       "official_url": "https://eacap.github.io/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04h9pn542",
+            "name": "Seoul National University",
+            "listed_as": "Seoul National University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10290,8 +11948,25 @@
       },
       "official_url": "https://balkanedu27.conf.uoi.gr/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "01qg3j183",
+            "name": "University of Ioannina",
+            "domain": "uoi.gr",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01qg3j183",
+            "name": "University of Ioannina",
+            "listed_as": "University of Ioannina",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10331,8 +12006,17 @@
       },
       "official_url": "https://17bragameetings.weebly.com",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "037wpkx04",
+            "name": "University of Minho",
+            "listed_as": "University of Minho",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10374,7 +12058,7 @@
       "official_url": "https://haxd-conference.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -10416,7 +12100,7 @@
       "official_url": "https://intelligent-systems.net/hcai/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -10461,6 +12145,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "meta.phil.ufl.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02y3ad647",
+            "name": "University of Florida",
+            "domain": "ufl.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05p1j8758",
+            "name": "Kansas State University",
+            "listed_as": "Kansas State University",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -10494,7 +12194,7 @@
       "official_url": "https://drive.google.com/file/d/1sSn46lDQNhIsMhtQPhI0TuXFeKgLsN6h/view?usp=drive_link",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -10534,8 +12234,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0220mzb33",
+            "name": "King's College London",
+            "listed_as": "King's College London",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10600,7 +12309,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -10633,7 +12342,7 @@
       "official_url": "https://humestudies.humesociety.org/index.php/hs/en",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -10671,8 +12380,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05591te55",
+            "name": "Ludwig-Maximilians-Universität München",
+            "listed_as": "LMU Munich",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10710,8 +12428,17 @@
       },
       "official_url": "https://epsa2027.org/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00y0xnp53",
+            "name": "Warsaw University of Technology",
+            "listed_as": "Warsaw University of Technology",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10750,8 +12477,25 @@
       },
       "official_url": "https://ff.uhk.cz/criticalthinking/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05k238v14",
+            "name": "University of Hradec Králové",
+            "domain": "uhk.cz",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05k238v14",
+            "name": "University of Hradec Králové",
+            "listed_as": "University of Hradec Králové",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10819,8 +12563,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04ydmy275",
+            "name": "University of Massachusetts Boston",
+            "listed_as": "University of Massachusetts, Boston",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -10857,8 +12610,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0168r3w48",
+            "name": "University of California San Diego",
+            "listed_as": "University of California, San Diego",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11034,7 +12796,7 @@
       "official_url": "https://www.internationalsocietyformilitaryethics.org/2027-conference",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -11067,8 +12829,15 @@
       ],
       "official_url": "https://studiasemiotyczne.pts.edu.pl/",
       "verification": {
-        "status": "unverified",
-        "reason": "no journal of this name in the spine"
+        "status": "evidence",
+        "spine": "no journal of this name in the spine",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "studiasemiotyczne.pts.edu.pl"
+          }
+        ]
       },
       "sources": [
         {
@@ -11142,7 +12911,7 @@
       "official_url": "https://caelo.seplo.org",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -11180,8 +12949,17 @@
       },
       "official_url": "https://enposs.eu/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04pp8hn57",
+            "name": "Utrecht University",
+            "listed_as": "Utrecht University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11215,7 +12993,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -11255,8 +13033,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "0160cpw27",
+            "name": "University of Alberta",
+            "listed_as": "University of Alberta",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11321,7 +13108,7 @@
       "official_url": "https://marcsandersfoundation.org/metaethics/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -11429,6 +13216,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "academics.hamilton.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05709zb94",
+            "name": "Hamilton College",
+            "domain": "hamilton.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05709zb94",
+            "name": "Hamilton College",
+            "listed_as": "Hamilton College",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -11470,8 +13273,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02s6k3f65",
+            "name": "University of Basel",
+            "listed_as": "University of Basel",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11511,8 +13323,17 @@
       },
       "official_url": "https://trustaimedicine.weebly.com/7icph.html",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "043pwc612",
+            "name": "Universidade do Porto",
+            "listed_as": "University of Porto",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11547,8 +13368,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "024mw5h28",
+            "name": "University of Chicago",
+            "listed_as": "University of Chicago",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11590,7 +13420,7 @@
       "official_url": "http://icist.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -11629,8 +13459,17 @@
       },
       "official_url": "https://the-gadfly-symposium.org",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "002g57a93",
+            "name": "Eastern Washington University",
+            "listed_as": "Eastern Washington University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11668,8 +13507,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01tm6cn81",
+            "name": "University of Gothenburg",
+            "listed_as": "University of Gothenburg",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11706,8 +13554,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01nrxwf90",
+            "name": "University of Edinburgh",
+            "listed_as": "The University of Edinburgh",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11749,7 +13606,7 @@
       "official_url": "http://www.icacte.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -11788,8 +13645,17 @@
       },
       "official_url": "https://www.facebook.com/LIPS.org",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "004hyqr12",
+            "name": "Suffolk County Community College",
+            "listed_as": "SUNY Suffolk County Community College",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11829,8 +13695,17 @@
       },
       "official_url": "https://tinyurl.com/wow2027",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01jdpyv68",
+            "name": "Saarland University",
+            "listed_as": "Saarland University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11869,8 +13744,17 @@
       },
       "official_url": "https://sites.google.com/site/dshoemakr/nowar?authuser=0",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05bnh6r87",
+            "name": "Cornell University",
+            "listed_as": "Cornell University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11910,7 +13794,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -11950,8 +13834,25 @@
       },
       "official_url": "https://events.illc.uva.nl/Tbilisi/Tbilisi2027/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "04dkp9463",
+            "name": "University of Amsterdam",
+            "domain": "uva.nl",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05fd1hd85",
+            "name": "Tbilisi State University",
+            "listed_as": "the Tbilisi State University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -11993,7 +13894,7 @@
       "official_url": "https://dmhw.net",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -12124,7 +14025,7 @@
       "official_url": "https://aiaj.ifzg.hr/index.php/conferences/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -12243,8 +14144,17 @@
       },
       "official_url": "https://www.ppelintheglobalsouth.com/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02mhbdp94",
+            "name": "Universidad de Los Andes",
+            "listed_as": "University of Los Andes",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -12314,7 +14224,7 @@
       "official_url": "https://www.alws.at/symposium/48th-international-wittgenstein-symposium-2027/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -12418,8 +14328,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "01g0q1j14",
+            "name": "Converse College",
+            "listed_as": "Converse College",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -12455,7 +14374,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -12497,7 +14416,7 @@
       "official_url": "https://ht.acm.org/ht2027/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -12535,8 +14454,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "00rxpqe74",
+            "name": "Providence College",
+            "listed_as": "Providence College",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -12609,8 +14537,17 @@
       },
       "official_url": "https://www.mcmp.philosophie.uni-muenchen.de/contact/index.html",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05591te55",
+            "name": "Ludwig-Maximilians-Universität München",
+            "listed_as": "Ludwig-Maximilians-Universität München",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -12656,6 +14593,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "deweycenter.siu.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "049kefs16",
+            "name": "Southern Illinois University Carbondale",
+            "domain": "siu.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "049kefs16",
+            "name": "Southern Illinois University Carbondale",
+            "listed_as": "Southern Illinois University Carbondale",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -12729,8 +14682,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "016476m91",
+            "name": "University of Aberdeen",
+            "listed_as": "University of Aberdeen",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -12766,7 +14728,7 @@
       "official_url": "https://www.jis3.org/symposium2027",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -12805,7 +14767,7 @@
       "official_url": "https://www.graphicslink.co.uk/ivconference/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -12845,8 +14807,25 @@
       },
       "official_url": "https://philosophica.umcs.pl/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "015h0qg34",
+            "name": "Maria Curie-Skłodowska University",
+            "domain": "umcs.pl",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "015h0qg34",
+            "name": "Maria Curie-Skłodowska University",
+            "listed_as": "Maria Curie-Sklodowska University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -12888,7 +14867,7 @@
       "official_url": "http://www.nlpai.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -12930,7 +14909,7 @@
       "official_url": "http://www.icoai.org",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -12961,8 +14940,17 @@
       ],
       "official_url": "https://projects.unifr.ch/leu/essay-competition-what-does-equality-require-in-the-long-run-and-at-what-cost-to-well-being/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "022fs9h90",
+            "name": "University of Fribourg",
+            "domain": "unifr.ch",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -13048,7 +15036,7 @@
       "official_url": "https://forms.gle/33BYjmAcfFEoV8qXA",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -13145,7 +15133,7 @@
       "official_url": "https://drive.google.com/file/d/1_ZpNgk0TnTVVSnunHzA1B-DQeu0iJ6zC/view",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -13177,7 +15165,7 @@
       "official_url": "https://link.springer.com/collections/affaggfjbb",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -13211,8 +15199,18 @@
       ],
       "official_url": "https://revistas.ugm.cl/index.php/rakad/about/submissions",
       "verification": {
-        "status": "unverified",
-        "reason": "no journal of this name in the spine"
+        "status": "evidence",
+        "spine": "no journal of this name in the spine",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05wygq130",
+            "name": "Universidad Gabriela Mistral",
+            "domain": "ugm.cl",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -13246,8 +15244,18 @@
       ],
       "official_url": "https://rifl.unical.it/index.php/rifl/announcement/view/37",
       "verification": {
-        "status": "unverified",
-        "reason": "no journal of this name in the spine"
+        "status": "evidence",
+        "spine": "no journal of this name in the spine",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02rc97e94",
+            "name": "University of Calabria",
+            "domain": "unical.it",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -13280,7 +15288,7 @@
       "official_url": "https://www.giornalecritico.it/hans-blumenberg-forme-del-senso",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -13318,7 +15326,7 @@
       "official_url": "http://www.impossible.sk",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -13364,6 +15372,22 @@
             "source": "address",
             "kind": "academic-domain",
             "host": "colorado.edu"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "02ttsq026",
+            "name": "University of Colorado Boulder",
+            "domain": "colorado.edu",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02ttsq026",
+            "name": "University of Colorado Boulder",
+            "listed_as": "University of Colorado, Boulder",
+            "as_of": "2026-12-14"
           }
         ]
       },
@@ -13405,8 +15429,17 @@
       },
       "official_url": "https://universityofsouthcarolina-yrckc.formstack.com/forms/junior_faculty_workshop_on_unalienable_rights",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "02b6qw903",
+            "name": "University of South Carolina",
+            "listed_as": "University of South Carolina",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -13446,8 +15479,17 @@
       },
       "official_url": null,
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "047s2c258",
+            "name": "University of Maryland, College Park",
+            "listed_as": "University of Maryland, College Park",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -13488,7 +15530,7 @@
       "official_url": "https://calenda.org/1448381",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -13726,8 +15768,25 @@
       },
       "official_url": "https://www.cola.flf.vu.lt/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03nadee84",
+            "name": "Vilnius University",
+            "domain": "vu.lt",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03nadee84",
+            "name": "Vilnius University",
+            "listed_as": "Vilnius University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -13769,7 +15828,7 @@
       "official_url": "https://www.iaria.org/conferences2027/CENTRIC27.html",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -13807,8 +15866,17 @@
       },
       "official_url": "https://peircesociety.org/2027-general-meeting/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "03yjb2x39",
+            "name": "University of Calgary",
+            "listed_as": "University of Calgary",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -13846,8 +15914,17 @@
       },
       "official_url": "https://eacap.github.io/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "04h9pn542",
+            "name": "Seoul National University",
+            "listed_as": "Seoul National University",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -13881,7 +15958,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -13991,7 +16068,7 @@
       "official_url": "https://www.naape.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -14025,8 +16102,23 @@
       ],
       "official_url": "https://pfk.qom.ac.ir/?lang=en",
       "verification": {
-        "status": "unverified",
-        "reason": "no journal of this name in the spine"
+        "status": "evidence",
+        "spine": "no journal of this name in the spine",
+        "signals": [
+          {
+            "source": "address",
+            "kind": "academic-domain",
+            "host": "pfk.qom.ac.ir"
+          },
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "03ddeer04",
+            "name": "University of Qom",
+            "domain": "qom.ac.ir",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -14063,7 +16155,7 @@
       "official_url": "https://simposioconsciencia.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -14133,8 +16225,17 @@
       },
       "official_url": "https://www.ontologia.info",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "000xsnr85",
+            "name": "University of the Basque Country",
+            "listed_as": "University of the Basque Country",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -14166,7 +16267,7 @@
       "official_url": null,
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -14211,7 +16312,7 @@
       "official_url": "https://algorithmacy.org/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -14259,8 +16360,25 @@
       },
       "official_url": "https://ff.uhk.cz/navigating/",
       "verification": {
-        "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "status": "evidence",
+        "signals": [
+          {
+            "source": "ror",
+            "basis": "address",
+            "id": "05k238v14",
+            "name": "University of Hradec Králové",
+            "domain": "uhk.cz",
+            "as_of": "2026-12-14"
+          },
+          {
+            "source": "ror",
+            "basis": "listed-host",
+            "id": "05k238v14",
+            "name": "University of Hradec Králové",
+            "listed_as": "University of Hradec Králové",
+            "as_of": "2026-12-14"
+          }
+        ]
       },
       "sources": [
         {
@@ -14330,7 +16448,7 @@
       "official_url": "http://www.analogycongress.com",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -14476,7 +16594,7 @@
       "official_url": "https://rowman.com/Action/SERIES/_/LEXPRE",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -14508,7 +16626,7 @@
       "official_url": "https://rowman.com/Action/Series/_/LEXPCF",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -14540,7 +16658,7 @@
       "official_url": "https://brill.com/display/serial/RPCTS?contents=about",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
@@ -14572,7 +16690,7 @@
       "official_url": "https://www.bloomsbury.com/uk/series/off-the-fence-morality-politics-and-society/",
       "verification": {
         "status": "unverified",
-        "reason": "no series in the spine and no address on an academic or a society domain"
+        "reason": "no series in the spine, no address on an academic, institution or society domain, no listed host on the institution list"
       },
       "sources": [
         {
