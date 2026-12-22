@@ -117,3 +117,8 @@ a paper appeared, not where it should have been sent.
   venue matching both topics; third when the method is qualitative.
 - **A listed venue can score below an unlisted one.** The order puts matches
   first, so a match at 45 may stand above a venue without one at 50.
+
+**Later on 2026-12-22:** 31 conference entries got their topic tables, so the ties
+at 50 described above no longer apply to them. The constants were not fitted again.
+One effect to know: at 500 articles a topic of a very large conference has full
+marks at a small share. All ten NeurIPS topics do, some at 3.0% of its papers.
