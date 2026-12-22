@@ -2,7 +2,9 @@
 
 Open calls: special issues, single rounds of a conference, workshops, summer
 schools, prizes. Each call is a record of facts with the address it was read
-from. The first version reads one site, PhilEvents (philosophy), on 2026-12-22.
+from. The first version reads two sites, both on 2026-12-22: PhilEvents
+(philosophy) and WikiCFP (its categories for philosophy, ethics, psychology,
+cognitive science and human-computer interaction).
 
 A call is not an entry. The journal or the recurring conference has an entry
 under `skills/journal-atlas/references/journals/`; a call is something that
@@ -89,6 +91,12 @@ philosopher's work, a prize that bears a name) is part of its title and stays. T
 CI) rejects unknown fields, fields for people or for text, any value holding an
 e-mail address or an "@name" handle, and a title too long to be a title.
 
+A record says that a call was announced, and where. It is not a recommendation:
+an aggregator carries whatever is posted to it, and nothing here judges the
+event or the journal behind a call. The one thing a parser sets aside is a row
+that contradicts itself (on WikiCFP, an event dated before its own deadline);
+`sources.json` counts those as `set_aside`.
+
 ## One call, one record
 
 A listing joins an existing record when
@@ -151,6 +159,7 @@ stays a `standalone` call of kind `publication`.
 | Site | Role | Field | How it is read | Status |
 |---|---|---|---|---|
 | [PhilEvents](https://philevents.org) | aggregator | philosophy | The two lists of calls (`/publicationCfps`, `/conferenceCfps`) and each call's page. No feed was found on the pages read. `robots.txt` disallows only `/ajax/`, which is never asked for | read, 2026-12-22 |
+| [WikiCFP](http://www.wikicfp.com) | aggregator | the categories listed in `cfp/sources/wikicfp.py` | Each category's list down to its row "Expired CFPs", and each open call's page. The site answers on http only. `robots.txt` disallows nothing for this reader and sets `Crawl-delay: 5`; the site's data page asks for at most one query every five seconds. Licensed CC BY-SA 3.0 | read, 2026-12-22 |
 
 First read, 2026-12-22: the two lists named 347 calls (114 publication, 233
 event) and all 347 were read, with 345 requests five seconds apart and no page
@@ -162,8 +171,19 @@ them). Every record has a deadline. Not found on the site: subject headings for
 36 records, the call's own address for 120, the organizer for 2 of the 232
 events, city and country for 8 of them.
 
+WikiCFP, first read 2026-12-22: seven category lists and 36 call pages, 44
+requests five seconds apart, none refused. Of the 36 open calls listed, 2
+contradicted themselves and were set aside. Of the 34 kept, one was posted
+twice and 4 were already here from PhilEvents (1 joined by the rule below, 3 by
+a reviewer), so 29 records were added and 4 gained a second address. Every one
+has a deadline, subject headings and the call's own address. The site has no
+field for an organizer or a journal; of the 28 events, 4 have no place that
+could be read. The dataset now holds 372 records: 13 linked to 10 entries, 61
+naming a journal that has no entry (53 journals in `venue-candidates.json`).
+
 The reader (`skills/journal-atlas/scripts/cfp/fetch.py`) asks `robots.txt`
-first, waits at least 3 seconds between requests (5 by default), and keeps
+first, waits at least 3 seconds between requests (5 by default, longer when
+the site's `robots.txt` sets a longer `Crawl-delay`), and keeps
 pages in a cache outside the repository (`~/.cache/journal-atlas/calls/`). Its
 User-Agent is `journal-atlas-scripts`: no e-mail address and no person's name.
 
@@ -214,8 +234,8 @@ def read(fetcher, today, details=True, known=None, report=None):
    pages where the site offers one.
 3. Add the module to `SOURCES` in `cfp/sources/__init__.py` and a row to the
    table above.
-4. Add tests to `skills/journal-atlas/scripts/tests/test_calls.py` with pages
-   written by hand in the shape of the site's pages. Do not commit pages
+4. Add tests beside `skills/journal-atlas/scripts/tests/test_calls.py` (a file
+   of the site's own, like `test_calls_wikicfp.py`) with pages written by hand in the shape of the site's pages. Do not commit pages
    saved from the site.
 5. Run `collect_calls.py`, look at the pairs it prints as possible duplicates
    and at the new candidates, and commit the three generated files.
@@ -244,3 +264,8 @@ the site does not add it back.
 
 The data is licensed CC BY-SA 4.0, like the rest of the knowledge base. The
 scripts, the parsers included, are MIT.
+
+Records with a `wikicfp` source draw on [WikiCFP](http://www.wikicfp.com),
+which is licensed CC BY-SA 3.0; each keeps the address of its WikiCFP page in
+`sources`. What is taken is the facts listed above, restated in this dataset's
+fields, never the text of a call.

@@ -117,7 +117,7 @@ _KIND_RULES = [
     ("prize", r"\b(?:prize|award|essay (?:competition|contest))\b"),
     ("summer-school", r"\b(?:summer|winter|spring|autumn|fall) (?:school|institute)\b"),
     ("special-issue", r"\b(?:special (?:issue|section)|topical collection|thematic issue|themed issue|numero special)\b"),
-    ("book", r"\b(?:edited (?:volume|collection)|book (?:proposal|series|chapters?)|handbook|companion|anthology|chapters?|series)\b"),
+    ("book", r"\b(?:edited (?:volume|collection)|book (?:proposal|series|chapters?)|handbook|companion|anthology|chapters?|(?<!new )series)\b"),
     ("workshop", r"\b(?:workshop|seminar|masterclass|reading group)\b"),
     ("conference", r"\b(?:conference|congress|symposium|colloquium|meeting|convention)\b"),
 ]

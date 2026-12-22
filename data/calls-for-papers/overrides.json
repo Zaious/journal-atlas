@@ -197,6 +197,18 @@
     {
       "urls": ["https://philevents.org/event/show/156345", "https://philevents.org/event/show/157689"],
       "why": "Same journal and deadline; the second row adds the theme of the issue."
+    },
+    {
+      "urls": ["https://philevents.org/event/show/157645", "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=71759"],
+      "why": "Same conference on two sites: same address for the call's own page, same deadline and same dates; one title adds '(ONLINE)'."
+    },
+    {
+      "urls": ["https://philevents.org/event/show/157461", "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204842"],
+      "why": "Same call on two sites: same deadline and the same journal's address; one title puts the journal's name in front."
+    },
+    {
+      "urls": ["https://philevents.org/event/show/157385", "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204843"],
+      "why": "Same call on two sites: same deadline, and the address given is the journal's; one title puts the journal's name in front."
     }
   ]
 }

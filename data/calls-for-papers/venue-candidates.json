@@ -333,6 +333,22 @@
       ]
     },
     {
+      "name": "International Journal of Ubiquitous Computing",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-191401",
+          "title": "International Journal of Ubiquitous Computing",
+          "deadline": "2026-12-26",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191401"
+          ]
+        }
+      ]
+    },
+    {
       "name": "JCCP",
       "found_by": [
         "marker"
@@ -600,7 +616,8 @@
           "title": "Philosophical Councelor: Ecophilosophy and the Philosophy of Earth, Land, Wildlife, and Forests",
           "deadline": "2027-03-31",
           "urls": [
-            "https://philevents.org/event/show/157385"
+            "https://philevents.org/event/show/157385",
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204843"
           ]
         },
         {
@@ -633,6 +650,22 @@
           "deadline": "2027-05-30",
           "urls": [
             "https://philevents.org/event/show/156609"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Polish Journal of the Arts and Culture",
+      "found_by": [
+        "journal-word"
+      ],
+      "calls": [
+        {
+          "call": "wikicfp-202682",
+          "title": "The Polish Journal of the Arts and Culture. New Series - 1/2027",
+          "deadline": "2026-12-31",
+          "urls": [
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202682"
           ]
         }
       ]
@@ -680,7 +713,8 @@
           "title": "Psychiatria Danubina Forum: Post-COVID: Mental Health, Long COVID and Philosophy After a Forgotten Pandemic",
           "deadline": "2027-03-01",
           "urls": [
-            "https://philevents.org/event/show/157461"
+            "https://philevents.org/event/show/157461",
+            "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204842"
           ]
         }
       ]
