@@ -104,8 +104,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | GBP 4,500, excluding VAT, if open access is chosen; no page or colour charges ([source](https://jme.bmj.com/pages/authors), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://jme.bmj.com/pages/authors), read 2026-12-23) |
 
 ---
 
@@ -249,3 +250,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Acceptance rate added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee. | @Zaious (AI-assisted) |

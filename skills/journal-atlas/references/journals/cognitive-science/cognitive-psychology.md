@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription (no publication fee) or open access ([source](https://www.sciencedirect.com/journal/cognitive-psychology), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,730 (excluding taxes) ([source](https://www.sciencedirect.com/journal/cognitive-psychology), read 2026-12-19) |
+| **APC (if OA chosen)** | USD 3,730 (excluding taxes) ([source](https://www.sciencedirect.com/journal/cognitive-psychology), read 2026-12-19); the publisher's price list has the same USD 3,730, with GBP 2,990 and EUR 3,400 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -273,3 +273,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

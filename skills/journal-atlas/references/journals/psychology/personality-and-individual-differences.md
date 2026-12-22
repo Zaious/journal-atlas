@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI in manuscript preparation on submission ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors), read 2026-12-18) |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI in manuscript preparation on submission ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors), read 2026-12-18). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
 | **Source URL** | https://www.sciencedirect.com/journal/personality-and-individual-differences/publish/guide-for-authors |
 ### Preprint Policy
 
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,780 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,780 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/personality-and-individual-differences), read 2026-12-18); the publisher's price list has the same USD 3,780, with GBP 3,030 and EUR 3,450 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -282,3 +282,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

@@ -84,7 +84,7 @@
 | **Has journal-specific AI policy?** | Yes ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html), read 2026-12-22) |
 | **Explicit permission gate?** | No gate: generative AI is refused |
 | **Leniency (1-5)** | 1 |
-| **Summary** | The journal does not consider or accept papers that use generative AI: to generate ideas, to structure the paper in whole or in part, or to contribute substantially to its writing. Assistive tools such as Grammarly may help with grammar and spelling in the final paper; papers translated by AI into English are not accepted. Any assistive AI used is disclosed in the first endnote ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html), read 2026-12-22) |
+| **Summary** | The journal does not consider or accept papers that use generative AI: to generate ideas, to structure the paper in whole or in part, or to contribute substantially to its writing. Assistive tools such as Grammarly may help with grammar and spelling in the final paper; papers translated by AI into English are not accepted. Any assistive AI used is disclosed in the first endnote ([source](https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/14679833/homepage/forauthors.html |
 
 ### Preprint Policy
@@ -248,3 +248,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model; the journal's own bar on generative AI added; word limit added; review type now cited from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

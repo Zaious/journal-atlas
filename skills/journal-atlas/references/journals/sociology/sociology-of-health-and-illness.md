@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | Yes, in the author guidelines ([source](https://onlinelibrary.wiley.com/page/journal/14679566/homepage/forauthors.html), read 2026-12-22) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | If AI was used to develop any part of a manuscript, this is described in detail in the methods, a disclosure or the acknowledgements: tool, purpose, effect on key arguments and how the output was checked. Improving readability and language or transcribing interviews are named as appropriate uses ([source](https://onlinelibrary.wiley.com/page/journal/14679566/homepage/forauthors.html), read 2026-12-22) |
+| **Summary** | If AI was used to develop any part of a manuscript, this is described in detail in the methods, a disclosure or the acknowledgements: tool, purpose, effect on key arguments and how the output was checked. Improving readability and language or transcribing interviews are named as appropriate uses ([source](https://onlinelibrary.wiley.com/page/journal/14679566/homepage/forauthors.html), read 2026-12-22). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/14679566/homepage/forauthors.html |
 
 ### Preprint Policy
@@ -240,3 +240,4 @@ British spelling; no contractions except in transcripts ([source](https://online
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P9: health): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

@@ -79,11 +79,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes ([source](https://mgtr.cm.nsysu.edu.tw/?p=EthicsMalpractice), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | AI cannot be an author or co-author. Use of generative AI in writing any part of the manuscript is described in detail in the methods or acknowledgements; tools for spelling, grammar and general editing are exempt. AI may not create or modify images unless that is part of the research design or method ([source](https://mgtr.cm.nsysu.edu.tw/?p=EthicsMalpractice), read 2026-12-23) |
+| **Source URL** | https://mgtr.cm.nsysu.edu.tw/?p=EthicsMalpractice |
 
 ### Preprint Policy
 
@@ -228,3 +228,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: AI rule. | @Zaious (AI-assisted) |

@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: open access is an option with a fee ([source](https://afajof.org/submissions/), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 4,650 / GBP 3,460 / EUR 3,940 ([source](https://onlinelibrary.wiley.com/page/journal/15406261/homepage/open-access), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,650 / GBP 3,460 / EUR 3,940 ([source](https://onlinelibrary.wiley.com/page/journal/15406261/homepage/open-access), read 2026-12-22); the publisher's price file of 17 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | High-income economies: USD 400 for association members, USD 525 for non-members; middle-income: USD 100 / 150; none for low-income economies (all authors must qualify). USD 200 is returned on desk rejection for high-income authors; the whole fee is refunded if the first decision takes more than 100 days ([source](https://afajof.org/submissions/), read 2026-12-22) |
 
@@ -230,3 +230,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P5: economics and finance journals): key facts researched by Claude from the journal's, its society's and its publisher's own pages, each cited; the 2021–2025 topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

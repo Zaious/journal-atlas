@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Wiley): authors who used AI-assisted technologies must comply with Wiley's guidelines on the use of artificial intelligence ([source](https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html), read 2026-12-18) |
+| **Summary** | Publisher-wide (Wiley): authors who used AI-assisted technologies must comply with Wiley's guidelines on the use of artificial intelligence ([source](https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html), read 2026-12-18). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/14680114/homepage/forauthors.html |
 
 ### Preprint Policy
@@ -251,3 +251,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, abstract limit, open access model, APC, initial review time, AI policy (publisher-wide)), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA since 2024, on TOAJ; no licence seen on the pages read ([source](https://toaj.stpi.niar.org.tw/index/journal/4b1141f97ce46933017ce469b62b0025), read 2026-12-22) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://toaj.stpi.niar.org.tw/file/download/6ee63c6f-0d50-494a-979a-7adf05be9772), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 
@@ -228,3 +228,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 2, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

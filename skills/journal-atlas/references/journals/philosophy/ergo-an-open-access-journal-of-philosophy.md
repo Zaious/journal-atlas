@@ -81,11 +81,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes ([source](https://journals.publishing.umich.edu/media/journals/24/publication_ethics_ergo_2026.pdf), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | No public policy page on the use of generative AI / LLMs was found for Ergo or its publishing platform Michigan Publishing. The search covered the journal's official site (new and old versions), submission instructions (quod.lib.umich.edu/e/ergo/submit), the Michigan Publishing journal services page, Sherpa-Romeo/PhilArchive compilation pages, and the Academ-AI generative AI policy tracking project; no Ergo-specific clause was seen in any. It is honestly left blank, without speculating by applying the stock AI policies of medical journals / large publishers. |
-| **Source URL** | *(pending)* |
+| **Summary** | The ideas and arguments must come from the authors. AI may support the work (proofreading, tables and figures, literature searches, background questions); AI-generated text in the body of an article will usually be inappropriate; AI cannot be an author. Every use, supporting use included, is disclosed in a note appended to the submission (statement of 11 September 2026) ([source](https://journals.publishing.umich.edu/media/journals/24/publication_ethics_ergo_2026.pdf), read 2026-12-23) |
+| **Source URL** | https://journals.publishing.umich.edu/media/journals/24/publication_ethics_ergo_2026.pdf |
 
 ### Preprint Policy
 
@@ -104,8 +104,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None: no fee for submitting or publishing ([source](https://journals.publishing.umich.edu/ergo/site/submit/), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | None ([source](https://journals.publishing.umich.edu/ergo/site/submit/), read 2026-12-23) |
 
 ---
 
@@ -250,3 +251,4 @@ In the comments on the Daily Nous post "Notably Good Experiences with Philosophy
 | 2026-07-13 | Auto-generated: Identity/Metrics/Subject Density from spine (OpenAlex + JUFO + CAS + Norwegian Register + DOAJ, snapshot 2026-07-13); Policies/Positioning/Experiential Soft Metadata from AI research (signal_quality 3/5). Subjective Soft Metadata subsections (political leanings, sensitive topics, voice/style, scored methodology preferences) and Strategic Notes intentionally left pending — no evidentiary basis collected by this pipeline. | @Zaious |
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; AI rule. | @Zaious (AI-assisted) |

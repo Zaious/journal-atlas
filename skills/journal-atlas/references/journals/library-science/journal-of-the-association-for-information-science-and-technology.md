@@ -85,7 +85,7 @@
 | **Has journal-specific AI policy?** | Yes: the journal's own guidelines have a section "Uses and Roles of Generative AI" (Wayback copy 2025-01-13, https://web.archive.org/web/20250113213859/https://asistdl.onlinelibrary.wiley.com/hub/journal/23301643/homepage/forauthors) |
 | **Explicit permission gate?** | No gate; mandatory disclosure, with one barred category of use |
 | **Leniency (1-5)** | 2 (this pass's own rubric: allowed with mandatory disclosure = 3, lowered by one because the journal bars generative AI from creating, modifying or solely analysing data) |
-| **Summary** | Authors must declare all uses of generative AI in the cover letter, the methods section and other places as appropriate; authors remain responsible for accuracy, including citations. Generative AI cannot be used to create, modify or solely analyse data, cannot be a co-author and cannot act as a reviewer. The editor-in-chief has discretion in assessing authors' use. Retrieved via Wayback copy 2025-01-13 |
+| **Summary** | Authors must declare all uses of generative AI in the cover letter, the methods section and other places as appropriate; authors remain responsible for accuracy, including citations. Generative AI cannot be used to create, modify or solely analyse data, cannot be a co-author and cannot act as a reviewer. The editor-in-chief has discretion in assessing authors' use. Retrieved via Wayback copy 2025-01-13. Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://web.archive.org/web/20250113213859/https://asistdl.onlinelibrary.wiley.com/hub/journal/23301643/homepage/forauthors |
 
 ### Preprint Policy
@@ -381,3 +381,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-16 | Refreshed metrics from OpenAlex (two_yr_citedness) | @bot |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic; older topic counts marked as covering all years. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

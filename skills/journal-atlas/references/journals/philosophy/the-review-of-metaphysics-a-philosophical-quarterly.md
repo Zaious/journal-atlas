@@ -103,7 +103,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Subscription; no open access option stated on the journal site ([source](http://www.reviewofmetaphysics.org/index.php), read 2026-12-18) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://reviewofmetaphysics.org/submissions/), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -248,3 +248,4 @@
 | 2026-12-18 | Key submission facts from publisher pages (peer review, open access model, AI policy), each checked against its source page; third-party figures labelled as such. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

@@ -81,10 +81,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | Yes, a paragraph in the author guidelines, which also points to the publisher's ([source](https://nabt.org/files/galleries/ABT_Author_Submission_Guidelines_2026-0002.pdf), read 2026-12-23) |
 | **Explicit permission gate?** | conditional |
 | **Leniency (1-5)** | 3 |
-| **Summary** | No journal-specific AI policy page found for ABT itself; only the publisher-level policy from University of California Press (which owns/hosts ABT via online.ucpress.edu) was located. UC Press policy: AI cannot be listed/credited as an author; authors may use AI to improve readability/formatting/grammar of human-written text but must disclose such use to editors and be transparent in the manuscript; AI use to generate original text/images/data analysis requires disclosure; peer reviewers are strictly prohibited from using AI tools to compose review reports or from uploading manuscripts into AI tools (copyright violation); freelance contractors/editors may not use AI to generate original content for UC Press publications. This is publisher-wide, not confirmed as reproduced verbatim in ABT's own author guidelines (the ABT-specific author-guidelines PDF linked from bioone.org could not be opened/parsed in this session). |
+| **Summary** | Journal's own guidelines (2026): AI may improve the readability, format, style and grammar of text that people wrote; authors who use AI to produce text or images, or to collect or process data, must tell the editors ([source](https://nabt.org/files/galleries/ABT_Author_Submission_Guidelines_2026-0002.pdf), read 2026-12-23). UC Press policy: AI cannot be listed/credited as an author; authors may use AI to improve readability/formatting/grammar of human-written text but must disclose such use to editors and be transparent in the manuscript; AI use to generate original text/images/data analysis requires disclosure; peer reviewers are strictly prohibited from using AI tools to compose review reports or from uploading manuscripts into AI tools (copyright violation); freelance contractors/editors may not use AI to generate original content for UC Press publications. |
 | **Source URL** | https://www.ucpress.edu/about/ai-guidelines |
 
 ### Preprint Policy
@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No open access price is given on the page read. A page charge of USD 100 per page is due before publication unless all authors are members of NABT (2026 guidelines) ([source](https://nabt.org/files/galleries/ABT_Author_Submission_Guidelines_2026-0002.pdf), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -267,3 +267,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; the journal's own AI rule. | @Zaious (AI-assisted) |

@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Publisher-wide (Penn State University Press ethics policies): subscription titles may include funded open access content with approval from the editor and the press ([source](https://www.psupress.org/journals/jnls_ethics_policies.html), read 2026-12-18) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://www.psupress.org/journals/jnls_nietzsche.html), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -254,3 +254,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | The second length limit, on the publisher's page, added; submission language added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

@@ -76,10 +76,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | None found on the pages read ([source](https://webline.sfi.org.tw/RSFM/submission.html), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read state no rule on AI use ([source](https://webline.sfi.org.tw/RSFM/submission.html), read 2026-12-23) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -220,3 +220,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; topics assigned by an AI from the article titles of the period named, matched by name only, not OpenAlex data; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: AI rule looked for, none stated. | @Zaious (AI-assisted) |

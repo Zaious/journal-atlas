@@ -106,7 +106,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None while the volume is open access through Subscribe to Open: accepted articles appear under a Creative Commons licence at no cost to authors ([source](https://www.degruyterbrill.com/journal/key/agph/html), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -257,3 +257,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address, dead or moved links, home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | The journal's own bar on AI-generated papers added; review type now cited from the journal or publisher page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

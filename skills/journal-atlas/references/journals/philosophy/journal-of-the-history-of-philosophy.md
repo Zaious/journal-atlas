@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://jhp.wisc.edu/instructions-english.html), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None ([source](https://www.press.jhu.edu/journals/journal-history-philosophy/author-guidelines), read 2026-12-22) |
 
@@ -253,3 +253,4 @@ The Endoxa blog (2018 informal survey) gives JHP an overall editorial experience
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission fee added; word limit added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

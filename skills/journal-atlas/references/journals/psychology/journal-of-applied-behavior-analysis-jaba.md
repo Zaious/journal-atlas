@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/fundedaccess.html), read 2026-12-22) |
-| **APC (if OA chosen)** | USD 3,600 / GBP 2,360 / EUR 3,010 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 3,600 / GBP 2,360 / EUR 3,010 excl. tax if open access is chosen ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-23) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/19383703/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -267,3 +267,4 @@
 | 2026-12-22 | Data audit: Chinese working notes put into English, claims unchanged. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: open access fee corrected from USD 3,140 to USD 3,600; open access model filled; peer review type checked and sourced; abstract limit filled; preprint rule filled; submission fee added; word limit filled; AI rule rewritten from the journal's own page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

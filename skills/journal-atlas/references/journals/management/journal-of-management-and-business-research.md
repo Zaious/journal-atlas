@@ -78,11 +78,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes ([source](https://jom.management.org.tw/about.php?gid=5), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | AI tools cannot be co-authors and the authors answer for the whole text. Submitting a manuscript declares that the authors reviewed, verified and edited all AI-generated content themselves; no separate statement on AI use is asked for ([source](https://jom.management.org.tw/about.php?gid=5), read 2026-12-23) |
+| **Source URL** | https://jom.management.org.tw/about.php?gid=5 |
 
 ### Preprint Policy
 
@@ -98,9 +98,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | NT$4,000 publication fee after acceptance ([source](https://www.airitilibrary.com/jnltitledo/P20171012001-n.pdf), read 2026-12-22) |
+| **APC (if OA chosen)** | NT$4,000 publication fee after acceptance ([source](https://jom.management.org.tw/regul.php), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
-| **Submission fee** | None since 1 August 2025 ([source](https://www.airitilibrary.com/jnltitledo/P20171012001-n.pdf), read 2026-12-22) |
+| **Submission fee** | None since 1 August 2025 ([source](https://jom.management.org.tw/regul.php), read 2026-12-23) |
 
 ---
 
@@ -226,3 +226,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; the topic counts were added the same evening; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: AI rule; fees now cited to the journal's own page. | @Zaious (AI-assisted) |

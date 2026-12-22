@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Subscription journal with an open access option ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 4,200 / GBP 2,780 / EUR 3,470 if the open access option is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/fundedaccess.html), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 4,200 / GBP 2,780 / EUR 3,470 if the open access option is chosen ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/fundedaccess.html), read 2026-12-18); the publisher's price file of 17 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-23) |
 | **Submission fee** | None ([source](https://onlinelibrary.wiley.com/page/journal/15516709/homepage/forauthors.html), read 2026-12-22) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -271,3 +271,4 @@
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit, from pages of the journal and its publisher: preprint rule sourced; submission fee added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

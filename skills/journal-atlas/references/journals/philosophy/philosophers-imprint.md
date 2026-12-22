@@ -105,7 +105,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | None for now: no publication fees are collected ([source](https://journals.publishing.umich.edu/phimp/submissions/), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None required; the journal asks for a donation of USD 25 with each submission ([source](https://journals.publishing.umich.edu/phimp/site/about/), read 2026-12-22) |
 
@@ -253,3 +253,4 @@
 | 2026-12-22 | Data audit: field name of the CAS row put into English; topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission fee added. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | *(pending)* |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | AI-generated content (AIGC) tools cannot be authors; any use to develop a manuscript must be described in detail in the Methods or Acknowledgements ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19) |
+| **Summary** | AI-generated content (AIGC) tools cannot be authors; any use to develop a manuscript must be described in detail in the Methods or Acknowledgements ([source](https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html), read 2026-12-19). Publisher-wide (Wiley), beside any rule of the journal's own: AI may be a companion to the authors' writing, not a replacement for it; authors check and answer for everything in the manuscript and must disclose AI use when they submit ([source](https://www.wiley.com/en-us/publish/article/ai-guidelines/), read 2026-12-23) |
 | **Source URL** | https://onlinelibrary.wiley.com/page/journal/17414857/homepage/forauthors.html |
 
 ### Preprint Policy
@@ -228,3 +228,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Open access price from the publisher's page or price list; open access model put first in its row. | @Zaious (AI-assisted) |
+| 2026-12-23 | Publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

@@ -104,7 +104,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid (subscription with optional open access). Evidence: the society says no fee is charged for publishing in BERJ other than optional open access charges and colour (https://www.bera.ac.uk/publication/british-education-research-journal; retrieved 2026-11-23), and the guidelines say authors who choose open access are charged a fee (Wayback copy 2024-02-01) |
-| **APC (if OA chosen)** | USD 4,120 / GBP 2,730 / EUR 3,450 excl. tax ([source](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/fundedaccess.html), read 2026-12-22) |
+| **APC (if OA chosen)** | USD 4,120 / GBP 2,730 / EUR 3,450 excl. tax ([source](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14693518/fundedaccess.html), read 2026-12-22); the publisher's price file of 17 December 2026 has the same prices ([source](https://authors.wiley.com/asset/Wiley-Journal-APCs-OnlineOpen.xlsx), read 2026-12-23) |
 | **Gold OA offered?** | Yes, per the two statements above |
 | **Read & Publish agreements** | Blank. The guidelines point to Wiley's author compliance tool and funder agreement pages, which were not read |
 
@@ -346,3 +346,4 @@ Reviewer behaviour itself is not observable from public pages; what follows is w
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index, two_yr_citedness, i10_index, works_count) | @bot |
 | 2026-12-22 | Open access price from the publisher's page or price list; the old price replaced where the entry repeats it. | @Zaious (AI-assisted) |
 | 2026-12-22 | AI rule: the publisher's ban on AI drafting added, read on its author services page. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read; accepted papers need an author registration (see Conference Specifics) ([source](https://www.ecir2027.co.uk/registration), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -194,7 +194,7 @@
 |---------|--------|
 | **Archival status** | Archival: proceedings in Springer Lecture Notes in Computer Science ([source](https://www.ecir2027.co.uk/call-for-full-papers), read 2026-12-22) |
 | **Dual submission** | Not allowed: papers must differ substantially from work published or under review elsewhere, except work shown at venues without proceedings and technical reports ([source](https://www.ecir2027.co.uk/call-for-full-papers), read 2026-12-22) |
-| **Author registration duty** | At least one author of each accepted contribution must register and attend; author registration deadline 17 January 2027 ([source 1](https://www.ecir2027.co.uk/call-for-full-papers); [source 2](https://www.ecir2027.co.uk/calls), read 2026-12-22) |
+| **Author registration duty** | At least one author of each accepted contribution must register and attend; author registration deadline 17 January 2027 ([source 1](https://www.ecir2027.co.uk/call-for-full-papers); [source 2](https://www.ecir2027.co.uk/calls), read 2026-12-22); the author's registration must be fully paid, and one person can register to present at most two of their own papers. Early registration, Monday to Wednesday, is GBP 299 for students, GBP 469 for BCS-IRSG or ACM SIGIR members and GBP 515 for others, excluding VAT ([source](https://www.ecir2027.co.uk/registration), read 2026-12-23) |
 | **Attendance rule** | In person: accepted papers must be presented by one of the authors in person ([source](https://www.ecir2027.co.uk/call-for-full-papers), read 2026-12-22) |
 | **Submission limit per author** | *(pending)* |
 | **Reviewing duty for authors** | *(pending)* |
@@ -288,3 +288,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | AI Policy checked against ACM's authorship policy as changed in 2026 (AI help with writing needs no disclosure): the venue's own rule first, the publisher-wide rule labelled with its date and sources. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; author registration prices. | @Zaious (AI-assisted) |

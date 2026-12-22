@@ -82,10 +82,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | None found on the pages read ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read state no rule on AI use ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-23) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -102,7 +102,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Delayed open access: the two most recent issues are for subscribers and association members, older issues are open ([source](https://www.erudit.org/en/journals/archivaria/), read 2026-12-22) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://archivaria.github.io/style-guide/submitting/submission-procedures), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -223,3 +223,4 @@
 | 2026-12-19 | New entry (batch 10): key facts researched by Claude from the journal's and publisher's own pages, each cited; third-party figures (ISSN Portal, DOAJ) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). Skeleton, not AI-Researched: the journal's own site could not be read in this session, so fewer than 3 key facts are sourced. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Peer review, languages, article types, length, abstract, open access model and self-archiving filled from the journal's style guide and its Érudit page. Upgraded from Skeleton to AI-Researched: policies, format and scope now each cite the journal's own pages; reviewer culture stays pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |

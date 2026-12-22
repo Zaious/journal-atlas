@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: supports open access; no publication fee on the subscription route ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,000 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,000 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies), read 2026-12-18); the publisher's price list has the same USD 3,000, with GBP 2,400 and EUR 2,740 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Subscription submission cost** | $0 (with 24-month AAM embargo) |
 | **Waiver mechanism** | Elsevier "best price promise"; country/institution discounts available |
 | **Read & Publish agreements** | Available through participating institutions |
@@ -277,3 +277,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: Clarivate figures removed (subscription data); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | An unsourced publisher estimate moved out of the value cell. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |

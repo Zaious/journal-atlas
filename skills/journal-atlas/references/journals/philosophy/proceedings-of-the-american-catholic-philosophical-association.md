@@ -80,10 +80,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(see summary — defaults to publisher-level policy unless a journal-specific override was found)* |
+| **Has journal-specific AI policy?** | None found on the pages read ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read state no rule on AI use ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-23) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -103,8 +103,9 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Subscription (institutional online access, 12 months $230) ([source](https://www.pdcnet.org/acpaproc), read 2026-12-18) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read; authors register for the conference and present the paper there (2026 call) ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
+| **Submission fee** | No fee is stated; authors must be members of the association when they submit (2026 call) ([source](https://acpaweb.org/wp-content/uploads/2025/11/ACPA-2026-CFP.pdf), read 2026-12-23) |
 
 ---
 
@@ -252,3 +253,4 @@
 | 2026-12-22 | Data audit: topic names updated to OpenAlex's current ones. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: home page address. | @Zaious (AI-assisted) |
 | 2026-12-22 | Submission dates. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; submission fee; AI rule looked for, none stated. | @Zaious (AI-assisted) |

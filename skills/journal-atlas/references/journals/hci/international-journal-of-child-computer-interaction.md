@@ -83,7 +83,7 @@
 | **Has journal-specific AI policy?** | No (follows Elsevier publisher default) |
 | **Explicit permission gate?** | No — disclosure-based for text; image generation prohibited |
 | **Leniency (1-5)** | 3 |
-| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in the manuscript preparation process on submission ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction/publish/guide-for-authors), read 2026-12-18) |
+| **Summary** | Publisher-wide (Elsevier): authors must declare the use of generative AI tools in the manuscript preparation process on submission ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction/publish/guide-for-authors), read 2026-12-18). Publisher-wide (Elsevier), beside any rule of the journal's own: AI tools may support the authors under human oversight; their use in preparing the manuscript is disclosed in a declaration that is printed with the article; basic checks of grammar, spelling and punctuation need none, but substantive changes to sentence structure or organization do ([source](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals), read 2026-12-23) |
 | **Source URL** | https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction/publish/guide-for-authors |
 ### Preprint Policy
 
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, supports open access ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,520 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,520 (excluding taxes) if open access is chosen ([source](https://www.sciencedirect.com/journal/international-journal-of-child-computer-interaction), read 2026-12-18); the publisher's price list has the same USD 3,520, with GBP 2,820 and EUR 3,210 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -267,3 +267,4 @@
 | 2026-12-18 | Moved from Estimated to AI-Researched: key facts added from publisher pages; family-level estimates removed and left pending where no per-journal source exists. | @Zaious (AI-assisted) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker; articles per year recomputed (it was all works divided by five); topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
 | 2026-12-22 | Replaced or added after opening the pages: author guidelines address. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list; publisher's AI policy added from its public page. | @Zaious (AI-assisted) |

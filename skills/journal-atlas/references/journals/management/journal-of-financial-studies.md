@@ -77,10 +77,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | None found on the pages read ([source](https://www.ipress.tw/J0206), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read state no rule on AI use ([source](https://www.ipress.tw/J0206), read 2026-12-23) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -97,7 +97,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | *(pending)* |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | NT$5,000 after acceptance, NT$3,000 for members of the Taiwan Finance Association (2024 special-issue call) ([source](https://umf.yuntech.edu.tw/activity2view_64.html), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | None mentioned; a publication fee of NT$5,000 (NT$3,000 for members of the Taiwan Finance Association) is due after acceptance (2024 special-issue call) ([source](https://umf.yuntech.edu.tw/activity2view_64.html), read 2026-12-22) |
 
@@ -225,3 +225,4 @@
 |------|--------|----|
 | 2026-12-22 | New entry (batch Taiwan 3, Taiwanese Tier 1 core journals): skeleton. The journal's own site and the association's site did not answer on 2026-12-22; the only facts here come from the official HSSRC list. Whether it takes English papers is not known. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Languages, publication fee, anonymity of the manuscript and special issues filled from calls for special issues with a 2024 deadline; ISSN, founding year and schedule from Wikipedia, labelled. Stays a Skeleton: the regular author guidelines were not read. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |

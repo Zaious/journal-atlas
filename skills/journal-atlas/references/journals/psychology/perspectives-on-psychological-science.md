@@ -100,7 +100,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Hybrid: subscription, with an open access option (Sage Choice) ([source](https://www.psychologicalscience.org/publications/aps-editorial-policies), read 2026-12-22) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | Charged only if open access is chosen (Sage Choice); the society's page gives no amount ([source](https://www.psychologicalscience.org/publications/aps-editorial-policies), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 | **Submission fee** | *(pending)* |
 
@@ -231,3 +231,4 @@ The editor decides; decisions are not a vote among the reviewers ([source](https
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch P1, part B: psychology and cognitive-science journals): key facts researched by Claude from the journal's and publisher's own pages, each cited; topic counts from OpenAlex; Soft Metadata and Strategic Notes hold only what the journal itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement. | @Zaious (AI-assisted) |

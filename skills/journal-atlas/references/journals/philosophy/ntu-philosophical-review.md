@@ -78,10 +78,10 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | None found on the pages read ([source](https://ntuphr.cloud.ntu.edu.tw/web/notice/notice.jsp?cp_id=CP1687758806719&lang=tw), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
+| **Summary** | The pages read state no rule on AI use ([source](https://ntuphr.cloud.ntu.edu.tw/web/notice/notice.jsp?cp_id=CP1687758806719&lang=tw), read 2026-12-23) |
 | **Source URL** | *(pending)* |
 
 ### Preprint Policy
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Free full text online for every article since no. 27; no open licence stated; copyright (著作財產權) goes to the journal ([source 1](https://ntuphr.cloud.ntu.edu.tw/web/about/about.jsp?cp_id=CP1687758840146&lang=tw); [source 2](https://ntuphr.cloud.ntu.edu.tw/web/notice/notice.jsp?cp_id=CP1687758806719&lang=tw), read 2026-12-21) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://ntuphr.cloud.ntu.edu.tw/web/notice/notice.jsp?cp_id=CP1687758806719&lang=tw), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -221,3 +221,4 @@
 | 2026-12-21 | New entry (batch 11, first batch of Taiwanese core journals): key facts researched by Claude from the journal's own pages and the official HSSRC core-journal lists, each cited; third-party figures (Airiti, DOAJ, OpenAlex) labelled; Soft Metadata and Strategic Notes left pending (no per-journal source). | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Top Topics table added: topics assigned by an AI from the titles and abstracts of the research articles of 2021–2025, matched by name only; not OpenAlex data. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: maintainer notes ("fill manually") replaced by the pending marker. | @Zaious (AI-assisted) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule looked for, none stated. | @Zaious (AI-assisted) |

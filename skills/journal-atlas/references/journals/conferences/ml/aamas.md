@@ -78,11 +78,11 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | Yes ([source](https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/), read 2026-12-23) |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **Source URL** | *(pending)* |
+| **Summary** | AI may be used to polish and format text and to write code for proofs of concept, demonstrations and experiments. Where AI helped to create hypotheses or methodology, the paper or its supplement gives the prompt, the tool and its version. AI cannot be an author; AI-generated images are allowed only when generative AI is the topic; hallucinated citations and similar misuse can lead to desk rejection ([source](https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/), read 2026-12-23) |
+| **Source URL** | https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/ |
 
 ### Preprint Policy
 
@@ -98,7 +98,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Full OA under a CC BY licence ([source](https://lists.robocup.org/archives/list/robocup-worldwide@lists.robocup.org/message/5JPTVEEGHH7WOH5NELMIZBFARKOFCUVF/), read 2026-12-22) |
-| **APC (if OA chosen)** | *(pending)* |
+| **APC (if OA chosen)** | No APC is described on the pages read ([source](https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/), read 2026-12-23) |
 | **Read & Publish agreements** | *(pending)* |
 
 ---
@@ -287,3 +287,4 @@
 | Date | Change | By |
 |------|--------|----|
 | 2026-12-22 | New entry (batch conferences 2): key facts researched by Claude from the conference's own pages, each cited; topic counts from OpenAlex are under Subject Density; Soft Metadata and Strategic Notes hold only what the conference itself states, the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-23 | Read on the venue's or publisher's own pages: open access price or fee statement; AI rule. | @Zaious (AI-assisted) |

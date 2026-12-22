@@ -412,3 +412,9 @@ def test_no_template_marker_is_left_where_a_link_belongs():
     left = [p.stem for p in FILES
             if re.search(r"(?:^|[ (|])@[a-z](?:[ ,;.)|]|$)", p.read_text(encoding="utf-8"), re.M)]
     assert left == []
+
+
+def test_ai_text_called_usually_inappropriate_is_a_limit():
+    entry = ("### AI Policy\n\n| Aspect | Detail |\n|---|---|\n| **Summary** | AI may support the work; "
+             "AI-generated text in the body of an article will usually be inappropriate |\n")
+    assert fit_score._extract_ai_text_rule(entry) == "limited"

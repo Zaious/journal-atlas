@@ -95,7 +95,7 @@
 | Aspect | Detail |
 |--------|--------|
 | **Model** | Gold open access ([source](https://www.sciencedirect.com/journal/neuroimage), read 2026-12-18) |
-| **APC (if OA chosen)** | USD 3,540 (excluding taxes) ([source](https://www.sciencedirect.com/journal/neuroimage), read 2026-12-18) |
+| **APC (if OA chosen)** | USD 3,540 (excluding taxes) ([source](https://www.sciencedirect.com/journal/neuroimage), read 2026-12-18); the publisher's price list has the same USD 3,540, with GBP 2,830 and EUR 3,230 ([source](https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx), read 2026-12-23) |
 | **Read & Publish agreements** | *(publisher-level; check institutional library)* |
 
 ---
@@ -258,3 +258,4 @@
 | 2026-12-15 | Refreshed metrics from OpenAlex (h_index) | @bot |
 | 2026-12-19 | Moved from Estimated to AI-Researched: key facts (batch 7) added from the journal's and publisher's own pages, third-party figures labelled; family-level estimates removed and left pending where no per-journal source exists. | AI-assisted (maintainer-directed) |
 | 2026-12-22 | Data audit: topic table refilled with 2021-2025 article counts by primary topic. | @Zaious (AI-assisted) |
+| 2026-12-23 | Open access price confirmed in the publisher's public price list. | @Zaious (AI-assisted) |
